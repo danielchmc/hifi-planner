@@ -785,14 +785,16 @@
   };
   const when = (ms) => new Date(ms).toLocaleString(HP.locale(), { dateStyle: 'medium', timeStyle: 'short' });
   const nProducts = (doc) => doc.items.filter((i) => i.kind === 'product').length + doc.items.filter((i) => i.kind === 'mark').length;
-  function writeProject(name, id, keepSameName) {
+  function writeProject(name, id, keepSameName, shop) {
     id = id || HP.uid();
     savedFor = id; savedJSON = null; // so the commit below does not look the project up before it is stored
     store.doc.name = name; store.doc.prj = id; store.commit();
-    const all = projAll(), old = all.find((x) => x.id === id), doc = JSON.parse(JSON.stringify(store.doc)), ps = all.filter((x) => x.id !== id && (keepSameName || x.name !== name));
+    const all = projAll(), old = all.find((x) => x.id === id), doc = JSON.parse(JSON.stringify(store.doc)), tgt = shop !== undefined ? shop || '' : (old && old.shop) || HP.shop() || '';
+    // a project of the same name in the same shop is replaced (another shop's is not)
+    const ps = all.filter((x) => x.id !== id && (keepSameName || x.name !== name || (x.shop || '') !== tgt));
     // version history: the save before this one goes first in the list of the last 10 (drawings only; the floor plan image is the project's)
     const versions = old ? [{ date: old.date, doc: old.doc }, ...(old.versions || [])].filter((v) => JSON.stringify(Object.assign({}, v.doc, { prj: id })) !== JSON.stringify(doc)).slice(0, Pn.VERSIONS) : [];
-    const entry = { id, name, date: Date.now(), doc, plan: hasPlanSrc() ? store.planSrc : null, versions, shop: (old && old.shop) || HP.shop(), by: (HP.seller() && HP.seller().name) || (old && old.by) || '' };
+    const entry = { id, name, date: Date.now(), doc, plan: hasPlanSrc() ? store.planSrc : null, versions, shop: tgt, by: (HP.seller() && HP.seller().name) || (old && old.by) || '' };
     ps.push(entry);
     let ok = LS.set('projects', ps);
     while (!ok && entry.versions.length) { entry.versions.pop(); ok = LS.set('projects', ps); } // storage full: the oldest versions go first
@@ -823,36 +825,9 @@
     versionView = { prj: p.id, json: JSON.stringify(store.doc), date: v.date }; syncSaved(); HP.emit('doc');
     HP.toast(t('Opened the version from {}. Save to make it the current one.', 'Åbnede versionen fra {}. Gem for at gøre den til den aktuelle.').replace('{}', when(v.date)), { ms: 8000, action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   });
-  // Versionshistorik: the project's saves, newest first; the latest is the project itself
-  Pn.versions = (p) => {
-    p = p || projOf(store.doc.prj); if (!p) return HP.toast(t('Save the proposal as a project first.', 'Gem tilbuddet som projekt først.'), { kind: 'warn' });
-    const rows = [{ date: p.date, doc: p.doc, latest: true }, ...(p.versions || [])];
-    const close = HP.modal({ title: t('Version history', 'Versionshistorik') + ': ' + p.name, size: 'md',
-      body: [h('.projlist', null, rows.map((v) => h('.proj', null,
-        h('.pinfo', null, h('.pname', null, when(v.date), v.latest && h('span.ptag', null, t('latest save', 'seneste gemning'))),
-          h('.psub', null, Pn.ago(v.date) + ' · ' + nProducts(v.doc) + ' ' + t('products', 'produkter'))),
-        h('button.btn.sm', { onclick: () => { close(); v.latest ? Pn.openProject(p) : openVersion(p, v); } }, t('Open', 'Åbn'))))),
-      h('p.muted', null, t('The last {} saves are kept. Opening an older one does not change anything until you save.', 'De sidste {} gemninger gemmes. At åbne en ældre ændrer intet, før du gemmer.').replace('{}', Pn.VERSIONS + 1))] });
-  };
   // naming a proposal that is not a project yet saves it as one straight away (a new project; one of the same name is kept, not replaced)
   Pn.saveNamed = (n) => writeProject(n, null, true);
   Pn.save = () => { const p = projOf(store.doc.prj); return p ? writeProject(store.doc.name || p.name, p.id) : Pn.saveAs(); };
-  Pn.saveAs = () => {
-    const nameIn = h('input', { placeholder: t('Project name', 'Projektnavn'), value: store.doc.name || '' });
-    const go = () => {
-      const name = nameIn.value.trim(); if (!name) return nameIn.focus();
-      const same = projAll().find((x) => x.name === name);
-      const done = () => { if (writeProject(name, same ? same.id : null)) close(); };
-      if (same && same.id !== store.doc.prj) HP.confirm(t('A project called "{}" already exists. Replace it?', 'Der findes allerede et projekt med navnet "{}". Erstat det?').replace('{}', name), t('Replace', 'Erstat'), done);
-      else done();
-    };
-    nameIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
-    const close = HP.modal({ title: store.doc.prj ? t('Save as', 'Gem som') : t('Save proposal', 'Gem tilbud'), size: 'sm',
-      body: [h('label.field', null, h('span', null, t('Project name', 'Projektnavn')), nameIn),
-        h('p.muted', null, t('Saved in this browser on this PC, under Filer → Open. Your work is also autosaved continuously.', 'Gemmes i denne browser på denne PC, under Filer → Åbn. Dit arbejde gemmes også løbende af sig selv.'))],
-      foot: [h('button.btn.primary', { onclick: go }, t('Save', 'Gem'))] });
-    setTimeout(() => { nameIn.focus(); nameIn.select(); }, 30);
-  };
   // a HiFi Planner project file: <name>.hifi (JSON inside, as before; .hifiplan.json files from before 2026-11-25 still open)
   const fileName = (n) => (String(n || 'HiFi Planner').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() || 'HiFi Planner') + '.hifi';
   Pn.exportFile = () => download(fileName(store.doc.name), JSON.stringify({ app: 'hifi-planner', v: 2, doc: store.doc, plan: hasPlanSrc() ? store.planSrc : null }), 'application/octet-stream');
@@ -867,23 +842,37 @@
   Pn.recent = (n) => projShop().sort((a, b) => b.date - a.date).slice(0, n || 5);
   HP.on('loaded', () => syncSaved());
 
-  /* ---------- Åbn projekt: a file explorer (2026-11-26) ----------
-     Like a folder window in Windows or macOS: a folder tree on the left (Seneste, and Butikker with one folder per shop that has
-     projects on this PC), an address bar with back / forward / up and clickable folders (Butikker › HiFi Klubben Amager), a search
-     field that searches the open folder and the folders under it, and the projects as a list with sortable columns. Double-click or
-     Enter opens, Delete deletes, Backspace goes up a folder, Ctrl+F searches. Opens in the signed-in shop's folder. */
-  Pn.projects = () => {
+  /* ---------- the project window (2026-11-26) ----------
+     One folder window for all project files, as in Windows or macOS: Åbn (Ctrl+O), Gem som (Ctrl+Shift+S, and Ctrl+S on a proposal
+     that is not saved yet), Versionshistorik and the shop name in the top bar all open it.
+     · Folders: Seneste; Butikker › <shop> (one per shop with projects on this PC, the signed-in shop first) › <project>'s versions.
+     · Address bar with back / forward / up and clickable folders; a search field that searches the open folder and those below it.
+     · Projects in a list with sortable columns (Navn, Ændret, Sælger, Produkter); hover or select a row for its versions, rename and
+       delete. Double-click or Enter opens (a folder: goes into it), arrows move, Backspace goes up, F2 renames, Delete deletes,
+       Ctrl+F searches.
+     · Saving (mode 'save'): a name field and Gem in the foot; the project is saved in the open shop folder; picking a project fills
+       its name, so Gem replaces it (after asking). */
+  function explorer(o) {
+    o = o || {};
+    let mode = o.mode || 'open';
     const shopName = (no) => HP.shopProfile(no).name || (no ? t('Shop ', 'Butik ') + no : t('No shop', 'Ingen butik'));
     const shopsOf = () => { const m = new Map(); if (HP.shop()) m.set(HP.shop(), 0); projAll().forEach((p) => m.set(p.shop || '', (m.get(p.shop || '') || 0) + 1)); return [...m].sort((a, b) => (a[0] === HP.shop() ? -1 : b[0] === HP.shop() ? 1 : shopName(a[0]).localeCompare(shopName(b[0])))); };
-    // a folder: { k: 'root' } (Butikker), { k: 'shop', no }, { k: 'recent' }
-    let cur = HP.shop() ? { k: 'shop', no: HP.shop() } : { k: 'root' }, back = [], fwd = [], q = '', sel = null, sort = { key: 'date', dir: -1 };
-    const same = (a, b) => a.k === b.k && a.no === b.no;
-    const label = (f) => (f.k === 'root' ? t('Shops', 'Butikker') : f.k === 'recent' ? t('Recent', 'Seneste') : shopName(f.no));
-    const go = (f, keep) => { if (same(f, cur)) return; if (!keep) { back.push(cur); fwd = []; } cur = f; q = ''; search.value = ''; sel = null; draw(); };
-    const up = () => { if (cur.k === 'shop') go({ k: 'root' }); };
-    // what the open folder holds: shop folders at the top level, projects in a shop folder; a search looks in the folders below too
+    // a folder: { k: 'root' } (Butikker), { k: 'shop', no }, { k: 'recent' }, { k: 'versions', no, id } (a project's saves)
+    let cur = o.at || (HP.shop() ? { k: 'shop', no: HP.shop() } : { k: 'root' }), back = [], fwd = [], q = '', sel = null, sort = { key: 'date', dir: -1 }, renaming = null;
+    const same = (a, b) => a.k === b.k && a.no === b.no && a.id === b.id;
+    const projOfF = (f) => projAll().find((p) => p.id === f.id);
+    const label = (f) => (f.k === 'root' ? t('Shops', 'Butikker') : f.k === 'recent' ? t('Recent', 'Seneste') : f.k === 'versions' ? ((projOfF(f) || {}).name || '?') + ' · ' + t('versions', 'versioner') : shopName(f.no));
+    const parent = (f) => (f.k === 'versions' ? { k: 'shop', no: f.no } : f.k === 'shop' ? { k: 'root' } : null);
+    const go = (f, keep) => { if (same(f, cur)) return; if (!keep) { back.push(cur); fwd = []; } cur = f; q = ''; search.value = ''; sel = null; renaming = null; draw(); if (document.activeElement !== nameIn) list.focus({ preventScroll: true }); }; // keys keep working
+    const up = () => { const p = parent(cur); if (p) go(p); };
+    const saveShop = () => (cur.k === 'shop' || cur.k === 'versions' ? cur.no : HP.shop()); // where Gem puts the project
+    // what the open folder holds; a search also looks in the folders below
     const rows = () => {
       const all = projAll(), needle = q.trim().toLowerCase();
+      if (cur.k === 'versions') {
+        const p = projOfF(cur); if (!p) return { folders: [], projects: [], versions: [] };
+        return { folders: [], projects: [], versions: [{ date: p.date, doc: p.doc, latest: true, by: p.by }, ...(p.versions || [])], p };
+      }
       const match = (p) => !needle || [p.name, p.by, shopName(p.shop)].some((x) => String(x || '').toLowerCase().includes(needle));
       let projects = cur.k === 'recent' ? all.filter((p) => !HP.shop() || p.shop === HP.shop()).sort((a, b) => b.date - a.date).slice(0, 12)
         : cur.k === 'shop' ? all.filter((p) => (p.shop || '') === cur.no) : needle ? all : [];
@@ -893,81 +882,148 @@
       const folders = cur.k === 'root' ? shopsOf().filter(([no]) => !needle || shopName(no).toLowerCase().includes(needle)).map(([no, n]) => ({ folder: { k: 'shop', no }, n })) : [];
       return { folders, projects };
     };
-    // the window's parts
-    const tree = h('.fx-tree'), crumbs = h('.fx-crumbs'), list = h('.fx-list', { tabIndex: 0 }), status = h('.fx-status');
+    // parts
+    const tree = h('.fx-tree'), crumbs = h('.fx-crumbs'), list = h('.fx-list', { tabIndex: 0 }), foot = h('.fx-foot');
     const bBack = h('button.icon-btn', { title: t('Back', 'Tilbage'), onclick: () => { if (back.length) { fwd.push(cur); go(back.pop(), true); } } }, icon('chevron-left', 16));
     const bFwd = h('button.icon-btn', { title: t('Forward', 'Frem'), onclick: () => { if (fwd.length) { back.push(cur); go(fwd.pop(), true); } } }, icon('chevron-right', 16));
     const bUp = h('button.icon-btn', { title: t('Up one folder (Backspace)', 'Op en mappe (Backspace)'), onclick: up }, icon('arrow-up', 16));
     const search = h('input.fx-search', { type: 'search', oninput: () => { q = search.value; sel = null; drawList(); } });
-    const treeRow = (f, ic, txt, n, depth) => h('button.fx-node' + (same(f, cur) ? '.on' : ''), { style: { paddingLeft: 10 + depth * 16 + 'px' }, onclick: () => go(f) },
+    const nameIn = h('input.fx-name-in', { value: store.doc.name || '', placeholder: t('Project name', 'Projektnavn'), onkeydown: (e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); doSave(); } } });
+    const treeRow = (f, ic, txt, n, depth) => h('button.fx-node' + (same(f, cur) || (cur.k === 'versions' && f.k === 'shop' && f.no === cur.no) ? '.on' : ''), { style: { paddingLeft: 10 + depth * 16 + 'px' }, onclick: () => go(f) },
       icon(ic, 15), h('span.fx-node-t', null, txt), n != null ? h('span.fx-n', null, String(n)) : null);
     function drawTree() {
       tree.replaceChildren(treeRow({ k: 'recent' }, 'history', t('Recent', 'Seneste'), null, 0),
-        treeRow({ k: 'root' }, cur.k === 'root' || cur.k === 'shop' ? 'folder-open' : 'folder', t('Shops', 'Butikker'), null, 0),
-        ...shopsOf().map(([no, n]) => treeRow({ k: 'shop', no }, 'store', shopName(no), n, 1)));  // the signed-in shop first
+        treeRow({ k: 'root' }, cur.k === 'recent' ? 'folder' : 'folder-open', t('Shops', 'Butikker'), null, 0),
+        ...shopsOf().map(([no, n]) => treeRow({ k: 'shop', no }, 'store', shopName(no), n, 1))); // the signed-in shop first
     }
     function drawBar() {
-      bBack.disabled = !back.length; bFwd.disabled = !fwd.length; bUp.disabled = cur.k !== 'shop';
-      const path = cur.k === 'shop' ? [{ k: 'root' }, cur] : [cur];
-      crumbs.replaceChildren(icon(cur.k === 'recent' ? 'history' : 'folder', 15), ...path.flatMap((f, i) => [i ? h('span.fx-sep', null, icon('chevron-right', 13)) : null,
+      bBack.disabled = !back.length; bFwd.disabled = !fwd.length; bUp.disabled = !parent(cur);
+      const path = []; for (let f = cur; f; f = parent(f)) path.unshift(f);
+      crumbs.replaceChildren(icon(cur.k === 'recent' ? 'history' : cur.k === 'versions' ? 'file' : 'folder', 15), ...path.flatMap((f, i) => [i ? h('span.fx-sep', null, icon('chevron-right', 13)) : null,
         h('button.fx-crumb' + (i === path.length - 1 ? '.on' : ''), { onclick: () => go(f) }, label(f))]).filter(Boolean));
-      search.placeholder = t('Search in {}', 'Søg i {}').replace('{}', label(cur));
+      search.placeholder = t('Search in {}', 'Søg i {}').replace('{}', label(cur)); search.disabled = cur.k === 'versions';
     }
     const col = (key, txt) => h('button.fx-col' + (sort.key === key ? '.on' : ''), { onclick: () => { sort = { key, dir: sort.key === key ? -sort.dir : key === 'date' ? -1 : 1 }; drawList(); } },
       txt, sort.key === key ? icon(sort.dir > 0 ? 'chevron-up' : 'chevron-down', 12) : null);
     let flat = [];
+    const isSel = (r) => sel && ((sel.p && r.p && sel.p.id === r.p.id) || (sel.folder && r.folder && same(sel.folder, r.folder)) || (sel.v && r.v && sel.v === r.v));
+    const pick = (r) => { sel = r; if (mode === 'save' && r.p) nameIn.value = r.p.name; drawList(); };
+    const enter = (r) => { if (r.folder) return go(r.folder); if (r.v) return openV(r); if (mode === 'save') { nameIn.value = r.p.name; return doSave(); } openIt(r.p); };
+    function nameCell(p) {
+      if (renaming === p.id) {
+        const inp = h('input.fx-rename', { value: p.name, onclick: (e) => e.stopPropagation(), ondblclick: (e) => e.stopPropagation(),
+          onkeydown: (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); rename(p, inp.value); } else if (e.key === 'Escape') { e.preventDefault(); renaming = null; drawList(); list.focus(); } },
+          onblur: () => { if (renaming === p.id) rename(p, inp.value); } });
+        setTimeout(() => { inp.focus(); inp.select(); }, 0); return inp;
+      }
+      return h('span.fx-ellip', null, p.name);
+    }
     function drawList() {
-      const { folders, projects } = rows(), showShop = cur.k !== 'shop';
-      flat = [...folders.map((f) => ({ folder: f.folder })), ...projects.map((p) => ({ p }))];
-      list.replaceChildren(h('.fx-head', null, h('span'), col('name', t('Name', 'Navn')), col('date', t('Modified', 'Ændret')), col('by', t('Seller', 'Sælger')), col('n', t('Products', 'Produkter')), h('span')),
-        ...folders.map(({ folder, n }) => h('.fx-row.fx-dir' + (sel && sel.folder && same(sel.folder, folder) ? '.sel' : ''), { ondblclick: () => go(folder), onclick: () => { sel = { folder }; drawList(); } },
+      const r = rows(), showShop = cur.k === 'root' || cur.k === 'recent';
+      const head = h('.fx-head', null, h('span'), col('name', t('Name', 'Navn')), col('date', t('Modified', 'Ændret')), col('by', t('Seller', 'Sælger')), col('n', t('Products', 'Produkter')), h('span'));
+      if (cur.k === 'versions') {
+        flat = r.versions.map((v) => ({ v, p: undefined, proj: r.p }));
+        list.replaceChildren(h('.fx-head', null, h('span'), h('span.fx-col', null, t('Saved', 'Gemt')), h('span.fx-col', null, t('When', 'Hvornår')), h('span.fx-col', null, t('Seller', 'Sælger')), h('span.fx-col', null, t('Products', 'Produkter')), h('span')),
+          ...flat.map((row) => h('.fx-row' + (isSel(row) ? '.sel' : ''), { ondblclick: () => enter(row), onclick: () => pick(row) },
+            h('span.fx-ic.file', null, icon(row.v.latest ? 'file' : 'history', 17)),
+            h('span.fx-name', null, h('span.fx-ellip', null, when(row.v.date)), row.v.latest ? h('span.ptag.open', null, t('latest save', 'seneste gemning')) : null),
+            h('span.fx-mut', null, Pn.ago(row.v.date)), h('span.fx-mut', null, row.v.by || '–'), h('span.fx-mut', null, String(nProducts(row.v.doc))),
+            h('span.fx-acts', null, mode === 'open' ? h('button.btn.sm', { onclick: (e) => { e.stopPropagation(); openV(row); } }, t('Open', 'Åbn')) : null))),
+          h('p.fx-note', null, t('The last {} saves are kept. Opening an older one does not change anything until you save.', 'De sidste {} gemninger gemmes. At åbne en ældre ændrer intet, før du gemmer.').replace('{}', Pn.VERSIONS + 1)));
+        return drawFoot(r);
+      }
+      flat = [...r.folders.map((f) => ({ folder: f.folder })), ...r.projects.map((p) => ({ p }))];
+      list.replaceChildren(head,
+        ...r.folders.map(({ folder, n }) => h('.fx-row.fx-dir' + (isSel({ folder }) ? '.sel' : ''), { ondblclick: () => go(folder), onclick: () => pick({ folder }) },
           h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, label(folder), folder.no === HP.shop() ? h('span.ptag', null, t('your shop', 'din butik')) : null),
           h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + t('projects', 'projekter')), h('span'))),
-        ...projects.map((p) => {
-          const open = p.id === store.doc.prj, isSel = sel && sel.p && sel.p.id === p.id;
-          return h('.fx-row' + (isSel ? '.sel' : '') + (open ? '.cur' : ''), { ondblclick: () => openIt(p), onclick: () => { sel = { p }; drawList(); } },
+        ...r.projects.map((p) => {
+          const open = p.id === store.doc.prj, nv = (p.versions || []).length;
+          return h('.fx-row' + (isSel({ p }) ? '.sel' : '') + (open ? '.cur' : ''), { ondblclick: () => enter({ p }), onclick: () => pick({ p }) },
             h('span.fx-ic.file', null, icon('file', 17)),
-            h('span.fx-name', null, h('span.fx-ellip', null, p.name), showShop ? h('span.ptag', null, shopName(p.shop)) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
+            h('span.fx-name', null, nameCell(p), showShop ? h('span.ptag', null, shopName(p.shop)) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
             h('span.fx-mut', null, when(p.date)), h('span.fx-mut', null, p.by || '–'), h('span.fx-mut', null, String(nProducts(p.doc))),
             h('span.fx-acts', null,
-              (p.versions || []).length ? h('button.icon-btn', { title: t('Version history', 'Versionshistorik') + ' (' + (p.versions.length + 1) + ')', onclick: (e) => { e.stopPropagation(); close(); Pn.versions(p); } }, icon('history', 14)) : null,
+              nv ? h('button.icon-btn', { title: t('Version history', 'Versionshistorik') + ' (' + (nv + 1) + ')', onclick: (e) => { e.stopPropagation(); go({ k: 'versions', no: p.shop || '', id: p.id }); } }, icon('history', 14)) : null,
+              h('button.icon-btn', { title: t('Rename (F2)', 'Omdøb (F2)'), onclick: (e) => { e.stopPropagation(); renaming = p.id; drawList(); } }, icon('edit', 14)),
               h('button.icon-btn', { title: t('Delete', 'Slet'), onclick: (e) => { e.stopPropagation(); del(p); } }, icon('trash', 14)),
-              open ? null : h('button.btn.sm', { onclick: (e) => { e.stopPropagation(); openIt(p); } }, t('Open', 'Åbn'))));
+              mode === 'open' && !open ? h('button.btn.sm', { onclick: (e) => { e.stopPropagation(); openIt(p); } }, t('Open', 'Åbn')) : null));
         }));
-      if (!flat.length) list.append(h('.fx-empty', null, q ? t('Nothing matches "{}" here.', 'Intet matcher "{}" her.').replace('{}', q) : cur.k === 'root' ? t('No shops with projects yet.', 'Ingen butikker med projekter endnu.') : t('No projects in this folder yet. Save one with Filer → Save.', 'Ingen projekter i denne mappe endnu. Gem et med Filer → Gem.')));
-      status.textContent = (folders.length ? folders.length + ' ' + (folders.length === 1 ? t('folder', 'mappe') : t('folders', 'mapper')) + (projects.length ? ' · ' : '') : '') + (projects.length || !folders.length ? projects.length + ' ' + (projects.length === 1 ? t('project', 'projekt') : t('projects', 'projekter')) : '') + (q ? ' · ' + t('search', 'søgning') : '');
+      if (!flat.length) list.append(h('.fx-empty', null, q ? t('Nothing matches "{}" here.', 'Intet matcher "{}" her.').replace('{}', q) : cur.k === 'root' ? t('No shops with projects yet.', 'Ingen butikker med projekter endnu.') : mode === 'save' ? t('No projects here yet. Give the project a name below.', 'Ingen projekter her endnu. Giv projektet et navn nedenfor.') : t('No projects in this folder yet. Save one with Filer → Save.', 'Ingen projekter i denne mappe endnu. Gem et med Filer → Gem.')));
       const s = list.querySelector('.fx-row.sel'); if (s) s.scrollIntoView({ block: 'nearest' });
+      drawFoot(r);
+    }
+    function drawFoot(r) {
+      const n = (r.projects || []).length, nf = (r.folders || []).length, nv = (r.versions || []).length;
+      const status = h('.fx-status', null, cur.k === 'versions' ? nv + ' ' + t('saves', 'gemninger')
+        : (nf ? nf + ' ' + (nf === 1 ? t('folder', 'mappe') : t('folders', 'mapper')) + (n ? ' · ' : '') : '') + (n || !nf ? n + ' ' + (n === 1 ? t('project', 'projekt') : t('projects', 'projekter')) : '') + (q ? ' · ' + t('search', 'søgning') : ''));
+      if (mode === 'save') {
+        foot.replaceChildren(h('label.fx-savename', null, h('span', null, t('Name', 'Navn')), nameIn),
+          h('span.fx-where', null, icon('store', 13), t('in {}', 'i {}').replace('{}', shopName(saveShop()))), h('.spacer'),
+          h('button.btn', { onclick: () => (o.mode === 'save' ? close() : setMode('open')) }, t('Cancel', 'Annuller')),
+          h('button.btn.primary', { onclick: doSave }, icon('download', 14), t('Save', 'Gem')));
+      } else {
+        foot.replaceChildren(status, h('.spacer'),
+          h('button.btn', { title: t('Signed in as {}', 'Logget ind som {}').replace('{}', shopName(HP.shop())), onclick: () => { close(); Pn.switchShop(); } }, icon('store', 14), t('Change shop', 'Skift butik')),
+          h('button.btn', { onclick: () => { close(); Pn.importFile(); } }, icon('upload', 14), t('Import file', 'Importér fil')),
+          h('button.btn', { onclick: Pn.exportFile }, icon('download', 14), t('Export file', 'Eksportér fil')),
+          h('button.btn', { onclick: () => setMode('save') }, icon('download', 14), store.doc.prj ? t('Save as…', 'Gem som…') : t('Save current…', 'Gem nuværende…')));
+      }
     }
     function draw() { drawTree(); drawBar(); drawList(); }
+    const setMode = (m) => { mode = m; titleEl.textContent = titleOf(); if (cur.k === 'versions' && m === 'save') go({ k: 'shop', no: cur.no }); else drawList(); if (m === 'save') setTimeout(() => { nameIn.focus(); nameIn.select(); }, 20); };
+    const titleOf = () => (mode === 'save' ? (store.doc.prj ? t('Save as', 'Gem som') : t('Save proposal', 'Gem tilbud')) : t('Open project', 'Åbn projekt'));
     const openIt = (p) => { close(); Pn.openProject(p); };
+    const openV = (row) => { if (mode !== 'open') return; close(); if (row.v.latest) Pn.openProject(row.proj); else openVersion(row.proj, row.v); };
+    // save: in the open shop folder; a project of that name there is replaced after asking (keeping its versions)
+    function doSave() {
+      const name = nameIn.value.trim(); if (!name) return nameIn.focus();
+      const shop = saveShop(), same = projAll().find((x) => x.name === name && (x.shop || '') === (shop || ''));
+      const done = () => { if (writeProject(name, same ? same.id : null, false, shop)) close(); };
+      if (same && same.id !== store.doc.prj) HP.confirm(t('A project called "{}" already exists. Replace it?', 'Der findes allerede et projekt med navnet "{}". Erstat det?').replace('{}', name), t('Replace', 'Erstat'), done);
+      else done();
+    }
+    // rename a project (F2): its file and, if it is open, the proposal's name; names are unique in a shop
+    function rename(p, v) {
+      const name = String(v || '').trim(); renaming = null;
+      if (!name || name === p.name) return drawList();
+      if (projAll().some((x) => x.id !== p.id && x.name === name && (x.shop || '') === (p.shop || ''))) { HP.toast(t('A project called "{}" already exists in this shop.', 'Der findes allerede et projekt med navnet "{}" i denne butik.').replace('{}', name), { kind: 'warn' }); return drawList(); }
+      LS.set('projects', projAll().map((x) => (x.id === p.id ? Object.assign(x, { name, doc: Object.assign({}, x.doc, { name }) }) : x)));
+      if (store.doc.prj === p.id) { store.doc.name = name; store.commit(); savedFor = undefined; HP.emit('doc'); }
+      sel = { p: projAll().find((x) => x.id === p.id) }; drawList(); list.focus();
+    }
     const del = (p) => HP.confirm(t('Delete the project "{}"?', 'Slet projektet "{}"?').replace('{}', p.name), t('Delete', 'Slet'), () => {
       LS.set('projects', projAll().filter((x) => x.id !== p.id)); if (p.id === store.doc.prj) { delete store.doc.prj; syncSaved(); HP.emit('doc'); } sel = null; draw();
     });
     // keyboard, as in a folder window
     const onKey = (e) => {
-      const inSearch = e.target === search;
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); search.focus(); search.select(); return; }
+      if (e.target.classList.contains('fx-rename')) return;
+      const inField = e.target === search || e.target === nameIn;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); if (!search.disabled) { search.focus(); search.select(); } return; }
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-        e.preventDefault(); if (!flat.length) return;
-        const i = flat.findIndex((r) => (sel && sel.p && r.p && r.p.id === sel.p.id) || (sel && sel.folder && r.folder && same(r.folder, sel.folder)));
-        sel = flat[Math.max(0, Math.min(flat.length - 1, i < 0 ? 0 : i + (e.key === 'ArrowDown' ? 1 : -1)))]; drawList(); return;
+        if (e.target === nameIn) return; e.preventDefault(); if (!flat.length) return;
+        const i = flat.findIndex(isSel); pick(flat[Math.max(0, Math.min(flat.length - 1, i < 0 ? 0 : i + (e.key === 'ArrowDown' ? 1 : -1)))]); return;
       }
-      if (e.key === 'Enter') { const s = sel || (inSearch && flat.length === 1 ? flat[0] : null); if (!s) return; e.preventDefault(); if (s.folder) go(s.folder); else openIt(s.p); return; }
-      if (inSearch) return;
+      if (e.key === 'Enter' && e.target !== nameIn) { const s = sel || (e.target === search && flat.length === 1 ? flat[0] : null); if (!s) return; e.preventDefault(); enter(s); return; }
+      if (inField) return;
       if (e.key === 'Backspace') { e.preventDefault(); up(); }
+      else if (e.key === 'F2' && sel && sel.p) { e.preventDefault(); renaming = sel.p.id; drawList(); }
       else if (e.key === 'Delete' && sel && sel.p) { e.preventDefault(); del(sel.p); }
     };
     const body = h('.fx', { onkeydown: onKey },
       h('.fx-bar', null, h('.fx-nav', null, bBack, bFwd, bUp), crumbs, h('label.fx-searchbox', null, icon('search', 14), search)),
-      h('.fx-main', null, tree, list));
-    const close = HP.modal({ title: t('Open project', 'Åbn projekt'), size: 'lg.fxw', flush: true, body,
-      foot: [status, h('.spacer'),
-        h('button.btn', { title: t('Signed in as {}', 'Logget ind som {}').replace('{}', shopName(HP.shop())), onclick: () => { close(); Pn.switchShop(); } }, icon('store', 14), t('Change shop', 'Skift butik')),
-        h('button.btn', { onclick: () => { close(); Pn.importFile(); } }, icon('upload', 14), t('Import file', 'Importér fil')),
-        h('button.btn', { onclick: Pn.exportFile }, icon('download', 14), t('Export file', 'Eksportér fil')),
-        h('button.btn', { onclick: () => { close(); Pn.saveAs(); } }, icon('download', 14), store.doc.prj ? t('Save as…', 'Gem som…') : t('Save current…', 'Gem nuværende…'))] });
+      h('.fx-main', null, tree, list), foot);
+    const close = HP.modal({ title: titleOf(), size: 'lg.fxw', flush: true, body });
+    const titleEl = body.closest('.modal').querySelector('.modal-head h2');
     draw();
-    setTimeout(() => list.focus(), 40); // arrows and Enter work at once; Ctrl+F for the search field
+    setTimeout(() => (mode === 'save' ? (nameIn.focus(), nameIn.select()) : list.focus()), 40);
+  }
+  Pn.projects = () => explorer({ mode: 'open' });
+  Pn.saveAs = () => explorer({ mode: 'save' });
+  // a project's versions: its folder in the project window
+  Pn.versions = (p) => {
+    p = p || projOf(store.doc.prj); if (!p) return HP.toast(t('Save the proposal as a project first.', 'Gem tilbuddet som projekt først.'), { kind: 'warn' });
+    explorer({ mode: 'open', at: { k: 'versions', no: p.shop || '', id: p.id } });
   };
 
   /* ---------- how old the prices are (the warning chip in the top bar) ---------- */

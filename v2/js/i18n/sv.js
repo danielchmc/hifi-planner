@@ -990,5 +990,12 @@
   "Nothing matches \"{}\" here.": "Inget matchar \"{}\" här.",
   "No shops with projects yet.": "Inga butiker med projekt ännu.",
   "No projects in this folder yet. Save one with Filer → Save.": "Inga projekt i den här mappen ännu. Spara ett med Arkiv → Spara.",
-  "Signed in as {}": "Inloggad som {}"
+  "Signed in as {}": "Inloggad som {}",
+  "versions": "versioner",
+  "in {}": "i {}",
+  "When": "När",
+  "saves": "sparningar",
+  "Rename (F2)": "Byt namn (F2)",
+  "No projects here yet. Give the project a name below.": "Inga projekt här ännu. Ge projektet ett namn nedan.",
+  "A project called \"{}\" already exists in this shop.": "Det finns redan ett projekt som heter \"{}\" i den här butiken."
 };

@@ -990,5 +990,12 @@
   "Nothing matches \"{}\" here.": "Niets komt hier overeen met \"{}\".",
   "No shops with projects yet.": "Nog geen winkels met projecten.",
   "No projects in this folder yet. Save one with Filer → Save.": "Nog geen projecten in deze map. Sla er een op met Bestand → Opslaan.",
-  "Signed in as {}": "Ingelogd als {}"
+  "Signed in as {}": "Ingelogd als {}",
+  "versions": "versies",
+  "in {}": "in {}",
+  "When": "Wanneer",
+  "saves": "keer opgeslagen",
+  "Rename (F2)": "Naam wijzigen (F2)",
+  "No projects here yet. Give the project a name below.": "Hier nog geen projecten. Geef het project hieronder een naam.",
+  "A project called \"{}\" already exists in this shop.": "Er bestaat al een project met de naam \"{}\" in deze winkel."
 };

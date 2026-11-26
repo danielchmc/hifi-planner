@@ -990,5 +990,12 @@
   "Nothing matches \"{}\" here.": "Mikään ei vastaa hakua \"{}\" täällä.",
   "No shops with projects yet.": "Ei vielä myymälöitä, joilla on projekteja.",
   "No projects in this folder yet. Save one with Filer → Save.": "Tässä kansiossa ei ole vielä projekteja. Tallenna yksi kohdasta Tiedosto → Tallenna.",
-  "Signed in as {}": "Kirjautuneena: {}"
+  "Signed in as {}": "Kirjautuneena: {}",
+  "versions": "versiot",
+  "in {}": "kohteessa {}",
+  "When": "Milloin",
+  "saves": "tallennusta",
+  "Rename (F2)": "Nimeä uudelleen (F2)",
+  "No projects here yet. Give the project a name below.": "Täällä ei ole vielä projekteja. Anna projektille nimi alla.",
+  "A project called \"{}\" already exists in this shop.": "Tässä myymälässä on jo projekti nimeltä \"{}\"."
 };

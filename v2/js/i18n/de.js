@@ -990,5 +990,12 @@
   "Nothing matches \"{}\" here.": "Hier passt nichts zu „{}\".",
   "No shops with projects yet.": "Noch keine Geschäfte mit Projekten.",
   "No projects in this folder yet. Save one with Filer → Save.": "Noch keine Projekte in diesem Ordner. Speichern Sie eines mit Datei → Speichern.",
-  "Signed in as {}": "Angemeldet als {}"
+  "Signed in as {}": "Angemeldet als {}",
+  "versions": "Versionen",
+  "in {}": "in {}",
+  "When": "Wann",
+  "saves": "Speicherstände",
+  "Rename (F2)": "Umbenennen (F2)",
+  "No projects here yet. Give the project a name below.": "Hier noch keine Projekte. Geben Sie dem Projekt unten einen Namen.",
+  "A project called \"{}\" already exists in this shop.": "In diesem Geschäft gibt es bereits ein Projekt namens „{}\"."
 };
