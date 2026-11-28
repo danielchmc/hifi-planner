@@ -1024,5 +1024,21 @@
   "Release to place it beside the card": "Vapauta sijoittaaksesi kortin viereen",
   "Connected: ": "Kytketty: ",
   "Placed beside it: no input on it fits ": "Sijoitettu viereen: mikään tulo ei sovi liitäntään ",
-  "Placed beside it: no output on it fits ": "Sijoitettu viereen: mikään lähtö ei sovi liitäntään "
+  "Placed beside it: no output on it fits ": "Sijoitettu viereen: mikään lähtö ei sovi liitäntään ",
+  "Show them all": "Näytä kaikki",
+  "Hide them all: not drawn, printed or priced": "Piilota kaikki: ei piirretä, tulosteta eikä hinnoitella",
+  "Count them all in the price list": "Ota kaikki mukaan hinnastoon",
+  "Leave them all out of the price list": "Jätä kaikki pois hinnastosta",
+  "Out of price list": "Pois hinnastosta",
+  "Delete them all": "Poista kaikki",
+  "not in the price list": "ei hinnastossa",
+  "price changed": "hinta muutettu",
+  "items moved to {}": "kohdetta siirretty: {}",
+  "Move {} items to": "Siirrä {} kohdetta",
+  "Delete {}? What is in a deleted folder moves up.": "Poistetaanko {}? Poistetun kansion sisältö siirtyy tasoa ylemmäs.",
+  " and ": " ja ",
+  "(copy)": "(kopio)",
+  "Save as… here": "Tallenna nimellä… tähän",
+  "Save current here…": "Tallenna nykyinen tähän…",
+  "Save over this project": "Tallenna tämän projektin päälle"
 };

@@ -1024,5 +1024,21 @@
   "Release to place it beside the card": "Loslassen, um es neben die Karte zu legen",
   "Connected: ": "Verbunden: ",
   "Placed beside it: no input on it fits ": "Daneben platziert: kein Eingang passt zu ",
-  "Placed beside it: no output on it fits ": "Daneben platziert: kein Ausgang passt zu "
+  "Placed beside it: no output on it fits ": "Daneben platziert: kein Ausgang passt zu ",
+  "Show them all": "Alle einblenden",
+  "Hide them all: not drawn, printed or priced": "Alle ausblenden: nicht gezeichnet, gedruckt oder berechnet",
+  "Count them all in the price list": "Alle in die Preisliste aufnehmen",
+  "Leave them all out of the price list": "Alle aus der Preisliste nehmen",
+  "Out of price list": "Aus Preisliste",
+  "Delete them all": "Alle löschen",
+  "not in the price list": "nicht in der Preisliste",
+  "price changed": "Preis geändert",
+  "items moved to {}": "Elemente verschoben nach {}",
+  "Move {} items to": "{} Elemente verschieben nach",
+  "Delete {}? What is in a deleted folder moves up.": "{} löschen? Der Inhalt eines gelöschten Ordners wird eine Ebene nach oben verschoben.",
+  " and ": " und ",
+  "(copy)": "(Kopie)",
+  "Save as… here": "Speichern unter… hier",
+  "Save current here…": "Aktuelles hier speichern…",
+  "Save over this project": "Dieses Projekt überschreiben"
 };

@@ -1024,5 +1024,21 @@
   "Release to place it beside the card": "Släpp för att placera den bredvid kortet",
   "Connected: ": "Ansluten: ",
   "Placed beside it: no input on it fits ": "Placerad bredvid: ingen ingång på den passar till ",
-  "Placed beside it: no output on it fits ": "Placerad bredvid: ingen utgång på den passar till "
+  "Placed beside it: no output on it fits ": "Placerad bredvid: ingen utgång på den passar till ",
+  "Show them all": "Visa alla",
+  "Hide them all: not drawn, printed or priced": "Dölj alla: ritas, skrivs ut och prissätts inte",
+  "Count them all in the price list": "Räkna med alla i prislistan",
+  "Leave them all out of the price list": "Utelämna alla från prislistan",
+  "Out of price list": "Ur prislistan",
+  "Delete them all": "Radera alla",
+  "not in the price list": "inte i prislistan",
+  "price changed": "pris ändrat",
+  "items moved to {}": "objekt flyttade till {}",
+  "Move {} items to": "Flytta {} objekt till",
+  "Delete {}? What is in a deleted folder moves up.": "Radera {}? Innehållet i en raderad mapp flyttas upp.",
+  " and ": " och ",
+  "(copy)": "(kopia)",
+  "Save as… here": "Spara som… här",
+  "Save current here…": "Spara aktuell här…",
+  "Save over this project": "Spara över detta projekt"
 };

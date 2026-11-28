@@ -1604,3 +1604,19 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .port-tip span { font-size: 11.5px; opacity: .8; }
 .port-tip.warn { background: #8a5a00; }
 @media (prefers-reduced-motion: reduce) { .port.drop-port .dot { transition: none; } }
+/* card marks that never change a card's size (2026-11-28): flags on the top edge, a grey dashed frame for "not in the price list" */
+.card-flags { position: absolute; top: -9px; left: 22px; display: flex; gap: 4px; z-index: 2; pointer-events: auto; }
+.card-flags .sys-tag, .card-flags .pp-ctag { margin: 0; align-self: auto; height: 16px; line-height: 14px; padding: 0 5px; }
+.card-flags .sys-tag { background: var(--paper); }
+#viewport .card.np::after { border: 1px dashed var(--muted); }
+#viewport .card.np { border-color: transparent; }
+#viewport .card.np .card-head, #viewport .card.np .card-img img, #viewport .card.np .card-io { opacity: .5; filter: grayscale(1); }
+@media print { #viewport .card.np::after { border: 1px solid var(--fg); } #viewport .card.np .card-head, #viewport .card.np .card-img img, #viewport .card.np .card-io { opacity: 1; filter: none; } }
+/* Oversigt without prices (they are in Priser below), and the bar for several selected rows (2026-11-28) */
+.ly-row { grid-template-columns: 10px 30px minmax(0, 1fr) 22px 22px 22px; }
+.ly-row.np .ly-name small { color: var(--muted); font-style: italic; }
+.ly-bulk { display: flex; align-items: center; gap: 6px; padding: 6px 8px 6px 12px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 8%, var(--panel)); flex: none; }
+.ly-bulk[hidden] { display: none; }
+.ly-bulk-n { font: 600 12px var(--ui); }
+.ly-bulk .btn.sm { gap: 5px; height: 26px; padding: 0 8px; font-size: 12px; }
+#rpanel.fold-ov .ly-bulk { display: none; }

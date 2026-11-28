@@ -358,10 +358,17 @@
       const p = cat.get(it.pid);
       if (!p) return h('.card.missing', { style: { width: '210px' } }, h('.card-head', null, h('span.brand', null, t('Unknown product', 'Ukendt produkt')), h('span.name', null, it.pid)));
       const card = buildCard(p, it);
+      // the card's frame on the 20-unit grid at every card size (60–125 %), so cards line up with each other and the grid
+      { const s = cardScale(); card.style.width = Math.ceil(cardW(p) * s / GRID - 1e-6) * GRID / s + 'px'; }
+      /* Screen-only marks (2026-11-28) never change the card's size: System and Pris ændret are small flags on the top edge (not
+         in the layout), and a card left out of the price list has a grey, dashed frame instead of a tag (Oversigt says why).
+         None of it is printed or shown to the customer (C.sheets takes them off). */
+      const flags = h('.card-flags.no-print');
       const sb = it.sy && cat.system(it.sy);
-      if (sb) card.querySelector('.card-head').append(h('span.sys-tag.no-print', { title: t('Part of the system ', 'Del af systemet ') + cat.systemName(sb) + t(' (priced as the system while all its parts are on the canvas)', ' (prissat som systemet, så længe alle dele er på lærredet)') }, 'System'));
-      { const c = cardPr(it); if (c) card.querySelector('.card-head').append(h('span.pp-ctag.no-print', { title: t('Price adjustment for this proposal: ', 'Prisjustering i dette tilbud: ') + HP.money(c.price) + (c.ldisc ? t(' less ', ' minus ') + HP.money(c.ldisc) + t(' discount', ' i rabat') : '') + (c.qty > 1 ? t(' (the line, ', ' (linjen, ') + c.qty + t(' pcs)', ' stk.)') : '') }, t('Price changed', 'Pris ændret'))); }
-      if (it.np) card.querySelector('.card-head').append(h('span.np-tag.no-print', { title: t('Not counted in the price list', 'Tælles ikke med i prislisten') }, t('Not priced', 'Ikke i pris')));
+      if (sb) flags.append(h('span.sys-tag', { title: t('Part of the system ', 'Del af systemet ') + cat.systemName(sb) + t(' (priced as the system while all its parts are on the canvas)', ' (prissat som systemet, så længe alle dele er på lærredet)') }, 'System'));
+      { const c = cardPr(it); if (c) flags.append(h('span.pp-ctag', { title: t('Price adjustment for this proposal: ', 'Prisjustering i dette tilbud: ') + HP.money(c.price) + (c.ldisc ? t(' less ', ' minus ') + HP.money(c.ldisc) + t(' discount', ' i rabat') : '') + (c.qty > 1 ? t(' (the line, ', ' (linjen, ') + c.qty + t(' pcs)', ' stk.)') : '') }, t('Price changed', 'Pris ændret'))); }
+      if (flags.childNodes.length) card.append(flags);
+      if (it.np) card.classList.add('np');
       return card;
     }
     if (it.kind === 'text') {
@@ -478,6 +485,13 @@
     if (it.sy && prCustom.has('sys|' + it.sy)) return prCustom.get('sys|' + it.sy);
     return prCustom.get(it.m && cat.isPerMetre(p) ? p.id + '|' : p.id + '|' + (HP.priceOf(p, it).label || '')) || null;
   };
+  // a card's height on the 20-unit grid (at its card size): the frame grows a little at the bottom, so no mark, name on two lines or
+  // number of ports leaves a card a few units off the grid. Worked out again when the fonts have loaded (C.init).
+  function gridH(el) {
+    el.style.minHeight = ''; const h0 = el.offsetHeight; if (!h0) return;
+    const s = cardScale(); el.style.minHeight = Math.ceil(h0 * s / GRID - 1e-6) * GRID / s + 'px';
+  }
+  const refitCards = () => { els.forEach((el, id) => { const it = store.item(id); if (it && it.kind === 'product') gridH(el); }); geom.clear(); renderWires(); };
   function renderItems() {
     const seen = new Set(), fresh = [];
     prCustom = new Map(store.doc.pr ? priceRows().list.filter((r) => r.custom).map((r) => [r.key, r]) : []);
@@ -491,6 +505,7 @@
         if (el) el.replaceWith(ne); else if (it.kind === 'plan') planEl.prepend(ne); else (it.kind === 'zone' ? planEl : itemsEl).append(ne); // plan and rooms sit under everything else
         if (!el && rendered) fresh.push(ne);
         els.set(it.id, ne); el = ne; geom.delete(it.id);
+        if (it.kind === 'product') gridH(ne);
       }
       el.style.left = it.x + 'px'; el.style.top = it.y + 'px';
       if (it.kind === 'product') { const s = cardScale(); el.style.transform = s !== 1 ? 'scale(' + s + ')' : ''; }
@@ -1518,8 +1533,9 @@
   // leave products or marks out of the price list (they stay on the drawing); acts on the whole selection
   // hidden in Oversigt (it.hid): kept in the drawing but not drawn, printed or priced, nor its wires; shown again from Oversigt
   C.isHidden = (id) => { const it = store.item(id); return !!(it && it.hid); };
-  C.setHidden = (ids, on) => {
-    ids.forEach((id) => { const it = store.item(id); if (!it || it.kind === 'plan') return; if (on) { it.hid = 1; store.sel.delete(id); } else delete it.hid; });
+  // keep: hidden items stay selected (Oversigt's bulk bar, so they can be shown again with one click)
+  C.setHidden = (ids, on, keep) => {
+    ids.forEach((id) => { const it = store.item(id); if (!it || it.kind === 'plan') return; if (on) { it.hid = 1; if (!keep) store.sel.delete(id); } else delete it.hid; });
     if (on && store.selConn && store.doc.conns.some((c) => c.id === store.selConn && (C.isHidden(c.a.item) || C.isHidden(c.b.item)))) store.selConn = null;
     store.commit();
   };
@@ -1813,6 +1829,7 @@
       // screen-only marks inside a card (SYSTEM, UDGÅET, AUTO, not priced) are hidden, not removed: the card keeps its exact size,
       // so its ports stay where the wires (drawn on screen) end. Everything else that is screen-only is removed.
       clone.querySelectorAll('.no-print').forEach((e) => { if (e.closest('.item.k-product, .item.k-mark')) e.style.visibility = 'hidden'; else e.remove(); });
+      clone.querySelectorAll('.card.np').forEach((e) => e.classList.remove('np')); // the grey frame of a card left out of the price list is the seller's only
       out.push(h('.sheet.' + (port ? 'port' : 'land'), { style: { width: mm[0] + 'mm', height: mm[1] + 'mm' } }, clone));
     }
     return { sheets: out, mm: [210, 297] }; // mm: the cover's size (always portrait)
@@ -1852,6 +1869,7 @@
         h('button', { title: t('Zoom in', 'Zoom ind'), onclick: () => C.zoomBy(1.25) }, icon('plus')),
         h('button', { title: t('Fit to window (Shift+1)', 'Tilpas til vindue (Shift+1)'), onclick: () => C.fit() }, icon('fit'))));
     mount.append(vp);
+    if (document.fonts) { document.fonts.ready.then(refitCards); if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', refitCards); } // card heights on the grid with the real fonts
     // two fingers: pinch to zoom and pan together. Runs in the capture phase so a second finger never reaches onDown.
     const fingers = new Map(); let pinch = null;
     const mid = () => { const [a, b] = [...fingers.values()]; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) || 1 }; };

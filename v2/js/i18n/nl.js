@@ -1024,5 +1024,21 @@
   "Release to place it beside the card": "Loslaten om het naast de kaart te plaatsen",
   "Connected: ": "Verbonden: ",
   "Placed beside it: no input on it fits ": "Ernaast geplaatst: geen ingang past op ",
-  "Placed beside it: no output on it fits ": "Ernaast geplaatst: geen uitgang past op "
+  "Placed beside it: no output on it fits ": "Ernaast geplaatst: geen uitgang past op ",
+  "Show them all": "Alles tonen",
+  "Hide them all: not drawn, printed or priced": "Alles verbergen: niet getekend, afgedrukt of geprijsd",
+  "Count them all in the price list": "Alles in de prijslijst opnemen",
+  "Leave them all out of the price list": "Alles uit de prijslijst laten",
+  "Out of price list": "Uit prijslijst",
+  "Delete them all": "Alles verwijderen",
+  "not in the price list": "niet in de prijslijst",
+  "price changed": "prijs gewijzigd",
+  "items moved to {}": "items verplaatst naar {}",
+  "Move {} items to": "{} items verplaatsen naar",
+  "Delete {}? What is in a deleted folder moves up.": "{} verwijderen? De inhoud van een verwijderde map gaat een niveau omhoog.",
+  " and ": " en ",
+  "(copy)": "(kopie)",
+  "Save as… here": "Opslaan als… hier",
+  "Save current here…": "Huidige hier opslaan…",
+  "Save over this project": "Over dit project opslaan"
 };

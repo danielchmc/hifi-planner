@@ -1024,5 +1024,21 @@
   "Release to place it beside the card": "Slipp for å plassere den ved siden av kortet",
   "Connected: ": "Koblet til: ",
   "Placed beside it: no input on it fits ": "Plassert ved siden av: ingen inngang på den passer til ",
-  "Placed beside it: no output on it fits ": "Plassert ved siden av: ingen utgang på den passer til "
+  "Placed beside it: no output on it fits ": "Plassert ved siden av: ingen utgang på den passer til ",
+  "Show them all": "Vis alle",
+  "Hide them all: not drawn, printed or priced": "Skjul alle: tegnes, skrives ut og prises ikke",
+  "Count them all in the price list": "Ta alle med i prislisten",
+  "Leave them all out of the price list": "Utelat alle fra prislisten",
+  "Out of price list": "Ut av prislisten",
+  "Delete them all": "Slett alle",
+  "not in the price list": "ikke i prislisten",
+  "price changed": "pris endret",
+  "items moved to {}": "elementer flyttet til {}",
+  "Move {} items to": "Flytt {} elementer til",
+  "Delete {}? What is in a deleted folder moves up.": "Slette {}? Innholdet i en slettet mappe flyttes opp.",
+  " and ": " og ",
+  "(copy)": "(kopi)",
+  "Save as… here": "Lagre som… her",
+  "Save current here…": "Lagre gjeldende her…",
+  "Save over this project": "Lagre over dette prosjektet"
 };
