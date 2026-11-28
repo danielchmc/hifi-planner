@@ -1119,7 +1119,7 @@
      not count), searched outwards from where it would like to go:
        · Tilføj (click, Enter, the Katalog's +): to the right of the selected card, else in the middle of the view; a card that would
          stick out of its A4 page goes to the next free place on the page instead (a row further down);
-       · a drop: where it was dropped, moved only as far as needed;
+       · a drop (dragged by hand): exactly where it was dropped, even on top of something (2026-11-28);
        · a drop on a port: beside that card (see C.addConnected). */
   const GAP_FREE = 40;
   const blocks = (skip) => store.doc.items.filter((i) => !i.hid && i.id !== skip && (i.kind === 'product' || i.kind === 'text' || i.kind === 'prices' || i.kind === 'legend'))
@@ -1150,12 +1150,12 @@
     viewTo(r.width / 2 - (it.x + (g.w || 200) / 2) * z, r.height / 2 - (it.y + (g.h || 150) / 2) * z, z);
   }
   const cardSize = (p) => { const s = cardScale(); return { w: cardW(p) * s, h: (170 + Math.max((p.in || []).length, (p.out || []).length) * 17) * s }; };
-  // place: 'free' (default: moved off anything it would cover), false (exactly there)
+  // place: exactly where asked (a drop: the seller put it there, even on top of something), or 'free': moved off anything it would cover
   C.addProduct = (pid, wx, wy, vsku, place) => {
     const p = cat.get(pid), d = store.doc; if (!p) return null;
     const { w, h: hh } = cardSize(p);
     let x = wx - w / 2, y = wy - hh / 2;
-    if (place !== false) { const f = freeSpot(w, hh, x, y, { scale: cardScale() }); x = f.x; y = f.y; }
+    if (place === 'free') { const f = freeSpot(w, hh, x, y, { scale: cardScale() }); x = f.x; y = f.y; }
     const it = { id: HP.uid(), kind: 'product', pid, x: snap(x), y: snap(y), face: 0 };
     choose(it, p, vsku);
     d.items.push(it); store.sel = new Set([it.id]); store.selConn = null; store.commit();
