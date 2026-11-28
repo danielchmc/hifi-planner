@@ -1914,8 +1914,12 @@
     window.addEventListener('pointermove', (e) => { lastPtr = { x: e.clientX, y: e.clientY, touch: e.pointerType === 'touch' }; moveGhost(); if (tool && tool.pts.length) toolPreview(); }, { passive: true });
     vp.addEventListener('wheel', (e) => { e.preventDefault(); zoomSoft(e.clientX, e.clientY, zoomGoal() * Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0015))); }, { passive: false });
     vp.addEventListener('pointerdown', () => C.stopGlide(), true); // grabbing the canvas stops a glide: panning is always direct
+    // a floor plan is a file dropped from the computer; anything dragged inside the page (a picture, a link, a row) is not one
+    let inPage = false;
+    document.addEventListener('dragstart', () => { inPage = true; }, true);
+    document.addEventListener('dragend', () => { inPage = false; }, true);
     vp.addEventListener('dragover', (e) => e.preventDefault());
-    vp.addEventListener('drop', (e) => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) C.loadPlan(f); });
+    vp.addEventListener('drop', (e) => { e.preventDefault(); if (inPage) { inPage = false; return; } const f = e.dataTransfer.files[0]; if (f) C.loadPlan(f); });
     window.addEventListener('keydown', (e) => { if (e.code === 'Space' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !e.target.isContentEditable) { spaceDown = true; vp.classList.add('space'); e.preventDefault(); } if (e.key === 'Escape') { cancelWire(); C.stopStamp(); C.stopTool(); } if (e.key === 'Enter' && tool && tool.type === 'run' && tool.pts.length > 1) { e.preventDefault(); finishRun(); } });
     window.addEventListener('keyup', (e) => { if (e.code === 'Space') { spaceDown = false; vp.classList.remove('space'); } });
     HP.on('doc', render); HP.on('catalog', render);

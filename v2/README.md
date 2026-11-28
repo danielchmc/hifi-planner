@@ -216,6 +216,8 @@ For the customer's own gear, or anything HiFi Klubben does not sell: their TV, a
 - **Part of the app, not of the catalogue:** `js/generic.js` (pictures, names, ports, search words); `cat.rebuild` adds them. The ten old *Peripherals* products (brand "Peripherals", category Pladsholdere, two of them with a price of 599,-) were taken out of `data/own.js`; their devices keep the old ids (`peripherals-…`) and port keys, so older drawings, links and Shortcuts open with the generic device, wires and all. While the hourly build still has the old copies, the app ignores them (`HP.GENERIC_IDS`). The category is now *Tilbehør › Generiske enheder* (`tools/taxonomy.js`; always in the tree, `tools/catalog-build.js`).
 - To add one: an entry in the list in `js/generic.js` (a picture in `IMG`, a group, names in English and Danish, ports, search words) and its name in `js/i18n/*`.
 
+**Pictures are not dragged (2026-11-28).** Every picture in the app is made with `draggable` off (`h()` now sets `draggable: false` instead of skipping it), so pressing on a product's picture in the list or a Generisk tile drags the product, not the image file. And the canvas only takes a floor plan from a file dragged in from the computer: anything dragged inside the page (a picture, a link) is ignored when dropped.
+
 ## Product links and colour variants
 
 - In the printed PDF every product name (on cards, in the price list and in the legend) is a link to the product page on hifiklubben.dk, marked with a small ↗. On screen the names are not clickable, so cards still select and drag normally.

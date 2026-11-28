@@ -53,7 +53,7 @@
     if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') { el.setAttribute('autocomplete', 'off'); if (props && props.type === 'search') { el.spellcheck = false; el.setAttribute('autocorrect', 'off'); el.setAttribute('autocapitalize', 'off'); } }
     for (const k in props || {}) {
       const v = props[k];
-      if (v == null || v === false) continue;
+      if (v == null || (v === false && k !== 'draggable')) continue; // draggable: false must be set (an <img> is draggable by default)
       if (k.startsWith('on')) el.addEventListener(k.slice(2).toLowerCase(), v);
       else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
       else if (k === 'data') Object.assign(el.dataset, v);
