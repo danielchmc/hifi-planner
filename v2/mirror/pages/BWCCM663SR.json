@@ -19,7 +19,7 @@
    "d0c50599-d71b-4b81-a864-f4bfa854e2be",
    "797a2bbe-cb38-427f-a525-5d875918d9b0"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 394,
@@ -199,11 +199,12 @@
      "productCode": "BWCCM663SRWH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

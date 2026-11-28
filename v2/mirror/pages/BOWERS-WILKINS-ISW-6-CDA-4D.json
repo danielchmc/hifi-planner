@@ -122,10 +122,9 @@
         "productCode": "BWGRILLISW6WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 28. november",
-        "deliveryDate": "2026-11-28T00:00:00Z",
+        "description": "Ukendt leveringstid",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
        },
        "priceFormatted": "1.699,-",
        "priceRaw": 1699,
@@ -153,10 +152,10 @@
         "productCode": "BWISW6WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 28. november",
-        "deliveryDate": "2026-11-28T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "12.599,-",
        "priceRaw": 12599,
@@ -170,8 +169,7 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 28. november",
-    "deliveryDate": "2026-11-28T00:00:00Z",
+    "description": "Ukendt leveringstid",
     "canBuyOnline": true
    }
   },

@@ -87,10 +87,10 @@
         "productCode": "BWCTSW12BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 28. november",
-        "deliveryDate": "2026-11-28T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "10.999,-",
        "priceRaw": 10999,
@@ -136,8 +136,7 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 28. november",
-    "deliveryDate": "2026-11-28T00:00:00Z",
+    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
     "canBuyOnline": true
    }
   },

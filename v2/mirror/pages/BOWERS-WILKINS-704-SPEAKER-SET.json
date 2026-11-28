@@ -18,7 +18,7 @@
   "gallery": [
    "07d7603f-a1ec-4843-94db-d76f541c0521"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 216088,
@@ -161,11 +161,10 @@
         "productCode": "BWDB4WH"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager tirsdag den 22. december",
+        "deliveryDate": "2026-12-22T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "17.999,-",
        "priceRaw": 17999,
@@ -187,7 +186,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 24,
+        "availableQuantity": 21,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.999,-",
@@ -197,7 +196,128 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BWDB4"
+     "parentProductCode": "BWDB4",
+     "reviews": {
+      "summary": "BWDB4 leverer dyb, varm, kontant og stramt kontrolleret bas og integrerer sig fremragende med både B&W- og andre højttalersystemer. Det kompakte kabinet tilfører musik og film et medrivende fundament uden at virke løsrevet eller påtrængende, og appen giver mulighed for præcis justering, når først indlæringskurven er overstået. Samlet set betragtes BWDB4 som en kraftfuld, musikalsk og meget givende opgradering, selv om appen kan føles besværlig, og dækselmagneterne skuffer.",
+      "headlines": {
+       "deep, warm and tightly controlled bass": {
+        "sentimentAnalysis": "Anmeldelserne roser bassen som dyb, hurtig, fyldig, musikalsk og usædvanligt velkontrolleret.",
+        "simpleTitle": "Dyb, varm og stramt kontrolleret bas",
+        "bias": "positive",
+        "key": "deep_warm_controlled_bass",
+        "groupId": "bcde7919-6983-47be-8d54-c8beab5137ef"
+       },
+       "a seamless upgrade for matching speakers": {
+        "sentimentAnalysis": "Subwooferen beskrives gentagne gange som naturligt integreret i højttalersystemer og som en berigelse af helhedsoplevelsen.",
+        "simpleTitle": "En sømløs opgradering til passende højttalere",
+        "bias": "positive",
+        "key": "seamless_speaker_upgrade",
+        "groupId": "1868c79b-4e94-4f49-b4a7-0945568f1158"
+       },
+       "app takes time to master": {
+        "sentimentAnalysis": "Flere anmeldelser oplever appen som besværlig eller uklar i starten, selv om justering bliver lettere efter gentagen brug.",
+        "simpleTitle": "Appen kræver tilvænning",
+        "bias": "negative",
+        "key": "app_learning_curve",
+        "groupId": "7f2ca059-b658-44d9-a9df-ce2997b4414b"
+       },
+       "adds immersive impact to films": {
+        "sentimentAnalysis": "Anmeldelserne fremhæver en fyldigere, mere spændende og fysisk engagerende filmoplevelse.",
+        "simpleTitle": "Giver film mere medrivende effekt",
+        "bias": "positive",
+        "key": "immersive_movie_impact",
+        "groupId": "24ce5f96-4f7e-4d3f-8a6c-082ec7446571"
+       },
+       "compact cabinet with surprising power": {
+        "sentimentAnalysis": "Den kompakte størrelse og flotte finish roses sammen med den uventet kraftige ydelse.",
+        "simpleTitle": "Kompakt kabinet med overraskende kraft",
+        "bias": "positive",
+        "key": "compact_powerful_design",
+        "groupId": "ac1cd12a-9d0f-450c-bc77-0f3c3ed6f50c"
+       }
+      },
+      "grouping": {
+       "bcde7919-6983-47be-8d54-c8beab5137ef": {
+        "title": "Basgengivelse",
+        "id": "bcde7919-6983-47be-8d54-c8beab5137ef",
+        "references": [
+         "ddd00417-e45b-4ce2-a440-57e1d237a4ff",
+         "57d4af57-6609-42d5-8819-163520e9af86",
+         "1731cb0e-52a7-4280-98c5-d64a3894d28d",
+         "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
+         "b1027d9a-cac1-4d47-85a5-64835b782311",
+         "25a69995-dfbd-4fe9-9423-81aa35d493e9",
+         "cbfa586e-5634-4ffd-9952-90e2bf0023cb",
+         "decf9817-9499-45a3-8b8e-def55e8011b0",
+         "92c3928c-257d-4ef2-b3fb-04806953bac3",
+         "7f5911b3-8247-424a-b81a-6c9b67947bf7",
+         "2361aed8-063c-4c51-bee8-e209cba1b312",
+         "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
+         "15ad1f0c-d651-4815-aeef-addfad420de1"
+        ]
+       },
+       "1868c79b-4e94-4f49-b4a7-0945568f1158": {
+        "title": "Systemintegration",
+        "id": "1868c79b-4e94-4f49-b4a7-0945568f1158",
+        "references": [
+         "06f3f59f-f404-402c-88ff-31c1ccf78142",
+         "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
+         "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
+         "19ff199c-3f95-4ebc-b72e-4f7fbc32a447",
+         "9d690563-78f9-4340-8cf2-f74964b3fcb4",
+         "a8c29201-f4f3-4da5-b9d5-7ae12801d2ef",
+         "cfd2f258-d68d-43f6-9963-4d4350f9453b",
+         "a9de1310-a784-47bf-9f95-d53a0491b548",
+         "a34306b7-9f47-4d16-a54e-f00fb36f91a2",
+         "e9734064-5bd0-4681-a9b4-56fa37ac6ed9",
+         "3834aefb-5a61-40c9-b409-a6ab45060f51",
+         "cefb8838-74e3-47ac-93eb-0737cda12d33",
+         "529c097f-9e01-4952-a344-831e066c53ab"
+        ]
+       },
+       "7f2ca059-b658-44d9-a9df-ce2997b4414b": {
+        "title": "App og justering",
+        "id": "7f2ca059-b658-44d9-a9df-ce2997b4414b",
+        "references": [
+         "57d4af57-6609-42d5-8819-163520e9af86",
+         "35125d38-ef8d-42fa-acad-4073021045c6",
+         "a8c29201-f4f3-4da5-b9d5-7ae12801d2ef",
+         "cbfa586e-5634-4ffd-9952-90e2bf0023cb",
+         "3834aefb-5a61-40c9-b409-a6ab45060f51",
+         "1ee81b88-165c-4a0c-8cbf-959dec90b393"
+        ]
+       },
+       "24ce5f96-4f7e-4d3f-8a6c-082ec7446571": {
+        "title": "Filml lyd",
+        "id": "24ce5f96-4f7e-4d3f-8a6c-082ec7446571",
+        "references": [
+         "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
+         "7ce63384-2851-44bf-99f4-9e131501ae8a",
+         "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
+         "2361aed8-063c-4c51-bee8-e209cba1b312"
+        ]
+       },
+       "ac1cd12a-9d0f-450c-bc77-0f3c3ed6f50c": {
+        "title": "Design og størrelse",
+        "id": "ac1cd12a-9d0f-450c-bc77-0f3c3ed6f50c",
+        "references": [
+         "fd27431b-45c2-41dc-8eb8-6ee915c0f507",
+         "73531214-88fa-48bb-8e68-9acb6899e3b1",
+         "3834aefb-5a61-40c9-b409-a6ab45060f51"
+        ]
+       }
+      },
+      "rating": 4.78787878787879,
+      "count": 66,
+      "reviewCount": 37,
+      "distribution": {
+       "1": 1,
+       "2": 0,
+       "3": 1,
+       "4": 8,
+       "5": 56
+      }
+     }
     },
     {
      "brand": "Bowers & Wilkins",
@@ -219,7 +339,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 1,
+        "availableQuantity": 4,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "10.499,-",
@@ -239,11 +359,10 @@
         "productCode": "BWHTM72S3WH"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager tirsdag den 22. december",
+        "deliveryDate": "2026-12-22T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "10.499,-",
        "priceRaw": 10499,
@@ -265,7 +384,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 4,
+        "availableQuantity": 3,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "10.499,-",
@@ -297,7 +416,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 16,
+        "availableQuantity": 8,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -320,7 +439,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 30,
+        "availableQuantity": 26,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -343,7 +462,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 50,
+        "availableQuantity": 48,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -353,7 +472,142 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BW704S3"
+     "parentProductCode": "BW704S3",
+     "reviews": {
+      "summary": "BW704S3 leverer en raffineret, klar og meget detaljeret lyd med imponerende rumfornemmelse, livlig dynamik og en varm, musikalsk karakter. De slanke, elegante kabinetter passer perfekt i små og mellemstore rum og leverer stadig en slagkraftig og overbevisende bas ved både lav og høj lydstyrke. Den dybeste bas kan føles begrænset for nogle lyttere, og krævende rock kan blive anstrengende, men den rette elektronik eller en subwoofer kan fuldende den ellers medrivende og højopløste gengivelse.",
+      "headlines": {
+       "clear, detailed and immersive sound": {
+        "sentimentAnalysis": "Anmeldelserne roser den fremragende klarhed, fine detaljering, instrumentadskillelse og brede, medrivende lydscene.",
+        "simpleTitle": "Klar, detaljeret og medrivende lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "54c24106-3ad8-44c0-bb73-11920156ebe1"
+       },
+       "warm, balanced and musical presentation": {
+        "sentimentAnalysis": "Den tonale balance beskrives som varm, harmonisk og musikalsk uden at miste præcision og detaljer.",
+        "simpleTitle": "Varm, afbalanceret og musikalsk gengivelse",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "54c24106-3ad8-44c0-bb73-11920156ebe1"
+       },
+       "slim, elegant and room-friendly design": {
+        "sentimentAnalysis": "De smalle, attraktive kabinetter roses gentagne gange for at passe godt ind i mindre rum og interiører.",
+        "simpleTitle": "Slankt, elegant og pladsvenligt design",
+        "bias": "positive",
+        "key": "design",
+        "groupId": "bb264b7f-0604-41eb-a14e-608ae4e6642b"
+       },
+       "deep bass can be limited": {
+        "sentimentAnalysis": "Flere anmeldelser bemærker, at de kompakte kabinetter kan mangle den dybeste bas og have gavn af en subwoofer.",
+        "simpleTitle": "Den dybe bas kan være begrænset",
+        "bias": "negative",
+        "key": "bass",
+        "groupId": "7f7d811c-ed2e-424a-9b2c-0ed53ce185b7"
+       }
+      },
+      "grouping": {
+       "54c24106-3ad8-44c0-bb73-11920156ebe1": {
+        "title": "Lydkvalitet",
+        "id": "54c24106-3ad8-44c0-bb73-11920156ebe1",
+        "references": [
+         "be040df1-4778-4bfc-b29f-e54b8c3e15b7",
+         "cf36f460-0e61-4870-b3ca-95e28daf6b63",
+         "98a600d8-87df-435b-8358-8171acb2ed94",
+         "397bcf13-feb0-410c-9d10-0d73a5dcedfa",
+         "223e6002-75fc-4959-83f0-195b035f244f",
+         "7e76081c-79aa-48db-b6b5-1eb6fe66b987",
+         "4a1e2c69-c6b2-4e5f-bbe4-3867ec82baf4",
+         "add448bc-f0a8-49ce-9644-91e2dde83f05",
+         "3c67e5c3-486e-4175-9792-5bf907c33ddd",
+         "b7194ba6-4b8e-4714-941a-8f2d8c06b0b9",
+         "552f0131-5fc1-49ac-9404-baf3c221557c",
+         "257333bf-80c5-4d62-9d58-e1178315c16e",
+         "a5819d99-3603-4e52-b545-c8456eb6e853",
+         "374a2111-84ad-4705-a19a-8a49efe7391f",
+         "65b17acc-eaf4-48bb-b34d-395f5f49f33e",
+         "3d54f65b-0897-4ea4-b857-0651a5cd6e6a",
+         "1d4dc9fb-fd4f-4e23-ae42-5866086236da",
+         "69ec0c17-c5f4-42c8-adf6-c359be7c341f",
+         "74ad4262-1fe8-41af-9231-21f3ed4353fa",
+         "4a6d2a66-2483-4d66-9f41-cd28ad327193",
+         "666e76fd-649f-4e59-850e-8bcdd3838d3e",
+         "8f385aca-70be-493a-ab1e-719bbb137a01",
+         "81e6fed0-393d-4ecd-97c0-251129ef3353",
+         "aacf6d13-2f06-4031-83d0-43eb10927ecd",
+         "897d76b8-0edf-4891-bf82-a77bece5c46e",
+         "19b41c34-d7b9-4478-b56a-f23d331df261",
+         "abbb395f-5df9-4c66-80e8-84dc058cf045",
+         "82c8ea24-3ea6-4938-95b9-80b8a020973b",
+         "b236f565-1c55-4527-b65e-5b277eeae0c1",
+         "fb4977fa-b7f8-4039-9a2a-1f85bb267cdd",
+         "0838cc86-b87c-4ff8-8823-eed2c02b9bbe",
+         "acf89e7e-9210-48c7-896d-8bb266607d68",
+         "72006b8e-7eed-4d61-9621-93988fafaa3a",
+         "353b65f7-6bfb-45ba-ab92-849b38a56b77",
+         "aca715d5-e23f-4aac-b418-f8359f2cfdbf",
+         "56443fb4-3a21-4ff6-9527-fb8360d2ac66",
+         "fbeeb058-5eb8-46bd-9598-af18775f551f",
+         "112b6e0a-9556-49f7-ba5d-d0f2b6f912ab",
+         "c3488ed6-de3f-4a5f-ad36-79ff436d96c1",
+         "91bab3f6-a0a4-4ee4-b228-75483abc3c37",
+         "3c4a516e-2deb-4f77-9853-5bfdcfb9669d",
+         "226e3025-f5c0-41b7-b6be-644cdbeb8331",
+         "f005277d-090d-4118-ad4c-484bc770861a",
+         "45af2e0d-b81c-4f0e-a675-9271e37e7ba0"
+        ]
+       },
+       "bb264b7f-0604-41eb-a14e-608ae4e6642b": {
+        "title": "Design og størrelse",
+        "id": "bb264b7f-0604-41eb-a14e-608ae4e6642b",
+        "references": [
+         "be040df1-4778-4bfc-b29f-e54b8c3e15b7",
+         "4a1e2c69-c6b2-4e5f-bbe4-3867ec82baf4",
+         "add448bc-f0a8-49ce-9644-91e2dde83f05",
+         "b7194ba6-4b8e-4714-941a-8f2d8c06b0b9",
+         "257333bf-80c5-4d62-9d58-e1178315c16e",
+         "65b17acc-eaf4-48bb-b34d-395f5f49f33e",
+         "3d54f65b-0897-4ea4-b857-0651a5cd6e6a",
+         "1d4dc9fb-fd4f-4e23-ae42-5866086236da",
+         "69ec0c17-c5f4-42c8-adf6-c359be7c341f",
+         "e253c704-da45-4cf1-ae5b-2aed07bbaf52",
+         "4a6d2a66-2483-4d66-9f41-cd28ad327193",
+         "897d76b8-0edf-4891-bf82-a77bece5c46e",
+         "fb4977fa-b7f8-4039-9a2a-1f85bb267cdd",
+         "62d86bdb-6fb6-457d-9dbc-cb0221ab8859",
+         "f005277d-090d-4118-ad4c-484bc770861a",
+         "353b65f7-6bfb-45ba-ab92-849b38a56b77",
+         "fbeeb058-5eb8-46bd-9598-af18775f551f"
+        ]
+       },
+       "7f7d811c-ed2e-424a-9b2c-0ed53ce185b7": {
+        "title": "Basgengivelse",
+        "id": "7f7d811c-ed2e-424a-9b2c-0ed53ce185b7",
+        "references": [
+         "4a1e2c69-c6b2-4e5f-bbe4-3867ec82baf4",
+         "add448bc-f0a8-49ce-9644-91e2dde83f05",
+         "1d4dc9fb-fd4f-4e23-ae42-5866086236da",
+         "8f385aca-70be-493a-ab1e-719bbb137a01",
+         "81e6fed0-393d-4ecd-97c0-251129ef3353",
+         "19b41c34-d7b9-4478-b56a-f23d331df261",
+         "b236f565-1c55-4527-b65e-5b277eeae0c1",
+         "353b65f7-6bfb-45ba-ab92-849b38a56b77",
+         "aca715d5-e23f-4aac-b418-f8359f2cfdbf",
+         "fbeeb058-5eb8-46bd-9598-af18775f551f",
+         "226e3025-f5c0-41b7-b6be-644cdbeb8331"
+        ]
+       }
+      },
+      "rating": 4.88888888888889,
+      "count": 99,
+      "reviewCount": 51,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 11,
+       "5": 88
+      }
+     }
     },
     {
      "brand": "Bowers & Wilkins",
@@ -375,7 +629,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 16,
+        "availableQuantity": 14,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -398,7 +652,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 40,
+        "availableQuantity": 36,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -421,7 +675,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 42,
+        "availableQuantity": 34,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -436,23 +690,23 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 2-4 hverdage",
+    "description": "Forventes på lager tirsdag den 22. december",
+    "deliveryDate": "2026-12-22T00:00:00Z",
     "canBuyOnline": true
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.82649842271293,
-   "count": 317,
-   "reviewCount": 151,
+   "rating": 4.82758620689655,
+   "count": 319,
+   "reviewCount": 153,
    "distribution": {
     "1": 4,
     "2": 1,
     "3": 3,
     "4": 30,
-    "5": 279
+    "5": 281
    }
   },
   "boxContent": [],

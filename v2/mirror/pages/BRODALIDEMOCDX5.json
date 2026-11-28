@@ -14,7 +14,7 @@
    "fa14a118-3614-4446-a0d8-f25a8798302e",
    "28c68d85-4e0c-4349-bc4c-941140b0f189"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 90281,
@@ -72,7 +72,7 @@
        },
        {
         "term": "Mål (emballage)",
-        "value": "1,4 x 0,5 x 1,2 cm (bredde x højde x dybde)"
+        "value": "1,4 x 0,5 x 1,25 cm (bredde x højde x dybde)"
        }
       ]
      }
@@ -83,12 +83,11 @@
      "productCode": "BRODALIDEMOCD5"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
