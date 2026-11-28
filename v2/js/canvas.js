@@ -1083,28 +1083,160 @@
     else { const v = variantFor(p, vsku); if (v) it.v = v.sku; }
     if (cat.isPerMetre(p)) it.m = Math.max(1, Math.round(+HP.LS.get('cableLen', 0) || 3));
   }
-  C.addProduct = (pid, wx, wy, vsku) => {
+  /* ---------- where a new card goes (2026-11-28) ----------
+     New cards land beside what is already there, never on top of it. freeSpot finds the nearest place (top-left x, y) for a
+     w × h box that keeps GAP_FREE clear of every card, text, price list and legend (the floor plan, rooms, marks and cable runs do
+     not count), searched outwards from where it would like to go:
+       · Tilføj (click, Enter, the Katalog's +): to the right of the selected card, else in the middle of the view; a card that would
+         stick out of its A4 page goes to the next free place on the page instead (a row further down);
+       · a drop: where it was dropped, moved only as far as needed;
+       · a drop on a port: beside that card (see C.addConnected). */
+  const GAP_FREE = 40;
+  const blocks = (skip) => store.doc.items.filter((i) => !i.hid && i.id !== skip && (i.kind === 'product' || i.kind === 'text' || i.kind === 'prices' || i.kind === 'legend'))
+    .map((i) => { const g = measure(i); return { x: i.x, y: i.y, w: g.w || 200, h: g.h || 120 }; });
+  const pageIdx = (x, y, w, h) => { for (let i = 0; i < store.doc.pages; i++) { const r = pageRect(i); if (x >= r.x && y >= r.y && x + w <= r.x + r.w && y + h <= r.y + r.h) return i; } return -1; };
+  function freeSpot(w, h, px, py, o) {
+    o = o || {};
+    const B = o.blocks || blocks(o.skip), G = GAP_FREE * (o.scale || 1);
+    const free = (x, y) => !B.some((b) => x < b.x + b.w + G && x + w + G > b.x && y < b.y + b.h + G && y + h + G > b.y);
+    if (free(px, py) && (o.page == null || pageIdx(px, py, w, h) === o.page)) return { x: px, y: py };
+    const st = GRID * 2, R = 75, cand = [];
+    for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) {
+      const dx = i * st, dy = j * st;
+      if (o.dirX && Math.sign(dx) === -o.dirX) continue;          // beside a card: only on its own side
+      let c = o.dirX ? Math.abs(dy) + Math.abs(dx) * 3 : Math.abs(dx) * (dx < 0 && o.right ? 1.6 : 1) + Math.abs(dy) * 1.4;
+      if (o.page != null && pageIdx(px + dx, py + dy, w, h) !== o.page) c += 1e5; // off the anchor's page only when the page is full
+      cand.push([c, px + dx, py + dy]);
+    }
+    cand.sort((a, b) => a[0] - b[0]);
+    for (const [, x, y] of cand) if (free(x, y)) return { x, y };
+    return { x: px, y: py };
+  }
+  // the new card in view: the view moves (softly) only when the card is outside it
+  function reveal(it) {
+    const g = measure(it), r = openArea(), z = view.z, m = 30;
+    const sx = it.x * z + view.x, sy = it.y * z + view.y, sw = (g.w || 200) * z, sh = (g.h || 150) * z;
+    if (sx >= m && sy >= m && sx + sw <= r.width - m && sy + sh <= r.height - m) return;
+    viewTo(r.width / 2 - (it.x + (g.w || 200) / 2) * z, r.height / 2 - (it.y + (g.h || 150) / 2) * z, z);
+  }
+  const cardSize = (p) => { const s = cardScale(); return { w: cardW(p) * s, h: (170 + Math.max((p.in || []).length, (p.out || []).length) * 17) * s }; };
+  // place: 'free' (default: moved off anything it would cover), false (exactly there)
+  C.addProduct = (pid, wx, wy, vsku, place) => {
     const p = cat.get(pid), d = store.doc; if (!p) return null;
-    const s = cardScale(), w = cardW(p) * s, hh = (170 + Math.max((p.in || []).length, (p.out || []).length) * 17) * s;
-    const it = { id: HP.uid(), kind: 'product', pid, x: snap(wx - w / 2), y: snap(wy - hh / 2), face: 0 };
+    const { w, h: hh } = cardSize(p);
+    let x = wx - w / 2, y = wy - hh / 2;
+    if (place !== false) { const f = freeSpot(w, hh, x, y, { scale: cardScale() }); x = f.x; y = f.y; }
+    const it = { id: HP.uid(), kind: 'product', pid, x: snap(x), y: snap(y), face: 0 };
     choose(it, p, vsku);
     d.items.push(it); store.sel = new Set([it.id]); store.selConn = null; store.commit();
     return it;
   };
-  // several products at once (from the Katalog): side by side in the middle of the view, five to a row, one step for Undo
+  // several products at once (from the Katalog): side by side, five to a row, one step for Undo; the block goes in the middle of
+  // the view, or the nearest free place
   C.addProducts = (list) => {
     const d = store.doc, s = cardScale(), ps = list.map((x) => ({ p: cat.get(x.id), v: x.v })).filter((x) => x.p);
     if (!ps.length) return [];
     const W = (x) => cardW(x.p) * s, H = (x) => (170 + Math.max((x.p.in || []).length, (x.p.out || []).length) * 17) * s, G = 60 * s, rows = [];
     for (let i = 0; i < ps.length; i += 5) rows.push(ps.slice(i, i + 5));
     const rw = rows.map((r) => r.reduce((a, x) => a + W(x), 0) + G * (r.length - 1)), rh = rows.map((r) => Math.max(...r.map(H)));
-    const c = centerWorld(), totH = rh.reduce((a, b) => a + b, 0) + G * (rows.length - 1);
-    let y = c.y - totH / 2; const ids = [];
-    rows.forEach((r, ri) => { let x = c.x - rw[ri] / 2; r.forEach((e) => { const it = { id: HP.uid(), kind: 'product', pid: e.p.id, x: snap(x), y: snap(y), face: 0 }; choose(it, e.p, e.v); d.items.push(it); ids.push(it.id); x += W(e) + G; }); y += rh[ri] + G; });
+    const c = centerWorld(), totH = rh.reduce((a, b) => a + b, 0) + G * (rows.length - 1), totW = Math.max(...rw);
+    const f = freeSpot(totW, totH, c.x - totW / 2, c.y - totH / 2, { scale: s });
+    let y = f.y; const ids = [];
+    rows.forEach((r, ri) => { let x = f.x + (totW - rw[ri]) / 2; r.forEach((e) => { const it = { id: HP.uid(), kind: 'product', pid: e.p.id, x: snap(x), y: snap(y), face: 0 }; choose(it, e.p, e.v); d.items.push(it); ids.push(it.id); x += W(e) + G; }); y += rh[ri] + G; });
     store.sel = new Set(ids); store.selConn = null; store.commit();
+    const first = store.item(ids[0]); if (first) reveal(first);
     return ids;
   };
-  C.addProductCenter = (pid, vsku) => { if (store.doc.ci) return C.startStamp(pid); const c = centerWorld(), n = store.doc.items.length % 6; return C.addProduct(pid, c.x + n * 20, c.y + n * 20, vsku); };
+  // Tilføj: next to the selected card (to its right, top edges level), else in the middle of the view; never on top of anything
+  C.addProductCenter = (pid, vsku) => {
+    if (store.doc.ci) return C.startStamp(pid);
+    const p = cat.get(pid); if (!p) return null;
+    const { w, h: hh } = cardSize(p), s = cardScale(), sel = [...store.sel].map((id) => store.item(id)).filter((i) => i && i.kind === 'product' && !i.hid);
+    let px, py, page = null;
+    if (sel.length) {
+      const a = sel.reduce((m, i) => (i.x + measure(i).w > m.x + measure(m).w ? i : m)), g = measure(a); // the rightmost selected card
+      px = a.x + g.w + GAP_FREE * 1.5 * s; py = a.y;
+      const pi = pageIdx(a.x, a.y, g.w, g.h); if (pi >= 0) page = pi;
+    } else { const c = centerWorld(); px = c.x - w / 2; py = c.y - hh / 2; }
+    const f = freeSpot(w, hh, px, py, { scale: s, right: true, page });
+    const it = C.addProduct(pid, f.x + w / 2, f.y + hh / 2, vsku, false);
+    if (it) requestAnimationFrame(() => reveal(it));
+    return it;
+  };
+
+  /* ---------- a product dropped on a port of a card (2026-11-28) ----------
+     Dragging a product from the list over a card's port shows which ports it can be wired to (the others fade, as when drawing a
+     wire), and the port under the pointer grows, with a label: "HDMI ARC → HDMI IN". Dropping there places the new card beside
+     that card (to the right of an output, to the left of an input), with the two ports level, on the first free place, and draws
+     the wire. One step for Undo. When nothing on the new product fits that port, the label says so and the card is only placed
+     beside it. Cables are not dropped on ports: they go on a wire. */
+  const portItem = (pe) => { const el = pe && pe.closest('.item.k-product'); return el && !el.classList.contains('hid') ? store.item(el.dataset.id) : null; };
+  const portAt = (cx, cy) => {
+    if (cx == null) return null;
+    for (const [dx, dy] of [[0, 0], [8, 0], [-8, 0], [0, 5], [0, -5], [14, 0], [-14, 0]]) {
+      for (const el of document.elementsFromPoint(cx + dx, cy + dy)) {
+        if (el.closest('.drag-ghost, .port-tip')) continue;
+        const pe = el.closest('.port');
+        if (pe && portItem(pe)) return pe;
+        if (el.closest('.item') || el === vp) break;
+      }
+    }
+    return null;
+  };
+  const portOf = (pe) => { const it = portItem(pe), p = it && cat.get(it.pid); return p && ((pe.dataset.side === 'out' ? p.out : p.in) || []).find((x) => x.key === pe.dataset.key); };
+  let dropCtx = null, tipEl = null;
+  function dropTip(pe, np, q) {
+    if (!pe) { if (tipEl) tipEl.remove(); tipEl = null; return; }
+    if (!tipEl) { tipEl = h('.port-tip'); document.body.append(tipEl); }
+    const tp = portOf(pe) || {}, out = pe.dataset.side === 'out';
+    tipEl.classList.toggle('warn', !q);
+    tipEl.replaceChildren(q ? h('b', null, out ? tp.label + ' → ' + q.label : q.label + ' → ' + tp.label) : h('b', null, out ? t('No matching input', 'Ingen passende indgang') : t('No matching output', 'Ingen passende udgang')),
+      h('span', null, q ? t('Release to place and connect ', 'Slip for at placere og forbinde ') + np.name : t('Release to place it beside the card', 'Slip for at placere den ved siden af kortet')));
+    const r = pe.querySelector('.dot').getBoundingClientRect(), tr = tipEl.getBoundingClientRect();
+    tipEl.style.left = Math.round(out ? r.right + 12 : r.left - 12 - tr.width) + 'px';
+    tipEl.style.top = Math.round(r.top + r.height / 2 - tr.height / 2) + 'px';
+  }
+  function clearPortDrop() {
+    if (!dropCtx) return;
+    world.classList.remove('port-dropping');
+    world.querySelectorAll('.port.drop-cand, .port.drop-port').forEach((x) => x.classList.remove('drop-cand', 'drop-port'));
+    dropTip(null); dropCtx = null;
+  }
+  // while a product is dragged over the canvas: the ports it can be wired to, and the one under the pointer
+  function portDrop(cx, cy, p) {
+    const r = vp.getBoundingClientRect(), inside = cx != null && cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom;
+    if (!p || p.cable || store.doc.ci || !inside || !((p.in || []).length || (p.out || []).length)) { clearPortDrop(); return null; }
+    if (!dropCtx || dropCtx.pid !== p.id) {
+      clearPortDrop(); dropCtx = { pid: p.id, m: new Map() };
+      world.querySelectorAll('.item.k-product:not(.hid) .port').forEach((pe) => { const tp = portOf(pe), q = tp && P.matchPort(tp, pe.dataset.side, p); dropCtx.m.set(pe, q); if (q) pe.classList.add('drop-cand'); });
+      world.classList.add('port-dropping');
+    }
+    const pe = portAt(cx, cy);
+    world.querySelectorAll('.port.drop-port').forEach((x) => x !== pe && x.classList.remove('drop-port'));
+    if (pe) pe.classList.add('drop-port');
+    dropTip(pe, p, pe ? dropCtx.m.get(pe) || (portOf(pe) && P.matchPort(portOf(pe), pe.dataset.side, p)) : null);
+    return pe;
+  }
+  // place product pid beside the card of port element pe and wire it to that port (when a port of it fits)
+  C.addConnected = (pid, pe, vsku) => {
+    const p = cat.get(pid), T = portItem(pe), tp = portOf(pe); if (!p || !T || !tp) return null;
+    const side = pe.dataset.side, q = P.matchPort(tp, side, p), d = store.doc, s = cardScale(), gT = measure(T);
+    const it = { id: HP.uid(), kind: 'product', pid, x: T.x, y: T.y, face: 0 };
+    choose(it, p, vsku);
+    d.items.push(it); renderItems(); // drawn once to measure where its port sits; then moved and stored as one step
+    const gN = measure(it), dir = side === 'out' ? 1 : -1, gap = 120 * s;
+    const ty = T.y + (gT.p[side + ':' + tp.key] != null ? gT.p[side + ':' + tp.key] : gT.h / 2);
+    const ny = q && gN.p[(side === 'out' ? 'in' : 'out') + ':' + q.key] != null ? gN.p[(side === 'out' ? 'in' : 'out') + ':' + q.key] : gN.h / 2;
+    const px = dir > 0 ? T.x + gT.w + gap : T.x - gap - gN.w, py = ty - ny;
+    const f = freeSpot(gN.w, gN.h, px, py, { skip: it.id, scale: s, dirX: dir });
+    it.x = snap(f.x); it.y = Math.round(f.y);
+    if (q) d.conns.push({ id: HP.uid(), a: side === 'out' ? { item: T.id, key: tp.key } : { item: it.id, key: q.key }, b: side === 'out' ? { item: it.id, key: q.key } : { item: T.id, key: tp.key }, cable: null, shift: 0 });
+    store.sel = new Set([it.id]); store.selConn = null; store.commit();
+    HP.toast(q ? t('Connected: ', 'Forbundet: ') + (side === 'out' ? tp.label + ' → ' + q.label : q.label + ' → ' + tp.label) : (side === 'out' ? t('Placed beside it: no input on it fits ', 'Placeret ved siden af: ingen indgang passer til ') : t('Placed beside it: no output on it fits ', 'Placeret ved siden af: ingen udgang passer til ')) + tp.label,
+      { kind: q ? 'ok' : 'warn', action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
+    requestAnimationFrame(() => reveal(it));
+    return it;
+  };
   const cardAt = (cx, cy) => {
     const hit = document.elementFromPoint(cx, cy), el = hit && hit.closest('.item.k-product');
     if (!el) return null;
@@ -1132,7 +1264,8 @@
   };
   C.dragHover = (cx, cy, pid) => {
     const p = pid && cat.get(pid), conn = p && p.cable ? wireAt(cx, cy) : null;
-    const el = cx == null || store.doc.ci || conn ? null : cardAt(cx, cy);
+    const port = cx == null ? (clearPortDrop(), null) : portDrop(cx, cy, p); // over a port: place beside and wire, not replace
+    const el = cx == null || store.doc.ci || conn || port ? null : cardAt(cx, cy);
     world.querySelectorAll('.drop-replace').forEach((x) => x !== el && x.classList.remove('drop-replace')); if (el) el.classList.add('drop-replace');
     wiresSvg && wiresSvg.querySelectorAll('.wire.drop-cable').forEach((x) => x.classList.remove('drop-cable'));
     if (conn) { const g = wiresSvg.querySelector('.wire[data-id="' + conn.id + '"]'); if (g) g.classList.add('drop-cable'); }
@@ -1152,9 +1285,11 @@
       { action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   };
   C.dropProduct = (pid, cx, cy, vsku) => {
-    const r = vp.getBoundingClientRect(), conn = (cat.get(pid) || {}).cable ? wireAt(cx, cy) : null, el = conn ? null : cardAt(cx, cy);
+    const p = cat.get(pid) || {}, r = vp.getBoundingClientRect(), conn = p.cable ? wireAt(cx, cy) : null;
+    const pe = conn || p.cable || store.doc.ci || !((p.in || []).length || (p.out || []).length) ? null : portAt(cx, cy), el = conn || pe ? null : cardAt(cx, cy);
     C.dragHover(null);
     if (conn) return C.setConnCable(conn.id, pid, vsku);
+    if (pe) return C.addConnected(pid, pe, vsku);
     if (cx < r.left || cx > r.right || cy < r.top || cy > r.bottom) return;
     if (store.doc.ci) { const w = toWorld(cx, cy); return C.placeMark(pid, w.x, w.y); }
     if (el) return C.replaceItem(el.dataset.id, pid);

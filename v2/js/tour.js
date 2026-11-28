@@ -8,7 +8,7 @@
     const C = HP.canvas, amp = cat.products().find((p) => (p.out || []).some((x) => x.sig === 'speaker') && (p.in || []).length > 2 && (p.img || []).length > 1);
     const spk = cat.products().find((p) => ((p.cats || []).includes('Passive Speakers') || (p.kind === 'speaker' && (p.fx || {}).active === false)) && (p.in || []).some((x) => x.sig === 'speaker'));
     if (!amp || !spk) return;
-    const a = C.addProduct(amp.id, 420, 420), b = C.addProduct(spk.id, 980, 420);
+    const a = C.addProduct(amp.id, 420, 420, undefined, false), b = C.addProduct(spk.id, 980, 420, undefined, false);
     C.connect(a.id, amp.out.find((x) => x.sig === 'speaker').key, b.id, spk.in.find((x) => x.sig === 'speaker').key);
     store.sel = new Set([a.id]); store.commit(); C.fit();
   }

@@ -1017,5 +1017,12 @@
   "A folder called \"{}\" already exists there.": "Siellä on jo kansio nimeltä \"{}\".",
   "Delete the folder": "Poista kansio",
   "Delete the folder \"{}\"? What is in it moves up to {}.": "Poistetaanko kansio \"{}\"? Sen sisältö siirtyy kohteeseen {}.",
-  "This folder is empty. Save a project here, or drag projects onto it.": "Kansio on tyhjä. Tallenna projekti tähän tai vedä projekteja sen päälle."
+  "This folder is empty. Save a project here, or drag projects onto it.": "Kansio on tyhjä. Tallenna projekti tähän tai vedä projekteja sen päälle.",
+  "No matching input": "Ei sopivaa tuloa",
+  "No matching output": "Ei sopivaa lähtöä",
+  "Release to place and connect ": "Vapauta sijoittaaksesi ja kytkeäksesi: ",
+  "Release to place it beside the card": "Vapauta sijoittaaksesi kortin viereen",
+  "Connected: ": "Kytketty: ",
+  "Placed beside it: no input on it fits ": "Sijoitettu viereen: mikään tulo ei sovi liitäntään ",
+  "Placed beside it: no output on it fits ": "Sijoitettu viereen: mikään lähtö ei sovi liitäntään "
 };

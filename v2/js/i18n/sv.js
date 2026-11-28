@@ -1017,5 +1017,12 @@
   "A folder called \"{}\" already exists there.": "Det finns redan en mapp som heter \"{}\" där.",
   "Delete the folder": "Radera mappen",
   "Delete the folder \"{}\"? What is in it moves up to {}.": "Radera mappen \"{}\"? Innehållet flyttas upp till {}.",
-  "This folder is empty. Save a project here, or drag projects onto it.": "Mappen är tom. Spara ett projekt här eller dra projekt till den."
+  "This folder is empty. Save a project here, or drag projects onto it.": "Mappen är tom. Spara ett projekt här eller dra projekt till den.",
+  "No matching input": "Ingen passande ingång",
+  "No matching output": "Ingen passande utgång",
+  "Release to place and connect ": "Släpp för att placera och ansluta ",
+  "Release to place it beside the card": "Släpp för att placera den bredvid kortet",
+  "Connected: ": "Ansluten: ",
+  "Placed beside it: no input on it fits ": "Placerad bredvid: ingen ingång på den passar till ",
+  "Placed beside it: no output on it fits ": "Placerad bredvid: ingen utgång på den passar till "
 };

@@ -1592,3 +1592,15 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .rp-chev { width: 24px; height: 24px; display: grid; place-items: center; color: var(--muted); flex: none; }
 .rp-tog:hover .rp-chev { color: var(--fg); }
 #rpanel .ly-head .ly-n { margin-right: auto; }
+/* a product dragged over the canvas (2026-11-28): the ports it can be wired to stand out, the one under the pointer grows */
+.world.port-dropping .item.k-product .port { opacity: .3; transition: opacity .12s; }
+.world.port-dropping .item.k-product .port.drop-cand, .world.port-dropping .item.k-product .port.drop-port { opacity: 1; }
+.world.port-dropping .port.drop-cand .dot { background: var(--c); }
+.port.drop-port { z-index: 3; }
+.port.drop-port .dot { transform: scale(2.1); background: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c, var(--accent)) 35%, transparent); transition: transform .12s var(--ease-out, ease-out); }
+.port.drop-port .lbl { font-weight: 700; background: color-mix(in srgb, var(--c, var(--accent)) 18%, var(--paper)); outline: 1px solid var(--c, var(--accent)); padding: 1px 4px; margin: 0 -4px; }
+.port-tip { position: fixed; z-index: 9800; pointer-events: none; display: grid; gap: 2px; padding: 6px 10px; border-radius: var(--r, 6px); background: var(--fg); color: var(--panel); box-shadow: var(--pop, 0 6px 20px rgba(0,0,0,.2)); max-width: 280px; }
+.port-tip b { font: 600 12px var(--mono); white-space: nowrap; }
+.port-tip span { font-size: 11.5px; opacity: .8; }
+.port-tip.warn { background: #8a5a00; }
+@media (prefers-reduced-motion: reduce) { .port.drop-port .dot { transition: none; } }

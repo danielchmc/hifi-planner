@@ -339,5 +339,23 @@
     return out;
   }
 
-  HP.ports = { CONNECTORS, SIGNALS, SIG, slug, makePort, parseLegacy, uniqueKeys, compatible, cableFit, cableEnds, mapPorts, family, conn, colorOf, autoWire, AUDIO, plug, cablePlugs, plugText, plugCore, plugIssues, isAdapter, adapterFit, adapterTarget, chainIssues };
+  /* ---------- a product dropped on a port (2026-11-28) ----------
+     The port on product p that best takes a wire from or to port t of a card on the canvas (side: t's side; p's port is on the
+     other side), scored as autoWire does: same signal 10, same group 7, line level and sub 5, else the same plug 2; the same plug
+     at both ends +1; ties go to the first port in the list. null when nothing on p fits. */
+  function matchPort(t, side, p) {
+    let best = null, bs = 0;
+    ((side === 'out' ? p.in : p.out) || []).forEach((q, i) => {
+      const o = side === 'out' ? t : q, n = side === 'out' ? q : t;
+      const co = conn(o.conn, o, 'out'), cn = conn(n.conn, n, 'in');
+      let s = o.sig && o.sig === n.sig ? 10 : wgroup(o.sig) === wgroup(n.sig) && o.sig && !SKIPSIG.has(o.sig) ? 7
+        : (wgroup(o.sig) === 'an' && n.sig === 'sub') || (o.sig === 'sub' && wgroup(n.sig) === 'an') ? 5 : co === cn && co !== 'other' && co !== 'wireless' ? 2 : 0;
+      if (!s) return;
+      if (co === cn) s += 1;
+      s -= i * 0.001;
+      if (s > bs) { bs = s; best = q; }
+    });
+    return best;
+  }
+  HP.ports = { matchPort, CONNECTORS, SIGNALS, SIG, slug, makePort, parseLegacy, uniqueKeys, compatible, cableFit, cableEnds, mapPorts, family, conn, colorOf, autoWire, AUDIO, plug, cablePlugs, plugText, plugCore, plugIssues, isAdapter, adapterFit, adapterTarget, chainIssues };
 })();

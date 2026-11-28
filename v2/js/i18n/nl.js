@@ -1017,5 +1017,12 @@
   "A folder called \"{}\" already exists there.": "Er is daar al een map met de naam \"{}\".",
   "Delete the folder": "Map verwijderen",
   "Delete the folder \"{}\"? What is in it moves up to {}.": "De map \"{}\" verwijderen? De inhoud gaat naar {}.",
-  "This folder is empty. Save a project here, or drag projects onto it.": "Deze map is leeg. Sla hier een project op of sleep projecten erheen."
+  "This folder is empty. Save a project here, or drag projects onto it.": "Deze map is leeg. Sla hier een project op of sleep projecten erheen.",
+  "No matching input": "Geen passende ingang",
+  "No matching output": "Geen passende uitgang",
+  "Release to place and connect ": "Loslaten om te plaatsen en te verbinden: ",
+  "Release to place it beside the card": "Loslaten om het naast de kaart te plaatsen",
+  "Connected: ": "Verbonden: ",
+  "Placed beside it: no input on it fits ": "Ernaast geplaatst: geen ingang past op ",
+  "Placed beside it: no output on it fits ": "Ernaast geplaatst: geen uitgang past op "
 };

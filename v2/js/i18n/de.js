@@ -1017,5 +1017,12 @@
   "A folder called \"{}\" already exists there.": "Dort gibt es schon einen Ordner namens \"{}\".",
   "Delete the folder": "Ordner löschen",
   "Delete the folder \"{}\"? What is in it moves up to {}.": "Den Ordner \"{}\" löschen? Sein Inhalt wird nach {} verschoben.",
-  "This folder is empty. Save a project here, or drag projects onto it.": "Der Ordner ist leer. Speichern Sie hier ein Projekt oder ziehen Sie Projekte darauf."
+  "This folder is empty. Save a project here, or drag projects onto it.": "Der Ordner ist leer. Speichern Sie hier ein Projekt oder ziehen Sie Projekte darauf.",
+  "No matching input": "Kein passender Eingang",
+  "No matching output": "Kein passender Ausgang",
+  "Release to place and connect ": "Loslassen zum Platzieren und Verbinden: ",
+  "Release to place it beside the card": "Loslassen, um es neben die Karte zu legen",
+  "Connected: ": "Verbunden: ",
+  "Placed beside it: no input on it fits ": "Daneben platziert: kein Eingang passt zu ",
+  "Placed beside it: no output on it fits ": "Daneben platziert: kein Ausgang passt zu "
 };
