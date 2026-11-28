@@ -131,14 +131,28 @@
     const scList = h('.sclist');
     const tabs = h('.tabs', null,
       h('button', { data: { tab: 'products' }, onclick: () => setTab('products') }, t('Products', 'Produkter')),
-      h('button#tab-shortcuts', { data: { tab: 'shortcuts' }, onclick: () => setTab('shortcuts') }, icon('bolt', 14), t('Shortcuts', 'Genveje')));
+      h('button#tab-shortcuts', { data: { tab: 'shortcuts' }, onclick: () => setTab('shortcuts') }, icon('bolt', 14), t('Shortcuts', 'Genveje')),
+      h('button#tab-generic', { data: { tab: 'generic' }, title: t('Generic devices: the customer\'s own gear, or something we do not sell', 'Generiske enheder: kundens eget udstyr, eller noget vi ikke sælger'), onclick: () => setTab('generic') }, icon('package', 14), t('Generic', 'Generisk')));
+    /* Generisk (2026-11-28): the generic devices (js/generic.js) as tiles by group, for the customer's own TV, a game console, an
+       old amplifier… Click adds one (next to the selected card), drag places it, dropped on a port it is wired. Never priced. */
+    const genList = h('.genlist');
+    function buildGeneric() {
+      const all = cat.list.filter((p) => p.generic);
+      genList.replaceChildren(h('p.gen-intro', null, t('The customer\'s own gear, or something HiFi Klubben does not sell. Drawn and wired like any product, never in the price list.', 'Kundens eget udstyr, eller noget HiFi Klubben ikke sælger. Tegnes og forbindes som ethvert produkt, men kommer aldrig med i prislisten.')),
+        ...(HP.GENERIC_GROUPS || []).map(([g, en, da]) => { const ps = all.filter((p) => p.g === g); return ps.length ? h('section.gen-grp', null, h('h4', null, t(en, da)), h('.gen-grid', null, ps.map((p) => {
+          const tile = h('button.gen-tile', { type: 'button', title: p.name + ' · ' + t('click to add, drag onto the canvas or onto a port', 'klik for at tilføje, træk ind på lærredet eller hen på en port') }, h('span.gen-img', null, HP.imgEl(p.img[0], 'thumb')), h('span.gen-name', null, p.name));
+          tile.addEventListener('pointerdown', (e) => listDrag(e, p.name, (x, y) => C().dropProduct(p.id, x, y), () => { C().addProductCenter(p.id); HP.toast(p.name + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id)));
+          return tile;
+        }))) : null; }));
+    }
+    const genPane = h('.pane', null, genList);
     const prodPane = h('.pane', null, h('.filters', null, h('.searchbox', null, icon('search', 15), search, katBtn), h('.selrow.slim', null, grpSel, subSel, selX)),
       h('.listhead', null, count, sortSel), list);
     list.title = matchMedia('(pointer: coarse)').matches ? t('Tap to add · hold to drag', 'Tryk for at tilføje · hold for at trække') : t('Drag onto canvas, or click', 'Træk ind på lærredet, eller klik');
     const scPane = h('.pane', null, scList);
-    const el = h('aside#sidebar', null, h('button.icon-btn.drawer-x', { title: t('Close', 'Luk'), onclick: () => Pn.drawer(false) }, icon('x')), tabs, prodPane, scPane);
+    const el = h('aside#sidebar', null, h('button.icon-btn.drawer-x', { title: t('Close', 'Luk'), onclick: () => Pn.drawer(false) }, icon('x')), tabs, prodPane, scPane, genPane);
 
-    function setTab(x) { tab = x; LS.set('tab', x); tabs.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.tab === x)); prodPane.hidden = x !== 'products'; scPane.hidden = x !== 'shortcuts'; }
+    function setTab(x) { tab = x; LS.set('tab', x); tabs.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.tab === x)); prodPane.hidden = x !== 'products'; scPane.hidden = x !== 'shortcuts'; genPane.hidden = x !== 'generic'; }
     function fillSelects() {
       const keepBrand = brandSel.value;
       brandSel.textContent = ''; brandSel.append(h('option', { value: '' }, t('All brands', 'Alle brands')));
@@ -180,7 +194,7 @@
       const w = words.join(' '), name = (p.brand + ' ' + p.name).toLowerCase(), skus = [p.sku, ...(p.vars || []).map((x) => x.sku)].map((x) => String(x || '').toLowerCase());
       let s = skus.some((x) => x === w) ? 0 : skus.some((x) => x.startsWith(w)) ? 1 : p.name.toLowerCase().startsWith(w) || name.startsWith(w) ? 2 : name.includes(w) ? 3 : 4;
       if (v) s -= 0.5;
-      return s + (p.gone ? 9 : 0);
+      return s + (p.gone ? 9 : 0) + (p.generic ? 5 : 0); // generic devices after the real products
     };
     const SYS = '@systems', sysHay = new WeakMap();
     const hayOf = (b) => { if (!sysHay.has(b)) sysHay.set(b, [b.sku, b.brand, b.model, b.type, ...b.parts.map((x) => { const p = cat.get(x.id); return p.brand + ' ' + p.name + ' ' + (p.sku || ''); })].join(' ').toLowerCase()); return sysHay.get(b); };
@@ -204,7 +218,7 @@
         addRows();
         return;
       }
-      hits = base.filter((p) => inGroup(p, group) && (!sub || (p.cats || []).includes(sub)) && Object.keys(flags).every((f) => !flags[f] || flagFn[f](p)))
+      hits = base.filter((p) => (!p.generic || words.length || sub) && inGroup(p, group) && (!sub || (p.cats || []).includes(sub)) && Object.keys(flags).every((f) => !flags[f] || flagFn[f](p)))
         .map((p, i) => { const v = HP.matchVariant(p, words); return { p, v, i, s: score(p, words, v), price: (v ? v.price : p.price) || 0 }; });
       // a cable's lengths are one row (like a product's variants), at the length searched for, else the length used last
       { const seen = new Set(), out = [];
@@ -224,7 +238,10 @@
       if (!hits.length) {
         const elsewhere = group && words.length && base.length; // the search finds something outside the chosen section
         list.append(h('.empty', null, t('No products match.', 'Ingen produkter passer.'),
-          elsewhere ? h('button.btn.sm.empty-all', { type: 'button', onclick: resetGroup }, t('Search all sections', 'Søg i alle sektioner')) : null));
+          elsewhere ? h('button.btn.sm.empty-all', { type: 'button', onclick: resetGroup }, t('Search all sections', 'Søg i alle sektioner')) : null,
+          // not something HiFi Klubben sells (the customer's own TV, a game console…): a generic device stands in for it
+          h('p.empty-gen', null, t('The customer\'s own gear, or something we do not sell?', 'Kundens eget udstyr, eller noget vi ikke sælger?')),
+          h('button.btn.sm', { type: 'button', onclick: () => setTab('generic') }, icon('package', 14), t('Generic devices', 'Generiske enheder'))));
       }
       addRows();
     }
@@ -281,8 +298,8 @@
         scList.append(card);
       });
     }
-    fillSelects(); buildList(); buildShortcuts(); setTab(tab);
-    HP.on('catalog', () => { fillSelects(); buildList(); buildShortcuts(); });
+    fillSelects(); buildList(); buildShortcuts(); buildGeneric(); setTab(tab);
+    HP.on('catalog', () => { fillSelects(); buildList(); buildShortcuts(); buildGeneric(); });
     Pn.showTab = setTab;
     Pn.focusSearch = () => { setTab('products'); search.focus(); search.select(); };
     // a key typed on the canvas starts a new search with that character (on a narrow screen the product drawer opens)
@@ -1464,7 +1481,7 @@
             li(t('Projects saves proposals in this browser and exports them as files.', 'Projekter gemmer tilbud i denne browser og eksporterer dem som filer.')),
             li(t('Filer → Share with a colleague copies a link that opens an editable copy of this canvas on any PC. Never send a colleague link to a customer: anything for the customer goes through Send to the customer.', 'Filer → Del med kollega kopierer et link, der åbner en kopi af lærredet, som kan redigeres, på enhver PC. Send aldrig et kollegalink til en kunde: alt til kunden går gennem Send til kunden.'))))),
         h('h3', null, t('Search', 'Søgning')),
-        h('p', null, t('Search by model, brand, SKU, category, port name (e.g. "HDMI eARC", "PHONO IN") or "bluetooth" / "wifi". Combine words with spaces. Use "Peripherals" or "Stand-in" for generic stand-in products.', 'Søg på model, brand, SKU, kategori, portnavn (fx "HDMI eARC", "PHONO IN") eller "bluetooth" / "wifi". Kombinér ord med mellemrum. Brug "Peripherals" eller "Stand-in" for generiske stand-in-produkter.')),
+        h('p', null, t('Search by model, brand, SKU, category, port name (e.g. "HDMI eARC", "PHONO IN") or "bluetooth" / "wifi". Combine words with spaces. The customer\'s own gear or something we do not sell (a TV, a game console, "playstation", "apple tv"): the Generic tab, or just search for it.', 'Søg på model, brand, SKU, kategori, portnavn (fx "HDMI eARC", "PHONO IN") eller "bluetooth" / "wifi". Kombinér ord med mellemrum. Kundens eget udstyr eller noget vi ikke sælger (et TV, en spillekonsol, "playstation", "apple tv"): fanen Generisk, eller søg bare efter det.')),
         h('h3', null, t('Keyboard', 'Tastatur')),
         h('p.muted', null, t('Right-click anywhere on the canvas for a menu with all actions and their shortcuts.', 'Højreklik hvor som helst på lærredet for en menu med alle handlinger og deres genveje.')),
         h('.keys', null, [[['Del'], t('Delete selection', 'Slet markering')], [['Ctrl', 'Z'], t('Undo', 'Fortryd')], [['Ctrl', 'Y'], t('Redo', 'Annuller fortryd')], [['Ctrl', 'C'], t('Copy', 'Kopiér')], [['Ctrl', 'V'], t('Paste', 'Indsæt')], [['Ctrl', 'D'], t('Duplicate', 'Dublér')], [['Ctrl', 'S'], t('Save', 'Gem')], [['Ctrl', 'Shift', 'S'], t('Save as', 'Gem som')], [['Ctrl', 'O'], t('Open project', 'Åbn projekt')], [['Ctrl', 'Shift', 'L'], t('Share with a colleague', 'Del med en kollega')], [['Ctrl', 'P'], t('Print / PDF', 'Print / PDF')], [['Ctrl', 'A'], t('Select all', 'Markér alt')],
@@ -1545,10 +1562,10 @@
           h('span.ly-grip', { title: t('Drag to change what lies on top', 'Træk for at ændre, hvad der ligger øverst') }, '⋮⋮'),
           h('span.ly-th', null, thumb),
           h('span.ly-name', { title: r.label + (p && (p.sku || C().skuOf(it)) ? ' · ' + (C().skuOf(it) || p.sku) : '') },
-            h('b', null, r.label), h('small', null, [r.mark ? r.qty + ' ' + t('marks', 'mærker') : null, v ? v.label : null, it.sy ? 'system' : null, p && p.gone ? t('discontinued', 'udgået') : null, it.hid ? t('hidden', 'skjult') : it.np ? t('not in the price list', 'ikke i prislisten') : null, !it.hid && !it.np && pr && pr.custom ? t('price changed', 'pris ændret') : null].filter(Boolean).join(' · '))),
+            h('b', null, r.label), h('small', null, [r.mark ? r.qty + ' ' + t('marks', 'mærker') : null, v ? v.label : null, it.sy ? 'system' : null, p && p.gone ? t('discontinued', 'udgået') : null, p && p.generic ? t('generic · not priced', 'generisk · prissættes ikke') : null, it.hid ? t('hidden', 'skjult') : it.np && !(p && p.generic) ? t('not in the price list', 'ikke i prislisten') : null, !it.hid && !it.np && pr && pr.custom ? t('price changed', 'pris ændret') : null].filter(Boolean).join(' · '))),
           !['plan', 'prices', 'legend'].includes(it.kind) ? h('button.icon-btn.sm.ly-hide' + (r.ids.every((id) => store.item(id).hid) ? '.off' : ''), { title: r.ids.every((id) => store.item(id).hid) ? t('Hidden (not drawn, printed or priced): click to show', 'Skjult (tegnes, printes og prissættes ikke): klik for at vise') : t('Hide: not drawn, printed or priced while hidden', 'Skjul: tegnes, printes og prissættes ikke, mens den er skjult'),
             onclick: (e) => { e.stopPropagation(); const ids = sel && store.sel.size > r.ids.length ? selItems().filter(HIDEABLE).map((x) => x.id) : r.ids; C().setHidden(ids, !r.ids.every((id) => store.item(id).hid), ids.length > r.ids.length); } }, icon(r.ids.every((id) => store.item(id).hid) ? 'eyeoff' : 'eye', 13)) : h('span'),
-          p ? h('button.icon-btn.sm.ly-np' + (it.np ? '' : '.on'), { title: it.np ? t('Not in the price list: click to count it', 'Ikke i prislisten: klik for at tælle den med') : t('In the price list: click to leave it out', 'I prislisten: klik for at udelade den'),
+          p && !p.generic ? h('button.icon-btn.sm.ly-np' + (it.np ? '' : '.on'), { title: it.np ? t('Not in the price list: click to count it', 'Ikke i prislisten: klik for at tælle den med') : t('In the price list: click to leave it out', 'I prislisten: klik for at udelade den'),
             onclick: (e) => { e.stopPropagation(); const ids = sel && store.sel.size > r.ids.length ? [...store.sel] : r.ids; setNp(ids, !r.ids.every((id) => store.item(id).np)); } }, icon('tag', 13)) : h('span'),
           it.kind !== 'plan' ? h('button.icon-btn.sm.ly-del', { title: t('Delete', 'Slet'), onclick: (e) => { e.stopPropagation(); C().select(r.ids); C().deleteSelection(); } }, icon('trash', 13)) : h('span'));
         row.addEventListener('click', (e) => {

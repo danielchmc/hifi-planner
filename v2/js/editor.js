@@ -69,7 +69,7 @@
           h('.pinfo', null, h('.pname', null, s.model), h('.psub', null, s.brand + ' · ' + (s.type || '?') + ' · ' + HP.money(s.price))))));
         return;
       }
-      cat.list.filter((p) => (mode !== 'gone' || p.gone) && (mode !== 'review' || p.review) && words.every((w) => p._hay.includes(w))).slice(0, 300).forEach((p) => {
+      cat.list.filter((p) => !p.generic && (mode !== 'gone' || p.gone) && (mode !== 'review' || p.review) && words.every((w) => p._hay.includes(w))).slice(0, 300).forEach((p) => {
         const r = h('.prow' + (cur && cur.id === p.id && !isNew ? '.on' : ''), { onclick: () => edit(p) },
           h('.thumb', null, HP.imgEl((p.img || [])[0] || '', 'thumb', { loading: 'lazy' })),
           h('.pinfo', null, h('.pname', null, p.name), h('.psub', null, p.brand + (p.cable ? ' · ' + t('cable', 'kabel') : '') + (p.gone ? ' · ' + t('gone since ', 'udgået siden ') + p.gone : '') + (p.review ? ' · ' + t('to review', 'skal tjekkes') : ''))),

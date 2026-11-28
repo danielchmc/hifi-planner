@@ -377,6 +377,8 @@ if (fs.existsSync(ownFile)) {
     RT.acc = nAcc;
   }
   const used = {}; next.forEach((p) => p.cats.forEach((c) => (used[c] = (used[c] || 0) + 1)));
+  // Generiske enheder: the app's own devices (js/generic.js) live in this category, but are not in this catalogue: always in the tree
+  ['/tilbehor/', '/tilbehor/pladsholdere/'].forEach((c) => { if (cats.has(c)) used[c] = used[c] || 1; });
   const secRank = (id) => { const i = SECTION_ORDER.indexOf(chain(id)[0]); return i < 0 ? 99 : i; };
   const tree = [...cats.values()].filter((c) => used[c.id]).map((c) => ({ id: c.id, title: c.title, en: EN[c.id] || c.en || c.title, parent: c.parent && cats.has(c.parent) ? c.parent : null, n: used[c.id] }))
     .sort((a, b) => secRank(a.id) - secRank(b.id) || b.n - a.n || a.title.localeCompare(b.title, 'da'));

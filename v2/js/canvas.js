@@ -159,7 +159,7 @@
       h('.card-head', null, h('span.brand', null, p.brand, v && !item.len && h('span.vlabel', null, ' · ' + v.label),
           p.gone && h('span.gone-tag.no-print', { title: p.goneWhy === 'outlet' ? t('No longer sold new: hifiklubben.dk only has outlet units', 'Sælges ikke længere som ny: hifiklubben.dk har kun outlet-eksemplarer') : p.goneWhy === 'nosku' ? t('No SKU: not a product HiFi Klubben sells', 'Intet varenummer (SKU): ikke et produkt HiFi Klubben sælger') : t('No longer on hifiklubben.dk', 'Ikke længere på hifiklubben.dk') }, t('DISCONTINUED', 'UDGÅET')),
           p.review && h('span.gone-tag.auto.no-print', { title: t('Added automatically from hifiklubben.dk. Inputs/outputs are suggested from the website and not checked yet.', 'Tilføjet automatisk fra hifiklubben.dk. Ind-/udgange er foreslået ud fra hjemmesiden og ikke kontrolleret endnu.') }, 'AUTO')),
-        plink(HP.productUrl(p, item), 'name', [C.cardName(p, item), h('span.plink-ic.print-only', null, ' ↗')])),
+        (() => { const u = HP.productUrl(p, item); return plink(u, 'name', [C.cardName(p, item), u ? h('span.plink-ic.print-only', null, ' ↗') : null]); })()), // no ↗ without a page (generic devices)
       h('.card-img', { title: imgs.length > 1 ? t('Click to flip front/back. Double-click to inspect.', 'Klik for at vende for/bag. Dobbeltklik for at se nærmere.') : t('Double-click to inspect', 'Dobbeltklik for at se nærmere') }, img,
         imgs.length > 1 && h('span.face', null, face ? t('BACK', 'BAG') : t('FRONT', 'FRONT')),
         imgs.length > 0 && h('button.inspect.no-print', { title: t('Inspect image (Alt+I)', 'Se billedet nærmere (Alt+I)'), data: { inspect: '1' } }, icon('search', 13)),
@@ -289,6 +289,7 @@
     // items with np ("not priced") are left out, e.g. a diagram card that only explains the wiring
     d.items.forEach((it) => {
       if (it.kind !== 'product' || it.np || it.hid || used.has(it.id)) return; // hidden (Oversigt) or "not priced": not counted
+      if ((cat.get(it.pid) || {}).generic) return; // a generic device (js/generic.js): the customer's own or not for sale, never priced
       const p = cat.get(it.pid);
       if (it.m && cat.isPerMetre(p)) { for (let i = 0; i < Math.ceil(it.m); i++) add(p, true, null, true); return; } // a cable card by the metre: per started metre
       add(p, false, it);
@@ -1657,7 +1658,7 @@
         if (sku) add(t('Copy item no.', 'Kopiér varenr.'), '', 'copy', () => HP.copyText(sku, t('Item number copied: ', 'Varenr. kopieret: ') + sku), { note: sku });
         if (!one.np) { const k = C.rowKeyOf(one), r = C.priceRows().list.find((q) => q.key === k); add(t('Change price…', 'Ændr pris…'), '', 'tag', () => HP.panels.projectPrices(k), { note: r ? HP.money(r.price) + (r.custom ? ' •' : '') : '' });
           if (r && r.custom) add(t('Remove price adjustment', 'Fjern prisjustering'), '', 'undo', () => { const d = store.doc; delete d.pr.l[k]; if (!HP.hasPr(d.pr)) delete d.pr; store.commit(); HP.toast(t('Back to the website price', 'Tilbage til hjemmesidens pris'), { kind: 'ok', action: { label: t('Undo', 'Fortryd'), fn: store.undo } }); }); }
-        if (full && admin) add(t('Edit product…', 'Redigér produkt…'), '', 'edit', () => HP.editor.open(p.id));
+        if (full && admin && !p.generic) add(t('Edit product…', 'Redigér produkt…'), '', 'edit', () => HP.editor.open(p.id)); // generic devices are the app's (js/generic.js)
       }
       if (one && one.kind === 'mark' && one.k[0] !== '@') {
         add(t('Replace all ', 'Udskift alle ') + letter(markIndex(one.k)) + '…', 'R', 'swap', () => HP.panels.replacePicker(one.id));

@@ -58,6 +58,7 @@
     if (itemsCache && itemsVer === cat.version) return itemsCache;
     const seen = new Set();
     itemsCache = cat.list.filter((p) => {
+      if (p.generic) return false; // generic devices are not for sale: the sidebar's Generisk tab has them
       if (!p.cable) return true;
       const G = cat.cableGroup(p); if (!G) return !p.gone;
       if (seen.has(G.key) || p !== G.rep) return false; seen.add(G.key); return !G.rep.gone;

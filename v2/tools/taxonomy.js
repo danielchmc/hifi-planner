@@ -31,7 +31,7 @@ const CATEGORIES = [
   { id: '/hojtalere/vaeghojtaler/', title: 'Væghøjtaler', en: 'On-wall speakers', parent: '/hojtalere/' },
   { id: '/pladespiller/pladespillere/', title: 'Pladespillere', en: 'Turntables', parent: '/pladespiller/' },
   { id: '/tilbehor/opgraderinger/', title: 'Moduler & opgraderinger', en: 'Modules & upgrades', parent: '/tilbehor/' },
-  { id: '/tilbehor/pladsholdere/', title: 'Pladsholdere', en: 'Stand-ins', parent: '/tilbehor/' }, // HiFi Planner's generic devices (any TV, any amplifier…)
+  { id: '/tilbehor/pladsholdere/', title: 'Generiske enheder', en: 'Generic devices', parent: '/tilbehor/' }, // HiFi Planner's generic devices (js/generic.js: any TV, a game console, the customer's own amplifier…)
 ];
 
 // order of the sections in the app (the website's order is not in its data); categories within a section follow product count

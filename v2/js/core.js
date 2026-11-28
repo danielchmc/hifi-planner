@@ -305,14 +305,16 @@
     const seen = new Set();
     cat.list = [];
     base.forEach((p) => {
-      if (d.delProducts.includes(p.id)) return; seen.add(p.id);
+      if (d.delProducts.includes(p.id) || (HP.GENERIC_IDS && HP.GENERIC_IDS.has(p.id))) return; seen.add(p.id); // a generic device is the app's (js/generic.js)
       const dp = d.products[p.id];
       // an edited product (an admin's draft) still takes its price, discount and variants from the published catalogue when the
       // website owns them (live): a draft is a copy from the day it was edited, and must never bring back an old price
       if (dp && p.live && (!dp.site || String(dp.site).toUpperCase() === String(p.site || '').toUpperCase())) WEB_KEYS.forEach((k) => { if (p[k] !== undefined) dp[k] = p[k]; else delete dp[k]; });
       cat.list.push(dp || p);
     });
-    Object.values(d.products).forEach((p) => { if (!seen.has(p.id)) cat.list.unshift(p); });
+    Object.values(d.products).forEach((p) => { if (!seen.has(p.id) && !(HP.GENERIC_IDS && HP.GENERIC_IDS.has(p.id))) cat.list.unshift(p); });
+    // the generic devices (js/generic.js) after the catalogue, in the catalogue's category for them (Tilbehør › Generiske enheder)
+    if (HP.genericProducts) cat.list.push(...HP.genericProducts(DATA.categories ? ['/tilbehor/', '/tilbehor/pladsholdere/'] : ['Stand-in Products']));
     cat.byId = {};
     cat.list.forEach((p) => {
       cat.byId[p.id] = p;
@@ -320,7 +322,7 @@
       if (HP.ports) ['in', 'out'].forEach((side) => (p[side] || []).forEach((x) => { x.conn = HP.ports.conn(x.conn, x, side); }));
       if (HP.ports && p.cable) { const e = HP.ports.cableEnds(p); if (e) p._ends = e; }
       p._hay = [p.brand, p.name, p.sku, p.site || '', ...(p._ends || []).map((c) => (HP.ports.CONNECTORS[c] || c) + ' ' + c), ...(p.vars || []).map((v) => v.sku + ' ' + v.label + ' ' + (v.key || '')), ...(p.cats || []), ...(p.in || []).map((x) => x.label), ...(p.out || []).map((x) => x.label),
-        p.bt ? 'bluetooth bt' : '', p.wifi ? 'wifi wi-fi' : '', p.ct || '', (p.cats || []).join(' ').replace(/Receivers/g, 'Recievers')].join(' ').toLowerCase();
+        p.bt ? 'bluetooth bt' : '', p.wifi ? 'wifi wi-fi' : '', p.ct || '', p.kw || '', (p.cats || []).join(' ').replace(/Receivers/g, 'Recievers')].join(' ').toLowerCase();
     });
     const tb = (DATA.templates || []).filter((t) => !d.delTemplates.includes(t.id)).map((t) => d.templates[t.id] || t);
     Object.values(d.templates).forEach((t) => { if (!tb.some((x) => x.id === t.id)) tb.push(t); });
@@ -464,8 +466,8 @@
     Subwoofers: 'Subwoofere', 'Wireless/Bluetooth Speakers': 'Trådløse / Bluetooth', 'Soundbar/TV Audio': 'Soundbars / TV-lyd', 'CI & Outdoor Speakers': 'Indbygning & udendørs',
     Streamers: 'Streamere', 'Streamers with Radio': 'Streamere m. radio', 'CD Players': 'CD-afspillere', Turntables: 'Pladespillere', 'RIAA Amplifiers': 'RIAA', Radios: 'Radioer', 'Radios with DAB': 'DAB-radioer',
     'Radios with FM': 'FM-radioer', 'Internet Radios': 'Internetradioer', OLED: 'OLED', QLED: 'QLED',
-    'D/A Converters': 'DAC', 'A/D Converters': 'ADC', 'Headphone Amplifiers': 'Hovedtelefonforstærkere', 'Wireless Adapters': 'Trådløse adaptere', 'Bluetooth Receivers': 'Bluetooth-modtagere', Peripherals: 'Udstyr', 'Stand-in Products': 'Pladsholdere' };
-  const CAT_EN = { 'Floorstanding Speakers': 'Floorstanding', 'Compact Speakers': 'Compact', 'On-Wall Speakers': 'On-wall', 'Center Speakers': 'Center', 'Active Speakers': 'Active', 'Passive Speakers': 'Passive', 'Wireless/Bluetooth Speakers': 'Wireless / Bluetooth', 'CI & Outdoor Speakers': 'CI & outdoor', Utilities: 'Accessories' };
+    'D/A Converters': 'DAC', 'A/D Converters': 'ADC', 'Headphone Amplifiers': 'Hovedtelefonforstærkere', 'Wireless Adapters': 'Trådløse adaptere', 'Bluetooth Receivers': 'Bluetooth-modtagere', Peripherals: 'Udstyr', 'Stand-in Products': 'Generiske enheder' };
+  const CAT_EN = { 'Floorstanding Speakers': 'Floorstanding', 'Compact Speakers': 'Compact', 'On-Wall Speakers': 'On-wall', 'Center Speakers': 'Center', 'Active Speakers': 'Active', 'Passive Speakers': 'Passive', 'Wireless/Bluetooth Speakers': 'Wireless / Bluetooth', 'CI & Outdoor Speakers': 'CI & outdoor', Utilities: 'Accessories', 'Stand-in Products': 'Generic devices' };
   HP.catLabel = (c) => (HP.lang() === 'da' ? CAT_DA[c] || c : HP.tr(CAT_EN[c] || c));
   // the generated catalogue (test page): the website's category tree replaces the list above. Products carry their category path
   // in cats (e.g. ['/tv/', '/tv/projektor/']), so everything that groups by category works unchanged.

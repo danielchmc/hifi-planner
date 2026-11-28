@@ -205,6 +205,17 @@ Product pages are read in batches (60 per run, new products first), so all pages
 - **Stock pictures**: a local image file used by cards of 3 or more different website products (the generic RCA photo that was on 23 speaker cables) is replaced in the build by each product's own website photo.
 - Still to do: ports for the new website products, banana/spade/bare-wire speaker connectors, and using the facets in more places (filters).
 
+## Generic devices (2026-11-28; were the "Peripherals" stand-ins)
+
+For the customer's own gear, or anything HiFi Klubben does not sell: their TV, a game console, an old amplifier, the router. Drawn and wired like any product, **never priced**.
+
+- **Where:** the sidebar's **Generisk** tab, 25 devices as tiles in five groups (Skærme & billede, Kilder, Forstærkere, Højttalere & hovedtelefoner, Omskiftere, væg & netværk). Click adds one (next to the selected card), drag places it, and dropped on a port it is placed and wired (see *dropping a product on a port*). A **search** finds them too, by what people call their gear (*playstation*, *apple tv*, *macbook*, *sonos*, *fjernsyn*…), after the real products; a search that finds nothing offers the Generisk tab. They are not in the product list without a search, nor in the Katalog (which is what we sell).
+- **Look:** line drawings in one style (dark lines, light grey bodies) instead of mismatched pictures, so a card reads as "a TV" rather than as a product for sale. The brand line says **GENERISK**; the name is in the app's language (*Spillekonsol*, *Game console*…).
+- **Price:** none, and never in the price list (`C.priceRows` skips them); Oversigt says *generisk · prissættes ikke* and has no price-list switch for them.
+- **The devices:** TV, Projektor, Blu-ray-afspiller, Spillekonsol, TV-boks; CD-afspiller, Pladespiller, Streamer, Radio / tuner, Kassettebåndoptager, Computer, Telefon / tablet; Forstærker, AV-receiver, RIAA-forforstærker; Passive højttalere, Aktive højttalere, Soundbar, Subwoofer, Hovedtelefoner; Højttaleromskifter A/B, Kildeomskifter, Højttalerudtag i væg, Router / netværksswitch, Andet udstyr (line, optical and HDMI both ways, for anything else).
+- **Part of the app, not of the catalogue:** `js/generic.js` (pictures, names, ports, search words); `cat.rebuild` adds them. The ten old *Peripherals* products (brand "Peripherals", category Pladsholdere, two of them with a price of 599,-) were taken out of `data/own.js`; their devices keep the old ids (`peripherals-…`) and port keys, so older drawings, links and Shortcuts open with the generic device, wires and all. While the hourly build still has the old copies, the app ignores them (`HP.GENERIC_IDS`). The category is now *Tilbehør › Generiske enheder* (`tools/taxonomy.js`; always in the tree, `tools/catalog-build.js`).
+- To add one: an entry in the list in `js/generic.js` (a picture in `IMG`, a group, names in English and Danish, ports, search words) and its name in `js/i18n/*`.
+
 ## Product links and colour variants
 
 - In the printed PDF every product name (on cards, in the price list and in the legend) is a link to the product page on hifiklubben.dk, marked with a small ↗. On screen the names are not clickable, so cards still select and drag normally.
