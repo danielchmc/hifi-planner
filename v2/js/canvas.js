@@ -739,7 +739,8 @@
   C.zoomBy = (f) => { const r = vp.getBoundingClientRect(); zoomSoft(r.left + r.width / 2, r.top + r.height / 2, zoomGoal() * f); };
   C.zoom100 = () => { const r = vp.getBoundingClientRect(); zoomSoft(r.left + r.width / 2, r.top + r.height / 2, 1); };
   // the part of the canvas not covered by the Oversigt panel (docked on the right)
-  const openArea = () => { const r = vp.getBoundingClientRect(), ly = document.getElementById('layers'); const cut = ly && !ly.hidden && ly.offsetWidth && innerWidth > 1024 ? ly.offsetWidth + 20 : 0; return { left: r.left, top: r.top, width: Math.max(200, r.width - cut), height: r.height }; };
+  // the side panel floats over the canvas only below 1100 px (docked beside it otherwise)
+  const openArea = () => { const r = vp.getBoundingClientRect(), rp = document.getElementById('rpanel'); const cut = rp && !rp.hidden && innerWidth <= 1100 ? rp.offsetWidth + 20 : 0; return { left: r.left, top: r.top, width: Math.max(200, r.width - cut), height: r.height }; };
   C.fit = (instant) => {
     const d = store.doc, r = openArea();
     let x0 = 0, y0 = 0, x1 = pagesW(), y1 = pagesH();
@@ -777,8 +778,8 @@
         else if (p && cat.hasLengths(p)) selbar.append(btn('layers', t('Length', 'Længde'), (e) => C.lengthMenu(one.id, e.currentTarget)));
       }
       if (one && one.kind === 'text') selbar.append(
-        btn('text', t('Title', 'Titel'), () => C.toggleNotePart(one.id, 'title'), (one.noTitle ? '' : '.on') + (one.noBody ? '.locked' : '')),
-        btn('text', t('Paragraph', 'Afsnit'), () => C.toggleNotePart(one.id, 'body'), (one.noBody ? '' : '.on') + (one.noTitle ? '.locked' : '')));
+        btn('text-lg', t('Title', 'Titel'), () => C.toggleNotePart(one.id, 'title'), (one.noTitle ? '' : '.on') + (one.noBody ? '.locked' : '')),
+        btn('text-sm', t('Paragraph', 'Afsnit'), () => C.toggleNotePart(one.id, 'body'), (one.noBody ? '' : '.on') + (one.noTitle ? '.locked' : '')));
       if (one && one.kind === 'mark' && one.k[0] !== '@') selbar.append(btn('swap', t('Replace all ', 'Udskift alle ') + letter(markIndex(one.k)), () => HP.panels.replacePicker(one.id)),
         btn('layers', t('Select all ', 'Markér alle ') + letter(markIndex(one.k)), () => C.selectMarks(one.k)));
       if (one && one.kind === 'run') selbar.append(btn('cable', t('Cable', 'Kabel'), () => HP.panels.runCablePicker(one.id)));
@@ -1501,8 +1502,8 @@
       if (one && one.kind === 'run') add(t('Choose cable…', 'Vælg kabel…'), '', 'cable', () => HP.panels.runCablePicker(one.id));
       if (one && one.kind === 'prices') add(t('Edit prices…', 'Rediger priser…'), '', 'tag', () => HP.panels.projectPrices(), { note: HP.panels.priceSummary() });
       if (one && one.kind === 'text') {
-        add(t('Show title', 'Vis titel'), '', 'text', () => C.toggleNotePart(one.id, 'title'), { on: !one.noTitle, disabled: !!one.noBody });
-        add(t('Show paragraph', 'Vis afsnit'), '', 'text', () => C.toggleNotePart(one.id, 'body'), { on: !one.noBody, disabled: !!one.noTitle });
+        add(t('Show title', 'Vis titel'), '', 'text-lg', () => C.toggleNotePart(one.id, 'title'), { on: !one.noTitle, disabled: !!one.noBody });
+        add(t('Show paragraph', 'Vis afsnit'), '', 'text-sm', () => C.toggleNotePart(one.id, 'body'), { on: !one.noBody, disabled: !!one.noTitle });
       }
       if (one && one.kind === 'plan') {
         add(one.lock ? t('Unlock to move/resize', 'Lås op for at flytte/skalere') : t('Lock', 'Lås'), 'L', one.lock ? 'move' : 'lock', () => { one.lock = !one.lock; store.commit(); });

@@ -331,7 +331,7 @@
       { label: t('All pages ', 'Alle sider ') + (C().pageOrient(0) === 'portrait' ? t('landscape', 'liggende') : t('portrait', 'stående')), icon: 'rotate', note: d.po ? t('now mixed', 'nu blandet') : t('now ', 'nu ') + (C().pageOrient(0) === 'portrait' ? t('portrait', 'stående') : t('landscape', 'liggende')), fn: flipPage },
       'sep',
       { label: t('Price adjustments…', 'Prisjusteringer…'), icon: 'tag', note: Pn.priceSummary ? Pn.priceSummary() : '', fn: () => Pn.projectPrices() },
-      { label: t('Overview', 'Oversigt'), icon: 'layers', on: Pn.layersOpen && Pn.layersOpen(), key: 'Alt+1', fn: () => Pn.layers() },
+      { label: t('Side panel', 'Sidepanel'), icon: 'panel-right', on: Pn.layersOpen && Pn.layersOpen(), key: 'Alt+1', fn: () => Pn.layers() },
     ];
   };
   const adminItems = () => {
@@ -410,7 +410,8 @@
     const dropBtn = (id, label, items, opts) => h('button.tb-i.tb-menu', { id, title: (opts && opts.tip) || label, 'aria-haspopup': 'menu', onclick: (e) => dropAt(e.currentTarget, items(), opts && opts.right) },
       opts && opts.icon ? icon(opts.icon, 16) : null, label ? h('span.ml', null, label) : null, icon('down', 11));
     const name = h('input.docname', { placeholder: t('Untitled proposal', 'Unavngivet tilbud'), value: store.doc.name || '', title: t('Proposal name (shown on the printout). Click to rename.', 'Tilbuddets navn (vises på printet). Klik for at omdøbe.'),
-      onchange: () => { store.doc.name = name.value.trim(); store.commit(); if (store.doc.name && !store.doc.prj) Pn.saveNamed(store.doc.name); }, onkeydown: (e) => { if (e.key === 'Enter' || e.key === 'Escape') { if (e.key === 'Escape') name.value = store.doc.name || ''; name.blur(); } } });
+      // only names the proposal: the first Gem opens the project window with this name
+      onchange: () => { store.doc.name = name.value.trim(); store.commit(); }, onkeydown: (e) => { if (e.key === 'Enter' || e.key === 'Escape') { if (e.key === 'Escape') name.value = store.doc.name || ''; name.blur(); } } });
     // the proposal's name is always readable: the field is as wide as its text (60–340 px; ellipsis beyond that), so the saved status sits right after it
     const ruler = document.createElement('canvas').getContext('2d');
     const fitName = () => { const cs = getComputedStyle(name); ruler.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const w = ruler.measureText(name.value || name.placeholder).width + 22; name.style.width = Math.round(Math.max(60, Math.min(340, w))) + 'px'; };
@@ -424,7 +425,7 @@
     const text = ib('tb-text', 'text', t('Add text', 'Tilføj tekst'), () => C().addText(), { key: 'Alt+T' });
     const prices = ib('tb-prices', 'tag', t('Price list', 'Prisliste'), () => C().togglePrices(), { key: 'F3' });
     const ci = ib('tb-ci', 'plan', t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning'), () => C().setCI(!store.doc.ci));
-    const layers = ib('tb-layers', 'layers', t('Overview: everything on the canvas', 'Oversigt: alt på lærredet'), () => Pn.layers(), { key: 'Alt+1' });
+    const layers = ib('tb-layers', 'panel-right', t('Side panel: overview, prices and Send to the customer', 'Sidepanel: oversigt, priser og Send til kunden'), () => Pn.rpanel(), { key: 'Alt+1' });
     // card size, like Figma's zoom menu: the percentage, and a menu with − / + and common sizes
     const scaleTxt = h('span.ml'), STEPS = [0.6, 0.8, 1, 1.25];
     const scaleBtn = h('button.tb-i.tb-menu#tb-scale', { title: t('Card size relative to the A4 page', 'Kortstørrelse i forhold til A4-siden'), onclick: (e) => dropAt(e.currentTarget, [
@@ -561,7 +562,56 @@
     root.append(buildTopbar(), h('#body', null, buildSidebar(), main));
     HP.canvas.init(main);
     main.prepend(buildCIBar()); // docked above the canvas
-    if (LS.get('layersShown', true) && !matchMedia('(max-width: 1024px)').matches) setTimeout(() => Pn.layers(true)); // Oversigt: open unless closed last time
+    // the right panel: open unless closed last time (on small screens it floats over the canvas and starts closed)
+    setTimeout(() => Pn.rpanel(LS.get('rpanel', LS.get('layersShown', true)) && !matchMedia('(max-width: 1100px)').matches));
+  };
+
+  /* ---------- the right panel (2026-11-28, an experiment) ----------
+     A panel docked on the right of the canvas, always there, so everything that matters is in view without the price-list card:
+       1. Oversigt: everything on the canvas (the list that used to float over it),
+       2. Priser: the price list and the price editor in one (click a line for its unit price and discount, the extra discount
+          under the lines; ↗ opens the full Prisjusteringer dialog),
+       3. the total and Send til kunden, which lives here while the panel is open (the top bar's button is hidden then).
+     Each section folds up from its header. Alt+1 and the top bar's panel button show or hide it; below 1100 px it floats over the
+     canvas. The price-list card on the canvas still exists for the printout. */
+  let rpEl = null, rpPrices = null, rpTotal = null, rpSum = null;
+  const folds = () => LS.get('rpFold', {});
+  Pn.rpFold = (k) => { const f = folds(); f[k] = !f[k]; LS.set('rpFold', f); applyFolds(); if (k === 'ov') drawLayers(); };
+  const applyFolds = () => { const f = folds(); rpEl.classList.toggle('fold-ov', !!f.ov); rpEl.classList.toggle('fold-pr', !!f.pr); };
+  function buildRPanel() {
+    if (!layersEl) buildLayers();
+    layersEl.hidden = false; layersEl.classList.add('docked');
+    const ppEl = h('.rp-pp');
+    rpSum = h('span.rp-sum');
+    const prHead = h('.rp-head.rp-tog', foldHead('pr'), icon('tag', 15), h('b', null, t('Prices', 'Priser')), rpSum, h('.spacer'),
+      h('button.icon-btn.sm', { title: t('Open the full price adjustments', 'Åbn de fulde prisjusteringer'), onclick: () => Pn.projectPrices() }, icon('maximize', 13)),
+      h('span.rp-chev.rp-fold', null, icon('down', 12)));
+    rpTotal = h('b.rp-total');
+    rpEl = h('aside#rpanel', { hidden: true },
+      h('section.rp-sec.rp-ov', null, layersEl),
+      h('section.rp-sec.rp-pr', null, prHead, ppEl),
+      h('.rp-foot', null, h('.rp-totrow', null, h('span', null, t('Total', 'Total')), rpTotal),
+        h('button.btn.primary.rp-send', { onclick: () => HP.cover.dialog(), title: t('Print / PDF or the customer\'s link (Ctrl+P)', 'Print / PDF eller kundens link (Ctrl+P)') }, icon('send', 15), t('Send to the customer', 'Send til kunden'))));
+    document.getElementById('body').append(rpEl);
+    rpPrices = Pn.projectPrices(null, { into: ppEl });
+    applyFolds();
+    const redraw = () => { if (!rpEl || rpEl.hidden) return; rpPrices.draw(); const R = C().priceRows(), st = Pn.priceState(); rpTotal.textContent = HP.money(R.total); rpSum.textContent = st && st.active ? st.text : ''; };
+    HP.on('doc', redraw); HP.on('catalog', redraw); HP.on('prices', redraw); HP.on('loaded', redraw);
+    Pn.rpRedraw = redraw;
+  }
+  Pn.rpanel = (on) => {
+    if (!rpEl) buildRPanel();
+    rpEl.hidden = on == null ? !rpEl.hidden : !on;
+    LS.set('rpanel', !rpEl.hidden);
+    document.body.classList.toggle('rp-on', !rpEl.hidden);
+    if (!rpEl.hidden) { drawLayers(); Pn.rpRedraw(); }
+    HP.emit('layers');
+  };
+  // a price line: open it in the panel (unfolding the prices), or in the dialog when the panel is closed
+  Pn.priceLine = (key) => {
+    if (!rpEl || rpEl.hidden) return Pn.projectPrices(key);
+    const f = folds(); if (f.pr) { f.pr = false; LS.set('rpFold', f); applyFolds(); }
+    rpPrices.focus(key);
   };
 
   /* ---------- cable picker ---------- */
@@ -757,6 +807,12 @@
     return ps;
   };
   const projShop = () => projAll().filter((p) => !HP.shop() || p.shop === HP.shop());
+  /* Folders (2026-11-28): a shop's projects can be sorted into folders, and folders into folders (CI aktive, Tilbud …), as on a PC.
+     LS folders: [{ id, name, shop, parent }] (parent: the folder it lies in; none: the shop's top level). A project's folder is
+     p.folder; a folder that no longer exists counts as the top level. Names are unique within a folder, not within the shop. */
+  const dirsAll = () => LS.get('folders', []);
+  const dirParent = (d, D) => (d.parent && (D || dirsAll()).some((x) => x.id === d.parent) ? d.parent : null);
+  const dirOf = (p, D) => (p && p.folder && (D || dirsAll()).some((x) => x.id === p.folder) ? p.folder : null);
   const projOf = (id) => id && projAll().find((x) => x.id === id);
   const hasPlanSrc = () => store.doc.items.some((i) => i.kind === 'plan') && store.planSrc;
   let savedJSON = null, savedFor, savedAt = 0; // the open project as last saved (and when), to tell whether there are changes
@@ -785,16 +841,17 @@
   };
   const when = (ms) => new Date(ms).toLocaleString(HP.locale(), { dateStyle: 'medium', timeStyle: 'short' });
   const nProducts = (doc) => doc.items.filter((i) => i.kind === 'product').length + doc.items.filter((i) => i.kind === 'mark').length;
-  function writeProject(name, id, keepSameName, shop) {
+  function writeProject(name, id, keepSameName, shop, folder) {
     id = id || HP.uid();
     savedFor = id; savedJSON = null; // so the commit below does not look the project up before it is stored
     store.doc.name = name; store.doc.prj = id; store.commit();
     const all = projAll(), old = all.find((x) => x.id === id), doc = JSON.parse(JSON.stringify(store.doc)), tgt = shop !== undefined ? shop || '' : (old && old.shop) || HP.shop() || '';
-    // a project of the same name in the same shop is replaced (another shop's is not)
-    const ps = all.filter((x) => x.id !== id && (keepSameName || x.name !== name || (x.shop || '') !== tgt));
+    const fld = folder !== undefined ? folder || null : old ? dirOf(old) : null;
+    // a project of the same name in the same folder is replaced (one in another folder or shop is not)
+    const ps = all.filter((x) => x.id !== id && (keepSameName || x.name !== name || (x.shop || '') !== tgt || dirOf(x) !== fld));
     // version history: the save before this one goes first in the list of the last 10 (drawings only; the floor plan image is the project's)
     const versions = old ? [{ date: old.date, doc: old.doc }, ...(old.versions || [])].filter((v) => JSON.stringify(Object.assign({}, v.doc, { prj: id })) !== JSON.stringify(doc)).slice(0, Pn.VERSIONS) : [];
-    const entry = { id, name, date: Date.now(), doc, plan: hasPlanSrc() ? store.planSrc : null, versions, shop: tgt, by: (HP.seller() && HP.seller().name) || (old && old.by) || '' };
+    const entry = { id, name, date: Date.now(), doc, plan: hasPlanSrc() ? store.planSrc : null, versions, shop: tgt, folder: fld || undefined, by: (HP.seller() && HP.seller().name) || (old && old.by) || '' };
     ps.push(entry);
     let ok = LS.set('projects', ps);
     while (!ok && entry.versions.length) { entry.versions.pop(); ok = LS.set('projects', ps); } // storage full: the oldest versions go first
@@ -845,62 +902,123 @@
   /* ---------- the project window (2026-11-26) ----------
      One folder window for all project files, as in Windows or macOS: Åbn (Ctrl+O), Gem som (Ctrl+Shift+S, and Ctrl+S on a proposal
      that is not saved yet), Versionshistorik and the shop name in the top bar all open it.
-     · Folders: Seneste; Butikker › <shop> (one per shop with projects on this PC, the signed-in shop first) › <project>'s versions.
+     · Folders: Seneste; Butikker › <shop> (one per shop with projects on this PC, the signed-in shop first) › the seller's own folders
+       (Ny mappe, rename with F2, delete: what is in it moves up; drag projects and folders onto a folder, or Flyt til…) › <project>'s versions.
      · Address bar with back / forward / up and clickable folders; a search field that searches the open folder and those below it.
      · Projects in a list with sortable columns (Navn, Ændret, Sælger, Produkter); hover or select a row for its versions, rename and
        delete. Double-click or Enter opens (a folder: goes into it), arrows move, Backspace goes up, F2 renames, Delete deletes,
        Ctrl+F searches.
-     · Saving (mode 'save'): a name field and Gem in the foot; the project is saved in the open shop folder; picking a project fills
+     · Saving (mode 'save'): a name field and Gem in the foot; the project is saved in the open folder; picking a project fills
        its name, so Gem replaces it (after asking). */
   function explorer(o) {
     o = o || {};
     let mode = o.mode || 'open';
     const shopName = (no) => HP.shopProfile(no).name || (no ? t('Shop ', 'Butik ') + no : t('No shop', 'Ingen butik'));
     const shopsOf = () => { const m = new Map(); if (HP.shop()) m.set(HP.shop(), 0); projAll().forEach((p) => m.set(p.shop || '', (m.get(p.shop || '') || 0) + 1)); return [...m].sort((a, b) => (a[0] === HP.shop() ? -1 : b[0] === HP.shop() ? 1 : shopName(a[0]).localeCompare(shopName(b[0])))); };
-    // a folder: { k: 'root' } (Butikker), { k: 'shop', no }, { k: 'recent' }, { k: 'versions', no, id } (a project's saves)
-    let cur = o.at || (HP.shop() ? { k: 'shop', no: HP.shop() } : { k: 'root' }), back = [], fwd = [], q = '', sel = null, sort = { key: 'date', dir: -1 }, renaming = null;
-    const same = (a, b) => a.k === b.k && a.no === b.no && a.id === b.id;
+    // a folder: { k: 'root' } (Butikker), { k: 'shop', no }, { k: 'dir', no, id } (a folder of the seller's own), { k: 'recent' },
+    // { k: 'versions', no, id } (a project's saves)
+    let cur = o.at || (HP.shop() ? { k: 'shop', no: HP.shop() } : { k: 'root' }), back = [], fwd = [], q = '', sel = null, sort = { key: 'date', dir: -1 }, renaming = null, dragging = null;
+    const same = (a, b) => !!a && !!b && a.k === b.k && a.no === b.no && a.id === b.id;
     const projOfF = (f) => projAll().find((p) => p.id === f.id);
-    const label = (f) => (f.k === 'root' ? t('Shops', 'Butikker') : f.k === 'recent' ? t('Recent', 'Seneste') : f.k === 'versions' ? ((projOfF(f) || {}).name || '?') + ' · ' + t('versions', 'versioner') : shopName(f.no));
-    const parent = (f) => (f.k === 'versions' ? { k: 'shop', no: f.no } : f.k === 'shop' ? { k: 'root' } : null);
+    const dirById = (id, D) => (D || dirsAll()).find((d) => d.id === id);
+    // the folders directly in a shop's top level (pid null) or in a folder, by name
+    const kids = (no, pid, D) => { D = D || dirsAll(); return D.filter((d) => (d.shop || '') === (no || '') && dirParent(d, D) === (pid || null)).sort((a, b) => a.name.localeCompare(b.name, HP.locale())); };
+    // a folder and every folder below it
+    const below = (id, D) => { D = D || dirsAll(); const s = new Set([id]); let grew = true; while (grew) { grew = false; D.forEach((d) => { if (!s.has(d.id) && s.has(dirParent(d, D))) { s.add(d.id); grew = true; } }); } return s; };
+    // a shop's folders in tree order, with their depth
+    const flatDirs = (no, D) => { D = D || dirsAll(); const out = []; const walk = (pid, depth) => kids(no, pid, D).forEach((d) => { out.push({ d, depth }); walk(d.id, depth + 1); }); walk(null, 0); return out; };
+    const dirF = (d) => ({ k: 'dir', no: d.shop || '', id: d.id });
+    const at = (no, id) => (id ? { k: 'dir', no: no || '', id } : { k: 'shop', no: no || '' }); // a shop's top level or one of its folders
+    const label = (f) => (f.k === 'root' ? t('Shops', 'Butikker') : f.k === 'recent' ? t('Recent', 'Seneste') : f.k === 'versions' ? ((projOfF(f) || {}).name || '?') + ' · ' + t('versions', 'versioner')
+      : f.k === 'dir' ? (dirById(f.id) || {}).name || '?' : shopName(f.no));
+    const parent = (f) => (f.k === 'versions' ? at(f.no, dirOf(projOfF(f))) : f.k === 'dir' ? at(f.no, (() => { const d = dirById(f.id); return d ? dirParent(d) : null; })()) : f.k === 'shop' ? { k: 'root' } : null);
     const go = (f, keep) => { if (same(f, cur)) return; if (!keep) { back.push(cur); fwd = []; } cur = f; q = ''; search.value = ''; sel = null; renaming = null; draw(); if (document.activeElement !== nameIn) list.focus({ preventScroll: true }); }; // keys keep working
     const up = () => { const p = parent(cur); if (p) go(p); };
-    const saveShop = () => (cur.k === 'shop' || cur.k === 'versions' ? cur.no : HP.shop()); // where Gem puts the project
+    const inShop = () => cur.k === 'shop' || cur.k === 'dir'; // a folder that can hold projects and folders
+    const saveShop = () => (inShop() || cur.k === 'versions' ? cur.no : HP.shop()); // where Gem puts the project
+    const saveDir = () => (cur.k === 'dir' && dirById(cur.id) ? cur.id : cur.k === 'versions' ? dirOf(projOfF(cur)) : null);
+    const nIn = (no, id, D) => { const s = below(id, D); return projAll().filter((p) => (p.shop || '') === no && s.has(dirOf(p, D))).length; }; // projects in a folder and below
     // what the open folder holds; a search also looks in the folders below
     const rows = () => {
-      const all = projAll(), needle = q.trim().toLowerCase();
+      const all = projAll(), needle = q.trim().toLowerCase(), D = dirsAll();
       if (cur.k === 'versions') {
         const p = projOfF(cur); if (!p) return { folders: [], projects: [], versions: [] };
         return { folders: [], projects: [], versions: [{ date: p.date, doc: p.doc, latest: true, by: p.by }, ...(p.versions || [])], p };
       }
       const match = (p) => !needle || [p.name, p.by, shopName(p.shop)].some((x) => String(x || '').toLowerCase().includes(needle));
-      let projects = cur.k === 'recent' ? all.filter((p) => !HP.shop() || p.shop === HP.shop()).sort((a, b) => b.date - a.date).slice(0, 12)
-        : cur.k === 'shop' ? all.filter((p) => (p.shop || '') === cur.no) : needle ? all : [];
+      let projects, folders = [];
+      if (inShop()) {
+        const here = cur.k === 'dir' ? cur.id : null;
+        if (here && !dirById(here, D)) return { folders: [], projects: [] };
+        const scope = here ? below(here, D) : null, mine = all.filter((p) => (p.shop || '') === cur.no);
+        projects = needle ? mine.filter((p) => !scope || scope.has(dirOf(p, D))) : mine.filter((p) => dirOf(p, D) === here);
+        const ds = needle ? D.filter((d) => (d.shop || '') === cur.no && d.id !== here && (!scope || scope.has(d.id)) && d.name.toLowerCase().includes(needle)).sort((a, b) => a.name.localeCompare(b.name, HP.locale())) : kids(cur.no, here, D);
+        folders = ds.map((d) => ({ folder: dirF(d), d, n: nIn(cur.no, d.id, D), away: dirParent(d, D) !== here }));
+      } else {
+        projects = cur.k === 'recent' ? all.filter((p) => !HP.shop() || p.shop === HP.shop()).sort((a, b) => b.date - a.date).slice(0, 12) : needle ? all : [];
+        if (cur.k === 'root') folders = shopsOf().filter(([no]) => !needle || shopName(no).toLowerCase().includes(needle)).map(([no, n]) => ({ folder: { k: 'shop', no }, n }));
+      }
       projects = projects.filter(match);
       const k = sort.key, val = (p) => (k === 'name' ? p.name.toLowerCase() : k === 'by' ? String(p.by || '').toLowerCase() : k === 'n' ? nProducts(p.doc) : p.date);
       if (cur.k !== 'recent') projects.sort((a, b) => (val(a) < val(b) ? -1 : val(a) > val(b) ? 1 : 0) * sort.dir);
-      const folders = cur.k === 'root' ? shopsOf().filter(([no]) => !needle || shopName(no).toLowerCase().includes(needle)).map(([no, n]) => ({ folder: { k: 'shop', no }, n })) : [];
-      return { folders, projects };
+      return { folders, projects, D };
     };
+    /* moving: drag a project or a folder onto a folder (in the list, the tree or the address bar), or use Flyt til…; within the shop */
+    const itemShop = (it) => ((it.p ? it.p.shop : it.d.shop) || '');
+    const itemAt = (it, D) => (it.p ? dirOf(it.p, D) : dirParent(it.d, D));
+    const canMove = (it, f) => {
+      if (!it || !f || (f.k !== 'shop' && f.k !== 'dir') || (f.no || '') !== itemShop(it)) return false;
+      const D = dirsAll(), to = f.k === 'dir' ? f.id : null;
+      if (it.d && to && below(it.d.id, D).has(to)) return false; // not into itself or a folder below it
+      return itemAt(it, D) !== to;
+    };
+    function moveTo(it, f) {
+      if (!canMove(it, f)) return;
+      const D = dirsAll(), to = f.k === 'dir' ? f.id : null, where = label(f);
+      if (it.p) {
+        const all = projAll();
+        if (all.some((x) => x.id !== it.p.id && x.name === it.p.name && (x.shop || '') === itemShop(it) && dirOf(x, D) === to)) return HP.toast(t('A project called "{}" already exists in that folder.', 'Der findes allerede et projekt med navnet "{}" i den mappe.').replace('{}', it.p.name), { kind: 'warn' });
+        LS.set('projects', all.map((x) => (x.id === it.p.id ? Object.assign(x, { folder: to || undefined }) : x)));
+      } else {
+        if (kids(it.d.shop, to, D).some((x) => x.id !== it.d.id && x.name === it.d.name)) return HP.toast(t('A folder called "{}" already exists there.', 'Der findes allerede en mappe med navnet "{}" der.').replace('{}', it.d.name), { kind: 'warn' });
+        LS.set('folders', D.map((x) => (x.id === it.d.id ? Object.assign(x, { parent: to || undefined }) : x)));
+      }
+      HP.toast(t('Moved to {}', 'Flyttet til {}').replace('{}', where), { kind: 'ok', ms: 2000 });
+      sel = null; draw();
+    }
+    const moveMenu = (it, btn) => {
+      const D = dirsAll(), no = itemShop(it), r = btn.getBoundingClientRect(), skip = it.d ? below(it.d.id, D) : new Set();
+      HP.menu(r.left, r.bottom + 4, [{ head: t('Move to', 'Flyt til') },
+        { label: shopName(no), icon: 'store', disabled: !canMove(it, at(no, null)), fn: () => moveTo(it, at(no, null)) },
+        ...flatDirs(no, D).filter(({ d }) => !skip.has(d.id)).map(({ d, depth }) => ({ label: ' '.repeat(depth + 1) + d.name, icon: 'folder', disabled: !canMove(it, dirF(d)), fn: () => moveTo(it, dirF(d)) }))], btn);
+    };
+    const dragOf = (it) => ({ draggable: true, ondragstart: (e) => { if (renaming) return e.preventDefault(); dragging = it; e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', it.p ? it.p.name : it.d.name); } catch (x) { /* ignore */ } }, ondragend: () => { dragging = null; } });
+    const dropOn = (f) => ({ ondragover: (e) => { if (canMove(dragging, f)) { e.preventDefault(); e.dataTransfer.dropEffect = 'move'; e.currentTarget.classList.add('drop'); } },
+      ondragleave: (e) => e.currentTarget.classList.remove('drop'),
+      ondrop: (e) => { e.preventDefault(); e.currentTarget.classList.remove('drop'); const it = dragging; dragging = null; moveTo(it, f); } });
     // parts
     const tree = h('.fx-tree'), crumbs = h('.fx-crumbs'), list = h('.fx-list', { tabIndex: 0 }), foot = h('.fx-foot');
     const bBack = h('button.icon-btn', { title: t('Back', 'Tilbage'), onclick: () => { if (back.length) { fwd.push(cur); go(back.pop(), true); } } }, icon('chevron-left', 16));
     const bFwd = h('button.icon-btn', { title: t('Forward', 'Frem'), onclick: () => { if (fwd.length) { back.push(cur); go(fwd.pop(), true); } } }, icon('chevron-right', 16));
     const bUp = h('button.icon-btn', { title: t('Up one folder (Backspace)', 'Op en mappe (Backspace)'), onclick: up }, icon('arrow-up', 16));
+    const bNew = h('button.btn.fx-new', { title: t('New folder here (Ctrl+Alt+N)', 'Ny mappe her (Ctrl+Alt+N)'), onclick: () => newDir() }, icon('folder-plus', 15), t('New folder', 'Ny mappe'));
     const search = h('input.fx-search', { type: 'search', oninput: () => { q = search.value; sel = null; drawList(); } });
     const nameIn = h('input.fx-name-in', { value: store.doc.name || '', placeholder: t('Project name', 'Projektnavn'), onkeydown: (e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); doSave(); } } });
-    const treeRow = (f, ic, txt, n, depth) => h('button.fx-node' + (same(f, cur) || (cur.k === 'versions' && f.k === 'shop' && f.no === cur.no) ? '.on' : ''), { style: { paddingLeft: 10 + depth * 16 + 'px' }, onclick: () => go(f) },
+    const treeRow = (f, ic, txt, n, depth, on) => h('button.fx-node' + (on ? '.on' : ''), Object.assign({ style: { paddingLeft: 10 + depth * 16 + 'px' }, onclick: () => go(f) }, dropOn(f)),
       icon(ic, 15), h('span.fx-node-t', null, txt), n != null ? h('span.fx-n', null, String(n)) : null);
     function drawTree() {
-      tree.replaceChildren(treeRow({ k: 'recent' }, 'history', t('Recent', 'Seneste'), null, 0),
-        treeRow({ k: 'root' }, cur.k === 'recent' ? 'folder' : 'folder-open', t('Shops', 'Butikker'), null, 0),
-        ...shopsOf().map(([no, n]) => treeRow({ k: 'shop', no }, 'store', shopName(no), n, 1))); // the signed-in shop first
+      const D = dirsAll(), here = cur.k === 'versions' ? parent(cur) : cur, open = new Set(); // the folders on the way to the open one show open
+      for (let f = here; f && f.k === 'dir'; f = parent(f)) open.add(f.id);
+      tree.replaceChildren(treeRow({ k: 'recent' }, 'history', t('Recent', 'Seneste'), null, 0, same(here, { k: 'recent' })),
+        treeRow({ k: 'root' }, cur.k === 'recent' ? 'folder' : 'folder-open', t('Shops', 'Butikker'), null, 0, same(here, { k: 'root' })),
+        ...shopsOf().flatMap(([no, n]) => [treeRow({ k: 'shop', no }, 'store', shopName(no), n, 1, same(here, { k: 'shop', no })), // the signed-in shop first
+          ...flatDirs(no, D).map(({ d, depth }) => treeRow(dirF(d), open.has(d.id) ? 'folder-open' : 'folder', d.name, null, depth + 2, same(here, dirF(d))))]));
     }
     function drawBar() {
-      bBack.disabled = !back.length; bFwd.disabled = !fwd.length; bUp.disabled = !parent(cur);
+      bBack.disabled = !back.length; bFwd.disabled = !fwd.length; bUp.disabled = !parent(cur); bNew.disabled = !inShop();
       const path = []; for (let f = cur; f; f = parent(f)) path.unshift(f);
       crumbs.replaceChildren(icon(cur.k === 'recent' ? 'history' : cur.k === 'versions' ? 'file' : 'folder', 15), ...path.flatMap((f, i) => [i ? h('span.fx-sep', null, icon('chevron-right', 13)) : null,
-        h('button.fx-crumb' + (i === path.length - 1 ? '.on' : ''), { onclick: () => go(f) }, label(f))]).filter(Boolean));
+        h('button.fx-crumb' + (i === path.length - 1 ? '.on' : ''), Object.assign({ onclick: () => go(f) }, dropOn(f)), label(f))]).filter(Boolean));
       search.placeholder = t('Search in {}', 'Søg i {}').replace('{}', label(cur)); search.disabled = cur.k === 'versions';
     }
     const col = (key, txt) => h('button.fx-col' + (sort.key === key ? '.on' : ''), { onclick: () => { sort = { key, dir: sort.key === key ? -sort.dir : key === 'date' ? -1 : 1 }; drawList(); } },
@@ -909,17 +1027,17 @@
     const isSel = (r) => sel && ((sel.p && r.p && sel.p.id === r.p.id) || (sel.folder && r.folder && same(sel.folder, r.folder)) || (sel.v && r.v && sel.v === r.v));
     const pick = (r) => { sel = r; if (mode === 'save' && r.p) nameIn.value = r.p.name; drawList(); };
     const enter = (r) => { if (r.folder) return go(r.folder); if (r.v) return openV(r); if (mode === 'save') { nameIn.value = r.p.name; return doSave(); } openIt(r.p); };
-    function nameCell(p) {
-      if (renaming === p.id) {
-        const inp = h('input.fx-rename', { value: p.name, onclick: (e) => e.stopPropagation(), ondblclick: (e) => e.stopPropagation(),
-          onkeydown: (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); rename(p, inp.value); } else if (e.key === 'Escape') { e.preventDefault(); renaming = null; drawList(); list.focus(); } },
-          onblur: () => { if (renaming === p.id) rename(p, inp.value); } });
-        setTimeout(() => { inp.focus(); inp.select(); }, 0); return inp;
-      }
-      return h('span.fx-ellip', null, p.name);
+    // a name being changed in place (F2): Enter or leaving the field keeps it, Esc goes back
+    function renField(key, value, done) {
+      const inp = h('input.fx-rename', { value, onclick: (e) => e.stopPropagation(), ondblclick: (e) => e.stopPropagation(),
+        onkeydown: (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); done(inp.value); } else if (e.key === 'Escape') { e.preventDefault(); renaming = null; drawList(); list.focus(); } },
+        onblur: () => { if (renaming === key) done(inp.value); } });
+      setTimeout(() => { inp.focus(); inp.select(); }, 0); return inp;
     }
+    const nameCell = (p) => (renaming === p.id ? renField(p.id, p.name, (v) => rename(p, v)) : h('span.fx-ellip', null, p.name));
+    const dirCell = (d) => (renaming === 'd:' + d.id ? renField('d:' + d.id, d.name, (v) => renameDir(d, v)) : h('span.fx-ellip', null, d.name));
     function drawList() {
-      const r = rows(), showShop = cur.k === 'root' || cur.k === 'recent';
+      const r = rows(), showShop = cur.k === 'root' || cur.k === 'recent', here = cur.k === 'dir' ? cur.id : null;
       const head = h('.fx-head', null, h('span'), col('name', t('Name', 'Navn')), col('date', t('Modified', 'Ændret')), col('by', t('Seller', 'Sælger')), col('n', t('Products', 'Produkter')), h('span'));
       if (cur.k === 'versions') {
         flat = r.versions.map((v) => ({ v, p: undefined, proj: r.p }));
@@ -932,24 +1050,39 @@
           h('p.fx-note', null, t('The last {} saves are kept. Opening an older one does not change anything until you save.', 'De sidste {} gemninger gemmes. At åbne en ældre ændrer intet, før du gemmer.').replace('{}', Pn.VERSIONS + 1)));
         return drawFoot(r);
       }
-      flat = [...r.folders.map((f) => ({ folder: f.folder })), ...r.projects.map((p) => ({ p }))];
+      // where a search result lies, when it is not directly in the open folder
+      const placeOf = (p) => { if (!q.trim() || !inShop()) return null; const d = dirOf(p, r.D); return d === here ? null : d ? dirById(d, r.D).name : shopName(p.shop); };
+      flat = [...r.folders.map((f) => ({ folder: f.folder, d: f.d })), ...r.projects.map((p) => ({ p }))];
       list.replaceChildren(head,
-        ...r.folders.map(({ folder, n }) => h('.fx-row.fx-dir' + (isSel({ folder }) ? '.sel' : ''), { ondblclick: () => go(folder), onclick: () => pick({ folder }) },
-          h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, label(folder), folder.no === HP.shop() ? h('span.ptag', null, t('your shop', 'din butik')) : null),
-          h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + t('projects', 'projekter')), h('span'))),
+        ...r.folders.map(({ folder, n, d, away }) => {
+          const it = { folder, d };
+          if (!d) return h('.fx-row.fx-dir' + (isSel(it) ? '.sel' : ''), Object.assign({ ondblclick: () => go(folder), onclick: () => pick(it) }, dropOn(folder)), // a shop
+            h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, label(folder), folder.no === HP.shop() ? h('span.ptag', null, t('your shop', 'din butik')) : null),
+            h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + t('projects', 'projekter')), h('span'));
+          return h('.fx-row.fx-dir' + (isSel(it) ? '.sel' : ''), Object.assign({ ondblclick: () => go(folder), onclick: () => pick(it) }, dragOf({ d }), dropOn(folder)),
+            h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, dirCell(d), away ? h('span.ptag', null, (() => { const pa = dirParent(d, r.D); return pa ? dirById(pa, r.D).name : shopName(d.shop); })()) : null),
+            h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + (n === 1 ? t('project', 'projekt') : t('projects', 'projekter'))),
+            h('span.fx-acts', null,
+              h('button.icon-btn', { title: t('Move to…', 'Flyt til…'), onclick: (e) => { e.stopPropagation(); moveMenu({ d }, e.currentTarget); } }, icon('folder-input', 14)),
+              h('button.icon-btn', { title: t('Rename (F2)', 'Omdøb (F2)'), onclick: (e) => { e.stopPropagation(); renaming = 'd:' + d.id; drawList(); } }, icon('edit', 14)),
+              h('button.icon-btn', { title: t('Delete the folder', 'Slet mappen'), onclick: (e) => { e.stopPropagation(); delDir(d); } }, icon('trash', 14))));
+        }),
         ...r.projects.map((p) => {
-          const open = p.id === store.doc.prj, nv = (p.versions || []).length;
-          return h('.fx-row' + (isSel({ p }) ? '.sel' : '') + (open ? '.cur' : ''), { ondblclick: () => enter({ p }), onclick: () => pick({ p }) },
+          const open = p.id === store.doc.prj, nv = (p.versions || []).length, place = placeOf(p);
+          return h('.fx-row' + (isSel({ p }) ? '.sel' : '') + (open ? '.cur' : ''), Object.assign({ ondblclick: () => enter({ p }), onclick: () => pick({ p }) }, dragOf({ p })),
             h('span.fx-ic.file', null, icon('file', 17)),
-            h('span.fx-name', null, nameCell(p), showShop ? h('span.ptag', null, shopName(p.shop)) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
+            h('span.fx-name', null, nameCell(p), showShop ? h('span.ptag', null, shopName(p.shop)) : null, place ? h('span.ptag', null, place) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
             h('span.fx-mut', null, when(p.date)), h('span.fx-mut', null, p.by || '–'), h('span.fx-mut', null, String(nProducts(p.doc))),
             h('span.fx-acts', null,
               nv ? h('button.icon-btn', { title: t('Version history', 'Versionshistorik') + ' (' + (nv + 1) + ')', onclick: (e) => { e.stopPropagation(); go({ k: 'versions', no: p.shop || '', id: p.id }); } }, icon('history', 14)) : null,
+              h('button.icon-btn', { title: t('Move to…', 'Flyt til…'), onclick: (e) => { e.stopPropagation(); moveMenu({ p }, e.currentTarget); } }, icon('folder-input', 14)),
               h('button.icon-btn', { title: t('Rename (F2)', 'Omdøb (F2)'), onclick: (e) => { e.stopPropagation(); renaming = p.id; drawList(); } }, icon('edit', 14)),
               h('button.icon-btn', { title: t('Delete', 'Slet'), onclick: (e) => { e.stopPropagation(); del(p); } }, icon('trash', 14)),
               mode === 'open' && !open ? h('button.btn.sm', { onclick: (e) => { e.stopPropagation(); openIt(p); } }, t('Open', 'Åbn')) : null));
         }));
-      if (!flat.length) list.append(h('.fx-empty', null, q ? t('Nothing matches "{}" here.', 'Intet matcher "{}" her.').replace('{}', q) : cur.k === 'root' ? t('No shops with projects yet.', 'Ingen butikker med projekter endnu.') : mode === 'save' ? t('No projects here yet. Give the project a name below.', 'Ingen projekter her endnu. Giv projektet et navn nedenfor.') : t('No projects in this folder yet. Save one with Filer → Save.', 'Ingen projekter i denne mappe endnu. Gem et med Filer → Gem.')));
+      if (!flat.length) list.append(h('.fx-empty', null, q ? t('Nothing matches "{}" here.', 'Intet matcher "{}" her.').replace('{}', q) : cur.k === 'root' ? t('No shops with projects yet.', 'Ingen butikker med projekter endnu.')
+        : cur.k === 'dir' ? t('This folder is empty. Save a project here, or drag projects onto it.', 'Mappen er tom. Gem et projekt her, eller træk projekter hen på den.')
+        : mode === 'save' ? t('No projects here yet. Give the project a name below.', 'Ingen projekter her endnu. Giv projektet et navn nedenfor.') : t('No projects in this folder yet. Save one with Filer → Save.', 'Ingen projekter i denne mappe endnu. Gem et med Filer → Gem.')));
       const s = list.querySelector('.fx-row.sel'); if (s) s.scrollIntoView({ block: 'nearest' });
       drawFoot(r);
     }
@@ -958,8 +1091,9 @@
       const status = h('.fx-status', null, cur.k === 'versions' ? nv + ' ' + t('saves', 'gemninger')
         : (nf ? nf + ' ' + (nf === 1 ? t('folder', 'mappe') : t('folders', 'mapper')) + (n ? ' · ' : '') : '') + (n || !nf ? n + ' ' + (n === 1 ? t('project', 'projekt') : t('projects', 'projekter')) : '') + (q ? ' · ' + t('search', 'søgning') : ''));
       if (mode === 'save') {
+        const sd = saveDir();
         foot.replaceChildren(h('label.fx-savename', null, h('span', null, t('Name', 'Navn')), nameIn),
-          h('span.fx-where', null, icon('store', 13), t('in {}', 'i {}').replace('{}', shopName(saveShop()))), h('.spacer'),
+          h('span.fx-where', null, icon(sd ? 'folder' : 'store', 13), t('in {}', 'i {}').replace('{}', sd ? label({ k: 'dir', id: sd }) : shopName(saveShop()))), h('.spacer'),
           h('button.btn', { onclick: () => (o.mode === 'save' ? close() : setMode('open')) }, t('Cancel', 'Annuller')),
           h('button.btn.primary', { onclick: doSave }, icon('download', 14), t('Save', 'Gem')));
       } else {
@@ -971,23 +1105,24 @@
       }
     }
     function draw() { drawTree(); drawBar(); drawList(); }
-    const setMode = (m) => { mode = m; titleEl.textContent = titleOf(); if (cur.k === 'versions' && m === 'save') go({ k: 'shop', no: cur.no }); else drawList(); if (m === 'save') setTimeout(() => { nameIn.focus(); nameIn.select(); }, 20); };
+    const setMode = (m) => { mode = m; titleEl.textContent = titleOf(); if (cur.k === 'versions' && m === 'save') go(parent(cur)); else drawList(); if (m === 'save') setTimeout(() => { nameIn.focus(); nameIn.select(); }, 20); };
     const titleOf = () => (mode === 'save' ? (store.doc.prj ? t('Save as', 'Gem som') : t('Save proposal', 'Gem tilbud')) : t('Open project', 'Åbn projekt'));
     const openIt = (p) => { close(); Pn.openProject(p); };
     const openV = (row) => { if (mode !== 'open') return; close(); if (row.v.latest) Pn.openProject(row.proj); else openVersion(row.proj, row.v); };
-    // save: in the open shop folder; a project of that name there is replaced after asking (keeping its versions)
+    // save: in the open folder; a project of that name there is replaced after asking (keeping its versions)
     function doSave() {
       const name = nameIn.value.trim(); if (!name) return nameIn.focus();
-      const shop = saveShop(), same = projAll().find((x) => x.name === name && (x.shop || '') === (shop || ''));
-      const done = () => { if (writeProject(name, same ? same.id : null, false, shop)) close(); };
-      if (same && same.id !== store.doc.prj) HP.confirm(t('A project called "{}" already exists. Replace it?', 'Der findes allerede et projekt med navnet "{}". Erstat det?').replace('{}', name), t('Replace', 'Erstat'), done);
+      const shop = saveShop(), dir = saveDir(), D = dirsAll(), twin = projAll().find((x) => x.name === name && (x.shop || '') === (shop || '') && dirOf(x, D) === dir);
+      const done = () => { if (writeProject(name, twin ? twin.id : null, false, shop, dir)) close(); };
+      if (twin && twin.id !== store.doc.prj) HP.confirm(t('A project called "{}" already exists. Replace it?', 'Der findes allerede et projekt med navnet "{}". Erstat det?').replace('{}', name), t('Replace', 'Erstat'), done);
       else done();
     }
-    // rename a project (F2): its file and, if it is open, the proposal's name; names are unique in a shop
+    // rename a project (F2): its file and, if it is open, the proposal's name; names are unique in a folder
     function rename(p, v) {
       const name = String(v || '').trim(); renaming = null;
       if (!name || name === p.name) return drawList();
-      if (projAll().some((x) => x.id !== p.id && x.name === name && (x.shop || '') === (p.shop || ''))) { HP.toast(t('A project called "{}" already exists in this shop.', 'Der findes allerede et projekt med navnet "{}" i denne butik.').replace('{}', name), { kind: 'warn' }); return drawList(); }
+      const D = dirsAll();
+      if (projAll().some((x) => x.id !== p.id && x.name === name && (x.shop || '') === (p.shop || '') && dirOf(x, D) === dirOf(p, D))) { HP.toast(t('A project called "{}" already exists in that folder.', 'Der findes allerede et projekt med navnet "{}" i den mappe.').replace('{}', name), { kind: 'warn' }); return drawList(); }
       LS.set('projects', projAll().map((x) => (x.id === p.id ? Object.assign(x, { name, doc: Object.assign({}, x.doc, { name }) }) : x)));
       if (store.doc.prj === p.id) { store.doc.name = name; store.commit(); savedFor = undefined; HP.emit('doc'); }
       sel = { p: projAll().find((x) => x.id === p.id) }; drawList(); list.focus();
@@ -995,11 +1130,44 @@
     const del = (p) => HP.confirm(t('Delete the project "{}"?', 'Slet projektet "{}"?').replace('{}', p.name), t('Delete', 'Slet'), () => {
       LS.set('projects', projAll().filter((x) => x.id !== p.id)); if (p.id === store.doc.prj) { delete store.doc.prj; syncSaved(); HP.emit('doc'); } sel = null; draw();
     });
+    // a new folder in the open one, named in place straight away
+    function newDir() {
+      if (!inShop()) return;
+      const D = dirsAll(), here = cur.k === 'dir' ? cur.id : null, base = t('New folder', 'Ny mappe');
+      let name = base, i = 2; while (kids(cur.no, here, D).some((d) => d.name === name)) name = base + ' ' + i++;
+      const d = { id: HP.uid(), name, shop: cur.no, parent: here || undefined };
+      D.push(d); LS.set('folders', D);
+      q = ''; search.value = ''; sel = { folder: dirF(d), d }; renaming = 'd:' + d.id; draw();
+    }
+    function renameDir(d, v) {
+      const name = String(v || '').trim().replace(/[\\/]+/g, ' '); renaming = null;
+      const D = dirsAll();
+      if (name && name !== d.name) {
+        if (kids(d.shop, dirParent(d, D), D).some((x) => x.id !== d.id && x.name === name)) HP.toast(t('A folder called "{}" already exists there.', 'Der findes allerede en mappe med navnet "{}" der.').replace('{}', name), { kind: 'warn' });
+        else LS.set('folders', D.map((x) => (x.id === d.id ? Object.assign(x, { name }) : x)));
+      }
+      sel = { folder: dirF(d), d: dirById(d.id) }; draw(); list.focus();
+    }
+    // deleting a folder deletes no projects: what is in it moves up to the folder it lay in
+    const delDir = (d) => {
+      const D = dirsAll(), pa = dirParent(d, D), n = projAll().filter((p) => dirOf(p, D) === d.id).length + kids(d.shop, d.id, D).length;
+      const gone = () => {
+        const D2 = dirsAll();
+        LS.set('folders', D2.filter((x) => x.id !== d.id).map((x) => (x.parent === d.id ? Object.assign(x, { parent: pa || undefined }) : x)));
+        LS.set('projects', projAll().map((x) => (x.folder === d.id ? Object.assign(x, { folder: pa || undefined }) : x)));
+        sel = null; if (cur.k === 'dir' && !dirById(cur.id)) { cur = at(d.shop, pa); back = back.filter((f) => f.k !== 'dir' || dirById(f.id)); fwd = []; }
+        draw();
+      };
+      if (!n) return gone(); // an empty folder goes without asking
+      HP.confirm(t('Delete the folder "{}"? What is in it moves up to {}.', 'Slet mappen "{}"? Det, der ligger i den, flyttes op i {}.').replace('{}', d.name).replace('{}', pa ? dirById(pa, D).name : shopName(d.shop)), t('Delete', 'Slet'), gone);
+    };
     // keyboard, as in a folder window
     const onKey = (e) => {
       if (e.target.classList.contains('fx-rename')) return;
       const inField = e.target === search || e.target === nameIn;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); return mode === 'save' ? doSave() : setMode('save'); } // Ctrl+S in the window: save here
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); if (!search.disabled) { search.focus(); search.select(); } return; }
+      if ((e.ctrlKey || e.metaKey) && e.altKey && e.code === 'KeyN') { e.preventDefault(); return newDir(); } // (Ctrl+Shift+N is the browser's own)
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
         if (e.target === nameIn) return; e.preventDefault(); if (!flat.length) return;
         const i = flat.findIndex(isSel); pick(flat[Math.max(0, Math.min(flat.length - 1, i < 0 ? 0 : i + (e.key === 'ArrowDown' ? 1 : -1)))]); return;
@@ -1008,10 +1176,12 @@
       if (inField) return;
       if (e.key === 'Backspace') { e.preventDefault(); up(); }
       else if (e.key === 'F2' && sel && sel.p) { e.preventDefault(); renaming = sel.p.id; drawList(); }
+      else if (e.key === 'F2' && sel && sel.d) { e.preventDefault(); renaming = 'd:' + sel.d.id; drawList(); }
       else if (e.key === 'Delete' && sel && sel.p) { e.preventDefault(); del(sel.p); }
+      else if (e.key === 'Delete' && sel && sel.d) { e.preventDefault(); delDir(sel.d); }
     };
     const body = h('.fx', { onkeydown: onKey },
-      h('.fx-bar', null, h('.fx-nav', null, bBack, bFwd, bUp), crumbs, h('label.fx-searchbox', null, icon('search', 14), search)),
+      h('.fx-bar', null, h('.fx-nav', null, bBack, bFwd, bUp), crumbs, bNew, h('label.fx-searchbox', null, icon('search', 14), search)),
       h('.fx-main', null, tree, list), foot);
     const close = HP.modal({ title: titleOf(), size: 'lg.fxw', flush: true, body });
     const titleEl = body.closest('.modal').querySelector('.modal-head h2');
@@ -1019,7 +1189,8 @@
     setTimeout(() => (mode === 'save' ? (nameIn.focus(), nameIn.select()) : list.focus()), 40);
   }
   Pn.projects = () => explorer({ mode: 'open' });
-  Pn.saveAs = () => explorer({ mode: 'save' });
+  // the top bar's name field may still be being typed in: take its name first, so the window shows it
+  Pn.saveAs = () => { if (document.activeElement && document.activeElement.classList.contains('docname')) document.activeElement.blur(); explorer({ mode: 'save' }); };
   // a project's versions: its folder in the project window
   Pn.versions = (p) => {
     p = p || projOf(store.doc.prj); if (!p) return HP.toast(t('Save the proposal as a project first.', 'Gem tilbuddet som projekt først.'), { kind: 'warn' });
@@ -1191,38 +1362,33 @@
      Right-click a row that is part of the selection: the menu for the whole selection, as on the canvas. Alt+1 or Oversigt in the
      top bar; open by default. */
   let layersEl = null;
-  Pn.layersOpen = () => !!(layersEl && !layersEl.hidden);
-  Pn.layers = (on) => {
-    if (!layersEl) buildLayers();
-    layersEl.hidden = on == null ? !layersEl.hidden : !on;
-    LS.set('layersShown', !layersEl.hidden);
-    if (!layersEl.hidden) drawLayers();
-    HP.emit('layers');
-  };
+  Pn.layersOpen = () => !!(rpEl && !rpEl.hidden);
+  // Oversigt now lives in the right panel (Pn.rpanel): Alt+1 and the top bar button show or hide the panel
+  Pn.layers = (on) => Pn.rpanel(on);
   let drawLayers = () => {};
+  // a side panel section's header folds it up or out when clicked anywhere (buttons in it keep their own job), or with Enter / Space
+  const foldHead = (k) => ({ tabIndex: 0, role: 'button', title: t('Fold up / out', 'Fold sammen / ud'),
+    onclick: (e) => { if (!e.target.closest('button, input, label')) Pn.rpFold(k); },
+    onkeydown: (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target === e.currentTarget) { e.preventDefault(); Pn.rpFold(k); } } });
   function buildLayers() {
     const list = h('.ly-list'), count = h('span.ly-n');
-    const onlyProducts = h('input', { type: 'checkbox', checked: LS.get('layersProducts', false), onchange: () => { LS.set('layersProducts', onlyProducts.checked); drawLayers(); } });
     layersEl = h('aside#layers', { hidden: true },
-      h('.ly-head', null, icon('layers', 15), h('b', null, t('Overview', 'Oversigt')), count, h('label.check.ly-only', { title: t('Show products only', 'Vis kun produkter') }, onlyProducts, h('span', null, t('Products', 'Produkter'))),
-        h('button.icon-btn.sm', { title: t('Close (Alt+1)', 'Luk (Alt+1)'), onclick: () => Pn.layers(false) }, icon('x', 14))),
+      h('.ly-head.rp-tog', foldHead('ov'), icon('layers', 15), h('b', null, t('Overview', 'Oversigt')), count, h('span.rp-chev.ly-fold', null, icon('down', 12))),
       list);
-    document.getElementById('main').append(layersEl);
+    // docked in the right panel's first section (buildRPanel)
     let anchorRow = null, hover = null;
     const KIND = { text: ['Text', 'Tekst', 'text'], prices: ['Price list', 'Prisliste', 'tag'], legend: ['Legend', 'Signaturforklaring', 'tag'], plan: ['Floor plan', 'Plantegning', 'plan'], zone: ['Room', 'Rum', 'page'], run: ['Cable run', 'Kabeltræk', 'cable'] };
     drawLayers = () => {
-      if (!layersEl || layersEl.hidden) return;
+      if (!layersEl || !rpEl || rpEl.hidden || rpEl.classList.contains('fold-ov')) return;
       const d = store.doc, rows = [], seenMk = new Set(), prices = C().priceRows();
       const priceOfKey = new Map(prices.list.map((r) => [r.key, r]));
       d.items.slice().reverse().forEach((it) => {
         if (it.kind === 'mark') {
           if (seenMk.has(it.k)) return; seenMk.add(it.k);
           const all = d.items.filter((x) => x.kind === 'mark' && x.k === it.k), p = it.k[0] !== '@' && cat.get(it.k);
-          if (onlyProducts.checked && !p) return;
           return rows.push({ ids: all.map((x) => x.id), it, mark: true, p, label: C().markTitle(it.k), qty: all.length, html: C().markHtml(it.k) });
         }
         if (it.kind === 'product') { const p = cat.get(it.pid); return rows.push({ ids: [it.id], it, p, label: p ? p.brand + ' ' + C().cardName(p, it) : it.pid }); }
-        if (onlyProducts.checked) return;
         const k = KIND[it.kind] || ['Item', 'Element', 'page'];
         const sub = it.kind === 'text' ? (it.title || it.body || '').split('\n')[0] : it.kind === 'zone' ? it.name || '' : '';
         rows.push({ ids: [it.id], it, other: true, label: t(k[0], k[1]) + (sub ? ': ' + sub : ''), ic: k[2] });
@@ -1241,7 +1407,7 @@
           h('span.ly-th', null, thumb),
           h('span.ly-name', { title: r.label + (p && (p.sku || C().skuOf(it)) ? ' · ' + (C().skuOf(it) || p.sku) : '') },
             h('b', null, r.label), h('small', null, [r.mark ? r.qty + ' ' + t('marks', 'mærker') : null, v ? v.label : null, it.sy ? 'system' : null, p && p.gone ? t('discontinued', 'udgået') : null, it.hid ? t('hidden', 'skjult') : it.np ? t('not priced', 'ikke i pris') : null].filter(Boolean).join(' · '))),
-          p && !r.mark ? h('button.ly-price' + (pr && pr.custom ? '.custom' : ''), { title: t('Edit prices for this line', 'Rediger priser for denne linje'), onclick: (e) => { e.stopPropagation(); Pn.projectPrices(key); } }, priced && pr && !pr.noPrice ? HP.money(pr.price) : '–') : h('span'),
+          p && !r.mark ? h('button.ly-price' + (pr && pr.custom ? '.custom' : ''), { title: t('Edit prices for this line', 'Rediger priser for denne linje'), onclick: (e) => { e.stopPropagation(); Pn.priceLine(key); } }, priced && pr && !pr.noPrice ? HP.money(pr.price) : '–') : h('span'),
           !['plan', 'prices', 'legend'].includes(it.kind) ? h('button.icon-btn.sm.ly-hide' + (r.ids.every((id) => store.item(id).hid) ? '.off' : ''), { title: r.ids.every((id) => store.item(id).hid) ? t('Hidden (not drawn, printed or priced): click to show', 'Skjult (tegnes, printes og prissættes ikke): klik for at vise') : t('Hide: not drawn, printed or priced while hidden', 'Skjul: tegnes, printes og prissættes ikke, mens den er skjult'),
             onclick: (e) => { e.stopPropagation(); C().setHidden(r.ids, !r.ids.every((id) => store.item(id).hid)); } }, icon(r.ids.every((id) => store.item(id).hid) ? 'eyeoff' : 'eye', 13)) : h('span'),
           p ? h('button.icon-btn.sm.ly-np' + (it.np ? '' : '.on'), { title: it.np ? t('Not in the price list: click to count it', 'Ikke i prislisten: klik for at tælle den med') : t('In the price list: click to leave it out', 'I prislisten: klik for at udelade den'),
@@ -1326,8 +1492,11 @@
     for (let k = 0; left > 0 && k < order.length * 2; k++) { const i = order[k % order.length], room = Math.floor(weights[i] - out[i]); if (room > 0) { const add = Math.min(room, left); out[i] += add; left -= add; } }
     return out;
   };
-  Pn.projectPrices = (focusKey) => {
-    const d = store.doc;
+  /* opts.into: draw the editor into that element (the right panel) instead of a dialog: compact lines (click one to edit its
+     price and discount), the totals with the extra discount; returns { draw, focus(key) }. */
+  Pn.projectPrices = (focusKey, opts) => {
+    const compact = !!(opts && opts.into);
+    let d = store.doc, body = null; // the dialog's body, or the panel's element
     const pr = () => (d.pr = d.pr || { l: {} }, d.pr.l = d.pr.l || {}, d.pr);
     const num = (v) => { const s = String(v).trim().replace(/\s|kr\.?|,-|%/g, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.'); return s === '' ? null : +s; };
     const fmt = (n, dec) => (n == null ? '' : String(Math.round(n * (dec ? 10 : 100)) / (dec ? 10 : 100)).replace('.', ','));
@@ -1387,12 +1556,14 @@
     const selectRow = (k) => { selKey = k; table.querySelectorAll('.pp-row').forEach((r) => r.classList.toggle('sel', r.dataset.key === k)); };
     const pctOff = (part, whole) => (whole > 0 ? Math.round(part / whole * 1000) / 10 : 0);
     function draw() {
+      d = store.doc;
       const R = C().priceRows(), L = (d.pr && d.pr.l) || {}, keys = R.list.map((r) => r.key);
       if (selKey && !keys.includes(selKey)) selKey = null;
       const nextOf = (k, cls) => (dir) => { const i = keys.indexOf(k) + dir; return i >= 0 && i < keys.length ? '.pp-row[data-key="' + CSS.escape(keys[i]) + '"] input.' + cls : null; };
       const active = document.activeElement && body.contains(document.activeElement) ? document.activeElement : null;
       const keep = active && active.closest('.pp-row') ? '.pp-row[data-key="' + CSS.escape(active.closest('.pp-row').dataset.key) + '"] input.' + active.className : active && active.matches('input.ta, input.tp') ? 'input.' + active.className : null;
       table.textContent = '';
+      if (compact) return drawCompact(R, L, keys, nextOf, keep);
       table.append(h('.pp-row.head', null, h('span'), h('span', null, t('Product', 'Produkt')), h('span.n', null, t('Qty', 'Antal')), h('span.n', null, t('Normal price', 'Normalpris')),
         h('span.n', null, t('Unit price', 'Enhedspris')), h('span.n', null, t('Discount kr', 'Rabat kr.')), h('span.n', null, t('Discount %', 'Rabat %')), h('span.n', null, t('Amount', 'Beløb')), h('span')));
       if (!R.list.length) table.append(h('.muted.pp-empty', null, t('No products in the price list yet.', 'Ingen produkter i prislisten endnu.')));
@@ -1439,7 +1610,45 @@
         R.saving > 0 ? h('.pp-srow.pp-save', null, h('span', null, t('The customer saves (of the normal price)', 'Kunden sparer (af normalprisen)')), h('span', null, fmt(pctOff(R.saving, normal), 1) + ' %'), h('b', null, HP.money(R.saving))) : null].filter(Boolean));
       if (keep) setTimeout(() => focusIn(keep));
     }
-    const body = h('.pp', null, h('p.muted.pp-intro', null, t('For this proposal only: the catalogue prices are not changed. Change one field and the rest follows. The price list, the cover, the customer\'s page and the order lines follow too.', 'Kun for dette tilbud: katalogets priser ændres ikke. Ændr ét felt, så følger resten med. Prislisten, forsiden, kundens side og ordrelinjerne følger også med.')), acts, table, sum);
+    // the right panel's version: one line per row (name, quantity × price, amount); the selected line opens its three fields
+    function drawCompact(R, L, keys, nextOf, keep) {
+      if (!R.list.length) table.append(h('.muted.pp-empty', null, t('No products in the price list yet.', 'Ingen produkter i prislisten endnu.')));
+      R.list.forEach((r) => {
+        const o = L[r.key] || {}, unit = r.cableM ? ' / m' : '', g = gross(r), camp = isCamp(r), off = pctOff(r.base * r.qty - r.amount, r.base * r.qty), open = r.key === selKey;
+        const row = h('.ppc-row' + (r.custom ? '.custom' : '') + (open ? '.sel' : ''), { data: { key: r.key }, onclick: (e) => { if (e.target.closest('input, button')) return; selKey = open ? null : r.key; draw(); if (!open) setTimeout(() => focusIn('.ppc-row[data-key="' + CSS.escape(r.key) + '"] input.up')); } },
+          h('.ppc-top', null, h('span.pp-img', null, r.img ? HP.imgEl(r.img, 'thumb') : null),
+            h('span.ppc-name', null, h('b', null, r.name), h('small', null, (r.cableM ? r.qty + ' m' : r.qty + ' × ') + (r.cableM ? ' × ' : '') + HP.money(g / (r.qty || 1)) + unit + (camp ? ' · ' + t('campaign', 'kampagne') : '') + (r.sys ? ' · system' : ''))),
+            h('span.ppc-amt', null, r.was || off > 0 ? h('s', null, HP.money(r.base * r.qty)) : null, h('b', null, HP.money(r.amount)), off > 0 ? h('em.pp-off', null, '−' + fmt(off, 1) + ' %') : null)),
+          open ? h('.ppc-edit', null,
+            h('label', null, h('span', null, t('Unit price', 'Enhedspris')), field('up', o.p != null ? o.p : null, fmt(r.list), (v) => { if (o.d && !o.r && g) setLine(r.key, { d: undefined, r: r.ldisc / g * 100 }); setLine(r.key, { p: v == null || v === r.list ? undefined : v }); commit(); },
+              { key: r.key, next: nextOf(r.key, 'up'), title: t('Unit price for this proposal (empty: the website price, ', 'Enhedspris i dette tilbud (tom: hjemmesidens pris, ') + HP.money(r.list) + ')' })),
+            h('label', null, h('span', null, t('Discount kr', 'Rabat kr.')), field('ld', r.ldisc, '0', (v) => { if (v > g) { v = g; HP.toast(t('The discount is limited to the line amount', 'Rabatten er begrænset til linjens beløb'), { kind: 'warn' }); } discKr(r.key, v ? Math.round(v) : 0, g); commit(); },
+              { key: r.key, next: nextOf(r.key, 'ld'), blank0: true })),
+            h('label', null, h('span', null, t('Discount %', 'Rabat %')), field('lp', o.r != null ? o.r : g ? r.ldisc / g * 100 : 0, '0', (v) => { setLine(r.key, { d: undefined, r: v ? Math.min(v, 100) : undefined }); commit(); },
+              { key: r.key, next: nextOf(r.key, 'lp'), blank0: true, pct: true })),
+            r.custom ? h('button.icon-btn.sm', { title: t('Back to the website price for this line', 'Tilbage til hjemmesidens pris for linjen'), onclick: () => { delete pr().l[r.key]; commit(); } }, icon('undo', 13)) : h('span')) : null);
+        table.append(row);
+      });
+      const normal = R.list.reduce((a, r) => a + r.base * r.qty, 0), web = R.list.reduce((a, r) => a + r.list * r.qty, 0), grossAll = R.list.reduce((a, r) => a + gross(r), 0);
+      const campKr = normal - web, changeKr = web - grossAll, extra = R.list.reduce((a, r) => a + r.ldisc, 0) + (R.tdisc || 0);
+      sum.textContent = '';
+      sum.append(...[
+        h('.pp-srow', null, h('span', null, t('Normal price', 'Normalpris i alt')), h('b', null, HP.money(normal))),
+        campKr > 0 ? h('.pp-srow.pp-campr', null, h('span', null, t('Campaign discount', 'Kampagnerabat')), h('b', null, '−' + HP.money(campKr))) : null,
+        changeKr ? h('.pp-srow', null, h('span', null, t('Price changes', 'Prisændringer')), h('b', null, (changeKr > 0 ? '−' : '+') + HP.money(Math.abs(changeKr)))) : null,
+        h('.pp-srow.ppc-extra', null, h('span', null, t('Extra discount', 'Ekstra rabat')),
+          h('label', null, field('ta', extra, '0', (v) => { lastTotal = { kr: v || 0 }; if (spreadTotal(v || 0)) commit(); else draw(); }, { blank0: true, title: t('Kroner off, spread over the lines', 'Kroner, fordelt på linjerne') }), h('i', null, 'kr.')),
+          h('label', null, field('tp', grossAll ? extra / grossAll * 100 : 0, '0', (v) => { lastTotal = { pct: v || 0 }; if (spreadTotal(null, v || 0)) commit(); else draw(); }, { blank0: true, pct: true, title: t('Percent off, spread over the lines', 'Procent, fordelt på linjerne') }), h('i', null, '%'))),
+        R.saving > 0 ? h('.pp-srow.pp-save', null, h('span', null, t('The customer saves', 'Kunden sparer')), h('b', null, HP.money(R.saving) + ' · ' + fmt(pctOff(R.saving, normal), 1) + ' %')) : null].filter(Boolean));
+      if (keep) setTimeout(() => focusIn(keep));
+    }
+    if (compact) {
+      body = opts.into; body.classList.add('pp', 'pp-compact'); body.append(table, sum);
+      draw();
+      return { draw: () => { if (!body.contains(document.activeElement) || document.activeElement.tagName !== 'INPUT') draw(); },
+        focus: (key) => { selKey = key; draw(); setTimeout(() => focusIn('.ppc-row[data-key="' + CSS.escape(key) + '"] input.up')); } };
+    }
+    body = h('.pp', null, h('p.muted.pp-intro', null, t('For this proposal only: the catalogue prices are not changed. Change one field and the rest follows. The price list, the cover, the customer\'s page and the order lines follow too.', 'Kun for dette tilbud: katalogets priser ændres ikke. Ændr ét felt, så følger resten med. Prislisten, forsiden, kundens side og ordrelinjerne følger også med.')), acts, table, sum);
     draw();
     const close = HP.modal({ title: t('Price adjustments', 'Prisjusteringer'), size: 'lg.ppw', body, foot: [h('button.btn.primary', { onclick: () => close() }, t('Done', 'Færdig'))] });
     if (focusKey) setTimeout(() => focusIn('.pp-row[data-key="' + CSS.escape(focusKey) + '"] input.up'), 60);

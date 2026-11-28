@@ -6,8 +6,9 @@
 
   function keys(e) {
     const tag = e.target.tagName, typing = /INPUT|TEXTAREA|SELECT/.test(tag) || e.target.isContentEditable;
-    if (document.querySelector('.modal-back, .tour, #login, .viewer, #ctxmenu') || (HP.katalog && HP.katalog.isOpen())) return;
     const C = HP.canvas, mod = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
+    if (mod && k === 's') e.preventDefault(); // never the browser's own "Save page as", also with a window open (the project window handles Ctrl+S itself)
+    if (document.querySelector('.modal-back, .tour, #login, .viewer, #ctxmenu') || (HP.katalog && HP.katalog.isOpen())) return;
     if (mod && k === 'z' && !typing) { e.preventDefault(); return e.shiftKey ? store.redo() : store.undo(); }
     if (mod && k === 'y' && !typing) { e.preventDefault(); return store.redo(); }
     if (e.key === 'F1') { e.preventDefault(); return HP.panels.toggleTheme(); } // same hotkeys as the old planner
