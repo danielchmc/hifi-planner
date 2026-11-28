@@ -181,6 +181,7 @@
   }
   C.buildCard = buildCard; C.cardW = cardW;
   const cardScale = () => store.doc.cardScale || 1;
+  const portStep = (s) => 10 * Math.max(1, Math.ceil(1.4 * s - 1e-9)); // world units between two ports (see gridH)
   C.cardScale = cardScale;
 
   // a wire's cable as shown on the wire and in its tooltip: the name with the chosen length or metres
@@ -359,7 +360,7 @@
       if (!p) return h('.card.missing', { style: { width: '210px' } }, h('.card-head', null, h('span.brand', null, t('Unknown product', 'Ukendt produkt')), h('span.name', null, it.pid)));
       const card = buildCard(p, it);
       // the card's frame on the 20-unit grid at every card size (60–125 %), so cards line up with each other and the grid
-      { const s = cardScale(); card.style.width = Math.ceil(cardW(p) * s / GRID - 1e-6) * GRID / s + 'px'; }
+      { const s = cardScale(); card.style.width = Math.ceil(cardW(p) * s / GRID - 1e-6) * GRID / s + 'px'; card.style.setProperty('--pp', portStep(s) / s + 'px'); }
       /* Screen-only marks (2026-11-28) never change the card's size: System and Pris ændret are small flags on the top edge (not
          in the layout), and a card left out of the price list has a grey, dashed frame instead of a tag (Oversigt says why).
          None of it is printed or shown to the customer (C.sheets takes them off). */
@@ -487,9 +488,22 @@
   };
   // a card's height on the 20-unit grid (at its card size): the frame grows a little at the bottom, so no mark, name on two lines or
   // number of ports leaves a card a few units off the grid. Worked out again when the fonts have loaded (C.init).
+  /* Ports on the grid too (2026-11-28): cards snap to 10 units, so a port lines up with a port on another card only when both sit on
+     a 10-unit line. The ports are a whole number of 10 units apart (portStep: 10, 20 or 30 at the card size, so a row is 14–25 px
+     on the card), and the first one is moved down onto the next 10-unit line from the card's top edge (padding over the ports).
+     Two cards whose ports should meet can then always be placed so the wire runs dead straight. */
   function gridH(el) {
-    el.style.minHeight = ''; const h0 = el.offsetHeight; if (!h0) return;
-    const s = cardScale(); el.style.minHeight = Math.ceil(h0 * s / GRID - 1e-6) * GRID / s + 'px';
+    el.style.minHeight = ''; const io = el.querySelector('.card-io'); if (io) io.style.paddingTop = '';
+    const h0 = el.offsetHeight; if (!h0) return;
+    const s = cardScale(), d = io && io.querySelector('.port .dot');
+    if (d) {
+      const er = el.getBoundingClientRect(), k = er.height / h0, r = d.getBoundingClientRect();
+      if (k > 0) {
+        const c = (r.top + r.height / 2 - er.top) / k, want = Math.ceil(c * s / 10 - 1e-6) * 10 / s; // the first port's centre, in card px
+        if (want - c > 0.01) io.style.paddingTop = parseFloat(getComputedStyle(io).paddingTop) + (want - c) + 'px';
+      }
+    }
+    el.style.minHeight = Math.ceil(el.offsetHeight * s / GRID - 1e-6) * GRID / s + 'px';
   }
   const refitCards = () => { els.forEach((el, id) => { const it = store.item(id); if (it && it.kind === 'product') gridH(el); }); geom.clear(); renderWires(); };
   function renderItems() {
@@ -534,7 +548,7 @@
       const z = onScreen ? er.width / (el.offsetWidth * s) : 1;
       el.querySelectorAll('.port').forEach((pe) => {
         const k = pe.dataset.side + ':' + pe.dataset.key, d = pe.querySelector('.dot');
-        if (onScreen && d) { const r = d.getBoundingClientRect(); g.p[k] = (r.top + r.height / 2 - er.top) / z; g.x[k] = (r.left + r.width / 2 - er.left) / z; }
+        if (onScreen && d) { const r = d.getBoundingClientRect(); g.p[k] = Math.round((r.top + r.height / 2 - er.top) / z); g.x[k] = Math.round((r.left + r.width / 2 - er.left) / z); } // whole units: the ports sit on 10-unit lines (gridH), and fractions of a pixel no longer give a 1 px jog
         else g.p[k] = (pe.offsetTop + pe.offsetHeight / 2) * s;
       });
       geom.set(it.id, g);
@@ -1244,7 +1258,7 @@
     const ny = q && gN.p[(side === 'out' ? 'in' : 'out') + ':' + q.key] != null ? gN.p[(side === 'out' ? 'in' : 'out') + ':' + q.key] : gN.h / 2;
     const px = dir > 0 ? T.x + gT.w + gap : T.x - gap - gN.w, py = ty - ny;
     const f = freeSpot(gN.w, gN.h, px, py, { skip: it.id, scale: s, dirX: dir });
-    it.x = snap(f.x); it.y = Math.round(f.y);
+    it.x = snap(f.x); it.y = snap(f.y); // ports on 10-unit lines: snapped, the two ports stay level
     if (q) d.conns.push({ id: HP.uid(), a: side === 'out' ? { item: T.id, key: tp.key } : { item: it.id, key: q.key }, b: side === 'out' ? { item: it.id, key: q.key } : { item: T.id, key: tp.key }, cable: null, shift: 0 });
     store.sel = new Set([it.id]); store.selConn = null; store.commit();
     HP.toast(q ? t('Connected: ', 'Forbundet: ') + (side === 'out' ? tp.label + ' → ' + q.label : q.label + ' → ' + tp.label) : (side === 'out' ? t('Placed beside it: no input on it fits ', 'Placeret ved siden af: ingen indgang passer til ') : t('Placed beside it: no output on it fits ', 'Placeret ved siden af: ingen udgang passer til ')) + tp.label,

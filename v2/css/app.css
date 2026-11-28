@@ -147,9 +147,9 @@ svg.wires { overflow: visible; width: 1px; height: 1px; pointer-events: none; }
 .face { position: absolute; right: 4px; bottom: 3px; font: 8px var(--mono); letter-spacing: .08em; color: #8a8d93; }
 .card-io { display: flex; justify-content: space-between; gap: 14px; padding: 7px 0 8px; }
 .col { display: flex; flex-direction: column; } .col.out { align-items: flex-end; }
-.port { position: relative; height: 17px; display: flex; align-items: center; padding: 0 10px; cursor: crosshair; }
+.port { position: relative; height: var(--pp, 17px); display: flex; align-items: center; padding: 0 10px; cursor: crosshair; }
 .lbl { font: 9.5px var(--mono); letter-spacing: .02em; white-space: nowrap; }
-.dot { position: absolute; z-index: 2; top: 4px; width: 9px; height: 9px; border: 2px solid var(--c, var(--muted)); background: var(--paper); }
+.dot { position: absolute; z-index: 2; top: calc(50% - 4.5px); width: 9px; height: 9px; border: 2px solid var(--c, var(--muted)); background: var(--paper); }
 .port.in .dot { left: -5px; } .port.out .dot { right: -5px; }
 .port.on .dot { background: var(--c); }
 .port:hover .dot, .port.from .dot { transform: scale(1.45); background: var(--c); }
@@ -422,7 +422,7 @@ html { -webkit-text-size-adjust: 100%; touch-action: manipulation; }
   /* ports: a bigger invisible hit area that reaches past the card edge */
   .port::before { content: ""; position: absolute; top: -3px; bottom: -3px; width: 30px; }
   .port.in::before { left: -18px; } .port.out::before { right: -18px; }
-  .dot { width: 11px; height: 11px; top: 3px; } .port.in .dot { left: -6px; } .port.out .dot { right: -6px; }
+  .dot { width: 11px; height: 11px; top: calc(50% - 5.5px); } .port.in .dot { left: -6px; } .port.out .dot { right: -6px; }
   .resize { width: 22px; height: 22px; } .zone .resize { width: 18px; height: 18px; right: -10px; bottom: -10px; }
   .swatches .sw { width: 16px; height: 16px; }
 
@@ -1499,7 +1499,7 @@ button.tb-crumb::after { color: var(--muted); }
 .fx-node.on .ic { color: var(--accent); }
 .fx-node-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .fx-n { font-size: 11px; color: var(--muted); font-weight: 500; }
-.fx-list { overflow-y: auto; outline: none; padding-bottom: 6px; }
+.fx-list { overflow-y: auto; outline: none; padding-bottom: 6px; position: relative; }
 .fx-head, .fx-row { display: grid; grid-template-columns: 30px minmax(0, 1fr) 132px 120px 66px 150px; align-items: center; gap: 8px; padding: 0 12px; }
 .fx-head { position: sticky; top: 0; z-index: 1; height: 32px; border-bottom: 1px solid var(--line); background: var(--panel); }
 .fx-col { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; font: 600 11.5px var(--ui); color: var(--muted); cursor: pointer; text-align: left; }
@@ -1620,3 +1620,8 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .ly-bulk-n { font: 600 12px var(--ui); }
 .ly-bulk .btn.sm { gap: 5px; height: 26px; padding: 0 8px; font-size: 12px; }
 #rpanel.fold-ov .ly-bulk { display: none; }
+/* the selection rectangle in the project window (2026-11-28) */
+.fx-band { position: absolute; z-index: 5; pointer-events: none; background: color-mix(in srgb, var(--accent) 12%, transparent); border: 1px solid var(--accent); }
+.fx-list.banding, .fx-list.banding * { user-select: none; cursor: default; }
+.fx-row { user-select: none; }
+.fx-row .fx-name { justify-self: start; max-width: 100%; } /* only the name drags the row; the rest of the row starts a rectangle */

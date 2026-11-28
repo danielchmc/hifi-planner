@@ -1023,7 +1023,41 @@
       ondrop: (e) => { e.preventDefault(); e.currentTarget.classList.remove('drop'); const its = dragging; dragging = null; moveTo(its, f); } });
     // parts
     const tree = h('.fx-tree'), crumbs = h('.fx-crumbs'), foot = h('.fx-foot');
-    const list = h('.fx-list', { tabIndex: 0, onclick: (e) => { if (!e.target.closest('.fx-row, .fx-head') && picked.size) { clearSel(); drawList(); } }, oncontextmenu: (e) => { if (!e.target.closest('.fx-row')) ctxMenu(e, null); } });
+    let banded = false; // a selection rectangle just ended: its mouse-up is not a click
+    const list = h('.fx-list', { tabIndex: 0, onclick: (e) => { if (banded) { banded = false; return; } if (!e.target.closest('.fx-row, .fx-head') && picked.size) { clearSel(); drawList(); } }, oncontextmenu: (e) => { if (!e.target.closest('.fx-row')) ctxMenu(e, null); }, onpointerdown: (e) => band(e) });
+    /* Hold and drag to select (2026-11-28), as on a desktop: pressing on empty space or on a row outside its icon and name (those drag
+       the row) and dragging draws a rectangle; the rows it touches are selected, added to the selection with Ctrl/⌘ or Shift held.
+       Near the top or bottom edge the list scrolls along. */
+    function band(e) {
+      if (e.button !== 0 || renaming || e.target.closest('button, input, .fx-head, [draggable="true"]')) return;
+      const lr = list.getBoundingClientRect(); if (e.clientX > lr.left + list.clientWidth) return; // the scrollbar
+      const at = (ev) => ({ x: ev.clientX - lr.left + list.scrollLeft, y: ev.clientY - lr.top + list.scrollTop });
+      const a = at(e), base = e.ctrlKey || e.metaKey || e.shiftKey ? new Map(picked) : new Map();
+      let el = null, last = e, timer = null;
+      const paint = () => {
+        const b = at(last), x0 = Math.min(a.x, b.x), y0 = Math.min(a.y, b.y), x1 = Math.max(a.x, b.x), y1 = Math.max(a.y, b.y);
+        if (!el) { if (Math.hypot(b.x - a.x, b.y - a.y) < 5) return; el = h('.fx-band'); list.append(el); list.classList.add('banding'); }
+        Object.assign(el.style, { left: x0 + 'px', top: y0 + 'px', width: x1 - x0 + 'px', height: y1 - y0 + 'px' });
+        const hit = new Map(base);
+        list.querySelectorAll('.fx-row[data-i]').forEach((re) => {
+          const r = flat[+re.dataset.i]; if (!r) return;
+          const on = re.offsetTop < y1 && re.offsetTop + re.offsetHeight > y0 && re.offsetLeft < x1 && re.offsetLeft + re.offsetWidth > x0;
+          if (on) hit.set(keyOf(r), r);
+          re.classList.toggle('sel', hit.has(keyOf(r)));
+        });
+        picked = hit;
+      };
+      const edge = () => { const y = last.clientY, d = y < lr.top + 24 ? -14 : y > lr.bottom - 24 ? 14 : 0; if (d && el) { list.scrollTop += d; paint(); } };
+      const move = (ev) => { last = ev; paint(); };
+      const up = () => {
+        removeEventListener('pointermove', move); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); clearInterval(timer);
+        if (!el) return; el.remove(); list.classList.remove('banding'); banded = true; setTimeout(() => { banded = false; }, 0);
+        const vals = [...picked.values()]; sel = vals[0] || null; cursor = vals[vals.length - 1] || null;
+        if (mode === 'save' && vals.length === 1 && vals[0].p) nameIn.value = vals[0].p.name;
+        drawList(); keysHere();
+      };
+      addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up); timer = setInterval(edge, 40);
+    }
     const bBack = h('button.icon-btn', { title: t('Back', 'Tilbage'), onclick: () => { if (back.length) { fwd.push(cur); go(back.pop(), true); } } }, icon('chevron-left', 16));
     const bFwd = h('button.icon-btn', { title: t('Forward', 'Frem'), onclick: () => { if (fwd.length) { back.push(cur); go(fwd.pop(), true); } } }, icon('chevron-right', 16));
     const bUp = h('button.icon-btn', { title: t('Up one folder (Backspace)', 'Op en mappe (Backspace)'), onclick: up }, icon('arrow-up', 16));
@@ -1079,7 +1113,7 @@
       if (cur.k === 'versions') {
         flat = r.versions.map((v) => ({ v, p: undefined, proj: r.p }));
         list.replaceChildren(h('.fx-head', null, h('span'), h('span.fx-col', null, t('Saved', 'Gemt')), h('span.fx-col', null, t('When', 'Hvornår')), h('span.fx-col', null, t('Seller', 'Sælger')), h('span.fx-col', null, t('Products', 'Produkter')), h('span')),
-          ...flat.map((row) => h('.fx-row' + (isSel(row) ? '.sel' : ''), { ondblclick: () => enter(row), onclick: (e) => pick(row, e), oncontextmenu: (e) => ctxMenu(e, row) },
+          ...flat.map((row, i) => h('.fx-row' + (isSel(row) ? '.sel' : ''), { data: { i }, ondblclick: () => enter(row), onclick: (e) => pick(row, e), oncontextmenu: (e) => ctxMenu(e, row) },
             h('span.fx-ic.file', null, icon(row.v.latest ? 'file' : 'history', 17)),
             h('span.fx-name', null, h('span.fx-ellip', null, when(row.v.date)), row.v.latest ? h('span.ptag.open', null, t('latest save', 'seneste gemning')) : null),
             h('span.fx-mut', null, Pn.ago(row.v.date)), h('span.fx-mut', null, row.v.by || '–'), h('span.fx-mut', null, String(nProducts(row.v.doc))),
@@ -1096,8 +1130,8 @@
           if (!d) return h('.fx-row.fx-dir' + (isSel(it) ? '.sel' : ''), Object.assign({ ondblclick: () => go(folder), onclick: (e) => pick(it, e), oncontextmenu: (e) => ctxMenu(e, it) }, dropOn(folder)), // a shop
             h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, label(folder), folder.no === HP.shop() ? h('span.ptag', null, t('your shop', 'din butik')) : null),
             h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + t('projects', 'projekter')), h('span'));
-          return h('.fx-row.fx-dir' + (isSel(it) ? '.sel' : ''), Object.assign({ ondblclick: () => go(folder), onclick: (e) => pick(it, e), oncontextmenu: (e) => ctxMenu(e, it) }, dragOf({ d }), dropOn(folder)),
-            h('span.fx-ic', null, icon('folder', 17)), h('span.fx-name', null, dirCell(d), away ? h('span.ptag', null, (() => { const pa = dirParent(d, r.D); return pa ? dirById(pa, r.D).name : shopName(d.shop); })()) : null),
+          return h('.fx-row.fx-dir' + (isSel(it) ? '.sel' : ''), Object.assign({ ondblclick: () => go(folder), onclick: (e) => pick(it, e), oncontextmenu: (e) => ctxMenu(e, it) }, dropOn(folder)),
+            h('span.fx-ic', dragOf({ d }), icon('folder', 17)), h('span.fx-name', dragOf({ d }), dirCell(d), away ? h('span.ptag', null, (() => { const pa = dirParent(d, r.D); return pa ? dirById(pa, r.D).name : shopName(d.shop); })()) : null),
             h('span.fx-mut'), h('span.fx-mut'), h('span.fx-mut', null, n + ' ' + (n === 1 ? t('project', 'projekt') : t('projects', 'projekter'))),
             h('span.fx-acts', null,
               h('button.icon-btn', { title: t('Move to…', 'Flyt til…'), onclick: (e) => { e.stopPropagation(); moveMenu(picked.has('d:' + d.id) && picked.size > 1 ? pickedItems() : [{ d }], e.currentTarget); } }, icon('folder-input', 14)),
@@ -1106,9 +1140,9 @@
         }),
         ...r.projects.map((p) => {
           const open = p.id === store.doc.prj, nv = (p.versions || []).length, place = placeOf(p);
-          return h('.fx-row' + (isSel({ p }) ? '.sel' : '') + (open ? '.cur' : ''), Object.assign({ ondblclick: () => enter({ p }), onclick: (e) => pick({ p }, e), oncontextmenu: (e) => ctxMenu(e, { p }) }, dragOf({ p })),
-            h('span.fx-ic.file', null, icon('file', 17)),
-            h('span.fx-name', null, nameCell(p), showShop ? h('span.ptag', null, shopName(p.shop)) : null, place ? h('span.ptag', null, place) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
+          return h('.fx-row' + (isSel({ p }) ? '.sel' : '') + (open ? '.cur' : ''), { ondblclick: () => enter({ p }), onclick: (e) => pick({ p }, e), oncontextmenu: (e) => ctxMenu(e, { p }) },
+            h('span.fx-ic.file', dragOf({ p }), icon('file', 17)),
+            h('span.fx-name', dragOf({ p }), nameCell(p), showShop ? h('span.ptag', null, shopName(p.shop)) : null, place ? h('span.ptag', null, place) : null, open ? h('span.ptag.open', null, t('open now', 'åben nu')) : null),
             h('span.fx-mut', null, when(p.date)), h('span.fx-mut', null, p.by || '–'), h('span.fx-mut', null, String(nProducts(p.doc))),
             h('span.fx-acts', null,
               nv ? h('button.icon-btn', { title: t('Version history', 'Versionshistorik') + ' (' + (nv + 1) + ')', onclick: (e) => { e.stopPropagation(); go({ k: 'versions', no: p.shop || '', id: p.id }); } }, icon('history', 14)) : null,
@@ -1120,6 +1154,7 @@
       if (!flat.length) list.append(h('.fx-empty', null, q ? t('Nothing matches "{}" here.', 'Intet matcher "{}" her.').replace('{}', q) : cur.k === 'root' ? t('No shops with projects yet.', 'Ingen butikker med projekter endnu.')
         : cur.k === 'dir' ? t('This folder is empty. Save a project here, or drag projects onto it.', 'Mappen er tom. Gem et projekt her, eller træk projekter hen på den.')
         : mode === 'save' ? t('No projects here yet. Give the project a name below.', 'Ingen projekter her endnu. Giv projektet et navn nedenfor.') : t('No projects in this folder yet. Save one with Filer → Save.', 'Ingen projekter i denne mappe endnu. Gem et med Filer → Gem.')));
+      list.querySelectorAll('.fx-row').forEach((re, i) => { re.dataset.i = i; }); // row i is flat[i] (for the selection rectangle)
       const s = list.querySelector('.fx-row.sel'); if (s) s.scrollIntoView({ block: 'nearest' });
       drawFoot(r);
     }
