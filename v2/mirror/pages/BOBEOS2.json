@@ -53,24 +53,6 @@
   },
   "techSpecs": [
    {
-    "index": 9,
-    "title": "Tilslutninger",
-    "content": [
-     {
-      "term": "Lydindgang",
-      "value": "USB C"
-     },
-     {
-      "term": "Indgang (andet)",
-      "value": "Ethernet"
-     },
-     {
-      "term": "Trådløs overførsel",
-      "value": "Bluetooth-indgang, Wi-Fi, Airplay 2, Chromecast, Spotify Connect"
-     }
-    ]
-   },
-   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -86,6 +68,24 @@
      {
       "term": "Streaming services, musik",
       "value": "Spotify, Deezer"
+     }
+    ]
+   },
+   {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydindgang",
+      "value": "USB C"
+     },
+     {
+      "term": "Indgang (andet)",
+      "value": "Ethernet"
+     },
+     {
+      "term": "Trådløs overførsel",
+      "value": "Bluetooth-indgang, Wi-Fi, Airplay 2, Chromecast, Spotify Connect"
      }
     ]
    },
@@ -332,7 +332,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 8,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -495,34 +495,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOBEOS2 leverer en varm, punchy og omsluttende lyd, der konsekvent imponerer, pakket ind i et stilfuldt og kompakt design. B&O-appen er forholdsvis intuitiv, med praktisk direkte Spotify-understøttelse og nem installation. Bluetooth-forbindelsen kan lejlighedsvis være ustabil, men den samlede kvalitet lever op til forventningerne til mærket.",
+   "summary": "BOBEOS2 leverer en varm, fyldig og omsluttende lyd i et stilfuldt, kompakt design, der konsekvent imponerer. App-styringen er enkel, med praktisk direkte Spotify-afspilning og nem installation. En mindre udfordring med Bluetooth-stabiliteten lægger en lille dæmper på en ellers meget tilfredsstillende oplevelse.",
    "headlines": {
-    "impressive, high-quality sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som god, fantastisk og imponerende, hvilket gør lydkvaliteten til den tydeligste styrke.",
-     "simpleTitle": "Imponerende lyd i høj kvalitet",
+    "impressive, rich sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som meget god eller fantastisk og imponerer både lyttere og gæster.",
+     "simpleTitle": "Imponerende, fyldig lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "a87e770c-5f49-48a0-9430-e2a80ad6d9de"
+     "groupId": "a857c2a0-a177-4d15-84b4-1f800f385620"
     },
-    "stylish design": {
-     "sentimentAnalysis": "Flere anmeldelser roser det attraktive design i høj kvalitet, som imponerer både ejere og gæster.",
-     "simpleTitle": "Stilfuldt design",
+    "stylish, attractive design": {
+     "sentimentAnalysis": "Produktets udseende roses konsekvent som smukt, attraktivt og imponerende.",
+     "simpleTitle": "Stilfuldt, attraktivt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "a6b283cf-d825-4db7-8a00-9d8129cf4bf0"
+     "groupId": "cc83e9cd-2e4a-4222-a5e8-3680fdd52209"
     },
-    "intuitive app and Spotify support": {
-     "sentimentAnalysis": "Appen opfattes som forholdsvis intuitiv, mens direkte Spotify-afspilning og nem installation gør brugen mere bekvem.",
-     "simpleTitle": "Intuitiv app og Spotify-understøttelse",
+    "simple app and Spotify playback": {
+     "sentimentAnalysis": "Appen opleves som rimeligt intuitiv, mens direkte Spotify-afspilning og enkel opsætning gør brugen mere bekvem.",
+     "simpleTitle": "Enkel app og Spotify-afspilning",
      "bias": "positive",
      "key": "app-and-connectivity",
-     "groupId": "f402cc26-e94f-4236-8987-9ea670384bd4"
+     "groupId": "ca51835a-5d81-4579-a362-dd9a1c7adbc6"
+    },
+    "bluetooth stability can be inconsistent": {
+     "sentimentAnalysis": "Bluetooth-forbindelsen kritiseres i én anmeldelse, mens en anden fremhæver pålidelig direkte Spotify-brug, hvilket giver et blandet indtryk af forbindelsen.",
+     "simpleTitle": "Bluetooth-forbindelsen kan være ustabil",
+     "bias": "negative",
+     "key": "app-and-connectivity",
+     "groupId": "ca51835a-5d81-4579-a362-dd9a1c7adbc6"
     }
    },
    "grouping": {
-    "a87e770c-5f49-48a0-9430-e2a80ad6d9de": {
+    "a857c2a0-a177-4d15-84b4-1f800f385620": {
      "title": "Lydkvalitet",
-     "id": "a87e770c-5f49-48a0-9430-e2a80ad6d9de",
+     "id": "a857c2a0-a177-4d15-84b4-1f800f385620",
      "references": [
       "82669b65-9b56-4ae0-92d7-d510f1a0f5b9",
       "3718ff7b-323d-49ad-8447-fd9b003715b0",
@@ -532,9 +539,9 @@
       "33910c64-b990-4c95-af62-11515b77cdef"
      ]
     },
-    "a6b283cf-d825-4db7-8a00-9d8129cf4bf0": {
+    "cc83e9cd-2e4a-4222-a5e8-3680fdd52209": {
      "title": "Design",
-     "id": "a6b283cf-d825-4db7-8a00-9d8129cf4bf0",
+     "id": "cc83e9cd-2e4a-4222-a5e8-3680fdd52209",
      "references": [
       "82669b65-9b56-4ae0-92d7-d510f1a0f5b9",
       "3718ff7b-323d-49ad-8447-fd9b003715b0",
@@ -543,9 +550,9 @@
       "b836c1d3-b27f-47c7-a553-6cafeccdd7af"
      ]
     },
-    "f402cc26-e94f-4236-8987-9ea670384bd4": {
+    "ca51835a-5d81-4579-a362-dd9a1c7adbc6": {
      "title": "App og forbindelse",
-     "id": "f402cc26-e94f-4236-8987-9ea670384bd4",
+     "id": "ca51835a-5d81-4579-a362-dd9a1c7adbc6",
      "references": [
       "3718ff7b-323d-49ad-8447-fd9b003715b0",
       "faaac4cd-5514-468f-9170-3d3cf6af9d2c",

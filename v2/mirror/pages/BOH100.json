@@ -213,7 +213,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 13,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -351,7 +351,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 8,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -485,7 +485,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 6,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -608,7 +608,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 16,
+     "availableQuantity": 15,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -656,7 +656,7 @@
    },
    {
     "id": 300876,
-    "displayName": "BOH100BL",
+    "displayName": "Blå",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "productCode": "BOH100BL",
@@ -687,6 +687,10 @@
       "title": "Dimensioner og design",
       "content": [
        {
+        "term": "Farve",
+        "value": "Blå"
+       },
+       {
         "term": "Vægt (kg)",
         "value": "0,37"
        },
@@ -702,15 +706,25 @@
      }
     ],
     "color": {
+     "inRiverKey": "Blue",
+     "text": "Blå",
      "productCode": "BOH100BL"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
+     "description": "Forventes på lager torsdag den 03. december",
+     "deliveryDate": "2026-12-03T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inventoryStatusType": "notInStockAtpDate"
     },
-    "images": [],
+    "images": [
+     {
+      "url": "https://images.hifiklubben.com/image/0bb91727-a0a1-449c-b4bb-e545460db0f5"
+     },
+     {
+      "url": "https://images.hifiklubben.com/image/bcb30016-c2af-4d74-9172-56bb687f8f89"
+     }
+    ],
     "lifestyleImages": [],
     "energySpecifications": {},
     "url": "/bang--olufsen-beoplay-h100-traadloest-headset/boh100bl/",
@@ -740,69 +754,76 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOH100 leverer en enestående klar, detaljeret og omsluttende lyd med fyldig bas og en velafbalanceret gengivelse. Eksklusive materialer, luksuriøst design og gennemtænkte, intuitive betjeningselementer får hovedtelefonerne til at føles helt særlige, mens ANC og tilslutning generelt imponerer. Batteritid og størrelsen på ørepuderne er de væsentligste kritikpunkter, og den høje pris skaber forventninger, som ikke fuldt ud indfries for alle lyttere.",
+   "summary": "BOH100 roses bredt som et luksuriøst headset med førsteklasses materialer, enestående klar, detaljeret og omsluttende lyd, velkontrolleret bas og intuitiv betjening. Den aktive støjreduktion vurderes generelt som meget god, selv om flere sammenligninger ser plads til forbedring. Komfort, batteritid og værdi for pengene vurderes mere blandet, blandt andet på grund af små ørekopper, moderate forventninger til batteriet og den høje pris.",
    "headlines": {
-    "clear, detailed and richly balanced sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver konsekvent den klare, detaljerede, afbalancerede og omsluttende lyd med fyldig bas og mange musikalske detaljer.",
-     "simpleTitle": "Klar, detaljeret og fyldigt afbalanceret lyd",
+    "clear, detailed and highly musical sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent gengivelsen som klar, detaljeret, velafbalanceret og særdeles god til musik.",
+     "simpleTitle": "Klar, detaljeret og meget musikalsk lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "7a3a8e56-9c03-4589-adb2-18f1d4883087"
+     "groupId": "1ea4c0b8-6287-4fd5-9ee2-7143ad4e6ddc"
     },
-    "luxurious, high-quality construction": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver gentagne gange eksklusive materialer, luksuriøs fornemmelse, flot design og fremragende byggekvalitet.",
-     "simpleTitle": "Luksuriøs konstruktion i høj kvalitet",
+    "luxury materials and premium design": {
+     "sentimentAnalysis": "Førsteklasses materialer, håndværk, luksuriøs følelse og attraktivt design fremhæves gentagne gange.",
+     "simpleTitle": "Luksuriøse materialer og førsteklasses design",
      "bias": "positive",
      "key": "design",
-     "groupId": "6069902c-dfc0-4ba5-adc1-13d22e7ec5e7"
+     "groupId": "9c6acf86-5054-46b3-981f-df63e2cc7286"
     },
-    "intuitive controls and easy connectivity": {
-     "sentimentAnalysis": "Anmeldelserne roser den enkle Bluetooth-parring, intuitive betjening, nyttige app og mange tilpasningsmuligheder.",
-     "simpleTitle": "Intuitiv betjening og enkel tilslutning",
-     "bias": "positive",
-     "key": "usability",
-     "groupId": "3472c78b-b728-4f04-8dae-8b2712df3676"
-    },
-    "strong noise cancellation": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver ANC som meget god, fremragende eller uovertruffen.",
+    "powerful noise cancellation": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer ANC som meget god eller fremragende, hvilket bekræfter stærk isolering som en væsentlig fordel.",
      "simpleTitle": "Effektiv støjreduktion",
      "bias": "positive",
      "key": "anc",
-     "groupId": "731546e7-a712-479f-90d6-9e5a79bfe1e5"
+     "groupId": "5a450e4c-6b32-4383-9ab6-dc63381c1266"
     },
-    "comfortable fit for some, small earcups for others": {
-     "sentimentAnalysis": "Pasformen vurderes forskelligt: Nogle finder hovedtelefonerne komfortable, mens en anden synes, ørepuderne er for små.",
-     "simpleTitle": "Komfortabel pasform for nogle, små ørepuder for andre",
-     "bias": "meh",
-     "key": "comfort",
-     "groupId": "96a57fa4-6199-4e88-b3ae-610f594a9d3f"
+    "simple, intuitive controls and useful features": {
+     "sentimentAnalysis": "Anmeldelserne roser den ligetil betjening, stabile software, nemme forbindelse og gennemtænkte tilpasningsmuligheder.",
+     "simpleTitle": "Enkel, intuitiv betjening og nyttige funktioner",
+     "bias": "positive",
+     "key": "usability",
+     "groupId": "7eeab33b-1023-4e2d-961f-ce771b2faad6"
     },
-    "anc could be stronger": {
-     "sentimentAnalysis": "Et mindretal af anmeldelserne oplever ANC som svagere end forventet eller ikke helt så stærk som hos konkurrenterne.",
-     "simpleTitle": "ANC kunne være bedre",
+    "deep, beautiful bass with an open, non-fatiguing character": {
+     "sentimentAnalysis": "Bassen roses som dyb og smuk, samtidig med at den forbliver velafbalanceret, åben og behagelig ved lang tids lytning.",
+     "simpleTitle": "Dyb og smuk bas med en åben og ikke-trættende klang",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "1ea4c0b8-6287-4fd5-9ee2-7143ad4e6ddc"
+    },
+    "anc falls short of the best competing models": {
+     "sentimentAnalysis": "Nogle sammenligninger finder støjreduktionen blot acceptabel eller svagere end hos konkurrerende hovedtelefoner.",
+     "simpleTitle": "ANC når ikke de bedste konkurrerende modeller",
      "bias": "negative",
      "key": "anc",
-     "groupId": "731546e7-a712-479f-90d6-9e5a79bfe1e5"
+     "groupId": "5a450e4c-6b32-4383-9ab6-dc63381c1266"
     },
-    "battery life feels disappointing for the price": {
-     "sentimentAnalysis": "Begge anmeldelser om batteriet kritiserer batteritiden, især i forhold til den høje pris.",
-     "simpleTitle": "Batteritiden skuffer i forhold til prisen",
+    "battery life feels weak for the price": {
+     "sentimentAnalysis": "Kritikken fokuserer på en skuffende batteritid i forhold til premiumprisen og forventningerne.",
+     "simpleTitle": "Batteritiden føles svag i forhold til prisen",
      "bias": "negative",
      "key": "battery",
-     "groupId": "3356004a-a8de-4026-9b0c-70f2d8a0960b"
+     "groupId": "98a06508-6e3e-400c-848b-b0768d0fd790"
+    },
+    "ear cups may feel too small": {
+     "sentimentAnalysis": "Pasformen roses af nogle, men gentagne komfortrelaterede kommentarer peger på, at ørekopperne kan være for små.",
+     "simpleTitle": "Ørekopperne kan føles for små",
+     "bias": "negative",
+     "key": "comfort",
+     "groupId": "90e96c4e-76d6-4abf-b05e-8f507f6a9be3"
     }
    },
    "grouping": {
-    "7a3a8e56-9c03-4589-adb2-18f1d4883087": {
+    "1ea4c0b8-6287-4fd5-9ee2-7143ad4e6ddc": {
      "title": "Lydkvalitet",
-     "id": "7a3a8e56-9c03-4589-adb2-18f1d4883087",
+     "id": "1ea4c0b8-6287-4fd5-9ee2-7143ad4e6ddc",
      "references": [
       "8abb56b4-748a-43f5-9209-2add6d94d198",
       "0f2edd10-378c-42b2-b2d2-4c3e86e8aa3c",
+      "008937db-02db-43dd-9196-291486a93e03",
       "f4c24189-ea0f-4110-b753-fe3b4490fbbb",
       "a5255d50-e363-428a-9146-506703a6461f",
       "0d6e0cd0-fed9-46f5-8c74-1810df3f49c7",
-      "24b049ef-22e3-4711-a9c9-613541a100b9",
       "61a141fb-2789-4c7b-986c-4e10fd911b52",
       "a2e4824a-3842-4335-a69b-54803bea9437",
       "665f8f50-4916-40d1-b828-d72fb8a7bd39",
@@ -823,36 +844,35 @@
       "f89067c7-0cb8-4f61-8e08-b19447135d7b"
      ]
     },
-    "6069902c-dfc0-4ba5-adc1-13d22e7ec5e7": {
+    "9c6acf86-5054-46b3-981f-df63e2cc7286": {
      "title": "Design og byggekvalitet",
-     "id": "6069902c-dfc0-4ba5-adc1-13d22e7ec5e7",
+     "id": "9c6acf86-5054-46b3-981f-df63e2cc7286",
      "references": [
       "8abb56b4-748a-43f5-9209-2add6d94d198",
       "61a141fb-2789-4c7b-986c-4e10fd911b52",
       "a4bf86f8-7af5-4acd-8916-df314c574cd2",
       "c36f2cb3-2313-4a3c-adf1-cc2381ef06ce",
       "01be2cf5-3f16-4953-b33a-0e22f8647091",
-      "9419a593-0ac6-4d35-b55f-5e611b54fea9",
       "b0a7adc7-1508-461b-80a7-8ca58615ce13",
       "38d64e8f-2274-4a8a-9408-94268292fcf5",
-      "0b8e7b99-1479-4280-89fa-bb1aad0e4bfa"
+      "f89067c7-0cb8-4f61-8e08-b19447135d7b"
      ]
     },
-    "731546e7-a712-479f-90d6-9e5a79bfe1e5": {
+    "5a450e4c-6b32-4383-9ab6-dc63381c1266": {
      "title": "Støjreduktion",
-     "id": "731546e7-a712-479f-90d6-9e5a79bfe1e5",
+     "id": "5a450e4c-6b32-4383-9ab6-dc63381c1266",
      "references": [
       "0f2edd10-378c-42b2-b2d2-4c3e86e8aa3c",
+      "0b8e7b99-1479-4280-89fa-bb1aad0e4bfa",
       "9f6a1af4-5b82-4da6-90c8-e3ea0849d99a",
       "bc49072d-6588-4abf-96e2-1e51e93af0f8",
       "98e46ca2-9442-46d1-9035-d37aaf0bdd66",
-      "f89067c7-0cb8-4f61-8e08-b19447135d7b",
-      "0b8e7b99-1479-4280-89fa-bb1aad0e4bfa"
+      "f89067c7-0cb8-4f61-8e08-b19447135d7b"
      ]
     },
-    "3472c78b-b728-4f04-8dae-8b2712df3676": {
-     "title": "Brugervenlighed og tilslutning",
-     "id": "3472c78b-b728-4f04-8dae-8b2712df3676",
+    "7eeab33b-1023-4e2d-961f-ce771b2faad6": {
+     "title": "Brugervenlighed og funktioner",
+     "id": "7eeab33b-1023-4e2d-961f-ce771b2faad6",
      "references": [
       "0f2edd10-378c-42b2-b2d2-4c3e86e8aa3c",
       "0d6e0cd0-fed9-46f5-8c74-1810df3f49c7",
@@ -862,18 +882,18 @@
       "98e46ca2-9442-46d1-9035-d37aaf0bdd66"
      ]
     },
-    "96a57fa4-6199-4e88-b3ae-610f594a9d3f": {
+    "90e96c4e-76d6-4abf-b05e-8f507f6a9be3": {
      "title": "Komfort og pasform",
-     "id": "96a57fa4-6199-4e88-b3ae-610f594a9d3f",
+     "id": "90e96c4e-76d6-4abf-b05e-8f507f6a9be3",
      "references": [
       "665f8f50-4916-40d1-b828-d72fb8a7bd39",
       "bc49072d-6588-4abf-96e2-1e51e93af0f8",
       "f89067c7-0cb8-4f61-8e08-b19447135d7b"
      ]
     },
-    "3356004a-a8de-4026-9b0c-70f2d8a0960b": {
+    "98a06508-6e3e-400c-848b-b0768d0fd790": {
      "title": "Batteritid",
-     "id": "3356004a-a8de-4026-9b0c-70f2d8a0960b",
+     "id": "98a06508-6e3e-400c-848b-b0768d0fd790",
      "references": [
       "008937db-02db-43dd-9196-291486a93e03",
       "0b8e7b99-1479-4280-89fa-bb1aad0e4bfa"

@@ -28,10 +28,10 @@
    "productCodes": [
     "BLSCB130",
     "BLSWM230",
-    "BLSFS230",
     "BLSRC1",
     "BLSPULSESUBPLUS",
-    "ESSBA1OPTX"
+    "ESSBA1OPTX",
+    "BLSFS230"
    ],
    "isOutlet": "false"
   },
@@ -131,7 +131,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 254,
+        "availableQuantity": 209,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.998,-",
@@ -154,7 +154,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 194,
+        "availableQuantity": 144,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.998,-",
@@ -166,49 +166,64 @@
      ],
      "parentProductCode": "BLSP230",
      "reviews": {
-      "summary": "BLSP230 leverer varm, slagkraftig og overraskende omsluttende lyd fra et kompakt kabinet, med god klarhed og fylde i mindre rum. BluOS giver nyttige forudindstillinger, multiroom-styring og praktisk afspilning med ét tryk, mens et stereopar tilfører imponerende dybde og bas. Opsætning og netværksstabilitet kan være frustrerende, og det manglende batteri begrænser placeringen, men den stærke lydkvalitet gør højttaleren til et begejstrende valg til køkken, soveværelse og andre rum.",
+      "summary": "BLSP230 leverer en bemærkelsesværdig fyldig, varm og rummelig lyd fra det kompakte kabinet med punchy bas, tydelige detaljer og imponerende balance. BluOS-integration, presets og multiroom-fleksibilitet gør højttaleren særdeles praktisk i køkkenet, soveværelset og andre mindre rum, mens stereopar giver et mere omsluttende lydbillede. Opsætning og netværksstabilitet kan være svingende, og det manglende batteri begrænser mobiliteten, men lydoplevelsen er stadig fremragende.",
       "headlines": {
-       "warm, full sound from a compact speaker": {
-        "sentimentAnalysis": "Den dominerende vurdering roser den overraskende fyldige, klare, afbalancerede og rumfyldende lyd i forhold til den kompakte størrelse.",
-        "simpleTitle": "Varm og fyldig lyd fra en kompakt højttaler",
-        "bias": "positive",
-        "key": "compactSound",
-        "groupId": "0d65421f-1247-4100-9599-392110f36412"
-       },
-       "bluOS offers useful presets and convenient control": {
-        "sentimentAnalysis": "BluOS roses ofte for enkel betjening, lydjustering, forudindstillinger, gruppering og direkte afspilning af playlister.",
-        "simpleTitle": "BluOS giver nyttige forudindstillinger og nem betjening",
-        "bias": "positive",
-        "key": "appBenefits",
-        "groupId": "67c3eb0f-c5b9-4f4d-9a39-0c3284dad592"
-       },
-       "setup and network reliability can be frustrating": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver uklare vejledninger, vanskelig første opsætning, lejlighedsvise Wi-Fi- eller grupperingsproblemer og afbrydelser i afspilningen.",
+       "installation and network reliability can be frustrating": {
+        "sentimentAnalysis": "Flere oplevelser nævner vanskelig opsætning, uklare instruktioner, Wi-Fi-udfald, synkroniseringsproblemer eller ustabil multiroom-funktion.",
         "simpleTitle": "Opsætning og netværksstabilitet kan frustrere",
         "bias": "negative",
-        "key": "connectionIssues",
-        "groupId": "73c38673-17bd-41ee-bfa3-aafbca6f0a9d"
+        "key": "setup_reliability",
+        "groupId": "bb8fe9f3-f711-4857-abd8-8d29158f7336"
        },
-       "stereo pairing adds depth and bass": {
-        "sentimentAnalysis": "Stereobrug roses for en strammere, dybere og mere omsluttende gengivelse, især i mindre rum.",
-        "simpleTitle": "Stereopar giver mere dybde og bas",
+       "rich, spacious sound from a compact speaker": {
+        "sentimentAnalysis": "Den hyppigste ros gælder den usædvanligt fyldige, klare og rumfyldende lyd fra det lille kabinet.",
+        "simpleTitle": "Fyldig, rummelig lyd fra en kompakt højttaler",
         "bias": "positive",
-        "key": "stereo",
-        "groupId": "0d65421f-1247-4100-9599-392110f36412"
+        "key": "compact_sound",
+        "groupId": "a8d3beb0-5250-4604-a2ed-5c743cc62f1f"
        },
-       "some listeners expect stronger or better-value sound": {
-        "sentimentAnalysis": "En minoritet finder lyden mindre imponerende end forventet til prisen, hvor bas eller fylde ikke helt lever op til forventningerne.",
-        "simpleTitle": "Nogle forventer kraftigere lyd eller mere værdi",
+       "bluOS makes presets and multiroom useful": {
+        "sentimentAnalysis": "Appen roses for enkel betjening, presets, streamingadgang og integration i et større Bluesound-system.",
+        "simpleTitle": "BluOS gør presets og multiroom praktisk",
+        "bias": "positive",
+        "key": "app_features",
+        "groupId": "374552a6-28a2-4d7d-a2bb-f28a06b75edb"
+       },
+       "balanced bass and adjustable sound": {
+        "sentimentAnalysis": "Lytterne værdsætter den afbalancerede gengivelse og muligheden for at tilpasse bas, diskant eller lydtilstande via appen.",
+        "simpleTitle": "Balanceret bas og justerbar lyd",
+        "bias": "positive",
+        "key": "sound_balance",
+        "groupId": "a8d3beb0-5250-4604-a2ed-5c743cc62f1f"
+       },
+       "compact design suits smaller spaces": {
+        "sentimentAnalysis": "Det diskrete kabinet med et eksklusivt udtryk er nemt at placere og særligt velegnet til køkkener, soveværelser og andre kompakte rum.",
+        "simpleTitle": "Kompakt design passer til mindre rum",
+        "bias": "positive",
+        "key": "compact_design",
+        "groupId": "16fa9e71-b08b-4b07-874c-dd229ee7269c"
+       },
+       "some listeners expect more for the price": {
+        "sentimentAnalysis": "Et mindre antal lyttere finder lyden blot acceptabel eller under forventningerne i forhold til pris og konkurrerende modeller.",
+        "simpleTitle": "Nogle lyttere forventer mere til prisen",
         "bias": "negative",
-        "key": "soundLimits",
-        "groupId": "0d65421f-1247-4100-9599-392110f36412"
+        "key": "sound_expectations",
+        "groupId": "a8d3beb0-5250-4604-a2ed-5c743cc62f1f"
+       },
+       "no battery limits wireless freedom": {
+        "sentimentAnalysis": "Strømforsyning fra stikkontakten er en klar ulempe for lyttere, der ønsker helt trådløs eller mobil brug.",
+        "simpleTitle": "Manglende batteri begrænser den trådløse frihed",
+        "bias": "negative",
+        "key": "no_battery",
+        "groupId": "f73abead-58a5-458e-8079-6f2420885c07"
        }
       },
       "grouping": {
-       "0d65421f-1247-4100-9599-392110f36412": {
+       "a8d3beb0-5250-4604-a2ed-5c743cc62f1f": {
         "title": "Lydkvalitet",
-        "id": "0d65421f-1247-4100-9599-392110f36412",
+        "id": "a8d3beb0-5250-4604-a2ed-5c743cc62f1f",
         "references": [
+         "abfcb44f-a188-4490-b07f-4388432eae3b",
          "cf9eeadf-d519-4eef-af55-fe0623a706d1",
          "8b8267f7-16a9-4472-946f-19ed90b47195",
          "b25ac4ef-169e-431e-83cc-2171bdfb600e",
@@ -218,11 +233,9 @@
          "407564c9-302b-4377-8bb0-2d8cb552a087",
          "ba580493-bc95-4cbb-9704-05e082153e7a",
          "e512ea41-a9a7-48f7-a62d-05e65c6eed59",
-         "8a98e1ca-d5b3-4c25-97b6-49ce79db9001",
          "b3c6bddc-db96-4d39-a82d-a8e375c4ebb6",
          "cd645037-e155-48f8-a0bb-1e391bbf2100",
          "c7323e14-4ab1-46e1-a37b-275d7798babb",
-         "9ce76a07-de96-41f5-93b1-e8804d9e99c1",
          "fe040f82-7994-4b94-8c5d-fd92ccfd1fe0",
          "cfac5d92-29a8-4019-b438-2fa7350c3bd3",
          "f43b357f-dc8c-4bbb-ac63-1dc106b0f69f",
@@ -236,9 +249,7 @@
          "6855ef78-c7ed-4641-be94-3072798746ea",
          "6bccc5e5-62c0-4942-ad5a-b9b30e90616d",
          "ad32a54b-ec62-4869-98ca-4b296394b5d6",
-         "049327c9-a038-4d64-9e73-0dac7649ebc3",
          "797c58f2-2539-418d-ab96-1e81228c45d9",
-         "a3e6e6ab-c384-49c2-ab3f-48394373ea59",
          "3feb8a6d-ede8-4a65-bb06-60177ec1b43c",
          "c5c83ae1-f1d5-4f5d-8e30-07141bb45981",
          "b0510b68-e994-42ab-b250-7436e0f202a7",
@@ -254,17 +265,15 @@
          "df38af72-3abd-4389-a34d-033c711b2c3b",
          "a9e2dac1-a834-44d6-8a48-d8209c6ee746",
          "2792d164-4aa7-463f-9a65-866fee76506c",
+         "92c9fc90-3bf2-4b88-a4f9-334e670a0bec",
+         "21181f8f-38b9-4fdc-92e2-5f3eb82e9e77",
          "69834a3e-a60c-49dc-b3aa-41b7c951f23f",
          "f130968e-9566-4b73-b3fc-4fb5396f77a3",
-         "d06acb47-9ca2-4e6e-8e0e-46538757ea4e",
-         "3499dcc2-dcac-44de-81fc-89c69618fd7d",
-         "98fe5e40-e7eb-44f4-be15-46d305e4002d",
-         "014f0204-e5fd-4d77-bd25-97764c034e79",
          "2db3c59e-1301-4a0d-b039-854b9a340b0c",
          "2bc34086-bcf5-454f-9371-5c6ab9b157b0",
          "1b56dc79-d7ae-45d3-a570-c8557242f86c",
          "d1e90071-0aad-455a-925e-d30d7c5360d6",
-         "dc8ffff6-788f-4657-980f-f372c85ee5a0",
+         "6f6ed52b-20f3-4f51-b2a7-945ccf099883",
          "ac451654-9aae-4cfe-a3fb-cb54f4b6fa5a",
          "74ad6387-ab9c-4330-8352-09ec88262b6d",
          "e223f29f-623b-4f8d-ac67-d8270ec1ea35",
@@ -273,9 +282,10 @@
          "0012f6f5-8c2c-4c89-900e-d650361effed",
          "f51f1156-0c52-4e1e-a122-96033981ae56",
          "4061bd6d-bb27-4fc5-b1bf-596f212b8992",
-         "4e618530-7bc4-42c7-a84d-1f94a0650f88",
+         "fff4d2ac-ee1d-4155-80e3-75d41b25917e",
          "c9627aba-d424-4dc1-bf0d-32bd20ffeb2f",
          "5a4f545d-a1f1-4f90-b3c9-180de5e4e41a",
+         "1b645837-2064-47a3-9540-7d2dc23caf0e",
          "03f65ae0-c1fa-4d51-8fb8-ca70ebf945e5",
          "379f78bc-838c-4f2e-9706-9b6ef82acf5c",
          "a935ac79-91c5-414a-bd28-46dbb7f460e1",
@@ -286,62 +296,88 @@
          "988e0651-225a-4fe3-aa1d-4aeb91edc90f",
          "56786365-95aa-431b-bf84-d934423c8046",
          "2fb260c8-7610-4e16-aa99-76c89682e8f3",
-         "5eedcd5c-bf87-4156-85ef-7aa7002f1cd8",
-         "c5c83ae1-f1d5-4f5d-8e30-07141bb45981"
+         "585c8ce1-4077-4cb9-9246-3684f2b0b7bb",
+         "59d366b8-ef2c-4ba0-a877-aa54564a8f5e"
         ]
        },
-       "67c3eb0f-c5b9-4f4d-9a39-0c3284dad592": {
+       "374552a6-28a2-4d7d-a2bb-f28a06b75edb": {
         "title": "App og betjening",
-        "id": "67c3eb0f-c5b9-4f4d-9a39-0c3284dad592",
+        "id": "374552a6-28a2-4d7d-a2bb-f28a06b75edb",
         "references": [
          "55a4e2ec-9591-4a3f-9341-9be0bd4feac7",
          "e512ea41-a9a7-48f7-a62d-05e65c6eed59",
          "c7323e14-4ab1-46e1-a37b-275d7798babb",
          "9ce76a07-de96-41f5-93b1-e8804d9e99c1",
-         "cfac5d92-29a8-4019-b438-2fa7350c3bd3",
          "f43b357f-dc8c-4bbb-ac63-1dc106b0f69f",
          "6855ef78-c7ed-4641-be94-3072798746ea",
-         "ad32a54b-ec62-4869-98ca-4b296394b5d6",
-         "049327c9-a038-4d64-9e73-0dac7649ebc3",
-         "a2505d76-858d-47b1-a16b-67a5c0929b57",
-         "2792d164-4aa7-463f-9a65-866fee76506c",
          "21181f8f-38b9-4fdc-92e2-5f3eb82e9e77",
-         "d307c9c0-0901-4796-986a-3ac4077ec1f8",
-         "1b56dc79-d7ae-45d3-a570-c8557242f86c",
+         "2792d164-4aa7-463f-9a65-866fee76506c",
          "364f1351-85d7-4f33-af0f-3a1f6042862e",
          "014f0204-e5fd-4d77-bd25-97764c034e79",
+         "d307c9c0-0901-4796-986a-3ac4077ec1f8",
+         "1b56dc79-d7ae-45d3-a570-c8557242f86c",
+         "a2505d76-858d-47b1-a16b-67a5c0929b57",
+         "f130968e-9566-4b73-b3fc-4fb5396f77a3",
+         "e223f29f-623b-4f8d-ac67-d8270ec1ea35",
+         "84dd31cf-2103-4f3d-ab8d-c847035c86fd",
+         "cf16b40a-ac63-416b-a793-4fa03be2ad15",
          "f8dad3c1-2d12-45e4-b17b-0c7f8f9fb51b",
          "5eedcd5c-bf87-4156-85ef-7aa7002f1cd8",
          "2fb260c8-7610-4e16-aa99-76c89682e8f3",
-         "1b645837-2064-47a3-9540-7d2dc23caf0e",
-         "84dd31cf-2103-4f3d-ab8d-c847035c86fd"
+         "585c8ce1-4077-4cb9-9246-3684f2b0b7bb",
+         "6f6ed52b-20f3-4f51-b2a7-945ccf099883"
         ]
        },
-       "73c38673-17bd-41ee-bfa3-aafbca6f0a9d": {
-        "title": "Opsætning og forbindelse",
-        "id": "73c38673-17bd-41ee-bfa3-aafbca6f0a9d",
+       "bb8fe9f3-f711-4857-abd8-8d29158f7336": {
+        "title": "Forbindelse og multiroom",
+        "id": "bb8fe9f3-f711-4857-abd8-8d29158f7336",
         "references": [
          "8b8267f7-16a9-4472-946f-19ed90b47195",
-         "67baf3cd-90d1-413d-b81c-9b0fd7f4f010",
+         "c7323e14-4ab1-46e1-a37b-275d7798babb",
          "9ce76a07-de96-41f5-93b1-e8804d9e99c1",
-         "fe040f82-7994-4b94-8c5d-fd92ccfd1fe0",
-         "5f9f69d6-8d9e-410c-81e2-2765672ca924",
-         "6855ef78-c7ed-4641-be94-3072798746ea",
-         "ad32a54b-ec62-4869-98ca-4b296394b5d6",
          "049327c9-a038-4d64-9e73-0dac7649ebc3",
-         "a3e6e6ab-c384-49c2-ab3f-48394373ea59",
-         "b6d84ac7-2ea1-46fe-9492-8904cba9add3",
          "d06acb47-9ca2-4e6e-8e0e-46538757ea4e",
          "3499dcc2-dcac-44de-81fc-89c69618fd7d",
          "98fe5e40-e7eb-44f4-be15-46d305e4002d",
+         "dc8ffff6-788f-4657-980f-f372c85ee5a0",
+         "b6d84ac7-2ea1-46fe-9492-8904cba9add3",
+         "03f65ae0-c1fa-4d51-8fb8-ca70ebf945e5",
          "4e618530-7bc4-42c7-a84d-1f94a0650f88",
          "1b645837-2064-47a3-9540-7d2dc23caf0e",
-         "03f65ae0-c1fa-4d51-8fb8-ca70ebf945e5",
          "a935ac79-91c5-414a-bd28-46dbb7f460e1",
          "5eedcd5c-bf87-4156-85ef-7aa7002f1cd8",
-         "585c8ce1-4077-4cb9-9246-3684f2b0b7bb",
-         "f51f1156-0c52-4e1e-a122-96033981ae56",
-         "c9627aba-d424-4dc1-bf0d-32bd20ffeb2f"
+         "585c8ce1-4077-4cb9-9246-3684f2b0b7bb"
+        ]
+       },
+       "16fa9e71-b08b-4b07-874c-dd229ee7269c": {
+        "title": "Design og størrelse",
+        "id": "16fa9e71-b08b-4b07-874c-dd229ee7269c",
+        "references": [
+         "cbb040e1-5a74-4fae-9442-c8b5cf303620",
+         "ba580493-bc95-4cbb-9704-05e082153e7a",
+         "e512ea41-a9a7-48f7-a62d-05e65c6eed59",
+         "14753c6a-b986-4856-b2bd-f02aa1bf3b26",
+         "23b915f4-1551-45f1-8a77-237db8cd303f",
+         "e01bd50c-9fd8-4c82-a528-64f079dcd398",
+         "a2505d76-858d-47b1-a16b-67a5c0929b57",
+         "bd908576-4f05-42a5-8bf0-ec0075377539",
+         "84dd31cf-2103-4f3d-ab8d-c847035c86fd",
+         "cbea0b56-cebd-4133-a5a8-043344599724",
+         "f8dad3c1-2d12-45e4-b17b-0c7f8f9fb51b",
+         "56786365-95aa-431b-bf84-d934423c8046",
+         "2fb260c8-7610-4e16-aa99-76c89682e8f3"
+        ]
+       },
+       "f73abead-58a5-458e-8079-6f2420885c07": {
+        "title": "Mobilitet og strømforsyning",
+        "id": "f73abead-58a5-458e-8079-6f2420885c07",
+        "references": [
+         "cbb040e1-5a74-4fae-9442-c8b5cf303620",
+         "764f57a0-5d91-4c29-b2b3-58ebdd5e825b",
+         "03f65ae0-c1fa-4d51-8fb8-ca70ebf945e5",
+         "d1e90071-0aad-455a-925e-d30d7c5360d6",
+         "56786365-95aa-431b-bf84-d934423c8046",
+         "7a86c2e7-963d-4b92-b15f-9cee460467d8"
         ]
        }
       },
@@ -363,7 +399,7 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 12
+    "numberOfStoresExperience": 13
    }
   },
   "variantNavigationType": "dropDown",
