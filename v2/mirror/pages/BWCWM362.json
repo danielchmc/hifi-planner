@@ -18,7 +18,7 @@
   "gallery": [
    "fb8006c5-0d1c-4e02-bc06-6a2af4bc3d1e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 506,
@@ -39,8 +39,8 @@
    "productCodes": [
     "ESSCL1SCX",
     "AQSLIPDB14-2SCX",
-    "BWBB6WX",
-    "ESSCL1SCPROX"
+    "ESSCL1SCPROX",
+    "BWBB6WX"
    ],
    "isOutlet": "false"
   },
@@ -48,9 +48,9 @@
    "productCodes": [
     "BWCWM664",
     "BWCWM652",
-    "DALIPHANTOMH50",
     "DALIPHANTOMH60",
-    "DALIPHANTOMH60R"
+    "DALIPHANTOMH60R",
+    "DALIPHANTOMH50"
    ],
    "isOutlet": "false"
   },
@@ -201,11 +201,12 @@
      "productCode": "BWCWM362WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

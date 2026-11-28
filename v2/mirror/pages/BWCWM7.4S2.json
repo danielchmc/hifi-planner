@@ -22,7 +22,7 @@
    "11a030a7-7f18-4a72-a602-cdd65ff8bad8",
    "d823ec56-ca3b-46d8-b37e-131932bf7062"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 120211,
@@ -194,11 +194,12 @@
      "productCode": "BWCWM7-4S2WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 28. november",
-     "deliveryDate": "2026-11-28T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

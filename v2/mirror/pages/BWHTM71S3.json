@@ -22,7 +22,7 @@
    "55cc063e-3b67-44be-84ae-f1c95d732646",
    "90f95718-b645-429e-bf0b-b18286a6ea1c"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 190134,
@@ -207,12 +207,11 @@
      "productCode": "BWHTM71S3WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -298,12 +297,11 @@
      "productCode": "BWHTM71S3HGBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -389,8 +387,8 @@
      "productCode": "BWHTM71S3MA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 28. november",
-     "deliveryDate": "2026-11-28T00:00:00Z",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
      "inventoryStatusType": "notInStockAtpDate"
@@ -428,41 +426,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWHTM71S3 leverer en varm, kraftfuld og medrivende gengivelse med usædvanligt klare, detaljerede dialoger og imponerende dynamik. Centerhøjttaleren løfter filmlyden markant, passer fremragende sammen med kompatible højttalere i B&W 700-serien og klarer også musik overbevisende. Det store kabinet og behovet for omhyggelig placering er de vigtigste praktiske hensyn, mens værdien føles mindre overbevisende ved opgraderinger fra ældre centerhøjttalere.",
+   "summary": "BWHTM71S3 leverer en varm, slagkraftig og meget detaljeret lyd, der gør dialoger særdeles tydelige og filmeffekter medrivende. Den kraftfulde dynamik, klare gengivelse af stemmer og sømløse integration i systemet gør denne centerhøjttaler til en markant opgradering i mange hjemmebiografer. Det store kabinet kræver omhyggelig placering, og visse forstærkere kan få det svært, men den samlede vurdering er overvældende positiv.",
    "headlines": {
-    "major improvement over older centers": {
-     "sentimentAnalysis": "Flere opgraderinger beskrives som markante spring i den samlede lyd og detaljering.",
-     "simpleTitle": "Markant forbedring i forhold til ældre centere",
-     "bias": "positive",
-     "key": "upgrade-performance",
-     "groupId": "01f5b40f-e1cb-4ab6-a106-611552d498c8"
-    },
-    "seamless match with B&W systems": {
-     "sentimentAnalysis": "Centerhøjttaleren roses gentagne gange for at passe godt sammen med højttalere i B&W 700-serien.",
-     "simpleTitle": "Perfekt match med B&W-systemer",
-     "bias": "positive",
-     "key": "system-matching",
-     "groupId": "a0d28b4c-6162-4ff5-8f3d-f2379ec3a36a"
-    },
-    "clear, detailed dialogue": {
-     "sentimentAnalysis": "Stemmerne roses konsekvent for at være klare, detaljerede og krystalklare.",
-     "simpleTitle": "Klar og detaljeret dialog",
-     "bias": "positive",
-     "key": "dialogue",
-     "groupId": "45f5f5f7-7e06-440a-b3a1-647fda405c09"
-    },
-    "powerful, dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver stort tryk, åbenhed og dynamisk energi, især i actionfilm.",
-     "simpleTitle": "Kraftfuld og dynamisk lyd",
+    "a major upgrade in sound and detail": {
+     "sentimentAnalysis": "Flere sammenligninger beskriver en markant forbedring i forhold til ældre centerhøjttalere og tidligere serier.",
+     "simpleTitle": "En stor opgradering af lyd og detaljer",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "2ca4e550-e9f9-42e9-bf5d-12e927babb15"
+     "groupId": "32111baf-b463-4014-acec-9b5aca30cfb2"
+    },
+    "clear, detailed dialogue and vocals": {
+     "sentimentAnalysis": "Anmelderne roser centerhøjttaleren for usædvanligt klar og detaljeret tale og vokalgengivelse.",
+     "simpleTitle": "Klar og detaljeret dialog og tale",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "32111baf-b463-4014-acec-9b5aca30cfb2"
+    },
+    "powerful, dynamic and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver en kraftfuld gengivelse med stærk dynamik, masser af tryk og medrivende filmeffekter.",
+     "simpleTitle": "Kraftfuld, dynamisk og medrivende lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "32111baf-b463-4014-acec-9b5aca30cfb2"
+    },
+    "a seamless match with B&W systems": {
+     "sentimentAnalysis": "Centerhøjttaleren roses for at passe godt sammen med B&W 700-serien og eksisterende systemer.",
+     "simpleTitle": "Sømløst match med B&W-systemer",
+     "bias": "positive",
+     "key": "system-match",
+     "groupId": "7c9cb3a6-77c3-437f-a2be-5f32c7cb8b4e"
+    },
+    "the large cabinet needs careful placement": {
+     "sentimentAnalysis": "Den betydelige størrelse ses som en praktisk ulempe, der kræver opmåling, passende plads og korrekt vinkling.",
+     "simpleTitle": "Det store kabinet kræver omhyggelig placering",
+     "bias": "negative",
+     "key": "size-placement",
+     "groupId": "f0d64ae7-77ce-4cc4-9ab8-e0b0ef004d75"
     }
    },
    "grouping": {
-    "2ca4e550-e9f9-42e9-bf5d-12e927babb15": {
+    "32111baf-b463-4014-acec-9b5aca30cfb2": {
      "title": "Lydkvalitet",
-     "id": "2ca4e550-e9f9-42e9-bf5d-12e927babb15",
+     "id": "32111baf-b463-4014-acec-9b5aca30cfb2",
      "references": [
       "4aa131bc-6dba-4e4b-a61f-c013aff15226",
       "d2bffd69-c624-4761-87be-c099d892180f",
@@ -473,6 +478,8 @@
       "683f3cec-0a75-45d1-8600-a00169f73cf6",
       "39ca1926-bea1-48bf-bcc0-8d0cc29349cd",
       "3d8d77d8-678b-4fbf-80b0-31883fc89a99",
+      "fbb33f04-1238-41b7-a15e-8fcccf9caf34",
+      "9124561f-aa83-469c-84d5-a43543aaccac",
       "4328d5ee-7308-4577-af8f-9768da550be1",
       "550d2c57-988d-416d-a883-92c91aa15e96",
       "2f1d6b0a-1818-4aff-bc4b-15ad974068d6",
@@ -480,39 +487,26 @@
       "ca800d03-3832-4159-adca-9aa6dd063ac6",
       "8b075c8f-3f86-4ace-908f-4a6dca10120d",
       "b90f0c19-27a7-45c3-a5a2-e556f43580dc",
-      "9124561f-aa83-469c-84d5-a43543aaccac",
       "5b548507-009d-4749-8de1-78843d7eaf73"
      ]
     },
-    "01f5b40f-e1cb-4ab6-a106-611552d498c8": {
-     "title": "Forbedring i forhold til ældre modeller",
-     "id": "01f5b40f-e1cb-4ab6-a106-611552d498c8",
-     "references": [
-      "d2bffd69-c624-4761-87be-c099d892180f",
-      "3d8d77d8-678b-4fbf-80b0-31883fc89a99",
-      "550d2c57-988d-416d-a883-92c91aa15e96",
-      "2f1d6b0a-1818-4aff-bc4b-15ad974068d6",
-      "a5fae16a-26a7-45c1-a903-c03ff7249638",
-      "b90f0c19-27a7-45c3-a5a2-e556f43580dc"
-     ]
-    },
-    "a0d28b4c-6162-4ff5-8f3d-f2379ec3a36a": {
+    "7c9cb3a6-77c3-437f-a2be-5f32c7cb8b4e": {
      "title": "Systemmatch",
-     "id": "a0d28b4c-6162-4ff5-8f3d-f2379ec3a36a",
+     "id": "7c9cb3a6-77c3-437f-a2be-5f32c7cb8b4e",
      "references": [
       "39ca1926-bea1-48bf-bcc0-8d0cc29349cd",
+      "3d8d77d8-678b-4fbf-80b0-31883fc89a99",
       "e0453f16-85ad-46a8-9759-e2cb6e14e51b",
       "b90f0c19-27a7-45c3-a5a2-e556f43580dc",
       "f9aba802-41cf-492c-8861-bc54ca724661"
      ]
     },
-    "45f5f5f7-7e06-440a-b3a1-647fda405c09": {
-     "title": "Dialogklarhed",
-     "id": "45f5f5f7-7e06-440a-b3a1-647fda405c09",
+    "f0d64ae7-77ce-4cc4-9ab8-e0b0ef004d75": {
+     "title": "Størrelse og placering",
+     "id": "f0d64ae7-77ce-4cc4-9ab8-e0b0ef004d75",
      "references": [
       "d2bffd69-c624-4761-87be-c099d892180f",
-      "816a7ea0-dc31-4b1e-8fb3-2d01f3acd118",
-      "4328d5ee-7308-4577-af8f-9768da550be1"
+      "3d8d77d8-678b-4fbf-80b0-31883fc89a99"
      ]
     }
    },
