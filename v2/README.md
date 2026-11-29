@@ -103,6 +103,11 @@ One click wires products the way a system from the sidebar is wired. **Where:** 
 - The new wires draw themselves in (0.6 s; at once with reduced motion), and the whole run is one step for Undo (the toast has Fortryd).
 - `C.autoConnect` in `js/canvas.js`; `autoWire(devs, fixed)` in `js/ports.js` (fixed: the wires already drawn).
 
+## The canvas dots (2026-11-29)
+
+- **Twice as dense:** a dot on every 10-unit snap point (where cards land), instead of every 20 units; zoomed far out, every 2nd, 4th… point, so they are never closer than 5.5 px on screen. Each dot sits exactly on a grid point, page corners included (`applyView` in `js/canvas.js`).
+- **The pointer's circle:** around a mouse or pen over the canvas the dots turn darker (lighter in the dark theme) in a soft circle of about 150 px, as in Google Stitch, and fade out when the pointer leaves the canvas. It is a second layer of the same dots under the drawing, shown through a round mask at the pointer (`.vp-glow`); not for a finger, never printed.
+
 ## Mouse controls
 
 - **Soft zoom (2026-11-25):** the wheel, trackpad pinch and the zoom buttons ease to the new zoom in about a tenth of a second (each frame covers 35 % of what is left, so it never lags behind the wheel; the point under the pointer stays put). *Tilpas til vindue* (Shift+1) and zooming to an item from Oversigt glide there in 200 ms. Panning is always direct, and grabbing the canvas stops a glide. Off with the system's reduced-motion setting. `zoomSoft`, `viewTo` in `js/canvas.js`.

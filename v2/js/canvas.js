@@ -716,9 +716,13 @@
   /* ================= view ================= */
   function applyView() {
     world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')';
-    const g = GRID * view.z * (view.z < 0.5 ? 5 : 1);
-    vp.style.backgroundSize = g + 'px ' + g + 'px';
-    vp.style.backgroundPosition = view.x - g / 2 + 'px ' + (view.y - g / 2) + 'px'; // a dot exactly on every grid point, page corners included
+    /* The dots (2026-11-29): one on every 10-unit snap point (where cards land), so they are twice as dense as before; when zoomed
+       out so far that they would be closer than 5.5 px on screen, every 2nd, 4th, 8th… point instead. A dot sits exactly on a grid
+       point, page corners included. The darker copy under the pointer (glowEl) has the same pattern. */
+    let g = 10 * view.z; while (g < 5.5) g *= 2;
+    const bs = g + 'px ' + g + 'px', bp = view.x - g / 2 + 'px ' + (view.y - g / 2) + 'px';
+    vp.style.backgroundSize = bs; vp.style.backgroundPosition = bp;
+    if (glowEl) { glowEl.style.backgroundSize = bs; glowEl.style.backgroundPosition = bp; }
     moveGhost();
     if (zoomLbl) zoomLbl.textContent = Math.round(view.z * 100) + '%';
     const hd = view.z * cardScale() >= 1.3;
@@ -1958,8 +1962,9 @@
   C.render = render;
   C.invalidate = () => { els.forEach((el) => (el._sig = null)); geom.clear(); render(); };
 
+  let glowEl = null;
   C.init = (mount) => {
-    vp = h('#viewport', null,
+    vp = h('#viewport', null, (glowEl = h('.vp-glow')), // the dots darken in a circle around the pointer (as in Google Stitch)
       (world = h('#world.world', null, (pagesEl = h('.layer.pages')), (planEl = h('.layer.plans')), (wiresSvg = svg('svg', { class: 'layer wires' })), (itemsEl = h('.layer.items')), (chipsEl = h('.layer.chips')), (tempSvg = svg('svg', { class: 'layer wires temp' })), (toolSvg = svg('svg', { class: 'layer wires temp tool' })))),
       (overlay = h('.overlay', null, (selbar = h('#selbar', { hidden: true })), (marqueeEl = h('.marquee')))),
       h('.zoomer', null,
@@ -1996,6 +2001,11 @@
     vp.addEventListener('pointerdown', onDown);
     vp.addEventListener('contextmenu', onContext);
     window.addEventListener('pointermove', (e) => { lastPtr = { x: e.clientX, y: e.clientY, touch: e.pointerType === 'touch' }; moveGhost(); if (tool && tool.pts.length) toolPreview(); }, { passive: true });
+    // the pointer's circle of darker dots: follows a mouse or pen over the canvas (not a finger), fades out when it leaves
+    { let raf = 0, px = 0, py = 0;
+      const put = () => { raf = 0; const r = vp.getBoundingClientRect(); glowEl.style.setProperty('--mx', px - r.left + 'px'); glowEl.style.setProperty('--my', py - r.top + 'px'); };
+      vp.addEventListener('pointermove', (e) => { if (e.pointerType === 'touch') return; px = e.clientX; py = e.clientY; vp.classList.add('glow'); if (!raf) raf = requestAnimationFrame(put); }, { passive: true });
+      vp.addEventListener('pointerleave', () => vp.classList.remove('glow')); }
     vp.addEventListener('wheel', (e) => { e.preventDefault(); zoomSoft(e.clientX, e.clientY, zoomGoal() * Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0015))); }, { passive: false });
     vp.addEventListener('pointerdown', () => C.stopGlide(), true); // grabbing the canvas stops a glide: panning is always direct
     // a floor plan is a file dropped from the computer; anything dragged inside the page (a picture, a link, a row) is not one

@@ -2,7 +2,7 @@
 @font-face { font-family: "Sharp Grotesk"; src: url("../assets/fonts/SharpGroteskSmBold23.woff2") format("woff2"); font-weight: 600; font-display: swap; }
 
 :root, #print-root {
-  --bg: #efefec; --paper: #ffffff; --panel: #ffffff; --panel2: #f6f6f4; --fg: #141518; --muted: #6a6e75; --line: #d8d8d4; --grid: #cfcfca;
+  --bg: #efefec; --paper: #ffffff; --panel: #ffffff; --panel2: #f6f6f4; --fg: #141518; --muted: #6a6e75; --line: #d8d8d4; --grid: #cfcfca; --grid-hi: #8c8c85;
   --accent: #f16a52; --accent-fg: #ffffff; --ok: #1f8a4c; --warn: #b7791f; --err: #c53030;
   --c-hdmi: #2563eb; --c-optical: #c026d3; --c-coax: #ea7a0c; --c-rca: #dc2626; --c-sub: #92602e; --c-xlr: #7c3aed; --c-speaker: #141518; --c-speakon: #141518;
   --c-minijack: #059669; --c-jack: #0f766e; --c-usb: #0891b2; --c-ethernet: #4d7c0f; --c-trigger: #8b8f98; --c-bnc: #b45309; --c-din: #64748b; --c-wireless: #64748b; --c-other: #8b8f98;
@@ -11,7 +11,7 @@
   --mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
 }
 html[data-theme="dark"] {
-  --bg: #0e0f11; --paper: #1b1c20; --panel: #16171a; --panel2: #1f2025; --fg: #ececea; --muted: #9a9da4; --line: #303238; --grid: #2a2c31;
+  --bg: #0e0f11; --paper: #1b1c20; --panel: #16171a; --panel2: #1f2025; --fg: #ececea; --muted: #9a9da4; --line: #303238; --grid: #2a2c31; --grid-hi: #5d6068;
   --c-speaker: #ececea; --c-speakon: #ececea; --c-hdmi: #5b8def; --c-rca: #f05252; --c-xlr: #a17bf5; --c-optical: #e060ee; --c-sub: #c08a55;
 }
 .c-hdmi { --c: var(--c-hdmi); } .c-optical { --c: var(--c-optical); } .c-coax { --c: var(--c-coax); } .c-rca { --c: var(--c-rca); } .c-sub { --c: var(--c-sub); } .c-xlr { --c: var(--c-xlr); }
@@ -112,7 +112,7 @@ body.dragging { cursor: grabbing; } body.dragging * { cursor: grabbing !importan
 
 /* ---------- canvas ---------- */
 #main { position: relative; flex: 1; min-width: 0; }
-#viewport { position: absolute; inset: 0; overflow: hidden; background-color: var(--bg); background-image: radial-gradient(var(--grid) 1px, transparent 1px); user-select: none; touch-action: none; cursor: default; }
+#viewport { position: absolute; inset: 0; overflow: hidden; background-color: var(--bg); background-image: radial-gradient(circle, var(--grid) 1.1px, transparent 1.4px); user-select: none; touch-action: none; cursor: default; }
 #viewport.panning, #viewport.space { cursor: grabbing; }
 .world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .layer { position: absolute; left: 0; top: 0; }
@@ -1642,3 +1642,11 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .wire.fresh .line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: wire-draw .6s cubic-bezier(.2, .7, .2, 1) forwards; }
 @keyframes wire-draw { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .wire.fresh .line { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; } }
+/* the canvas dots darken in a soft circle around the pointer (2026-11-29, after Google Stitch): a second layer of the same dots in a
+   darker colour, shown through a round mask at the pointer (--mx, --my); under the drawing, never printed */
+.vp-glow { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .25s;
+  background-image: radial-gradient(circle, var(--grid-hi) 1.3px, transparent 1.6px);
+  -webkit-mask-image: radial-gradient(circle 150px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%);
+  mask-image: radial-gradient(circle 150px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); }
+#viewport.glow .vp-glow { opacity: 1; }
+@media print { .vp-glow { display: none; } }
