@@ -859,10 +859,14 @@
     const sx = e.clientX, sy = e.clientY, touch = e.pointerType === 'touch' || e.pointerType === 'pen', thr = touch ? 9 : 4;
     let moved = false, last = e, timer = 0;
     try { vp.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ }
-    const stop = () => { clearTimeout(timer); vp.removeEventListener('pointermove', mv); vp.removeEventListener('pointerup', up); vp.removeEventListener('pointercancel', up); if (curDrag === ctl) curDrag = null; };
-    const mv = (ev) => { if (ev.pointerId !== e.pointerId) return; last = ev; if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < thr) return; moved = true; clearTimeout(timer); onMove(ev, ev.clientX - sx, ev.clientY - sy); };
-    const up = (ev) => { if (ev.pointerId !== e.pointerId) return; stop(); onEnd(ev, moved, false); };
-    const ctl = { abort: () => { stop(); onEnd(last, true, true); } };
+    /* one move per frame (2026-11-29): a finger or pen sends far more pointer events than the screen shows frames, and each move
+       redraws the wires; only the newest position of a frame is drawn, so dragging on a tablet keeps up with the finger */
+    let pend = null, raf = 0;
+    const flush = () => { raf = 0; if (pend) { const ev = pend; pend = null; onMove(ev, ev.clientX - sx, ev.clientY - sy); } };
+    const stop = () => { clearTimeout(timer); if (raf) { cancelAnimationFrame(raf); raf = 0; } vp.removeEventListener('pointermove', mv); vp.removeEventListener('pointerup', up); vp.removeEventListener('pointercancel', up); if (curDrag === ctl) curDrag = null; };
+    const mv = (ev) => { if (ev.pointerId !== e.pointerId) return; last = ev; if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < thr) return; moved = true; clearTimeout(timer); pend = ev; if (!raf) raf = requestAnimationFrame(flush); };
+    const up = (ev) => { if (ev.pointerId !== e.pointerId) return; if (raf) { cancelAnimationFrame(raf); flush(); } stop(); onEnd(ev, moved, false); };
+    const ctl = { abort: () => { pend = null; stop(); onEnd(last, true, true); } };
     curDrag = ctl;
     vp.addEventListener('pointermove', mv); vp.addEventListener('pointerup', up); vp.addEventListener('pointercancel', up);
     if (touch && onLong) timer = setTimeout(() => { if (!moved && curDrag === ctl) { stop(); if (navigator.vibrate) navigator.vibrate(12); onLong(last); } }, 480);
@@ -1064,8 +1068,11 @@
     if (e.button === 1 || (e.button === 0 && spaceDown)) { e.preventDefault(); return startPan(e, false); }
     if (e.button !== 0) return;
     if (mouse && e.ctrlKey && /Mac/.test(navigator.platform)) return; // Ctrl-click on a Mac is a right-click: the contextmenu event opens the menu
-    const portEl = e.target.closest('.port');
+    let portEl = e.target.closest('.port');
     if (wiring && wiring.sticky) { e.preventDefault(); return portEl ? finishWire(portEl) : cancelWire(); }
+    // a finger starts a wire only at a port's dot (within 22 px of it); the rest of the port row moves the card, so cards with many
+    // ports can be dragged by a finger anywhere (2026-11-29). With a mouse or pen the whole row starts a wire, as before.
+    if (portEl && e.pointerType === 'touch') { const d = portEl.querySelector('.dot'), r = d && d.getBoundingClientRect(); if (!r || Math.abs(e.clientX - (r.left + r.width / 2)) > 22) portEl = null; }
     const ms = e.target.closest('[data-mstep]');
     if (ms) { e.preventDefault(); e.stopPropagation(); if (ms.disabled) return; const id = ms.closest('.item').dataset.id, it = store.item(id); return C.setMetres(id, ((it && it.m) || 1) + +ms.dataset.mstep); }
     const lm = e.target.closest('[data-lmenu]');
@@ -1192,7 +1199,10 @@
     const g = measure(it), r = openArea(), z = view.z, m = 30;
     const sx = it.x * z + view.x, sy = it.y * z + view.y, sw = (g.w || 200) * z, sh = (g.h || 150) * z;
     if (sx >= m && sy >= m && sx + sw <= r.width - m && sy + sh <= r.height - m) return;
-    viewTo(r.width / 2 - (it.x + (g.w || 200) / 2) * z, r.height / 2 - (it.y + (g.h || 150) / 2) * z, z);
+    // only as far as needed (2026-11-29), so the cards placed before it stay in view
+    const dx = sw > r.width - 2 * m || sx < m ? m - sx : sx + sw > r.width - m ? r.width - m - (sx + sw) : 0;
+    const dy = sh > r.height - 2 * m || sy < m ? m - sy : sy + sh > r.height - m ? r.height - m - (sy + sh) : 0;
+    viewTo(view.x + dx, view.y + dy, z);
   }
   const cardSize = (p) => { const s = cardScale(); return { w: cardW(p) * s, h: (170 + Math.max((p.in || []).length, (p.out || []).length) * 17) * s }; };
   // place: exactly where asked (a drop: the seller put it there, even on top of something), or 'free': moved off anything it would cover

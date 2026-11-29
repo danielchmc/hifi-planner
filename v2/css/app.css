@@ -711,6 +711,8 @@ html[data-theme="dark"] .kat-pic, html[data-theme="dark"] .kat-cat .pic, html[da
 #selbar { animation: hp-fade .12s ease-out; }
 .item.enter { animation: hp-rise .18s var(--ease-out); }
 .item.lifting { filter: drop-shadow(5px 7px 0 rgba(0, 0, 0, .14)); z-index: 5; }
+/* a card being dragged: a plain box shadow (the same look) instead of a filter, which a tablet has to repaint at every move */
+.item.k-product.lifting, .item.k-text.lifting, .item.k-prices.lifting, .item.k-legend.lifting { filter: none; box-shadow: 5px 7px 0 rgba(0, 0, 0, .14); }
 #sb-list .prow.in { animation: hp-row .16s var(--ease-out) both; }
 #sb-list .prow { transition: background .12s, box-shadow .12s; }
 .kat-back { animation: hp-fade .12s ease-out; }
