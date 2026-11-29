@@ -240,7 +240,7 @@ For the customer's own gear, or anything HiFi Klubben does not sell: their TV, a
 
 A website picture is `hk:<uuid>`. The app shows the copy in `img/hk/` (and `img/hd/hk/`) and, when there is none yet, falls back to images.hifiklubben.com (`HP.site.src` / `fallback` / `onerr`).
 
-- **Customer page, print and PDF:** these show copies of the canvas (`cloneNode`), which lost the fallback handler, so a picture not yet in `img/hk/` was broken on the customer's page while the planner showed it. One listener in `js/core.js` now gives every copied picture its fallbacks.
+- **Customer page, print and PDF:** these show copies of the canvas (`cloneNode`), which lost the fallback handler, so a picture not yet in `img/hk/` was broken on the customer's page while the planner showed it. One listener in `js/core.js` now gives every copied picture its fallbacks. It leaves alone the pictures that have their own error listener (`h()` marks them, `el.ownError`; a copy does not inherit the mark): for the first two hours it handled those too, so a picture got its fallback twice, the second time found none left and hid a picture that was loading fine (blank tiles in *Måske har du også brug for*).
 - **The copying had stopped:** `tools/mirror_images.py` (the hourly job's *Copy new website images* step) read `data/products.js`, the catalogue as it was at the switch to the generated catalogue, so nothing added to the website after 2026-11-19 was copied (544 of 800 pictures were missing). It now reads `build/app-products.js`; the job copies up to 400 a run, so the backlog is gone after two runs.
 
 ## Product links and colour variants

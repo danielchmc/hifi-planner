@@ -54,7 +54,7 @@
     for (const k in props || {}) {
       const v = props[k];
       if (v == null || (v === false && k !== 'draggable')) continue; // draggable: false must be set (an <img> is draggable by default)
-      if (k.startsWith('on')) el.addEventListener(k.slice(2).toLowerCase(), v);
+      if (k.startsWith('on')) { el.addEventListener(k.slice(2).toLowerCase(), v); if (k === 'onerror') el.ownError = true; } // ownError: see the picture fallback listener (not copied by cloneNode)
       else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
       else if (k === 'data') Object.assign(el.dataset, v);
       else if (k === 'html') el.innerHTML = v;
@@ -68,9 +68,11 @@
   /* images: hk:<uuid> (website, mirrored) or img/... (own); local copy first, website fallback */
   /* A copied picture keeps its fallbacks (2026-11-29). The customer's page, print and PDF show copies of the canvas (cloneNode), and a
      copy has no onerror handler, so a website picture not yet copied to img/hk/ stayed broken there while the planner showed it.
-     Any <img> with fallbacks (data-fb) and no handler of its own now gets them from this one listener (error does not bubble:
-     capture phase). */
-  document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && !im.onerror && im.dataset && im.dataset.fb != null) HP.site.onerr.call(im); }, true);
+     Any <img> with fallbacks (data-fb) and no error listener of its own (h() marks those: el.ownError, which a copy does not get)
+     now gets them from this one listener (error does not bubble: capture phase). A picture must never get both: the second call
+     found no fallback left and hid a picture that was loading fine (the tiles in "Måske har du også brug for", 11:00–12:50 on
+     2026-11-29). */
+  document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && !im.ownError && im.dataset && im.dataset.fb != null) HP.site.onerr.call(im); }, true);
   HP.imgEl = (u, size, props) => h('img', Object.assign({ src: HP.site.src(u, size), data: { fb: HP.site.fallback(u, size) }, onerror: HP.site.onerr, draggable: false, alt: '' }, props));
   // colour variant chosen on a canvas item (item.v = variant SKU)
   // the product's page on hifiklubben.dk (the chosen colour's page when it has one), else the website's search for the SKU
