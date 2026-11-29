@@ -105,8 +105,8 @@ One click wires products the way a system from the sidebar is wired. **Where:** 
 
 ## The canvas dots (2026-11-29)
 
-- **Spacing:** a dot every 20 units (the grid; every 10 was tried and dropped the same day); zoomed far out, every 2nd, 4th… grid point, so they are never closer than 8 px on screen. Each dot sits exactly on a grid point, page corners included (`applyView` in `js/canvas.js`).
-- **The pointer's circle:** around a mouse or pen over the canvas the dots turn darker (lighter in the dark theme) in a soft circle of about 150 px, as in Google Stitch, and fade out when the pointer leaves the canvas. It is a second layer of the same dots under the drawing, shown through a round mask at the pointer (`.vp-glow`); not for a finger, never printed.
+- **Spacing:** a dot every 15 units, a little denser than the 20-unit grid (every 10 was too dense); they are a texture, not the grid, so they need not sit on grid points. Zoomed far out, every 2nd, 4th… dot, so they are never closer than 7 px on screen (`applyView` in `js/canvas.js`). The dots are a little see-through (65 % of the grid colour).
+- **The pointer's circle:** around a mouse or pen over the canvas the dots turn darker (lighter in the dark theme) in a soft circle of about 75 px, as in Google Stitch, and fade out when the pointer leaves the canvas. It is a second layer of the same dots under the drawing, shown through a round mask at the pointer (`.vp-glow`); not for a finger, never printed.
 
 ## Mouse controls
 

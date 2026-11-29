@@ -716,10 +716,10 @@
   /* ================= view ================= */
   function applyView() {
     world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')';
-    /* The dots: one every 20 units (GRID; tried every 10 on 2026-11-29 and went back); when zoomed out so far that they would be
-       closer than 8 px on screen, every 2nd, 4th… grid point instead. A dot sits exactly on a grid point, page corners included.
-       The darker copy under the pointer (glowEl) has the same pattern. */
-    let g = GRID * view.z; while (g < 8) g *= 2;
+    /* The dots: one every 15 units (2026-11-29: denser than the 20-unit grid, not as dense as 10; they are a texture, not the
+       grid, so they need not sit on grid points); when zoomed out so far that they would be closer than 7 px on screen, every 2nd,
+       4th… instead. The darker copy under the pointer (glowEl) has the same pattern. */
+    let g = 15 * view.z; while (g < 7) g *= 2;
     const bs = g + 'px ' + g + 'px', bp = view.x - g / 2 + 'px ' + (view.y - g / 2) + 'px';
     vp.style.backgroundSize = bs; vp.style.backgroundPosition = bp;
     if (glowEl) { glowEl.style.backgroundSize = bs; glowEl.style.backgroundPosition = bp; }

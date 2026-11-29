@@ -112,7 +112,7 @@ body.dragging { cursor: grabbing; } body.dragging * { cursor: grabbing !importan
 
 /* ---------- canvas ---------- */
 #main { position: relative; flex: 1; min-width: 0; }
-#viewport { position: absolute; inset: 0; overflow: hidden; background-color: var(--bg); background-image: radial-gradient(circle, var(--grid) 1.1px, transparent 1.4px); user-select: none; touch-action: none; cursor: default; }
+#viewport { position: absolute; inset: 0; overflow: hidden; background-color: var(--bg); background-image: radial-gradient(circle, color-mix(in srgb, var(--grid) 65%, transparent) 1.1px, transparent 1.4px); /* a little see-through (2026-11-29) */ user-select: none; touch-action: none; cursor: default; }
 #viewport.panning, #viewport.space { cursor: grabbing; }
 .world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .layer { position: absolute; left: 0; top: 0; }
@@ -1648,7 +1648,7 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
    darker colour, shown through a round mask at the pointer (--mx, --my); under the drawing, never printed */
 .vp-glow { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .25s;
   background-image: radial-gradient(circle, var(--grid-hi) 1.3px, transparent 1.6px);
-  -webkit-mask-image: radial-gradient(circle 150px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%);
-  mask-image: radial-gradient(circle 150px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); }
+  -webkit-mask-image: radial-gradient(circle 75px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%);
+  mask-image: radial-gradient(circle 75px at var(--mx, -999px) var(--my, -999px), #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); }
 #viewport.glow .vp-glow { opacity: 1; }
 @media print { .vp-glow { display: none; } }
