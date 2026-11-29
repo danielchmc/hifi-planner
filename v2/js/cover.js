@@ -234,11 +234,16 @@
     if (!list.length) return null;
     const tile = (x) => {
       const p = x.p, pr = HP.priceOf(p), url = HP.productUrl(p);
-      return h('a.rel-tile', { href: url || undefined, target: '_blank', rel: 'noopener', data: { sku: p.sku || '', name: (p.brand ? p.brand + ' ' : '') + p.name } },
-        h('.rel-pic', null, p.img && p.img[0] ? HP.imgEl(p.img[0], 'thumb', { loading: 'lazy' }) : null),
-        h('small', null, p.brand), h('b', null, p.name),
-        h('span.rel-for', null, t('Fits ', 'Passer til ') + x.for.name),
-        h('span.rel-pr', null, pr.was ? h('s', null, HP.money(pr.was)) : null, h('span', null, HP.money(pr.price))));
+      /* the tile (2026-11-29): the picture in its own framed area, always the same size (fitted inside it, never over the text),
+         a "Spar" badge on it when the product is on offer, then brand, name (two lines at most), what it fits (one line) and the
+         price at the foot, with ↗ when it opens hifiklubben.dk */
+      return h('a.rel-tile', { href: url || undefined, target: '_blank', rel: 'noopener', title: (p.brand ? p.brand + ' ' : '') + p.name, data: { sku: p.sku || '', name: (p.brand ? p.brand + ' ' : '') + p.name } },
+        h('.rel-pic', null, p.img && p.img[0] ? HP.imgEl(p.img[0], 'card', { loading: 'lazy' }) : null,
+          pr.was && pr.was > pr.price ? h('span.rel-badge', null, t('Save ', 'Spar ') + HP.money(pr.was - pr.price)) : null),
+        h('.rel-body', null,
+          h('small.rel-brand', null, p.brand || ''), h('b.rel-name', null, p.name),
+          h('span.rel-for', null, t('Fits ', 'Passer til ') + x.for.name),
+          h('.rel-foot', null, h('span.rel-pr', null, pr.was ? h('s', null, HP.money(pr.was)) : null, h('span', null, HP.money(pr.price))), url ? h('span.rel-go', { 'aria-hidden': 'true' }, '↗') : null)));
     };
     return h('section.view-rel', null, h('h2.view-h', null, t('You may also need', 'Måske har du også brug for')),
       h('p.view-sub', null, t('Chosen for the products in your proposal. Tap one to see more on hifiklubben.dk, or ask ', 'Udvalgt til produkterne i dit tilbud. Tryk på et for at se mere på hifiklubben.dk – eller spørg ') + (who || t('us', 'os')) + t(' next time you come by.', ', næste gang du kommer forbi.')),
