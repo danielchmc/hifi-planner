@@ -107,6 +107,8 @@ CI mode is for custom-install proposals. Upload a floor plan (JPG, PNG or PDF, o
 - **Shortcuts for the selection are Alt + a letter** (read by key position, so Option+letter works on a Mac): Alt+T text, Alt+B flip front/back, Alt+C variant, Alt+K Katalog, Alt+I inspect image, Alt+L lock the floor plan, Alt+R replace. Until 2026-11-21 they were plain letters, which now type into the search.
 - **Shift+1** fits the drawing to the window (as in Figma and Miro). Unchanged: Delete, arrows (nudge), [ and ] (order), Enter (cable picker on a selected wire), **Alt+K** the Katalog (Enter on the canvas until 2026-11-23), Esc, Ctrl+Z/Y/C/V/D/A/P, F3, F4, /. Ctrl+S is Gem, Ctrl+Shift+S Gem som, Ctrl+O Åbn, Ctrl+Shift+L Del link (2026-11-25).
 
+- **Arrow keys glide (2026-11-28).** The selection moves its step (10 units, 50 with Shift) in a short 120 ms glide with its wires, instead of jumping. Pressing again or holding the key while it glides adds to where it is going, and a burst of presses is one step for Undo. With reduced motion it moves at once. `C.nudge` in `js/canvas.js`.
+
 ## Languages (since 2026-11-25)
 
 Seven languages: **Dansk, English, Norsk (bokmål), Svenska, Nederlands, Deutsch, Suomi**. Choose under the seller's initials → *Sprog* (or ⋯ on a tablet); the page reloads in that language and the choice is remembered per browser. The first time, the browser's own language is used if it is one of these, else English.

@@ -1564,7 +1564,33 @@
     HP.toast(leaveOut ? t('Left out of the price list', 'Udeladt af prislisten') + (its.length > 1 ? ' (' + its.length + ')' : '') : t('Counted in the price list again', 'Tælles med i prislisten igen'), { kind: 'ok', action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   };
   C.selectAll = () => C.select(store.doc.items.filter((i) => i.kind !== 'plan' && !i.hid).map((i) => i.id));
-  C.nudge = (dx, dy) => { const g = [...store.sel].map(store.item).filter(Boolean); if (!g.length) return; g.forEach((i) => { i.x += dx; i.y += dy; }); store.commit(); };
+  /* Arrow keys (2026-11-28): the selection glides the step (10, or 50 with Shift) in 120 ms, its wires along, instead of jumping.
+     A key pressed (or held) while it glides adds to where it is going, from where it is now, and the glide ends with one step for
+     Undo. Reduced motion: it moves at once, as before. */
+  let glide = null;
+  const easeOut = (k) => 1 - Math.pow(1 - k, 3);
+  C.nudge = (dx, dy) => {
+    const g = [...store.sel].map(store.item).filter(Boolean); if (!g.length) return;
+    if (HP.reducedMotion()) { if (glide) endGlide(); g.forEach((i) => { i.x += dx; i.y += dy; }); store.commit(); return; }
+    if (glide && glide.items.length === g.length && g.every((i, k) => i === glide.items[k])) {
+      glide.from = g.map((i) => [i.x, i.y]); glide.to = glide.to.map(([x, y]) => [x + dx, y + dy]); glide.t0 = performance.now(); return;
+    }
+    if (glide) endGlide();
+    glide = { items: g, from: g.map((i) => [i.x, i.y]), to: g.map((i) => [i.x + dx, i.y + dy]), t0: performance.now(), raf: 0 };
+    const step = (now) => {
+      if (!glide) return;
+      const k = Math.min(1, (now - glide.t0) / 120), e = easeOut(k);
+      glide.items.forEach((i, n) => { i.x = glide.from[n][0] + (glide.to[n][0] - glide.from[n][0]) * e; i.y = glide.from[n][1] + (glide.to[n][1] - glide.from[n][1]) * e; const el = els.get(i.id); if (el) { el.style.left = i.x + 'px'; el.style.top = i.y + 'px'; } });
+      renderWires(); placeBar();
+      if (k < 1) glide.raf = requestAnimationFrame(step); else endGlide();
+    };
+    glide.raf = requestAnimationFrame(step);
+  };
+  function endGlide() {
+    const g = glide; if (!g) return; glide = null; cancelAnimationFrame(g.raf);
+    g.items.forEach((i, n) => { i.x = g.to[n][0]; i.y = g.to[n][1]; });
+    store.commit();
+  }
 
   /* ---- clipboard, layers, reset, floor plan ---- */
   C.pointerWorld = () => { if (!lastPtr) return null; const r = vp.getBoundingClientRect(); return lastPtr.x > r.left && lastPtr.x < r.right && lastPtr.y > r.top && lastPtr.y < r.bottom ? toWorld(lastPtr.x, lastPtr.y) : null; };
