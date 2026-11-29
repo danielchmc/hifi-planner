@@ -66,6 +66,11 @@
     return el;
   });
   /* images: hk:<uuid> (website, mirrored) or img/... (own); local copy first, website fallback */
+  /* A copied picture keeps its fallbacks (2026-11-29). The customer's page, print and PDF show copies of the canvas (cloneNode), and a
+     copy has no onerror handler, so a website picture not yet copied to img/hk/ stayed broken there while the planner showed it.
+     Any <img> with fallbacks (data-fb) and no handler of its own now gets them from this one listener (error does not bubble:
+     capture phase). */
+  document.addEventListener('error', (e) => { const im = e.target; if (im && im.tagName === 'IMG' && !im.onerror && im.dataset && im.dataset.fb != null) HP.site.onerr.call(im); }, true);
   HP.imgEl = (u, size, props) => h('img', Object.assign({ src: HP.site.src(u, size), data: { fb: HP.site.fallback(u, size) }, onerror: HP.site.onerr, draggable: false, alt: '' }, props));
   // colour variant chosen on a canvas item (item.v = variant SKU)
   // the product's page on hifiklubben.dk (the chosen colour's page when it has one), else the website's search for the SKU

@@ -15,8 +15,14 @@ BUDGET = int(sys.argv[sys.argv.index('--budget') + 1]) if '--budget' in sys.argv
 UA = {'User-Agent': 'Mozilla/5.0 (HiFi Planner image mirror; +https://hifiplanner.dk)'}
 HK = re.compile(r'^hk:([0-9a-f-]{36})$')
 
-text = open(os.path.join(APP, 'data', 'products.js'), encoding='utf-8').read()
-products = json.loads(text[text.index('['):text.rindex(']') + 1])
+# the app's catalogue: build/app-products.js (generated every hour by tools/catalog-build.js since the switch); data/products.js
+# only when there is no build (it is the catalogue as it was at the switch and is no longer written, so reading it meant that no
+# image added to the website after 2026-11-19 was copied)
+src = os.path.join(APP, 'build', 'app-products.js')
+if not os.path.exists(src): src = os.path.join(APP, 'data', 'products.js')
+text = open(src, encoding='utf-8').read()
+start = text.index('[', text.index('HP_DATA.products')) if 'HP_DATA.products' in text else text.index('[')
+products = json.loads(text[start:text.rindex(']') + 1])
 need = {}  # uuid -> needs hd
 for p in products:
     for i, u in enumerate(p.get('img') or []):

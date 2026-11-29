@@ -236,6 +236,13 @@ For the customer's own gear, or anything HiFi Klubben does not sell: their TV, a
 
 **Pictures are not dragged (2026-11-28).** Every picture in the app is made with `draggable` off (`h()` now sets `draggable: false` instead of skipping it), so pressing on a product's picture in the list or a Generisk tile drags the product, not the image file. And the canvas only takes a floor plan from a file dragged in from the computer: anything dragged inside the page (a picture, a link) is ignored when dropped.
 
+## Website pictures (img/hk/) and their fallbacks (2026-11-29)
+
+A website picture is `hk:<uuid>`. The app shows the copy in `img/hk/` (and `img/hd/hk/`) and, when there is none yet, falls back to images.hifiklubben.com (`HP.site.src` / `fallback` / `onerr`).
+
+- **Customer page, print and PDF:** these show copies of the canvas (`cloneNode`), which lost the fallback handler, so a picture not yet in `img/hk/` was broken on the customer's page while the planner showed it. One listener in `js/core.js` now gives every copied picture its fallbacks.
+- **The copying had stopped:** `tools/mirror_images.py` (the hourly job's *Copy new website images* step) read `data/products.js`, the catalogue as it was at the switch to the generated catalogue, so nothing added to the website after 2026-11-19 was copied (544 of 800 pictures were missing). It now reads `build/app-products.js`; the job copies up to 400 a run, so the backlog is gone after two runs.
+
 ## Product links and colour variants
 
 - In the printed PDF every product name (on cards, in the price list and in the legend) is a link to the product page on hifiklubben.dk, marked with a small ↗. On screen the names are not clickable, so cards still select and drag normally.
