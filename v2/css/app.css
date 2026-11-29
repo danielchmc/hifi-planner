@@ -193,7 +193,7 @@ html[data-theme="dark"] #viewport .tool .ttext { stroke: var(--paper); }
 #selbar { position: absolute; transform: translate(-50%, -100%); display: flex; background: var(--fg); pointer-events: auto; box-shadow: 4px 4px 0 rgba(0, 0, 0, .15); }
 #selbar button { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border: 0; border-right: 1px solid color-mix(in srgb, var(--panel) 25%, transparent); background: none; color: var(--panel); font-size: 12px; white-space: nowrap; }
 #selbar button:last-child { border-right: 0; } #selbar button:hover { background: var(--accent); color: #fff; }
-.marquee { position: absolute; display: none; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.marquee { position: absolute; display: none; border: 1px dashed var(--accent); /* a striped edge (2026-11-29) */ background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .zoomer { position: absolute; right: 12px; bottom: 12px; display: flex; background: var(--panel); border: 1px solid var(--fg); }
 .zoomer button { width: 30px; height: 30px; border: 0; border-right: 1px solid var(--line); background: none; display: grid; place-items: center; padding: 0; }
 .zoomer button:last-child { border-right: 0; } .zoomer button:hover { background: var(--panel2); } .zoomer .zl { width: 52px; font: 11px var(--mono); }
@@ -1623,7 +1623,7 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .ly-bulk .btn.sm { gap: 5px; height: 26px; padding: 0 8px; font-size: 12px; }
 #rpanel.fold-ov .ly-bulk { display: none; }
 /* the selection rectangle in the project window (2026-11-28) */
-.fx-band { position: absolute; z-index: 5; pointer-events: none; background: color-mix(in srgb, var(--accent) 12%, transparent); border: 1px solid var(--accent); }
+.fx-band { position: absolute; z-index: 5; pointer-events: none; background: color-mix(in srgb, var(--accent) 12%, transparent); border: 1px dashed var(--accent); }
 .fx-list.banding, .fx-list.banding * { user-select: none; cursor: default; }
 .fx-row { user-select: none; }
 .fx-row .fx-name { justify-self: start; max-width: 100%; } /* only the name drags the row; the rest of the row starts a rectangle */
