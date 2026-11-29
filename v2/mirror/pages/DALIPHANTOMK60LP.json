@@ -203,7 +203,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 36,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -314,7 +314,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 12,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -348,27 +348,34 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALI Phantom K60 LP er en slank og letinstalleret indbygningshøjttaler, der generelt leverer varm, behagelig og slagkraftig lyd til hverdagslytning. Flere anmeldelser roser lyden og den samlede værdi, mens en praktisk installation uden backbox gav en dæmpet og kasset lyd med begrænset klarhed, detaljering og dynamik. Helhedsindtrykket er positivt, men forventningerne til basdybde og rummets installationsforhold bør være realistiske.",
+   "summary": "DALI Phantom K60 LP er en slank og letinstalleret indbygningshøjttaler, der leverer varm, fyldig og behagelig lyd til hverdagsbrug for mange lyttere. Flere anmeldelser roser den stærke lyd og den gode værdi, mens forventningerne til basdybden bør være realistiske. En installationsrapport oplevede lyden som dæmpet og kasseagtig uden en backbox, så rummets konstruktion og installationsforholdene synes vigtige.",
    "headlines": {
-    "warm, enjoyable sound for everyday listening": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som fremragende, solid, bedre end forventet og velegnet til behagelig hverdagslytning.",
-     "simpleTitle": "Varm og behagelig lyd til hverdagslytning",
+    "rich, enjoyable sound": {
+     "sentimentAnalysis": "Højttaleren roses for kraftig, imponerende og bedre end forventet lyd.",
+     "simpleTitle": "Fyldig og behagelig lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "1caafb51-e6c0-470a-87e9-f4c9d65b1e2d"
+     "groupId": "dfb31f3d-fe23-456c-a3a0-f3fa70e688dd"
     },
-    "slim design makes installation easy": {
-     "sentimentAnalysis": "Det lave design og det robuste klemmesystem gør højttaleren nem og sikker at installere.",
-     "simpleTitle": "Det slanke design gør installationen nem",
+    "solid everyday sound, but limited bass": {
+     "sentimentAnalysis": "Højttaleren egner sig til hverdagslytning og moderat lydstyrke, men leverer ikke kraftig bas.",
+     "simpleTitle": "Solid hverdagslyd, men begrænset bas",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "dfb31f3d-fe23-456c-a3a0-f3fa70e688dd"
+    },
+    "slim design and easy installation": {
+     "sentimentAnalysis": "Den lave indbygningsdybde, det solide monteringssystem og den nemme installation roses.",
+     "simpleTitle": "Slankt design og nem installation",
      "bias": "positive",
      "key": "installation",
-     "groupId": "3c553936-ab66-4034-ac70-3142cb923f35"
+     "groupId": "c56c1cef-d4b6-4fc2-9650-8c19cfecb10a"
     }
    },
    "grouping": {
-    "1caafb51-e6c0-470a-87e9-f4c9d65b1e2d": {
+    "dfb31f3d-fe23-456c-a3a0-f3fa70e688dd": {
      "title": "Lydkvalitet",
-     "id": "1caafb51-e6c0-470a-87e9-f4c9d65b1e2d",
+     "id": "dfb31f3d-fe23-456c-a3a0-f3fa70e688dd",
      "references": [
       "fbb39c04-29e6-4d7f-b4ee-b97cde1b08b8",
       "bccf57a6-201b-4dd4-9c3f-c5ebc6b6aa26",
@@ -377,9 +384,9 @@
       "c5e6f9d9-0eea-4c46-a66d-1711a0e83b6b"
      ]
     },
-    "3c553936-ab66-4034-ac70-3142cb923f35": {
+    "c56c1cef-d4b6-4fc2-9650-8c19cfecb10a": {
      "title": "Installation",
-     "id": "3c553936-ab66-4034-ac70-3142cb923f35",
+     "id": "c56c1cef-d4b6-4fc2-9650-8c19cfecb10a",
      "references": [
       "fbb39c04-29e6-4d7f-b4ee-b97cde1b08b8",
       "c5e6f9d9-0eea-4c46-a66d-1711a0e83b6b"

@@ -23,7 +23,7 @@
    "284875aa-891a-4406-92c4-4245b8f52cee",
    "53beaa6b-24bf-4e01-91a1-79e812ca25fa"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 987,
@@ -201,11 +201,10 @@
      "productCode": "DALIP10DSSHGWH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -275,11 +274,10 @@
      "productCode": "DALIP10DSSHGBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 2-4 hverdage",
+     "description": "Forventes på lager fredag den 11. december",
+     "deliveryDate": "2026-12-11T00:00:00Z",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -304,27 +302,27 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIP10DSS leverer varm, dyb og kontant bas med en omsluttende, naturlig gengivelse, som er særligt imponerende i forhold til den kompakte størrelse. Lydkvaliteten roses bredt, og niveaujusteringen gør det muligt at integrere subwooferen med forskellige hovedhøjttalere. DALIP10DSS er en spændende og kraftfuld tilføjelse til musik og hjemmeaudio.",
+   "summary": "DALIP10DSS leverer varm, dyb og slagkraftig bas med hurtig, stram og naturlig kontrol. Lyden føles omsluttende og rummelig, mens den samlede ydelse er imponerende kraftfuld for en kompakt subwoofer. Kraftige hovedhøjttalere kan kræve et lavere subwooferniveau, men det samlede lydindtryk er meget begejstrende.",
    "headlines": {
-    "clear, enjoyable overall sound": {
-     "sentimentAnalysis": "Den samlede lydgengivelse beskrives konsekvent som god og behagelig, mens den praktiske niveauregulering hjælper med integration i eksisterende anlæg.",
-     "simpleTitle": "Klar og behagelig lyd",
+    "deep, punchy bass": {
+     "sentimentAnalysis": "Subwooferen roses for at levere dyb, behagelig og kraftfuld bas trods den kompakte størrelse.",
+     "simpleTitle": "Dyb, slagkraftig bas",
      "bias": "positive",
-     "key": "enjoyable-overall-sound",
-     "groupId": "b28cb16a-5246-4809-b376-ffd882be36bd"
+     "key": "deep-punchy-bass",
+     "groupId": "5f6462bf-4e50-431c-8568-a8ec65a41b70"
     },
-    "deep, powerful bass": {
-     "sentimentAnalysis": "Subwooferen roses for at levere dyb og tilfredsstillende bas trods den kompakte størrelse.",
-     "simpleTitle": "Dyb, kraftfuld bas",
+    "immersive, natural sound": {
+     "sentimentAnalysis": "Lyden beskrives som fremragende, stram, hurtig, responsiv, naturlig og rummelig med en omsluttende gengivelse.",
+     "simpleTitle": "Omsluttende, naturlig lyd",
      "bias": "positive",
-     "key": "deep-powerful-bass",
-     "groupId": "b28cb16a-5246-4809-b376-ffd882be36bd"
+     "key": "immersive-natural-sound",
+     "groupId": "5f6462bf-4e50-431c-8568-a8ec65a41b70"
     }
    },
    "grouping": {
-    "b28cb16a-5246-4809-b376-ffd882be36bd": {
+    "5f6462bf-4e50-431c-8568-a8ec65a41b70": {
      "title": "Lydkvalitet",
-     "id": "b28cb16a-5246-4809-b376-ffd882be36bd",
+     "id": "5f6462bf-4e50-431c-8568-a8ec65a41b70",
      "references": [
       "212ddd8c-5f84-4e20-b209-f5556bcab66d",
       "41b15687-ed73-4f4f-9335-e3c7e3119816",

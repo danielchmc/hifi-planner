@@ -261,7 +261,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 249,
+        "availableQuantity": 230,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.999,-",
@@ -282,11 +282,10 @@
         "productCode": "DALIKATCHG2CARAMELWH"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 17,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "1.999,-",
        "priceRaw": 1999,
@@ -309,7 +308,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 131,
+        "availableQuantity": 116,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.999,-",
@@ -321,48 +320,55 @@
      ],
      "parentProductCode": "DALIKATCHG2",
      "reviews": {
-      "summary": "DALI KATCH G2 leverer en imponerende varm, klar og detaljeret lyd fra et kompakt og elegant kabinet med afbalanceret bas, tydelig diskant og et usædvanligt rummeligt lydbillede. Lang batteritid, enkel Bluetooth-betjening, solid konstruktion og nem transport gør højttaleren til en fremragende ledsager i hverdagen og på rejser. Begrænset dybbas, begrænsninger ved høj lydstyrke, manglende USB-C-opladning og forsinkelse ved stereoparring er de vigtigste svagheder, mens de fleste anmeldelser finder premiumprisen rimelig i forhold til ydelsen.",
+      "summary": "DALI KATCH G2 leverer en bemærkelsesværdig klar, balanceret og detaljeret lyd for så kompakt en Bluetooth-højttaler, med varm mellemtone, klare diskanttoner og overraskende fyldig bas. Elegant design, solid konstruktion, enkel betjening, mobilitet og lang batteritid gør højttaleren til en fremragende ledsager hjemme, på rejser og udendørs. Begrænset basdybde, ydelse ved meget høj lydstyrke, manglende USB-C og enkelte begrænsninger ved stereoparring forhindrer fuldkommenhed, mens den høje pris oftest anses som rimelig på grund af lydkvaliteten.",
       "headlines": {
-       "elegant and highly portable": {
-        "sentimentAnalysis": "Slankt design, gode materialer og en håndterbar størrelse gør højttaleren attraktiv i hjemmet og praktisk på rejser, selv om enkelte nævner vægten eller små detaljer.",
-        "simpleTitle": "Elegant og let at transportere",
+       "elegant, compact and easy to carry": {
+        "sentimentAnalysis": "Det slanke, attraktive design og den håndterbare størrelse værdsættes bredt og gør højttaleren velegnet hjemme, på rejser og udendørs.",
+        "simpleTitle": "Elegant, kompakt og nem at transportere",
         "bias": "positive",
         "key": "design_portability",
-        "groupId": "aa07c691-8843-4f26-93df-55b5ac8a1d62"
+        "groupId": "476aa865-f1af-41e5-ae5e-3182a9eb7506"
        },
-       "warm, clear and detailed sound": {
-        "sentimentAnalysis": "Det dominerende indtryk er en afbalanceret, naturlig og meget detaljeret gengivelse med klar diskant, overbevisende bas og stor opløsning for en kompakt Bluetooth-højttaler.",
-        "simpleTitle": "Varm, klar og detaljeret lyd",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "567daf8d-1328-4a82-8915-9e4ce905eef1"
-       },
-       "long-lasting battery": {
-        "sentimentAnalysis": "Batteritiden roses gentagne gange som usædvanligt lang, og flere anmeldelser nævner omkring 30 timers afspilning eller fremragende egnethed til rejser.",
+       "long battery life": {
+        "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende, og flere anmeldelser fremhæver drift i en hel dag eller omkring 30 timer.",
         "simpleTitle": "Lang batteritid",
         "bias": "positive",
         "key": "battery",
-        "groupId": "88762cb8-7516-4f19-96df-7202feb95deb"
+        "groupId": "e4c1f199-cc4f-499d-bf4f-9dd34d8f1984"
        },
-       "easy Bluetooth connection and operation": {
-        "sentimentAnalysis": "Bluetooth-forbindelsen beskrives generelt som stabil, hurtig og ukompliceret, mens enkel betjening gør daglig brug nem.",
-        "simpleTitle": "Nem Bluetooth-forbindelse og betjening",
+       "clear, balanced and detailed sound": {
+        "sentimentAnalysis": "Anmeldelserne fremhæver konsekvent den rene, naturlige, velafbalancerede og detaljerede gengivelse, især med tanke på det kompakte kabinet.",
+        "simpleTitle": "Klar, balanceret og detaljeret lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "6234bbf1-cc3c-4576-b821-c809208dcad1"
+       },
+       "bluetooth pairing is generally simple and stable": {
+        "sentimentAnalysis": "Bluetooth-forbindelsen og den daglige betjening roses oftest som hurtig, stabil og ukompliceret.",
+        "simpleTitle": "Bluetooth-forbindelsen er generelt enkel og stabil",
         "bias": "positive",
         "key": "connectivity",
-        "groupId": "fb99e3d2-ddd8-4ede-9bc9-510731d98966"
+        "groupId": "f8d86e01-a48c-4fd8-80be-384e60834260"
        },
-       "bass lacks deep impact": {
-        "sentimentAnalysis": "De kompakte mål begrænser dybbas og festtryk, men bassen er stadig kontrolleret og tilstrækkelig til de fleste formål.",
-        "simpleTitle": "Bassen mangler dybde",
+       "bass is full but not deeply powerful": {
+        "sentimentAnalysis": "Flere anmeldelser bemærker, at det kompakte kabinet begrænser dybbas og festniveau, selv om bassen er kontrolleret og musikalsk.",
+        "simpleTitle": "Fyldig, men ikke dybtgående bas",
         "bias": "negative",
         "key": "sound",
-        "groupId": "567daf8d-1328-4a82-8915-9e4ce905eef1"
+        "groupId": "6234bbf1-cc3c-4576-b821-c809208dcad1"
+       },
+       "no USB-C charging": {
+        "sentimentAnalysis": "Flere anmeldelser peger på den proprietære opladning og manglende indbyggede USB-C-opladning som en klar ulempe.",
+        "simpleTitle": "Ingen USB-C-opladning",
+        "bias": "negative",
+        "key": "connectivity",
+        "groupId": "f8d86e01-a48c-4fd8-80be-384e60834260"
        }
       },
       "grouping": {
-       "567daf8d-1328-4a82-8915-9e4ce905eef1": {
+       "6234bbf1-cc3c-4576-b821-c809208dcad1": {
         "title": "Lydkvalitet",
-        "id": "567daf8d-1328-4a82-8915-9e4ce905eef1",
+        "id": "6234bbf1-cc3c-4576-b821-c809208dcad1",
         "references": [
          "069f36bb-770b-4978-840a-7548f43d0f80",
          "ff4cb262-0a7a-4484-9f8b-9e212a68a267",
@@ -384,7 +390,7 @@
          "ced56ac5-0aac-4069-a832-9ec0da74c9b4",
          "f978e2a1-e492-4afe-9633-3837863f5966",
          "33402c2b-e4ad-44be-8ba1-0abd1477fd67",
-         "87c725ab-3ebd-43a3-a9d9-b89ff70d416a",
+         "87c725ab-3ebd-43a3-a9d9-b89ff70d416d",
          "01b116ad-8b57-4e92-964f-934614382915",
          "8a2b25ba-d262-42c7-a431-dc7b095b395f",
          "89adbaeb-867c-4a30-9e89-652bda4f49b3",
@@ -396,7 +402,6 @@
          "32e8d2e8-3ce5-4072-9053-93e4c7e4745e",
          "1828ae04-d964-4d65-b427-4322b927dccd",
          "25ab5dd5-50d5-4517-8124-fda577e1b4e5",
-         "5adcc147-6a11-4f61-85b9-4d20ae803bb2",
          "9d3aff25-c807-4bc9-bde1-47d941525d80",
          "9ae978e7-02e6-46a5-9de1-69564f065cf2",
          "d2442874-14c1-4032-abc7-34cc05ead127",
@@ -440,6 +445,7 @@
          "cead0f72-216f-48ad-bf85-9b19335fac71",
          "37d1b96f-928b-4f4a-997f-a8f786dffe15",
          "61ace141-f82e-4be0-83e9-b8e3fa7a1ebf",
+         "e193ca6e-48f4-4860-ae2b-8cb543f1191c",
          "8b6d17b0-a9ad-44ed-9c43-6a5356e35466",
          "9e3755a2-cd06-4241-94b8-83811b7a82a2",
          "39652ef3-fc24-41f6-8df1-1687f0c02b8f",
@@ -452,6 +458,7 @@
          "678b379d-bdbb-448a-b3d6-1a6592244e30",
          "aa817064-ff31-4f02-84da-efd7d86cbbbe",
          "1208a949-1edc-48ab-bceb-959e961ed072",
+         "a075239b-2e63-4f4b-b495-30064d495b9a",
          "440f177e-5dd3-4b0f-bc82-8b5e24b36e73",
          "6d1b8204-2822-416d-9c07-3d1da047b8fc",
          "0afa27ed-5acb-4ba6-9189-85a114dbb80b",
@@ -460,6 +467,7 @@
          "b36b4e0f-72cc-4f79-8b62-a0246e4e49a8",
          "9011b9c2-2725-4223-b7a3-9f78dbf39df6",
          "a2d56ed2-c76f-4a39-9f4e-e263317ae591",
+         "18e7fb67-69c3-40f7-8c64-0cf0117badaf",
          "133cc903-809f-4c5f-937e-12eba3428522",
          "c36a37d0-96ae-4e0a-9f2b-d0ea6336ef05",
          "585d5187-7f3c-44ed-8608-f4d0df001f61",
@@ -474,6 +482,7 @@
          "d3e62ab0-fe06-4acd-b419-1536c1c3c59d",
          "a9da3ed3-1d90-40af-b11c-16a1045118fe",
          "c80a0f93-7b78-4abb-a746-ab833220270b",
+         "5ca5d56a-d1e9-4df5-8735-b2d6b57c0167",
          "a157b50b-aba2-41b2-906c-e1484be97fba",
          "cca6f8c1-0706-4b47-875f-5d00f88aa6ae",
          "05259cc7-25d5-4692-bfd8-e2039bc716cc",
@@ -484,7 +493,7 @@
          "e0c01e5d-2b3e-48a9-acaf-807449b448a0",
          "d7b9292f-0801-4418-b660-1f31ecb263b8",
          "45ab42d4-49bb-4d5e-bc80-d0b51e170aa2",
-         "adb04fa2-90e0-43ed-a096-78acd49a8186",
+         "adb04fa2-90e0-43ed-a096-78acd49a81845",
          "45334d77-52b0-4466-901d-87991bb826b3",
          "517f21b5-fb99-42aa-8f05-e06c9583fb68",
          "37a521ee-3384-43c1-aefd-c889e8b9504e",
@@ -494,9 +503,9 @@
          "c68f313f-2838-4bb5-9a38-db74f868f676"
         ]
        },
-       "aa07c691-8843-4f26-93df-55b5ac8a1d62": {
-        "title": "Design og transport",
-        "id": "aa07c691-8843-4f26-93df-55b5ac8a1d62",
+       "476aa865-f1af-41e5-ae5e-3182a9eb7506": {
+        "title": "Design og mobilitet",
+        "id": "476aa865-f1af-41e5-ae5e-3182a9eb7506",
         "references": [
          "ff4cb262-0a7a-4484-9f8b-9e212a68a267",
          "404e2507-d1b0-416d-b542-f196ac0a1d78",
@@ -511,42 +520,44 @@
          "76444195-f008-462b-a6c1-f8a26817617a",
          "a28bbea6-897c-4f68-88d8-9228d424df85",
          "d2442874-14c1-4032-abc7-34cc05ead127",
+         "f0950ec3-154c-4776-a191-670dab2f49c7",
+         "6a779a35-7acb-4ee0-a5a3-4d73946d6cc3",
          "e35f2490-c410-495f-96e9-9d3cf9af1138",
          "e40a6605-69ef-4702-9ff5-e7add7ab9370",
          "d5cef24c-a885-440d-ac9f-20f380b86a98",
+         "9d4b70cc-d2e7-4e93-9780-9eca8ccdbce0",
+         "f1cbd8f1-b684-40a0-98b2-3de1cb3c69a4",
+         "c7f9361a-26d0-423e-b1bc-d741c4028f5d",
+         "e2303794-899b-4ac7-9be2-172e141d4787",
+         "46db687a-55c8-4275-a629-2d8fcb33b03b",
+         "35e9b34f-6ff3-4326-9118-90d1a498d370",
          "f4e03e29-14eb-4f19-b87d-8e533384b98a",
          "c75aa194-3645-4360-9a65-6b2ffe28ce2a",
          "37d1b96f-928b-4f4a-997f-a8f786dffe15",
          "61ace141-f82e-4be0-83e9-b8e3fa7a1ebf",
          "9e3755a2-cd06-4241-94b8-83811b7a82a2",
-         "c7f9361a-26d0-423e-b1bc-d741c4028f5d",
-         "26fcfe95-5cb0-48f9-bfbc-e6b1c15f7b26",
-         "46db687a-55c8-4275-a629-2d8fcb33b03b",
-         "35e9b34f-6ff3-4326-9118-90d1a498d370",
          "c36a37d0-96ae-4e0a-9f2b-d0ea6336ef05",
          "1208a949-1edc-48ab-bceb-959e961ed072",
          "a075239b-2e63-4f4b-b495-30064d495b9a",
          "6d1b8204-2822-416d-9c07-3d1da047b8fc",
          "0afa27ed-5acb-4ba6-9189-85a114dbb80b",
+         "9011b9c2-2725-4223-b7a3-9f78dbf39df6",
          "8b6d17b0-a9ad-44ed-9c43-6a5356e35466",
-         "d64968f5-64ca-418c-b8b0-a2a7b9c444d1",
-         "c80a0f93-7b78-4abb-a746-ab833220270b",
-         "a157b50b-aba2-41b2-906c-e1484be97fba",
-         "f20cce77-56a7-41ce-ae93-db7ee31383e6",
+         "39652ef3-fc24-41f6-8df1-1687f0c02b8f",
          "884f29e8-e0b3-4cc5-a0ca-85315bae2ce2",
          "db491a85-5491-4e35-8fd7-19854c94074d",
-         "e0c01e5d-2b3e-48a9-acaf-807449b448a0",
+         "a9da3ed3-1d90-40af-b11c-16a1045118fe",
+         "a157b50b-aba2-41b2-906c-e1484be97fba",
+         "f20cce77-56a7-41ce-ae93-db7ee31383e6",
          "d7b9292f-0801-4418-b660-1f31ecb263b8",
-         "adb04fa2-90e0-43ed-a096-78acd49a81845",
          "37a521ee-3384-43c1-aefd-c889e8b9504e",
          "4fe5dd17-e344-44df-ac9e-be668e8223f9",
-         "37b1d5ed-01eb-4d62-b05c-7fd0eea323c2",
-         "d6a85549-dca1-4ea0-8270-f97c79bbc549"
+         "c68f313f-2838-4bb5-9a38-db74f868f676"
         ]
        },
-       "88762cb8-7516-4f19-96df-7202feb95deb": {
+       "e4c1f199-cc4f-499d-bf4f-9dd34d8f1984": {
         "title": "Batteritid",
-        "id": "88762cb8-7516-4f19-96df-7202feb95deb",
+        "id": "e4c1f199-cc4f-499d-bf4f-9dd34d8f1984",
         "references": [
          "069f36bb-770b-4978-840a-7548f43d0f80",
          "0157da57-e502-4b2d-8035-29ce964ea71f",
@@ -566,37 +577,44 @@
          "296aff3b-92a6-4285-b655-766dd44b9b95",
          "d3e62ab0-fe06-4acd-b419-1536c1c3c59d",
          "05259cc7-25d5-4692-bfd8-e2039bc716cc",
-         "f1c46e92-92ad-4a93-b120-12be7d179855",
+         "e0c01e5d-2b3e-48a9-acaf-807449b448a0",
          "237c3e6d-1948-4b7c-baa7-f02b433fb72c",
-         "c68f313f-2838-4bb5-9a38-db74f868f676"
+         "c68f313f-2838-4bb5-9a38-db74f868f676",
+         "37b1d5ed-01eb-4d62-b05c-7fd0eea323c2",
+         "d6a85549-dca1-4ea0-8270-f97c79bbc549",
+         "f1cbd8f1-b684-40a0-98b2-3de1cb3c69a4",
+         "8b6d17b0-a9ad-44ed-9c43-6a5356e35466"
         ]
        },
-       "fb99e3d2-ddd8-4ede-9bc9-510731d98966": {
+       "f8d86e01-a48c-4fd8-80be-384e60834260": {
         "title": "Forbindelse og betjening",
-        "id": "fb99e3d2-ddd8-4ede-9bc9-510731d98966",
+        "id": "f8d86e01-a48c-4fd8-80be-384e60834260",
         "references": [
          "ff4cb262-0a7a-4484-9f8b-9e212a68a267",
          "77ddf27f-5762-4260-9fbd-f9391455dd4b",
-         "8fa87793-431f-4139-bf14-bf167821fce9",
          "0157da57-e502-4b2d-8035-29ce964ea71f",
          "9d3aff25-c807-4bc9-bde1-47d941525d80",
          "33402c2b-e4ad-44be-8ba1-0abd1477fd67",
-         "a2b25ba-d262-42c7-a431-dc7b095b395f",
          "89adbaeb-867c-4a30-9e89-652bda4f49b3",
          "4dd43b87-5b8d-49c8-b830-96781e40da12",
          "3bbb7127-67b0-4570-8933-70cd1fb9eef0",
-         "8b6d17b0-a9ad-44ed-9c43-6a5356e35466",
-         "9e3755a2-cd06-4241-94b8-83811b7a82a2",
          "081f2413-3f0c-49a7-af84-6b1582748c0e",
          "4de5619c-3cb0-47e4-8035-001a1970cfe2",
+         "8b6d17b0-a9ad-44ed-9c43-6a5356e35466",
          "133cc903-809f-4c5f-937e-12eba3428522",
+         "a2d56ed2-c76f-4a39-9f4e-e263317ae591",
          "e0c01e5d-2b3e-48a9-acaf-807449b448a0",
          "88ecf490-2870-4215-9628-324486741c52",
-         "f1c46e92-92ad-4a93-b120-12be7d179855",
-         "ff732628-6608-4fae-939c-573c20f14ae8",
-         "57ed0f68-b43a-4233-aba7-702740f11ba3",
+         "5ca5d56a-d1e9-4df5-8735-b2d6b57c0167",
+         "adb04fa2-90e0-43ed-a096-78acd49a8184",
+         "03b7bdd2-65ab-4d3e-9db9-2922bee7272b",
          "cc81886a-76e0-465f-9bc1-c29247c357e2",
-         "adb04fa2-90e0-43ed-a096-78acd49a8186"
+         "ff732628-6608-4fae-939c-573c20f14ae8",
+         "f1c46e92-92ad-4a93-b120-12be7d179855",
+         "77ddf27f-5762-4260-9fbd-f9391455dd4b",
+         "8fa87793-431f-4139-bf14-bf167821fce9",
+         "57ed0f68-b43a-4233-aba7-702740f11ba3",
+         "4fe5dd17-e344-44df-ac9e-be668e8223f9"
         ]
        }
       },
@@ -630,9 +648,9 @@
        },
        "inventoryStatus": {
         "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 90,
+        "availableQuantity": 78,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.999,-",
@@ -655,7 +673,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 49,
+        "availableQuantity": 51,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.999,-",
@@ -665,246 +683,29 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "DALIIO8",
-     "reviews": {
-      "summary": "DALI IO8 roses bredt for sin varme, afbalancerede, detaljerede og rummelige lyd, som fungerer fremragende til mange musikgenrer. Komfort, byggekvalitet, enkle fysiske knapper og lang batteritid er også klare styrker, mens den effektive støjreduktion gør hovedtelefonerne velegnede til rejser og daglig lytning. Tilbagevendende forbehold er de runde ørekopper, som er for små til nogle ører, en lidt tung pasform, ustabil Bluetooth-rækkevidde eller parring samt en pris, som nogle købere synes er høj.",
-      "headlines": {
-       "warm, balanced and highly detailed sound": {
-        "sentimentAnalysis": "Anmeldelserne beskriver gennemgående gengivelsen som ren, afbalanceret, varm, kontrolleret og meget opløst med overbevisende bas og diskant.",
-        "simpleTitle": "Varm, afbalanceret og meget detaljeret lyd",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "889095a4-f3f8-4270-ae68-8a4188581596"
-       },
-       "wide, immersive soundstage": {
-        "sentimentAnalysis": "Flere anmeldelser fremhæver en usædvanligt bred, adskilt og omsluttende gengivelse, der placerer instrumenterne omkring lytteren.",
-        "simpleTitle": "Bred og omsluttende lydscene",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "889095a4-f3f8-4270-ae68-8a4188581596"
-       },
-       "earcups and weight can limit comfort": {
-        "sentimentAnalysis": "Flere anmeldelser nævner små runde ørekopper, tryk, at de glider eller en mærkbar vægt, især ved større ører eller lang tids brug.",
-        "simpleTitle": "Ørekopper og vægt kan begrænse komforten",
-        "bias": "negative",
-        "key": "comfort",
-        "groupId": "d964c600-5a19-4f56-9fcb-e53294624ec0"
-       },
-       "effective noise cancellation": {
-        "sentimentAnalysis": "Støjreduktionen beskrives gentagne gange som kraftig, effektiv på fly og i offentlig transport samt konkurrencedygtig med førende alternativer.",
-        "simpleTitle": "Effektiv støjreduktion",
-        "bias": "positive",
-        "key": "noise",
-        "groupId": "75451821-7c16-45ce-8a33-1e1bbc64152d"
-       },
-       "comfortable for long listening": {
-        "sentimentAnalysis": "Mange ejere finder hovedtelefonerne komfortable og velegnede til lange sessioner, flyrejser og hele arbejdsdage.",
-        "simpleTitle": "Komfortable ved lang tids lytning",
-        "bias": "positive",
-        "key": "comfort",
-        "groupId": "d964c600-5a19-4f56-9fcb-e53294624ec0"
-       },
-       "bluetooth pairing and range can be unreliable": {
-        "sentimentAnalysis": "Flere ejere rapporterer om parringsfejl, udfald eller begrænset rækkevidde indendørs trods generelt god lyd via Bluetooth.",
-        "simpleTitle": "Bluetooth-parring og rækkevidde kan være ustabil",
-        "bias": "negative",
-        "key": "connectivity",
-        "groupId": "b4fd79c8-16d9-4ca7-b852-11895e35471d"
-       },
-       "some listeners want stronger bass": {
-        "sentimentAnalysis": "Et lille, men tydeligt mindretal ønsker mere basvægt eller endnu større præcision end IO8 leverer.",
-        "simpleTitle": "Nogle ønsker kraftigere bas",
-        "bias": "negative",
-        "key": "sound",
-        "groupId": "889095a4-f3f8-4270-ae68-8a4188581596"
-       }
-      },
-      "grouping": {
-       "889095a4-f3f8-4270-ae68-8a4188581596": {
-        "title": "Lydkvalitet",
-        "id": "889095a4-f3f8-4270-ae68-8a4188581596",
-        "references": [
-         "00988131-a4c3-4f19-9682-da9c773fe689",
-         "35909c51-109f-4834-a420-5ba962804b3b",
-         "e5c9d6c3-40be-4236-8aa9-8903d685c140",
-         "32c4e8d2-b6ac-46f2-91d9-57fc04b48033",
-         "f9b777b0-5892-4b48-b457-4fdfd37e374f",
-         "2d176583-17c7-4ee5-9aa5-1c153ba2a386",
-         "6ae327c1-2f93-48b2-b04c-f9b7b7519bfd",
-         "ed038fc7-b2b0-4bc9-a84c-5f53e5952e2a",
-         "c077b492-9404-466c-9b28-b631c667a4c3",
-         "25771015-416f-4a1a-be67-a482ec7684f5",
-         "4b44d8eb-7045-4bd4-83b6-1064516e1cf6",
-         "6e6e5938-85e5-4eef-96eb-fd604aaea894",
-         "3fa8f009-7d5a-4c00-803f-7c5a600ad1f7",
-         "81f1b13c-c1af-4c8f-8b7f-ba2db0cca7a9",
-         "9ede6cd4-eae7-4ff4-8d1f-9528f3a24b82",
-         "ec9f1352-756c-4b37-b4e7-36f153171468",
-         "cabea8b6-aa22-48af-8b29-7cb3f3eff1c3",
-         "f3a74ee5-78ad-410c-89e0-942dddcb3ed0",
-         "7ae3d177-4d27-4f97-888d-d7b9d0dae2e7",
-         "b6d5914e-33f8-4210-8bf7-8b0b353f3bc9",
-         "08cd3b85-ddc7-4cd3-b97a-33198be2f4c9",
-         "60fdaa42-89cd-49e4-971d-8571783f6a36",
-         "f23c3160-e433-43f8-93fa-703a48d32aa3",
-         "4021a7e6-bfc8-400b-a029-29dd6a239d7e",
-         "ea671cb9-2793-4bb0-a0bb-1382be451228",
-         "888bc484-5662-4e7f-a1b7-af3b89ba5bd1",
-         "1f08754c-6376-4b5c-bd92-a03d67bb6b83",
-         "700771d9-8a46-4ec4-9564-ff50c4868bca",
-         "48f3bfff-e0c3-4ffe-bb0f-bd455427dea4",
-         "9a24a4a1-051b-4fa7-abd2-c556389c101a",
-         "262984a1-c588-4fc5-b73f-7564d2695bd2",
-         "abb17db3-7ba3-4535-9c1b-b98fea3fd9b6",
-         "57970b0d-0a08-43b5-8908-10414ea4c355",
-         "6b54f4fb-a373-4aa3-bb2a-2c13b2d7758e",
-         "4e94760e-a11b-4e88-afde-c0ee37512616",
-         "1cae5ac5-adbb-4981-920b-47efd167fbb8",
-         "19ff91d1-ae71-45f5-a7db-36f9540c6198",
-         "3e4bef75-c698-49b6-a002-a9c26222ee6d",
-         "c20cf4ee-8f98-452b-81d9-10bf6519bd96",
-         "67e7612d-2c39-47a6-ab5b-dd6a6e4861e3",
-         "4180a364-029e-404a-a1e8-aaf37e651575",
-         "42bb52ff-7d82-4067-9b86-960827c582bd",
-         "bf0391fe-2d03-46b1-bb06-358c53113c95",
-         "34898cd1-3c6c-4452-ad71-968fbc035f87",
-         "21d4fe74-7835-4b69-a89d-2f48d71f6417",
-         "4361086f-6399-4195-bbbc-08cbe6f2bcaa",
-         "417a8aa4-58a3-4dda-8175-a00a81d7a616",
-         "5e082c3b-3957-4c9c-86e1-ad56ac744c95",
-         "0a320cd1-e255-4441-bb32-a5822e8aba71",
-         "44dfb808-9890-4e84-bf22-598cd9fad15e",
-         "88efeca3-b66c-4214-bbf7-aea5ebd0a021",
-         "d5dccd87-b451-4d6f-a369-51ca7b9b51f0",
-         "c8c8d27b-1919-4d26-83e9-b8ea9b0fdc2c",
-         "ae57c4ed-6d9d-4faf-a931-15e6f31a8c87",
-         "2f7c7150-7d88-4ac7-98e1-612a58099a67",
-         "42006f57-365a-4b9a-9f7a-ce01ee8ac247",
-         "2c1ed6a5-b4cd-49bc-b06d-fcde42256a3d",
-         "a5da9fe1-c02c-4941-908f-e6632327e5cc",
-         "d23ff623-679e-4341-8737-ee13ff6ad1b5",
-         "28fba997-7617-4204-a20a-10d9bf17ea40",
-         "05486e9e-412a-476e-b472-cef1b721f09c",
-         "2e38f265-345a-4f14-a27d-bb07a0cdd500",
-         "ad13dfa8-6766-4872-baed-66156649404c",
-         "4edfcc1d-3c18-4f5c-a891-e5fe46119d75",
-         "1f29ff92-e364-4298-a67c-67c1a5a45b7a",
-         "73a6a47e-fa98-406b-988e-4439c0014a2d",
-         "8949cb98-2516-401f-9e1e-ef9282057e90",
-         "50e4d377-50fc-4f18-a82a-2cdfd31b7b7f",
-         "f6771479-12c1-46a8-a02c-8c420dfa0a3a",
-         "58de9900-2cef-437b-a241-235a1cc9343f",
-         "b0e8ae69-d16f-45ff-bf7e-17ed38e88b41",
-         "00c89d81-deaf-4763-890c-632d743d9180",
-         "18e0e69d-7588-4696-82ab-26c1af6eb545",
-         "7601cabb-d3b2-40bd-8f61-61f2b77430f6",
-         "1d03ef83-7734-490e-9247-2722d910ad50",
-         "6edc72ba-fde8-4229-8a42-d320bf09d016",
-         "2b58e21a-41ce-4c11-a603-d27fab80ba3b",
-         "68c72792-0242-494e-b534-652ecc2d4485",
-         "62255387-10f0-48c4-ae20-e48d3ed36e82",
-         "b2d75d77-df03-49fe-a481-ed8b97b6004c",
-         "5b920192-0c89-4186-bc11-49793915699b",
-         "ddccac85-8a26-4281-ae5e-0129aaf21e8d"
-        ]
-       },
-       "d964c600-5a19-4f56-9fcb-e53294624ec0": {
-        "title": "Komfort og pasform",
-        "id": "d964c600-5a19-4f56-9fcb-e53294624ec0",
-        "references": [
-         "00988131-a4c3-4f19-9682-da9c773fe689",
-         "32c4e8d2-b6ac-46f2-91d9-57fc04b48033",
-         "f9b777b0-5892-4b48-b457-4fdfd37e374f",
-         "6ae327c1-2f93-48b2-b04c-f9b7b7519bfd",
-         "ed038fc7-b2b0-4bc9-a84c-5f53e5952e2a",
-         "c077b492-9404-466c-9b28-b631c667a4c3",
-         "4b44d8eb-7045-4bd4-83b6-1064516e1cf6",
-         "7ae3d177-4d27-4f97-888d-d7b9d0dae2e7",
-         "b6d5914e-33f8-4210-8bf7-8b0b353f3bc9",
-         "9ede6cd4-eae7-4ff4-8d1f-9528f3a24b82",
-         "cabea8b6-aa22-48af-8b29-7cb3f3eff1c3",
-         "25771015-416f-4a1a-be67-a482ec7684f5",
-         "4021a7e6-bfc8-400b-a029-29dd6a239d7e",
-         "ea671cb9-2793-4bb0-a0bb-1382be451228",
-         "9a24a4a1-051b-4fa7-abd2-c556389c101a",
-         "19ff91d1-ae71-45f5-a7db-36f9540c6198",
-         "34898cd1-3c6c-4452-ad71-968fbc035f87",
-         "44dfb808-9890-4e84-bf22-598cd9fad15e",
-         "88efeca3-b66c-4214-bbf7-aea5ebd0a021",
-         "a9f66525-cb84-4eb7-bcef-e6f4a7ea848c",
-         "2f7c7150-7d88-4ac7-98e1-612a58099a67",
-         "42006f57-365a-4b9a-9f7a-ce01ee8ac247",
-         "2c1ed6a5-b4cd-49bc-b06d-fcde42256a3d",
-         "28fba997-7617-4204-a20a-10d9bf17ea40",
-         "7601cabb-d3b2-40bd-8f61-61f2b77430f6",
-         "1d03ef83-7734-490e-9247-2722d910ad50",
-         "68c72792-0242-494e-b534-652ecc2d4485",
-         "b2d75d77-df03-49fe-a481-ed8b97b6004c",
-         "5b920192-0c89-4186-bc11-49793915699b",
-         "ddccac85-8a26-4281-ae5e-0129aaf21e8d"
-        ]
-       },
-       "b4fd79c8-16d9-4ca7-b852-11895e35471d": {
-        "title": "Bluetooth og forbindelse",
-        "id": "b4fd79c8-16d9-4ca7-b852-11895e35471d",
-        "references": [
-         "44888236-f5f6-4b51-8431-295cab47bb0a",
-         "81f1b13c-c1af-4c8f-8b7f-ba2db0cca7a9",
-         "f3a74ee5-78ad-410c-89e0-942dddcb3ed0",
-         "4e94760e-a11b-4e88-afde-c0ee37512616",
-         "62255387-10f0-48c4-ae20-e48d3ed36e82",
-         "5ab2914c-e003-4cfe-a55b-2b75faff71a3",
-         "321e78d5-b174-48bc-b986-e43fd619b92b",
-         "4edfcc1d-3c18-4f5c-a891-e5fe46119d75",
-         "7601cabb-d3b2-40bd-8f61-61f2b77430f6"
-        ]
-       },
-       "75451821-7c16-45ce-8a33-1e1bbc64152d": {
-        "title": "Støjreduktion",
-        "id": "75451821-7c16-45ce-8a33-1e1bbc64152d",
-        "references": [
-         "9ede6cd4-eae7-4ff4-8d1f-9528f3a24b82",
-         "888bc484-5662-4e7f-a1b7-af3b89ba5bd1",
-         "6b54f4fb-a373-4aa3-bb2a-2c13b2d7758e",
-         "4361086f-6399-4195-bbbc-08cbe6f2bcaa",
-         "5e082c3b-3957-4c9c-86e1-ad56ac744c95",
-         "1f29ff92-e364-4298-a67c-67c1a5a45b7a",
-         "8949cb98-2516-401f-9e1e-ef9282057e90"
-        ]
-       }
-      },
-      "rating": 4.79761904761905,
-      "count": 168,
-      "reviewCount": 93,
-      "distribution": {
-       "1": 3,
-       "2": 0,
-       "3": 3,
-       "4": 16,
-       "5": 146
-      }
-     }
+     "parentProductCode": "DALIIO8"
     }
    ],
+   "lowestShippingPriceRaw": 299,
    "sellableOnWeb": true,
    "inventoryStatus": {
     "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "På lager. Leveringstid 2-4 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 13
+    "numberOfStoresExperience": 12
    }
   },
   "variantNavigationType": "dropDown",
   "reviews": {
-   "rating": 4.7620253164557,
-   "count": 395,
-   "reviewCount": 239,
+   "rating": 4.76262626262626,
+   "count": 396,
+   "reviewCount": 240,
    "distribution": {
     "1": 4,
     "2": 3,
     "3": 9,
     "4": 51,
-    "5": 328
+    "5": 329
    }
   },
   "boxContent": [],
