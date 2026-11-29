@@ -716,10 +716,10 @@
   /* ================= view ================= */
   function applyView() {
     world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')';
-    /* The dots (2026-11-29): one on every 10-unit snap point (where cards land), so they are twice as dense as before; when zoomed
-       out so far that they would be closer than 5.5 px on screen, every 2nd, 4th, 8th… point instead. A dot sits exactly on a grid
-       point, page corners included. The darker copy under the pointer (glowEl) has the same pattern. */
-    let g = 10 * view.z; while (g < 5.5) g *= 2;
+    /* The dots: one every 20 units (GRID; tried every 10 on 2026-11-29 and went back); when zoomed out so far that they would be
+       closer than 8 px on screen, every 2nd, 4th… grid point instead. A dot sits exactly on a grid point, page corners included.
+       The darker copy under the pointer (glowEl) has the same pattern. */
+    let g = GRID * view.z; while (g < 8) g *= 2;
     const bs = g + 'px ' + g + 'px', bp = view.x - g / 2 + 'px ' + (view.y - g / 2) + 'px';
     vp.style.backgroundSize = bs; vp.style.backgroundPosition = bp;
     if (glowEl) { glowEl.style.backgroundSize = bs; glowEl.style.backgroundPosition = bp; }
