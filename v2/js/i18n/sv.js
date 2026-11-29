@@ -1092,5 +1092,13 @@
   "the short version (the proposal is long)": "den korta versionen (offerten är lång)",
   "the whole proposal": "hela offerten",
   "Make it again": "Skapa den igen",
-  "Changed above: make it again": "Ändrat ovan: skapa den igen"
+  "Changed above: make it again": "Ändrat ovan: skapa den igen",
+  "New project": "Nytt projekt",
+  "New project in a new tab (Alt+N)": "Nytt projekt i en ny flik (Alt+N)",
+  "Close tab": "Stäng fliken",
+  " · not saved": " · inte sparat",
+  "Not saved in the project": "Inte sparat i projektet",
+  "\"{}\" is already open in a tab": "\"{}\" är redan öppet i en flik",
+  "Opened \"{}\" in a new tab": "Öppnade \"{}\" i en ny flik",
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Webbläsarens lagring är full: de andra flikarna kommer inte tillbaka efter en omladdning. Spara dem som projekt."
 };

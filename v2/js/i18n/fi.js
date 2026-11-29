@@ -1092,5 +1092,13 @@
   "the short version (the proposal is long)": "lyhyt versio (tarjous on pitkä)",
   "the whole proposal": "koko tarjous",
   "Make it again": "Luo uudelleen",
-  "Changed above: make it again": "Muutettu yllä: luo uudelleen"
+  "Changed above: make it again": "Muutettu yllä: luo uudelleen",
+  "New project": "Uusi projekti",
+  "New project in a new tab (Alt+N)": "Uusi projekti uudessa välilehdessä (Alt+N)",
+  "Close tab": "Sulje välilehti",
+  " · not saved": " · ei tallennettu",
+  "Not saved in the project": "Ei tallennettu projektiin",
+  "\"{}\" is already open in a tab": "\"{}\" on jo auki välilehdessä",
+  "Opened \"{}\" in a new tab": "Avattiin \"{}\" uudessa välilehdessä",
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Selaimen tallennustila on täynnä: muut välilehdet eivät palaa uudelleenlatauksen jälkeen. Tallenna ne projekteina."
 };

@@ -330,7 +330,7 @@
   const fileItems = () => {
     const d = store.doc;
     return [
-      { label: t('New project…', 'Nyt projekt…'), icon: 'eraser', fn: () => C().clearCanvas() }, // asks to save first (Pn.guard in C.clearCanvas)
+      { label: t('New project', 'Nyt projekt'), icon: 'plus', key: 'Alt+N', fn: () => Pn.newTab() }, // a new tab (2026-11-30; it cleared the canvas before)
       { label: t('Open…', 'Åbn…'), icon: 'folder', key: 'Ctrl+O', fn: Pn.projects },
       ...(() => { const r = Pn.recent(4).filter((p) => p.id !== d.prj); return r.length ? [{ head: t('Recent', 'Seneste') }, ...r.map((p) => ({ label: p.name, icon: 'page', note: new Date(p.date).toLocaleDateString(HP.locale(), { day: 'numeric', month: 'short' }), fn: () => Pn.openProject(p) })), 'sep'] : []; })(),
       { label: t('Save', 'Gem'), icon: 'download', key: 'Ctrl+S', note: Pn.unsaved() ? t('changes', 'ændringer') : '', fn: Pn.save },
@@ -576,7 +576,7 @@
 
   Pn.build = (root) => {
     const main = h('#main');
-    root.append(buildTopbar(), h('#body', null, buildSidebar(), main));
+    root.append(buildTopbar(), buildTabs(), h('#body', null, buildSidebar(), main));
     HP.canvas.init(main);
     main.prepend(buildCIBar()); // docked above the canvas
     // the right panel: open unless closed last time (on small screens it floats over the canvas and starts closed)
@@ -888,11 +888,19 @@
   Pn.viewingVersion = () => !!(versionView && versionView.prj === store.doc.prj && versionView.json === JSON.stringify(store.doc));
   Pn.versionDate = () => (Pn.viewingVersion() ? versionView.date : 0);
   HP.on('loaded', () => { if (versionView && versionView.json !== JSON.stringify(store.doc)) versionView = null; });
-  Pn.openProject = (p) => Pn.guard(() => {
-    versionView = null;
-    store.load(Object.assign({}, p.doc, { prj: p.id }), p.plan); syncSaved(); HP.emit('doc');
-    HP.toast(t('Opened "{}"', 'Åbnede "{}"').replace('{}', p.name), { action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
-  });
+  /* Åbn (2026-11-30, tabs): a project already open in another tab is switched to; else it opens in this tab when it is an empty,
+     unnamed canvas, or in a new tab. Opening the project that is shown goes back to its last save (asking first about changes). */
+  Pn.openProject = (p) => {
+    const k = tabs.findIndex((tb, n) => tabDoc(n).prj === p.id);
+    if (k >= 0 && k !== curTab) { Pn.tabTo(k); return HP.toast(t('"{}" is already open in a tab', '"{}" er allerede åben i en fane').replace('{}', p.name), { ms: 2500 }); }
+    const doc = Object.assign({}, p.doc, { prj: p.id });
+    if (k === curTab || blankTab()) return Pn.guard(() => {
+      versionView = null; store.load(doc, p.plan); syncSaved(); HP.emit('doc');
+      HP.toast(t('Opened "{}"', 'Åbnede "{}"').replace('{}', p.name), { action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
+    });
+    versionView = null; Pn.newTab(doc, p.plan);
+    HP.toast(t('Opened "{}" in a new tab', 'Åbnede "{}" i en ny fane').replace('{}', p.name), { ms: 3000 });
+  };
   // an older save of a project opens as that project with changes, so Gem makes it the current one (and Gem som a copy)
   const openVersion = (p, v) => Pn.guard(() => {
     store.load(Object.assign({}, v.doc, { prj: p.id, name: p.name }), p.plan);
@@ -907,14 +915,102 @@
   Pn.exportFile = () => download(fileName(store.doc.name), JSON.stringify({ app: 'hifi-planner', v: 2, doc: store.doc, plan: hasPlanSrc() ? store.planSrc : null }), 'application/octet-stream');
   const importIn = h('input', { type: 'file', accept: matchMedia('(pointer: coarse)').matches ? '' : '.hifi,.json,application/json', hidden: true, onchange: () => {
     const f = importIn.files[0]; if (!f) return; const fr = new FileReader();
-    fr.onload = () => { try { const j = JSON.parse(fr.result); if (!j.doc || !Array.isArray(j.doc.items)) throw 0; const d = Object.assign({}, j.doc); delete d.prj; store.load(d, j.plan || null); syncSaved(); HP.toast(t('Opened "{}"', 'Åbnede "{}"').replace('{}', d.name || f.name), { action: { label: t('Undo', 'Fortryd'), fn: store.undo } }); } catch (e) { HP.toast(t('That file is not a HiFi Planner project.', 'Filen er ikke et HiFi Planner-projekt.'), { kind: 'error' }); } };
+    fr.onload = () => { try { const j = JSON.parse(fr.result); if (!j.doc || !Array.isArray(j.doc.items)) throw 0; const d = Object.assign({}, j.doc); delete d.prj; Pn.openDoc(d, j.plan || null); HP.toast(t('Opened "{}"', 'Åbnede "{}"').replace('{}', d.name || f.name), { action: { label: t('Undo', 'Fortryd'), fn: store.undo } }); } catch (e) { HP.toast(t('That file is not a HiFi Planner project.', 'Filen er ikke et HiFi Planner-projekt.'), { kind: 'error' }); } };
     fr.readAsText(f); importIn.value = '';
   } });
-  Pn.importFile = () => Pn.guard(() => { if (!importIn.isConnected) document.body.append(importIn); importIn.click(); });
+  Pn.importFile = () => { if (!importIn.isConnected) document.body.append(importIn); importIn.click(); }; // opens in a new tab (Pn.openDoc): nothing to save first
   // another shop: asks to save first when the open project has changes, then the sign-in starts again (the drawing stays)
   Pn.switchShop = () => Pn.guard(() => { LS.del('shop'); LS.del('seller'); location.reload(); });
   Pn.recent = (n) => projShop().sort((a, b) => b.date - a.date).slice(0, n || 5);
   HP.on('loaded', () => syncSaved());
+
+  /* ---------- tabs (2026-11-30) ----------
+     Several projects open at once, as tabs in a browser: a strip over the canvas with a tab per open drawing (its name, a dot when
+     it has changes not saved in its project, × to close), and + for a new one. Each tab keeps its own drawing, floor plan, Undo /
+     Redo and view (pan and zoom); only the shown one is "the drawing" (store.doc); the others are put away (store.snap) and brought
+     back (store.swap).
+       · Åbn a project opens it in a new tab (or in this one when it is an empty, unnamed canvas); one that is already open in a tab
+         is switched to. A shared link and Importér fil do the same. Nyt projekt (Alt+N, or +) is a new, empty tab.
+       · Closing a tab with unsaved changes asks Gem / Gem ikke / Annuller first; closing the last one leaves an empty tab.
+       · Alt+PageDown / Alt+PageUp: the next / previous tab; a middle click on a tab closes it; double-clicking the empty strip
+         makes a new tab.
+       · Kept in this browser: the tabs and the other tabs' drawings (LS tabs; their floor plans as tabplan.<id> when they fit), so a
+         reload brings them all back (without their Undo). */
+  let tabs = [], curTab = 0, tabsEl = null;
+  const tabDoc = (k) => (k === curTab ? store.doc : (tabs[k].snap || {}).doc || {});
+  const untitled = () => t('Untitled proposal', 'Unavngivet tilbud');
+  // changes not saved in the tab's project (the shown tab: as the top bar says)
+  const tabDirty = (k) => { if (k === curTab) return Pn.unsaved(); const d = tabDoc(k), p = projOf(d.prj); return !!(p && JSON.stringify(d) !== JSON.stringify(Object.assign({}, p.doc, { prj: p.id }))); };
+  const blankTab = () => !store.doc.items.length && !store.doc.prj && !store.doc.name;
+  function persistTabs() {
+    const list = tabs.map((tb, k) => {
+      if (k === curTab) return { id: tb.id }; // the shown drawing is kept as doc (store)
+      if (tb.snap.planSrc && !tb.planKept) tb.planKept = LS.set('tabplan.' + tb.id, tb.snap.planSrc);
+      return { id: tb.id, doc: tb.snap.doc, plan: !!tb.snap.planSrc };
+    });
+    if (!LS.set('tabs', { cur: curTab, list }) && !persistTabs.warned) { persistTabs.warned = true; HP.toast(t('Browser storage is full: the other tabs will not come back after a reload. Save them as projects.', 'Browserens lager er fuldt: de andre faner kommer ikke igen efter en genindlæsning. Gem dem som projekter.'), { kind: 'warn', ms: 8000 }); }
+  }
+  // put the shown tab away (drawing, plan, Undo, view, and whether an older version is being looked at)
+  const stashTab = () => { const tb = tabs[curTab]; C().stopTool(true); C().stopStamp(true); tb.snap = store.snap(); tb.view = C().getView(); tb.vv = versionView; tb.planKept = false; };
+  const showTab = (k) => {
+    const tb = tabs[k], s = tb.snap || { doc: {} }; curTab = k; tb.snap = null;
+    versionView = tb.vv || null; store.swap(s); syncSaved(); LS.del('tabplan.' + tb.id);
+    if (tb.view) C().setView(tb.view); else C().fit(true);
+    persistTabs(); drawTabs(); HP.emit('doc');
+  };
+  Pn.tabTo = (k) => { if (k === curTab || !tabs[k]) return; stashTab(); showTab(k); };
+  Pn.tabStep = (d) => { if (tabs.length > 1) Pn.tabTo((curTab + d + tabs.length) % tabs.length); };
+  // a new tab right after the shown one, with a drawing (or empty, with the same page settings), shown at once
+  Pn.newTab = (doc, planSrc) => {
+    const from = store.doc; stashTab();
+    const tb = { id: HP.uid(), snap: { doc: doc || { orient: from.orient, cardScale: from.cardScale, pages: 1 }, planSrc: planSrc || null } };
+    tabs.splice(curTab + 1, 0, tb); showTab(curTab + 1);
+    return tb;
+  };
+  // a drawing from outside (a project file, a shared link): in this tab when it is an empty, unnamed canvas, else in a new tab
+  Pn.openDoc = (doc, planSrc) => { if (blankTab()) { versionView = null; store.load(doc, planSrc); syncSaved(); persistTabs(); drawTabs(); } else Pn.newTab(doc, planSrc); };
+  Pn.closeTab = (k) => {
+    if (!tabs[k]) return;
+    if (k !== curTab && tabDirty(k)) Pn.tabTo(k); // a tab with changes is shown first, so the question is about what is in view
+    const go = () => {
+      const tb = tabs[k]; LS.del('tabplan.' + tb.id);
+      if (tabs.length === 1) { if (blankTab()) return; tabs = [{ id: HP.uid(), snap: { doc: { orient: store.doc.orient, cardScale: store.doc.cardScale } } }]; return showTab(0); }
+      tabs.splice(k, 1);
+      if (k === curTab) return showTab(Math.min(k, tabs.length - 1));
+      if (k < curTab) curTab--;
+      persistTabs(); drawTabs();
+    };
+    if (k === curTab) Pn.guard(go); else go();
+  };
+  // the tabs kept in this browser (on start): the shown one is the drawing already loaded (doc), the others come from LS tabs
+  function loadTabs() {
+    const saved = LS.get('tabs', null);
+    if (!saved || !Array.isArray(saved.list) || !saved.list.length) { tabs = [{ id: HP.uid() }]; curTab = 0; return; }
+    curTab = Math.max(0, Math.min(saved.cur | 0, saved.list.length - 1));
+    tabs = saved.list.map((x, k) => (k === curTab ? { id: x.id || HP.uid() } : { id: x.id || HP.uid(), snap: { doc: x.doc || {}, planSrc: x.plan ? LS.get('tabplan.' + x.id, null) : null }, planKept: !!x.plan }));
+  }
+  function drawTabs() {
+    if (!tabsEl) return;
+    const strip = tabsEl.querySelector('.tabs-list');
+    strip.replaceChildren(...tabs.map((tb, k) => {
+      const d = tabDoc(k), name = d.name || untitled(), dirty = tabDirty(k), on = k === curTab;
+      const el = h('div.tab' + (on ? '.on' : '') + (d.name ? '' : '.untitled'), { role: 'tab', 'aria-selected': String(on), tabIndex: 0, title: name + (dirty ? t(' · not saved', ' · ikke gemt') : ''),
+        onclick: () => Pn.tabTo(k), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); Pn.tabTo(k); } },
+        onauxclick: (e) => { if (e.button === 1) { e.preventDefault(); Pn.closeTab(k); } }, onmousedown: (e) => { if (e.button === 1) e.preventDefault(); } },
+        icon('file', 13), h('span.tab-name', null, name), dirty ? h('span.tab-dot', { title: t('Not saved in the project', 'Ikke gemt i projektet') }) : null,
+        h('button.tab-x', { title: t('Close tab', 'Luk fanen'), onclick: (e) => { e.stopPropagation(); Pn.closeTab(k); } }, icon('x', 12)));
+      return el;
+    }));
+    const on = strip.querySelector('.tab.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+  function buildTabs() {
+    loadTabs();
+    tabsEl = h('#tabs', { role: 'tablist', ondblclick: (e) => { if (!e.target.closest('.tab, button')) Pn.newTab(); } },
+      h('.tabs-list'), h('button.tab-new', { title: t('New project in a new tab (Alt+N)', 'Nyt projekt i en ny fane (Alt+N)'), onclick: () => Pn.newTab() }, icon('plus', 15)));
+    HP.on('doc', drawTabs); HP.on('loaded', () => { persistTabs(); drawTabs(); });
+    setTimeout(drawTabs);
+    return tabsEl;
+  }
 
   /* ---------- the project window (2026-11-26) ----------
      One folder window for all project files, as in Windows or macOS: Åbn (Ctrl+O), Gem som (Ctrl+Shift+S, and Ctrl+S on a proposal

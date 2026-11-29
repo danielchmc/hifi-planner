@@ -1092,5 +1092,13 @@
   "the short version (the proposal is long)": "die Kurzfassung (das Angebot ist lang)",
   "the whole proposal": "das ganze Angebot",
   "Make it again": "Neu erzeugen",
-  "Changed above: make it again": "Oben geändert: neu erzeugen"
+  "Changed above: make it again": "Oben geändert: neu erzeugen",
+  "New project": "Neues Projekt",
+  "New project in a new tab (Alt+N)": "Neues Projekt in einem neuen Tab (Alt+N)",
+  "Close tab": "Tab schließen",
+  " · not saved": " · nicht gespeichert",
+  "Not saved in the project": "Nicht im Projekt gespeichert",
+  "\"{}\" is already open in a tab": "\"{}\" ist bereits in einem Tab geöffnet",
+  "Opened \"{}\" in a new tab": "\"{}\" in einem neuen Tab geöffnet",
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Der Browserspeicher ist voll: Die anderen Tabs kommen nach einem Neuladen nicht zurück. Speichern Sie sie als Projekte."
 };

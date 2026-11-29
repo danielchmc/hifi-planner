@@ -1092,5 +1092,13 @@
   "the short version (the proposal is long)": "den korte versjonen (tilbudet er langt)",
   "the whole proposal": "hele tilbudet",
   "Make it again": "Lag den på nytt",
-  "Changed above: make it again": "Endret ovenfor: lag den på nytt"
+  "Changed above: make it again": "Endret ovenfor: lag den på nytt",
+  "New project": "Nytt prosjekt",
+  "New project in a new tab (Alt+N)": "Nytt prosjekt i en ny fane (Alt+N)",
+  "Close tab": "Lukk fanen",
+  " · not saved": " · ikke lagret",
+  "Not saved in the project": "Ikke lagret i prosjektet",
+  "\"{}\" is already open in a tab": "\"{}\" er allerede åpen i en fane",
+  "Opened \"{}\" in a new tab": "Åpnet \"{}\" i en ny fane",
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Nettleserens lagring er full: de andre fanene kommer ikke tilbake etter en ny innlasting. Lagre dem som prosjekter."
 };

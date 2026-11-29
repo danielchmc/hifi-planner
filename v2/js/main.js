@@ -34,6 +34,8 @@
         KeyK: () => HP.katalog.open(), // the Katalog (K in both languages)
         KeyW: () => C.autoConnect(), // Forbind automatisk: the selected products, or all (W for wire)
         KeyT: () => C.addText(),
+        KeyN: () => HP.panels.newTab(), // Nyt projekt: a new tab (2026-11-30)
+        PageDown: () => HP.panels.tabStep(1), PageUp: () => HP.panels.tabStep(-1), // the next / previous tab
         Digit1: () => HP.panels.layers(), // Oversigt: everything on the canvas
         KeyB: () => one && C.flip(one.id),
         KeyC: () => { if (one && one.kind === 'product') { const el = document.querySelector('.item[data-id="' + one.id + '"]'), r = el && el.getBoundingClientRect(); const p = HP.catalog.get(store.item(one.id).pid), fn = p && !(p.vars || []).length && HP.catalog.hasLengths(p) ? C.lengthMenu : C.colourMenu; fn(one.id, null, r ? r.left : 200, r ? r.top + 40 : 200); } },

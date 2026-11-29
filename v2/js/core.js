@@ -567,6 +567,14 @@
     store.sel.clear(); store.selConn = null;
     last = JSON.stringify(store.doc); lastT = Date.now(); LS.set('doc', store.doc); store.savePlan(); HP.emit('doc'); HP.emit('loaded');
   };
+  /* tabs (2026-11-30, js/panels.js): a tab's whole document (the drawing, its floor plan image and its Undo / Redo) put away and
+     brought back. swap emits 'doc' and 'swapped' (not 'loaded': the canvas keeps the tab's own view instead of fitting) */
+  store.snap = () => ({ doc: store.doc, planSrc: store.planSrc, hist, fut, lastT });
+  store.swap = (s) => {
+    store.doc = migrate(Object.assign(blank(), s.doc || {})); store.planSrc = s.planSrc || null;
+    hist = s.hist || []; fut = s.fut || []; last = JSON.stringify(store.doc); lastT = s.lastT || Date.now();
+    store.sel = new Set(); store.selConn = null; LS.set('doc', store.doc); store.savePlan(); HP.emit('doc'); HP.emit('swapped');
+  };
   store.savePlan = () => { if (store.planSrc) { if (!LS.set('plan', store.planSrc)) HP.toast(HP.t('Floor plan is too large to autosave. Export the project to keep it.', 'Plantegningen er for stor til autosave. Eksportér projektet for at gemme den.'), { kind: 'warn' }); } else LS.del('plan'); };
   store.show = (doc) => { store.doc = migrate(Object.assign(blank(), doc)); store.view = true; HP.emit('doc'); }; // view only: never saved in this browser
   store.blank = blank;
@@ -655,7 +663,7 @@
     async openFromHash() {
       const m = /^#p=(.+)$/.exec(location.hash); if (!m) return false;
       history.replaceState(null, '', location.href.split('#')[0]);
-      try { store.load(await HP.share.unpack(m[1])); HP.toast(HP.t('Opened the shared proposal.', 'Åbnede det delte tilbud.'), { kind: 'ok', ms: 7000, action: { label: HP.t('Undo', 'Fortryd'), fn: store.undo } }); return true; }
+      try { const d = await HP.share.unpack(m[1]); if (HP.panels && HP.panels.openDoc) HP.panels.openDoc(d); else store.load(d); HP.toast(HP.t('Opened the shared proposal.', 'Åbnede det delte tilbud.'), { kind: 'ok', ms: 7000, action: { label: HP.t('Undo', 'Fortryd'), fn: store.undo } }); return true; }
       catch (e) { HP.toast(HP.t('That link could not be opened.', 'Linket kunne ikke åbnes.'), { kind: 'err' }); return false; }
     },
   };

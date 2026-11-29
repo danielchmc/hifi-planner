@@ -1681,3 +1681,24 @@ button.send-qr-code { cursor: zoom-in; transition: border-color .15s, transform 
 @keyframes qr-in { from { opacity: 0; transform: scale(.96); } }
 @media (prefers-reduced-motion: reduce) { .send-qr-code { animation: none; } }
 @media (max-width: 640px) { .send-way.wide { flex-direction: column; align-items: stretch; } }
+/* tabs: several projects open at once, as in a browser (2026-11-30) */
+#tabs { display: flex; align-items: stretch; height: 34px; flex: none; background: var(--panel2); border-bottom: 1px solid var(--line); padding: 0 6px 0 0; }
+.tabs-list { display: flex; align-items: stretch; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.tabs-list::-webkit-scrollbar { display: none; }
+.tab { position: relative; display: flex; align-items: center; gap: 7px; min-width: 120px; max-width: 220px; padding: 0 6px 0 12px; border-right: 1px solid var(--line); color: var(--muted); font-size: 12.5px; cursor: default; user-select: none; outline: none; flex: none; }
+.tab:hover { background: color-mix(in srgb, var(--fg) 4%, var(--panel2)); color: var(--fg); }
+.tab.on { background: var(--bg); color: var(--fg); font-weight: 600; }
+.tab.on::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--accent); }
+.tab.on::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--bg); } /* joins the canvas */
+.tab:focus-visible { box-shadow: inset var(--ring); }
+.tab.untitled .tab-name { font-style: italic; font-weight: 400; }
+.tab .ic { flex: none; opacity: .7; }
+.tab-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tab-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; }
+.tab-x { width: 20px; height: 20px; padding: 0; display: grid; place-items: center; border: 0; border-radius: var(--r-sm); background: none; color: inherit; opacity: 0; flex: none; cursor: pointer; }
+.tab:hover .tab-x, .tab.on .tab-x, .tab:focus-within .tab-x { opacity: .75; }
+.tab-x:hover { opacity: 1 !important; background: color-mix(in srgb, var(--fg) 10%, transparent); }
+.tab-new { width: 34px; flex: none; display: grid; place-items: center; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.tab-new:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 6%, transparent); }
+@media (hover: none) { .tab-x { opacity: .75; } }
+@media print { #tabs { display: none !important; } }

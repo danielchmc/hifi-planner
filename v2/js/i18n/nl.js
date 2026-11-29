@@ -1092,5 +1092,13 @@
   "the short version (the proposal is long)": "de korte versie (de offerte is lang)",
   "the whole proposal": "de hele offerte",
   "Make it again": "Opnieuw maken",
-  "Changed above: make it again": "Hierboven gewijzigd: opnieuw maken"
+  "Changed above: make it again": "Hierboven gewijzigd: opnieuw maken",
+  "New project": "Nieuw project",
+  "New project in a new tab (Alt+N)": "Nieuw project in een nieuw tabblad (Alt+N)",
+  "Close tab": "Tabblad sluiten",
+  " · not saved": " · niet opgeslagen",
+  "Not saved in the project": "Niet opgeslagen in het project",
+  "\"{}\" is already open in a tab": "\"{}\" is al open in een tabblad",
+  "Opened \"{}\" in a new tab": "\"{}\" geopend in een nieuw tabblad",
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "De browseropslag is vol: de andere tabbladen komen na herladen niet terug. Sla ze op als projecten."
 };

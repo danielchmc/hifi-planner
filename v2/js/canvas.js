@@ -1690,6 +1690,9 @@
     store.load(Object.assign(store.blank(), { orient: d.orient, cardScale: d.cardScale }));
     HP.toast(t('Canvas cleared.', 'Lærredet er ryddet.'), { ms: 8000, action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   });
+  // a tab's view (pan and zoom), kept while another tab is shown (js/panels.js)
+  C.getView = () => ({ x: view.x, y: view.y, z: view.z });
+  C.setView = (v) => viewTo(v.x, v.y, v.z, true);
   C.hasPlan = () => store.doc.items.some((i) => i.kind === 'plan');
   C.removePlan = () => {
     if (!C.hasPlan()) return;

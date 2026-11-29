@@ -352,6 +352,18 @@ One 48 px bar in the style of Figma or Canva: icon buttons without borders, grou
 - **The seller:** the shop's sellers on this PC (click one to switch), Anden sælger…, then Hjælp, Sprog (Dansk, English, Norsk, Svenska, Nederlands, Deutsch, Suomi), Lyst/Mørkt tema (F1), Indstillinger.
 - **Narrow windows.** The name always stays. Below 1700 px the chip shows only its amount; below 1560 the shop crumb and the label on Relaterede produkter go; below 1300 the label on Print. Up to 1024 px (iPad portrait, phones) the orange **Produkter** button opens the product list and **⋯** holds Filer, view, Admin and the seller; up to 700 px (phones) only Produkter, undo, the name, Print and ⋯ remain. `buildTopbar`, `fileItems`, `adminItems`, `userItems` in `js/panels.js`; the "v5 top bar" block at the end of `css/app.css`.
 
+## Project tabs (2026-11-30)
+
+Several projects can be open at once, in tabs under the top bar, like a browser.
+
+- **+** (or **Alt+N**, Filer → Nyt projekt, or a double click on the empty part of the tab strip) opens a new, empty tab. Nothing is lost: the drawing you were on stays in its own tab.
+- **Click a tab** to switch, or **Alt+PageUp / Alt+PageDown**. Each tab keeps its own drawing, floor plan, undo history and view (pan and zoom).
+- **Opening a project** from Filer goes into a new tab, unless the current tab is empty or already that project. A project that is already open in another tab is switched to rather than opened twice.
+- Importing a file and opening a share link (`#d=`) also go into a new tab when the current one has something on it.
+- A dot on a tab means unsaved changes. **×** (or a middle click) closes a tab; with unsaved changes you are asked first (Gem / Gem ikke / Annuller). Closing the last tab leaves one empty tab.
+- Tabs and their drawings are remembered in this browser (`hp2.tabs`; floor plans of inactive tabs in `hp2.tabplan.<id>`), so they come back after a reload. Tabs are per browser, not shared between devices.
+- `store.snap()` / `store.swap(s)` in `js/core.js`; `Pn.newTab`, `Pn.openDoc`, `Pn.tabTo`, `Pn.tabStep`, `Pn.closeTab` in `js/panels.js`.
+
 ## The side panel (2026-11-28, an experiment)
 
 A fixed panel on the right of the canvas with everything the seller needs while drawing, so the price list card on the canvas is no longer the place to read and change prices. The top bar's panel button, Filer → Sidepanel or **Alt+1** shows or hides it (remembered per browser; open by default from 1100 px wide). It is docked beside the canvas, so the canvas gets narrower rather than covered; below 1100 px it floats over the canvas.
