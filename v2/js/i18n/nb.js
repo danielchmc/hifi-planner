@@ -1075,5 +1075,13 @@
   "Speaker wall plate": "Høyttaleruttak i vegg",
   "Router / network switch": "Ruter / nettverkssvitsj",
   "Other device": "Annet utstyr",
-  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Søk på modell, merke, SKU, kategori, portnavn (f.eks. \"HDMI eARC\", \"PHONO IN\") eller \"bluetooth\" / \"wifi\". Kombiner ord med mellomrom. Kundens eget utstyr eller noe vi ikke selger (en TV, en spillkonsoll, \"playstation\", \"apple tv\"): fanen Generisk, eller bare søk etter det."
+  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Søk på modell, merke, SKU, kategori, portnavn (f.eks. \"HDMI eARC\", \"PHONO IN\") eller \"bluetooth\" / \"wifi\". Kombiner ord med mellomrom. Kundens eget utstyr eller noe vi ikke selger (en TV, en spillkonsoll, \"playstation\", \"apple tv\"): fanen Generisk, eller bare søk etter det.",
+  "Connect automatically (Alt+W)": "Koble til automatisk (Alt+W)",
+  "Connect automatically": "Koble til automatisk",
+  "Connect all products automatically": "Koble til alle produkter automatisk",
+  "Put two or more products on the canvas, then they can be connected.": "Legg to eller flere produkter på lerretet, så kan de kobles til.",
+  "Nothing more to connect: no free ports fit together.": "Ingenting mer å koble til: ingen ledige porter passer sammen.",
+  "1 connection made": "1 tilkobling laget",
+  "connections made": "tilkoblinger laget",
+  " (all products)": " (alle produkter)"
 };

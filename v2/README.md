@@ -93,6 +93,16 @@ CI mode is for custom-install proposals. Upload a floor plan (JPG, PNG or PDF, o
 - **Screen-only marks never change a card's size.** *System* and *Pris ændret* are small flags on the card's top edge, outside the layout. A card left **out of the price list** no longer gets a *Ikke i pris* tag: its frame turns grey and dashed and its contents fade, and Oversigt says *ikke i prislisten*. None of this is printed or shown on the customer's page: there the card looks like any other (`C.sheets` takes the marks off).
 - `gridH` and `buildItem` in `js/canvas.js`.
 
+## Forbind automatisk (auto-connect, 2026-11-29)
+
+One click wires products the way a system from the sidebar is wired. **Where:** the wand button in the selection bar when two or more products are selected; **Forbind automatisk** in the right-click menu of a selection, **Forbind alle produkter automatisk** in the right-click menu of empty canvas; **Alt+W** (the selected products, or all).
+
+- **What it connects:** the selected products (two or more), else every product on the canvas. Hidden cards and cables are left out; generic devices take part.
+- **How it chooses** (`P.autoWire`, as for systems): the same signal first (HDMI eARC to HDMI eARC), then the same group (line, HDMI, USB, digital), line level to a sub input; an amplifier's SUB OUT goes to the subwoofer, FRONT / CENTER / SURROUND by the speakers' role, L and R pairs, an input named for the source (LINE IN CD for a CD player) first, the same plug at both ends first. A source feeds one device, two cards get one wire between them, and there are no loops.
+- **What it leaves alone:** wires already drawn stay and count (their ports are taken, and the rules above see them), so running it again only adds what is still missing; with nothing left it says *Intet mere at forbinde*. No cables are chosen: the seller picks them (the price list's cable reminder and Relaterede produkter help).
+- The new wires draw themselves in (0.6 s; at once with reduced motion), and the whole run is one step for Undo (the toast has Fortryd).
+- `C.autoConnect` in `js/canvas.js`; `autoWire(devs, fixed)` in `js/ports.js` (fixed: the wires already drawn).
+
 ## Mouse controls
 
 - **Soft zoom (2026-11-25):** the wheel, trackpad pinch and the zoom buttons ease to the new zoom in about a tenth of a second (each frame covers 35 % of what is left, so it never lags behind the wheel; the point under the pointer stays put). *Tilpas til vindue* (Shift+1) and zooming to an item from Oversigt glide there in 200 ms. Panning is always direct, and grabbing the canvas stops a glide. Off with the system's reduced-motion setting. `zoomSoft`, `viewTo` in `js/canvas.js`.

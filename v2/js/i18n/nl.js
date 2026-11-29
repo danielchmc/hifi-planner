@@ -1075,5 +1075,13 @@
   "Speaker wall plate": "Luidspreker-wandcontactdoos",
   "Router / network switch": "Router / netwerkswitch",
   "Other device": "Ander apparaat",
-  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Zoek op model, merk, SKU, categorie, poortnaam (bijv. \"HDMI eARC\", \"PHONO IN\") of \"bluetooth\" / \"wifi\". Combineer woorden met spaties. Eigen apparatuur van de klant of iets wat wij niet verkopen (een tv, een spelcomputer, \"playstation\", \"apple tv\"): het tabblad Generiek, of zoek er gewoon op."
+  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Zoek op model, merk, SKU, categorie, poortnaam (bijv. \"HDMI eARC\", \"PHONO IN\") of \"bluetooth\" / \"wifi\". Combineer woorden met spaties. Eigen apparatuur van de klant of iets wat wij niet verkopen (een tv, een spelcomputer, \"playstation\", \"apple tv\"): het tabblad Generiek, of zoek er gewoon op.",
+  "Connect automatically (Alt+W)": "Automatisch verbinden (Alt+W)",
+  "Connect automatically": "Automatisch verbinden",
+  "Connect all products automatically": "Alle producten automatisch verbinden",
+  "Put two or more products on the canvas, then they can be connected.": "Zet twee of meer producten op het canvas, dan kunnen ze worden verbonden.",
+  "Nothing more to connect: no free ports fit together.": "Niets meer te verbinden: geen vrije aansluitingen passen bij elkaar.",
+  "1 connection made": "1 verbinding gemaakt",
+  "connections made": "verbindingen gemaakt",
+  " (all products)": " (alle producten)"
 };

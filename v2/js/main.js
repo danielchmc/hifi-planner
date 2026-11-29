@@ -32,6 +32,7 @@
     if (e.altKey && !mod) {
       const c = e.code, act = {
         KeyK: () => HP.katalog.open(), // the Katalog (K in both languages)
+        KeyW: () => C.autoConnect(), // Forbind automatisk: the selected products, or all (W for wire)
         KeyT: () => C.addText(),
         Digit1: () => HP.panels.layers(), // Oversigt: everything on the canvas
         KeyB: () => one && C.flip(one.id),

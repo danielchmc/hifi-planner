@@ -673,7 +673,10 @@
       routes.set(c.id, r);
       const info = connInfo(c), dd = pathD(r.pts, 7), sel = store.selConn === c.id;
       const g = svg('g', { class: 'wire c-' + info.color + (sel ? ' sel' : '') + (info.warn ? ' warn' : ''), 'data-id': c.id });
-      g.append(svg('path', { class: 'hit', d: dd }), svg('path', { class: 'line', d: dd }));
+      const line = svg('path', { class: 'line', d: dd });
+      { const t0 = freshW.get(c.id), age = t0 ? performance.now() - t0 : 1e9; // a wire just drawn by Forbind automatisk draws itself in
+        if (age < 700) { g.classList.add('fresh'); line.setAttribute('pathLength', 1); line.style.animationDelay = -age + 'ms'; } else if (t0) freshW.delete(c.id); }
+      g.append(svg('path', { class: 'hit', d: dd }), line);
       wiresSvg.append(g);
       [[c.a, 'out'], [c.b, 'in']].forEach(([e, side]) => { const el = els.get(e.item), pe = el && el.querySelector('.port.' + side + '[data-key="' + e.key + '"]'); if (pe) pe.classList.add('on'); });
       if (info.cable || info.ad || info.warn) {
@@ -817,6 +820,7 @@
       const pr = ids.map((id) => store.item(id)).filter(priceable);
       if (pr.length) selbar.append(btn('tag', pr[0].np ? t('Not priced', 'Ikke i pris') : t('In price list', 'I prislisten'), C.togglePriced, pr[0].np ? '.off' : '.on'));
       if (!(one && (one.kind === 'prices' || one.kind === 'plan' || one.kind === 'legend'))) selbar.append(btn('copy', t('Duplicate', 'Dublér'), C.duplicateSelection));
+      if (ids.filter((id) => store.item(id).kind === 'product').length >= 2) selbar.append(btn('wand', t('Connect automatically (Alt+W)', 'Forbind automatisk (Alt+W)'), C.autoConnect));
       if (HP.isAdmin() && ids.some((id) => store.item(id).kind === 'product')) selbar.append(btn('bolt', t('Save as Shortcut', 'Gem som genvej'), () => HP.editor.saveShortcut()));
       if (!(one && one.kind === 'plan')) selbar.append(btn('trash', t('Delete', 'Slet'), C.deleteSelection, '.danger'));
     }
@@ -1024,6 +1028,25 @@
     if (!P.compatible(a.conn, b.conn)) HP.toast(P.CONNECTORS[P.conn(a.conn, a)] + ' → ' + P.CONNECTORS[P.conn(b.conn, b)] + ': ' + t('these connectors do not match. Check the connection.', 'disse stik passer ikke sammen. Tjek forbindelsen.'), { kind: 'warn', ms: 6000 });
     store.sel.clear(); store.selConn = null; store.commit();
   }
+  /* Forbind automatisk (2026-11-29): wires the selected products (two or more), else every product on the canvas, as a system is
+     wired (P.autoWire: the same signal first, then the same group, a sub output to the subwoofer, FRONT/CENTER/SURROUND by the
+     speakers' role, L and R pairs, one source to one device, no loops). Only free ports: wires already drawn stay and count. Hidden
+     cards and cables are left out. No cables are chosen (the seller picks them, as for a system). The new wires draw themselves in;
+     one step for Undo. */
+  const freshW = new Map();
+  C.autoConnect = () => {
+    const d = store.doc, isP = (i) => i && i.kind === 'product' && !i.hid;
+    const sel = [...store.sel].map(store.item).filter(isP), pool = sel.length >= 2 ? sel : d.items.filter(isP);
+    const devs = pool.map((i) => ({ uid: i.id, p: cat.get(i.pid) })).filter((x) => x.p && !x.p.cable && x.p.scope !== 'pricelist');
+    if (devs.length < 2) return HP.toast(t('Put two or more products on the canvas, then they can be connected.', 'Sæt to eller flere produkter på lærredet, så kan de forbindes.'), { kind: 'warn' });
+    const wires = P.autoWire(devs, d.conns.map((c) => ({ a: { uid: c.a.item, key: c.a.key }, b: { uid: c.b.item, key: c.b.key } })));
+    if (!wires.length) return HP.toast(t('Nothing more to connect: no free ports fit together.', 'Intet mere at forbinde: ingen ledige porte passer sammen.'), { kind: 'warn' });
+    const now = performance.now();
+    wires.forEach((w) => { const id = HP.uid(); freshW.set(id, now); d.conns.push({ id, a: { item: w.a.uid, key: w.a.key }, b: { item: w.b.uid, key: w.b.key }, cable: null, shift: 0 }); });
+    store.selConn = null; store.commit(); HP.stat('Forbind automatisk');
+    HP.toast((wires.length === 1 ? t('1 connection made', '1 forbindelse lavet') : wires.length + ' ' + t('connections made', 'forbindelser lavet')) + (sel.length >= 2 ? '' : t(' (all products)', ' (alle produkter)')),
+      { kind: 'ok', action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
+  };
   C.connect = (aItem, aKey, bItem, bKey) => { store.doc.conns.push({ id: HP.uid(), a: { item: aItem, key: aKey }, b: { item: bItem, key: bKey }, cable: null, shift: 0 }); };
 
   /* Mouse: left-drag on empty canvas = selection box (Shift/Ctrl adds), middle- or right-drag = pan,
@@ -1705,6 +1728,7 @@
         if (full) add(t('Copy', 'Kopiér'), 'Ctrl+C', 'copy', C.copy);
         { const pr = [...store.sel].map((id) => store.item(id)).filter((x) => x && priceable(x));
           if (full && pr.length) add(t('Count in price list', 'Tæl med i prislisten'), '', 'tag', C.togglePriced, { on: !pr[0].np }); }
+        if (ids.filter((id) => store.item(id).kind === 'product').length >= 2) add(t('Connect automatically', 'Forbind automatisk'), 'Alt+W', 'wand', C.autoConnect);
         add(t('Duplicate', 'Dublér'), 'Ctrl+D', 'copy', C.duplicateSelection, { disabled: one && (one.kind === 'prices' || one.kind === 'legend') });
         if (!(one && (one.kind === 'prices' || one.kind === 'legend'))) { const allHid = ids.every((id) => store.item(id).hid);
           add(allHid ? t('Show', 'Vis') : t('Hide', 'Skjul'), '', allHid ? 'eye' : 'eyeoff', () => C.setHidden(ids, !allHid), { note: allHid ? '' : t('show again in Overview', 'vis igen i Oversigt') }); }
@@ -1724,6 +1748,7 @@
     add(C.hasPrices() ? t('Hide price list', 'Skjul prisliste') : t('Show price list', 'Vis prisliste'), 'F3', 'tag', C.togglePrices);
     if (C.hasPlan()) add(t('Remove floor plan', 'Fjern plantegning'), '', 'plan', C.removePlan);
     if (!p && store.doc.items.some((x) => x.kind === 'product')) add(t('Related products…', 'Relaterede produkter…'), '', 'plus', () => HP.complete.open(), { accent: true });
+    if (!ids.length && store.doc.items.filter((x) => x.kind === 'product' && !x.hid).length >= 2) add(t('Connect all products automatically', 'Forbind alle produkter automatisk'), 'Alt+W', 'wand', C.autoConnect);
     add(t('Select all', 'Markér alt'), 'Ctrl+A', 'layers', C.selectAll);
     add(t('Fit to window', 'Tilpas til vindue'), 'Shift+1', 'fit', C.fit);
     M.push({ el: HP.panels.scaleStepper() });

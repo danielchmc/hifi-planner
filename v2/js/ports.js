@@ -285,7 +285,7 @@
   const wgroup = (sig) => WGROUP[sig] || sig;
   const SKIPSIG = new Set(['lan', 'trigger', 'control', 'other', 'video', 'phones', 'mic']);
   const LR = (label) => { const m = /(?:^|[\s_-])(L|R|LEFT|RIGHT|VENSTRE|HØJRE)$/i.exec(String(label || '').trim()); return m ? m[1][0].toUpperCase() : ''; };
-  function autoWire(devs) {
+  function autoWire(devs, fixed) {
     const role = (p) => { const r = String((p.fx || {}).role || '').toLowerCase(), n = String(p.name || '');
       return /center|centre/.test(r) || /center|centre/i.test(n) ? 'center' : /sub/.test(r) || p.kind === 'subwoofer' || /\bsub\b/i.test(n) ? 'sub' : /surround|rear|atmos|height/.test(r) ? 'surround' : 'main'; };
     const cand = [];
@@ -321,6 +321,19 @@
     const unit = (p) => !!(p.single || /\(1 unit\)/i.test(p.name || '') || /^(left|right)$|\b(left|right)$/i.test(String(p.name || '').trim()));
     const usedOut = new Map(), inUse = new Map(), pairs = new Map(), fed = new Map(), edges = devs.map(() => new Set()), out = [];
     const reach = (from, to) => { const seen = new Set([from]), st = [from]; while (st.length) { const n = st.pop(); if (n === to) return true; edges[n].forEach((m) => { if (!seen.has(m)) { seen.add(m); st.push(m); } }); } return false; };
+    /* fixed (2026-11-29, Forbind automatisk on the canvas): wires already drawn, { a: { uid, key }, b: { uid, key } }. They stay, their
+       ports are taken, and they count for the rules below (a source feeds one device, one wire between two cards, no loops). An end on
+       a card that is not in devs only takes its port (and a source wired to such a card feeds nothing else). */
+    const idx = new Map(devs.map((x, i) => [x.uid, i]));
+    (fixed || []).forEach((w) => {
+      const ai = idx.has(w.a.uid) ? idx.get(w.a.uid) : -1, bi = idx.has(w.b.uid) ? idx.get(w.b.uid) : -1;
+      const oi = ai >= 0 ? (devs[ai].p.out || []).findIndex((x) => x.key === w.a.key) : -1, ii = bi >= 0 ? (devs[bi].p.in || []).findIndex((x) => x.key === w.b.key) : -1;
+      const o = oi >= 0 ? devs[ai].p.out[oi] : null, side = o ? LR(o.label) : '';
+      if (oi >= 0) usedOut.set(ai + ':' + oi, bi >= 0 ? { n: 1, bi } : { n: 2, bi });
+      if (ii >= 0) inUse.set(bi + ':' + ii, { side, ai });
+      if (ai >= 0 && bi >= 0) { if (!pairs.has(ai + '>' + bi)) pairs.set(ai + '>' + bi, { side, ik: bi + ':' + ii }); edges[ai].add(bi); }
+      if (o && !(o.sig === 'speaker' || o.sig === 'speakon' || o.sig === 'sub')) fed.set(ai, bi);
+    });
     for (const c of cand) {
       const ok = c.ai + ':' + c.oi, ik = c.bi + ':' + c.ii, pk = c.ai + '>' + c.bi, side = LR(c.o.label);
       // a stereo speaker output (no L/R of its own) feeds two single speakers (cards of one unit, e.g. Phantom K-60 (1 Unit) x2)

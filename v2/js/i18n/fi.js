@@ -1075,5 +1075,13 @@
   "Speaker wall plate": "Kaiutinrasia seinässä",
   "Router / network switch": "Reititin / verkkokytkin",
   "Other device": "Muu laite",
-  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Hae mallin, merkin, SKU:n, luokan, liitännän nimen (esim. \"HDMI eARC\", \"PHONO IN\") tai \"bluetooth\" / \"wifi\". Yhdistä sanoja välilyönneillä. Asiakkaan omat laitteet tai jotain, mitä emme myy (TV, pelikonsoli, \"playstation\", \"apple tv\"): Yleinen-välilehti, tai hae sitä suoraan."
+  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Hae mallin, merkin, SKU:n, luokan, liitännän nimen (esim. \"HDMI eARC\", \"PHONO IN\") tai \"bluetooth\" / \"wifi\". Yhdistä sanoja välilyönneillä. Asiakkaan omat laitteet tai jotain, mitä emme myy (TV, pelikonsoli, \"playstation\", \"apple tv\"): Yleinen-välilehti, tai hae sitä suoraan.",
+  "Connect automatically (Alt+W)": "Kytke automaattisesti (Alt+W)",
+  "Connect automatically": "Kytke automaattisesti",
+  "Connect all products automatically": "Kytke kaikki tuotteet automaattisesti",
+  "Put two or more products on the canvas, then they can be connected.": "Lisää kankaalle kaksi tai useampi tuote, niin ne voidaan kytkeä.",
+  "Nothing more to connect: no free ports fit together.": "Ei enempää kytkettävää: vapaat liitännät eivät sovi yhteen.",
+  "1 connection made": "1 kytkentä tehty",
+  "connections made": "kytkentää tehty",
+  " (all products)": " (kaikki tuotteet)"
 };

@@ -1075,5 +1075,13 @@
   "Speaker wall plate": "Lautsprecher-Wanddose",
   "Router / network switch": "Router / Netzwerk-Switch",
   "Other device": "Anderes Gerät",
-  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Nach Modell, Marke, SKU, Kategorie, Anschlussname (z. B. \"HDMI eARC\", \"PHONO IN\") oder \"bluetooth\" / \"wifi\". Wörter mit Leerzeichen kombinieren. Eigene Geräte des Kunden oder etwas, das wir nicht verkaufen (ein TV, eine Spielkonsole, \"playstation\", \"apple tv\"): der Tab Generisch, oder einfach danach suchen."
+  "Search by model, brand, SKU, category, port name (e.g. \"HDMI eARC\", \"PHONO IN\") or \"bluetooth\" / \"wifi\". Combine words with spaces. The customer's own gear or something we do not sell (a TV, a game console, \"playstation\", \"apple tv\"): the Generic tab, or just search for it.": "Nach Modell, Marke, SKU, Kategorie, Anschlussname (z. B. \"HDMI eARC\", \"PHONO IN\") oder \"bluetooth\" / \"wifi\". Wörter mit Leerzeichen kombinieren. Eigene Geräte des Kunden oder etwas, das wir nicht verkaufen (ein TV, eine Spielkonsole, \"playstation\", \"apple tv\"): der Tab Generisch, oder einfach danach suchen.",
+  "Connect automatically (Alt+W)": "Automatisch verbinden (Alt+W)",
+  "Connect automatically": "Automatisch verbinden",
+  "Connect all products automatically": "Alle Produkte automatisch verbinden",
+  "Put two or more products on the canvas, then they can be connected.": "Legen Sie zwei oder mehr Produkte auf die Fläche, dann können sie verbunden werden.",
+  "Nothing more to connect: no free ports fit together.": "Nichts mehr zu verbinden: keine freien Anschlüsse passen zusammen.",
+  "1 connection made": "1 Verbindung hergestellt",
+  "connections made": "Verbindungen hergestellt",
+  " (all products)": " (alle Produkte)"
 };
