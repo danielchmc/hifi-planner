@@ -1154,11 +1154,29 @@
     const free = (x, y) => !B.some((b) => x < b.x + b.w + G && x + w + G > b.x && y < b.y + b.h + G && y + h + G > b.y);
     if (free(px, py) && (o.page == null || pageIdx(px, py, w, h) === o.page)) return { x: px, y: py };
     const st = GRID * 2, R = 75, cand = [];
+    // reading order (Tilføj): on along this row to the right, else row by row further down, each from the left edge o.read; on the
+    // page (o.page) first, anywhere when the page is full
+    // (a new row goes under everything in the row above it, so rows stay level whatever the cards' heights)
+    if (o.read != null) {
+      for (const strict of o.page != null ? [true, false] : [false]) {
+        let y = py, x0 = px;
+        for (let n = 0; n < 60; n++) {
+          for (let x = x0; x <= x0 + 2 * R * st; x += st) {
+            if (strict && pageIdx(x, y, w, h) !== o.page) { if (x > x0) break; continue; }
+            if (free(x, y)) return { x, y };
+          }
+          const band = B.filter((b) => b.y < y + h && b.y + b.h > y);
+          y = Math.ceil(((band.length ? Math.max(...band.map((b) => b.y + b.h)) + G : y + st)) / 10) * 10; x0 = o.read;
+          if (strict && y + h > pageRect(o.page).y + pageRect(o.page).h) break; // the page is full
+        }
+      }
+      return { x: px, y: py };
+    }
     for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) {
       const dx = i * st, dy = j * st;
       if (o.dirX && Math.sign(dx) === -o.dirX) continue;          // beside a card: only on its own side
       let c = o.dirX ? Math.abs(dy) + Math.abs(dx) * 3 : Math.abs(dx) * (dx < 0 && o.right ? 1.6 : 1) + Math.abs(dy) * 1.4;
-      if (o.page != null && pageIdx(px + dx, py + dy, w, h) !== o.page) c += 1e5; // off the anchor's page only when the page is full
+      if (o.page != null && pageIdx(px + dx, py + dy, w, h) !== o.page) c += 1e7; // off the anchor's page only when the page is full
       cand.push([c, px + dx, py + dy]);
     }
     cand.sort((a, b) => a[0] - b[0]);
@@ -1200,18 +1218,33 @@
     const first = store.item(ids[0]); if (first) reveal(first);
     return ids;
   };
-  // Tilføj: next to the selected card (to its right, top edges level), else in the middle of the view; never on top of anything
+  /* Tilføj (click or Enter in the product list, the Katalog's +), in reading order (2026-11-29): to the right of the selected card,
+     top edges level; with nothing selected, from the top-left corner of the page that is most in view (40 units in), or of the view
+     when no page is. When the row is full (the card would stick out of the page), the next free row, from the page's left edge.
+     Never on top of anything. */
+  const PAD = 40;
+  const startCorner = () => {
+    const r = openArea(), z = view.z, vx0 = -view.x / z, vy0 = -view.y / z, vx1 = vx0 + r.width / z, vy1 = vy0 + r.height / z;
+    let best = -1, area = 0;
+    if (!store.doc.ci) for (let i = 0; i < store.doc.pages; i++) {
+      const q = pageRect(i), a = Math.max(0, Math.min(q.x + q.w, vx1) - Math.max(q.x, vx0)) * Math.max(0, Math.min(q.y + q.h, vy1) - Math.max(q.y, vy0));
+      if (a > area) { area = a; best = i; }
+    }
+    if (best >= 0) { const q = pageRect(best); return { x: q.x + PAD, y: q.y + PAD, page: best }; }
+    return { x: snap(vx0 + PAD), y: snap(vy0 + PAD), page: null };
+  };
   C.addProductCenter = (pid, vsku) => {
     if (store.doc.ci) return C.startStamp(pid);
     const p = cat.get(pid); if (!p) return null;
     const { w, h: hh } = cardSize(p), s = cardScale(), sel = [...store.sel].map((id) => store.item(id)).filter((i) => i && i.kind === 'product' && !i.hid);
-    let px, py, page = null;
+    let px, py, page = null, row;
     if (sel.length) {
       const a = sel.reduce((m, i) => (i.x + measure(i).w > m.x + measure(m).w ? i : m)), g = measure(a); // the rightmost selected card
       px = a.x + g.w + GAP_FREE * 1.5 * s; py = a.y;
       const pi = pageIdx(a.x, a.y, g.w, g.h); if (pi >= 0) page = pi;
-    } else { const c = centerWorld(); px = c.x - w / 2; py = c.y - hh / 2; }
-    const f = freeSpot(w, hh, px, py, { scale: s, right: true, page });
+      row = pi >= 0 ? pageRect(pi).x + PAD : Math.min(...sel.map((i) => i.x)); // a new row starts at the page's left edge
+    } else { const c = startCorner(); px = c.x; py = c.y; page = c.page; row = c.x; }
+    const f = freeSpot(w, hh, px, py, { scale: s, page, read: row });
     const it = C.addProduct(pid, f.x + w / 2, f.y + hh / 2, vsku, false);
     if (it) requestAnimationFrame(() => reveal(it));
     return it;
