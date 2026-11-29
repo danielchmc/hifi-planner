@@ -1083,5 +1083,14 @@
   "Nothing more to connect: no free ports fit together.": "Inget mer att ansluta: inga lediga portar passar ihop.",
   "1 connection made": "1 anslutning gjord",
   "connections made": "anslutningar gjorda",
-  " (all products)": " (alla produkter)"
+  " (all products)": " (alla produkter)",
+  "Generate QR code": "Skapa QR-kod",
+  "QR code": "QR-kod",
+  "The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.": "Kunden skannar offerten direkt från skärmen med mobilkameran. Samma sida som länken.",
+  "The proposal is too big for a QR code. Copy the customer link instead.": "Offerten är för stor för en QR-kod. Kopiera kundlänken i stället.",
+  "Scan with the phone camera": "Skanna med mobilkameran",
+  "the short version (the proposal is long)": "den korta versionen (offerten är lång)",
+  "the whole proposal": "hela offerten",
+  "Make it again": "Skapa den igen",
+  "Changed above: make it again": "Ändrat ovan: skapa den igen"
 };

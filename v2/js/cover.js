@@ -115,6 +115,25 @@
       HP.stat('Kundelink kopieret'); HP.toast(t('Customer link copied: paste it into an email or a text message', 'Kundelink kopieret: sæt det ind i en mail eller en sms'), { kind: 'ok' });
     };
     const preview = async () => { const w = window.open('', '_blank'); st(); const url = await HP.share.customerUrl(); if (w) w.location.href = url; else location.href = url; };
+    /* QR-kode (2026-11-29): the customer scans the proposal straight off the screen. Hidden until "Generér QR-kode" is pressed, so
+       the press is an event of its own (stats "QR-kode vist", and HP.emit('qr-shown', { url, lite }) for anything that wants to
+       follow it later). The code is the cover's (qrFor: the full proposal, or the light one when it is too big), with the name and
+       choices above in it; changing those afterwards marks it out of date until it is made again. */
+    const qrBox = h('.send-qr'), qrBtn = h('button.btn.primary', { onclick: () => showQr() }, icon('qr', 14), t('Generate QR code', 'Generér QR-kode'));
+    let qrShown = false, againBtn = null;
+    const showQr = async () => {
+      qrBtn.disabled = true; st(); await HP.checkCatalogue(true);
+      const q = await qrFor(); qrBtn.disabled = false;
+      if (q.qrTooBig) { qrBox.replaceChildren(h('p.muted', null, t('The proposal is too big for a QR code. Copy the customer link instead.', 'Tilbuddet er for stort til en QR-kode. Kopiér kundelinket i stedet.'))); return; }
+      const fig = h('.send-qr-code'); fig.innerHTML = q.qr; const sv = fig.querySelector('svg'); if (sv) sv.removeAttribute('style');
+      qrBox.replaceChildren(fig, h('.send-qr-cap', null, h('b', null, t('Scan with the phone camera', 'Scan med mobilens kamera')),
+        h('span.muted', null, (store.doc.cv && store.doc.cv.c ? store.doc.cv.c + ' · ' : '') + (q.lite ? t('the short version (the proposal is long)', 'den korte version (tilbuddet er langt)') : t('the whole proposal', 'hele tilbuddet'))),
+        (againBtn = h('button.linkbtn', { onclick: () => showQr() }, t('Make it again', 'Lav den igen')))));
+      qrBox.classList.remove('stale'); qrBtn.hidden = true; qrShown = true;
+      HP.stat('QR-kode vist', { kort: q.lite ? 'ja' : 'nej' }); HP.emit('qr-shown', { url: q.url, lite: q.lite });
+    };
+    const qrStale = () => { if (!qrShown || qrBox.classList.contains('stale')) return; qrBox.classList.add('stale'); if (againBtn) againBtn.textContent = t('Changed above: make it again', 'Ændret ovenfor: lav den igen'); };
+    name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale);
     const drafts = d.items.some((i) => i.kind === 'product' && HP.catalog.draft.products[i.pid]);
     const close = HP.modal({ title: t('Send to the customer', 'Send til kunden'), size: 'md', body: h('.form.send', null,
       h('.share-who.customer', null, icon('user', 15), h('b', null, t('For the customer', 'Til kunden')), h('span', null, t('read only, on any phone, no login', 'kun visning, på enhver mobil, uden login'))),
@@ -133,7 +152,10 @@
         h('.send-way', null, h('b', null, icon('link', 15), t('Link for the customer', 'Link til kunden')),
           h('p.muted', null, t('The proposal on the customer’s phone: the drawing, products and prices, and how to reach you. The same page as the QR code.', 'Tilbuddet på kundens mobil: tegningen, varerne og priserne, og hvordan du kontaktes. Den samme side som QR-koden.')),
           h('.row', null, h('button.btn.primary', { onclick: copyLink }, icon('copy', 14), t('Copy customer link', 'Kopiér kundelink')),
-            h('button.btn', { onclick: preview }, icon('eye', 14), t('See it', 'Se den')))))),
+            h('button.btn', { onclick: preview }, icon('eye', 14), t('See it', 'Se den')))),
+        h('.send-way.wide', null, h('.send-way-txt', null, h('b', null, icon('qr', 15), t('QR code', 'QR-kode')),
+            h('p.muted', null, t('The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.', 'Kunden scanner tilbuddet direkte fra skærmen med mobilens kamera. Den samme side som linket.')), qrBtn),
+          qrBox))),
       foot: [h('button.btn', { onclick: () => { st(); csv(); HP.stat('Ordrelinjer (CSV)'); } }, icon('download', 14), t('Order lines (CSV)', 'Ordrelinjer (CSV)')), h('.spacer'),
         h('button.btn', { onclick: () => close() }, t('Close', 'Luk'))] });
   }

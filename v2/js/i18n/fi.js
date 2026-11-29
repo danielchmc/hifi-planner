@@ -1083,5 +1083,14 @@
   "Nothing more to connect: no free ports fit together.": "Ei enempää kytkettävää: vapaat liitännät eivät sovi yhteen.",
   "1 connection made": "1 kytkentä tehty",
   "connections made": "kytkentää tehty",
-  " (all products)": " (kaikki tuotteet)"
+  " (all products)": " (kaikki tuotteet)",
+  "Generate QR code": "Luo QR-koodi",
+  "QR code": "QR-koodi",
+  "The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.": "Asiakas skannaa tarjouksen suoraan näytöltä puhelimen kameralla. Sama sivu kuin linkki.",
+  "The proposal is too big for a QR code. Copy the customer link instead.": "Tarjous on liian suuri QR-koodiksi. Kopioi asiakaslinkki sen sijaan.",
+  "Scan with the phone camera": "Skannaa puhelimen kameralla",
+  "the short version (the proposal is long)": "lyhyt versio (tarjous on pitkä)",
+  "the whole proposal": "koko tarjous",
+  "Make it again": "Luo uudelleen",
+  "Changed above: make it again": "Muutettu yllä: luo uudelleen"
 };

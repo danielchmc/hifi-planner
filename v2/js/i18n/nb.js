@@ -1083,5 +1083,14 @@
   "Nothing more to connect: no free ports fit together.": "Ingenting mer å koble til: ingen ledige porter passer sammen.",
   "1 connection made": "1 tilkobling laget",
   "connections made": "tilkoblinger laget",
-  " (all products)": " (alle produkter)"
+  " (all products)": " (alle produkter)",
+  "Generate QR code": "Lag QR-kode",
+  "QR code": "QR-kode",
+  "The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.": "Kunden skanner tilbudet rett fra skjermen med mobilkameraet. Samme side som lenken.",
+  "The proposal is too big for a QR code. Copy the customer link instead.": "Tilbudet er for stort for en QR-kode. Kopier kundelenken i stedet.",
+  "Scan with the phone camera": "Skann med mobilkameraet",
+  "the short version (the proposal is long)": "den korte versjonen (tilbudet er langt)",
+  "the whole proposal": "hele tilbudet",
+  "Make it again": "Lag den på nytt",
+  "Changed above: make it again": "Endret ovenfor: lag den på nytt"
 };

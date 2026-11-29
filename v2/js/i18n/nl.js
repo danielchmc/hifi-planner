@@ -1083,5 +1083,14 @@
   "Nothing more to connect: no free ports fit together.": "Niets meer te verbinden: geen vrije aansluitingen passen bij elkaar.",
   "1 connection made": "1 verbinding gemaakt",
   "connections made": "verbindingen gemaakt",
-  " (all products)": " (alle producten)"
+  " (all products)": " (alle producten)",
+  "Generate QR code": "QR-code maken",
+  "QR code": "QR-code",
+  "The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.": "De klant scant de offerte direct van het scherm met de camera van de telefoon. Dezelfde pagina als de link.",
+  "The proposal is too big for a QR code. Copy the customer link instead.": "De offerte is te groot voor een QR-code. Kopieer in plaats daarvan de klantlink.",
+  "Scan with the phone camera": "Scan met de camera van de telefoon",
+  "the short version (the proposal is long)": "de korte versie (de offerte is lang)",
+  "the whole proposal": "de hele offerte",
+  "Make it again": "Opnieuw maken",
+  "Changed above: make it again": "Hierboven gewijzigd: opnieuw maken"
 };

@@ -1083,5 +1083,14 @@
   "Nothing more to connect: no free ports fit together.": "Nichts mehr zu verbinden: keine freien Anschlüsse passen zusammen.",
   "1 connection made": "1 Verbindung hergestellt",
   "connections made": "Verbindungen hergestellt",
-  " (all products)": " (alle Produkte)"
+  " (all products)": " (alle Produkte)",
+  "Generate QR code": "QR-Code erzeugen",
+  "QR code": "QR-Code",
+  "The customer scans the proposal straight off the screen, with the phone camera. The same page as the link.": "Der Kunde scannt das Angebot direkt vom Bildschirm mit der Handykamera. Dieselbe Seite wie der Link.",
+  "The proposal is too big for a QR code. Copy the customer link instead.": "Das Angebot ist zu groß für einen QR-Code. Kopieren Sie stattdessen den Kundenlink.",
+  "Scan with the phone camera": "Mit der Handykamera scannen",
+  "the short version (the proposal is long)": "die Kurzfassung (das Angebot ist lang)",
+  "the whole proposal": "das ganze Angebot",
+  "Make it again": "Neu erzeugen",
+  "Changed above: make it again": "Oben geändert: neu erzeugen"
 };
