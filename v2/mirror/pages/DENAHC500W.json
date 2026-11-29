@@ -217,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 66,
+     "availableQuantity": 63,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -346,7 +346,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 23,
-     "availableQuantity": 17,
+     "availableQuantity": 35,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -449,48 +449,76 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENAHC500W leverer en varm og behagelig lyd samt god værdi for pengene. Flere anmeldelser fremhæver den behagelige pasform, nemme forbindelse og gode samtalekvalitet. Det åbne design lader omgivende lyde være hørbare, men pasformen kan dele vandene, bassen kan virke lidt svag, og enkelte oplever problemer med Bluetooth eller mikrofonen.",
+   "summary": "DENAHC500W leverer varm, klar og omsluttende lyd til en attraktiv pris, selv om bassen kan virke en smule tynd. Den komfortable åbne pasform, nemme forbindelse og gode samtalekvalitet gør øretelefonerne alsidige til musik, lydbøger og samtaler. Pasformen varierer fra øre til øre, mens følsomme touchkontroller og lejlighedsvise Bluetooth- eller mikrofonproblemer begrænser en ellers meget overbevisende pakke.",
    "headlines": {
     "clear, enjoyable sound": {
-     "sentimentAnalysis": "Lyden beskrives bredt som god, klar og behagelig, især til prisen.",
+     "sentimentAnalysis": "De fleste lydvurderinger beskriver lyden som god, meget god eller behagelig, ofte med et godt prisniveau.",
      "simpleTitle": "Klar og behagelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "314d0d89-cf2d-4eb0-834c-f319ec129d4c"
+     "groupId": "9b178ff7-26f9-426f-97c2-d1bb870bdff5"
     },
-    "comfortable fit": {
-     "sentimentAnalysis": "Flere anmeldelser roser den behagelige og sikre pasform i øret.",
-     "simpleTitle": "Behagelig pasform",
+    "comfortable, secure fit": {
+     "sentimentAnalysis": "Flere anmeldelser roser øretelefonerne for at være behagelige og sidde godt.",
+     "simpleTitle": "Behagelig og sikker pasform",
      "bias": "positive",
      "key": "fit",
-     "groupId": "687048d0-6c5e-4af7-a48f-c99f27537d11"
+     "groupId": "07a6b7eb-5889-43d9-a37d-2f3dc8b8fbea"
     },
-    "fit can be uncomfortable or loose": {
-     "sentimentAnalysis": "Flere anmeldelser nævner ubehag, dårlig pasform eller en løs fornemmelse, og størrelsen på ørepropperne fremhæves som et problem.",
+    "fit may be uncomfortable or loose": {
+     "sentimentAnalysis": "Flere anmeldelser nævner ubehag, løs pasform eller dårlig pasform, og størrelsen på ørepropperne fremhæves som et problem.",
      "simpleTitle": "Pasformen kan være ukomfortabel eller løs",
      "bias": "negative",
      "key": "fit",
-     "groupId": "687048d0-6c5e-4af7-a48f-c99f27537d11"
+     "groupId": "07a6b7eb-5889-43d9-a37d-2f3dc8b8fbea"
     },
-    "light bass": {
-     "sentimentAnalysis": "To anmeldelser oplever specifikt, at bassen er lidt svag eller mangler fylde.",
-     "simpleTitle": "Tynd bas",
+    "bass can sound weak": {
+     "sentimentAnalysis": "To anmeldelser kritiserer specifikt bassen for at være tynd eller svag.",
+     "simpleTitle": "Bassen kan virke svag",
      "bias": "negative",
      "key": "sound",
-     "groupId": "314d0d89-cf2d-4eb0-834c-f319ec129d4c"
+     "groupId": "9b178ff7-26f9-426f-97c2-d1bb870bdff5"
+    },
+    "easy device connection": {
+     "sentimentAnalysis": "Positive kommentarer fremhæver god rækkevidde og nem parring med telefoner og tablets.",
+     "simpleTitle": "Nem forbindelse til enheder",
+     "bias": "positive",
+     "key": "connectivity",
+     "groupId": "6d8fba15-7e3a-42fd-9f96-8891d7b2bd15"
+    },
+    "bluetooth stability can be unreliable": {
+     "sentimentAnalysis": "Negative tilbagemeldinger peger på ustabil Bluetooth, i kontrast til anmeldelser om nem forbindelse.",
+     "simpleTitle": "Bluetooth kan være ustabilt",
+     "bias": "negative",
+     "key": "connectivity",
+     "groupId": "6d8fba15-7e3a-42fd-9f96-8891d7b2bd15"
     },
     "effective call performance": {
-     "sentimentAnalysis": "Mikrofonen og samtalefunktionerne roses som effektive og velegnede til arbejdssamtaler.",
+     "sentimentAnalysis": "Anmeldelser roser mikrofonen og samtalefunktionen, herunder effektiv støjreduktion under samtaler.",
      "simpleTitle": "God samtalekvalitet",
      "bias": "positive",
      "key": "calls",
-     "groupId": "9079867f-d8b1-42e4-9cc3-b59680c95ecd"
+     "groupId": "0ba981eb-8b85-4be0-b901-3c0313c100c4"
+    },
+    "touch controls are too sensitive": {
+     "sentimentAnalysis": "Anmeldelser beskriver utilsigtet aktivering af touchfunktioner, herunder uønskede opkald eller vanskelig justering.",
+     "simpleTitle": "Touchbetjeningen er for følsom",
+     "bias": "negative",
+     "key": "controls",
+     "groupId": "2face2c7-8362-40c3-849c-8d8c3aa35dae"
+    },
+    "useful automatic playback features": {
+     "sentimentAnalysis": "Anmeldelser værdsætter muligheden for at høre omgivelserne og den automatiske pause, når en øretelefon tages ud.",
+     "simpleTitle": "Nyttige automatiske afspilningsfunktioner",
+     "bias": "positive",
+     "key": "controls",
+     "groupId": "2face2c7-8362-40c3-849c-8d8c3aa35dae"
     }
    },
    "grouping": {
-    "314d0d89-cf2d-4eb0-834c-f319ec129d4c": {
+    "9b178ff7-26f9-426f-97c2-d1bb870bdff5": {
      "title": "Lydkvalitet",
-     "id": "314d0d89-cf2d-4eb0-834c-f319ec129d4c",
+     "id": "9b178ff7-26f9-426f-97c2-d1bb870bdff5",
      "references": [
       "e93c4bf0-2565-4d1e-991f-fec98d7f2a38",
       "364057ec-7100-4032-890d-9acc580b4a72",
@@ -503,12 +531,13 @@
       "8e5efb23-0475-4f4b-aa46-c36ea0edc659"
      ]
     },
-    "687048d0-6c5e-4af7-a48f-c99f27537d11": {
+    "07a6b7eb-5889-43d9-a37d-2f3dc8b8fbea": {
      "title": "Pasform og komfort",
-     "id": "687048d0-6c5e-4af7-a48f-c99f27537d11",
+     "id": "07a6b7eb-5889-43d9-a37d-2f3dc8b8fbea",
      "references": [
       "734114a2-9996-42aa-9a9e-495a9f3eb2e3",
       "e65de0ff-ac62-4747-bfc7-fd96f0e98214",
+      "121fd5cd-67eb-428f-8b18-45b0529a0427",
       "2b48f4d3-8b62-492c-9a76-bb9fbee5918c",
       "79470554-fedc-4da4-bac1-643fe77cdcfb",
       "55d43e56-1008-4484-bb72-0cac21c4aeae",
@@ -516,12 +545,30 @@
       "8e5efb23-0475-4f4b-aa46-c36ea0edc659"
      ]
     },
-    "9079867f-d8b1-42e4-9cc3-b59680c95ecd": {
+    "6d8fba15-7e3a-42fd-9f96-8891d7b2bd15": {
+     "title": "Forbindelse",
+     "id": "6d8fba15-7e3a-42fd-9f96-8891d7b2bd15",
+     "references": [
+      "e93c4bf0-2565-4d1e-991f-fec98d7f2a38",
+      "cc785607-e825-4161-98b3-62a4e5ab841e",
+      "79470554-fedc-4da4-bac1-643fe77cdcfb"
+     ]
+    },
+    "0ba981eb-8b85-4be0-b901-3c0313c100c4": {
      "title": "Samtaler og mikrofon",
-     "id": "9079867f-d8b1-42e4-9cc3-b59680c95ecd",
+     "id": "0ba981eb-8b85-4be0-b901-3c0313c100c4",
      "references": [
       "cc785607-e825-4161-98b3-62a4e5ab841e",
       "121fd5cd-67eb-428f-8b18-45b0529a0427",
+      "8e5efb23-0475-4f4b-aa46-c36ea0edc659"
+     ]
+    },
+    "2face2c7-8362-40c3-849c-8d8c3aa35dae": {
+     "title": "Betjening og funktioner",
+     "id": "2face2c7-8362-40c3-849c-8d8c3aa35dae",
+     "references": [
+      "121fd5cd-67eb-428f-8b18-45b0529a0427",
+      "2b48f4d3-8b62-492c-9a76-bb9fbee5918c",
       "8e5efb23-0475-4f4b-aa46-c36ea0edc659"
      ]
     }

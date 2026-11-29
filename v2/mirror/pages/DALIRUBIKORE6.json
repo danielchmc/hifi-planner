@@ -244,7 +244,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 10,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -443,7 +443,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 6,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -555,7 +555,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 20,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -687,13 +687,13 @@
    {
     "modelType": "Hjemmebio-system",
     "price": {
-     "price": 104993,
-     "priceFormatted": "104.993,-",
+     "price": 104684,
+     "priceFormatted": "104.684,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 104993,
-     "unitPriceBefore": 104993
+     "unitPrice": 104684,
+     "unitPriceBefore": 104684
     },
     "image": "https://images.hifiklubben.com/image/6559f073-c6a2-4c7f-ba69-61d5a990db40",
     "title": "Denon AVC-X3900H + DALI RUBIKORE 6 surround system",
@@ -702,48 +702,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALI Rubikore 6 får stor ros for en varm, velafbalanceret og meget detaljeret lyd, der kombinerer dyb, kontrolleret bas med en åben og rummelig gengivelse. Den klare separation, den musikalske dynamik og den afslappede langtidslytning til både musik og film bliver især fremhævet. Den elegante udførelse, det flotte design og den stærke ydelse til prisen gør højttalerne til en overbevisende opgradering fra ældre DALI-modeller og konkurrerende produkter.",
+   "summary": "DALI Rubikore 6 får stor ros for sin varme, afbalancerede og meget detaljerede lyd. Anmeldelserne fremhæver den dybe, kontrollerede bas, den åbne og rummelige gengivelse, den stærke dynamik og den overbevisende instrumentseparation, mens den ubesværede klang gør højttaleren behagelig at lytte til i mange timer. Det elegante design og det stærke pris-kvalitetsforhold understøtter indtrykket af en raffineret og alsidig gulvhøjttaler.",
    "headlines": {
-    "open, spacious and highly detailed presentation": {
-     "sentimentAnalysis": "Lydbilledet beskrives gentagne gange som bredt og åbent med høj detaljegrad, god lagdeling og tydelig instrumentseparation.",
-     "simpleTitle": "Åben, rummelig og meget detaljeret gengivelse",
+    "warm, balanced and highly detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende en varm, klar, afbalanceret og detaljeret gengivelse, der fungerer godt med forskellige musikgenrer.",
+     "simpleTitle": "Varm, afbalanceret og meget detaljeret lyd",
      "bias": "positive",
-     "key": "detail",
-     "groupId": "5994ea7a-f502-45cc-a4dd-b524a74cc897"
+     "key": "sound-quality",
+     "groupId": "486a7027-24ab-4cea-afcc-5785d7e0f30a"
     },
-    "warm, balanced and musical sound": {
-     "sentimentAnalysis": "Højttalerne roses bredt for en varm, velafbalanceret, neutral og musikalsk gengivelse, der fungerer på tværs af genrer.",
-     "simpleTitle": "Varm, velafbalanceret og musikalsk lyd",
+    "deep, controlled and punchy bass": {
+     "sentimentAnalysis": "Bassen roses gentagne gange som dyb, ren og slagkraftig uden at blive dominerende eller skjule mellemtonen.",
+     "simpleTitle": "Dyb, kontrolleret og dynamisk bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "c0e7145a-f196-4214-9585-29de095ffdc8"
+     "key": "sound-quality",
+     "groupId": "486a7027-24ab-4cea-afcc-5785d7e0f30a"
     },
-    "deep, punchy and controlled bass": {
-     "sentimentAnalysis": "Anmelderne beskriver bassen som dyb, ren og kontant, samtidig så velkontrolleret at mindre rum og mellemtonen ikke overvældes.",
-     "simpleTitle": "Dyb, kontrolleret og punchy bas",
+    "open, spacious presentation with strong separation": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver en bred, dyb og lagdelt scene med forbedret dynamik og tydelig separation mellem instrumenterne.",
+     "simpleTitle": "Åben og rummelig gengivelse med god separation",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "9a5dc4cd-4e78-4230-898c-59437578163d"
+     "key": "sound-quality",
+     "groupId": "486a7027-24ab-4cea-afcc-5785d7e0f30a"
     },
-    "elegant, attractive cabinet design": {
-     "sentimentAnalysis": "Kabinetterne opleves konsekvent som flotte, elegante og velegnede til stuen, mens kvaliteten i udførelsen bemærkes med det samme.",
-     "simpleTitle": "Elegant og flot kabinetdesign",
+    "elegant, high-quality construction": {
+     "sentimentAnalysis": "Højttalerne opfattes bredt som flotte, slanke og elegante, med materialer og finish der signalerer kvalitet uden at virke dominerende.",
+     "simpleTitle": "Elegant konstruktion i høj kvalitet",
      "bias": "positive",
      "key": "design",
-     "groupId": "632828c6-250e-4a76-a633-b8cd7f4dd001"
+     "groupId": "4430de51-18ad-45cd-bd0a-39257be531fd"
+    },
+    "strong value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer ydeevnen som fremragende til prisen, selv om højttalerne samtidig beskrives som en betydelig investering.",
+     "simpleTitle": "Stærk værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "7a118b7a-32d7-4ebb-8a94-11852f2e3f12"
     },
     "comfortable for extended listening": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den afslappede og ikke-trættende karakter, der egner sig til mange timers musik- og filmligningen.",
+     "sentimentAnalysis": "Den afslappede og ikke-trættende klang fremhæves gentagne gange som en stor styrke ved mange timers musik- og filmlytning.",
      "simpleTitle": "Behagelig ved lang tids lytning",
      "bias": "positive",
-     "key": "listening",
-     "groupId": "6ac36476-3888-4d2d-a96c-afa500e7e834"
+     "key": "sound-quality",
+     "groupId": "486a7027-24ab-4cea-afcc-5785d7e0f30a"
     }
    },
    "grouping": {
-    "c0e7145a-f196-4214-9585-29de095ffdc8": {
+    "486a7027-24ab-4cea-afcc-5785d7e0f30a": {
      "title": "Lydkvalitet",
-     "id": "c0e7145a-f196-4214-9585-29de095ffdc8",
+     "id": "486a7027-24ab-4cea-afcc-5785d7e0f30a",
      "references": [
       "8893a768-aef4-4dd7-874c-97227baea365",
       "6aec458c-3889-47b5-b160-c12b3e5d48e1",
@@ -761,7 +768,6 @@
       "23bd16e0-108f-45dd-a3ca-99f5b646b002",
       "16fc9f73-f662-4166-b715-7a464bb397ca",
       "5e2e6727-a2a8-4035-8bd3-53c334c1e7da",
-      "09a8d476-0f2f-4776-9e8a-8cdfd4c515ad",
       "98d0a31f-26a7-4f21-ad79-bce320969f7e",
       "7a58302e-15f5-4833-89e5-7d491da35377",
       "48347a50-e416-45db-9414-9c52476906d9",
@@ -796,70 +802,34 @@
       "58263356-c489-4ce9-bdfd-a0f3d5d94e0a"
      ]
     },
-    "5994ea7a-f502-45cc-a4dd-b524a74cc897": {
-     "title": "Detaljer og lydbillede",
-     "id": "5994ea7a-f502-45cc-a4dd-b524a74cc897",
-     "references": [
-      "6aec458c-3889-47b5-b160-c12b3e5d48e1",
-      "7cf07fd0-4503-4be4-b368-883d84e1342e",
-      "ec8e664a-7857-4ec6-aa8d-c70a734147a0",
-      "7a58302e-15f5-4833-89e5-7d491da35377",
-      "03272993-3027-4452-b80e-877339b027ea",
-      "c0efd5c1-1e48-49ee-afcb-c33332c33f3f",
-      "e6b68124-978c-49d3-96c3-6e7a88fad847",
-      "eacefc3f-8061-4121-a7a1-e929a2a33087",
-      "4fa2fbfa-d518-4054-aca2-aebf629dde1c",
-      "86db7475-8435-47b4-912b-025c889c2ce1",
-      "a3c35562-996c-4dbe-89fa-da091b7e40e4",
-      "f16c21f7-5e18-4ba6-a825-82164e29db1f",
-      "1107fa65-3144-4a38-a442-78499994f326",
-      "f64bf646-c6c3-493c-991f-04ba603d2426",
-      "45c6e865-31f2-4c6c-99fe-dfe62a5ec269"
-     ]
-    },
-    "9a5dc4cd-4e78-4230-898c-59437578163d": {
-     "title": "Basgengivelse",
-     "id": "9a5dc4cd-4e78-4230-898c-59437578163d",
+    "4430de51-18ad-45cd-bd0a-39257be531fd": {
+     "title": "Design og konstruktion",
+     "id": "4430de51-18ad-45cd-bd0a-39257be531fd",
      "references": [
       "6aec458c-3889-47b5-b160-c12b3e5d48e1",
       "7785454d-030b-4c40-bfc3-93dbad28a095",
-      "120aaf14-60cb-4ee0-ba3a-de124c31f776",
-      "7eb87c5f-1088-4c64-929a-759f4697a0f8",
-      "7012b527-3629-4929-8e6c-2a8f74d4e3d6",
-      "09a8d476-0f2f-4776-9e8a-8cdfd4c515ad",
-      "98d0a31f-26a7-4f21-ad79-bce320969f7e",
-      "f7e60e31-afc8-41da-aafb-0ac007677ee3",
-      "ce8f66f0-16da-4b8f-977b-ff66a09500ce",
-      "f64bf646-c6c3-493c-991f-04ba603d2426",
-      "1107fa65-3144-4a38-a442-78499994f326"
-     ]
-    },
-    "632828c6-250e-4a76-a633-b8cd7f4dd001": {
-     "title": "Design og finish",
-     "id": "632828c6-250e-4a76-a633-b8cd7f4dd001",
-     "references": [
-      "7785454d-030b-4c40-bfc3-93dbad28a095",
-      "77f00f0f-87a9-48e6-b1eb-e2765310ada9",
       "6ba6d352-93ba-4b5a-acbb-beb4e4113a53",
+      "77f00f0f-87a9-48e6-b1eb-e2765310ada9",
       "09a8d476-0f2f-4776-9e8a-8cdfd4c515ad",
-      "1cdfe118-a049-4226-b608-c0ef630b8c2c",
       "a0aaa347-f93a-4377-8df4-2b0f5362e840",
-      "37022a91-7885-4361-921d-7c5b8d86b1a6",
+      "1cdfe118-a049-4226-b608-c0ef630b8c2c",
       "a635554e-94ea-4c7a-a136-6f64e1e74b55",
       "d8a5e1fc-91b5-480e-be84-c981c71a989d",
       "eacefc3f-8061-4121-a7a1-e929a2a33087",
-      "1107fa65-3144-4a38-a442-78499994f326",
+      "f64bf646-c6c3-493c-991f-04ba603d2426",
       "58263356-c489-4ce9-bdfd-a0f3d5d94e0a"
      ]
     },
-    "6ac36476-3888-4d2d-a96c-afa500e7e834": {
-     "title": "Lyttekomfort",
-     "id": "6ac36476-3888-4d2d-a96c-afa500e7e834",
+    "7a118b7a-32d7-4ebb-8a94-11852f2e3f12": {
+     "title": "Pris-kvalitetsforhold",
+     "id": "7a118b7a-32d7-4ebb-8a94-11852f2e3f12",
      "references": [
-      "7eb87c5f-1088-4c64-929a-759f4697a0f8",
-      "4fa2fbfa-d518-4054-aca2-aebf629dde1c",
-      "1107fa65-3144-4a38-a442-78499994f326",
-      "f64bf646-c6c3-493c-991f-04ba603d2426"
+      "5e2e6727-a2a8-4035-8bd3-53c334c1e7da",
+      "caf26ca1-bbf9-42e1-9757-59554db5fcbd",
+      "ac26198b-7213-4dce-923f-0be0828a8b78",
+      "c0efd5c1-1e48-49ee-afcb-c33332c33f3f",
+      "a0aaa347-f93a-4377-8df4-2b0f5362e840",
+      "e8cf8457-4e9d-4e7f-8b59-64aab23da823"
      ]
     }
    },

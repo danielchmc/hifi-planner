@@ -37,9 +37,9 @@
     "ESSPSUSBACX",
     "ESSCLEANKITINEARX",
     "ESSCL1USBCCX",
-    "COMTGTW300B",
     "ESSPSUSBAC65WX",
-    "SENBTD700"
+    "SENBTD700",
+    "COMTGTW300B"
    ],
    "isOutlet": "false"
   },
@@ -212,7 +212,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 116,
+     "availableQuantity": 107,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -339,8 +339,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "availableQuantity": 55,
+     "numberOfStoresExperience": 24,
+     "availableQuantity": 51,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -434,59 +434,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse øretelefoner leverer generelt en varm, klar og fyldig lyd med tilfredsstillende bas, god værdi for pengene og en behagelig pasform for mange ører. Støjreduktionen er den største svaghed, da den ofte føles mindre effektiv eller mindre justerbar end forventet, mens touch-betjeningen kan være for følsom og udløse uønskede pauser. Samlet set er kvaliteten imponerende til prisen, selv om pasform, forbindelse og pålidelighed i de enkelte øretelefoner kan variere.",
+   "summary": "Disse øretelefoner leverer en imponerende klar, slagkraftig og detaljeret lyd, og flere anmeldelser fremhæver især bassen og den gode værdi for pengene. Komfort og pasform er fremragende for nogle ører, mens andre oplever, at de falder ud eller ikke sidder sikkert. Støjreduktion og touch-betjening er de største svagheder, da følsomhed, begrænsede indstillingsmuligheder og ustabil betjening forringer den ellers medrivende lytteoplevelse.",
    "headlines": {
-    "clear, rich and enjoyable sound": {
-     "sentimentAnalysis": "Den varme, klare og detaljerede lyd bliver bredt rost, ligesom den fyldige bas og den gode værdi for pengene.",
-     "simpleTitle": "Klar, fyldig og behagelig lyd",
+    "clear, detailed and bass-rich sound": {
+     "sentimentAnalysis": "Lyden roses bredt som klar, detaljeret, behagelig og overraskende stærk til prisen, især på grund af den tilfredsstillende bas.",
+     "simpleTitle": "Klar, detaljeret og basrig lyd",
      "bias": "positive",
-     "key": "sound_positive",
-     "groupId": "8470857a-6a25-4949-8e36-9f183029678b"
+     "key": "sound",
+     "groupId": "07cbc5b3-ffc8-4638-b608-e9699baf29e4"
     },
     "comfortable and secure fit for many ears": {
-     "sentimentAnalysis": "Flere kommentarer roser den behagelige og sikre pasform, også under motion og efter afprøvning af mange alternativer.",
-     "simpleTitle": "Behagelig og sikkert fit for mange ører",
+     "sentimentAnalysis": "Flere anmeldelser beskriver øretelefonerne som komfortable, sikre eller særligt velsiddende, også under træning.",
+     "simpleTitle": "Komfortabel og sikker pasform for mange ører",
      "bias": "positive",
-     "key": "fit_positive",
-     "groupId": "abef023e-5913-4e40-a4de-292f46802396"
+     "key": "fit",
+     "groupId": "7b1ed33d-0758-437b-8800-8838f850709e"
     },
-    "touch controls are overly sensitive": {
-     "sentimentAnalysis": "Utilsigtede berøringer fra hår, huer, pandebånd eller en simpel justering kan udløse pauser eller andre uønskede handlinger.",
+    "noise cancellation is inconsistent or limited": {
+     "sentimentAnalysis": "Støjreduktionen vurderes gentagne gange som svagere end forventet, svær at indstille eller ineffektiv mod vind, selv om én anmeldelse kalder ANC fremragende.",
+     "simpleTitle": "Støjreduktionen er ujævn eller begrænset",
+     "bias": "negative",
+     "key": "noise-cancellation",
+     "groupId": "c94198d4-2fbf-45a4-b085-87eb4ffcd817"
+    },
+    "fit can be loose and unstable": {
+     "sentimentAnalysis": "Pasformen afhænger i høj grad af øret, og flere oplever, at de glider, falder ud eller føles usikre under bevægelse.",
+     "simpleTitle": "Pasformen kan være løs og ustabil",
+     "bias": "negative",
+     "key": "fit",
+     "groupId": "7b1ed33d-0758-437b-8800-8838f850709e"
+    },
+    "touch controls are too sensitive": {
+     "sentimentAnalysis": "Utilsigtede berøringer, hår, regn eller tøj kan udløse uønskede pauser eller slukninger, hvilket gør touch-betjeningen frustrerende i hverdagen.",
      "simpleTitle": "Touch-betjeningen er for følsom",
      "bias": "negative",
-     "key": "controls_negative",
-     "groupId": "7246647d-f9e6-449b-85fc-a793388b9801"
+     "key": "controls",
+     "groupId": "d663f9f3-b2aa-4a52-a15a-0b2133494870"
     },
-    "fit can be unstable for some ears": {
-     "sentimentAnalysis": "Individuelle øreformer påvirker stabiliteten, og flere oplever, at øretelefonerne glider eller falder ud under bevægelse.",
-     "simpleTitle": "Pasformen kan være ustabil for nogle ører",
+    "thin or bass-light sound": {
+     "sentimentAnalysis": "En mindre del af anmeldelserne oplever lyden som for lidt fyldig, med svag bas eller en mindre overbevisende gengivelse uden equalizer.",
+     "simpleTitle": "Tynd eller basfattig lyd",
      "bias": "negative",
-     "key": "fit_negative",
-     "groupId": "abef023e-5913-4e40-a4de-292f46802396"
-    },
-    "noise cancellation is weaker than expected": {
-     "sentimentAnalysis": "Støjreduktionen beskrives gentagne gange som skuffende, ineffektiv eller vanskelig at indstille.",
-     "simpleTitle": "Støjreduktionen er svagere end forventet",
-     "bias": "negative",
-     "key": "noise_negative",
-     "groupId": "67dfe17a-15c7-4dd7-a904-c30d64c6760b"
-    },
-    "bass and fullness can feel lacking": {
-     "sentimentAnalysis": "Nogle beskriver lyden som for lav, tynd eller uden tilstrækkelig bas og fylde.",
-     "simpleTitle": "Bas og fylde kan mangle",
-     "bias": "negative",
-     "key": "sound_weakness",
-     "groupId": "8470857a-6a25-4949-8e36-9f183029678b"
+     "key": "sound",
+     "groupId": "07cbc5b3-ffc8-4638-b608-e9699baf29e4"
     }
    },
    "grouping": {
-    "8470857a-6a25-4949-8e36-9f183029678b": {
+    "07cbc5b3-ffc8-4638-b608-e9699baf29e4": {
      "title": "Lydkvalitet",
-     "id": "8470857a-6a25-4949-8e36-9f183029678b",
+     "id": "07cbc5b3-ffc8-4638-b608-e9699baf29e4",
      "references": [
       "08cc5f97-2ab4-49d6-9282-671a1d4a5545",
       "e951b5a1-36fc-46e2-b7b4-9bec9c63c320",
       "2d93a9ac-0f0f-46fb-8f3a-6733caae6f64",
+      "77197168-7062-4b73-9486-fe5f142d553e",
       "9fa09f0d-384f-4281-b0d5-486d1a877556",
       "0dc9cf7a-e1fc-4e27-9d06-eaa553281444",
       "7fe6cb22-f97b-4653-be05-f2011a283efd",
@@ -494,11 +495,9 @@
       "778fb5a0-62f2-421d-b03e-dc89832828d1",
       "a2f46ce4-6723-410b-98bf-92a231778ff0",
       "186945e8-9b82-4cbd-b08c-6853bd249bc2",
-      "bd4686f1-53f5-44cb-afe1-ca6e25b7271b",
       "1956e860-ca46-42ad-a6e6-74815ccde9ab",
       "25979f52-37ef-489b-bd9f-0980198d73f8",
       "dcc53a27-27e6-4c69-80b2-c326251bc36f",
-      "e2b021c9-b9ae-4af2-825b-86a64aa6808e",
       "46b17618-3480-4990-a478-1d0443358648",
       "13e26dc3-3e7c-48ca-9055-697adc0a7617",
       "aef74300-0502-4637-a097-aab3d22855e2",
@@ -506,9 +505,9 @@
       "d6cc670e-9b98-4dd1-a2f1-e8b13ea9cb7f"
      ]
     },
-    "abef023e-5913-4e40-a4de-292f46802396": {
+    "7b1ed33d-0758-437b-8800-8838f850709e": {
      "title": "Pasform og komfort",
-     "id": "abef023e-5913-4e40-a4de-292f46802396",
+     "id": "7b1ed33d-0758-437b-8800-8838f850709e",
      "references": [
       "e951b5a1-36fc-46e2-b7b4-9bec9c63c320",
       "2d93a9ac-0f0f-46fb-8f3a-6733caae6f64",
@@ -523,9 +522,9 @@
       "d6cc670e-9b98-4dd1-a2f1-e8b13ea9cb7f"
      ]
     },
-    "67dfe17a-15c7-4dd7-a904-c30d64c6760b": {
+    "c94198d4-2fbf-45a4-b085-87eb4ffcd817": {
      "title": "Støjreduktion",
-     "id": "67dfe17a-15c7-4dd7-a904-c30d64c6760b",
+     "id": "c94198d4-2fbf-45a4-b085-87eb4ffcd817",
      "references": [
       "49614a10-2176-44e1-b2de-34844ab7d4ee",
       "6876a7c4-7bf0-4ab6-8d2b-363b479dee71",
@@ -536,16 +535,17 @@
       "e61bb2ea-e602-46b9-9ae1-8af8832c921d"
      ]
     },
-    "7246647d-f9e6-449b-85fc-a793388b9801": {
-     "title": "Touch-betjening",
-     "id": "7246647d-f9e6-449b-85fc-a793388b9801",
+    "d663f9f3-b2aa-4a52-a15a-0b2133494870": {
+     "title": "Betjening",
+     "id": "d663f9f3-b2aa-4a52-a15a-0b2133494870",
      "references": [
       "6876a7c4-7bf0-4ab6-8d2b-363b479dee71",
       "7fe6cb22-f97b-4653-be05-f2011a283efd",
       "df439f88-bb4d-4949-ac2e-dbc8cccb5001",
       "186945e8-9b82-4cbd-b08c-6853bd249bc2",
       "bd4686f1-53f5-44cb-afe1-ca6e25b7271b",
-      "e2b021c9-b9ae-4af2-825b-86a64aa6808e"
+      "e2b021c9-b9ae-4af2-825b-86a64aa6808e",
+      "0a592a77-2ef7-41dc-8ae3-51224bcad09e"
      ]
     }
    },
