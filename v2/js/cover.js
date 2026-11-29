@@ -125,12 +125,22 @@
       qrBtn.disabled = true; st(); await HP.checkCatalogue(true);
       const q = await qrFor(); qrBtn.disabled = false;
       if (q.qrTooBig) { qrBox.replaceChildren(h('p.muted', null, t('The proposal is too big for a QR code. Copy the customer link instead.', 'Tilbuddet er for stort til en QR-kode. Kopiér kundelinket i stedet.'))); return; }
-      const fig = h('.send-qr-code'); fig.innerHTML = q.qr; const sv = fig.querySelector('svg'); if (sv) sv.removeAttribute('style');
+      const fig = h('button.send-qr-code', { type: 'button', title: t('Click to make it big (easier to scan)', 'Klik for at gøre den stor (lettere at scanne)'), onclick: () => bigQr(q.qr) });
+      fig.innerHTML = q.qr; const sv = fig.querySelector('svg'); if (sv) sv.removeAttribute('style');
       qrBox.replaceChildren(fig, h('.send-qr-cap', null, h('b', null, t('Scan with the phone camera', 'Scan med mobilens kamera')),
         h('span.muted', null, (store.doc.cv && store.doc.cv.c ? store.doc.cv.c + ' · ' : '') + (q.lite ? t('the short version (the proposal is long)', 'den korte version (tilbuddet er langt)') : t('the whole proposal', 'hele tilbuddet'))),
         (againBtn = h('button.linkbtn', { onclick: () => showQr() }, t('Make it again', 'Lav den igen')))));
       qrBox.classList.remove('stale'); qrBtn.hidden = true; qrShown = true;
       HP.stat('QR-kode vist', { kort: q.lite ? 'ja' : 'nej' }); HP.emit('qr-shown', { url: q.url, lite: q.lite });
+    };
+    // the code as big as the screen allows, on white, for a phone held at arm's length; a click, Esc or Enter closes it (only it)
+    const bigQr = (svgText) => {
+      const box = h('.qr-big-code'); box.innerHTML = svgText; const sv = box.querySelector('svg'); if (sv) sv.removeAttribute('style');
+      const ov = h('.qr-big', { role: 'dialog', 'aria-label': t('QR code', 'QR-kode') }, box, h('p', null, t('Scan with the phone camera · click to close', 'Scan med mobilens kamera · klik for at lukke')));
+      const shut = () => { ov.remove(); removeEventListener('keydown', key, true); };
+      const key = (e) => { if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); shut(); } };
+      ov.addEventListener('click', shut); addEventListener('keydown', key, true); document.body.append(ov);
+      HP.stat('QR-kode forstørret');
     };
     const qrStale = () => { if (!qrShown || qrBox.classList.contains('stale')) return; qrBox.classList.add('stale'); if (againBtn) againBtn.textContent = t('Changed above: make it again', 'Ændret ovenfor: lav den igen'); };
     name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale);

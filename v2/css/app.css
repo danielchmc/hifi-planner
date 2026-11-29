@@ -1669,6 +1669,12 @@ body.rp-on #tb-print { display: none; } /* Send til kunden lives in the panel wh
 .send-qr { display: flex; align-items: center; gap: 14px; }
 .send-qr-code { width: 168px; height: 168px; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: var(--r); flex: none; animation: qr-in .25s ease-out; }
 .send-qr-code svg { width: 100%; height: 100%; display: block; }
+button.send-qr-code { cursor: zoom-in; transition: border-color .15s, transform .15s; } button.send-qr-code:hover { border-color: var(--fg); transform: scale(1.02); }
+/* the QR code enlarged: white, as big as the screen allows (2026-11-29) */
+.qr-big { position: fixed; inset: 0; z-index: 10050; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(255, 255, 255, .97); cursor: zoom-out; animation: qr-in .2s ease-out; }
+.qr-big-code { width: min(82vh, 88vw); height: min(82vh, 88vw); }
+.qr-big-code svg { width: 100%; height: 100%; display: block; }
+.qr-big p { margin: 0; font-size: 13px; color: #6a6e75; }
 .send-qr-cap { display: flex; flex-direction: column; gap: 4px; max-width: 150px; font-size: 12.5px; }
 .send-qr-cap .linkbtn { align-self: flex-start; font-size: 12.5px; }
 .send-qr.stale .send-qr-code { opacity: .25; }
