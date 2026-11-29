@@ -20,7 +20,7 @@
    "f095f38c-48a9-4972-80f4-8b7b3e9659f5",
    "9eb84ba6-afdc-43cc-bfda-ae64367425b6"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 299743,
@@ -103,10 +103,11 @@
      "productCode": "DENDP500BTBK"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 14,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -28,7 +28,7 @@
    "f0691982-122a-42fb-843d-da1e29f5cedb",
    "da3ac584-3b2e-4103-9954-a4502b37ed0a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 277898,
@@ -264,7 +264,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 72,
+     "availableQuantity": 47,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -359,11 +359,12 @@
      "productCode": "DENHOME600SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 29. november",
-     "deliveryDate": "2026-11-29T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 6,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -540,48 +541,41 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOME600 leverer en varm, kraftfuld og medrivende lyd med et imponerende bredt stereoperspektiv, selv med kun én højttaler. Streaming giver fremragende bekvemmelighed i hverdagen, mens det stilfulde design og den enkle betjening på enheden løfter helhedsoplevelsen. Appens stabilitet og forbindelser kan være frustrerende, men den kraftfulde og detaljerede lyd gør produktet meget attraktivt.",
+   "summary": "DENHOME600 leverer en varm, kraftfuld og omsluttende lyd med imponerende dybde, bred stereogengivelse og stærk bas, så musikoplevelsen fungerer godt både ved koncentreret lytning og som baggrundsmusik. Streaming og betjening direkte på enheden giver stor bekvemmelighed, mens det stilfulde design styrker helhedsindtrykket. Appens brugervenlighed, softwarestabilitet og trådløse forbindelser kan være ustabile, men lydkvaliteten er fortsat fremragende, og den samlede oplevelse er meget tilfredsstillende.",
    "headlines": {
     "excellent, powerful sound": {
-     "sentimentAnalysis": "Lyden roses gentagne gange som fremragende, fyldig, dyb og kraftfuld, og især den stærke bas nævnes i en anmeldelse.",
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den klare, kraftfulde og meget behagelige lyd, og nogle fremhæver især den stærke bas.",
      "simpleTitle": "Fremragende, kraftfuld lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "713fd87c-64c9-46a6-83e6-7579a6a5f491"
+     "key": "excellent-sound",
+     "groupId": "a128b957-a359-4daf-a630-39881f8994f4"
     },
-    "broad, immersive stereo image": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den brede, rumfyldende lyd, den forbedrede dybde og den mere tilfredsstillende stereogengivelse, især med to højttalere.",
-     "simpleTitle": "Bredt, medrivende stereoperspektiv",
+    "broad, immersive soundstage": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den brede stereogengivelse, den gode dybde og den mere omsluttende oplevelse, især med et par højttalere.",
+     "simpleTitle": "Bredt, omsluttende lydbillede",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "713fd87c-64c9-46a6-83e6-7579a6a5f491"
+     "key": "broad-soundstage",
+     "groupId": "a128b957-a359-4daf-a630-39881f8994f4"
     },
     "app and connection problems": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en uoverskuelig eller ustabil app, en equalizer der ikke fungerer, samt ustabile forbindelser inklusive Bluetooth-udfald.",
+     "sentimentAnalysis": "Flere anmeldelser nævner en mindre intuitiv app, upålidelig enhedssøgning eller forbindelsesudfald samt en equalizer, der muligvis ikke fungerer korrekt.",
      "simpleTitle": "Problemer med app og forbindelse",
      "bias": "negative",
-     "key": "app_connectivity",
-     "groupId": "3c8a6539-ac39-4e7c-912c-08f3de21fa6d"
-    },
-    "streaming is convenient and reliable": {
-     "sentimentAnalysis": "Streaming via HEOS-appen og AirPlay beskrives som problemfrit og giver stor bekvemmelighed i hverdagen.",
-     "simpleTitle": "Streaming er nemt og pålideligt",
-     "bias": "positive",
-     "key": "app_connectivity",
-     "groupId": "3c8a6539-ac39-4e7c-912c-08f3de21fa6d"
+     "key": "app-connection-issues",
+     "groupId": "f25b9915-e95e-4902-8175-5dee1c699209"
     },
     "stylish design": {
-     "sentimentAnalysis": "Højttaleren roses for sit attraktive udseende og tiltalende format.",
+     "sentimentAnalysis": "Højttalerens udseende roses som attraktivt og veldesignet.",
      "simpleTitle": "Stilfuldt design",
      "bias": "positive",
-     "key": "design",
-     "groupId": "c4dd4b15-4deb-409a-b82d-a6933774cd00"
+     "key": "stylish-design",
+     "groupId": "76a086b9-4075-46cf-9c6b-041278ae0dc6"
     }
    },
    "grouping": {
-    "713fd87c-64c9-46a6-83e6-7579a6a5f491": {
+    "a128b957-a359-4daf-a630-39881f8994f4": {
      "title": "Lydkvalitet",
-     "id": "713fd87c-64c9-46a6-83e6-7579a6a5f491",
+     "id": "a128b957-a359-4daf-a630-39881f8994f4",
      "references": [
       "6ad3b4aa-c947-480e-9b34-8ea6d9238dde",
       "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
@@ -595,19 +589,20 @@
       "44fe5ce7-b39c-486f-a647-74025e3e1a52"
      ]
     },
-    "3c8a6539-ac39-4e7c-912c-08f3de21fa6d": {
+    "f25b9915-e95e-4902-8175-5dee1c699209": {
      "title": "App og forbindelse",
-     "id": "3c8a6539-ac39-4e7c-912c-08f3de21fa6d",
+     "id": "f25b9915-e95e-4902-8175-5dee1c699209",
      "references": [
+      "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
       "d73e2396-e208-4034-bc79-d584f0f0565c"
      ]
     },
-    "c4dd4b15-4deb-409a-b82d-a6933774cd00": {
+    "76a086b9-4075-46cf-9c6b-041278ae0dc6": {
      "title": "Design",
-     "id": "c4dd4b15-4deb-409a-b82d-a6933774cd00",
+     "id": "76a086b9-4075-46cf-9c6b-041278ae0dc6",
      "references": [
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61"
