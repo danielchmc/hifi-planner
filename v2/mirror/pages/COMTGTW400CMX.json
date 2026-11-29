@@ -104,7 +104,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 63,
+     "availableQuantity": 106,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -240,7 +240,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 6,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -262,48 +262,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Comply-skumpropper kan give en varm, fyldig og omsluttende lytteoplevelse ved at forbedre forseglingen, basdetaljerne og støjisoleringen. Mange brugere oplever også en fremragende komfort. Pasformen varierer dog meget, da nogle ører finder propperne for store eller svære at placere, og holdbarhed samt værdi for pengene giver anledning til kritik.",
+   "summary": "Disse memory foam-tips kan give en sikker og behagelig pasform med god tætning, så øretelefonerne sidder mere stabilt, og støjisoleringen bliver mere effektiv. Den forbedrede tætning giver ofte varmere, mere markant bas og en mere omsluttende lytteoplevelse. Pasformen afhænger dog meget af ørets form, og nogle brugere oplever tipsene som for store, svære at placere eller ude af stand til at tætne ordentligt.",
    "headlines": {
     "comfortable, secure fit": {
-     "sentimentAnalysis": "Propperne roses for at blive komfortable, sidde sikkert og forbedre pasformen på kompatible øretelefoner.",
-     "simpleTitle": "Komfortabel og sikker pasform",
+     "sentimentAnalysis": "Flere anmeldelser beskriver en behagelig og stabil pasform, der holder øretelefonerne sikkert på plads og nogle gange bliver mere komfortabel efter den første indsættelse.",
+     "simpleTitle": "Behagelig og sikker pasform",
      "bias": "positive",
-     "key": "fit_comfort",
-     "groupId": "a14b52d4-8c79-4f9b-9855-20833e83df4b"
+     "key": "comfortable_secure_fit",
+     "groupId": "ff6cba90-dfce-4abe-9029-b66a01a6c90a"
     },
-    "stronger noise isolation and ANC": {
-     "sentimentAnalysis": "En bedre forsegling forbindes ofte med mærkbart bedre passiv isolering og mere effektiv aktiv støjreduktion.",
-     "simpleTitle": "Bedre støjisolering og ANC",
-     "bias": "positive",
-     "key": "noise_isolation",
-     "groupId": "107c0bfe-6aca-448a-9782-4c64b5f505c4"
-    },
-    "oversized or difficult to fit": {
-     "sentimentAnalysis": "Flere brugere oplever, at propperne er for store, svære at placere eller inkompatible med de anbefalede øretelefoner, hvilket giver en løs eller dårlig pasform.",
+    "too large or difficult to fit": {
+     "sentimentAnalysis": "Nogle brugere oplever, at tipsene er for store, svære at placere, tilbøjelige til at blive blokeret af ørevoks eller ikke passer sikkert til de anbefalede øretelefoner.",
      "simpleTitle": "For store eller svære at tilpasse",
      "bias": "negative",
-     "key": "fit_comfort",
-     "groupId": "a14b52d4-8c79-4f9b-9855-20833e83df4b"
+     "key": "too_large_difficult_fit",
+     "groupId": "ff6cba90-dfce-4abe-9029-b66a01a6c90a"
+    },
+    "stronger noise isolation and ANC": {
+     "sentimentAnalysis": "Flere anmeldelser roser den bedre tætning, som dæmper mere udefrakommende lyd og gør aktiv støjreduktion markant mere effektiv.",
+     "simpleTitle": "Bedre støjisolering og ANC",
+     "bias": "positive",
+     "key": "stronger_noise_isolation_anc",
+     "groupId": "0db6b515-159e-4177-88cd-8fb88a1ff871"
     },
     "richer, more detailed sound": {
-     "sentimentAnalysis": "Den forbedrede forsegling får æren for en klarere gengivelse og især mere detaljerede og kraftfulde lave frekvenser.",
+     "sentimentAnalysis": "Den forbedrede tætning forbindes med bedre lyd generelt, mere detaljerede dybe frekvenser og en forbedret lytteoplevelse.",
      "simpleTitle": "Fyldigere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "d8dc50f5-959f-4190-ae87-8d38b4a0b2f1"
+     "key": "richer_detailed_sound",
+     "groupId": "27807908-cc0b-4595-99dc-90563cf99327"
     },
-    "noise cancellation can fail": {
-     "sentimentAnalysis": "Nogle brugere oplever ingen ANC-forbedring eller mister bas, når propperne ikke slutter tæt eller passer korrekt til øretelefonerne.",
-     "simpleTitle": "Støjreduktionen kan udeblive",
+    "inconsistent seal can weaken bass": {
+     "sentimentAnalysis": "Når tipsene ikke sidder eller tætner korrekt, oplever brugere tab af bas og ingen forbedring af støjreduktionen.",
+     "simpleTitle": "Ujævn tætning kan svække bassen",
      "bias": "negative",
-     "key": "noise_isolation",
-     "groupId": "107c0bfe-6aca-448a-9782-4c64b5f505c4"
+     "key": "inconsistent_seal_bass",
+     "groupId": "27807908-cc0b-4595-99dc-90563cf99327"
     }
    },
    "grouping": {
-    "a14b52d4-8c79-4f9b-9855-20833e83df4b": {
+    "ff6cba90-dfce-4abe-9029-b66a01a6c90a": {
      "title": "Pasform og komfort",
-     "id": "a14b52d4-8c79-4f9b-9855-20833e83df4b",
+     "id": "ff6cba90-dfce-4abe-9029-b66a01a6c90a",
      "references": [
       "71ef5166-14c6-4a17-b2cd-df76fc2e21e4",
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
@@ -320,9 +320,9 @@
       "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     },
-    "107c0bfe-6aca-448a-9782-4c64b5f505c4": {
-     "title": "Støjisolering",
-     "id": "107c0bfe-6aca-448a-9782-4c64b5f505c4",
+    "0db6b515-159e-4177-88cd-8fb88a1ff871": {
+     "title": "Støjisolering og ANC",
+     "id": "0db6b515-159e-4177-88cd-8fb88a1ff871",
      "references": [
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
       "64558c3b-fd36-4bcb-b6b7-3a405bd0ea31",
@@ -333,14 +333,15 @@
       "52e0eccf-a6d0-4e31-a3e4-3191d82202b4"
      ]
     },
-    "d8dc50f5-959f-4190-ae87-8d38b4a0b2f1": {
+    "27807908-cc0b-4595-99dc-90563cf99327": {
      "title": "Lydkvalitet",
-     "id": "d8dc50f5-959f-4190-ae87-8d38b4a0b2f1",
+     "id": "27807908-cc0b-4595-99dc-90563cf99327",
      "references": [
       "3bbaccc8-ff62-42ba-9620-f3ab497819fb",
       "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
       "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
-      "e8ad08fc-6461-43f7-9457-1daf352918bb"
+      "e8ad08fc-6461-43f7-9457-1daf352918bb",
+      "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     }
    },

@@ -138,11 +138,10 @@
         "productCode": "CANVAS65BRACKETBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager fredag den 04. december",
+        "deliveryDate": "2026-12-04T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "3.199,-",
        "priceRaw": 3199,
@@ -170,10 +169,10 @@
         "productCode": "CANVAS65FRONTBK"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager fredag den 04. december",
+        "deliveryDate": "2026-12-04T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "1.499,-",
        "priceRaw": 1499,
@@ -238,11 +237,10 @@
         "productCode": "CANVAS65FRONTOAK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 21-28 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "9.599,-",
        "priceRaw": 9599,
@@ -318,7 +316,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 12,
+        "availableQuantity": 11,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "23.499,-",
@@ -333,7 +331,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+    "description": "Forventes på lager fredag den 04. december",
+    "deliveryDate": "2026-12-04T00:00:00Z",
     "canBuyOnline": true
    }
   },

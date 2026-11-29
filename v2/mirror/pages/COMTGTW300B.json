@@ -18,7 +18,7 @@
   "gallery": [
    "f16546c6-6a22-4058-80c4-2650c376838a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 175654,
@@ -48,7 +48,6 @@
     "id": 175655,
     "displayName": "Medium",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
     "productCode": "COMTGTW300BM",
     "ean": "655942351750",
     "priceDetails": {
@@ -94,12 +93,11 @@
      "productCode": "COMTGTW300BM"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
