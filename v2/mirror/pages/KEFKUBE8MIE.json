@@ -19,7 +19,7 @@
    "4d27cff1-8b02-4b4b-bf89-58bb262bd6d6",
    "bedf8121-ca69-4ea4-931e-9d6e5d9f9438"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 225142,
@@ -189,11 +189,12 @@
      "productCode": "KEFKUBE8MIEHGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 43,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -284,53 +285,52 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF Kube 8 tilføjer varm, slagkraftig og mærkbart dybere bas til KEF LSX-systemer, så musikken bliver fyldigere og mere omsluttende. De kompakte mål, det stilrene design og den stærke ydelse i små rum gør subwooferen nem at integrere i hjemmet. Fleksible justeringsmuligheder og en kontrolleret basgengivelse løfter lytteoplevelsen yderligere.",
+   "summary": "KEF Kube 8 er en kompakt og stilfuld subwoofer, der tilfører KEF LSX-systemer varm, kraftfuld og mærkbart dybere bas. Bassen forbliver klar og hørbar selv ved lav lydstyrke, mens musikken får mere fylde, dybde og indlevelse, især i mindre rum. Den nemme opsætning og de fleksible justeringsmuligheder gør Kube 8 til et fremragende supplement til daglig musiklytning.",
    "headlines": {
-    "fuller, deeper and more immersive bass": {
-     "sentimentAnalysis": "Subwooferen forbedrer LSX-gengivelsen markant med mere tyngde i bunden, større dybde og en fyldigere musikoplevelse.",
-     "simpleTitle": "Fyldigere, dybere og mere omsluttende bas",
+    "fuller, deeper and more immersive sound": {
+     "sentimentAnalysis": "Subwooferen roses for at tilføre KEF LSX-systemer markant mere dybbas, fylde og dybde.",
+     "simpleTitle": "Fyldigere, dybere og mere omsluttende lyd",
      "bias": "positive",
-     "key": "fuller-deeper-bass",
-     "groupId": "7ac97333-b4b4-46f3-9e20-ca00e7ddb8ed"
+     "key": "fuller_deeper_sound",
+     "groupId": "079b62c9-41fd-4e84-8539-4095b1e79ca5"
     },
-    "compact, discreet and stylish design": {
-     "sentimentAnalysis": "Det lille kabinet virker diskret og har samtidig et attraktivt og gennemført udtryk.",
-     "simpleTitle": "Kompakt, diskret og stilfuldt design",
+    "compact fit for small rooms": {
+     "sentimentAnalysis": "Det lille kabinet vurderes som særdeles velegnet til mindre lytterum.",
+     "simpleTitle": "Kompakt format til små rum",
      "bias": "positive",
-     "key": "compact-stylish-design",
-     "groupId": "14b36582-20c5-4f79-b054-ab380b623edc"
+     "key": "compact_small_room",
+     "groupId": "09dec338-334c-4c03-b8b0-6101439260f6"
     },
-    "clear bass even at low volume and in small rooms": {
-     "sentimentAnalysis": "Basgengivelsen forbliver tydelig og effektiv ved lav lydstyrke, og den kompakte subwoofer fungerer særligt godt i små rum.",
-     "simpleTitle": "Tydelig bas selv ved lav lydstyrke og i små rum",
+    "clear bass at low volume": {
+     "sentimentAnalysis": "Bassen beskrives som hørbar og velkontrolleret selv ved lav lydstyrke.",
+     "simpleTitle": "Klar bas ved lav lydstyrke",
      "bias": "positive",
-     "key": "small-room-low-volume",
-     "groupId": "7ac97333-b4b4-46f3-9e20-ca00e7ddb8ed"
+     "key": "low_volume_bass",
+     "groupId": "079b62c9-41fd-4e84-8539-4095b1e79ca5"
     }
    },
    "grouping": {
-    "7ac97333-b4b4-46f3-9e20-ca00e7ddb8ed": {
-     "title": "Lydkvalitet",
-     "id": "7ac97333-b4b4-46f3-9e20-ca00e7ddb8ed",
+    "079b62c9-41fd-4e84-8539-4095b1e79ca5": {
+     "title": "Bas og lydkvalitet",
+     "id": "079b62c9-41fd-4e84-8539-4095b1e79ca5",
      "references": [
       "f86a19ed-8131-48d0-a9f7-e18ead5fd1c8",
       "9748edd8-6686-4c7e-a086-8d0b11a8de84",
       "82ea685e-eaaf-4a2e-be85-106c4d812aee",
       "fe224355-6f96-4104-904f-404bbf41bab4",
+      "6c7c3b50-1368-41b8-b349-ab8165768a20",
       "37700f85-5cd6-40a3-99c1-9da4745fcd02",
       "d55951fc-53aa-4545-b0ec-bcf0e3401796",
-      "c7fd0f3f-63bf-4dbc-901e-df056c78f3fa",
       "713d2299-5b00-46fd-87ee-839a9e232118"
      ]
     },
-    "14b36582-20c5-4f79-b054-ab380b623edc": {
-     "title": "Størrelse og design",
-     "id": "14b36582-20c5-4f79-b054-ab380b623edc",
+    "09dec338-334c-4c03-b8b0-6101439260f6": {
+     "title": "Størrelse og egnethed til rummet",
+     "id": "09dec338-334c-4c03-b8b0-6101439260f6",
      "references": [
       "9748edd8-6686-4c7e-a086-8d0b11a8de84",
       "fe224355-6f96-4104-904f-404bbf41bab4",
-      "6c7c3b50-1368-41b8-b349-ab8165768a20",
-      "713d2299-5b00-46fd-87ee-839a9e232118"
+      "6c7c3b50-1368-41b8-b349-ab8165768a20"
      ]
     }
    },

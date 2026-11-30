@@ -24,7 +24,7 @@
    "905ee1bf-74eb-48de-a88c-a0d9924d89d4",
    "ee1c278c-41f8-4447-afd9-fc121c202d81"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 1268,
@@ -49,14 +49,14 @@
     "AQCARBONCOX",
     "ESSPR1INX",
     "AQCARBONOPT",
+    "AQDIAMONDCOX",
     "AQMACKENZIEIN",
     "AQVODKAOPT",
     "AQMACKENZIEINX",
     "AQYUKONINX",
     "AQYUKONIN",
     "AQBLACKBEAUTYIN",
-    "AQBLACKBEAUTYINX",
-    "AQDIAMONDCOX"
+    "AQBLACKBEAUTYINX"
    ],
    "isOutlet": "false"
   },
@@ -183,12 +183,11 @@
      "productCode": "LYNGCD2BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 06. december",
+     "deliveryDate": "2026-12-06T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -233,48 +232,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGCD2 leverer varm, klar og meget detaljeret lyd med punchy bas, fremragende dynamik og imponerende dybde. Afspilleren afslører nye musikalske detaljer på velkendte cd’er og passer særdeles godt sammen med Lyngdorf-forstærkere. Den solide konstruktion og intuitive betjening fuldender oplevelsen, selv om separate fjernbetjeninger til forbundne Lyngdorf-komponenter er en mindre ulempe.",
+   "summary": "LYNGCD2 leverer en fremragende, klar og meget detaljeret lyd med kraftig bas, stor dynamik og en omsluttende dybde, der får velkendte cd’er til at føles som nye. Afspilleren passer særligt godt sammen med Lyngdorf-forstærkere og kombinerer førsteklasses byggekvalitet med enkel, gennemtænkt betjening. Den eneste nævneværdige indvending er, at cd-afspiller og forstærker ikke kan styres med samme fjernbetjening, men den samlede vurdering er særdeles begejstret.",
    "headlines": {
-    "clear, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, kraftfulde og meget detaljerede gengivelse samt evnen til at fremhæve instrumenter og toner på hele cd’en.",
-     "simpleTitle": "Klar, detaljeret og medrivende lyd",
+    "clear, detailed and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den transparente, dynamiske og meget opløste gengivelse med kraftig bas og fremragende detaljegengivelse.",
+     "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "6ddc934f-59f6-4898-beb0-cd5bfb4d355f"
+     "key": "clear-detailed-sound",
+     "groupId": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc"
     },
-    "excellent pairing with Lyngdorf amplification": {
-     "sentimentAnalysis": "Cd-afspilleren beskrives gentagne gange som et særligt stærkt match til Lyngdorf-integrerede forstærkere og digitale systemer.",
+    "excellent match with Lyngdorf amplifiers": {
+     "sentimentAnalysis": "Cd-afspilleren beskrives gentagne gange som en særdeles stærk lydmæssig og æstetisk partner til Lyngdorf-forstærkere.",
      "simpleTitle": "Fremragende kombination med Lyngdorf-forstærkere",
      "bias": "positive",
-     "key": "system",
-     "groupId": "76369395-59f6-4dda-8a4d-d50cb85c1cf1"
+     "key": "lyngdorf-pairing",
+     "groupId": "96b3ee29-3989-4960-9b01-944e8594d30f"
     },
-    "familiar CDs sound new again": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en forvandlende gengivelse, der får ofte afspillede cd’er til at føles nye og indbyder til gentagen lytning.",
-     "simpleTitle": "Velkendte cd’er lyder nye igen",
+    "familiar CDs sound newly discovered": {
+     "sentimentAnalysis": "Den afslørende og omsluttende gengivelse indbyder til gentagen lytning og giver velkendte indspilninger en frisk karakter.",
+     "simpleTitle": "Velkendte cd’er lyder som nye",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "6ddc934f-59f6-4898-beb0-cd5bfb4d355f"
+     "key": "new-listening-experience",
+     "groupId": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc"
     },
-    "outstanding dynamics and depth": {
-     "sentimentAnalysis": "Afspilleren roses for fremragende dynamik, dyb rumlig placering og en fyldig, engagerende klangbalance med kraftig bas.",
-     "simpleTitle": "Fremragende dynamik og dybde",
+    "simple, well-considered operation": {
+     "sentimentAnalysis": "Betjeningen opfattes som intuitiv, selvforklarende og gennemtænkt.",
+     "simpleTitle": "Enkel og gennemtænkt betjening",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "6ddc934f-59f6-4898-beb0-cd5bfb4d355f"
+     "key": "easy-operation",
+     "groupId": "c7e3df51-b0af-4667-b0e4-4c9432c841c3"
     },
-    "intuitive operation": {
-     "sentimentAnalysis": "Betjening og funktioner vurderes som gennemtænkte, enkle og næsten selvforklarende.",
-     "simpleTitle": "Intuitiv betjening",
-     "bias": "positive",
-     "key": "usability",
-     "groupId": "17cba682-eb6d-4144-a3e2-378b5bfbfed2"
+    "separate remotes are inconvenient": {
+     "sentimentAnalysis": "Den manglende mulighed for at styre begge komponenter med én fjernbetjening er den eneste tilbagevendende kritik af betjeningen.",
+     "simpleTitle": "Separate fjernbetjeninger er upraktiske",
+     "bias": "negative",
+     "key": "separate-remotes",
+     "groupId": "c7e3df51-b0af-4667-b0e4-4c9432c841c3"
     }
    },
    "grouping": {
-    "6ddc934f-59f6-4898-beb0-cd5bfb4d355f": {
+    "dedfde4e-5e00-4c14-9331-f44acd8aa2fc": {
      "title": "Lydkvalitet",
-     "id": "6ddc934f-59f6-4898-beb0-cd5bfb4d355f",
+     "id": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc",
      "references": [
       "7c84483a-17b7-4ac8-9e2e-40d9596f6dcf",
       "92ae3bc9-b4c8-4d5e-aa8e-1872b5c48fce",
@@ -285,9 +284,9 @@
       "9b56913d-2ab0-4a44-9d46-c2a143edff34"
      ]
     },
-    "76369395-59f6-4dda-8a4d-d50cb85c1cf1": {
+    "96b3ee29-3989-4960-9b01-944e8594d30f": {
      "title": "Systemintegration",
-     "id": "76369395-59f6-4dda-8a4d-d50cb85c1cf1",
+     "id": "96b3ee29-3989-4960-9b01-944e8594d30f",
      "references": [
       "7c84483a-17b7-4ac8-9e2e-40d9596f6dcf",
       "92ae3bc9-b4c8-4d5e-aa8e-1872b5c48fce",
@@ -295,9 +294,9 @@
       "68fb9835-a71b-4d75-89db-9a9bac4e32db"
      ]
     },
-    "17cba682-eb6d-4144-a3e2-378b5bfbfed2": {
-     "title": "Brugervenlighed",
-     "id": "17cba682-eb6d-4144-a3e2-378b5bfbfed2",
+    "c7e3df51-b0af-4667-b0e4-4c9432c841c3": {
+     "title": "Design og betjening",
+     "id": "c7e3df51-b0af-4667-b0e4-4c9432c841c3",
      "references": [
       "48eb63ff-f967-46b7-9ec8-8ec0c27a2312",
       "68fb9835-a71b-4d75-89db-9a9bac4e32db"

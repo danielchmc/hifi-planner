@@ -32,7 +32,7 @@
    "4bd7f8bb-440c-46c2-b50b-b7431712c0f3",
    "347b48f8-1a3b-4752-acac-c26d1e88c293"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 290641,
@@ -293,7 +293,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 8,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -406,11 +406,12 @@
      "productCode": "KEFLSLUXETI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 17,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -505,41 +506,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF LS LUXE leverer en varm, slagkraftig og meget medrivende gengivelse med rene detaljer, et stort lydbillede og tilstrækkelig skala til at give gåsehud selv uden subwoofer. Den dybe, kontrollerede bas og det brede sweet spot gør højttalerne til en markant opgradering, mens det elegante design og færre bokse og kabler giver ekstra praktisk værdi. Softwarestabilitet og basbalance kan stadig forbedres, men helhedsindtrykket er usædvanligt musikalsk, kraftfuldt og raffineret.",
+   "summary": "KEF LS Luxe leverer en varm, ren og omsluttende lyd med imponerende dybde, punch og rumfornemmelse, især sammen med en subwoofer. Den dybe, kraftfulde bas og det brede sweet spot gør højttalerne meget engagerende, mens det elegante design og behovet for færre ekstra bokse giver praktiske fordele. Balancen i bassen kan variere afhængigt af placering og personlig smag, og softwaren har stadig brug for større stabilitet.",
    "headlines": {
-    "clean, spacious and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en usædvanligt klar, rummelig og følelsesladet lyd, som samtidig er behagelig at lytte til.",
-     "simpleTitle": "Ren, rummelig og medrivende lyd",
+    "immersive, powerful sound": {
+     "sentimentAnalysis": "Højttalerne beskrives som følelsesmæssigt gribende og usædvanligt imponerende med en stor og kraftfuld gengivelse.",
+     "simpleTitle": "Omsluttende, kraftfuld lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "3f0c906e-0232-4743-a2d4-47114579e8b9"
+     "key": "sound",
+     "groupId": "180138c3-5406-4e73-ad61-8d93a6b0dd24"
+    },
+    "clear and spacious presentation": {
+     "sentimentAnalysis": "Lyden roses for klarhed, rummelighed og en ikke-trættende karakter.",
+     "simpleTitle": "Klar og rummelig gengivelse",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "180138c3-5406-4e73-ad61-8d93a6b0dd24"
     },
     "deep, powerful bass": {
-     "sentimentAnalysis": "Flere anmeldelser roser basområdets dybde og omfang, herunder den imponerende ydelse uden subwoofer og den dybere bas end fra de tidligere passive højttalere.",
-     "simpleTitle": "Dyb og kraftfuld bas",
+     "sentimentAnalysis": "Bassen vurderes som imponerende uden subwoofer og dybere end i det tidligere passive setup.",
+     "simpleTitle": "Dyb, kraftfuld bas",
      "bias": "positive",
      "key": "bass",
-     "groupId": "3c3d1d87-b465-43cd-b137-9101a851e859"
+     "groupId": "c41ca7d3-665a-465e-b18c-baf3bf5c49dc"
     },
-    "bass balance can vary by setup": {
-     "sentimentAnalysis": "Bassen er ikke altid afbalanceret: tæt vægplacering kan gøre den for kraftig, mens en anden anmeldelse finder basområdet for svagt; justeringsmuligheder hjælper med at løse problemet.",
-     "simpleTitle": "Basbalancen kan variere med placeringen",
-     "bias": "negative",
-     "key": "bass",
-     "groupId": "3c3d1d87-b465-43cd-b137-9101a851e859"
-    },
-    "elegant design": {
-     "sentimentAnalysis": "Højttalerne opfattes som visuelt attraktive og stilfulde, hvilket understøtter det kompakte format.",
-     "simpleTitle": "Elegant design",
+    "attractive, streamlined design": {
+     "sentimentAnalysis": "Højttalerne værdsættes for udseendet og for at reducere antallet af bokse og kabler i systemet.",
+     "simpleTitle": "Flot og overskueligt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "525fcded-8053-4f56-8ad3-08afd984910e"
+     "groupId": "0bc5fb67-659f-45e6-a888-414980368ddf"
     }
    },
    "grouping": {
-    "3f0c906e-0232-4743-a2d4-47114579e8b9": {
+    "180138c3-5406-4e73-ad61-8d93a6b0dd24": {
      "title": "Lydkvalitet",
-     "id": "3f0c906e-0232-4743-a2d4-47114579e8b9",
+     "id": "180138c3-5406-4e73-ad61-8d93a6b0dd24",
      "references": [
       "ddf88587-f43c-4e52-9c87-8797d7079df4",
       "ad9833e7-3040-4154-8f6e-0bcb1e4199f9",
@@ -549,20 +550,19 @@
       "620737ac-d613-4716-8e1d-588ae465a4f1"
      ]
     },
-    "3c3d1d87-b465-43cd-b137-9101a851e859": {
-     "title": "Bas",
-     "id": "3c3d1d87-b465-43cd-b137-9101a851e859",
+    "c41ca7d3-665a-465e-b18c-baf3bf5c49dc": {
+     "title": "Basgengivelse",
+     "id": "c41ca7d3-665a-465e-b18c-baf3bf5c49dc",
      "references": [
-      "ddf88587-f43c-4e52-9c87-8797d7079df4",
       "30aca82a-715f-4ce0-a904-422d0efa1088",
       "6070795f-e6ad-46ff-9288-d04869aadf59",
       "d9b93b3e-2a83-4bb1-ba15-14a69d7c55d2",
       "620737ac-d613-4716-8e1d-588ae465a4f1"
      ]
     },
-    "525fcded-8053-4f56-8ad3-08afd984910e": {
+    "0bc5fb67-659f-45e6-a888-414980368ddf": {
      "title": "Design",
-     "id": "525fcded-8053-4f56-8ad3-08afd984910e",
+     "id": "0bc5fb67-659f-45e6-a888-414980368ddf",
      "references": [
       "30aca82a-715f-4ce0-a904-422d0efa1088",
       "620737ac-d613-4716-8e1d-588ae465a4f1"

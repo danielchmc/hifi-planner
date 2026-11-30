@@ -253,7 +253,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 22,
+     "availableQuantity": 37,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -358,7 +358,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 8,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -579,32 +579,47 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF XIO leverer en varm, kraftfuld og medrivende lyd med imponerende fylde, selv uden subwoofer. Byggekvalitet og udtryk virker eksklusive, mens stereo- og Dolby Atmos-gengivelsen får stor ros. Software og eARC-automatik kræver stadig forbedringer, og mellemtoner samt diskant virker mindre særprægede end produktets premium-positionering antyder.",
+   "summary": "KEFXIO leverer en imponerende, varm og fyldig lyd med kraftfuld bas og en medrivende gengivelse, selv uden en subwoofer. Den høje byggekvalitet og det elegante vægmonterede design understøtter premiumindtrykket, mens Dolby Atmos og stereogengivelse får ros. Softwaren og eARC-/CEC-automatiseringen kræver dog stadig forbedringer, og mellemtoner samt diskant overgår muligvis ikke tydeligt billigere soundbars.",
    "headlines": {
-    "sound quality earns broad praise": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver den samlede lyd som fremragende, flot og af høj kvalitet.",
-     "simpleTitle": "Lydkvaliteten får bred ros",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "09461f48-3fba-44da-a212-09fa85b2adee"
-    },
     "rich, full sound without a subwoofer": {
-     "sentimentAnalysis": "Lyden roses som usædvanligt fyldig og flot for en soundbar uden subwoofer.",
+     "sentimentAnalysis": "Lyden roses som usædvanligt fyldig, flot og tilfredsstillende uden behov for en separat subwoofer.",
      "simpleTitle": "Fyldig lyd uden subwoofer",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "09461f48-3fba-44da-a212-09fa85b2adee"
+     "key": "sound_quality",
+     "groupId": "fed665e3-42eb-47ca-8dfd-955bec9508a0"
+    },
+    "mid-high detail is less distinctive": {
+     "sentimentAnalysis": "Basgengivelsen er stærk, men mellemtoner og diskant opleves som sammenlignelige med billigere soundbars.",
+     "simpleTitle": "Mellemtoner og diskant skiller sig mindre ud",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "fed665e3-42eb-47ca-8dfd-955bec9508a0"
+    },
+    "premium-looking finish and wall design": {
+     "sentimentAnalysis": "Finishen vurderes som af høj kvalitet, mens det slanke udseende egner sig særligt godt til vægmontering under et fjernsyn.",
+     "simpleTitle": "Eksklusiv finish og vægdesign",
+     "bias": "positive",
+     "key": "design_build",
+     "groupId": "c09202fd-704a-497d-a54b-95ae36d361d5"
     }
    },
    "grouping": {
-    "09461f48-3fba-44da-a212-09fa85b2adee": {
+    "fed665e3-42eb-47ca-8dfd-955bec9508a0": {
      "title": "Lydkvalitet",
-     "id": "09461f48-3fba-44da-a212-09fa85b2adee",
+     "id": "fed665e3-42eb-47ca-8dfd-955bec9508a0",
      "references": [
       "0f900196-da80-4d31-9101-a778127c788e",
-      "6db58646-4ca7-4412-a3cd-3a76845a4048",
+      "6db58646-4ca7-4412-a3cd-3a76895a4048",
       "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
       "fe660a99-bf75-4815-a265-444b1adee1c5",
+      "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
+     ]
+    },
+    "c09202fd-704a-497d-a54b-95ae36d361d5": {
+     "title": "Design og byggekvalitet",
+     "id": "c09202fd-704a-497d-a54b-95ae36d361d5",
+     "references": [
+      "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
       "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
      ]
     }

@@ -21,7 +21,7 @@
    "c2ce72b5-88da-45fc-a133-8720d695c077",
    "182080ae-9408-4b8b-b701-be19fc149a05"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 225140,
@@ -195,11 +195,12 @@
      "productCode": "KEFKUBE10MIEHGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -247,48 +248,32 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF Kube 10 MIE leverer varm, slagkraftig og dyb bas, der giver både musik og film en medrivende dimension uden at blive buldrende. Den gode integration med KEF-højttalere, fleksible opsætningsmuligheder og effektive rumtilpasning gør subwooferen til en alsidig opgradering af krævende lydsystemer. Den førsteklasses konstruktion og pålidelige trådløse forbindelse styrker yderligere den allerede meget tilfredsstillende helhed.",
+   "summary": "KEF Kube 10 MIE er en varm, slagkraftig og omsluttende subwoofer, der tilfører dyb og kontrolleret bas til både musik og film. Den problemfri integration med KEF-højttalere, de fleksible tilslutningsmuligheder og den effektive rumtilpasning gør subwooferen til en stærk opgradering af mange anlæg. Den førsteklasses konstruktion og trådløse bekvemmelighed er attraktive, mens det relativt store kabinet kræver omhyggelig placering.",
    "headlines": {
-    "deep, powerful and controlled bass": {
-     "sentimentAnalysis": "Subwooferen roses for at tilføre kraftfuld, dyb og ren bas til både musik og film uden at virke overdreven.",
-     "simpleTitle": "Dyb, kraftfuld og kontrolleret bas",
+    "deep, clean and powerful bass": {
+     "sentimentAnalysis": "Subwooferen leverer et kraftfuldt og fyldigt bastryk uden at lyde buldrende eller dominerende.",
+     "simpleTitle": "Dyb, ren og kraftfuld bas",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "7a6f4ea2-1365-4618-9abb-3b1c2d96b676"
+     "key": "deep-clean-powerful-bass",
+     "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
     },
-    "complements KEF speakers exceptionally well": {
-     "sentimentAnalysis": "Det ekstra dybbasområde beskrives konsekvent som et naturligt og effektivt match til KEF-højttalersystemer.",
-     "simpleTitle": "Komplementerer KEF-højttalere fremragende",
+    "a strong match for KEF systems": {
+     "sentimentAnalysis": "Bassen integreres naturligt med KEF-højttalere og fuldender helhedsoplevelsen til film og musik.",
+     "simpleTitle": "Stærkt match til KEF-anlæg",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "7a6f4ea2-1365-4618-9abb-3b1c2d96b676"
-    },
-    "flexible controls and connection options": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver enkel justering, nyttige tilslutningsmuligheder, rumtilpasset DSP og pålidelig Bluetooth-funktion.",
-     "simpleTitle": "Fleksible indstillinger og tilslutningsmuligheder",
-     "bias": "positive",
-     "key": "setup",
-     "groupId": "6d571c86-fe55-42e1-8a75-42a8af67a438"
+     "key": "kef-system-integration",
+     "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
     }
    },
    "grouping": {
-    "7a6f4ea2-1365-4618-9abb-3b1c2d96b676": {
-     "title": "Bas og lydkvalitet",
-     "id": "7a6f4ea2-1365-4618-9abb-3b1c2d96b676",
+    "cdb349ff-3846-4af1-9005-6c33943d1412": {
+     "title": "Lydkvalitet",
+     "id": "cdb349ff-3846-4af1-9005-6c33943d1412",
      "references": [
       "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
       "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",
       "0d73cfde-697d-4c48-a307-447b0a72618f",
       "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
-     ]
-    },
-    "6d571c86-fe55-42e1-8a75-42a8af67a438": {
-     "title": "Opsætning og tilslutning",
-     "id": "6d571c86-fe55-42e1-8a75-42a8af67a438",
-     "references": [
-      "f065283d-6391-4b7b-ba26-0f061d784c26",
-      "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",
-      "0d73cfde-697d-4c48-a307-447b0a72618f"
      ]
     }
    },

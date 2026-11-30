@@ -21,7 +21,7 @@
    "a801c173-0931-43a7-a650-84ab6cd2ff65",
    "0d59e682-e108-4b26-ae5d-3552ad5ae3a9"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 224889,
@@ -192,11 +192,12 @@
      "productCode": "KEFKC92BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 16,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -272,7 +273,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -323,34 +324,27 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF KC92 får stor ros for dyb, tør, slagkraftig og meget kontrolleret bas samt imponerende kraft og dynamik fra et kompakt kabinet. Hjemmebiografsystemer får en mere medrivende, biograflignende oplevelse, mens den præcise gengivelse overbeviser ved både lav og høj lydstyrke. Det elegante design og den hjælpsomme forhandlervejledning styrker helhedsindtrykket, selv om én anmeldelse kritiserer, at den automatiske dvaletilstand aktiveres for hurtigt under stille passager.",
+   "summary": "KEF KC92 leverer dyb, tør og slagkraftig bas med imponerende præcision, kraft og dynamik, som giver musik og hjemmebio et immersivt, biograflignende liv. Det kompakte design og den avancerede DSP får ydelsen til at virke usædvanligt stærk i forhold til størrelsen. Standby-funktionen kan afbryde stille passager, men den samlede lydmæssige vurdering er stadig meget begejstret.",
    "headlines": {
-    "deep, punchy and cinematic bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den ekstremt dybe, tørre og slagkraftige bas, som giver hjemmebiografen en mere realistisk og medrivende oplevelse.",
-     "simpleTitle": "Dyb, slagkraftig og biograflignende bas",
+    "deep, powerful and punchy bass": {
+     "sentimentAnalysis": "KC92 roses for dyb, tør, præcis og kraftfuld bas, der giver musik og hjemmebio mere slagkraft og effekt.",
+     "simpleTitle": "Dyb, kraftfuld og slagkraftig bas",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "5868f9e5-3193-4915-a508-7897e6b81b42"
+     "key": "deep-powerful-bass",
+     "groupId": "7bbc7bfe-abcf-4cf1-90a7-aee214cb9151"
     },
-    "powerful dynamics from a compact design": {
-     "sentimentAnalysis": "Subwooferen beskrives som usædvanligt kraftfuld og dynamisk med stor effekt trods det kompakte format.",
-     "simpleTitle": "Kraftfuld dynamik i et kompakt design",
+    "strong dynamics in a compact subwoofer": {
+     "sentimentAnalysis": "Den kompakte KC92 opleves som en markant opgradering, der kombinerer kraftfuld dynamik med en omsluttende hjemmebiooplevelse.",
+     "simpleTitle": "Stærk dynamik i en kompakt subwoofer",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "5868f9e5-3193-4915-a508-7897e6b81b42"
-    },
-    "helpful retailer guidance": {
-     "sentimentAnalysis": "Forhandlerservice og købsvejledning vurderes begge positivt.",
-     "simpleTitle": "Hjælpsom vejledning hos forhandleren",
-     "bias": "positive",
-     "key": "customer-service",
-     "groupId": "fb3d665b-3de1-45ab-a4ba-226ee8ffe062"
+     "key": "compact-dynamic-performance",
+     "groupId": "7bbc7bfe-abcf-4cf1-90a7-aee214cb9151"
     }
    },
    "grouping": {
-    "5868f9e5-3193-4915-a508-7897e6b81b42": {
+    "7bbc7bfe-abcf-4cf1-90a7-aee214cb9151": {
      "title": "Lydkvalitet",
-     "id": "5868f9e5-3193-4915-a508-7897e6b81b42",
+     "id": "7bbc7bfe-abcf-4cf1-90a7-aee214cb9151",
      "references": [
       "8a6a8f76-144c-4f7f-b262-914c8992e56e",
       "558d72d6-bcaf-43e3-9290-84ee40587c7a",
@@ -358,14 +352,6 @@
       "a30fabf3-03cf-4c12-ae00-ccf24dad517e",
       "e738ac9c-3456-4a4c-a0b4-5bc1d10be8e0",
       "b2fadf6d-9c87-484d-885c-b3a9f26c36c7"
-     ]
-    },
-    "fb3d665b-3de1-45ab-a4ba-226ee8ffe062": {
-     "title": "Kundeservice",
-     "id": "fb3d665b-3de1-45ab-a4ba-226ee8ffe062",
-     "references": [
-      "83bbad48-a348-416d-b33d-ca6b1578709b",
-      "2e972250-bc18-4f9b-84cf-44f3b677fe14"
      ]
     }
    },

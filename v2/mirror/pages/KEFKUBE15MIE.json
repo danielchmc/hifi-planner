@@ -21,7 +21,7 @@
    "1217762d-32f0-4913-92db-ac62fa780561",
    "ecd70a05-c4d7-4c0f-8f70-3bbd97f2cf8c"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 225141,
@@ -192,10 +192,11 @@
      "productCode": "KEFKUBE15MIEHGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

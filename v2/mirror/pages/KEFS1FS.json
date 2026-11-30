@@ -21,7 +21,7 @@
    "cf4d3695-3c40-478e-b8e6-2f9e449daa06",
    "05b0b2e8-9b00-4f98-8981-baa92d572fc8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 222076,
@@ -111,11 +111,12 @@
      "productCode": "KEFS1FSGREY"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 5-6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -197,11 +198,12 @@
      "productCode": "KEFS1FSMINWH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -312,52 +314,52 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF S1-gulvstanderne er et smukt og elegant supplement til LSX II og skaber en gennemført, omsluttende lytteoplevelse. Den fremragende pasform og stabile placering virker specialdesignet, mens det enkle design giver en varm, punchy og ryddelig præsentation. Den største indvending er den høje pris, selv om kvaliteten og udseendet værdsættes bredt.",
+   "summary": "KEFS1FS-standerne roses bredt som et smukt, stilfuldt og særdeles kompatibelt supplement til LSX II-højttalerne. Standene skaber et rent og elegant setup og understøtter en immersiv, slagkraftig lytteoplevelse. Den største indvending er den høje pris, men kvaliteten og pasformen gør stadig standene til en overbevisende opgradering.",
    "headlines": {
-    "elegant, speaker-matching design": {
-     "sentimentAnalysis": "Standerne roses konsekvent for deres smukke, stilrene udseende og tætte visuelle match med højttalerne.",
-     "simpleTitle": "Elegant design, der matcher højttalerne",
+    "beautiful, stylish design": {
+     "sentimentAnalysis": "Standene opfattes konsekvent som attraktive, raffinerede og visuelt velafstemt med højttalerne.",
+     "simpleTitle": "Smukt, stilfuldt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "a997cc03-dcfa-4639-9489-15c63727c3b5"
+     "groupId": "237dc6a8-d7e3-4843-8334-dc158bd9bb77"
     },
-    "purpose-built fit for LSX II speakers": {
-     "sentimentAnalysis": "Standerne opfattes som en fremragende, specialdesignet løsning til placering og understøttelse af LSX II-højttalerne.",
-     "simpleTitle": "Specialtilpasset pasform til LSX II-højttalere",
+    "perfect fit for LSX II speakers": {
+     "sentimentAnalysis": "Standene betragtes som en ideel og specialtilpasset placeringsløsning til LSX II-højttalere.",
+     "simpleTitle": "Perfekt pasform til LSX II-højttalere",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "6609d50f-5c9d-43d0-b696-e6288ec8cabe"
+     "groupId": "b53855f3-b219-4181-b050-f8ca9d3e97a6"
     },
-    "premium price feels hard to justify": {
-     "sentimentAnalysis": "Den primære kritik er, at standerne er dyre eller overprisede trods den attraktive kvalitet og det flotte design.",
-     "simpleTitle": "Den høje pris er svær at retfærdiggøre",
+    "premium price": {
+     "sentimentAnalysis": "Den væsentligste kritik er den høje eller overdrevne pris på trods af den oplevede kvalitet og det gode design.",
+     "simpleTitle": "Høj premiumpris",
      "bias": "negative",
      "key": "price",
-     "groupId": "3c035b1d-3c2a-41f9-9755-618ac02e0d65"
+     "groupId": "f6484c1f-2e42-42a4-a796-9f1844adbea4"
     }
    },
    "grouping": {
-    "a997cc03-dcfa-4639-9489-15c63727c3b5": {
+    "237dc6a8-d7e3-4843-8334-dc158bd9bb77": {
      "title": "Design og udseende",
-     "id": "a997cc03-dcfa-4639-9489-15c63727c3b5",
+     "id": "237dc6a8-d7e3-4843-8334-dc158bd9bb77",
      "references": [
       "29c8648c-eb2d-4105-985c-177511c514bb",
       "87033561-359f-48d5-b4b8-fb4447f993ba",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
      ]
     },
-    "6609d50f-5c9d-43d0-b696-e6288ec8cabe": {
-     "title": "Højttalerpasform og placering",
-     "id": "6609d50f-5c9d-43d0-b696-e6288ec8cabe",
+    "b53855f3-b219-4181-b050-f8ca9d3e97a6": {
+     "title": "Højttalerkompatibilitet",
+     "id": "b53855f3-b219-4181-b050-f8ca9d3e97a6",
      "references": [
       "11ba6fd1-037c-4093-9d21-826d97822d4b",
       "615c24ed-24ee-4d21-a7c0-31ddfdd206bf",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
      ]
     },
-    "3c035b1d-3c2a-41f9-9755-618ac02e0d65": {
+    "f6484c1f-2e42-42a4-a796-9f1844adbea4": {
      "title": "Pris",
-     "id": "3c035b1d-3c2a-41f9-9755-618ac02e0d65",
+     "id": "f6484c1f-2e42-42a4-a796-9f1844adbea4",
      "references": [
       "20d2864d-ea72-4502-9e2b-6c398dc51260",
       "29c8648c-eb2d-4105-985c-177511c514bb",
@@ -365,15 +367,15 @@
      ]
     }
    },
-   "rating": 4.71428571428571,
-   "count": 14,
-   "reviewCount": 7,
+   "rating": 4.73333333333333,
+   "count": 15,
+   "reviewCount": 8,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 11
+    "5": 12
    }
   },
   "brandName": "KEF",

@@ -23,7 +23,7 @@
    "9e84394b-eceb-432c-bdea-0f8574803168",
    "5db20064-66dd-41d2-bb77-cdb8a201c701"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 221831,
@@ -111,11 +111,12 @@
      "productCode": "KEFS2FSBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 5-6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -193,11 +194,12 @@
      "productCode": "KEFS2FSWH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 48,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -234,52 +236,53 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEFS2FS-standerne er flot forarbejdet, solide og et særdeles elegant match til KEF LS50-højttalere. Den stabile konstruktion, den ideelle højttalerhøjde, den skjulte kabelføring og den enkle montering skaber en gennemført og immersiv lytteoplevelse. God værdi for pengene og hurtig levering øger attraktiviteten, selv om der rapporteres om lejlighedsvise problemer med den trådløse forbindelse i ét setup.",
+   "summary": "KEFS2FS roses bredt som et førsteklasses, stabilt og elegant stativ, der passer flot til KEF LS50-højttalerne. Den solide konstruktion, sikre placering, diskrete kabelføring og enkle montering skaber en gennemført og immersiv lytteoplevelse. Flere vurderer, at prisen står mål med kvaliteten, mens andre synes, at den er høj; én anmeldelse nævner også lejlighedsvise problemer med den trådløse forbindelse.",
    "headlines": {
-    "elegant, premium design": {
-     "sentimentAnalysis": "Standene roses gentagne gange for deres elegante udseende, flotte finish og solide konstruktion.",
-     "simpleTitle": "Elegant design i høj kvalitet",
+    "elegant, premium-looking design": {
+     "sentimentAnalysis": "Stativene beskrives gentagne gange som stilfulde, raffinerede og veltilpassede til KEF-højttalerne.",
+     "simpleTitle": "Elegant design med premiumudtryk",
      "bias": "positive",
      "key": "design_build",
-     "groupId": "cea893b8-47b4-46d6-bd81-46a7cdfaa113"
+     "groupId": "b0b700d3-8f46-4d41-b826-5b3ce21c46c1"
     },
-    "neat, concealed cable routing": {
-     "sentimentAnalysis": "Den integrerede kabelføring ses som en gennemtænkt detalje, der holder installationen ren og ryddelig.",
-     "simpleTitle": "Pæn, skjult kabelføring",
+    "discreet, well-designed cable routing": {
+     "sentimentAnalysis": "Den integrerede kabelføring holder kablerne pæne og stort set skjulte.",
+     "simpleTitle": "Diskret og gennemtænkt kabelføring",
      "bias": "positive",
-     "key": "cable_management",
-     "groupId": "221779b0-173e-405f-a402-c8d54f1d7b59"
+     "key": "cable_setup",
+     "groupId": "4c05b079-b652-4cc0-9ab9-6eea578ca8d0"
+    },
+    "stable and secure speaker placement": {
+     "sentimentAnalysis": "Konstruktionen roses for soliditet og for at holde højttalerne sikkert i en passende højde.",
+     "simpleTitle": "Stabil og sikker placering af højttalerne",
+     "bias": "positive",
+     "key": "design_build",
+     "groupId": "b0b700d3-8f46-4d41-b826-5b3ce21c46c1"
     },
     "quick and straightforward assembly": {
-     "sentimentAnalysis": "Monteringen beskrives konsekvent som hurtig, enkel og gennemtænkt.",
+     "sentimentAnalysis": "Monteringen opfattes som hurtig og gennemtænkt.",
      "simpleTitle": "Hurtig og enkel montering",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "5697e035-f773-4c7a-a798-63f98f268e5d"
+     "key": "cable_setup",
+     "groupId": "4c05b079-b652-4cc0-9ab9-6eea578ca8d0"
     },
-    "secure positioning at an ideal height": {
-     "sentimentAnalysis": "Standene giver en sikker, solid platform og en flot hævet placering.",
-     "simpleTitle": "Sikker placering i ideel højde",
+    "good value for the quality": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kombinationen af kvalitet og pris som attraktiv.",
+     "simpleTitle": "God værdi for kvaliteten",
      "bias": "positive",
-     "key": "stability",
-     "groupId": "dac846c1-300a-433f-8ae0-26c26a456dd0"
-    },
-    "good value and prompt delivery": {
-     "sentimentAnalysis": "Positive kommentarer fremhæver den overbevisende værdi og effektive levering.",
-     "simpleTitle": "God værdi og hurtig levering",
-     "bias": "positive",
-     "key": "value_delivery",
-     "groupId": "d6a22cd2-8f5a-4a71-a51c-f32bf5938eef"
+     "key": "price_value",
+     "groupId": "b6d5304a-3df8-4233-95bd-fbe6f22a8f1a"
     }
    },
    "grouping": {
-    "cea893b8-47b4-46d6-bd81-46a7cdfaa113": {
+    "b0b700d3-8f46-4d41-b826-5b3ce21c46c1": {
      "title": "Design og byggekvalitet",
-     "id": "cea893b8-47b4-46d6-bd81-46a7cdfaa113",
+     "id": "b0b700d3-8f46-4d41-b826-5b3ce21c46c1",
      "references": [
       "615daf9b-f7cf-4c63-b8aa-a3da4e55948f",
       "290a65de-acbe-4d81-978f-871be6995fbf",
       "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
+      "8069a083-9606-440f-9f0d-aa7a275efef7",
       "6484aad4-c8c1-4138-a7c5-13ded9eafa53",
       "b100f56b-c830-4d84-91ac-303f457a3b9c",
       "3fc41a68-8460-4cdc-b278-81a5565d67a6",
@@ -287,35 +290,20 @@
       "3c46b4a1-6501-4725-98d4-86dc0a583ad4"
      ]
     },
-    "221779b0-173e-405f-a402-c8d54f1d7b59": {
-     "title": "Kabelstyring",
-     "id": "221779b0-173e-405f-a402-c8d54f1d7b59",
+    "4c05b079-b652-4cc0-9ab9-6eea578ca8d0": {
+     "title": "Kabelføring og montering",
+     "id": "4c05b079-b652-4cc0-9ab9-6eea578ca8d0",
      "references": [
       "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
       "b100f56b-c830-4d84-91ac-303f457a3b9c",
       "08cd7ef3-2bd6-4660-b789-8c8d7252fa6a"
      ]
     },
-    "5697e035-f773-4c7a-a798-63f98f268e5d": {
-     "title": "Montering",
-     "id": "5697e035-f773-4c7a-a798-63f98f268e5d",
+    "b6d5304a-3df8-4233-95bd-fbe6f22a8f1a": {
+     "title": "Pris og værdi",
+     "id": "b6d5304a-3df8-4233-95bd-fbe6f22a8f1a",
      "references": [
-      "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
-      "b100f56b-c830-4d84-91ac-303f457a3b9c"
-     ]
-    },
-    "dac846c1-300a-433f-8ae0-26c26a456dd0": {
-     "title": "Stabilitet og højde",
-     "id": "dac846c1-300a-433f-8ae0-26c26a456dd0",
-     "references": [
-      "290a65de-acbe-4d81-978f-871be6995fbf",
-      "6484aad4-c8c1-4138-a7c5-13ded9eafa53"
-     ]
-    },
-    "d6a22cd2-8f5a-4a71-a51c-f32bf5938eef": {
-     "title": "Værdi og levering",
-     "id": "d6a22cd2-8f5a-4a71-a51c-f32bf5938eef",
-     "references": [
+      "8069a083-9606-440f-9f0d-aa7a275efef7",
       "3bae7f30-bf6d-4ff2-ae28-9dfddf5ae1e4",
       "aa714de6-d21b-4c03-bc8e-89386b67c50f"
      ]

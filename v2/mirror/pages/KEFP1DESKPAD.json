@@ -19,7 +19,7 @@
    "1459e992-f4d6-4fb6-9f66-326cc44fb54f",
    "d93d9fb6-f531-42f3-b42a-b0ec4d183d7d"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 222077,
@@ -109,11 +109,12 @@
      "productCode": "KEFP1DESKPADBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 5-6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 20,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

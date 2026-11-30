@@ -24,7 +24,7 @@
    "ce46372f-576f-486a-8aba-29186ce90de9",
    "9953ebc7-683f-4fa9-bc42-c5f79437331d"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 262600,
@@ -112,11 +112,12 @@
      "productCode": "KEFKW2RXBOXBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 5-6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 10,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
