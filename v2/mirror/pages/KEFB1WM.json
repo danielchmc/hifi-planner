@@ -19,7 +19,7 @@
    "554e2e5b-f5b7-47dc-85b7-fa5751112290",
    "ff24baae-52a5-43c7-a9e6-79320bea6159"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 222075,
@@ -109,11 +109,12 @@
      "productCode": "KEFB1WMBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 10,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -179,11 +180,12 @@
      "productCode": "KEFB1WMSI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 01. december",
-     "deliveryDate": "2026-12-01T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 6,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

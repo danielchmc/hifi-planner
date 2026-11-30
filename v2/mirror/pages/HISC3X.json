@@ -31,21 +31,12 @@
    "739b6fbe-c213-4b60-92ca-b3f470c103f9",
    "4bb04b57-3112-4d8d-92e5-8d286553225a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 287348,
   "skuCode": "HISC3X",
   "techSpecs": [
-   {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Triple RGB laser-lyskilde\n4K/UHD-opløsning (3840 x 2160)\n4K AI Upscaling\nDolby Vision / HDR10+ / HDR10 / HLG\nIMAX Enhanced\nMotoriseret optisk zoom \nHDMI 2.1 m/eARC/HDCP 2.3/ALLM/ HSR240 high refresh rate\nAuto Focus / Auto Keystone / Auto Screen Fit\nVIDAA Smart TV-platform\nSkærmspejling via AirPlay 2 og Miracast\nIndbygget lydsystem – tuned by JBL\nInput lag reduction/Low latency gaming (DLP Turbo Mode)\nKompatibel med forskellige systemer til hjemmeautomatisering (Control4, Apple HomeKit m.fl.) \nBagbelyst fjernbetjening med VIDAA-stemmestyring medfølger (ERF6A82)\nLoftbeslag fås som ekstratilbehør "
-     }
-    ]
-   },
    {
     "index": 9,
     "title": "Tilslutninger",
@@ -113,6 +104,15 @@
      {
       "term": "Teknologier",
       "value": "IMAX Enhanced"
+     }
+    ]
+   },
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Triple RGB laser-lyskilde\n4K/UHD-opløsning (3840 x 2160)\n4K AI Upscaling\nDolby Vision / HDR10+ / HDR10 / HLG\nIMAX Enhanced\nMotoriseret optisk zoom \nHDMI 2.1 m/eARC/HDCP 2.3/ALLM/ HSR240 high refresh rate\nAuto Focus / Auto Keystone / Auto Screen Fit\nVIDAA Smart TV-platform\nSkærmspejling via AirPlay 2 og Miracast\nIndbygget lydsystem – tuned by JBL\nInput lag reduction/Low latency gaming (DLP Turbo Mode)\nKompatibel med forskellige systemer til hjemmeautomatisering (Control4, Apple HomeKit m.fl.) \nBagbelyst fjernbetjening med VIDAA-stemmestyring medfølger (ERF6A82)\nLoftbeslag fås som ekstratilbehør "
      }
     ]
    },
@@ -203,30 +203,14 @@
     "productCode": "HISC3",
     "ean": "6942351427010",
     "priceDetails": {
-     "priceValueId": 1218873,
-     "price": 11475,
-     "priceFormatted": "11.475,-",
-     "priceBefore": 16999,
-     "priceBeforeFormatted": "16.999,-",
-     "priceSavingsFormatted": "5.524,-",
+     "priceValueId": 1218828,
+     "price": 16999,
+     "priceFormatted": "16.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-29T22:59:00Z",
-     "unitPrice": 11475,
-     "unitPriceBefore": 16999
+     "unitPrice": 16999
     },
-    "ribbons": [
-     {
-      "text": "Spar 32%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -257,11 +241,10 @@
      "productCode": "HISC3"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

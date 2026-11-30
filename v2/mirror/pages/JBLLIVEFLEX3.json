@@ -234,7 +234,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 3,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -349,7 +349,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 22,
+     "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -464,7 +464,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 31,
+     "availableQuantity": 32,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -579,7 +579,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 47,
+     "availableQuantity": 46,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -655,43 +655,36 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "JBLLIVEFLEX3 leverer en varm, fyldig og generelt behagelig lyd med nyttig funktionalitet og gode funktioner. Komfort og pasform varierer, mens støjreduktion og batteriydelse kan skuffe. Samlet set føles produktet alsidigt og engagerende med en omsluttende lyd, der dog lejlighedsvis påvirkes af kvalitets- og udholdenhedsproblemer.",
+   "summary": "JBLLIVEFLEX3 leverer en varm, fyldig og ofte behagelig lyd med nyttig funktionalitet og gode funktioner. Komfort og pasform varierer, da øretelefonerne sidder løst eller dårligt i nogle ører. Batteriydelse og lyd kan skuffe på enkelte enheder, trods ros for lang batteritid og generel tilfredshed.",
    "headlines": {
-    "warm and enjoyable sound": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som god, behagelig og tilfredsstillende.",
+    "warm, enjoyable sound": {
+     "sentimentAnalysis": "Lyden roses som god, behagelig og tilfredsstillende.",
      "simpleTitle": "Varm og behagelig lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "fa7e5439-d20f-411a-9b54-bcb428609420"
+     "key": "sound",
+     "groupId": "f5e0f2cd-c3a4-4126-9890-d3745d1e9a5a"
     },
-    "sound quality and noise reduction can disappoint": {
-     "sentimentAnalysis": "Nogle anmeldelser rapporterer middelmådig lyd, svag støjreduktion eller meget dårlig lyd fra den ene øreprop.",
-     "simpleTitle": "Lydkvalitet og støjreduktion kan skuffe",
+    "sound quality can be poor": {
+     "sentimentAnalysis": "Nogle anmeldelser beskriver lyden som middelmådig eller meget dårlig.",
+     "simpleTitle": "Lydkvaliteten kan være dårlig",
      "bias": "negative",
-     "key": "sound-quality",
-     "groupId": "fa7e5439-d20f-411a-9b54-bcb428609420"
+     "key": "sound",
+     "groupId": "f5e0f2cd-c3a4-4126-9890-d3745d1e9a5a"
     },
     "poor fit in the ears": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer øreproppernes dårlige pasform i ørerne.",
+     "sentimentAnalysis": "Øretelefonerne kritiseres for at sidde dårligt eller ustabilt i ørerne.",
      "simpleTitle": "Dårlig pasform i ørerne",
      "bias": "negative",
-     "key": "fit-comfort",
-     "groupId": "ee1e95a4-f5bf-44b8-b57d-1329b5522d93"
-    },
-    "useful features and functionality": {
-     "sentimentAnalysis": "Den tilgængelige funktionalitet og funktionerne omtales positivt.",
-     "simpleTitle": "Nyttige funktioner og funktionalitet",
-     "bias": "positive",
-     "key": "features-functionality",
-     "groupId": "d8e9a5e5-1f57-4271-85fa-2ce89496f693"
+     "key": "fit",
+     "groupId": "d59988ec-1919-47ef-b938-7426a28ca728"
     }
    },
    "grouping": {
-    "fa7e5439-d20f-411a-9b54-bcb428609420": {
+    "f5e0f2cd-c3a4-4126-9890-d3745d1e9a5a": {
      "title": "Lydkvalitet",
-     "id": "fa7e5439-d20f-411a-9b54-bcb428609420",
+     "id": "f5e0f2cd-c3a4-4126-9890-d3745d1e9a5a",
      "references": [
-      "6d035dc1-9bd7-4a38-b31d-15932fc7f520",
+      "6d035dc1-9bd7-4a38-b31d-15903dc1f520",
       "ec074925-c363-4b60-a976-aaf21ab12c42",
       "db04a1e1-c07c-4bba-8fd1-f2d56ea0138b",
       "81b2df71-efb1-4017-a934-9a20c4b4631e",
@@ -699,20 +692,12 @@
       "4ddfef49-7f29-47dc-bc14-b126ccffff9c"
      ]
     },
-    "ee1e95a4-f5bf-44b8-b57d-1329b5522d93": {
+    "d59988ec-1919-47ef-b938-7426a28ca728": {
      "title": "Pasform og komfort",
-     "id": "ee1e95a4-f5bf-44b8-b57d-1329b5522d93",
+     "id": "d59988ec-1919-47ef-b938-7426a28ca728",
      "references": [
       "3b47355e-32f7-4cab-9461-b79e1bc5059a",
       "81b2df71-efb1-4017-a934-9a20c4b4631e"
-     ]
-    },
-    "d8e9a5e5-1f57-4271-85fa-2ce89496f693": {
-     "title": "Funktioner og funktionalitet",
-     "id": "d8e9a5e5-1f57-4271-85fa-2ce89496f693",
-     "references": [
-      "6d035dc1-9bd7-4a38-b31d-15932fc7f520",
-      "e03966cb-1853-4e3b-8e3f-7319d9f53907"
      ]
     }
    },

@@ -469,6 +469,28 @@
    "hifiPlanner": []
   },
   {
+   "type": "Videoprojektor",
+   "keys": {
+    "VideoProjector": 18
+   },
+   "cats": {
+    "TV > Projektor": 18
+   },
+   "count": 18,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 18,
+   "inCatalogue": 18,
+   "variantAxes": {
+    "colorOptions": 17,
+    "dropDown": 1
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV"
+   ]
+  },
+  {
    "type": "USB-kabel",
    "keys": {
     "USBCabel": 16
@@ -488,28 +510,6 @@
    "mapped": "cable",
    "hifiPlanner": [
     "Cable: usb"
-   ]
-  },
-  {
-   "type": "Videoprojektor",
-   "keys": {
-    "VideoProjector": 17
-   },
-   "cats": {
-    "TV > Projektor": 17
-   },
-   "count": 17,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 17,
-   "inCatalogue": 17,
-   "variantAxes": {
-    "colorOptions": 16,
-    "dropDown": 1
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV"
    ]
   },
   {
@@ -753,29 +753,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Centerhøjtaler",
-   "keys": {
-    "Center": 13
-   },
-   "cats": {
-    "Højtaler > Centerhøjtaler": 13
-   },
-   "count": 13,
-   "bundles": 1,
-   "outlet": 0,
-   "products": 12,
-   "inCatalogue": 12,
-   "variantAxes": {
-    "colorOptions": 12,
-    "none": 1
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Passive Speakers",
-    "Center Speakers"
-   ]
-  },
-  {
    "type": "Effektforstærker til installation",
    "keys": {
     "PowerAmplifierInstallation": 11
@@ -835,23 +812,26 @@
    "hifiPlanner": []
   },
   {
-   "type": "Hjemmebio-system",
+   "type": "Centerhøjtaler",
    "keys": {
-    "HomeCinemaSystem": 11
+    "Center": 12
    },
    "cats": {
-    "Surround > Hjemmebio-system": 11
+    "Højtaler > Centerhøjtaler": 12
    },
    "count": 12,
-   "bundles": 12,
+   "bundles": 0,
    "outlet": 0,
-   "products": 0,
-   "inCatalogue": 0,
+   "products": 12,
+   "inCatalogue": 12,
    "variantAxes": {
-    "none": 12
+    "colorOptions": 12
    },
-   "mapped": null,
-   "hifiPlanner": []
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Passive Speakers",
+    "Center Speakers"
+   ]
   },
   {
    "type": "TV-beslag",
@@ -906,6 +886,25 @@
    "inCatalogue": 0,
    "variantAxes": {
     "colorOptions": 10
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "Hjemmebio-system",
+   "keys": {
+    "HomeCinemaSystem": 9
+   },
+   "cats": {
+    "Surround > Hjemmebio-system": 9
+   },
+   "count": 10,
+   "bundles": 10,
+   "outlet": 0,
+   "products": 0,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "none": 10
    },
    "mapped": null,
    "hifiPlanner": []
@@ -1483,26 +1482,6 @@
    ]
   },
   {
-   "type": "TV-ramme",
-   "keys": {
-    "TV-frame": 5
-   },
-   "cats": {
-    "Tilbehør > TV tilbehør": 5
-   },
-   "count": 6,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 5,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 5,
-    "dropDown": 1
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "Andet",
    "keys": {
     "Other": 5
@@ -1801,6 +1780,26 @@
    "hifiPlanner": [
     "Wireless Adapters"
    ]
+  },
+  {
+   "type": "TV-ramme",
+   "keys": {
+    "TV-frame": 5
+   },
+   "cats": {
+    "Tilbehør > TV tilbehør": 5
+   },
+   "count": 5,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 5,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 4,
+    "dropDown": 1
+   },
+   "mapped": null,
+   "hifiPlanner": []
   },
   {
    "type": "Blu-ray afspiller",

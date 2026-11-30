@@ -25,7 +25,7 @@
    "1155ba4a-a986-45c0-97b6-e7d18e1723f9",
    "597d675a-af8f-463f-b047-8e242cc8ffed"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 122562,
@@ -52,8 +52,8 @@
     "AQYUKONIN",
     "AQYUKONINX",
     "AQROCKET88SCBA",
-    "AQNRGTORNADO",
-    "AQROCKET33SCBA"
+    "AQROCKET33SCBA",
+    "AQNRGTORNADO"
    ],
    "isOutlet": "false"
   },
@@ -181,10 +181,11 @@
      "productCode": "HEGELH20BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 03. december",
-     "deliveryDate": "2026-12-03T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

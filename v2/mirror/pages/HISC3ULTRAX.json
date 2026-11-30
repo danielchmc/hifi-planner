@@ -33,7 +33,7 @@
    "b628b9fe-ff91-40a4-89f0-db0e7dce5f29",
    "b89fb8ac-2b48-485d-bb68-22815bd6a131"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 293909,
@@ -280,7 +280,7 @@
        },
        {
         "term": "Mål (emballage)",
-        "value": "60 x 39,900000000000006 x 50 cm (bredde x højde x dybde)"
+        "value": "60 x 39,9 x 50 cm (bredde x højde x dybde)"
        }
       ]
      }
@@ -289,10 +289,11 @@
      "productCode": "HISC3ULTRA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 30. november",
-     "deliveryDate": "2026-11-30T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 14,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
