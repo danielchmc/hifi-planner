@@ -67,12 +67,22 @@
   function listDrag(e, label, onDrop, onClick, hover, pv) {
     if (e.button !== 0) return;
     const touch = e.pointerType === 'touch' || e.pointerType === 'pen', src = e.currentTarget, lift = touch ? 56 : 0;
-    const sx = e.clientX, sy = e.clientY; let bub = null, card = null, goo = null, phase = 0, armed = !touch, cancelled = false, timer = 0, shut = false;
+    const sx = e.clientX, sy = e.clientY; let bub = null, card = null, goo = null, phase = 0, armed = !touch, cancelled = false, timer = 0, shut = false, raf = 0, idle = 0;
     const pt = (ev) => ({ x: ev.clientX, y: ev.clientY - lift });
+    /* 2026-12-01, smoother: the bubble moves on every pointer event, while the heavier work (finding a port under it, the card's
+       copy) runs at most once a frame; the card's copy is built in a quiet moment after the drop comes loose (or at once, the
+       first time it is needed over a port), not at the moment it comes loose. */
+    const makeCard = () => { if (card === null && pv && phase === 2) card = C().dragGhost(pv.pid, pv.vsku) || false; return card; };
+    let lastQ = null;
     const place = (ev) => {
-      const q = pt(ev);
-      if (hover) hover(q.x, q.y);
+      const q = (lastQ = pt(ev));
       bub.style.translate = q.x + 'px ' + q.y + 'px';
+      if (!raf) raf = requestAnimationFrame(() => { raf = 0; work(lastQ); });
+    };
+    const work = (q) => {
+      if (phase !== 2) return;
+      if (hover) hover(q.x, q.y);
+      if (pv && card === null && C().dragOverPort()) makeCard();
       const open = card ? C().dragGhostMove(q.x, q.y) : false;
       if (open !== shut) { // over a port the bubble gives way to the card's copy; off it, it comes back
         shut = open; bub.getAnimations().forEach((a) => a.cancel());
@@ -83,11 +93,11 @@
     // the drop comes loose: from here on the bubble is what is dragged
     const detach = (ev) => {
       phase = 2;
-      if (goo) { bub = goo.release(); goo = null; } else { bub = dropBubble(src); bub.style.scale = '1'; }
-      card = pv ? C().dragGhost(pv.pid, pv.vsku) : null;
+      if (goo) { bub = goo.release(); goo = null; } else { bub = dropBubble(src); bub.classList.add('free'); }
+      const later = window.requestIdleCallback || ((f) => setTimeout(f, 60));
+      idle = later(() => makeCard(), { timeout: 400 });
       if (narrow()) Pn.drawer(false); // the drawer covers the canvas: slide it away so there is somewhere to drop
       place(ev);
-      if (HP.motion() && !shut) bub.animate([{ scale: '1.25' }, { scale: '.92' }, { scale: '1' }], { duration: 320, easing: 'ease-out' }); // it pops free
     };
     const block = (ev) => { if (armed) ev.preventDefault(); }; // once picked up, stop the list from scrolling
     const mv = (ev) => {
@@ -100,12 +110,12 @@
         if (!HP.motion()) return detach(ev);
         phase = 1; goo = gooPull(src, e);
       }
-      if (phase === 1) { const q = pt(ev), out = goo.out(q.x, q.y); if (out < PULL) return goo.move(q.x, q.y, out / PULL); return detach(ev); }
+      if (phase === 1) { const q = pt(ev), out = goo.out(q.x, q.y); if (out < PULL) return goo.move(q.x, q.y, out / PULL); return detach(ev); } // (goo.move draws once a frame)
       place(ev);
     };
     const end = (ev, cancel) => {
       if (ev.pointerId !== e.pointerId) return;
-      clearTimeout(timer); src.classList.remove('lifted');
+      clearTimeout(timer); src.classList.remove('lifted'); cancelAnimationFrame(raf); raf = 0; (window.cancelIdleCallback || clearTimeout)(idle);
       window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', can); src.removeEventListener('touchmove', block);
       if (phase === 1 && !cancel && inViewport(ev.clientX, ev.clientY)) detach(ev); // let go over the canvas before it came loose: it is dropped all the same
       if (phase === 1) { goo.retract(); goo = null; document.body.classList.remove('dragging'); return; } // not pulled loose: it flows back
@@ -145,34 +155,39 @@
     const neck = [1, 2, 3, 4, 5, 6, 7, 8].map(() => mk('circle', { r: 0 })), drop = mk('circle', { r: 0 });
     g.append(res, ...neck, drop); layer.append(defs, g); document.body.append(layer);
     const bub = dropBubble(src);
-    let cur = { x: e.clientX, y: e.clientY, k: 0 };
+    let cur = { x: e.clientX, y: e.clientY, k: 0 }, pend = 0, done = false;
     // the neck starts on the card's edge nearest the pointer; the pull is measured from that edge (inside the card it only bulges)
     const anchor = (x, y) => ({ x: HP.clamp(x, r.left + 6, r.right - 6), y: HP.clamp(y, r.top + 6, r.bottom - 6) });
     const draw = (x, y, k, fade) => {
-      const a = anchor(x, y), R = 22 + 3 * k, thin = Math.max(0, 1 - Math.pow(k, 3)); // the drop's halo shows just around the bubble
+      const a = anchor(x, y), R = 20 * (.75 + .35 * k) + 5, thin = Math.max(0, 1 - Math.pow(k, 3)); // the drop's halo shows just around the bubble
       drop.setAttribute('cx', x); drop.setAttribute('cy', y); drop.setAttribute('r', R * (fade == null ? 1 : fade));
       neck.forEach((c, i) => {
         const t = (i + 1) / (neck.length + 1), w = (21 - 10 * Math.sin(Math.PI * t) + 6 * t) * thin; // narrowest in the middle
         c.setAttribute('cx', a.x + (x - a.x) * t); c.setAttribute('cy', a.y + (y - a.y) * t); c.setAttribute('r', Math.max(0, w * (fade == null ? 1 : fade)));
       });
-      bub.style.translate = x + 'px ' + y + 'px'; bub.style.scale = String(.75 + .35 * k);
-      src.style.translate = (x - e.clientX) * .05 * (1 - k) + 'px ' + (y - e.clientY) * .05 * (1 - k) + 'px';
+      if (!done) { bub.style.translate = x + 'px ' + y + 'px'; bub.style.scale = String(.75 + .35 * k); } // once loose, the bubble is moved by listDrag
+      if (!done) src.style.translate = (x - e.clientX) * .05 * (1 - k) + 'px ' + (y - e.clientY) * .05 * (1 - k) + 'px';
     };
     const settle = () => { src.style.translate = ''; src.animate([{ scale: '1.025' }, { scale: '.99' }, { scale: '1' }], { duration: 320, easing: 'ease-out' }); };
     draw(cur.x, cur.y, 0);
     return {
       out: (x, y) => Math.hypot(Math.max(r.left - x, 0, x - r.right), Math.max(r.top - y, 0, y - r.bottom)),
-      move(x, y, k) { cur = { x, y, k }; draw(x, y, k); },
+      move(x, y, k) { cur = { x, y, k }; if (!pend) pend = requestAnimationFrame(() => { pend = 0; if (!done) draw(cur.x, cur.y, cur.k); }); },
       // the neck snaps: it falls back into the list, and the bubble goes on with the pointer (it is handed over)
       release() {
-        const { x, y } = cur;
+        cancelAnimationFrame(pend); done = true;
+        const { x, y } = cur, k = cur.k;
         settle();
-        tween(160, (t) => draw(x, y, 1, 1 - t), () => layer.remove());
-        bub.style.scale = '1';
+        // the neck falls back and the drop's halo fades from under the bubble while the bubble's own halo fades in (.free), and
+        // the bubble eases from its stretched size to its own: nothing is swapped, so there is no jump
+        tween(160, (t) => draw(x, y, k, 1 - t), () => layer.remove());
+        const s0 = bub.style.scale || '1'; bub.style.scale = '1'; bub.classList.add('free');
+        bub.animate([{ scale: s0 }, { scale: '1' }], { duration: 260, easing: 'cubic-bezier(.34, 1.56, .64, 1)' });
         return bub;
       },
       // let go before it came loose: the drop flows back into the list
       retract() {
+        cancelAnimationFrame(pend); done = true;
         const from = cur, a = anchor(from.x, from.y);
         tween(220, (t) => draw(from.x + (a.x - from.x) * t, from.y + (a.y - from.y) * t, from.k * (1 - t), 1 - t * .6), () => { layer.remove(); settle(); });
         HP.leave(bub, 200, [{ opacity: 1 }, { opacity: 0, scale: '.4' }]);

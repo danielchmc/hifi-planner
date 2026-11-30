@@ -1871,7 +1871,8 @@ html[data-theme="dark"] #sb-list .prow:hover { box-shadow: 0 0 0 1px var(--line2
 .drag-card { position: fixed; left: 0; top: 0; z-index: 9700; pointer-events: none; }
 .drag-card .ghost-world { opacity: .72; filter: drop-shadow(0 12px 18px rgba(0, 0, 0, .18)); }
 .drag-card.off { display: none; } /* 2026-12-01: shown only over a port the product can be wired to; elsewhere the bubble is dragged */
-.drop-bubble { will-change: translate; }
+.drop-bubble { will-change: translate; transition: box-shadow .16s ease-out; }
+.drop-bubble.free { box-shadow: 0 0 0 2px var(--accent), 0 0 0 7px color-mix(in srgb, var(--accent) 22%, transparent), 0 6px 16px rgba(0, 0, 0, .22); } /* loose: its own halo, as the liquid's was */
 .drag-card.glide { transition: translate .16s var(--ease-out); }
 .drag-wire { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; overflow: visible; pointer-events: none; z-index: 9690; }
 .drag-wire path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 6; animation: hp-march .6s linear infinite; }

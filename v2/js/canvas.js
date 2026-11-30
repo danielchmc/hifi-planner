@@ -1395,6 +1395,7 @@
     dragG = { pid, p, box, wire, path, dots, hot, w: cr.width, h: cr.height, free: null, snapped: false };
     return dragG;
   };
+  C.dragOverPort = () => !!hoverPort;
   C.dragGhostMove = (cx, cy) => {
     const g = dragG; if (!g) return false;
     const z = view.z, r = vp.getBoundingClientRect(), pe = hoverPort, T = portItem(pe), tp = pe && portOf(pe);
