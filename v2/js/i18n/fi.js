@@ -1116,5 +1116,22 @@
   "Deleted: ": "Poistettu: ",
   "Delete {}?": "Poistetaanko {}?",
   "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Kansioissa on vielä {n}. Poistetaanko kaikki, vai säilytetäänkö kansioiden sisältö (se siirtyy ylemmäs)?",
-  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Kansiossa on vielä {n}. Poistetaanko kaikki, vai säilytetäänkö kansion sisältö (se siirtyy ylemmäs)?"
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Kansiossa on vielä {n}. Poistetaanko kaikki, vai säilytetäänkö kansion sisältö (se siirtyy ylemmäs)?",
+  "digital": "digitaalinen",
+  "analogue": "analoginen",
+  "neither": "ei kumpikaan",
+  "Digital": "Digitaalinen",
+  "Analogue": "Analoginen",
+  "Digital or analogue": "Digitaalinen vai analoginen",
+  "A digital output into an analogue input: it needs a DAC in between": "Digitaalinen lähtö analogiseen tuloon: väliin tarvitaan DA-muunnin",
+  "An analogue output into a digital input: it does not work (use an analogue input)": "Analoginen lähtö digitaaliseen tuloon: se ei toimi (käytä analogista tuloa)",
+  "A digital cable on an analogue connection": "Digitaalinen kaapeli analogisessa liitännässä",
+  "An analogue cable on a digital connection": "Analoginen kaapeli digitaalisessa liitännässä",
+  "Digital and analogue do not mix": "Digitaalinen ja analoginen eivät sovi yhteen",
+  "This connection takes a digital cable": "Tähän liitäntään tarvitaan digitaalinen kaapeli",
+  "This connection takes an analogue cable": "Tähän liitäntään tarvitaan analoginen kaapeli",
+  "Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).": "Digitaalinen tai analoginen. Auto = sen mukaan mitä portti välittää (koaksiaali, optinen, HDMI, USB… digitaalinen; line, phono, sub, kaiutin… analoginen).",
+  "Digital (coaxial, optical, HDMI, USB, AES/EBU…)": "Digitaalinen (koaksiaali, optinen, HDMI, USB, AES/EBU…)",
+  "Analogue (signal, sub, minijack, speaker…)": "Analoginen (signaali, sub, miniplugi, kaiutin…)",
+  "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: verkkosivun kaapelityypin mukaan (Coaxial-, Digital-, Optisk kabel…), muuten liittimien ja nimen mukaan. Kaapelinvalitsin varoittaa, jos tyyppi ei sovi liitäntään."
 };

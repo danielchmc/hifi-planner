@@ -1116,5 +1116,22 @@
   "Deleted: ": "Raderat: ",
   "Delete {}?": "Radera {}?",
   "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Mapparna innehåller {n} till. Vill du radera allt, eller behålla innehållet i mapparna (det flyttas upp)?",
-  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Mappen innehåller {n} till. Vill du radera allt, eller behålla innehållet i mappen (det flyttas upp)?"
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Mappen innehåller {n} till. Vill du radera allt, eller behålla innehållet i mappen (det flyttas upp)?",
+  "digital": "digital",
+  "analogue": "analog",
+  "neither": "ingen",
+  "Digital": "Digital",
+  "Analogue": "Analog",
+  "Digital or analogue": "Digital eller analog",
+  "A digital output into an analogue input: it needs a DAC in between": "En digital utgång in i en analog ingång: det behövs en DAC emellan",
+  "An analogue output into a digital input: it does not work (use an analogue input)": "En analog utgång in i en digital ingång: det fungerar inte (använd en analog ingång)",
+  "A digital cable on an analogue connection": "En digital kabel på en analog anslutning",
+  "An analogue cable on a digital connection": "En analog kabel på en digital anslutning",
+  "Digital and analogue do not mix": "Digitalt och analogt passar inte ihop",
+  "This connection takes a digital cable": "Anslutningen behöver en digital kabel",
+  "This connection takes an analogue cable": "Anslutningen behöver en analog kabel",
+  "Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).": "Digital eller analog. Auto = utifrån vad porten för (koaxial, optisk, HDMI, USB… digital; line, phono, sub, högtalare… analog).",
+  "Digital (coaxial, optical, HDMI, USB, AES/EBU…)": "Digital (koaxial, optisk, HDMI, USB, AES/EBU…)",
+  "Analogue (signal, sub, minijack, speaker…)": "Analog (signal, sub, minijack, högtalare…)",
+  "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: utifrån webbplatsens kabeltyp (Coaxial-, Digital-, Optisk kabel…), annars kontakterna och namnet. Kabelväljaren varnar när typen inte passar anslutningen."
 };

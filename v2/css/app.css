@@ -1878,3 +1878,11 @@ html[data-theme="dark"] #sb-list .prow:hover { box-shadow: 0 0 0 1px var(--line2
 .drag-wire path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 6; animation: hp-march .6s linear infinite; }
 @keyframes hp-march { to { stroke-dashoffset: -11; } }
 @media (prefers-reduced-motion: reduce) { .drag-wire path { animation: none; } }
+
+/* v5.4 (2026-12-01): digital / analogue on ports and cables (js/ports.js P.dom, P.cableDom): a column for it in the Editor's port rows */
+.portrow { grid-template-columns: minmax(90px, 1fr) 84px 96px 80px 92px 22px 22px 22px; }
+@media (max-width: 700px) { .portrow { grid-template-columns: minmax(80px, 1fr) 76px 86px 68px 80px 26px 26px 26px; } }
+.portrow select.dom { min-width: 0; }
+.dom-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 999px; font: 600 11px var(--ui); background: var(--panel2); color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); }
+.dom-tag.d-d { background: color-mix(in srgb, #3b6fd4 12%, var(--panel)); color: #2f5fb8; box-shadow: inset 0 0 0 1px color-mix(in srgb, #3b6fd4 30%, transparent); }
+html[data-theme="dark"] .dom-tag.d-d { color: #8fb0f0; }

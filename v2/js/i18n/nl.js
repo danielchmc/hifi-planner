@@ -1116,5 +1116,22 @@
   "Deleted: ": "Verwijderd: ",
   "Delete {}?": "{} verwijderen?",
   "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "De mappen bevatten nog {n}. Alles verwijderen, of de inhoud van de mappen behouden (die gaat een niveau omhoog)?",
-  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "De map bevat nog {n}. Alles verwijderen, of de inhoud van de map behouden (die gaat een niveau omhoog)?"
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "De map bevat nog {n}. Alles verwijderen, of de inhoud van de map behouden (die gaat een niveau omhoog)?",
+  "digital": "digitaal",
+  "analogue": "analoog",
+  "neither": "geen",
+  "Digital": "Digitaal",
+  "Analogue": "Analoog",
+  "Digital or analogue": "Digitaal of analoog",
+  "A digital output into an analogue input: it needs a DAC in between": "Een digitale uitgang in een analoge ingang: daar moet een DAC tussen",
+  "An analogue output into a digital input: it does not work (use an analogue input)": "Een analoge uitgang in een digitale ingang: dat werkt niet (gebruik een analoge ingang)",
+  "A digital cable on an analogue connection": "Een digitale kabel op een analoge verbinding",
+  "An analogue cable on a digital connection": "Een analoge kabel op een digitale verbinding",
+  "Digital and analogue do not mix": "Digitaal en analoog passen niet bij elkaar",
+  "This connection takes a digital cable": "Deze verbinding vraagt een digitale kabel",
+  "This connection takes an analogue cable": "Deze verbinding vraagt een analoge kabel",
+  "Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).": "Digitaal of analoog. Auto = op basis van wat de poort voert (coaxiaal, optisch, HDMI, USB… digitaal; line, phono, sub, luidspreker… analoog).",
+  "Digital (coaxial, optical, HDMI, USB, AES/EBU…)": "Digitaal (coaxiaal, optisch, HDMI, USB, AES/EBU…)",
+  "Analogue (signal, sub, minijack, speaker…)": "Analoog (signaal, sub, minijack, luidspreker…)",
+  "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: op basis van het kabeltype op de website (Coaxial-, Digital-, Optisk kabel…), anders de stekkers en de naam. De kabelkiezer waarschuwt als het soort niet bij de verbinding past."
 };

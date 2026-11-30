@@ -70,6 +70,50 @@
     { id: 'other', label: 'OTHER', conn: 'other', custom: true },
   ];
   const SIG = Object.fromEntries(SIGNALS.map((s) => [s.id, s]));
+
+  /* ---- digital or analogue (2026-12-01) ----
+     An RCA socket can be an analogue line input or a digital coaxial input (and an XLR an analogue balanced or an AES/EBU digital
+     one): the plug alone does not say whether two ports can be joined, or which cable fits. So every port is digital ('d') or
+     analogue ('a') by what it carries, and can be set by hand in the Editor (dom on the port). Trigger, control and other: neither
+     (anything goes). Cables likewise: dom set in the Editor, else from the website's cable type (Coaxial-, Digital-, AES/EBU-,
+     Optisk, HDMI-, USB-, Netværkskabel are digital; Signal-, Subwoofer-, Minijack-, Højtalerkabel analogue), else from the plugs
+     (Toslink, HDMI, USB, RJ45: digital; speaker plugs: analogue; a digital plug at one end and an analogue one at the other, such
+     as USB-C ↔ minijack, is a converter: neither), else from the name (coaxial, digital, AES, S/PDIF, 75 ohm:
+     digital), else analogue for RCA, jack and XLR. A digital port never feeds an analogue one: wiring them warns, they are never
+     suggested for each other, and a cable of the other kind gets a warning in the cable picker. */
+  const DIG_SIG = new Set(['hdmi', 'hdmi-arc', 'hdmi-earc', 'optical', 'coax', 'digital', 'aes', 'bnc', 'usb', 'usbc', 'lan']);
+  const ANA_SIG = new Set(['line', 'aux', 'phono', 'bal', 'mic', 'minijack', 'jack', 'phones', 'pre', 'main', 'zone', 'sub', 'speaker', 'speakon', 'video']);
+  const DIG_CONN = new Set(['optical', 'minitoslink', 'hdmi', 'usba', 'usbb', 'usbc', 'microusb', 'ethernet']);
+  const ANA_CONN = new Set(['speaker', 'speakon']);
+  const DOM_LABEL = { d: { en: 'digital', da: 'digital' }, a: { en: 'analogue', da: 'analog' } };
+  function dom(port, side) {
+    if (!port) return '';
+    if (port.dom === 'd' || port.dom === 'a') return port.dom;
+    if (DIG_SIG.has(port.sig)) return 'd';
+    if (ANA_SIG.has(port.sig)) return 'a';
+    const c = conn(port.conn, port, side);
+    return DIG_CONN.has(c) ? 'd' : ANA_CONN.has(c) ? 'a' : '';
+  }
+  // a wire from port a to port b: digital to analogue (or the other way) cannot work
+  const domClash = (a, b) => { const x = dom(a, 'out'), y = dom(b, 'in'); return !!(x && y && x !== y); };
+  const connDom = (a, b) => (domClash(a, b) ? '' : dom(a, 'out') || dom(b, 'in'));
+  const DIG_TY = /coaxial|digital|aes|optisk|optical|hdmi|usb|netv(æ|ae)rk|network/i, ANA_TY = /signal|subwoofer|minijack|h(ø|oe)jttaler|speaker/i;
+  // { dom: 'd' | 'a' | '', auto: worked out rather than set by hand }
+  function cableDom(cable) {
+    if (!cable) return { dom: '', auto: true };
+    if (cable.dom === 'd' || cable.dom === 'a') return { dom: cable.dom, auto: false };
+    const ty = String(cable.ty || ''), E0 = cableEnds(cable) || [];
+    // a digital plug at one end and an analogue one at the other (USB-C ↔ minijack): a converter, so neither
+    if (E0.some((c) => DIG_CONN.has(c)) && E0.some((c) => !DIG_CONN.has(c) && c !== 'other')) return { dom: '', auto: true };
+    if (DIG_TY.test(ty)) return { dom: 'd', auto: true };
+    if (ANA_TY.test(ty)) return { dom: 'a', auto: true };
+    const E = cableEnds(cable) || [];
+    if (E.some((c) => DIG_CONN.has(c))) return { dom: 'd', auto: true };
+    if (E.some((c) => ANA_CONN.has(c))) return { dom: 'a', auto: true };
+    if (/coax|digital|aes|ebu|s\/?pdif|75\s?(ohm|Ω)/i.test(String(cable.name || ''))) return { dom: 'd', auto: true };
+    if (E.some((c) => ['rca', 'minijack', 'jack', 'jack25', 'jack44', 'xlr', 'xlr4', 'din'].includes(c))) return { dom: 'a', auto: true };
+    return { dom: '', auto: true };
+  }
   const family = (sig) => (SIG[sig] && SIG[sig].fam) || sig;
 
   const slug = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
@@ -212,7 +256,15 @@
   const plugText = (x) => (!x ? '' : !AUDIO.has(x.conn) ? CONNECTORS[x.conn] || x.conn : plugCore(x) + ' ' + x.g.toUpperCase());
   // what does not fit when this cable joins these two ports (out port a, in port b): [{ code, en, da }], empty when all is well.
   // The cable is turned the way its connectors fit; if both ways fit, the way with fewer problems.
-  function plugIssues(cable, a, b) {
+  // a digital cable on an analogue connection, or the other way round
+  function domIssues(cable, a, b) {
+    const cd = cableDom(cable).dom, nd = connDom(a, b);
+    if (!cd || !nd || cd === nd) return [];
+    return [cd === 'd' ? { code: 'dom', en: 'A digital cable on an analogue connection', da: 'Et digitalt kabel på en analog forbindelse' }
+      : { code: 'dom', en: 'An analogue cable on a digital connection', da: 'Et analogt kabel på en digital forbindelse' }];
+  }
+  function plugIssues(cable, a, b) { return domIssues(cable, a, b).concat(plugIssues0(cable, a, b)); }
+  function plugIssues0(cable, a, b) {
     const E = cablePlugs(cable), pa = plug(a, 'out'), pb = plug(b, 'in');
     if (!E || (!pa && !pb)) return [];
     const A = conn(a && a.conn, a, 'out'), B = conn(b && b.conn, b, 'in');
@@ -265,7 +317,7 @@
     used.forEach((p) => pick(p, (q) => family(q.sig) === family(p.sig) && q.n === p.n && q.detail === p.detail));
     used.forEach((p) => pick(p, (q) => family(q.sig) === family(p.sig) && q.n === p.n));
     used.forEach((p) => pick(p, (q) => family(q.sig) === family(p.sig)));
-    used.forEach((p) => pick(p, (q) => q.conn === p.conn && q.conn !== 'other'));
+    used.forEach((p) => pick(p, (q) => q.conn === p.conn && q.conn !== 'other' && !(dom(p) && dom(q) && dom(p) !== dom(q)))); // never digital ↔ analogue
     return map;
   }
 
@@ -295,7 +347,7 @@
         ins.forEach((i) => {
           const ii = (B.p.in || []).indexOf(i);
           let s = o.sig === i.sig ? 10 : wgroup(o.sig) === wgroup(i.sig) ? 7 : (wgroup(o.sig) === 'an' && i.sig === 'sub') || (o.sig === 'sub' && wgroup(i.sig) === 'an') ? 5 : 0;
-          if (!s) return;
+          if (!s || domClash(o, i)) return;
           if (o.sig === 'sub' && role(B.p) !== 'sub') return; // a sub output only feeds a subwoofer
           if (o.sig === 'speaker' || o.sig === 'speakon') {
             const L = String(o.label).toUpperCase(), r = role(B.p);
@@ -363,12 +415,12 @@
       const co = conn(o.conn, o, 'out'), cn = conn(n.conn, n, 'in');
       let s = o.sig && o.sig === n.sig ? 10 : wgroup(o.sig) === wgroup(n.sig) && o.sig && !SKIPSIG.has(o.sig) ? 7
         : (wgroup(o.sig) === 'an' && n.sig === 'sub') || (o.sig === 'sub' && wgroup(n.sig) === 'an') ? 5 : co === cn && co !== 'other' && co !== 'wireless' ? 2 : 0;
-      if (!s) return;
+      if (!s || domClash(o, n)) return; // digital never into analogue (a coaxial RCA is not a line RCA)
       if (co === cn) s += 1;
       s -= i * 0.001;
       if (s > bs) { bs = s; best = q; }
     });
     return best;
   }
-  HP.ports = { matchPort, CONNECTORS, SIGNALS, SIG, slug, makePort, parseLegacy, uniqueKeys, compatible, cableFit, cableEnds, mapPorts, family, conn, colorOf, autoWire, AUDIO, plug, cablePlugs, plugText, plugCore, plugIssues, isAdapter, adapterFit, adapterTarget, chainIssues };
+  HP.ports = { dom, domClash, connDom, cableDom, DOM_LABEL, matchPort, CONNECTORS, SIGNALS, SIG, slug, makePort, parseLegacy, uniqueKeys, compatible, cableFit, cableEnds, mapPorts, family, conn, colorOf, autoWire, AUDIO, plug, cablePlugs, plugText, plugCore, plugIssues, isAdapter, adapterFit, adapterTarget, chainIssues };
 })();

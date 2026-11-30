@@ -531,7 +531,7 @@
      the hourly build. Products without a link keep them in "frozen". Same format as tools/own-split.js writes. */
   HP.toOwn = (p, prev) => {
     const o = {};
-    ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'cable', 'ends', 'eg', 'ech', 'bt', 'wifi', 'manualWireless', 'review', 'auto'].forEach((k) => { if (p[k] !== undefined && p[k] !== null) o[k] = p[k]; });
+    ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'cable', 'ends', 'eg', 'ech', 'dom', 'bt', 'wifi', 'manualWireless', 'review', 'auto'].forEach((k) => { if (p[k] !== undefined && p[k] !== null) o[k] = p[k]; });
     o.cats = (prev && prev.cats) || p.lcats || (DATA.categories ? [] : p.cats) || []; // today's (legacy) categories: the build's fallback
     const deep = DATA.categories ? HP.catDeepest(p.cats) : '';
     if (deep && deep !== p.wc) o.cat = deep; // a category chosen by hand (differs from the website's)

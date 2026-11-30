@@ -17,7 +17,8 @@
   // the cables that fit a connection, one group per website cable, each with its lengths (as in the cable picker)
   function groups(c) {
     const info = C().connInfo(c); if (!info || !info.a || !info.b) return [];
-    const fits = cat.cables().filter((p) => !p.gone && P.cableFit(p, info.a, info.b) === 2);
+    // plugs that fit, and of the right kind: never a digital cable on an analogue connection or the other way round (2026-12-01)
+    const fits = cat.cables().filter((p) => !p.gone && P.cableFit(p, info.a, info.b) === 2 && !P.plugIssues(p, info.a, info.b).some((x) => x.code === 'dom'));
     const g = new Map();
     fits.forEach((p) => { const k = p.site ? 'S' + String(p.site).toUpperCase() : 'I' + p.id; (g.get(k) || g.set(k, []).get(k)).push(p); });
     return [...g.values()].map((members) => {

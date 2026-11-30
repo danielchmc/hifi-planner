@@ -1116,5 +1116,22 @@
   "Deleted: ": "Gelöscht: ",
   "Delete {}?": "{} löschen?",
   "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Die Ordner enthalten noch {n}. Alles löschen, oder den Inhalt der Ordner behalten (er rückt eine Ebene nach oben)?",
-  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Der Ordner enthält noch {n}. Alles löschen, oder den Inhalt des Ordners behalten (er rückt eine Ebene nach oben)?"
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Der Ordner enthält noch {n}. Alles löschen, oder den Inhalt des Ordners behalten (er rückt eine Ebene nach oben)?",
+  "digital": "digital",
+  "analogue": "analog",
+  "neither": "keins",
+  "Digital": "Digital",
+  "Analogue": "Analog",
+  "Digital or analogue": "Digital oder analog",
+  "A digital output into an analogue input: it needs a DAC in between": "Ein digitaler Ausgang in einen analogen Eingang: dazwischen gehört ein DAC",
+  "An analogue output into a digital input: it does not work (use an analogue input)": "Ein analoger Ausgang in einen digitalen Eingang: das funktioniert nicht (einen analogen Eingang nehmen)",
+  "A digital cable on an analogue connection": "Ein Digitalkabel an einer analogen Verbindung",
+  "An analogue cable on a digital connection": "Ein Analogkabel an einer digitalen Verbindung",
+  "Digital and analogue do not mix": "Digital und analog passen nicht zusammen",
+  "This connection takes a digital cable": "Diese Verbindung braucht ein Digitalkabel",
+  "This connection takes an analogue cable": "Diese Verbindung braucht ein Analogkabel",
+  "Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).": "Digital oder analog. Auto = nach dem, was der Anschluss führt (koaxial, optisch, HDMI, USB… digital; Line, Phono, Sub, Lautsprecher… analog).",
+  "Digital (coaxial, optical, HDMI, USB, AES/EBU…)": "Digital (koaxial, optisch, HDMI, USB, AES/EBU…)",
+  "Analogue (signal, sub, minijack, speaker…)": "Analog (Signal, Sub, Miniklinke, Lautsprecher…)",
+  "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: nach dem Kabeltyp der Website (Coaxial-, Digital-, Optisk kabel…), sonst nach Steckern und Name. Die Kabelauswahl warnt, wenn die Art nicht zur Verbindung passt."
 };

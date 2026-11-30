@@ -114,6 +114,8 @@
             const np = P.makePort(sig.value, side, '', { label: label.value || P.SIG[sig.value].label, conn: conn.value });
             if (fresh.has(p)) fresh.add(np); else if (p.key) np.key = p.key; // an existing port keeps its key, so wires in saved drawings stay connected
             if (plugSel.value && P.AUDIO.has(np.conn)) { np.ch = +plugSel.value[0]; np.g = plugSel.value[1]; } // male/female, mono/stereo set by hand
+            if (domSel.value) np.dom = domSel.value; // digital / analogue set by hand (2026-12-01)
+            domSel.options[0].textContent = domAuto(np);
             plugSel.classList.toggle('na', !P.AUDIO.has(np.conn)); plugSel.options[0].textContent = autoTxt(np);
             if (autoSig.has(p)) autoSig.add(np); if (autoConn.has(p)) autoConn.add(np);
             cur[side][i] = np; p = np; preview();
@@ -135,7 +137,11 @@
             [['', autoTxt(p)], ['2f', '2× F stereo'], ['1f', '1× F mono'], ['2m', '2× M stereo'], ['1m', '1× M mono']].map(([v, l]) => h('option', { value: v, selected: v ? (p.g && p.ch && v === p.ch + p.g) : !(p.g && p.ch) }, l)));
           plugSel.classList.toggle('na', !P.AUDIO.has(P.conn(p.conn, p, side)));
           const mv = (d) => () => { const j = i + d; if (j < 0 || j >= cur[side].length) return; [cur[side][i], cur[side][j]] = [cur[side][j], cur[side][i]]; draw(); preview(); };
-          box.append(h('.portrow', null, label, sig, conn, plugSel, h('button.icon-btn', { onclick: mv(-1), title: t('Up', 'Op') }, icon('up', 13)), h('button.icon-btn', { onclick: mv(1), title: t('Down', 'Ned') }, icon('down', 13)),
+          // digital or analogue: Auto (from what the port carries, js/ports.js) or set by hand, e.g. an RCA socket that is a coaxial input
+          const domAuto = (q) => { const d = P.dom(Object.assign({}, q, { dom: null }), side); return (d ? t(P.DOM_LABEL[d].en, P.DOM_LABEL[d].da) : t('neither', 'ingen')) + ' auto'; };
+          const domSel = h('select.dom', { title: t('Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).', 'Digital eller analog. Auto = ud fra hvad porten fører (coaxial, optisk, HDMI, USB… digital; line, phono, sub, højttaler… analog).'), onchange: () => upd() },
+            [['', domAuto(p)], ['d', t('Digital', 'Digital')], ['a', t('Analogue', 'Analog')]].map(([v, l]) => h('option', { value: v, selected: v ? p.dom === v : !(p.dom === 'd' || p.dom === 'a') }, l)));
+          box.append(h('.portrow', null, label, sig, conn, plugSel, domSel, h('button.icon-btn', { onclick: mv(-1), title: t('Up', 'Op') }, icon('up', 13)), h('button.icon-btn', { onclick: mv(1), title: t('Down', 'Ned') }, icon('down', 13)),
             h('button.icon-btn', { onclick: () => { cur[side].splice(i, 1); draw(); preview(); }, title: t('Remove', 'Fjern') }, icon('x', 13))));
         });
         box.append(h('button.btn.sm', { onclick: () => {
@@ -199,6 +205,12 @@
         form.append(h('.lab', null, t('Connectors at each end (used to suggest this cable for matching ports)', 'Stik i hver ende (bruges til at foreslå kablet til matchende porte)')),
           h('.cable-ends', null, h('label.field', null, h('span', null, t('End A', 'Ende A')), endSel(0), plugSel(0)), h('span.arrow', null, '↔'), h('label.field', null, h('span', null, t('End B', 'Ende B')), endSel(1), plugSel(1))),
           cur.endsAuto || cur.plugsAuto ? h('small.muted', null, t('Worked out from the website (type, name, connector list). Change it here if it is wrong.', 'Udledt fra hjemmesiden (type, navn, stikliste). Ret det her, hvis det er forkert.')) : '');
+        // digital or analogue (2026-12-01): a coaxial cable and an RCA signal cable have the same plugs, but only one of them is right
+        const cdAuto = () => { const d = P.cableDom(Object.assign({}, cur, { dom: null })).dom; return (d ? t(P.DOM_LABEL[d].en, P.DOM_LABEL[d].da) : t('neither', 'ingen')) + ' auto'; };
+        form.append(h('.lab', null, t('Digital or analogue', 'Digital eller analog')),
+          h('select.dom', { onchange(ev) { if (ev.target.value) cur.dom = ev.target.value; else delete cur.dom; } },
+            [['', cdAuto()], ['d', t('Digital (coaxial, optical, HDMI, USB, AES/EBU…)', 'Digital (coaxial, optisk, HDMI, USB, AES/EBU…)')], ['a', t('Analogue (signal, sub, minijack, speaker…)', 'Analog (signal, sub, minijack, højttaler…)')]].map(([v, l]) => h('option', { value: v, selected: v ? cur.dom === v : !(cur.dom === 'd' || cur.dom === 'a') }, l))),
+          h('small.muted', null, t('Auto: from the website\'s cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.', 'Auto: ud fra hjemmesidens kabeltype (Coaxial-, Digital-, Optisk kabel…), ellers stikkene og navnet. Kabelvælgeren advarer, når typen ikke passer til forbindelsen.')));
       } else {
         drawCats();
         form.append(h('.lab', null, t('Categories', 'Kategorier')), catBox,

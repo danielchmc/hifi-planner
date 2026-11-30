@@ -151,7 +151,8 @@
   function buildCard(p, item) {
     const imgs = HP.imagesOf(p, item), face = clamp(item.face || 0, 0, Math.max(0, imgs.length - 1)), v = HP.variantOf(p, item);
     const img = HP.imgEl(imgs[face] || '', C.hd ? 'hd' : 'card', { alt: p.name });
-    const port = (x, side) => h('.port.' + side, { data: { key: x.key, side, conn: P.conn(x.conn, x, side), color: P.colorOf(x) }, title: P.CONNECTORS[P.conn(x.conn, x, side)] || '' }, h('i.dot.c-' + P.colorOf(x)), h('span.lbl', null, x.label));
+    const port = (x, side) => { const dm = P.dom(x, side); // digital or analogue: on the port for wiring, and in its tooltip
+      return h('.port.' + side, { data: { key: x.key, side, conn: P.conn(x.conn, x, side), color: P.colorOf(x), dom: dm }, title: (P.CONNECTORS[P.conn(x.conn, x, side)] || '') + (dm ? ' · ' + t(P.DOM_LABEL[dm].en, P.DOM_LABEL[dm].da) : '') }, h('i.dot.c-' + P.colorOf(x)), h('span.lbl', null, x.label)); };
     const hasIO = (p.in || []).length || (p.out || []).length;
     return h('.card', { style: { width: cardW(p) + 'px' } },
       MK.includes(p.id) && h('span.card-mark', { title: t('Marked on the floor plan as ', 'Markeret på plantegningen som ') + letter(MK.indexOf(p.id)), html: markHtml(p.id) }),
@@ -565,8 +566,13 @@
   function connInfo(c) {
     const a = portDef(c.a.item, 'out', c.a.key), b = portDef(c.b.item, 'in', c.b.key);
     const cable = c.cable ? cat.get(c.cable) : null, ad = c.ad ? cat.get(c.ad) : null;
-    return { a, b, conn: a ? P.conn(a.conn, a) : 'other', color: a ? P.colorOf(a) : 'other', warn: !!(a && b && !P.compatible(a.conn, b.conn) && !ad), cable, ad,
-      plugs: (cable || ad) && a && b ? P.chainIssues(cable, ad, a, b) : [] }; // male/female or mono/stereo that does not fit (through the adapter, if any)
+    const clash = !!(a && b && P.domClash(a, b)); // digital into analogue (or the other way): never works, whatever the plugs
+    return { a, b, conn: a ? P.conn(a.conn, a) : 'other', color: a ? P.colorOf(a) : 'other', warn: !!(a && b && ((!P.compatible(a.conn, b.conn) && !ad) || clash)), cable, ad, clash,
+      plugs: (clash ? [domClashMsg(a, b)] : []).concat((cable || ad) && a && b ? P.chainIssues(cable, ad, a, b) : []) }; // male/female or mono/stereo that does not fit (through the adapter, if any)
+  }
+  function domClashMsg(a, b) {
+    return P.dom(a, 'out') === 'd' ? { code: 'clash', en: 'A digital output into an analogue input: it needs a DAC in between', da: 'En digital udgang i en analog indgang: der skal en DAC imellem' }
+      : { code: 'clash', en: 'An analogue output into a digital input: it does not work (use an analogue input)', da: 'En analog udgang i en digital indgang: det virker ikke (brug en analog indgang)' };
   }
   C.connInfo = connInfo;
 
@@ -683,7 +689,7 @@
         const pw = info.plugs.length, bad = info.warn || pw;
         const adTxt = info.ad ? ' + ' + C.stripLen(info.ad.name).replace(/\s+-\s+/g, ' ') : '';
         chipsEl.append(h('.chip.c-' + info.color + (bad ? '.warn' : '') + (sel ? '.sel' : ''), { data: { id: c.id }, style: { left: r.mid[0] + 'px', top: r.mid[1] + 'px' },
-          title: (info.cable ? info.cable.brand + ' ' + C.cableName(c, info.cable) + ' · ' + HP.money(C.cablePrice(c, info.cable)) : info.ad ? '' : t('Connector types do not match', 'Stiktyperne passer ikke sammen'))
+          title: (info.cable ? info.cable.brand + ' ' + C.cableName(c, info.cable) + ' · ' + HP.money(C.cablePrice(c, info.cable)) : info.ad ? '' : info.clash ? t('Digital and analogue do not mix', 'Digitalt og analogt passer ikke sammen') : t('Connector types do not match', 'Stiktyperne passer ikke sammen'))
             + (info.ad ? (info.cable ? '\n+ ' : '') + info.ad.brand + ' ' + info.ad.name + ' · ' + HP.money(HP.priceOf(info.ad).price) : '')
             + (pw ? '\n⚠ ' + info.plugs.map((x) => t(x.en, x.da)).join('\n⚠ ') : '') },
           bad ? h('span.no-print', null, icon('warn', 11)) : null, (info.cable ? C.cableName(c, info.cable).replace(/\s+-\s+/g, ' ') : info.ad ? '' : t('Mismatch', 'Passer ikke')) + (info.cable ? adTxt : adTxt.slice(3))));
@@ -997,14 +1003,15 @@
     tempSvg.firstChild.setAttribute('d', pathD([[a.x, a.y], [mx, a.y], [mx, b.y], [b.x, b.y]], 7));
   }
   function startWire(e, portEl) {
-    const itemEl = portEl.closest('.item'), from = { item: itemEl.dataset.id, key: portEl.dataset.key, side: portEl.dataset.side, conn: portEl.dataset.conn, color: portEl.dataset.color };
+    const itemEl = portEl.closest('.item'), from = { item: itemEl.dataset.id, key: portEl.dataset.key, side: portEl.dataset.side, conn: portEl.dataset.conn, color: portEl.dataset.color, dom: portEl.dataset.dom };
     if (store.sel.size || store.selConn) { store.sel.clear(); store.selConn = null; refreshSel(); }
     wiring = { from, sticky: false };
     world.classList.add('wiring');
     world.querySelectorAll('.port').forEach((pe) => {
       const other = pe.closest('.item').dataset.id !== from.item && pe.dataset.side !== from.side;
-      pe.classList.toggle('cand', other && P.compatible(from.conn, pe.dataset.conn));
-      pe.classList.toggle('cand-warn', other && !P.compatible(from.conn, pe.dataset.conn));
+      const ok = P.compatible(from.conn, pe.dataset.conn) && !(from.dom && pe.dataset.dom && from.dom !== pe.dataset.dom); // and digital to digital, analogue to analogue
+      pe.classList.toggle('cand', other && ok);
+      pe.classList.toggle('cand-warn', other && !ok);
     });
     portEl.classList.add('from');
     tempSvg.textContent = ''; tempSvg.append(svg('path', { class: 'line c-' + (from.color || from.conn) }));
@@ -1032,7 +1039,9 @@
     if (d.conns.some((c) => c.a.item === a.item && c.a.key === a.key && c.b.item === b.item && c.b.key === b.key)) return;
     const c = { id: HP.uid(), a: { item: a.item, key: a.key }, b: { item: b.item, key: b.key }, cable: null, shift: 0 };
     d.conns.push(c);
-    if (!P.compatible(a.conn, b.conn)) HP.toast(P.CONNECTORS[P.conn(a.conn, a)] + ' → ' + P.CONNECTORS[P.conn(b.conn, b)] + ': ' + t('these connectors do not match. Check the connection.', 'disse stik passer ikke sammen. Tjek forbindelsen.'), { kind: 'warn', ms: 6000 });
+    const pa = portDef(a.item, 'out', a.key), pb = portDef(b.item, 'in', b.key);
+    if (pa && pb && P.domClash(pa, pb)) HP.toast(pa.label + ' → ' + pb.label + ': ' + t(domClashMsg(pa, pb).en, domClashMsg(pa, pb).da) + '.', { kind: 'warn', ms: 7000 });
+    else if (!P.compatible(a.conn, b.conn)) HP.toast(P.CONNECTORS[P.conn(a.conn, a)] + ' → ' + P.CONNECTORS[P.conn(b.conn, b)] + ': ' + t('these connectors do not match. Check the connection.', 'disse stik passer ikke sammen. Tjek forbindelsen.'), { kind: 'warn', ms: 6000 });
     store.sel.clear(); store.selConn = null; store.commit();
   }
   /* Forbind automatisk (2026-11-29): wires the selected products (two or more), else every product on the canvas, as a system is

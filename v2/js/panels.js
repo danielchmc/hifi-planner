@@ -883,7 +883,10 @@
       body: [h('.conn-head', null, h('span.pill.c-' + P.colorOf(a), null, a.label), h('span.arrow', null, '→'), h('span.pill.c-' + P.colorOf(b), null, b.label),
         h('span.muted', null, P.plug(a, 'out') || P.plug(b, 'in') ? [Pn.plugChip(P.plug(a, 'out') || { conn: P.conn(a.conn, a) }), h('span.pc-arrow', null, '→'), Pn.plugChip(P.plug(b, 'in') || { conn: P.conn(b.conn, b) })]
           : P.CONNECTORS[P.conn(a.conn, a)] + (P.conn(a.conn, a) !== P.conn(b.conn, b) ? ' → ' + P.CONNECTORS[P.conn(b.conn, b)] : '')),
-        info.warn && h('.warnline', null, icon('warn', 14), t('These connector types do not normally fit together.', 'Disse stiktyper passer normalt ikke sammen.')),
+        // digital or analogue (2026-12-01): which kind of cable the connection takes, or why it cannot work
+        (() => { const cd = P.connDom(a, b); return !info.clash && cd ? h('span.dom-tag.d-' + cd, { title: cd === 'd' ? t('This connection takes a digital cable', 'Forbindelsen skal have et digitalt kabel') : t('This connection takes an analogue cable', 'Forbindelsen skal have et analogt kabel') }, t(P.DOM_LABEL[cd].en, P.DOM_LABEL[cd].da)) : null; })(),
+        info.clash ? h('.warnline', null, icon('warn', 14), t(info.plugs[0].en, info.plugs[0].da) + '.')
+          : info.warn && h('.warnline', null, icon('warn', 14), t('These connector types do not normally fit together.', 'Disse stiktyper passer normalt ikke sammen.')),
         adSel && h('label.adline', null, h('span.muted', null, t('With adapter', 'Med adapter')), adSel, h('small.muted', null, t('e.g. a Y-splitter to feed both inputs', 'fx et Y-stik til begge indgange')))),
         h('.searchbox.pad', null, icon('search', 15), q), list],
       foot: [h('button.btn.danger', { onclick: () => { store.selConn = c.id; C().deleteSelection(); close(); } }, icon('trash', 14), t('Delete connection', 'Slet forbindelse')), h('.spacer'),

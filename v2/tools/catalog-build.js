@@ -259,7 +259,7 @@ if (fs.existsSync(ownFile)) {
         else markGone(p, o, outletSku.has(U(o.sku || '')) ? o.sku : key);
       }
     } else if (o.link) markGone(p, o, o.link.site); // the website product left (or only an outlet unit is left)
-    for (const k of ['cats', 'img', 'in', 'out', 'cable', 'auto', 'review', 'manualWireless']) if (o[k] !== undefined) p[k] = o[k];
+    for (const k of ['cats', 'img', 'in', 'out', 'cable', 'dom', 'auto', 'review', 'manualWireless']) if (o[k] !== undefined) p[k] = o[k]; // dom: digital/analogue set by hand (a cable)
     // Bluetooth/WiFi: the website can add them, never remove them, unless set by hand (as the sync does)
     const f = m ? facetsBySku.get(U(m.s.sku)) : null;
     const bt = o.bt || (!o.manualWireless && !o.cable && f && f.bt), wifi = o.wifi || (!o.manualWireless && !o.cable && f && f.wifi);
