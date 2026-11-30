@@ -57,31 +57,37 @@
      Mouse: drag, or click to add. Touch: the list scrolls normally, a tap adds, a long-press picks it up for dragging.
      2026-12-01: pulling a card out of the list draws it out like a drop of water from a reservoir: a bubble with the product's
      picture follows the pointer on a stretching neck of liquid that thins and snaps after a short pull (or as soon as the pointer
-     reaches the canvas); the list card wobbles back and the bubble turns into a see-through copy of the card (C.dragGhost), which
-     shows where it will land. Released before the neck snaps, the drop flows back into the list. On a touch screen the point that
-     counts sits a little above the finger, so the finger does not hide where the card goes. */
+     reaches the canvas); the list card wobbles back and the bubble is what is dragged, over the canvas too. Only over a port the
+     product can be wired to does it open out into a see-through copy of the card where it will land, with a dashed wire (C.dragGhost);
+     off the port it folds back into the bubble. Dropped anywhere else, the bubble bursts and the card appears centred where it was.
+     Released before the neck snaps, the drop flows back into the list. On a touch screen the point that counts sits a little above
+     the finger, so the finger does not hide where the card goes. */
   const narrow = () => matchMedia('(max-width: 1024px)').matches;
   const PULL = 64; // px of pull out of the list card before the drop comes loose
   function listDrag(e, label, onDrop, onClick, hover, pv) {
     if (e.button !== 0) return;
     const touch = e.pointerType === 'touch' || e.pointerType === 'pen', src = e.currentTarget, lift = touch ? 56 : 0;
-    const sx = e.clientX, sy = e.clientY; let ghost = null, card = null, goo = null, phase = 0, armed = !touch, cancelled = false, timer = 0;
+    const sx = e.clientX, sy = e.clientY; let bub = null, card = null, goo = null, phase = 0, armed = !touch, cancelled = false, timer = 0, shut = false;
     const pt = (ev) => ({ x: ev.clientX, y: ev.clientY - lift });
     const place = (ev) => {
       const q = pt(ev);
       if (hover) hover(q.x, q.y);
-      if (card) C().dragGhostMove(q.x, q.y); else ghost.style.transform = 'translate(' + (q.x + 14) + 'px,' + (q.y + 14) + 'px)';
+      bub.style.translate = q.x + 'px ' + q.y + 'px';
+      const open = card ? C().dragGhostMove(q.x, q.y) : false;
+      if (open !== shut) { // over a port the bubble gives way to the card's copy; off it, it comes back
+        shut = open; bub.getAnimations().forEach((a) => a.cancel());
+        if (HP.motion()) bub.animate(open ? [{ scale: '1', opacity: 1 }, { scale: '.3', opacity: 0 }] : [{ scale: '.3', opacity: 0 }, { scale: '1', opacity: 1 }], { duration: open ? 140 : 220, easing: open ? 'ease-in' : 'cubic-bezier(.34, 1.56, .64, 1)', fill: 'forwards' });
+        else bub.style.opacity = open ? '0' : '';
+      }
     };
-    // the drop comes loose: the card's see-through copy (or, for cables, systems and CI marks, the label) pops out of the bubble
+    // the drop comes loose: from here on the bubble is what is dragged
     const detach = (ev) => {
       phase = 2;
-      if (goo) { goo.release(); goo = null; }
+      if (goo) { bub = goo.release(); goo = null; } else { bub = dropBubble(src); bub.style.scale = '1'; }
       card = pv ? C().dragGhost(pv.pid, pv.vsku) : null;
-      if (!card) { ghost = h('.drag-ghost', null, label); document.body.append(ghost); }
       if (narrow()) Pn.drawer(false); // the drawer covers the canvas: slide it away so there is somewhere to drop
       place(ev);
-      const el = card ? card.box : ghost;
-      if (HP.motion()) el.animate([{ scale: '.3', opacity: 0 }, { scale: '1', opacity: 1 }], { duration: 300, easing: 'cubic-bezier(.34, 1.56, .64, 1)' });
+      if (HP.motion() && !shut) bub.animate([{ scale: '1.25' }, { scale: '.92' }, { scale: '1' }], { duration: 320, easing: 'ease-out' }); // it pops free
     };
     const block = (ev) => { if (armed) ev.preventDefault(); }; // once picked up, stop the list from scrolling
     const mv = (ev) => {
@@ -107,7 +113,9 @@
         document.body.classList.remove('dragging'); if (hover) hover(null);
         const q = pt(ev);
         if (!cancel) onDrop(q.x, q.y);
-        if (card) C().dragGhostEnd(); else ghost.remove();
+        if (card) C().dragGhostEnd();
+        // the bubble bursts into the card (or, when the card's copy was showing, is already gone)
+        if (shut) bub.remove(); else HP.leave(bub, 180, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: cancel ? '.4' : '2' }]);
       } else if (!cancel && !cancelled) { onClick(); if (touch && narrow()) Pn.drawer(false); }
     };
     const up = (ev) => end(ev, false), can = (ev) => end(ev, true);
@@ -121,6 +129,12 @@
      the list card: the card's outline is the reservoir, a drop sits under the pointer, and a row of circles between them is the
      neck; the further the pull, the thinner the neck. The bubble on top carries the product's picture. */
   const tween = (ms, fn, done) => { const t0 = performance.now(); const step = (now) => { const k = Math.min(1, (now - t0) / ms); fn(1 - Math.pow(1 - k, 3)); if (k < 1) requestAnimationFrame(step); else if (done) done(); }; requestAnimationFrame(step); };
+  // the round bubble with the product's picture (the first picture in the list card)
+  function dropBubble(src) {
+    const img = src.querySelector('img'), bub = h('.drop-bubble', null, img ? h('img', { src: img.currentSrc || img.src, alt: '', draggable: false }) : null);
+    document.body.append(bub);
+    return bub;
+  }
   function gooPull(src, e) {
     const NS = 'http://www.w3.org/2000/svg', mk = (tag, a) => { const el = document.createElementNS(NS, tag); for (const k in a) el.setAttribute(k, a[k]); return el; };
     const r = src.getBoundingClientRect(), rad = 12;
@@ -130,8 +144,7 @@
     const g = mk('g', { filter: 'url(#hp-goo)' }), res = mk('rect', { x: r.left, y: r.top, width: r.width, height: r.height, rx: rad });
     const neck = [1, 2, 3, 4, 5, 6, 7, 8].map(() => mk('circle', { r: 0 })), drop = mk('circle', { r: 0 });
     g.append(res, ...neck, drop); layer.append(defs, g); document.body.append(layer);
-    const img = src.querySelector('img'), bub = h('.drop-bubble', null, img ? h('img', { src: img.currentSrc || img.src, alt: '', draggable: false }) : null);
-    document.body.append(bub);
+    const bub = dropBubble(src);
     let cur = { x: e.clientX, y: e.clientY, k: 0 };
     // the neck starts on the card's edge nearest the pointer; the pull is measured from that edge (inside the card it only bulges)
     const anchor = (x, y) => ({ x: HP.clamp(x, r.left + 6, r.right - 6), y: HP.clamp(y, r.top + 6, r.bottom - 6) });
@@ -150,12 +163,13 @@
     return {
       out: (x, y) => Math.hypot(Math.max(r.left - x, 0, x - r.right), Math.max(r.top - y, 0, y - r.bottom)),
       move(x, y, k) { cur = { x, y, k }; draw(x, y, k); },
-      // the neck snaps: it falls back into the list and the bubble bursts into the card's copy
+      // the neck snaps: it falls back into the list, and the bubble goes on with the pointer (it is handed over)
       release() {
         const { x, y } = cur;
         settle();
         tween(160, (t) => draw(x, y, 1, 1 - t), () => layer.remove());
-        HP.leave(bub, 160, [{ opacity: 1, scale: bub.style.scale }, { opacity: 0, scale: '1.8' }]);
+        bub.style.scale = '1';
+        return bub;
       },
       // let go before it came loose: the drop flows back into the list
       retract() {

@@ -1370,13 +1370,11 @@
     wiresSvg && wiresSvg.querySelectorAll('.wire.drop-cable').forEach((x) => x.classList.remove('drop-cable'));
     if (conn) { const g = wiresSvg.querySelector('.wire[data-id="' + conn.id + '"]'); if (g) g.classList.add('drop-cable'); }
   };
-  /* ---------- the card being dragged in from the sidebar (2026-12-01) ----------
-     A see-through copy of the card, at the canvas's zoom and card size, follows the pointer instead of a label with the name. The
-     pointer holds it by the dot of its first input (else of its first output, else by its middle): the point under the pointer is
-     what a drop lands on, and the card hangs out to the right of it, which is where it lands when dropped on an output. Over a port
-     it can be wired to, the copy glides to the very place the card will land beside that card, with a dashed wire to the port
-     (as C.addConnected places it); anywhere else, the card lands exactly where the copy is. Not for cables (they go on a wire, and
-     a card would hide the wire) or in CI mode (a mark is placed): those keep the small label. */
+  /* ---------- the card preview while a product is dragged in from the sidebar (2026-12-01) ----------
+     What is dragged is the round bubble with the product's picture (js/panels.js). Only over a port it can be wired to does the
+     bubble turn into a see-through copy of the card, at the canvas's zoom and card size, standing in the very place the card will
+     land beside that card, with a dashed wire to the port (as C.addConnected places it); off the port it shrinks back into the
+     bubble. Not for cables (they go on a wire) or in CI mode (a mark is placed). C.dragGhostMove says whether the copy is shown. */
   let dragG = null, hoverPort = null;
   C.dragGhost = (pid, vsku) => {
     const p = cat.get(pid);
@@ -1393,12 +1391,12 @@
     const cr = card.getBoundingClientRect();
     const dots = [...card.querySelectorAll('.port')].map((pe) => { const d = pe.querySelector('.dot').getBoundingClientRect(); return { side: pe.dataset.side, key: pe.dataset.key, x: d.left + d.width / 2 - cr.left, y: d.top + d.height / 2 - cr.top }; });
     const hot = dots.find((d) => d.side === 'in') || dots.find((d) => d.side === 'out') || { x: cr.width / 2, y: cr.height / 2 };
-    box.style.transformOrigin = hot.x + 'px ' + hot.y + 'px';
-    dragG = { pid, p, box, wire, path, dots, hot, w: cr.width, h: cr.height, free: null, snapped: null };
+    box.classList.add('off'); // shown only over a port
+    dragG = { pid, p, box, wire, path, dots, hot, w: cr.width, h: cr.height, free: null, snapped: false };
     return dragG;
   };
   C.dragGhostMove = (cx, cy) => {
-    const g = dragG; if (!g) return;
+    const g = dragG; if (!g) return false;
     const z = view.z, r = vp.getBoundingClientRect(), pe = hoverPort, T = portItem(pe), tp = pe && portOf(pe);
     let x, y, snapped = false;
     g.path.removeAttribute('d');
@@ -1413,19 +1411,27 @@
         const k = Math.max(24, Math.abs(bx - ax) / 2) * dir;
         g.path.setAttribute('d', 'M' + ax + ' ' + ay + ' C' + (ax + k) + ' ' + ay + ' ' + (bx - k) + ' ' + by + ' ' + bx + ' ' + by);
       }
-    } else { x = cx - g.hot.x; y = cy - g.hot.y; g.free = toWorld(x, y); }
-    if (g.snapped !== null && snapped !== g.snapped && HP.motion()) { // into or out of its place beside a card: glide there
-      g.box.classList.add('glide'); clearTimeout(g.gt); g.gt = setTimeout(() => g.box.classList.remove('glide'), 170);
     }
-    g.snapped = snapped; g.box.classList.toggle('snapped', snapped);
-    g.box.style.translate = x + 'px ' + y + 'px';
+    const B = g.box, small = (px, py) => (px - g.w * .1) + 'px ' + (py - g.h * .1) + 'px'; // the copy at a fifth of its size, centred on the pointer
+    if (snapped && !g.snapped) { // the bubble opens out into the card, from the pointer to its place
+      B.getAnimations().forEach((a) => a.cancel()); B.classList.remove('off', 'glide');
+      if (HP.motion()) B.animate([{ translate: small(cx, cy), scale: '.2', opacity: 0 }, { translate: x + 'px ' + y + 'px', scale: '1', opacity: 1 }], { duration: 240, easing: 'cubic-bezier(.34, 1.4, .64, 1)' });
+    } else if (!snapped && g.snapped) { // off the port: the card folds back into the bubble at the pointer
+      const from = B.style.translate;
+      if (HP.motion()) { const a = B.animate([{ translate: from, scale: '1', opacity: 1 }, { translate: small(cx, cy), scale: '.2', opacity: 0 }], { duration: 150, easing: 'ease-in' }); a.onfinish = () => { if (!dragG || !dragG.snapped) B.classList.add('off'); }; }
+      else B.classList.add('off');
+    } else if (snapped) B.classList.add('glide'); // from one port to another: it glides to the new place
+    g.snapped = snapped; B.classList.toggle('snapped', snapped);
+    if (snapped) B.style.translate = x + 'px ' + y + 'px';
+    if (!snapped) return false;
     // the label ("LINE OUT → AUX IN") goes under the copy, so it does not cover the copy or the dashed wire
     if (snapped && tipEl) { const tr = tipEl.getBoundingClientRect(); tipEl.style.left = Math.round(Math.min(innerWidth - tr.width - 8, x)) + 'px'; tipEl.style.top = Math.round(Math.min(innerHeight - tr.height - 8, y + g.h + 10)) + 'px'; }
+    return true;
   };
   C.dragGhostEnd = (now) => {
     const g = dragG; if (!g) return; dragG = null; clearTimeout(g.gt);
     g.wire.remove();
-    if (now) g.box.remove(); else HP.leave(g.box, 90, [{ opacity: 1 }, { opacity: 0 }]);
+    if (now || !g.snapped) g.box.remove(); else HP.leave(g.box, 90, [{ opacity: 1 }, { opacity: 0 }]);
   };
   // lv: a website length without a card of its own; m: metres (cable sold by the metre; else the metres last used, else 3)
   C.setConnCable = (connId, pid, lv, m) => {
