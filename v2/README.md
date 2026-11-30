@@ -350,7 +350,7 @@ One 48 px bar in the style of Figma or Canva: icon buttons without borders, grou
 
 ## Project tabs (2026-11-30)
 
-Several projects can be open at once, in tabs under the top bar, like a browser.
+Several projects can be open at once, in tabs along the bottom of the drawing, like the sheet tabs in Excel (2026-11-30; they were first under the top bar, like a browser). The strip spans the canvas only, between the product sidebar and the side panel; the shown tab is joined to the drawing above it and has an orange line along its bottom edge.
 
 - **+** (or **Alt+N**, Filer → Nyt projekt, or a double click on the empty part of the tab strip) opens a new, empty tab. Nothing is lost: the drawing you were on stays in its own tab.
 - **Click a tab** to switch, or **Alt+PageUp / Alt+PageDown**. Each tab keeps its own drawing, floor plan, undo history and view (pan and zoom).

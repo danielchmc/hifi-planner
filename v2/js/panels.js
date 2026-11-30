@@ -555,7 +555,8 @@
 
   Pn.build = (root) => {
     const main = h('#main');
-    root.append(buildTopbar(), buildTabs(), h('#body', null, buildSidebar(), main));
+    // the project tabs sit under the drawing, like the sheet tabs in Excel (2026-11-30; first above it)
+    root.append(buildTopbar(), h('#body', null, buildSidebar(), h('#workcol', null, main, buildTabs())));
     HP.canvas.init(main);
     main.prepend(buildCIBar()); // docked above the canvas
     // the right panel: open unless closed last time (on small screens it floats over the canvas and starts closed)
