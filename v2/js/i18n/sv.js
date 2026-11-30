@@ -1107,5 +1107,14 @@
   "If you don't save, the work is lost.": "Om du inte sparar går arbetet förlorat.",
   "Save…": "Spara …",
   "Not saved as a project yet (Ctrl+S)": "Inte sparad som projekt än (Ctrl+S)",
-  "Not saved": "Inte sparad"
+  "Not saved": "Inte sparad",
+  "Deleted projects cannot be restored.": "Raderade projekt kan inte återställas.",
+  "Keep the projects": "Behåll projekten",
+  "Delete everything": "Radera allt",
+  "Delete the folder \"{}\"?": "Radera mappen ”{}”?",
+  "It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?": "Den innehåller {n}. Vill du radera allt, eller bara radera mappen och flytta innehållet upp till {w}?",
+  "Deleted: ": "Raderat: ",
+  "Delete {}?": "Radera {}?",
+  "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Mapparna innehåller {n} till. Vill du radera allt, eller behålla innehållet i mapparna (det flyttas upp)?",
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Mappen innehåller {n} till. Vill du radera allt, eller behålla innehållet i mappen (det flyttas upp)?"
 };

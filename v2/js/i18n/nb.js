@@ -1107,5 +1107,14 @@
   "If you don't save, the work is lost.": "Lagrer du ikke, går arbeidet tapt.",
   "Save…": "Lagre …",
   "Not saved as a project yet (Ctrl+S)": "Ikke lagret som prosjekt ennå (Ctrl+S)",
-  "Not saved": "Ikke lagret"
+  "Not saved": "Ikke lagret",
+  "Deleted projects cannot be restored.": "Slettede prosjekter kan ikke gjenopprettes.",
+  "Keep the projects": "Behold prosjektene",
+  "Delete everything": "Slett alt",
+  "Delete the folder \"{}\"?": "Slette mappen «{}»?",
+  "It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?": "Den inneholder {n}. Vil du slette alt, eller bare slette mappen og flytte innholdet opp i {w}?",
+  "Deleted: ": "Slettet: ",
+  "Delete {}?": "Slette {}?",
+  "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Mappene inneholder {n} til. Vil du slette alt, eller beholde innholdet i mappene (det flyttes opp)?",
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Mappen inneholder {n} til. Vil du slette alt, eller beholde innholdet i mappen (det flyttes opp)?"
 };

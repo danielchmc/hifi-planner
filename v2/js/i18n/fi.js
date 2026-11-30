@@ -1107,5 +1107,14 @@
   "If you don't save, the work is lost.": "Jos et tallenna, työ menetetään.",
   "Save…": "Tallenna…",
   "Not saved as a project yet (Ctrl+S)": "Ei vielä tallennettu projektiksi (Ctrl+S)",
-  "Not saved": "Ei tallennettu"
+  "Not saved": "Ei tallennettu",
+  "Deleted projects cannot be restored.": "Poistettuja projekteja ei voi palauttaa.",
+  "Keep the projects": "Säilytä projektit",
+  "Delete everything": "Poista kaikki",
+  "Delete the folder \"{}\"?": "Poistetaanko kansio ”{}”?",
+  "It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?": "Kansiossa on {n}. Poistetaanko kaikki, vai poistetaanko vain kansio ja siirretään sisältö kohteeseen {w}?",
+  "Deleted: ": "Poistettu: ",
+  "Delete {}?": "Poistetaanko {}?",
+  "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Kansioissa on vielä {n}. Poistetaanko kaikki, vai säilytetäänkö kansioiden sisältö (se siirtyy ylemmäs)?",
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Kansiossa on vielä {n}. Poistetaanko kaikki, vai säilytetäänkö kansion sisältö (se siirtyy ylemmäs)?"
 };

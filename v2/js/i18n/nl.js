@@ -1107,5 +1107,14 @@
   "If you don't save, the work is lost.": "Als je niet opslaat, gaat het werk verloren.",
   "Save…": "Opslaan…",
   "Not saved as a project yet (Ctrl+S)": "Nog niet als project opgeslagen (Ctrl+S)",
-  "Not saved": "Niet opgeslagen"
+  "Not saved": "Niet opgeslagen",
+  "Deleted projects cannot be restored.": "Verwijderde projecten kunnen niet worden hersteld.",
+  "Keep the projects": "Projecten behouden",
+  "Delete everything": "Alles verwijderen",
+  "Delete the folder \"{}\"?": "Map ‘{}’ verwijderen?",
+  "It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?": "Er zitten {n} in. Alles verwijderen, of alleen de map verwijderen en de inhoud naar {w} verplaatsen?",
+  "Deleted: ": "Verwijderd: ",
+  "Delete {}?": "{} verwijderen?",
+  "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "De mappen bevatten nog {n}. Alles verwijderen, of de inhoud van de mappen behouden (die gaat een niveau omhoog)?",
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "De map bevat nog {n}. Alles verwijderen, of de inhoud van de map behouden (die gaat een niveau omhoog)?"
 };

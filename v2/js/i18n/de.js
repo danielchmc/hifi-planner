@@ -1107,5 +1107,14 @@
   "If you don't save, the work is lost.": "Wenn du nicht speicherst, geht die Arbeit verloren.",
   "Save…": "Speichern …",
   "Not saved as a project yet (Ctrl+S)": "Noch nicht als Projekt gespeichert (Strg+S)",
-  "Not saved": "Nicht gespeichert"
+  "Not saved": "Nicht gespeichert",
+  "Deleted projects cannot be restored.": "Gelöschte Projekte können nicht wiederhergestellt werden.",
+  "Keep the projects": "Projekte behalten",
+  "Delete everything": "Alles löschen",
+  "Delete the folder \"{}\"?": "Ordner „{}“ löschen?",
+  "It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?": "Er enthält {n}. Alles löschen, oder nur den Ordner löschen und den Inhalt nach {w} verschieben?",
+  "Deleted: ": "Gelöscht: ",
+  "Delete {}?": "{} löschen?",
+  "The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?": "Die Ordner enthalten noch {n}. Alles löschen, oder den Inhalt der Ordner behalten (er rückt eine Ebene nach oben)?",
+  "The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?": "Der Ordner enthält noch {n}. Alles löschen, oder den Inhalt des Ordners behalten (er rückt eine Ebene nach oben)?"
 };

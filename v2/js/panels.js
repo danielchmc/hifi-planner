@@ -1536,12 +1536,41 @@
       }
       only({ folder: dirF(d), d: dirById(d.id) }); draw(); list.focus();
     }
-    // deleting a folder deletes no projects: what is in it moves up to the folder it lay in
+    /* Deleting a folder that has something in it asks (2026-12-01): Slet alt deletes the folder, the folders in it and every project
+       in them (it cannot be undone); Behold projekterne deletes only the folder, and what is in it moves up to the folder it lay in
+       (as before); Annuller. Behold projekterne is the default button, so Enter never deletes projects. An empty folder goes at once. */
+    const subtree = (ds) => { // the folders ds and every folder inside them, and the projects in all of those
+      const D = dirsAll(), ids = new Set(ds.map((d) => d.id));
+      for (let grew = true; grew;) { grew = false; D.forEach((x) => { if (!ids.has(x.id) && x.parent && ids.has(x.parent) && dirParent(x, D)) { ids.add(x.id); grew = true; } }); }
+      return { dirs: ids, projects: projAll().filter((p) => { const f = dirOf(p, D); return f && ids.has(f); }) };
+    };
+    const count = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+    // delete folders together with everything in them
+    const wipeDirs = (ds) => {
+      const st = subtree(ds), gone = new Set(st.projects.map((p) => p.id));
+      LS.set('projects', projAll().filter((x) => !gone.has(x.id)));
+      LS.set('folders', dirsAll().filter((x) => !st.dirs.has(x.id)));
+      if (gone.has(store.doc.prj)) { delete store.doc.prj; syncSaved(); HP.emit('doc'); } // the open drawing stays, as a proposal not saved
+      return st;
+    };
+    // the question: Annuller / Behold projekterne / Slet alt
+    const askDirs = (title, body, keep, wipe) => {
+      const close = HP.modal({ title, size: 'sm',
+        body: h('div', null, h('p', null, body), h('p.muted', null, t('Deleted projects cannot be restored.', 'Slettede projekter kan ikke gendannes.'))),
+        foot: [h('button.btn', { onclick: () => close() }, t('Cancel', 'Annuller')),
+          h('button.btn', { autofocus: true, onclick: () => { close(); keep(); } }, t('Keep the projects', 'Behold projekterne')),
+          h('button.btn.danger', { onclick: () => { close(); wipe(); } }, t('Delete everything', 'Slet alt'))] });
+    };
     const delDir = (d) => {
-      const D = dirsAll(), pa = dirParent(d, D), n = projAll().filter((p) => dirOf(p, D) === d.id).length + kids(d.shop, d.id, D).length;
-      const gone = () => { dropDir(d); clearSel(); if (cur.k === 'dir' && !dirById(cur.id)) { cur = at(d.shop, pa); back = back.filter((f) => f.k !== 'dir' || dirById(f.id)); fwd = []; } draw(); };
-      if (!n) return gone(); // an empty folder goes without asking
-      HP.confirm(t('Delete the folder "{}"? What is in it moves up to {}.', 'Slet mappen "{}"? Det, der ligger i den, flyttes op i {}.').replace('{}', d.name).replace('{}', pa ? dirById(pa, D).name : shopName(d.shop)), t('Delete', 'Slet'), gone);
+      const D = dirsAll(), pa = dirParent(d, D), st = subtree([d]), nf = st.dirs.size - 1, np = st.projects.length;
+      const after = () => { clearSel(); if (cur.k === 'dir' && !dirById(cur.id)) { cur = at(d.shop, pa); back = back.filter((f) => f.k !== 'dir' || dirById(f.id)); fwd = []; } draw(); };
+      if (!nf && !np) { dropDir(d); return after(); } // an empty folder goes without asking
+      const inside = [np ? count(np, t('project', 'projekt'), t('projects', 'projekter')) : '', nf ? count(nf, t('folder', 'mappe'), t('folders', 'mapper')) : ''].filter(Boolean).join(t(' and ', ' og '));
+      const where = pa ? dirById(pa, D).name : shopName(d.shop);
+      askDirs(t('Delete the folder "{}"?', 'Slet mappen "{}"?').replace('{}', d.name),
+        t('It holds {n}. Delete everything, or delete only the folder and move what is in it up to {w}?', 'Den indeholder {n}. Vil du slette det hele, eller kun slette mappen og flytte indholdet op i {w}?').replace('{n}', inside).replace('{w}', where),
+        () => { dropDir(d); after(); },
+        () => { wipeDirs([d]); HP.toast(t('Deleted: ', 'Slettet: ') + d.name + ' (' + inside + ')', { kind: 'ok' }); after(); });
     };
     // a folder out: what lay in it goes to the folder it lay in
     const dropDir = (d) => {
@@ -1549,20 +1578,30 @@
       LS.set('folders', D2.filter((x) => x.id !== d.id).map((x) => (x.parent === d.id ? Object.assign(x, { parent: pa || undefined }) : x)));
       LS.set('projects', projAll().map((x) => (x.folder === d.id ? Object.assign(x, { folder: pa || undefined }) : x)));
     };
-    // several at once: projects are deleted, folders go (deepest first) with what is in them moving up; one question first
+    // several at once: the projects are deleted; for folders with something in them, the same choice as for one folder
     const delMany = (its) => {
       if (its.length === 1) return its[0].p ? del(its[0].p) : delDir(its[0].d);
-      const np = its.filter((x) => x.p).length, nd = its.length - np;
-      const what = (np ? np + ' ' + (np === 1 ? t('project', 'projekt') : t('projects', 'projekter')) : '') + (np && nd ? t(' and ', ' og ') : '') + (nd ? nd + ' ' + (nd === 1 ? t('folder', 'mappe') : t('folders', 'mapper')) : '');
-      HP.confirm(t('Delete {}? What is in a deleted folder moves up.', 'Slet {}? Det, der ligger i en slettet mappe, flyttes op.').replace('{}', what), t('Delete', 'Slet'), () => {
+      const np = its.filter((x) => x.p).length, nd = its.length - np, dirs = its.filter((x) => x.d).map((x) => x.d);
+      const what = (np ? count(np, t('project', 'projekt'), t('projects', 'projekter')) : '') + (np && nd ? t(' and ', ' og ') : '') + (nd ? count(nd, t('folder', 'mappe'), t('folders', 'mapper')) : '');
+      const delProjects = () => {
         const ids = new Set(its.filter((x) => x.p).map((x) => x.p.id));
         LS.set('projects', projAll().filter((x) => !ids.has(x.id)));
         if (ids.has(store.doc.prj)) { delete store.doc.prj; syncSaved(); HP.emit('doc'); }
+      };
+      const after = () => { if (cur.k === 'dir' && !dirById(cur.id)) { cur = at(cur.no, null); back = back.filter((x) => x.k !== 'dir' || dirById(x.id)); fwd = []; } clearSel(); draw(); };
+      const keep = () => { // the folders go (deepest first), what is in them moves up
+        delProjects();
         const depth = (d) => { const D = dirsAll(); let n = 0; for (let x = d; x && dirParent(x, D); x = dirById(dirParent(x, D), D)) n++; return n; };
-        its.filter((x) => x.d).map((x) => x.d).sort((a, b) => depth(b) - depth(a)).forEach((d) => { const now = dirById(d.id); if (now) dropDir(now); });
-        if (cur.k === 'dir' && !dirById(cur.id)) { cur = at(cur.no, null); back = back.filter((x) => x.k !== 'dir' || dirById(x.id)); fwd = []; }
-        clearSel(); draw();
-      });
+        dirs.sort((a, b) => depth(b) - depth(a)).forEach((d) => { const now = dirById(d.id); if (now) dropDir(now); });
+        after();
+      };
+      const st = subtree(dirs), inner = st.projects.filter((p) => !its.some((x) => x.p && x.p.id === p.id)).length, innerDirs = st.dirs.size - dirs.length;
+      if (!inner && !innerDirs) return HP.confirm(t('Delete {}?', 'Slet {}?').replace('{}', what), t('Delete', 'Slet'), keep); // the folders are empty
+      const inside = [inner ? count(inner, t('project', 'projekt'), t('projects', 'projekter')) : '', innerDirs ? count(innerDirs, t('folder', 'mappe'), t('folders', 'mapper')) : ''].filter(Boolean).join(t(' and ', ' og '));
+      askDirs(t('Delete {}?', 'Slet {}?').replace('{}', what),
+        (dirs.length === 1 ? t('The folder holds {n} more. Delete everything, or keep what is in the folder (it moves up)?', 'Mappen indeholder {n} mere. Vil du slette det hele, eller beholde indholdet af mappen (det flyttes op)?')
+          : t('The folders hold {n} more. Delete everything, or keep what is in the folders (it moves up)?', 'Mapperne indeholder {n} mere. Vil du slette det hele, eller beholde indholdet af mapperne (det flyttes op)?')).replace('{n}', inside),
+        keep, () => { delProjects(); wipeDirs(dirs); after(); });
     };
     // a copy of a project in the same folder: "<name> (kopi)", without its older versions
     const dupProject = (p) => {
