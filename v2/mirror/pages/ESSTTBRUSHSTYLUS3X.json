@@ -124,7 +124,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 264,
+     "availableQuantity": 242,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -148,46 +148,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Varm, punchy og omsluttende ydeevne møder en blød og skånsom børste, der holder nålen ren. Pålidelig udførelse og effektiv rengøring i hverdagen gør tilbehøret let at anbefale. Den kompakte børste føles raffineret og praktisk, mens kun prisen giver en mindre reservation.",
+   "summary": "Denne kompakte pickupbørste imponerer med pålidelig ydeevne, en varm og skånsom fornemmelse samt effektiv rengøring. De bløde børstehår gør nåleplejen sikker, behagelig og grundig i daglig brug. Den solide udførelse og de ensartet gode resultater gør børsten til et praktisk og tilfredsstillende tilbehør.",
    "headlines": {
-    "effective everyday cleaning": {
-     "sentimentAnalysis": "Børsten beskrives konsekvent som pålidelig, effektiv og god til at rengøre nålen.",
-     "simpleTitle": "Effektiv rengøring i hverdagen",
+    "reliable everyday performance": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent børsten som effektiv, pålidelig og problemfri.",
+     "simpleTitle": "Pålidelig ydeevne i hverdagen",
      "bias": "positive",
-     "key": "performance_cleaning",
-     "groupId": "781981a2-c1df-40cd-a656-9d65267ff42f"
+     "key": "reliable-performance",
+     "groupId": "083538f1-233c-4146-bc22-9cdd9fbb54b9"
     },
     "soft and gentle bristles": {
-     "sentimentAnalysis": "Flere anmeldelser roser børsten for at være ekstra blød, skånsom og behagelig at bruge.",
-     "simpleTitle": "Bløde og skånsomme børster",
+     "sentimentAnalysis": "Flere anmeldelser roser børstens usædvanligt bløde, behagelige og skånsomme struktur.",
+     "simpleTitle": "Bløde og skånsomme børstehår",
      "bias": "positive",
-     "key": "softness_gentleness",
-     "groupId": "3a89e70a-bbf8-432c-ab21-b349b555e5e2"
+     "key": "soft-bristles",
+     "groupId": "cdde1528-43ff-490e-83a2-d3f4965aea03"
+    },
+    "cleans the stylus safely": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver især effektiv nålerengøring og sikker håndtering.",
+     "simpleTitle": "Rengør nålen sikkert",
+     "bias": "positive",
+     "key": "safe-cleaning",
+     "groupId": "b04791cc-4aab-43df-a398-cf1028fe114b"
     }
    },
    "grouping": {
-    "781981a2-c1df-40cd-a656-9d65267ff42f": {
-     "title": "Ydeevne og rengøring",
-     "id": "781981a2-c1df-40cd-a656-9d65267ff42f",
+    "083538f1-233c-4146-bc22-9cdd9fbb54b9": {
+     "title": "Ydeevne",
+     "id": "083538f1-233c-4146-bc22-9cdd9fbb54b9",
      "references": [
       "989a0c06-ad0f-44bb-ac56-7413dbc685fa",
       "887bc352-c43c-430c-a283-2949023fe8fa",
       "99ca9bc4-a379-4e4c-828a-6c24be489268",
       "f9731385-5946-4070-8e28-6655aaf249a0",
       "8fd0cadb-6240-4318-8151-3be9b410c953",
-      "797a1536-55ab-4601-bbc8-f49395d45ec7",
       "21c81856-5fb3-4b51-b69e-234575dce9ce",
       "f123595d-7f64-4184-8556-996859ddef75"
      ]
     },
-    "3a89e70a-bbf8-432c-ab21-b349b555e5e2": {
+    "cdde1528-43ff-490e-83a2-d3f4965aea03": {
      "title": "Blødhed og skånsomhed",
-     "id": "3a89e70a-bbf8-432c-ab21-b349b555e5e2",
+     "id": "cdde1528-43ff-490e-83a2-d3f4965aea03",
      "references": [
       "5eeea131-6583-4644-b862-e966a7aa0ec8",
       "43d9b887-2dd3-4936-934b-ccf5951944bd",
       "66abbd99-d1fb-41dc-9747-91674a52eb80",
       "568c1982-b079-4922-a795-b34c5b7574af"
+     ]
+    },
+    "b04791cc-4aab-43df-a398-cf1028fe114b": {
+     "title": "Nålerengøring",
+     "id": "b04791cc-4aab-43df-a398-cf1028fe114b",
+     "references": [
+      "8fd0cadb-6240-4318-8151-3be9b410c953",
+      "797a1536-55ab-4601-bbc8-f49395d45ec7"
      ]
     }
    },

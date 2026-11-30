@@ -133,8 +133,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
-     "availableQuantity": 372,
+     "numberOfStoresExperience": 19,
+     "availableQuantity": 334,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -183,51 +183,43 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denne slipmat fungerer godt som en praktisk opgradering til pladespilleren med effektiv dæmpning og en mere solid, punchy lyd. Måtten kan reducere statisk støj og give en varmere, mere omsluttende gengivelse. Den antistatiske effekt er dog ikke helt konsekvent, og vinylen kan blive statisk ved første afspilning, hvis den ikke rengøres grundigt.",
+   "summary": "ESSTTMATRUBCORK er en vellidt slipmat, der fungerer pålideligt med pladespillere og giver en solid fornemmelse af høj kvalitet. Korkmaterialet dæmper effektivt og kan reducere statisk støj, så lyden opleves varmere, tungere og mere omsluttende. Den statiske kontrol er dog ikke helt konsekvent, da nogle plader bliver særligt statiske ved første afspilning.",
    "headlines": {
-    "works well in use": {
-     "sentimentAnalysis": "Slipmatten beskrives generelt som velfungerende, også med en bestemt pladespiller.",
-     "simpleTitle": "Fungerer godt i brug",
-     "bias": "positive",
-     "key": "functionality",
-     "groupId": "0899c064-f33b-4301-87ac-d7aa01d6c64d"
-    },
-    "effective damping": {
-     "sentimentAnalysis": "Begge anmeldelser roser måtten for effektivt at dæmpe vibrationer eller uønsket resonans.",
-     "simpleTitle": "Effektiv dæmpning",
+    "effective damping improves playback": {
+     "sentimentAnalysis": "Korkmåtten roses for mærkbart at reducere vibrationer og give effektiv dæmpning under afspilning.",
+     "simpleTitle": "Effektiv dæmpning forbedrer afspilningen",
      "bias": "positive",
      "key": "damping",
-     "groupId": "66a9097f-2d32-4c66-9a8f-cb8712c55ada"
+     "groupId": "a7af3eb6-c4fc-48da-9689-a47f6471dfd2"
     },
-    "antistatic performance is inconsistent": {
-     "sentimentAnalysis": "Måtten forhindrer ikke konsekvent statisk elektricitet; anmeldelserne nævner både resterende statisk elektricitet og opbygning ved første afspilning.",
-     "simpleTitle": "Den antistatiske effekt er ujævn",
+    "static noise is reduced": {
+     "sentimentAnalysis": "Måtten kan reducere statisk støj, men den antistatiske effekt beskrives ikke som fuldstændig.",
+     "simpleTitle": "Statisk støj reduceres",
+     "bias": "positive",
+     "key": "static_reduction",
+     "groupId": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d"
+    },
+    "some records remain highly static": {
+     "sentimentAnalysis": "Den statiske kontrol har begrænsninger: Nogle plader bliver meget statiske ved første afspilning, og måtten er ikke fuldstændig antistatisk.",
+     "simpleTitle": "Nogle plader forbliver meget statiske",
      "bias": "negative",
-     "key": "static-control",
-     "groupId": "824b89c8-391a-4e8c-946e-6005d898177e"
+     "key": "static_issue",
+     "groupId": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d"
     }
    },
    "grouping": {
-    "824b89c8-391a-4e8c-946e-6005d898177e": {
+    "7ea2345b-1dff-4dd8-878b-7cd7dd20010d": {
      "title": "Statisk kontrol",
-     "id": "824b89c8-391a-4e8c-946e-6005d898177e",
+     "id": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d",
      "references": [
       "0eeec714-cdbf-49ea-9344-762695673a6e",
       "400e7e21-7537-4861-ac5a-96bd081a5012",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
     },
-    "0899c064-f33b-4301-87ac-d7aa01d6c64d": {
-     "title": "Funktionalitet",
-     "id": "0899c064-f33b-4301-87ac-d7aa01d6c64d",
-     "references": [
-      "936f9ae1-c7fa-429b-aaad-eb48482cf8ff",
-      "e80fb73b-3b58-4b68-839d-5c00c33cd1c4"
-     ]
-    },
-    "66a9097f-2d32-4c66-9a8f-cb8712c55ada": {
+    "a7af3eb6-c4fc-48da-9689-a47f6471dfd2": {
      "title": "Dæmpning",
-     "id": "66a9097f-2d32-4c66-9a8f-cb8712c55ada",
+     "id": "a7af3eb6-c4fc-48da-9689-a47f6471dfd2",
      "references": [
       "c8b7f004-8281-4817-8b31-d5e30237526e",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"

@@ -24,7 +24,7 @@
    "b50f7816-968a-459e-b582-2d85c3886315",
    "59ce0f3c-d9fd-4263-a6cf-533c9dd247a5"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 240917,
@@ -35,9 +35,9 @@
    "productCodes": [
     "ESSTVBMICROGAP09X",
     "VOGTVM5705",
+    "ESSBASICWMSFLATX",
     "VOGTVM3615X",
-    "VOGTVM3215X",
-    "ESSBASICWMSFLATX"
+    "VOGTVM3215X"
    ],
    "isOutlet": "false"
   },
@@ -154,12 +154,11 @@
      "productCode": "ESSTVBSLIM18BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 14. januar",
+     "deliveryDate": "2027-01-14T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
-     "availableQuantity": 27,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 19,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -197,56 +196,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette slanke TV-vægbeslag roses for nem montering, tydelig vejledning, medfølgende beslag og et flot slutresultat. Det kompakte design giver god værdi for pengene og placerer TV’et pænt på væggen, men nogle Samsung-modeller kræver længere skruer, og afstanden til væggen kan føles for lille. Med passende lydudstyr bliver lyden varm, fyldig og omsluttende, mens den samlede løsning virker gennemført og pladsbesparende.",
+   "summary": "Dette tv-vægbeslag roses for hurtig og enkel montering, tydelig vejledning og et flot resultat. Det slanke design sparer plads og giver god værdi for pengene, mens nogle installationer kan kræve længere skruer eller lidt mere afstand til væggen. Lyden beskrives som varm og fyldig og bliver yderligere forbedret med en soundbar eller kvalitetsudstyr.",
    "headlines": {
-    "easy to install": {
-     "sentimentAnalysis": "Monteringen beskrives gentagne gange som meget nem med tydelig vejledning og nyttigt medfølgende tilbehør.",
-     "simpleTitle": "Nem at montere",
+    "easy and quick to install": {
+     "sentimentAnalysis": "Monteringen beskrives konsekvent som meget nem, og nogle anmeldelser fremhæver også den tydelige vejledning og de mange skruetyper.",
+     "simpleTitle": "Nem og hurtig montering",
      "bias": "positive",
      "key": "easy-installation",
-     "groupId": "ff726f27-3011-473c-9bcf-703d13d9e584"
+     "groupId": "934361b8-2384-49c2-9c3e-bc0b01870493"
     },
-    "warm, immersive sound with suitable equipment": {
-     "sentimentAnalysis": "Passende lydkomponenter forbindes med god, optimeret og meget tilfredsstillende lydkvalitet.",
-     "simpleTitle": "Varm og omsluttende lyd med passende udstyr",
+    "warm, enjoyable sound": {
+     "sentimentAnalysis": "Lydoplevelsen roses som god, og tilfredsheden omfatter også tilsluttet lydudstyr og dets lydkvalitet.",
+     "simpleTitle": "Varm og behagelig lyd",
      "bias": "positive",
-     "key": "enhanced-sound",
-     "groupId": "ec079bea-e2d6-4235-8940-c2eca0166310"
+     "key": "enjoyable-sound",
+     "groupId": "f31e4269-c707-4a3f-a560-6e078143046a"
     },
-    "good value for money": {
-     "sentimentAnalysis": "Produktet vurderes som både prisvenligt og af god kvalitet.",
+    "good value for the price": {
+     "sentimentAnalysis": "Produktet anses for billigt, samtidig med at kvaliteten er god.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
      "key": "good-value",
-     "groupId": "b77e0d9f-e3d7-4d33-9e07-e67ccb6f63be"
+     "groupId": "1c218bc1-be72-437d-83f2-80ed71fec740"
     }
    },
    "grouping": {
-    "ff726f27-3011-473c-9bcf-703d13d9e584": {
+    "934361b8-2384-49c2-9c3e-bc0b01870493": {
      "title": "Montering",
-     "id": "ff726f27-3011-473c-9bcf-703d13d9e584",
+     "id": "934361b8-2384-49c2-9c3e-bc0b01870493",
      "references": [
-      "a6ef18fb-56a1-4834-8c1a-da6ee0567602",
       "bef1720d-74bb-43f1-a01f-154433bd1a8b",
       "b73d8c46-530a-48be-b053-df96f5c0cebc",
       "f537594d-aff6-4004-ae78-367d5ccbef6f",
       "8bc36d83-85cc-4178-b5a8-c8970213dd3a",
-      "6f8f7055-2b2e-4e2e-8b28-2e792dd3df1b",
+      "6f8f7055-2b2e-4e2e-8b28-2e792dd3f1b",
       "6b7ede95-d6f6-4793-8168-04e9f62728ff"
      ]
     },
-    "ec079bea-e2d6-4235-8940-c2eca0166310": {
+    "f31e4269-c707-4a3f-a560-6e078143046a": {
      "title": "Lydkvalitet",
-     "id": "ec079bea-e2d6-4235-8940-c2eca0166310",
+     "id": "f31e4269-c707-4a3f-a560-6e078143046a",
      "references": [
       "d3cb6d6c-45a8-4cbe-98d3-001e52586f3d",
       "5a70f344-e9fb-4e1e-abe1-1eaabde4c4ad",
       "55d59944-7d09-4d3b-97a5-461729fbb201"
      ]
     },
-    "b77e0d9f-e3d7-4d33-9e07-e67ccb6f63be": {
+    "1c218bc1-be72-437d-83f2-80ed71fec740": {
      "title": "Værdi og kvalitet",
-     "id": "b77e0d9f-e3d7-4d33-9e07-e67ccb6f63be",
+     "id": "1c218bc1-be72-437d-83f2-80ed71fec740",
      "references": [
       "02e222dc-f3a7-43d6-9cef-3ba5a68bb010",
       "020e612a-37c2-451c-a502-f0fddf9f8385"

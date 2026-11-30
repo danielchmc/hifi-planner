@@ -124,7 +124,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
+     "numberOfStoresExperience": 7,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -177,56 +177,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTMATCORKX giver en varm og punchy opgradering i forhold til standardfiltmåtter med renere afspilning og mere medrivende detaljer. Den solide korkkonstruktion ser eksklusiv ud, forbedrer dæmpningen og giver pladespillere et mere raffineret udtryk. Samlet set fremstår værdien stærk, selv om det for store centerhul og den mindre perfekte antistatiske effekt kan påvirke håndteringen og forventningerne.",
+   "summary": "Denne korkmåtte er en stilfuld og solid opgradering, der giver pladerne en varmere, mere punchy og mere omsluttende lyd end almindelige filt-måtter. Den tætte korkkonstruktion virker eksklusiv, forbedrer dæmpningen og hjælper med at holde afspilningen ren og fri for statiske knald. Det lidt for store centerhul og den ikke helt perfekte antistatiske effekt er mindre ulemper, men samlet set er måtten meget attraktiv.",
    "headlines": {
-    "premium appearance and substantial construction": {
-     "sentimentAnalysis": "Materialekvalitet, korkens tykkelse, udseendet og pladespillerens mere eksklusive udtryk får gennemgående ros.",
-     "simpleTitle": "Eksklusivt udseende og solid konstruktion",
-     "bias": "positive",
-     "key": "build",
-     "groupId": "6a52942f-0acb-4e99-b1cf-24e1dec40733"
-    },
-    "clearer, more immersive sound": {
-     "sentimentAnalysis": "Korkmåtten roses gentagne gange som en tydelig lydmæssig opgradering i forhold til standardfilt med forbedret gengivelse og dæmpning.",
-     "simpleTitle": "Klarere og mere medrivende lyd",
+    "noticeably better sound than standard felt mats": {
+     "sentimentAnalysis": "Korkmåtten beskrives gentagne gange som en tydelig lydmæssig opgradering i forhold til standardfilt, med bedre dæmpning og mere engagerende afspilning.",
+     "simpleTitle": "Mærkbart bedre lyd end med standardfiltmåtter",
      "bias": "positive",
      "key": "sound",
-     "groupId": "f2cf3d71-defb-4053-b129-27c067ac73de"
+     "groupId": "efd7af4e-969d-4451-8dee-bf7171b43384"
     },
-    "static reduction is not fully consistent": {
-     "sentimentAnalysis": "En anmeldelse rapporterer ingen statiske pops, mens en anden finder den antistatiske effekt svagere end håbet, hvilket peger på blandet ydeevne.",
-     "simpleTitle": "Reduktionen af statisk elektricitet er ikke helt konsekvent",
-     "bias": "meh",
-     "key": "antistatic",
-     "groupId": "c79c8779-db39-477b-b677-8f939e9dabd0"
+    "thick, substantial cork construction": {
+     "sentimentAnalysis": "Materialet og tykkelsen roses som bedre og mærkbart mere solide end filt.",
+     "simpleTitle": "Tykk og solid korkkonstruktion",
+     "bias": "positive",
+     "key": "build",
+     "groupId": "e2e2c67e-94b2-4557-b0f5-3a21500610e4"
+    },
+    "premium, attractive appearance": {
+     "sentimentAnalysis": "Korkmåtten opfattes som flot og får pladespilleren til at virke mere eksklusiv.",
+     "simpleTitle": "Eksklusivt og flot udseende",
+     "bias": "positive",
+     "key": "appearance",
+     "groupId": "03862f1a-e53c-459a-b58f-ff6e0ee0caa5"
     }
    },
    "grouping": {
-    "6a52942f-0acb-4e99-b1cf-24e1dec40733": {
-     "title": "Byggekvalitet og design",
-     "id": "6a52942f-0acb-4e99-b1cf-24e1dec40733",
-     "references": [
-      "2c788914-bc07-4eb4-b74d-9d0483b9ada3",
-      "8e1ec328-afc7-47cb-9bdb-417c3dbc7bd8",
-      "c882e2f2-41e6-4cbf-ae0f-648882682bc1",
-      "23eaa0b9-0468-4fbd-bb3d-6d4913a983c7"
-     ]
-    },
-    "f2cf3d71-defb-4053-b129-27c067ac73de": {
+    "efd7af4e-969d-4451-8dee-bf7171b43384": {
      "title": "Lydkvalitet",
-     "id": "f2cf3d71-defb-4053-b129-27c067ac73de",
+     "id": "efd7af4e-969d-4451-8dee-bf7171b43384",
      "references": [
       "8e1ec328-afc7-47cb-9bdb-417c3dbc7bd8",
       "dfaea29d-e944-40e6-9c07-36ea38bd5216",
       "c882e2f2-41e6-4cbf-ae0f-648882682bc1"
      ]
     },
-    "c79c8779-db39-477b-b677-8f939e9dabd0": {
-     "title": "Antistatisk ydeevne",
-     "id": "c79c8779-db39-477b-b677-8f939e9dabd0",
+    "e2e2c67e-94b2-4557-b0f5-3a21500610e4": {
+     "title": "Materiale- og byggekvalitet",
+     "id": "e2e2c67e-94b2-4557-b0f5-3a21500610e4",
+     "references": [
+      "2c788914-bc07-4eb4-b74d-9d0483b9ada3",
+      "c882e2f2-41e6-4cbf-ae0f-648882682bc1",
+      "23eaa0b9-0468-4fbd-bb3d-6d4913a983c7"
+     ]
+    },
+    "03862f1a-e53c-459a-b58f-ff6e0ee0caa5": {
+     "title": "Udseende",
+     "id": "03862f1a-e53c-459a-b58f-ff6e0ee0caa5",
      "references": [
       "8e1ec328-afc7-47cb-9bdb-417c3dbc7bd8",
-      "e627adc7-8514-4f1f-a4ed-68ab556243b0"
+      "c882e2f2-41e6-4cbf-ae0f-648882682bc1"
      ]
     }
    },
