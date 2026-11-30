@@ -128,7 +128,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
+     "numberOfStoresExperience": 3,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -284,8 +284,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 13,
-     "availableQuantity": 110,
+     "numberOfStoresExperience": 12,
+     "availableQuantity": 102,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -364,7 +364,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 115,
+     "availableQuantity": 112,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -443,7 +443,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 313,
+     "availableQuantity": 305,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,45 +465,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette alsidige kabel leverer pålidelige forbindelser og nyttig funktion til triggersystemer, hovedtelefoner og lydanlæg. Triggerfunktionen roses for at være driftssikker, mens den robuste, guldbelagte konstruktion giver sikker kontakt og klar, fyldig lyd. Kablet gør det også muligt at lytte afslappet på afstand af tv'et og giver stor værdi i daglig brug.",
+   "summary": "ESSCL1MJX er et alsidigt kabel i god kvalitet, som giver pålidelige forbindelser til trigger, hovedtelefoner og line-level-lyd. Kablet leverer en klar og behagelig lyd, solide forgyldte stik og ekstra rækkevidde til afslappet lytning væk fra tv'et eller lydanlægget. Triggerfunktionen fungerer fremragende i flere opsætninger, men kompatibiliteten kan variere med bestemte apparater.",
    "headlines": {
-    "clearer, more enjoyable headphone listening": {
-     "sentimentAnalysis": "Kablet gør afslappet lytning på afstand mulig og beskrives som klart lydende sammenlignet med et simpelt medfølgende kabel.",
-     "simpleTitle": "Klarere og mere behagelig hovedtelefonlytning",
+    "convenient extra reach for headphones": {
+     "sentimentAnalysis": "Kablet fungerer godt som hovedtelefonforlænger og gør det muligt at lytte afslappet på afstand af tv'et eller lydkilden.",
+     "simpleTitle": "Praktisk ekstra rækkevidde til hovedtelefoner",
      "bias": "positive",
-     "key": "headphone_use",
-     "groupId": "e026aeaf-515a-420e-a06d-9d02d34b8003"
+     "key": "headphone-reach",
+     "groupId": "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4"
     },
     "reliable trigger switching": {
-     "sentimentAnalysis": "Kablet udfører triggerfunktionen pålideligt mellem lydkomponenter og tænder og slukker en aktiv subwoofer som ønsket.",
+     "sentimentAnalysis": "Kablet styrer tilsluttet udstyr pålideligt, herunder forstærker, effektforstærker og aktiv subwoofer.",
      "simpleTitle": "Pålidelig triggerstyring",
      "bias": "positive",
-     "key": "trigger",
-     "groupId": "74df0f5a-6208-42ea-bad3-c323e89ee658"
+     "key": "reliable-trigger-switching",
+     "groupId": "1838ebe3-bfd3-4db8-a2ab-dea2137792a2"
     },
-    "sturdy construction and secure contact": {
-     "sentimentAnalysis": "Det robuste kabel og de guldbelagte stik giver sikker kontakt og modvirker problemer med oxiderede forbindelser.",
-     "simpleTitle": "Robust konstruktion og sikker kontakt",
+    "clearer sound than basic cables": {
+     "sentimentAnalysis": "Kablet forbindes med klar og behagelig lyd samt en forbedring i forhold til et medfølgende budgetkabel.",
+     "simpleTitle": "Klarere lyd end med standardkabler",
      "bias": "positive",
-     "key": "cable_quality",
-     "groupId": "adc630a7-6f3c-43db-a50c-35a1bab0232b"
+     "key": "clear-sound",
+     "groupId": "0cd0eeec-4381-4854-8cec-39b467b87850"
+    },
+    "sturdy connectors and secure contact": {
+     "sentimentAnalysis": "Kablet roses for solide forgyldte stik og pålidelig elektrisk kontakt.",
+     "simpleTitle": "Solide stik og sikker kontakt",
+     "bias": "positive",
+     "key": "secure-connectors",
+     "groupId": "0cd0eeec-4381-4854-8cec-39b467b87850"
     }
    },
    "grouping": {
-    "adc630a7-6f3c-43db-a50c-35a1bab0232b": {
-     "title": "Kabelkvalitet",
-     "id": "adc630a7-6f3c-43db-a50c-35a1bab0232b",
-     "references": [
-      "b5226068-2bfb-40ef-9406-c807122d1023",
-      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
-      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4",
-      "b6f21f91-7694-4db5-b93a-fe5160da6e54",
-      "fe9d21a7-2d96-45fe-8365-ca2075d06429"
-     ]
-    },
-    "74df0f5a-6208-42ea-bad3-c323e89ee658": {
+    "1838ebe3-bfd3-4db8-a2ab-dea2137792a2": {
      "title": "Triggerfunktion",
-     "id": "74df0f5a-6208-42ea-bad3-c323e89ee658",
+     "id": "1838ebe3-bfd3-4db8-a2ab-dea2137792a2",
      "references": [
       "13b89225-e469-40f1-8071-ecffd49d9579",
       "82807d53-1dff-476b-9a60-2d1cc440cb7b",
@@ -511,13 +507,22 @@
       "54a35c32-7d97-426a-9435-58cb51228057"
      ]
     },
-    "e026aeaf-515a-420e-a06d-9d02d34b8003": {
-     "title": "Brug med hovedtelefoner",
-     "id": "e026aeaf-515a-420e-a06d-9d02d34b8003",
+    "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4": {
+     "title": "Hovedtelefonbrug",
+     "id": "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4",
      "references": [
       "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
       "2d51c547-d871-4b05-b6f0-fe2d926e9c41",
       "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
+     ]
+    },
+    "0cd0eeec-4381-4854-8cec-39b467b87850": {
+     "title": "Kabelkvalitet",
+     "id": "0cd0eeec-4381-4854-8cec-39b467b87850",
+     "references": [
+      "b5226068-2bfb-40ef-9406-c807122d1023",
+      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
+      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4"
      ]
     }
    },

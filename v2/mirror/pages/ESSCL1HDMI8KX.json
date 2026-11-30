@@ -21,7 +21,7 @@
   "gallery": [
    "21f771c1-cd7d-4b66-a8d2-9555a3b4ef36"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 242975,
@@ -182,12 +182,11 @@
      "productCode": "ESSCL1HDMI8K100"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 17. december",
+     "deliveryDate": "2026-12-17T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 36,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -265,7 +264,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 1193,
+     "availableQuantity": 1132,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -344,7 +343,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 597,
+     "availableQuantity": 578,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -423,7 +422,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 357,
+     "availableQuantity": 348,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -502,7 +501,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 152,
+     "availableQuantity": 150,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -523,48 +522,41 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "ESSCL1HDMI8KX betragtes generelt som et pålideligt HDMI-kabel, der leverer stabil billed- og lydoverførsel uden besvær. Anmeldelserne beskriver en klar, fyldig og omsluttende TV-lyd samt problemfri overførsel i høj opløsning uden synligt kvalitetstab. Forholdet mellem pris og kvalitet vurderes oftest som godt, selv om nogle synes, at prisen er høj, og bemærker begrænsede længdemuligheder eller lejlighedsvis forsinket aktivering af højttalerne.",
+   "summary": "ESSCL1HDMI8KX roses bredt som et pålideligt HDMI-kabel i god kvalitet, der fungerer problemfrit og leverer stabil billed- og lydoverførsel. Forbindelsen føles ren og kapabel med en fyldig, klar lyd og problemfri transmission i høj opløsning til TV, gaming og professionelt udstyr. Den gode værdi og solide kvalitet gør kablet let at anbefale, selv om nogle synes, at prisen er høj, og ét setup oplevede forsinket lyd fra højttalerne.",
    "headlines": {
-    "reliable plug-and-play operation": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som problemfrit og fungerende præcis som forventet.",
-     "simpleTitle": "Pålidelig plug-and-play-drift",
+    "reliable, trouble-free connections": {
+     "sentimentAnalysis": "Kablet fungerer konsekvent som tiltænkt uden forbindelsesproblemer eller forsinkelse, også med krævende udstyr.",
+     "simpleTitle": "Pålidelige, problemfri forbindelser",
      "bias": "positive",
-     "key": "reliable_operation",
-     "groupId": "b10c83c1-4ee5-4c76-82dc-52cf4f68eb73"
+     "key": "reliable",
+     "groupId": "6b511f73-e350-41e6-9ed0-8ec9ef54b05b"
     },
-    "strong high-resolution picture and sound transmission": {
-     "sentimentAnalysis": "Anmeldelserne roser den störingsfri HDMI-overførsel, det rene billede og den klare lyd samt den gode ydeevne med krævende udstyr i høj opløsning.",
-     "simpleTitle": "Stabil billed- og lydoverførsel i høj opløsning",
+    "clear, immersive picture and sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver god TV-lyd samt fejlfri billed- og lydoverførsel uden synlige kvalitetstab, også ved høj opløsning og opdateringshastighed.",
+     "simpleTitle": "Klar, medrivende billed- og lydkvalitet",
      "bias": "positive",
-     "key": "transmission_quality",
-     "groupId": "b10c83c1-4ee5-4c76-82dc-52cf4f68eb73"
+     "key": "clear_av",
+     "groupId": "38db0cf7-3db5-4880-b7c7-9a397a771515"
     },
-    "good value for the price": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer, at kablets kvalitet er passende eller god i forhold til prisen.",
-     "simpleTitle": "God værdi for pengene",
+    "good value for the quality": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer, at kablet har en fair pris eller god værdi i forhold til kvalitet og ydeevne.",
+     "simpleTitle": "God værdi for kvaliteten",
      "bias": "positive",
-     "key": "price_value",
-     "groupId": "69f73443-1ee1-428e-9596-c5cac701791d"
+     "key": "good_value",
+     "groupId": "4dbd87f4-dc88-4550-b922-401f9787668a"
     },
-    "clear, enjoyable TV audio": {
-     "sentimentAnalysis": "Flere anmeldelser forbinder kablet med god, behagelig og lyd i høj kvalitet fra TV'et.",
-     "simpleTitle": "Klar og behagelig TV-lyd",
-     "bias": "positive",
-     "key": "audio_quality",
-     "groupId": "5791f6a8-aa36-4434-abd1-ffeefdeff4c7"
-    },
-    "price feels high or offers no audible upgrade": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever begrænset værdi, fordi prisen er høj, eller fordi kablet ikke lyder anderledes end billigere alternativer.",
-     "simpleTitle": "Prisen virker høj uden hørbar merværdi",
+    "some consider the price too high": {
+     "sentimentAnalysis": "To anmeldelser kritiserer den høje pris, selv om den ene stadig mener, at prisen er det værd.",
+     "simpleTitle": "Nogle synes, prisen er for høj",
      "bias": "negative",
-     "key": "price_concerns",
-     "groupId": "69f73443-1ee1-428e-9596-c5cac701791d"
+     "key": "high_price",
+     "groupId": "4dbd87f4-dc88-4550-b922-401f9787668a"
     }
    },
    "grouping": {
-    "b10c83c1-4ee5-4c76-82dc-52cf4f68eb73": {
-     "title": "Ydeevne og forbindelse",
-     "id": "b10c83c1-4ee5-4c76-82dc-52cf4f68eb73",
+    "6b511f73-e350-41e6-9ed0-8ec9ef54b05b": {
+     "title": "Driftssikkerhed og forbindelse",
+     "id": "6b511f73-e350-41e6-9ed0-8ec9ef54b05b",
      "references": [
       "309ee5c9-8631-427f-947d-3e16e090074b",
       "9b8cb1aa-f1ae-4913-bac5-207b0a0b0e6e",
@@ -572,7 +564,6 @@
       "e51d7e6d-d59b-4bcc-9e28-99d4eaeb147d",
       "da5ce82b-f7b3-4ecb-94bf-339ec029e96d",
       "2651e3af-5a07-42bf-9992-f25d999e8aac",
-      "b889f2b0-181d-4ad1-8955-4b04c82cbfbc",
       "6015b257-c361-4a49-94a9-1f41140b0006",
       "f6a255e3-0fc3-42b8-9ed6-4deaa5baa311",
       "36df533e-cd1f-48ab-b82d-b111d5bcf616",
@@ -582,48 +573,51 @@
       "62384d12-546d-4fad-80fb-627a099f1e80",
       "0e562ec5-e7e2-4c6d-860d-f2e9734180a2",
       "88d18d46-6e5e-4459-8bc3-bd4596186a0c",
-      "bb71d7c3-15ed-4e91-b30a-9b4029fb39ff",
+      "40450f4f-7c31-4b65-8fe8-5faee4b9f32c",
       "520b9783-7ea8-491d-af34-353d1832b360",
       "9008f5df-48ac-4873-bc28-7a54f48a04b1",
-      "bed9ace7-f80a-4f58-8cff-39ec6aea483e"
+      "b082df73-0003-4d84-8b7a-f7683f8c880d"
      ]
     },
-    "5791f6a8-aa36-4434-abd1-ffeefdeff4c7": {
-     "title": "Billed- og lydkvalitet",
-     "id": "5791f6a8-aa36-4434-abd1-ffeefdeff4c7",
+    "38db0cf7-3db5-4880-b7c7-9a397a771515": {
+     "title": "Billed- og lydoverførsel",
+     "id": "38db0cf7-3db5-4880-b7c7-9a397a771515",
      "references": [
       "309ee5c9-8631-427f-947d-3e16e090074b",
       "9a7dfc97-2929-4a2a-aa96-385522c41e49",
+      "ec04c4d2-5e11-40e5-a76d-7b2e52fc234b",
       "5d8bfdd7-eee0-4d33-9b86-3325197ceced",
       "b889f2b0-181d-4ad1-8955-4b04c82cbfbc",
+      "e05edbbc-2bd8-45e7-b112-6cd1813414d4",
       "acdf69de-306c-4422-9232-319d34973cd4",
       "bb71d7c3-15ed-4e91-b30a-9b4029fb39ff",
-      "e05edbbc-2bd8-45e7-b112-6cd1813414d4"
+      "520b9783-7ea8-491d-af34-353d1832b360",
+      "bed9ace7-f80a-4f58-8cff-39ec6aea483e"
      ]
     },
-    "69f73443-1ee1-428e-9596-c5cac701791d": {
+    "4dbd87f4-dc88-4550-b922-401f9787668a": {
      "title": "Pris og værdi",
-     "id": "69f73443-1ee1-428e-9596-c5cac701791d",
+     "id": "4dbd87f4-dc88-4550-b922-401f9787668a",
      "references": [
-      "6e110925-5aa8-4ea9-b9a2-a88680a3dd88",
       "24f26d5f-b5e6-4ebc-aaef-30b5c8b03619",
       "1030a650-fd8f-4a98-89d2-02fa3ee04de4",
       "f823782d-5aa7-4b22-b09f-f464abd09456",
       "3110e7bd-0358-4c0c-8aa1-070cb0e8792a",
       "bed9ace7-f80a-4f58-8cff-39ec6aea483e",
-      "2acc2572-a1a5-48c3-81d7-ba0d6637f0fc"
+      "2acc2572-a1a5-48c3-81d7-ba0d6637f0fc",
+      "6e110925-5aa8-4ea9-b9a2-a88680a3dd88"
      ]
     }
    },
-   "rating": 4.74050632911392,
-   "count": 158,
-   "reviewCount": 58,
+   "rating": 4.73291925465838,
+   "count": 161,
+   "reviewCount": 60,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 7,
-    "4": 20,
-    "5": 129
+    "4": 22,
+    "5": 130
    }
   },
   "brandName": "Essentials",

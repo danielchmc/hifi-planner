@@ -119,8 +119,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
-     "availableQuantity": 138,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 59,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -144,53 +144,44 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSH2X er en meget effektiv pladebørste, som hurtigt fjerner støv og er nem at bruge før afspilning. De fine børster og fløjlsstriben virker skånsomme mod pladerne, mens den samlede ydeevne giver en varm, ren og omsluttende lytteoplevelse. Mindre kritikpunkter er et lidt klodset design og i ét tilfælde for skarpe børster, som angiveligt lavede ridser.",
+   "summary": "Denne praktiske pladebørste roses bredt for at gøre sit arbejde effektivt, hurtigt fjerne støv fra vinyl og holde pladerne klar til afspilning. Børsten er generelt nem at bruge og giver god værdi for pengene, mens velholdte plader understøtter en varm, klar og medrivende lytteoplevelse. Enkelte anmeldelser kritiserer det uhåndterlige design, mens én anmeldelse fortæller, at børsterne kan ridse pladerne og lyde skarpt under brug.",
    "headlines": {
-    "works well for regular vinyl care": {
-     "sentimentAnalysis": "Børsten anses for effektiv og sikker til hyppig pladevedligeholdelse.",
-     "simpleTitle": "Velegnet til regelmæssig pladepleje",
+    "effectively removes dust from records": {
+     "sentimentAnalysis": "Børsten roses for hurtigt at fjerne støv og holde vinylen ren før afspilning.",
+     "simpleTitle": "Fjerner effektivt støv fra plader",
      "bias": "positive",
-     "key": "cleaning",
-     "groupId": "4504695e-fb34-4ba6-aaf0-8ac7e5929ebd"
+     "key": "cleaning_effectiveness",
+     "groupId": "3fdf25ef-8c22-4766-a73c-42956e5f7921"
     },
-    "quickly removes dust from records": {
-     "sentimentAnalysis": "Børsten roses for effektivt og øjeblikkeligt at fjerne støv.",
-     "simpleTitle": "Fjerner hurtigt støv fra plader",
-     "bias": "positive",
-     "key": "cleaning",
-     "groupId": "4504695e-fb34-4ba6-aaf0-8ac7e5929ebd"
-    },
-    "design feels awkward": {
-     "sentimentAnalysis": "Nogle brugere finder børstens design upraktisk trods acceptabel funktion.",
-     "simpleTitle": "Designet virker klodset",
+    "the design feels awkward to handle": {
+     "sentimentAnalysis": "Flere anmeldelser synes, at det fysiske design eller håndteringen er mindre praktisk, selv om børsten fungerer tilfredsstillende.",
+     "simpleTitle": "Designet er uhåndterligt",
      "bias": "negative",
-     "key": "usability",
-     "groupId": "e0dfc0c6-da1e-4984-9feb-0473406c3a11"
+     "key": "awkward_design",
+     "groupId": "94708eac-4bb7-4043-97ab-e113a388b029"
     }
    },
    "grouping": {
-    "4504695e-fb34-4ba6-aaf0-8ac7e5929ebd": {
-     "title": "Rengøringsevne",
-     "id": "4504695e-fb34-4ba6-aaf0-8ac7e5929ebd",
+    "3fdf25ef-8c22-4766-a73c-42956e5f7921": {
+     "title": "Rengøringseffekt",
+     "id": "3fdf25ef-8c22-4766-a73c-42956e5f7921",
      "references": [
       "f7fd5359-cbac-44bc-bf36-978da594c3bd",
-      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0",
-      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
+      "07535321-69b3-420d-9f41-1df70556e77f",
       "3e6cb399-db00-4ff5-976e-7c7d005d438b",
       "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
-      "2d300419-d18d-42c1-9e6c-aeac1a604e14",
+      "ee1619b7-3707-4432-be66-245bfba34346",
       "093f9726-d462-43da-8535-54172da5b42a",
       "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
       "eabec193-0600-41d5-9881-d1772cf28e62",
       "a753d7c3-7979-4c1c-93cc-d5168f82ce87"
      ]
     },
-    "e0dfc0c6-da1e-4984-9feb-0473406c3a11": {
-     "title": "Brugervenlighed og design",
-     "id": "e0dfc0c6-da1e-4984-9feb-0473406c3a11",
+    "94708eac-4bb7-4043-97ab-e113a388b029": {
+     "title": "Design og håndtering",
+     "id": "94708eac-4bb7-4043-97ab-e113a388b029",
      "references": [
-      "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
-      "d512d611-f7bc-4e45-87b1-0a9a853121f6",
+      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
       "61dbe3fc-fba9-410d-9761-2226d8067ee3",
       "7ab86473-8560-4d3f-bee7-10a443e2b3e9"
      ]
