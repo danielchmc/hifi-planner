@@ -696,8 +696,8 @@
   "Admin code": "Beheerderscode",
   "Wrong code": "Verkeerde code",
   "Unlock admin": "Beheer ontgrendelen",
-  "Admins can edit products, create Shortcuts and publish them to all shops.": "Beheerders kunnen producten bewerken, snelkoppelingen maken en publiceren naar alle winkels.",
-  "Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publiceren commit de catalogus en snelkoppelingen naar de GitHub-repository die deze site host. Maak een fine-grained personal access token met \"Contents: Read and write\" voor die ene repository. Het token wordt alleen in deze browser bewaard.",
+  "Admins can edit products and publish them to all shops.": "Beheerders kunnen producten bewerken en publiceren naar alle winkels.",
+  "Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publiceren commit de catalogus naar de GitHub-repository die deze site host. Maak een fine-grained personal access token met \"Contents: Read and write\" voor die ene repository. Het token wordt alleen in deze browser bewaard.",
   "Folder in repo": "Map in repo",
   "Empty if the app is in the repo root": "Leeg als de app in de root staat",
   "Testing…": "Testen…",
@@ -774,7 +774,7 @@
   "Select a card and press Replace, or drop another product on top of it. Cables stay connected to the matching ports.": "Selecteer een kaart en klik op Vervangen, of sleep er een ander product op. De kabels blijven op de passende poorten zitten.",
   "Right-click for everything": "Rechtsklikken voor alles",
   "Right-click a card, a wire or the empty canvas to see every action with its keyboard shortcut. Double-click a product image to show it full screen, for example the rear panel.": "Klik met de rechtermuisknop op een kaart, een draad of het lege canvas om elke actie met de sneltoets te zien. Dubbelklik op een productafbeelding om hem schermvullend te tonen, bijv. het achterpaneel.",
-  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu. Filer → New project… clears the canvas (and can be undone).": "Niet genoeg ruimte op één A4-pagina? Maak hier alle kaarten kleiner, zoals een zoommenu. Bestand → Nieuw project… maakt het canvas leeg (en kan ongedaan worden gemaakt).",
+  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu.": "Niet genoeg ruimte op één A4-pagina? Maak hier alle kaarten kleiner, zoals een zoommenu.",
   "Ready-made systems. Click or drag one onto the canvas and adjust from there.": "Kant-en-klare systemen. Klik erop of sleep er een naar het canvas en pas het daar aan.",
   "The A4 page": "De A4-pagina",
   "This frame is the printed page. Keep the system inside it. Add more pages with the + on the right, and switch portrait/landscape in the top bar.": "Dit kader is de afgedrukte pagina. Houd het systeem erbinnen. Voeg meer pagina's toe met de + rechts, en wissel staand/liggend in de bovenbalk.",
@@ -1100,5 +1100,12 @@
   "Not saved in the project": "Niet opgeslagen in het project",
   "\"{}\" is already open in a tab": "\"{}\" is al open in een tabblad",
   "Opened \"{}\" in a new tab": "\"{}\" geopend in een nieuw tabblad",
-  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "De browseropslag is vol: de andere tabbladen komen na herladen niet terug. Sla ze op als projecten."
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "De browseropslag is vol: de andere tabbladen komen na herladen niet terug. Sla ze op als projecten.",
+  "\"{}\" has not been saved as a project. Save it before it is closed?": "‘{}’ is niet als project opgeslagen. Opslaan voordat het wordt gesloten?",
+  "This proposal has not been saved. Save it before it is closed?": "Deze offerte is niet opgeslagen. Opslaan voordat ze wordt gesloten?",
+  "Save proposal?": "Offerte opslaan?",
+  "If you don't save, the work is lost.": "Als je niet opslaat, gaat het werk verloren.",
+  "Save…": "Opslaan…",
+  "Not saved as a project yet (Ctrl+S)": "Nog niet als project opgeslagen (Ctrl+S)",
+  "Not saved": "Niet opgeslagen"
 };

@@ -696,8 +696,8 @@
   "Admin code": "Admin-kod",
   "Wrong code": "Fel kod",
   "Unlock admin": "Lås upp admin",
-  "Admins can edit products, create Shortcuts and publish them to all shops.": "Admins kan redigera produkter, skapa genvägar och publicera dem till alla butiker.",
-  "Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publicering committar katalogen och genvägarna till GitHub-repositoryt som hostar sidan. Skapa en fine-grained personal access token med \"Contents: Read and write\" för just det repositoryt. Token sparas bara i den här webbläsaren.",
+  "Admins can edit products and publish them to all shops.": "Admins kan redigera produkter och publicera dem till alla butiker.",
+  "Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publicering committar katalogen till GitHub-repositoryt som hostar sidan. Skapa en fine-grained personal access token med \"Contents: Read and write\" för just det repositoryt. Token sparas bara i den här webbläsaren.",
   "Folder in repo": "Mapp i repo",
   "Empty if the app is in the repo root": "Tomt om appen ligger i roten",
   "Testing…": "Testar…",
@@ -774,7 +774,7 @@
   "Select a card and press Replace, or drop another product on top of it. Cables stay connected to the matching ports.": "Markera ett kort och tryck Byt ut, eller släpp en annan produkt ovanpå det. Kablarna sitter kvar på de matchande portarna.",
   "Right-click for everything": "Högerklicka för allt",
   "Right-click a card, a wire or the empty canvas to see every action with its keyboard shortcut. Double-click a product image to show it full screen, for example the rear panel.": "Högerklicka på ett kort, en kabel eller den tomma arbetsytan för att se alla åtgärder med kortkommandon. Dubbelklicka på en produktbild för att visa den i helskärm, t.ex. bakpanelen.",
-  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu. Filer → New project… clears the canvas (and can be undone).": "Inte tillräckligt med plats på en A4-sida? Gör alla kort mindre här, som en zoommeny. Arkiv → Nytt projekt… tömmer arbetsytan (och kan ångras).",
+  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu.": "Inte tillräckligt med plats på en A4-sida? Gör alla kort mindre här, som en zoommeny.",
   "Ready-made systems. Click or drag one onto the canvas and adjust from there.": "Färdiga system. Klicka eller dra ett in på arbetsytan och justera därifrån.",
   "The A4 page": "A4-sidan",
   "This frame is the printed page. Keep the system inside it. Add more pages with the + on the right, and switch portrait/landscape in the top bar.": "Den här ramen är den utskrivna sidan. Håll systemet innanför den. Lägg till fler sidor med + till höger och byt stående/liggande i toppfältet.",
@@ -1100,5 +1100,12 @@
   "Not saved in the project": "Inte sparat i projektet",
   "\"{}\" is already open in a tab": "\"{}\" är redan öppet i en flik",
   "Opened \"{}\" in a new tab": "Öppnade \"{}\" i en ny flik",
-  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Webbläsarens lagring är full: de andra flikarna kommer inte tillbaka efter en omladdning. Spara dem som projekt."
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Webbläsarens lagring är full: de andra flikarna kommer inte tillbaka efter en omladdning. Spara dem som projekt.",
+  "\"{}\" has not been saved as a project. Save it before it is closed?": "”{}” har inte sparats som ett projekt. Vill du spara det innan det stängs?",
+  "This proposal has not been saved. Save it before it is closed?": "Den här offerten har inte sparats. Vill du spara den innan den stängs?",
+  "Save proposal?": "Spara offerten?",
+  "If you don't save, the work is lost.": "Om du inte sparar går arbetet förlorat.",
+  "Save…": "Spara …",
+  "Not saved as a project yet (Ctrl+S)": "Inte sparad som projekt än (Ctrl+S)",
+  "Not saved": "Inte sparad"
 };

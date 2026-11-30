@@ -696,8 +696,8 @@
   "Admin code": "Ylläpitokoodi",
   "Wrong code": "Väärä koodi",
   "Unlock admin": "Avaa ylläpito",
-  "Admins can edit products, create Shortcuts and publish them to all shops.": "Ylläpitäjät voivat muokata tuotteita, luoda pikavalintoja ja julkaista ne kaikkiin myymälöihin.",
-  "Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Julkaisu tekee commitin luettelosta ja pikavalinnoista sivustoa isännöivään GitHub-repositorioon. Luo fine-grained personal access token oikeudella \"Contents: Read and write\" juuri tähän repositorioon. Token tallennetaan vain tähän selaimeen.",
+  "Admins can edit products and publish them to all shops.": "Ylläpitäjät voivat muokata tuotteita ja julkaista ne kaikkiin myymälöihin.",
+  "Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Julkaisu tekee commitin luettelosta sivustoa isännöivään GitHub-repositorioon. Luo fine-grained personal access token oikeudella \"Contents: Read and write\" juuri tähän repositorioon. Token tallennetaan vain tähän selaimeen.",
   "Folder in repo": "Kansio repossa",
   "Empty if the app is in the repo root": "Tyhjä, jos sovellus on juuressa",
   "Testing…": "Testataan…",
@@ -774,7 +774,7 @@
   "Select a card and press Replace, or drop another product on top of it. Cables stay connected to the matching ports.": "Valitse kortti ja paina Vaihda tai pudota toinen tuote sen päälle. Kaapelit pysyvät sopivissa liitännöissä.",
   "Right-click for everything": "Hiiren oikea kaikkeen",
   "Right-click a card, a wire or the empty canvas to see every action with its keyboard shortcut. Double-click a product image to show it full screen, for example the rear panel.": "Napsauta hiiren oikealla korttia, johtoa tai tyhjää työaluetta nähdäksesi kaikki toiminnot pikanäppäimineen. Kaksoisnapsauta tuotekuvaa näyttääksesi sen koko näytöllä, esim. takapaneelin.",
-  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu. Filer → New project… clears the canvas (and can be undone).": "Eikö yhdelle A4-sivulle mahdu? Pienennä kaikkia kortteja tästä, kuin zoomausvalikolla. Tiedosto → Uusi projekti… tyhjentää työalueen (voidaan kumota).",
+  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu.": "Eikö yhdelle A4-sivulle mahdu? Pienennä kaikkia kortteja tästä, kuin zoomausvalikolla.",
   "Ready-made systems. Click or drag one onto the canvas and adjust from there.": "Valmiita järjestelmiä. Napsauta tai vedä yksi työalueelle ja muokkaa siitä.",
   "The A4 page": "A4-sivu",
   "This frame is the printed page. Keep the system inside it. Add more pages with the + on the right, and switch portrait/landscape in the top bar.": "Tämä kehys on tulostettava sivu. Pidä järjestelmä sen sisällä. Lisää sivuja oikealla olevalla +:lla ja vaihda pysty/vaaka yläpalkissa.",
@@ -1100,5 +1100,12 @@
   "Not saved in the project": "Ei tallennettu projektiin",
   "\"{}\" is already open in a tab": "\"{}\" on jo auki välilehdessä",
   "Opened \"{}\" in a new tab": "Avattiin \"{}\" uudessa välilehdessä",
-  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Selaimen tallennustila on täynnä: muut välilehdet eivät palaa uudelleenlatauksen jälkeen. Tallenna ne projekteina."
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Selaimen tallennustila on täynnä: muut välilehdet eivät palaa uudelleenlatauksen jälkeen. Tallenna ne projekteina.",
+  "\"{}\" has not been saved as a project. Save it before it is closed?": "”{}” ei ole tallennettu projektiksi. Tallennetaanko ennen sulkemista?",
+  "This proposal has not been saved. Save it before it is closed?": "Tätä tarjousta ei ole tallennettu. Tallennetaanko ennen sulkemista?",
+  "Save proposal?": "Tallennetaanko tarjous?",
+  "If you don't save, the work is lost.": "Jos et tallenna, työ menetetään.",
+  "Save…": "Tallenna…",
+  "Not saved as a project yet (Ctrl+S)": "Ei vielä tallennettu projektiksi (Ctrl+S)",
+  "Not saved": "Ei tallennettu"
 };

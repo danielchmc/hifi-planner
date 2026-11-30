@@ -825,7 +825,6 @@
       if (pr.length) selbar.append(btn('tag', pr[0].np ? t('Not priced', 'Ikke i pris') : t('In price list', 'I prislisten'), C.togglePriced, pr[0].np ? '.off' : '.on'));
       if (!(one && (one.kind === 'prices' || one.kind === 'plan' || one.kind === 'legend'))) selbar.append(btn('copy', t('Duplicate', 'Dublér'), C.duplicateSelection));
       if (ids.filter((id) => store.item(id).kind === 'product').length >= 2) selbar.append(btn('wand', t('Connect automatically (Alt+W)', 'Forbind automatisk (Alt+W)'), C.autoConnect));
-      if (HP.isAdmin() && ids.some((id) => store.item(id).kind === 'product')) selbar.append(btn('bolt', t('Save as Shortcut', 'Gem som genvej'), () => HP.editor.saveShortcut()));
       if (!(one && one.kind === 'plan')) selbar.append(btn('trash', t('Delete', 'Slet'), C.deleteSelection, '.danger'));
     }
     selbar.hidden = !anchor;
@@ -1784,7 +1783,6 @@
           add(allHid ? t('Show', 'Vis') : t('Hide', 'Skjul'), '', allHid ? 'eye' : 'eyeoff', () => C.setHidden(ids, !allHid), { note: allHid ? '' : t('show again in Overview', 'vis igen i Oversigt') }); }
         if (full) add(t('Bring to front', 'Placér forrest'), ']', 'up', () => C.order(true));
         if (full) add(t('Send to back', 'Placér bagerst'), '[', 'down', () => C.order(false));
-        if (full && admin && ids.some((id) => store.item(id).kind === 'product')) add(t('Save as Shortcut…', 'Gem som genvej…'), '', 'bolt', () => HP.editor.saveShortcut());
         add(t('Delete', 'Slet'), 'Del', 'trash', C.deleteSelection, { danger: true });
       }
       M.push('sep');

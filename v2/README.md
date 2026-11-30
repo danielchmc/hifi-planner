@@ -18,13 +18,13 @@ Rebuild of HiFi Planner as a static web app. No build step and no dependencies: 
 | `js/site.js` | Everything about hifiklubben.dk: image URLs, product-page parser, type → category map, port suggestions, Bluetooth/WiFi, colour swatches (used by the app and the sync) |
 | `js/i18n/*.js` | Norwegian, Swedish, Dutch, German and Finnish texts, keyed by the English text (see Languages) |
 | `js/core.js` | Storage, text helper (Danish and English in the code, other languages from `js/i18n/`), icons, modal/toast, catalogue with admin drafts, document store with undo/redo |
-| `js/canvas.js` | Canvas: pan/zoom, A4 pages, cards, wires, selection, replace, Shortcuts, CI mode, print |
+| `js/canvas.js` | Canvas: pan/zoom, A4 pages, cards, wires, selection, replace, copy/paste, CI mode, print |
 | `js/panels.js` | Top bar, sidebar, cable picker, replace picker, projects, help, settings, login |
-| `js/editor.js` | Product Editor, Shortcut saving, publishing to GitHub |
+| `js/editor.js` | Product Editor, publishing to GitHub |
 | `js/tour.js` | Guided walkthrough |
 | `data/config.js` | Shop numbers, admin code, GitHub target, support phone, feedback link |
 | `data/products.js` | The catalogue as it was at the switch to the generated catalogue; no longer used or written (kept for rollback) |
-| `data/templates.js` | Shortcuts (written by Publish) |
+| `data/templates.js` | Shortcuts (no longer used since 2026-11-30) |
 | `data/price-sync.js` | Date and result of the last catalogue sync |
 | `data/site-details.js` | Product-page data per website product: gallery, connection specs, availability (admins only) |
 | `data/site-new.js` | Website products not in HiFi Planner, mostly accessories (admins only) |
@@ -40,7 +40,7 @@ Rebuild of HiFi Planner as a static web app. No build step and no dependencies: 
 ## Admin
 
 1. Settings (gear) → Admin → enter the admin code from `data/config.js` (`hifi-admin` until you change it).
-2. **Product Editor** creates, edits, duplicates and deletes products and cables. **Save as Shortcut** stores the canvas or selection as a template.
+2. **Product Editor** creates, edits, duplicates and deletes products and cables.
 3. Changes are drafts on that PC until **Publish**. Publish commits `data/own.js` (the master), `build/app-products.js` (so shops see the change at once, until the next hourly build regenerates it), `data/templates.js`, `data/site-ignore.js` and any uploaded images to the GitHub repository. Shops get them a few minutes later on reload. For products that follow the website, price, discount and colours are read-only in the Editor: they come from hifiklubben.dk every hour.
 4. Publishing needs a GitHub fine-grained personal access token with *Contents: Read and write* on the `hifi-planner` repository only. Paste it under Settings → Admin. It is stored in that browser only.
 
@@ -50,13 +50,9 @@ The admin code only hides the admin tools; it is visible in the page source like
 
 Login is two steps: the shop number, then the seller's own number (5–7 digits). Shop numbers on the list in `data/config.js` are known; a valid shop number that is not on the list can be created on the spot (*Butik … er ikke på listen endnu* → *Opret butik*, then the shop's details), and is then known on that PC. Anything else gets "Ukendt butiksnummer", as before. A created shop sends the event *Ny butik oprettet* (number and name) to the statistics, so a real one can be added to the list in `data/config.js`. The first time a shop is used on a PC, staff enter the shop's name, email and phone; the first time a seller number is used, its owner enters their name. Both are stored in that browser only. The A4 footer prints the shop's details and "Your adviser: <seller name>". The top bar shows the signed-in seller's initials; click them for a menu that starts with the shop's sellers on this PC (*Sælgere i Amagerbrogade*): click a name to switch to them at once (a toast says *Logget ind som …*; the signed-in seller is ticked), or *Anden sælger…* for the login screen (a seller number not on the list, or removing a seller from the PC). On tablets the same list is in ⋯. Only sellers who have logged in on this PC are listed: they are kept in this browser, not on a server. Switching from the menu never counts as having seen the statistics notice; that stays with the login screen. Sellers already used on the PC are listed for one-click login and can be removed there.
 
-## Shortcuts
+## Shortcuts (removed 2026-11-30)
 
-An admin saves the canvas (or the selection) as a Shortcut; Publish shares it with all shops. A Shortcut keeps everything on the canvas except the floor plan image: product cards (colour, front/back, left out of the price list), text boxes, marks with their letters, symbols, rooms, cable runs with their cable, the legend, the price list and the connections. It also keeps the drawing's settings: card size, CI mode, mark size, scale, A4 orientation and pages (`s` in the template).
-
-- **On an empty canvas** (nothing drawn yet; a floor plan, legend or price list on its own does not count) the Shortcut goes back exactly where it was on the page, whether clicked or dragged in, and applies the settings. A scale already set for the floor plan is kept, and so is the orientation of a page that has a floor plan.
-- **On a drawing in progress** the Shortcut only adds its items, at the drop point or in the middle, and the drawing keeps its own settings. A second legend or price list is not added.
-- Shortcuts saved before this change (no `s`) contain only products, text, marks and connections, and no settings or page position: re-save them to get those. Copy/paste never changes settings and always pastes under the pointer.
+The sidebar's **Genveje** tab (admins' saved systems to click or drag in) is gone, as it was not needed; so are *Gem som genvej* on the selection bar and in the right-click menu, its tour step and help line. The sidebar has two tabs: **Produkter** and **Generisk** (no icon, like Produkter). The engine is kept because copy/paste uses it (`C.insertTemplate`), and `data/templates.js` and its publishing in `js/editor.js` are left as they were, unused.
 
 ## CI mode: marks on a floor plan
 
@@ -360,7 +356,9 @@ Several projects can be open at once, in tabs under the top bar, like a browser.
 - **Click a tab** to switch, or **Alt+PageUp / Alt+PageDown**. Each tab keeps its own drawing, floor plan, undo history and view (pan and zoom).
 - **Opening a project** from Filer goes into a new tab, unless the current tab is empty or already that project. A project that is already open in another tab is switched to rather than opened twice.
 - Importing a file and opening a share link (`#d=`) also go into a new tab when the current one has something on it.
-- A dot on a tab means unsaved changes. **×** (or a middle click) closes a tab; with unsaved changes you are asked first (Gem / Gem ikke / Annuller). Closing the last tab leaves one empty tab.
+- A dot on a tab (and next to the name in the top bar) means work that is not saved: changes since the project was last saved, **or a drawing that was never saved as a project at all**, named or not. **×** (or a middle click) closes a tab. Closing the last tab leaves one empty tab.
+- **Nothing is closed or replaced without asking (2026-11-30).** Whenever work that is not saved would go, the question *Gem ændringer?* (a project) or *Gem tilbuddet?* (never saved) comes first, with Annuller / Gem ikke / Gem. *Gem…* on a never-saved drawing opens the Gem tilbud window; the tab closes only once it is saved there (cancelling the window keeps the tab). This covers closing a tab (a hidden tab is shown first, so you see what you are asked about), opening a project or an older version into the tab, Ryd lærredet and Skift butik. An empty canvas, or a project with no changes, closes without a question.
+- Closing the browser tab or window, or reloading, while any tab has work that is not saved brings up the browser's own *Leave site?* question (its text is the browser's, not ours). The tabs would normally come back, but not in a private window, after the browser's data is cleared, or on another computer. Changing the language does not ask, because the tabs come straight back.
 - Tabs and their drawings are remembered in this browser (`hp2.tabs`; floor plans of inactive tabs in `hp2.tabplan.<id>`), so they come back after a reload. Tabs are per browser, not shared between devices.
 - `store.snap()` / `store.swap(s)` in `js/core.js`; `Pn.newTab`, `Pn.openDoc`, `Pn.tabTo`, `Pn.tabStep`, `Pn.closeTab` in `js/panels.js`.
 

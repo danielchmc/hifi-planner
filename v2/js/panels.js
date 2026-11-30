@@ -1,4 +1,4 @@
-/* HiFi Planner v2 — app shell: top bar, sidebar (products + Shortcuts), pickers, projects, help, settings, login. */
+/* HiFi Planner v2 — app shell: top bar, sidebar (products + generic devices), pickers, projects, help, settings, login. */
 (function () {
   const HP = window.HP, { h, t, store, catalog: cat, ports: P, icon, LS } = HP;
   const Pn = (HP.panels = {});
@@ -90,7 +90,7 @@
 
   /* ---------- sidebar ---------- */
   function buildSidebar() {
-    let tab = LS.get('tab', 'products'), group = '', sub = '', shown = 0, rows = [], hits = [];
+    let tab = ['products', 'generic'].includes(LS.get('tab')) ? LS.get('tab') : 'products', group = '', sub = '', shown = 0, rows = [], hits = [];
     const flags = { sale: false, bt: false, wifi: false };
     const PER = 30; // rows built per step: more are added as the list scrolls near its end, so only rows (and thumbnails) in reach load
     const search = h('input#sb-search', { type: 'search', placeholder: t('Search name, brand, SKU, colour, port…', 'Søg navn, brand, SKU, farve, port…'), oninput: () => { filter(); },
@@ -128,11 +128,10 @@
     const count = h('span.count');
     const list = h('.plist#sb-list');
     const more = h('.more'); // sentinel at the end of the list: when it scrolls into view the next rows are added
-    const scList = h('.sclist');
     const tabs = h('.tabs', null,
       h('button', { data: { tab: 'products' }, onclick: () => setTab('products') }, t('Products', 'Produkter')),
-      h('button#tab-shortcuts', { data: { tab: 'shortcuts' }, onclick: () => setTab('shortcuts') }, icon('bolt', 14), t('Shortcuts', 'Genveje')),
-      h('button#tab-generic', { data: { tab: 'generic' }, title: t('Generic devices: the customer\'s own gear, or something we do not sell', 'Generiske enheder: kundens eget udstyr, eller noget vi ikke sælger'), onclick: () => setTab('generic') }, icon('package', 14), t('Generic', 'Generisk')));
+      h('button#tab-generic', { data: { tab: 'generic' }, title: t('Generic devices: the customer\'s own gear, or something we do not sell', 'Generiske enheder: kundens eget udstyr, eller noget vi ikke sælger'), onclick: () => setTab('generic') }, t('Generic', 'Generisk')));
+    // (Genveje, the admins' saved systems, was a third tab until 2026-11-30: removed, as it was not needed)
     /* Generisk (2026-11-28): the generic devices (js/generic.js) as tiles by group, for the customer's own TV, a game console, an
        old amplifier… Click adds one (next to the selected card), drag places it, dropped on a port it is wired. Never priced. */
     const genList = h('.genlist');
@@ -149,10 +148,9 @@
     const prodPane = h('.pane', null, h('.filters', null, h('.searchbox', null, icon('search', 15), search, katBtn), h('.selrow.slim', null, grpSel, subSel, selX)),
       h('.listhead', null, count, sortSel), list);
     list.title = matchMedia('(pointer: coarse)').matches ? t('Tap to add · hold to drag', 'Tryk for at tilføje · hold for at trække') : t('Drag onto canvas, or click', 'Træk ind på lærredet, eller klik');
-    const scPane = h('.pane', null, scList);
-    const el = h('aside#sidebar', null, h('button.icon-btn.drawer-x', { title: t('Close', 'Luk'), onclick: () => Pn.drawer(false) }, icon('x')), tabs, prodPane, scPane, genPane);
+    const el = h('aside#sidebar', null, h('button.icon-btn.drawer-x', { title: t('Close', 'Luk'), onclick: () => Pn.drawer(false) }, icon('x')), tabs, prodPane, genPane);
 
-    function setTab(x) { tab = x; LS.set('tab', x); tabs.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.tab === x)); prodPane.hidden = x !== 'products'; scPane.hidden = x !== 'shortcuts'; genPane.hidden = x !== 'generic'; }
+    function setTab(x) { tab = x; LS.set('tab', x); tabs.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.tab === x)); prodPane.hidden = x !== 'products'; genPane.hidden = x !== 'generic'; }
     function fillSelects() {
       const keepBrand = brandSel.value;
       brandSel.textContent = ''; brandSel.append(h('option', { value: '' }, t('All brands', 'Alle brands')));
@@ -279,27 +277,8 @@
     const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && shown < hits.length) addRows(); }, { root: list, rootMargin: '0px 0px 400px 0px' }) : null;
     if (io) io.observe(more);
     else list.addEventListener('scroll', () => { if (shown < hits.length && list.scrollTop + list.clientHeight > list.scrollHeight - 400) addRows(); });
-    function buildShortcuts() {
-      scList.textContent = '';
-      if (HP.isAdmin()) scList.append(h('button.btn.block', { onclick: () => HP.editor.saveShortcut() }, icon('plus', 14), t('Save canvas / selection as Shortcut', 'Gem lærred / markering som genvej')));
-      if (!cat.templates.length) scList.append(h('.empty', null, t('No Shortcuts yet. An admin can save a system from the canvas as a Shortcut.', 'Ingen genveje endnu. En admin kan gemme et system fra lærredet som genvej.')));
-      cat.templates.forEach((tp) => {
-        const ids = [...new Set(tp.items.map((i) => (i.kind === 'product' ? i.pid : i.kind === 'mark' && i.k[0] !== '@' ? i.k : null)).filter(Boolean))];
-        const prods = ids.map((id) => cat.get(id)).filter(Boolean), nMarks = tp.items.filter((i) => i.kind === 'mark').length, nRooms = tp.items.filter((i) => i.kind === 'zone').length;
-        const card = h('.sc', null,
-          h('.sc-thumbs', null, prods.slice(0, 4).map((p) => HP.imgEl((p.img || [])[0] || '', 'thumb'))),
-          h('.sc-name', null, tp.name), tp.desc && h('.sc-desc', null, tp.desc),
-          h('.sc-meta', null, [prods.length + ' ' + t('products', 'produkter'), (tp.conns || []).length && (tp.conns || []).length + ' ' + t('connections', 'forbindelser'),
-            nMarks && nMarks + ' ' + t('marks', 'mærker'), nRooms && nRooms + ' ' + t(nRooms === 1 ? 'room' : 'rooms', 'rum'), tp.s && tp.s.ci && 'CI'].filter(Boolean).join(' · ')),
-          HP.isAdmin() && h('.sc-admin', null,
-            h('button.icon-btn', { title: t('Rename', 'Omdøb'), onpointerdown: (e) => e.stopPropagation(), onclick: () => HP.editor.saveShortcut(tp) }, icon('edit', 14)),
-            h('button.icon-btn', { title: t('Delete', 'Slet'), onpointerdown: (e) => e.stopPropagation(), onclick: () => HP.confirm(t('Delete Shortcut "' + tp.name + '"?', 'Slet genvejen "' + tp.name + '"?'), t('Delete', 'Slet'), () => cat.removeTemplate(tp.id)) }, icon('trash', 14))));
-        card.addEventListener('pointerdown', (e) => listDrag(e, tp.name, (x, y) => inViewport(x, y) && C().insertTemplate(tp, x, y), () => { C().insertTemplate(tp); if (narrow()) Pn.drawer(false); }));
-        scList.append(card);
-      });
-    }
-    fillSelects(); buildList(); buildShortcuts(); buildGeneric(); setTab(tab);
-    HP.on('catalog', () => { fillSelects(); buildList(); buildShortcuts(); buildGeneric(); });
+    fillSelects(); buildList(); buildGeneric(); setTab(tab);
+    HP.on('catalog', () => { fillSelects(); buildList(); buildGeneric(); });
     Pn.showTab = setTab;
     Pn.focusSearch = () => { setTab('products'); search.focus(); search.select(); };
     // a key typed on the canvas starts a new search with that character (on a narrow screen the product drawer opens)
@@ -374,7 +353,7 @@
   // so the chosen language's dictionary (js/i18n/) is loaded before anything is drawn
   Pn.langMenu = () => {
     const b = [...document.querySelectorAll('#tb-seller, #tb-more')].find((e) => e.offsetParent), r = b ? b.getBoundingClientRect() : { right: innerWidth - 10, bottom: 48 };
-    HP.menu(r.right - 250, r.bottom + 4, [{ head: t('Language', 'Sprog') }].concat(HP.LANGS.map(([code, name]) => ({ label: name, on: code === HP.lang(), fn: () => { if (code === HP.lang()) return; HP.setLang(code); location.reload(); } }))), b);
+    HP.menu(r.right - 250, r.bottom + 4, [{ head: t('Language', 'Sprog') }].concat(HP.LANGS.map(([code, name]) => ({ label: name, on: code === HP.lang(), fn: () => { if (code === HP.lang()) return; HP.setLang(code); HP.leaving = true; location.reload(); } }))), b);
   };
   // the shop's sellers on this PC, for one-click switching from the avatar menu (and ⋯ on tablets)
   const initials = (nm) => (nm || '').split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase() || '?';
@@ -469,7 +448,7 @@
       const at = Pn.savedAt(), vd = Pn.versionDate(); savedLbl.hidden = !at;
       // an older version being looked at: say so, and that Gem makes it the current one
       if (vd) { savedLbl.textContent = t('Older version from {}', 'Ældre version fra {}').replace('{}', new Date(vd).toLocaleString(HP.locale(), { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })); unsavedDot.title = t('An older version: save (Ctrl+S) to make it the current one', 'En ældre version: gem (Ctrl+S) for at gøre den til den aktuelle'); }
-      else { if (at) savedLbl.textContent = t('Saved', 'Gemt') + ' ' + Pn.ago(at); unsavedDot.title = t('Changes not saved in the project (Ctrl+S)', 'Ændringer ikke gemt i projektet (Ctrl+S)'); }
+      else { if (at) savedLbl.textContent = t('Saved', 'Gemt') + ' ' + Pn.ago(at); unsavedDot.title = Pn.neverSaved() ? t('Not saved as a project yet (Ctrl+S)', 'Ikke gemt som projekt endnu (Ctrl+S)') : t('Changes not saved in the project (Ctrl+S)', 'Ændringer ikke gemt i projektet (Ctrl+S)'); }
     };
     setInterval(drawSaved, 30000);
     // old prices (more than HP.STALE_HOURS): a warning chip; campaign prices are off until a newer catalogue is loaded
@@ -478,7 +457,7 @@
     HP.on('prices', drawStale);
     const bar = h('header#topbar', null,
       h('.tb-left', null,
-        h('button.tb-btn.primary#tb-drawer', { title: t('Products and Shortcuts', 'Produkter og genveje'), onclick: () => Pn.drawer() }, icon('plus', 15), h('span', null, t('Products', 'Produkter'))),
+        h('button.tb-btn.primary#tb-drawer', { title: t('Products', 'Produkter'), onclick: () => Pn.drawer() }, icon('plus', 15), h('span', null, t('Products', 'Produkter'))),
         h('.brandmark', { title: 'HiFi Planner' }, h('img', { src: 'assets/hifi-planner-logo.png', alt: 'HiFi Planner' })),
         h('.tb-grp#tb-filegrp', null, file), sep(),
         h('.tb-grp#tb-edit', null, undo, redo, histBtn), sep(),
@@ -836,19 +815,27 @@
   const syncSaved = () => { const p = projOf(store.doc.prj); if (store.doc.prj && !p) delete store.doc.prj; savedFor = store.doc.prj; savedJSON = p ? JSON.stringify(Object.assign({}, p.doc, { prj: p.id })) : null; savedAt = p ? p.date : 0; };
   // worked out again whenever the drawing belongs to another project than last time (after Undo past opening one, or a reload)
   const fresh = () => { if (store.doc.prj !== savedFor) syncSaved(); };
-  Pn.unsaved = () => { fresh(); return !!(store.doc.prj && savedJSON && JSON.stringify(store.doc) !== savedJSON); };
+  // work that is not saved: a project's changes since its last save, or a drawing that was never saved as a project (2026-11-30)
+  const hasWork = (d) => !!(d && d.items && d.items.length);
+  Pn.unsaved = () => { fresh(); return store.doc.prj ? !!(savedJSON && JSON.stringify(store.doc) !== savedJSON) : hasWork(store.doc); };
+  Pn.neverSaved = () => { fresh(); return !store.doc.prj && hasWork(store.doc); };
   Pn.savedAt = () => { fresh(); return store.doc.prj ? savedAt : 0; };
-  /* Before the drawing is replaced (Nyt tilbud, Åbn, Importér, a version) while the open project has changes not saved in it:
-     Gem / Gem ikke / Annuller, as in desktop programs. Nothing is asked otherwise (the work is autosaved, and those all have Undo). */
+  /* Before the shown drawing is closed or replaced (closing its tab, Åbn into this tab, a version, Ryd lærredet, Skift butik) while
+     it holds work that is not saved: Gem / Gem ikke / Annuller, as in desktop programs. That is a project with changes since its
+     last save, and also a drawing that was never saved as a project, named or not (2026-11-30: before, only the first was asked).
+     Gem on a drawing without a project opens the Gem tilbud window; the drawing is closed only once it is saved there. */
   Pn.guard = (fn) => {
     if (!Pn.unsaved() || Pn.viewingVersion()) return fn(); // an older version only looked at (not changed) is nothing to save
-    const name = store.doc.name || (projOf(store.doc.prj) || {}).name || '';
-    const close = HP.modal({ title: t('Save changes?', 'Gem ændringer?'), size: 'sm',
-      // an older version that was then changed: saving makes it the current one, so the question says that
-      body: h('p', null, (versionView && versionView.prj === store.doc.prj ? t('You have changed an older version of "{}". Save it as the current version?', 'Du har ændret en ældre version af "{}". Gem den som den aktuelle version?') : t('"{}" has changes that are not saved in the project.', '"{}" har ændringer, der ikke er gemt i projektet.')).replace('{}', name)),
+    const fresh0 = Pn.neverSaved(), name = store.doc.name || (projOf(store.doc.prj) || {}).name || '';
+    const body = versionView && versionView.prj === store.doc.prj
+      ? t('You have changed an older version of "{}". Save it as the current version?', 'Du har ændret en ældre version af "{}". Gem den som den aktuelle version?') // saving makes it the current one
+      : fresh0 ? (name ? t('"{}" has not been saved as a project. Save it before it is closed?', '"{}" er ikke gemt som et projekt. Vil du gemme det, før det lukkes?') : t('This proposal has not been saved. Save it before it is closed?', 'Dette tilbud er ikke gemt. Vil du gemme det, før det lukkes?'))
+      : t('"{}" has changes that are not saved in the project.', '"{}" har ændringer, der ikke er gemt i projektet.');
+    const close = HP.modal({ title: fresh0 ? t('Save proposal?', 'Gem tilbuddet?') : t('Save changes?', 'Gem ændringer?'), size: 'sm',
+      body: h('div', null, h('p', null, body.replace('{}', name)), h('p.muted', null, t("If you don't save, the work is lost.", 'Gemmer du ikke, går arbejdet tabt.'))),
       foot: [h('button.btn', { onclick: () => close() }, t('Cancel', 'Annuller')),
-        h('button.btn', { onclick: () => { close(); fn(); } }, t("Don't save", 'Gem ikke')),
-        h('button.btn.primary', { autofocus: true, onclick: () => { close(); if (Pn.save()) fn(); } }, t('Save', 'Gem'))] });
+        h('button.btn.danger', { onclick: () => { close(); fn(); } }, t("Don't save", 'Gem ikke')),
+        h('button.btn.primary', { autofocus: true, onclick: () => { close(); if (fresh0) Pn.saveAs(fn); else if (Pn.save()) fn(); } }, fresh0 ? t('Save…', 'Gem…') : t('Save', 'Gem'))] });
   };
   // a time as "2 minutes ago" in the chosen language
   Pn.ago = (ms) => {
@@ -920,7 +907,11 @@
   } });
   Pn.importFile = () => { if (!importIn.isConnected) document.body.append(importIn); importIn.click(); }; // opens in a new tab (Pn.openDoc): nothing to save first
   // another shop: asks to save first when the open project has changes, then the sign-in starts again (the drawing stays)
-  Pn.switchShop = () => Pn.guard(() => { LS.del('shop'); LS.del('seller'); location.reload(); });
+  Pn.switchShop = () => Pn.guard(() => { LS.del('shop'); LS.del('seller'); HP.leaving = true; location.reload(); });
+  /* Closing the browser tab or window, or reloading, while a tab holds work not saved as a project: the browser's own "Leave site?"
+     question (browsers show their own text, not ours). The tabs would normally come back, but not in a private window, after the
+     browser's data is cleared, or on another computer, so it is asked as everywhere else. */
+  window.addEventListener('beforeunload', (e) => { if (HP.leaving || !Pn.anyUnsaved()) return; e.preventDefault(); e.returnValue = ''; });
   Pn.recent = (n) => projShop().sort((a, b) => b.date - a.date).slice(0, n || 5);
   HP.on('loaded', () => syncSaved());
 
@@ -940,7 +931,14 @@
   const tabDoc = (k) => (k === curTab ? store.doc : (tabs[k].snap || {}).doc || {});
   const untitled = () => t('Untitled proposal', 'Unavngivet tilbud');
   // changes not saved in the tab's project (the shown tab: as the top bar says)
-  const tabDirty = (k) => { if (k === curTab) return Pn.unsaved(); const d = tabDoc(k), p = projOf(d.prj); return !!(p && JSON.stringify(d) !== JSON.stringify(Object.assign({}, p.doc, { prj: p.id }))); };
+  const tabDirty = (k) => {
+    if (k === curTab) return Pn.unsaved() && !Pn.viewingVersion();
+    const d = tabDoc(k), p = projOf(d.prj), vv = tabs[k].vv;
+    if (!p) return hasWork(d); // never saved as a project
+    if (vv && vv.prj === p.id && vv.json === JSON.stringify(d)) return false;
+    return JSON.stringify(d) !== JSON.stringify(Object.assign({}, p.doc, { prj: p.id }));
+  };
+  Pn.anyUnsaved = () => tabs.some((tb, k) => tabDirty(k));
   const blankTab = () => !store.doc.items.length && !store.doc.prj && !store.doc.name;
   function persistTabs() {
     const list = tabs.map((tb, k) => {
@@ -997,7 +995,7 @@
       const el = h('div.tab' + (on ? '.on' : '') + (d.name ? '' : '.untitled'), { role: 'tab', 'aria-selected': String(on), tabIndex: 0, title: name + (dirty ? t(' · not saved', ' · ikke gemt') : ''),
         onclick: () => Pn.tabTo(k), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); Pn.tabTo(k); } },
         onauxclick: (e) => { if (e.button === 1) { e.preventDefault(); Pn.closeTab(k); } }, onmousedown: (e) => { if (e.button === 1) e.preventDefault(); } },
-        icon('file', 13), h('span.tab-name', null, name), dirty ? h('span.tab-dot', { title: t('Not saved in the project', 'Ikke gemt i projektet') }) : null,
+        icon('file', 13), h('span.tab-name', null, name), dirty ? h('span.tab-dot', { title: t('Not saved', 'Ikke gemt') }) : null,
         h('button.tab-x', { title: t('Close tab', 'Luk fanen'), onclick: (e) => { e.stopPropagation(); Pn.closeTab(k); } }, icon('x', 12)));
       return el;
     }));
@@ -1298,7 +1296,7 @@
     function doSave() {
       const name = nameIn.value.trim(); if (!name) return nameIn.focus();
       const shop = saveShop(), dir = saveDir(), D = dirsAll(), twin = projAll().find((x) => x.name === name && (x.shop || '') === (shop || '') && dirOf(x, D) === dir);
-      const done = () => { if (writeProject(name, twin ? twin.id : null, false, shop, dir)) close(); };
+      const done = () => { if (writeProject(name, twin ? twin.id : null, false, shop, dir)) { close(); if (o.after) o.after(); } };
       if (twin && twin.id !== store.doc.prj) HP.confirm(t('A project called "{}" already exists. Replace it?', 'Der findes allerede et projekt med navnet "{}". Erstat det?').replace('{}', name), t('Replace', 'Erstat'), done);
       else done();
     }
@@ -1429,7 +1427,8 @@
   }
   Pn.projects = () => explorer({ mode: 'open' });
   // the top bar's name field may still be being typed in: take its name first, so the window shows it
-  Pn.saveAs = () => { if (document.activeElement && document.activeElement.classList.contains('docname')) document.activeElement.blur(); explorer({ mode: 'save' }); };
+  // after: run once the drawing is saved in the window (the Gem tilbud? question before closing), not if it is cancelled
+  Pn.saveAs = (after) => { if (document.activeElement && document.activeElement.classList.contains('docname')) document.activeElement.blur(); explorer({ mode: 'save', after: typeof after === 'function' ? after : null }); };
   // a project's versions: its folder in the project window
   Pn.versions = (p) => {
     p = p || projOf(store.doc.prj); if (!p) return HP.toast(t('Save the proposal as a project first.', 'Gem tilbuddet som projekt først.'), { kind: 'warn' });
@@ -1570,7 +1569,6 @@
             li(t('Text adds a note. Drag the top edge to move it, the corner to resize.', 'Tekst tilføjer en note. Træk i den øverste kant for at flytte, hjørnet for at ændre størrelse.')),
             li(t('Cards − / + makes all product cards smaller or larger relative to the A4 page, so bigger systems fit on one page.', 'Kort − / + gør alle produktkort mindre eller større i forhold til A4-siden, så større systemer kan være på én side.')),
             li(t('The eraser in the top bar clears the canvas. You can undo it.', 'Viskelæderet i topbjælken rydder lærredet. Det kan fortrydes.')),
-            li(t('Shortcuts are ready-made systems. Click or drag one onto the canvas.', 'Genveje er færdige systemer. Klik eller træk en ind på lærredet.')),
             li(t('Select a card or mark and switch off "In price list" to leave it out of the prices, for example the cards of a wiring diagram when the floor plan already counts the products.', 'Markér et kort eller mærke og slå "I prislisten" fra for at udelade det af priserne, f.eks. kortene i et tilslutningsdiagram, når plantegningen allerede tæller produkterne.')),
             li(t('CI mode is for floor plans. Upload a plan (JPG, PNG or PDF), then click a product and click on the plan once per speaker: each product gets a lettered mark (A, B, C…). Esc or right-click stops placing. The legend lists every mark with its quantity.', 'CI-tilstand er til plantegninger. Upload en plan (JPG, PNG eller PDF), klik på et produkt, og klik på planen én gang pr. højtaler: hvert produkt får et mærke med bogstav (A, B, C…). Esc eller højreklik stopper placeringen. Signaturforklaringen viser alle mærker med antal.')),
             li(t('The bar in CI mode also has symbols for rack, router, TV, listening position, volume control and cable outlet. Switch CI mode off to add normal product cards, for example a wiring diagram on page 2; cards show the same letter as their marks. Room gives a subtotal per room in the price list; Scale and Cable give cable lengths in metres and add the cable to the prices.', 'Bjælken i CI-tilstand har også symboler for rack, router, TV, lytteposition, volumenkontrol og kabeludtag. Slå CI-tilstand fra for at tilføje almindelige produktkort, f.eks. et tilslutningsdiagram på side 2; kortene viser samme bogstav som deres mærker. Rum giver en subtotal pr. rum i prislisten; Målestok og Kabel giver kabellængder i meter og lægger kablet til priserne.')),
@@ -1938,9 +1936,9 @@
     function drawAdmin() {
       adminPane.textContent = '';
       if (!HP.isAdmin()) return adminPane.append(h('.row', null, code, h('button.btn', { onclick: () => { if (code.value === HP.config.adminCode) { LS.set('admin', true); HP.emit('admin'); HP.emit('catalog'); drawAdmin(); } else { code.value = ''; code.placeholder = t('Wrong code', 'Forkert kode'); } } }, t('Unlock admin', 'Lås admin op'))),
-        h('small.muted', null, t('Admins can edit products, create Shortcuts and publish them to all shops.', 'Admins kan redigere produkter, oprette genveje og udgive dem til alle butikker.')));
+        h('small.muted', null, t('Admins can edit products and publish them to all shops.', 'Admins kan redigere produkter og udgive dem til alle butikker.')));
       adminPane.append(
-        h('p.muted', null, t('Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with "Contents: Read and write" for that one repository. The token is stored only in this browser.', 'Udgivelse committer katalog og genveje til det GitHub-repository, der hoster siden. Opret et fine-grained personal access token med "Contents: Read and write" til netop det repository. Tokenet gemmes kun i denne browser.')),
+        h('p.muted', null, t('Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with "Contents: Read and write" for that one repository. The token is stored only in this browser.', 'Udgivelse committer kataloget til det GitHub-repository, der hoster siden. Opret et fine-grained personal access token med "Contents: Read and write" til netop det repository. Tokenet gemmes kun i denne browser.')),
         h('.grid2', null, f('Owner', owner), f('Repository', repo), f('Branch', branch), f(t('Folder in repo', 'Mappe i repo'), path, t('Empty if the app is in the repo root', 'Tom, hvis appen ligger i roden'))),
         f('GitHub token', token),
         h('.row', null, h('button.btn', { onclick: async () => { saveGh(); status.textContent = t('Testing…', 'Tester…'); status.textContent = await HP.editor.testGitHub(); } }, t('Save & test connection', 'Gem & test forbindelse')), status),

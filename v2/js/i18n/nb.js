@@ -696,8 +696,8 @@
   "Admin code": "Admin-kode",
   "Wrong code": "Feil kode",
   "Unlock admin": "Lås opp admin",
-  "Admins can edit products, create Shortcuts and publish them to all shops.": "Admins kan redigere produkter, opprette snarveier og publisere dem til alle butikker.",
-  "Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publisering committer katalogen og snarveiene til GitHub-repositoryet som hoster siden. Opprett et fine-grained personal access token med \"Contents: Read and write\" for akkurat det repositoryet. Tokenet lagres bare i denne nettleseren.",
+  "Admins can edit products and publish them to all shops.": "Admins kan redigere produkter og publisere dem til alle butikker.",
+  "Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Publisering committer katalogen til GitHub-repositoryet som hoster siden. Opprett et fine-grained personal access token med \"Contents: Read and write\" for akkurat det repositoryet. Tokenet lagres bare i denne nettleseren.",
   "Folder in repo": "Mappe i repo",
   "Empty if the app is in the repo root": "Tom hvis appen ligger i roten",
   "Testing…": "Tester…",
@@ -774,7 +774,7 @@
   "Select a card and press Replace, or drop another product on top of it. Cables stay connected to the matching ports.": "Merk et kort og trykk Bytt ut, eller slipp et annet produkt oppå det. Kablene blir sittende på portene som passer.",
   "Right-click for everything": "Høyreklikk for alt",
   "Right-click a card, a wire or the empty canvas to see every action with its keyboard shortcut. Double-click a product image to show it full screen, for example the rear panel.": "Høyreklikk på et kort, en ledning eller det tomme lerretet for å se alle handlinger med hurtigtaster. Dobbeltklikk på et produktbilde for å vise det i fullskjerm, f.eks. bakpanelet.",
-  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu. Filer → New project… clears the canvas (and can be undone).": "Ikke nok plass på én A4-side? Gjør alle kortene mindre her, som en zoommeny. Fil → Nytt prosjekt… tømmer lerretet (og kan angres).",
+  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu.": "Ikke nok plass på én A4-side? Gjør alle kortene mindre her, som en zoommeny.",
   "Ready-made systems. Click or drag one onto the canvas and adjust from there.": "Ferdige systemer. Klikk eller dra ett inn på lerretet og juster derfra.",
   "The A4 page": "A4-siden",
   "This frame is the printed page. Keep the system inside it. Add more pages with the + on the right, and switch portrait/landscape in the top bar.": "Denne rammen er den utskrevne siden. Hold systemet innenfor den. Legg til flere sider med + til høyre, og bytt stående/liggende i toppfeltet.",
@@ -1100,5 +1100,12 @@
   "Not saved in the project": "Ikke lagret i prosjektet",
   "\"{}\" is already open in a tab": "\"{}\" er allerede åpen i en fane",
   "Opened \"{}\" in a new tab": "Åpnet \"{}\" i en ny fane",
-  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Nettleserens lagring er full: de andre fanene kommer ikke tilbake etter en ny innlasting. Lagre dem som prosjekter."
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Nettleserens lagring er full: de andre fanene kommer ikke tilbake etter en ny innlasting. Lagre dem som prosjekter.",
+  "\"{}\" has not been saved as a project. Save it before it is closed?": "«{}» er ikke lagret som et prosjekt. Vil du lagre det før det lukkes?",
+  "This proposal has not been saved. Save it before it is closed?": "Dette tilbudet er ikke lagret. Vil du lagre det før det lukkes?",
+  "Save proposal?": "Lagre tilbudet?",
+  "If you don't save, the work is lost.": "Lagrer du ikke, går arbeidet tapt.",
+  "Save…": "Lagre …",
+  "Not saved as a project yet (Ctrl+S)": "Ikke lagret som prosjekt ennå (Ctrl+S)",
+  "Not saved": "Ikke lagret"
 };

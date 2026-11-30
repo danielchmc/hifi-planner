@@ -696,8 +696,8 @@
   "Admin code": "Admin-Code",
   "Wrong code": "Falscher Code",
   "Unlock admin": "Admin entsperren",
-  "Admins can edit products, create Shortcuts and publish them to all shops.": "Admins können Produkte bearbeiten, Verknüpfungen anlegen und an alle Filialen veröffentlichen.",
-  "Publishing commits the catalogue and Shortcuts to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Veröffentlichen committet Katalog und Verknüpfungen in das GitHub-Repository, das diese Seite hostet. Ein fine-grained Personal Access Token mit \"Contents: Read and write\" für genau dieses Repository anlegen. Das Token wird nur in diesem Browser gespeichert.",
+  "Admins can edit products and publish them to all shops.": "Admins können Produkte bearbeiten und an alle Filialen veröffentlichen.",
+  "Publishing commits the catalogue to the GitHub repository that hosts this site. Create a fine-grained personal access token with \"Contents: Read and write\" for that one repository. The token is stored only in this browser.": "Veröffentlichen committet den Katalog in das GitHub-Repository, das diese Seite hostet. Ein fine-grained Personal Access Token mit \"Contents: Read and write\" für genau dieses Repository anlegen. Das Token wird nur in diesem Browser gespeichert.",
   "Folder in repo": "Ordner im Repo",
   "Empty if the app is in the repo root": "Leer, wenn die App im Stammordner liegt",
   "Testing…": "Teste…",
@@ -774,7 +774,7 @@
   "Select a card and press Replace, or drop another product on top of it. Cables stay connected to the matching ports.": "Eine Karte auswählen und Ersetzen drücken oder ein anderes Produkt darauf ziehen. Die Kabel bleiben an den passenden Anschlüssen.",
   "Right-click for everything": "Rechtsklick für alles",
   "Right-click a card, a wire or the empty canvas to see every action with its keyboard shortcut. Double-click a product image to show it full screen, for example the rear panel.": "Eine Karte, eine Leitung oder die leere Arbeitsfläche rechtsklicken, um jede Aktion mit Tastenkürzel zu sehen. Ein Produktbild doppelklicken, um es im Vollbild zu zeigen, z. B. die Rückseite.",
-  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu. Filer → New project… clears the canvas (and can be undone).": "Nicht genug Platz auf einer A4-Seite? Hier alle Karten verkleinern, wie ein Zoom-Menü. Datei → Neues Projekt… leert die Arbeitsfläche (rückgängig möglich).",
+  "Not enough room on one A4 page? Make all cards smaller here, like a zoom menu.": "Nicht genug Platz auf einer A4-Seite? Hier alle Karten verkleinern, wie ein Zoom-Menü.",
   "Ready-made systems. Click or drag one onto the canvas and adjust from there.": "Fertige Systeme. Eines anklicken oder auf die Arbeitsfläche ziehen und dort anpassen.",
   "The A4 page": "Die A4-Seite",
   "This frame is the printed page. Keep the system inside it. Add more pages with the + on the right, and switch portrait/landscape in the top bar.": "Dieser Rahmen ist die gedruckte Seite. Das System darin halten. Mit dem + rechts weitere Seiten hinzufügen und Hoch-/Querformat in der oberen Leiste wechseln.",
@@ -1100,5 +1100,12 @@
   "Not saved in the project": "Nicht im Projekt gespeichert",
   "\"{}\" is already open in a tab": "\"{}\" ist bereits in einem Tab geöffnet",
   "Opened \"{}\" in a new tab": "\"{}\" in einem neuen Tab geöffnet",
-  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Der Browserspeicher ist voll: Die anderen Tabs kommen nach einem Neuladen nicht zurück. Speichern Sie sie als Projekte."
+  "Browser storage is full: the other tabs will not come back after a reload. Save them as projects.": "Der Browserspeicher ist voll: Die anderen Tabs kommen nach einem Neuladen nicht zurück. Speichern Sie sie als Projekte.",
+  "\"{}\" has not been saved as a project. Save it before it is closed?": "„{}“ wurde nicht als Projekt gespeichert. Vor dem Schließen speichern?",
+  "This proposal has not been saved. Save it before it is closed?": "Dieses Angebot wurde nicht gespeichert. Vor dem Schließen speichern?",
+  "Save proposal?": "Angebot speichern?",
+  "If you don't save, the work is lost.": "Wenn du nicht speicherst, geht die Arbeit verloren.",
+  "Save…": "Speichern …",
+  "Not saved as a project yet (Ctrl+S)": "Noch nicht als Projekt gespeichert (Strg+S)",
+  "Not saved": "Nicht gespeichert"
 };
