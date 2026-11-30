@@ -1735,3 +1735,76 @@ summary::marker { transition: color .12s; }
 .tab.armed { background: color-mix(in srgb, var(--accent) 10%, var(--panel2)); }
 .tab.closing { pointer-events: none; overflow: hidden; }
 .tab { touch-action: pan-x; }
+
+/* v5.1 (2026-12-01): the side panel (Oversigt, Priser, Total) redesigned: no black frames; three soft cards on a light grey ground
+   (rounded 12 px, a hairline and a faint shadow), headers with a tinted icon and pill counts, rows as rounded items without rules,
+   framed thumbnails, the discount as a small tag, the summary as an inset box and Total + Send in a card of their own. */
+#rpanel { width: 352px; padding: 10px; gap: 10px; background: var(--panel2); border-left: 1px solid var(--line); }
+html[data-theme="dark"] #rpanel { background: var(--bg); }
+#rpanel .rp-sec, #rpanel .rp-foot { background: var(--panel); border: 0; border-radius: 12px; box-shadow: 0 0 0 1px var(--line), 0 1px 3px rgba(0, 0, 0, .05); overflow: hidden; }
+#rpanel #layers.docked { border-radius: 0; }
+/* headers */
+#rpanel .ly-head, #rpanel .rp-head { height: 46px; padding: 0 8px 0 10px; gap: 8px; background: none; border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent); }
+#rpanel.fold-ov .rp-ov .ly-head, #rpanel.fold-pr .rp-pr .rp-head { border-bottom-color: transparent; }
+#rpanel .ly-head b, #rpanel .rp-head b { font: 600 14px var(--ui); letter-spacing: -.01em; }
+#rpanel .ly-head > .ic, #rpanel .rp-head > .ic { box-sizing: content-box; padding: 6px; border-radius: 8px; background: var(--tint); color: var(--accent); flex: none; }
+#rpanel .ly-n { font: 600 11px var(--ui); color: var(--muted); background: var(--panel2); padding: 2px 8px; border-radius: 999px; line-height: 16px; }
+html[data-theme="dark"] #rpanel .ly-n { background: color-mix(in srgb, var(--fg) 8%, transparent); }
+#rpanel .rp-sum { font: 600 11px var(--mono); color: var(--accent); background: var(--tint); padding: 2px 8px; border-radius: 999px; line-height: 16px; }
+#rpanel .rp-sum:empty, #rpanel .ly-n:empty { display: none; }
+#rpanel .rp-tog:hover { background: color-mix(in srgb, var(--fg) 3%, transparent); }
+#rpanel .rp-chev, #rpanel .rp-head .icon-btn.sm { width: 28px; height: 28px; border-radius: 8px; }
+#rpanel .rp-tog:hover .rp-chev { background: color-mix(in srgb, var(--fg) 6%, transparent); }
+/* Oversigt: rounded rows */
+#rpanel .ly-list { padding: 5px 0; }
+#rpanel .ly-row { height: 48px; margin: 1px 6px; padding: 0 4px 0 0; gap: 6px; border-bottom: 0; border-radius: 9px; grid-template-columns: 10px 36px minmax(0, 1fr) 26px 26px 26px; }
+#rpanel .ly-row:hover { background: var(--panel2); }
+html[data-theme="dark"] #rpanel .ly-row:hover { background: color-mix(in srgb, var(--fg) 5%, transparent); }
+#rpanel .ly-row.sel { background: var(--tint); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent); }
+#rpanel .ly-row.other { height: 34px; }
+#rpanel .ly-th { width: 36px; height: 36px; border-radius: 8px; background: #fff; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 9%, transparent); }
+#rpanel .ly-th img { max-width: 30px; max-height: 30px; }
+#rpanel .ly-row.other .ly-th { background: none; box-shadow: none; height: 22px; }
+#rpanel .ly-mk { width: 36px; height: 36px; }
+#rpanel .ly-name b { font-size: 12.5px; }
+#rpanel .ly-name small { font: 11px var(--ui); margin-top: 1px; }
+#rpanel .ly-row .icon-btn.sm { width: 26px; height: 26px; border-radius: 7px; color: var(--muted); }
+#rpanel .ly-row .icon-btn.sm:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 7%, transparent); }
+#rpanel .ly-row .ly-hide.off { color: var(--accent); }
+#rpanel .ly-bulk { margin: 6px 6px 0; border: 0; border-radius: 9px; background: var(--tint); }
+#rpanel .ly-empty, #rpanel .pp-empty { padding: 26px 18px; text-align: center; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+/* Priser: rounded lines */
+#rpanel .rp-pp .pp-lines { padding: 5px 0; }
+#rpanel .ppc-row { margin: 1px 6px; border: 0; border-radius: 9px; }
+#rpanel .ppc-row:hover { background: var(--panel2); }
+html[data-theme="dark"] #rpanel .ppc-row:hover { background: color-mix(in srgb, var(--fg) 5%, transparent); }
+#rpanel .ppc-row.sel { background: var(--tint); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent); }
+#rpanel .ppc-top { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 10px; padding: 7px 8px 7px 6px; }
+#rpanel .ppc-top .pp-img { width: 36px; height: 36px; border-radius: 8px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 9%, transparent); }
+#rpanel .ppc-top .pp-img img { max-width: 30px; max-height: 30px; }
+#rpanel .ppc-name b { font-size: 12.5px; }
+#rpanel .ppc-name small { margin-top: 2px; }
+#rpanel .ppc-amt b { font-size: 12.5px; font-weight: 600; }
+#rpanel .ppc-amt s { font-size: 10.5px; }
+#rpanel .ppc-amt .pp-off { display: inline-block; margin-top: 3px; padding: 0 5px; border-radius: 5px; background: var(--tint); color: var(--accent); font: 600 10.5px/17px var(--mono); }
+#rpanel .ppc-edit { padding: 0 8px 10px 52px; gap: 6px; }
+#rpanel .ppc-edit label > span { font-size: 11px; }
+#rpanel .ppc-edit input { background: var(--panel); }
+/* the summary under the lines: an inset box; Kunden sparer as a tinted line */
+#rpanel .rp-pp .pp-sum { margin: auto 8px 8px; padding: 10px 12px 8px; gap: 7px; border: 0; border-radius: 10px; background: var(--panel2); }
+html[data-theme="dark"] #rpanel .rp-pp .pp-sum { background: color-mix(in srgb, var(--fg) 5%, transparent); }
+#rpanel .pp-srow { font-size: 12.5px; }
+#rpanel .pp-srow b { font-size: 12.5px; min-width: 0; }
+#rpanel .ppc-extra input { background: var(--panel); }
+#rpanel .pp-srow.pp-save { margin: 2px -6px 0; padding: 7px 8px; border-radius: 8px; background: var(--tint); font-weight: 600; }
+#rpanel .ly-row .ly-del:hover { color: var(--err); background: color-mix(in srgb, var(--err) 10%, transparent); }
+/* Total and Send */
+#rpanel .rp-foot { flex: none; padding: 14px; gap: 12px; }
+#rpanel .rp-totrow { align-items: center; }
+#rpanel .rp-totrow > span { font: 500 13px var(--ui); color: var(--muted); }
+#rpanel .rp-total { font: 700 24px var(--display); letter-spacing: -.01em; }
+#rpanel .rp-send { height: 44px; border-radius: 10px; font: 600 14.5px var(--ui); gap: 8px; box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 32%, transparent); transition: transform .12s var(--ease-out), box-shadow .12s, background .12s; }
+#rpanel .rp-send:hover { transform: translateY(-1px); box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 40%, transparent); }
+#rpanel .rp-send:active { transform: none; box-shadow: 0 2px 6px color-mix(in srgb, var(--accent) 30%, transparent); }
+/* floating over the canvas on a narrow screen: the same, with its shadow */
+@media (max-width: 1100px) { #rpanel { box-shadow: -8px 0 24px rgba(0, 0, 0, .14); } }
