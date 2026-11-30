@@ -151,6 +151,11 @@ Short and snappy (100–180 ms), in the "v4.5" CSS section; all of it is switche
 - **New cards** fade and rise in when up to 12 appear at once (added, pasted, a system); opening a whole drawing does not animate.
 - **Search results** slide in with a slight stagger when the search changes; the highlighted result moves smoothly.
 - **Dialogs, the Katalog, the right-click menu, toasts and the selection bar** fade and scale in; the Katalog fades out when closed and its tiles fade in.
+- **Closing (2026-11-30):** dialogs, menus (Filer, the right-click menu, every dropdown menu) and toasts also fade out (90–160 ms) instead of vanishing; a closing one no longer catches clicks or keys. The styled dropdown lists (`select`) fade and drop in and fade out.
+- **Folding (2026-11-30):** the side panel's Oversigt and Priser slide shut and open (both sections ease to their new heights, the chevron turns); a price line's three fields fold out and back; the Katalog's filter groups fold; the help's category tree (`details`) folds. Heights ease to and from *auto* with `interpolate-size` (Chrome / Edge; other browsers just fade).
+- **The side panel (Alt+1)** slides in from the right and out again; docked, the canvas narrows and widens with it; floating on a narrow screen, it slides over the canvas. The CI bar drops in; the mobile drawer's dimmed canvas fades.
+- **Project tabs:** a new tab opens out from nothing and a closed one folds away (the tabs to its right slide along); switching tabs fades the other drawing in.
+- Helpers: `HP.leave(el, ms, keyframes, done)`, `HP.expand(el)`, `HP.collapse(el, done)` and `HP.motion()` in `js/core.js`; CSS in the "v5.0" section.
 
 ## Phones and tablets
 
@@ -353,6 +358,7 @@ One 48 px bar in the style of Figma or Canva: icon buttons without borders, grou
 Several projects can be open at once, in tabs along the bottom of the drawing, like the sheet tabs in Excel (2026-11-30; they were first under the top bar, like a browser). The strip spans the canvas only, between the product sidebar and the side panel; the shown tab is joined to the drawing above it and has an orange line along its bottom edge.
 
 - **+** (or **Alt+N**, Filer → Nyt projekt, or a double click on the empty part of the tab strip) opens a new, empty tab. Nothing is lost: the drawing you were on stays in its own tab.
+- **Drag a tab** sideways to move it, as in a browser or Excel (2026-11-30): the others step aside, and letting go far above or below the row puts it back. On a touch screen, hold the tab a moment before dragging (a quick swipe scrolls the row). **Alt+Shift+PageUp / PageDown** moves the shown tab left / right. The order is remembered.
 - **Click a tab** to switch, or **Alt+PageUp / Alt+PageDown**. Each tab keeps its own drawing, floor plan, undo history and view (pan and zoom).
 - **Opening a project** from Filer goes into a new tab, unless the current tab is empty or already that project. A project that is already open in another tab is switched to rather than opened twice.
 - Importing a file and opening a share link (`#d=`) also go into a new tab when the current one has something on it.

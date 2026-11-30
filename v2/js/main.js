@@ -8,7 +8,7 @@
     const tag = e.target.tagName, typing = /INPUT|TEXTAREA|SELECT/.test(tag) || e.target.isContentEditable;
     const C = HP.canvas, mod = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
     if (mod && k === 's') e.preventDefault(); // never the browser's own "Save page as", also with a window open (the project window handles Ctrl+S itself)
-    if (document.querySelector('.modal-back, .tour, #login, .viewer, #ctxmenu') || (HP.katalog && HP.katalog.isOpen())) return;
+    if (document.querySelector('.modal-back:not(.closing), .tour, #login, .viewer, #ctxmenu') || (HP.katalog && HP.katalog.isOpen())) return;
     if (mod && k === 'z' && !typing) { e.preventDefault(); return e.shiftKey ? store.redo() : store.undo(); }
     if (mod && k === 'y' && !typing) { e.preventDefault(); return store.redo(); }
     if (e.key === 'F1') { e.preventDefault(); return HP.panels.toggleTheme(); } // same hotkeys as the old planner
@@ -35,7 +35,8 @@
         KeyW: () => C.autoConnect(), // Forbind automatisk: the selected products, or all (W for wire)
         KeyT: () => C.addText(),
         KeyN: () => HP.panels.newTab(), // Nyt projekt: a new tab (2026-11-30)
-        PageDown: () => HP.panels.tabStep(1), PageUp: () => HP.panels.tabStep(-1), // the next / previous tab
+        // the next / previous tab; with Shift: move the shown tab right / left (2026-11-30)
+        PageDown: () => (e.shiftKey ? HP.panels.tabShift(1) : HP.panels.tabStep(1)), PageUp: () => (e.shiftKey ? HP.panels.tabShift(-1) : HP.panels.tabStep(-1)),
         Digit1: () => HP.panels.layers(), // Oversigt: everything on the canvas
         KeyB: () => one && C.flip(one.id),
         KeyC: () => { if (one && one.kind === 'product') { const el = document.querySelector('.item[data-id="' + one.id + '"]'), r = el && el.getBoundingClientRect(); const p = HP.catalog.get(store.item(one.id).pid), fn = p && !(p.vars || []).length && HP.catalog.hasLengths(p) ? C.lengthMenu : C.colourMenu; fn(one.id, null, r ? r.left : 200, r ? r.top + 40 : 200); } },

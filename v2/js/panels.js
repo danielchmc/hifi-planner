@@ -573,7 +573,21 @@
      canvas. The price-list card on the canvas still exists for the printout. */
   let rpEl = null, rpPrices = null, rpTotal = null, rpSum = null;
   const folds = () => LS.get('rpFold', {});
-  Pn.rpFold = (k) => { const f = folds(); f[k] = !f[k]; LS.set('rpFold', f); applyFolds(); if (k === 'ov') drawLayers(); };
+  Pn.rpFold = (k) => { const f = folds(); f[k] = !f[k]; LS.set('rpFold', f); foldAnim(applyFolds); if (k === 'ov') drawLayers(); };
+  /* Folding a section slides it shut or open (2026-11-30): both sections are held at their old heights, then eased to the new ones;
+     meanwhile the folded list stays drawn (clipped), so its content goes with the edge instead of vanishing first. */
+  function foldAnim(change) {
+    if (!rpEl || rpEl.hidden || !HP.motion()) return change();
+    const secs = [...rpEl.querySelectorAll('.rp-sec')]; secs.forEach((s) => s.getAnimations().forEach((a) => a.cancel()));
+    const from = secs.map((s) => s.offsetHeight); change(); const to = secs.map((s) => s.offsetHeight);
+    rpEl.classList.add('rp-anim');
+    let left = secs.length;
+    secs.forEach((s, i) => {
+      s.style.flex = '0 0 ' + to[i] + 'px';
+      const a = s.animate([{ flexBasis: from[i] + 'px' }, { flexBasis: to[i] + 'px' }], { duration: 200, easing: HP.EASE });
+      a.onfinish = a.oncancel = () => { s.style.flex = ''; if (!--left) rpEl.classList.remove('rp-anim'); };
+    });
+  }
   const applyFolds = () => { const f = folds(); rpEl.classList.toggle('fold-ov', !!f.ov); rpEl.classList.toggle('fold-pr', !!f.pr); };
   function buildRPanel() {
     if (!layersEl) buildLayers();
@@ -598,16 +612,35 @@
   }
   Pn.rpanel = (on) => {
     if (!rpEl) buildRPanel();
-    rpEl.hidden = on == null ? !rpEl.hidden : !on;
+    const show = on == null ? !!(rpEl.hidden || rpEl._closing) : !!on;
+    /* 2026-11-30: it slides in from the right and out again: docked, the canvas narrows or widens along with it (its right margin
+       is eased); floating on a narrow screen, it slides over the canvas */
+    if (rpEl._slide) { rpEl._slide.cancel(); rpEl._slide = null; }
+    rpEl._closing = false;
+    if (!show && !rpEl.hidden && HP.motion()) {
+      rpEl._closing = true; LS.set('rpanel', false); document.body.classList.remove('rp-on'); HP.emit('layers');
+      const w = rpEl.offsetWidth, float = getComputedStyle(rpEl).position === 'absolute';
+      const a = (rpEl._slide = rpEl.animate(float ? [{ transform: 'none' }, { transform: 'translateX(100%)' }] : [{ marginRight: '0px' }, { marginRight: -w + 'px' }], { duration: 170, easing: 'ease-in', fill: 'forwards' }));
+      a.onfinish = () => { rpEl._slide = null; rpEl._closing = false; rpEl.hidden = true; a.cancel(); HP.emit('layers'); };
+      return;
+    }
+    const was = rpEl.hidden;
+    rpEl.hidden = !show;
+    if (was && show && HP.motion() && rpEl._ready) {
+      const w = rpEl.offsetWidth, float = getComputedStyle(rpEl).position === 'absolute';
+      rpEl._slide = rpEl.animate(float ? [{ transform: 'translateX(100%)' }, { transform: 'none' }] : [{ marginRight: -w + 'px' }, { marginRight: '0px' }], { duration: 200, easing: HP.EASE });
+      rpEl._slide.onfinish = () => { rpEl._slide = null; };
+    }
     LS.set('rpanel', !rpEl.hidden);
     document.body.classList.toggle('rp-on', !rpEl.hidden);
     if (!rpEl.hidden) { drawLayers(); Pn.rpRedraw(); }
+    rpEl._ready = true;
     HP.emit('layers');
   };
   // a price line: open it in the panel (unfolding the prices), or in the dialog when the panel is closed
   Pn.priceLine = (key) => {
-    if (!rpEl || rpEl.hidden) return Pn.projectPrices(key);
-    const f = folds(); if (f.pr) { f.pr = false; LS.set('rpFold', f); applyFolds(); }
+    if (!rpEl || rpEl.hidden || rpEl._closing) return Pn.projectPrices(key);
+    const f = folds(); if (f.pr) { f.pr = false; LS.set('rpFold', f); foldAnim(applyFolds); }
     rpPrices.focus(key);
   };
 
@@ -956,9 +989,19 @@
     versionView = tb.vv || null; store.swap(s); syncSaved(); LS.del('tabplan.' + tb.id);
     if (tb.view) C().setView(tb.view); else C().fit(true);
     persistTabs(); drawTabs(); HP.emit('doc');
+    // the other drawing fades in (2026-11-30), so the switch reads as a change of page rather than a flicker
+    const w = document.getElementById('world'); if (w && HP.motion()) w.animate([{ opacity: 0.25 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
   };
   Pn.tabTo = (k) => { if (k === curTab || !tabs[k]) return; stashTab(); showTab(k); };
   Pn.tabStep = (d) => { if (tabs.length > 1) Pn.tabTo((curTab + d + tabs.length) % tabs.length); };
+  // move a tab to another place in the row (dragging it, or Alt+Shift+PageUp / PageDown for the shown one)
+  Pn.tabMove = (from, to) => {
+    if (from == null) from = curTab;
+    to = Math.max(0, Math.min(tabs.length - 1, to)); if (to === from || !tabs[from]) return;
+    const cur = tabs[curTab], [tb] = tabs.splice(from, 1); tabs.splice(to, 0, tb); curTab = tabs.indexOf(cur);
+    persistTabs(); flipTabs(drawTabs);
+  };
+  Pn.tabShift = (d) => Pn.tabMove(curTab, curTab + d);
   // a new tab right after the shown one, with a drawing (or empty, with the same page settings), shown at once
   Pn.newTab = (doc, planSrc) => {
     const from = store.doc; stashTab();
@@ -968,8 +1011,17 @@
   };
   // a drawing from outside (a project file, a shared link): in this tab when it is an empty, unnamed canvas, else in a new tab
   Pn.openDoc = (doc, planSrc) => { if (blankTab()) { versionView = null; store.load(doc, planSrc); syncSaved(); persistTabs(); drawTabs(); } else Pn.newTab(doc, planSrc); };
+  // a tab that closes folds away to nothing first (2026-11-30); the tabs to its right slide along
+  const tabEl = (k) => tabsEl && tabs[k] && tabsEl.querySelector('.tab[data-id="' + tabs[k].id + '"]');
+  const TAB_OUT = 150;
+  const tabOut = (el, tb) => { el.classList.add('closing'); el.animate([{ width: el.offsetWidth + 'px', minWidth: '0px', opacity: 1 }, { width: '0px', minWidth: '0px', paddingLeft: '0px', paddingRight: '0px', borderRightWidth: '0px', opacity: 0 }], { duration: TAB_OUT, easing: 'ease-in', fill: 'forwards', delay: tb.outAt - performance.now() }); };
+  const shrinkTab = (k, done) => {
+    const el = tabEl(k), tb = tabs[k]; if (!el || !HP.motion() || tabs.length === 1) return done();
+    tb.outAt = performance.now(); tabOut(el, tb);
+    setTimeout(() => { tb.outAt = 0; done(); }, TAB_OUT);
+  };
   Pn.closeTab = (k) => {
-    if (!tabs[k]) return;
+    if (!tabs[k] || tabs[k].closing) return;
     if (k !== curTab && tabDirty(k)) Pn.tabTo(k); // a tab with changes is shown first, so the question is about what is in view
     const go = () => {
       const tb = tabs[k]; LS.del('tabplan.' + tb.id);
@@ -979,7 +1031,8 @@
       if (k < curTab) curTab--;
       persistTabs(); drawTabs();
     };
-    if (k === curTab) Pn.guard(go); else go();
+    const out = () => { const tb = tabs[k]; tb.closing = true; shrinkTab(k, () => { tb.closing = false; k = tabs.indexOf(tb); if (k >= 0) go(); }); };
+    if (k === curTab) Pn.guard(out); else out();
   };
   // the tabs kept in this browser (on start): the shown one is the drawing already loaded (doc), the others come from LS tabs
   function loadTabs() {
@@ -988,19 +1041,91 @@
     curTab = Math.max(0, Math.min(saved.cur | 0, saved.list.length - 1));
     tabs = saved.list.map((x, k) => (k === curTab ? { id: x.id || HP.uid() } : { id: x.id || HP.uid(), snap: { doc: x.doc || {}, planSrc: x.plan ? LS.get('tabplan.' + x.id, null) : null }, planKept: !!x.plan }));
   }
+  let seenTabs = null, tabDrag = null;
+  const TAB_IN = 180;
+  // keeps the tabs where they are on screen while the row is redrawn in a new order, then slides each to its new place
+  function flipTabs(change) {
+    if (!tabsEl || !HP.motion()) return change();
+    const before = new Map([...tabsEl.querySelectorAll('.tab')].map((el) => [el.dataset.id, el.getBoundingClientRect().left]));
+    change();
+    tabsEl.querySelectorAll('.tab').forEach((el) => {
+      const x = before.get(el.dataset.id); if (x == null) return;
+      const dx = x - el.getBoundingClientRect().left;
+      if (Math.abs(dx) > 0.5) el.animate([{ transform: 'translateX(' + dx + 'px)' }, { transform: 'none' }], { duration: 180, easing: HP.EASE });
+    });
+  }
   function drawTabs() {
     if (!tabsEl) return;
-    const strip = tabsEl.querySelector('.tabs-list');
+    if (tabDrag) { tabDrag.redraw = true; return; } // not while a tab is being dragged: after
+    const strip = tabsEl.querySelector('.tabs-list'), fresh = [], gone = [];
     strip.replaceChildren(...tabs.map((tb, k) => {
       const d = tabDoc(k), name = d.name || untitled(), dirty = tabDirty(k), on = k === curTab;
-      const el = h('div.tab' + (on ? '.on' : '') + (d.name ? '' : '.untitled'), { role: 'tab', 'aria-selected': String(on), tabIndex: 0, title: name + (dirty ? t(' · not saved', ' · ikke gemt') : ''),
-        onclick: () => Pn.tabTo(k), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); Pn.tabTo(k); } },
-        onauxclick: (e) => { if (e.button === 1) { e.preventDefault(); Pn.closeTab(k); } }, onmousedown: (e) => { if (e.button === 1) e.preventDefault(); } },
+      const el = h('div.tab' + (on ? '.on' : '') + (d.name ? '' : '.untitled'), { role: 'tab', 'aria-selected': String(on), tabIndex: 0, data: { id: tb.id }, title: name + (dirty ? t(' · not saved', ' · ikke gemt') : ''),
+        onclick: () => { if (tabsEl._dragged) return; Pn.tabTo(tabs.indexOf(tb)); },
+        onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); Pn.tabTo(tabs.indexOf(tb)); } },
+        onauxclick: (e) => { if (e.button === 1) { e.preventDefault(); Pn.closeTab(tabs.indexOf(tb)); } }, onmousedown: (e) => { if (e.button === 1) e.preventDefault(); },
+        onpointerdown: (e) => tabPress(e, tb) },
         icon('file', 13), h('span.tab-name', null, name), dirty ? h('span.tab-dot', { title: t('Not saved', 'Ikke gemt') }) : null,
-        h('button.tab-x', { title: t('Close tab', 'Luk fanen'), onclick: (e) => { e.stopPropagation(); Pn.closeTab(k); } }, icon('x', 12)));
+        h('button.tab-x', { title: t('Close tab', 'Luk fanen'), onclick: (e) => { e.stopPropagation(); Pn.closeTab(tabs.indexOf(tb)); } }, icon('x', 12)));
+      if (seenTabs && !seenTabs.has(tb.id)) tb.born = performance.now();
+      if (tb.born && performance.now() - tb.born < TAB_IN) fresh.push([el, tb]);
+      if (tb.outAt) gone.push([el, tb]);
       return el;
     }));
+    seenTabs = new Set(tabs.map((tb) => tb.id));
+    /* a new tab opens out from nothing (2026-11-30); the row is often drawn again while it does (each change draws it), so the
+       animation is picked up where it had got to rather than started over */
+    if (HP.motion()) fresh.forEach(([el, tb]) => { const w = el.offsetWidth; el.animate([{ width: '0px', minWidth: '0px', paddingLeft: '0px', paddingRight: '0px', opacity: 0 }, { width: w + 'px', minWidth: w + 'px', opacity: 1 }], { duration: TAB_IN, easing: HP.EASE, delay: tb.born - performance.now() }); });
+    if (HP.motion()) gone.forEach(([el, tb]) => tabOut(el, tb));
     const on = strip.querySelector('.tab.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+  /* Dragging a tab to another place in the row (2026-11-30), as in a browser or Excel: press and move sideways (on a touch screen,
+     hold it a moment first, so a swipe still scrolls the row); the tab follows the pointer and the others step aside. A tab dropped
+     outside the row goes back. A drag is not a click: the tab shown stays shown. */
+  function tabPress(e, tb) {
+    if (e.button !== 0 || e.target.closest('.tab-x') || tabs.length < 2) return;
+    const el = e.currentTarget, strip = el.parentNode, x0 = e.clientX, touch = e.pointerType === 'touch';
+    let armed = !touch, timer = null, live = false, slots = null, from = 0, to = 0, w = 0;
+    if (touch) timer = setTimeout(() => { armed = true; el.classList.add('armed'); }, 260);
+    const noScroll = (ev) => { if (armed) ev.preventDefault(); };
+    el.addEventListener('touchmove', noScroll, { passive: false });
+    const start = () => {
+      live = true; tabDrag = { redraw: false }; from = to = tabs.indexOf(tb);
+      const els = [...strip.querySelectorAll('.tab')];
+      slots = els.map((x) => { const r = x.getBoundingClientRect(); return { el: x, left: r.left, mid: r.left + r.width / 2 }; });
+      w = el.getBoundingClientRect().width;
+      try { el.setPointerCapture(e.pointerId); } catch (err) { /* already released */ }
+      el.classList.add('dragging'); strip.classList.add('sorting');
+    };
+    const move = (ev) => {
+      const dx = ev.clientX - x0;
+      if (!live) { if (!armed) { if (touch && Math.abs(dx) > 8) end(); return; } if (Math.abs(dx) < 5) return; start(); }
+      const sr = strip.getBoundingClientRect(), me = slots[from];
+      const d = Math.max(sr.left - me.left, Math.min(sr.right - me.left - w, dx));
+      el.style.transform = 'translateX(' + d + 'px)';
+      // a tab is passed once the dragged tab's leading edge is over its middle
+      const lo = me.left + d, hi = lo + w;
+      to = from; slots.forEach((s, i) => { if (i < from && lo < s.mid) to = Math.min(to, i); if (i > from && hi > s.mid) to = Math.max(to, i); });
+      slots.forEach((s, i) => { if (i === from) return; s.el.style.transform = i > from && i <= to ? 'translateX(' + -w + 'px)' : i < from && i >= to ? 'translateX(' + w + 'px)' : ''; });
+    };
+    const end = (ev) => {
+      clearTimeout(timer); el.classList.remove('armed');
+      window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end);
+      el.removeEventListener('touchmove', noScroll);
+      if (!live) return;
+      tabsEl._dragged = true; setTimeout(() => { tabsEl._dragged = false; });
+      const sr = strip.getBoundingClientRect(), away = ev && Math.abs(ev.clientY - (sr.top + sr.bottom) / 2) > 80; // let go far above or below the row: back
+      const cancel = !ev || ev.type === 'pointercancel' || away, dropX = el.getBoundingClientRect().left;
+      const redraw = tabDrag.redraw; tabDrag = null;
+      strip.classList.remove('sorting'); el.classList.remove('dragging');
+      slots.forEach((s) => { s.el.style.transform = ''; });
+      if (cancel || to === from) { if (redraw) drawTabs(); el.animate([{ transform: 'translateX(' + (dropX - slots[from].left) + 'px)' }, { transform: 'none' }], { duration: 160, easing: HP.EASE }); return; }
+      const cur = tabs[curTab], [moved] = tabs.splice(from, 1); tabs.splice(to, 0, moved); curTab = tabs.indexOf(cur);
+      persistTabs(); drawTabs();
+      const nel = tabsEl.querySelector('.tab[data-id="' + moved.id + '"]');
+      if (nel && HP.motion()) nel.animate([{ transform: 'translateX(' + (dropX - nel.getBoundingClientRect().left) + 'px)' }, { transform: 'none' }], { duration: 160, easing: HP.EASE });
+    };
+    window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
   }
   function buildTabs() {
     loadTabs();
@@ -1600,7 +1725,7 @@
      Right-click a row that is part of the selection: the menu for the whole selection, as on the canvas. Alt+1 or Oversigt in the
      top bar; open by default. */
   let layersEl = null;
-  Pn.layersOpen = () => !!(rpEl && !rpEl.hidden);
+  Pn.layersOpen = () => !!(rpEl && !rpEl.hidden && !rpEl._closing);
   // Oversigt now lives in the right panel (Pn.rpanel): Alt+1 and the top bar button show or hide the panel
   Pn.layers = (on) => Pn.rpanel(on);
   let drawLayers = () => {};
@@ -1771,7 +1896,7 @@
     // an old-style total discount (set before 2026-11-24) is turned into line discounts once
     if (d.pr && (d.pr.ta || d.pr.tp)) { const R0 = C().priceRows(); const kr = R0.tdisc; delete d.pr.ta; delete d.pr.tp; const sum0 = R0.list.reduce((a, r) => a + r.amount, 0);
       spread(kr, R0.list.map((r) => r.amount)).forEach((v, i) => { const r = R0.list[i]; discKr(r.key, (r.ldisc || 0) + v, gross(r)); }); if (sum0) { tidy(); store.commit(); } }
-    let selKey = focusKey || null, refocus = null, lastTotal = null; // the total typed last ({ kr } or { pct }): kept when "også kampagnevarer" changes
+    let selKey = focusKey || null, shownKey = selKey, refocus = null, lastTotal = null; // the total typed last ({ kr } or { pct }): kept when "også kampagnevarer" changes
     const table = h('.pp-lines'), sum = h('.pp-sum');
     const tile = (label, sub, fn, cls, ic) => h('button.pp-act' + (cls || ''), { onclick: fn }, icon(ic || 'tag', 15), h('b', null, label), h('span', null, sub));
     const focusIn = (sel) => { const el = body.querySelector(sel); if (el) { el.focus(); el.select && el.select(); } };
@@ -1865,7 +1990,10 @@
       if (!R.list.length) table.append(h('.muted.pp-empty', null, t('No products in the price list yet.', 'Ingen produkter i prislisten endnu.')));
       R.list.forEach((r) => {
         const o = L[r.key] || {}, unit = r.cableM ? ' / m' : '', g = gross(r), camp = isCamp(r), off = pctOff(r.base * r.qty - r.amount, r.base * r.qty), open = r.key === selKey;
-        const row = h('.ppc-row' + (r.custom ? '.custom' : '') + (open ? '.sel' : ''), { data: { key: r.key }, onclick: (e) => { if (e.target.closest('input, button')) return; selKey = open ? null : r.key; draw(); if (!open) setTimeout(() => focusIn('.ppc-row[data-key="' + CSS.escape(r.key) + '"] input.up')); } },
+        const row = h('.ppc-row' + (r.custom ? '.custom' : '') + (open ? '.sel' : ''), { data: { key: r.key }, onclick: (e) => {
+          if (e.target.closest('input, button')) return;
+          if (open) return HP.collapse(row.querySelector('.ppc-edit'), () => { selKey = null; draw(); }, 130); // the fields fold shut (2026-11-30)
+          selKey = r.key; draw(); setTimeout(() => focusIn('.ppc-row[data-key="' + CSS.escape(r.key) + '"] input.up')); } },
           h('.ppc-top', null, h('span.pp-img', null, r.img ? HP.imgEl(r.img, 'thumb') : null),
             h('span.ppc-name', null, h('b', null, r.name), h('small', null, (r.cableM ? r.qty + ' m' : r.qty + ' × ') + (r.cableM ? ' × ' : '') + HP.money(g / (r.qty || 1)) + unit + (camp ? ' · ' + t('campaign', 'kampagne') : '') + (r.sys ? ' · system' : ''))),
             h('span.ppc-amt', null, r.was || off > 0 ? h('s', null, HP.money(r.base * r.qty)) : null, h('b', null, HP.money(r.amount)), off > 0 ? h('em.pp-off', null, '−' + fmt(off, 1) + ' %') : null)),
@@ -1878,7 +2006,9 @@
               { key: r.key, next: nextOf(r.key, 'lp'), blank0: true, pct: true })),
             r.custom ? h('button.icon-btn.sm', { title: t('Back to the website price for this line', 'Tilbage til hjemmesidens pris for linjen'), onclick: () => { delete pr().l[r.key]; commit(); } }, icon('undo', 13)) : h('span')) : null);
         table.append(row);
+        if (open && shownKey !== r.key) HP.expand(row.querySelector('.ppc-edit'), 170); // a line just opened: its fields fold out
       });
+      shownKey = selKey;
       const normal = R.list.reduce((a, r) => a + r.base * r.qty, 0), web = R.list.reduce((a, r) => a + r.list * r.qty, 0), grossAll = R.list.reduce((a, r) => a + gross(r), 0);
       const campKr = normal - web, changeKr = web - grossAll, extra = R.list.reduce((a, r) => a + r.ldisc, 0) + (R.tdisc || 0);
       sum.textContent = '';

@@ -102,6 +102,34 @@
   HP.priceOf = (p, item) => { const v = HP.variantOf(p, item); return v ? { price: v.price, was: v.was || 0, label: v.label } : { price: p.price || 0, was: p.was > p.price ? p.was : 0, label: '' }; };
   HP.esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   HP.reducedMotion = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  /* Motion helpers (2026-11-30): things that open also close with a short fade, and things that fold open or shut change height
+     smoothly. All of it is skipped on a "reduce motion" system (and where the browser has no Web Animations). */
+  HP.motion = () => !HP.reducedMotion() && typeof Element.prototype.animate === 'function';
+  HP.EASE = 'cubic-bezier(.2, .8, .2, 1)';
+  // fade an element out (by default also shrinking it a little), then remove it; clicks go through it meanwhile
+  HP.leave = (el, ms, kf, done) => {
+    if (!el || el._leaving) return; el._leaving = true;
+    const fin = () => { el.remove(); if (done) done(); };
+    if (!HP.motion() || !el.isConnected) return fin();
+    el.style.pointerEvents = 'none';
+    const a = el.animate(kf || [{ opacity: 1 }, { opacity: 0, scale: '.97' }], { duration: ms || 100, easing: 'ease-in', fill: 'forwards' });
+    a.onfinish = fin; a.oncancel = fin;
+  };
+  // unfold: an element just shown grows from nothing to its height
+  HP.expand = (el, ms) => {
+    if (!el || !HP.motion()) return;
+    const ht = el.offsetHeight; if (!ht) return;
+    const ov = el.style.overflow; el.style.overflow = 'clip';
+    const a = el.animate([{ height: '0px', opacity: 0 }, { height: ht + 'px', opacity: 1 }], { duration: ms || 180, easing: HP.EASE });
+    a.onfinish = a.oncancel = () => { el.style.overflow = ov; };
+  };
+  // fold: shrink an element to nothing, then done() (which normally hides or redraws it)
+  HP.collapse = (el, done, ms) => {
+    if (!el || !HP.motion() || !el.offsetHeight) return done();
+    el.style.overflow = 'clip';
+    const a = el.animate([{ height: el.offsetHeight + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: ms || 150, easing: 'ease-in', fill: 'forwards' });
+    a.onfinish = () => { done(); a.cancel(); el.style.overflow = ''; };
+  };
   HP.uid = () => Math.random().toString(36).slice(2, 9);
   HP.clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   HP.snap = (v) => Math.round(v / 10) * 10;
@@ -221,10 +249,11 @@
     let box = document.getElementById('toasts');
     if (!box) document.body.append((box = h('#toasts')));
     const el = h('.toast' + (opts.kind ? '.' + opts.kind : ''), null, h('span', null, msg),
-      opts.action && h('button.link', { onclick: () => { opts.action.fn(); el.remove(); } }, opts.action.label));
+      opts.action && h('button.link', { onclick: () => { opts.action.fn(); HP.leave(el, 120); } }, opts.action.label));
     box.append(el);
-    setTimeout(() => el.remove(), opts.ms || 4200);
-    return () => el.remove(); // close early
+    const out = () => HP.leave(el, 160, [{ opacity: 1 }, { opacity: 0, translate: '0 6px' }]); // slides down and fades (2026-11-30)
+    setTimeout(out, opts.ms || 4200);
+    return out; // close early
   };
 
   /* ---------- context menu ---------- */
@@ -233,7 +262,8 @@
   HP.menu = (x, y, entries, anchor) => {
     const old = document.getElementById('ctxmenu');
     if (old) { const same = anchor && old._anchor === anchor; old._close ? old._close() : old.remove(); if (same) return; }
-    const close = () => { m.remove(); if (anchor) anchor.removeAttribute('aria-expanded'); window.removeEventListener('pointerdown', outside, true); window.removeEventListener('keydown', key, true); window.removeEventListener('blur', close); window.removeEventListener('resize', close); };
+    // closing fades it out (2026-11-30); it gives up its id at once, so a new menu can open while it fades
+    const close = () => { if (m._shut) return; m._shut = true; m.removeAttribute('id'); HP.leave(m, 90); if (anchor) anchor.removeAttribute('aria-expanded'); window.removeEventListener('pointerdown', outside, true); window.removeEventListener('keydown', key, true); window.removeEventListener('blur', close); window.removeEventListener('resize', close); };
     const outside = (e) => { if (!m.contains(e.target) && !(anchor && anchor.contains(e.target))) close(); };   // a press on the anchor is left to its click, which toggles
     const key = (e) => {
       const rows = [...m.querySelectorAll('button.mi:not(:disabled)')], i = rows.indexOf(document.activeElement);
@@ -260,7 +290,12 @@
 
   /* ---------- modal ---------- */
   HP.modal = (o) => {
-    const close = () => { back.remove(); document.removeEventListener('keydown', key, true); o.onClose && o.onClose(); };
+    // closing fades the dialog and its backdrop out (2026-11-30); .closing marks it as gone already (js/main.js)
+    const close = () => {
+      if (back._shut) return; back._shut = true; back.classList.add('closing'); document.removeEventListener('keydown', key, true);
+      const box = back.firstChild; if (HP.motion() && box) box.animate([{ opacity: 1, scale: '1' }, { opacity: 0, scale: '.97' }], { duration: 110, easing: 'ease-in', fill: 'forwards' });
+      HP.leave(back, 120, [{ opacity: 1 }, { opacity: 0 }]); o.onClose && o.onClose();
+    };
     const key = (e) => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
     const back = h('.modal-back', { onpointerdown: (e) => { if (e.target === back) close(); } },
       h('.modal' + (o.size ? '.' + o.size : ''), { role: 'dialog' },

@@ -195,11 +195,18 @@
 
   // the left column: collapsible groups as on the website
   const openGroups = new Set(['type', 'price', 'only', 'conn', 'brand']);
+  const groupEls = {}; // 2026-11-30: a group opened just now unfolds; one being closed folds shut first (its chevron turns along)
   function group(key, title, body) {
     const on = openGroups.has(key);
-    return h('section.kat-group' + (on ? '.open' : ''), null,
-      h('button.kat-gh', { onclick: () => { on ? openGroups.delete(key) : openGroups.add(key); render(true); } }, title, icon(on ? 'chevron-up' : 'chevron-down', 18)),
-      on ? body : null);
+    const sec = (groupEls[key] = h('section.kat-group' + (on ? '.open' : ''), null,
+      h('button.kat-gh', { onclick: () => {
+        const turn = (el, a, b) => { if (el && HP.motion()) el.animate([{ rotate: a }, { rotate: b }], { duration: 160, easing: HP.EASE }); };
+        if (on) { turn(sec.querySelector('.kat-gh .ic'), '180deg', '0deg'); return HP.collapse(sec.querySelector('.kat-gbody'), () => { openGroups.delete(key); render(true); }, 140); }
+        openGroups.add(key); render(true);
+        const g = groupEls[key]; if (g) { HP.expand(g.querySelector('.kat-gbody'), 180); turn(g.querySelector('.kat-gh .ic'), '0deg', '180deg'); }
+      } }, title, icon('chevron-down', 18)),
+      on ? h('.kat-gbody', null, body) : null));
+    return sec;
   }
   const check = (on, label, n, fn) => h('label.kat-check' + (on ? '.on' : '') + (!n && !on ? '.off' : ''), null,
     h('input', { type: 'checkbox', checked: on, disabled: !n && !on, onchange: fn }), h('span.box'), h('span.l', null, label), h('span.n', null, n));

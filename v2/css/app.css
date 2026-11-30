@@ -1554,7 +1554,7 @@ input.fx-rename { height: 28px; padding: 0 8px; font-size: 13.5px; min-width: 0;
 .rp-sec { display: flex; flex-direction: column; min-height: 0; border-bottom: 1px solid var(--fg); }
 .rp-ov { flex: 1 1 45%; } .rp-pr { flex: 1 1 55%; }
 #rpanel.fold-ov .rp-ov, #rpanel.fold-pr .rp-pr { flex: 0 0 auto; }
-#rpanel.fold-ov .rp-ov .ly-list, #rpanel.fold-pr .rp-pr .rp-pp { display: none; }
+#rpanel:not(.rp-anim).fold-ov .rp-ov .ly-list, #rpanel:not(.rp-anim).fold-pr .rp-pr .rp-pp { display: none; } /* while a fold slides (.rp-anim) the list stays drawn, clipped */
 #rpanel.fold-ov .ly-fold .ic, #rpanel.fold-pr .rp-fold .ic { transform: rotate(-90deg); }
 #layers.docked { position: static; inset: auto; width: auto; border: 0; box-shadow: none; flex: 1; min-height: 0; display: flex; flex-direction: column; }
 #rpanel .ly-head, .rp-head { display: flex; align-items: center; gap: 7px; height: 36px; padding: 0 6px 0 10px; border-bottom: 1px solid var(--line); flex: none; background: var(--panel); }
@@ -1705,3 +1705,33 @@ button.send-qr-code { cursor: zoom-in; transition: border-color .15s, transform 
 .tab-new:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 6%, transparent); }
 @media (hover: none) { .tab-x { opacity: .75; } }
 @media print { #tabs { display: none !important; } }
+
+/* v5.0 (2026-11-30): motion for opening and closing, folding and unfolding. Most of it is in JS (HP.leave / HP.expand / HP.collapse
+   in js/core.js: dialogs, menus and toasts fade out; the price line's fields, the side panel's sections and the Katalog's filter
+   groups fold); this is the CSS side. All of it is off on a "reduce motion" system (the rule in v4.5). */
+:root { interpolate-size: allow-keywords; } /* lets heights ease to and from "auto" (Chrome / Edge) */
+#body { overflow: clip; } /* the side panel slides in and out at the right edge */
+.rp-anim .rp-sec { overflow: hidden; }
+#rpanel .ly-fold .ic, #rpanel .rp-fold .ic { transition: transform .2s var(--ease-out); }
+.kat-group.open > .kat-gh .ic { rotate: 180deg; }
+.kat-gbody { display: block; }
+/* folding sections in the help (the category tree) */
+details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .2s var(--ease-out), opacity .2s var(--ease-out), content-visibility .2s allow-discrete; }
+details[open]::details-content { block-size: auto; opacity: 1; }
+summary::marker { transition: color .12s; }
+/* dropdowns (the styled select): the list fades and drops in, and fades out */
+@supports (appearance: base-select) {
+  ::picker(select) { opacity: 0; translate: 0 -4px; transition: opacity .12s ease-in, translate .12s ease-in, overlay .12s allow-discrete, display .12s allow-discrete; }
+  select:open::picker(select) { opacity: 1; translate: 0 0; transition-timing-function: var(--ease-out); }
+  @starting-style { select:open::picker(select) { opacity: 0; translate: 0 -4px; } }
+}
+/* the mobile drawer's dimmed canvas fades; the CI bar drops in */
+@media (max-width: 1024px) { body.drawer-open #main::after { animation: hp-fade .22s ease-out; } }
+@keyframes hp-drop { from { opacity: 0; translate: 0 -6px; } }
+#cibar:not([hidden]) { animation: hp-drop .16s var(--ease-out); }
+/* project tabs: dragging one along the row (the others step aside) */
+.tabs-list.sorting .tab:not(.dragging) { transition: transform .16s var(--ease-out); }
+.tab.dragging { z-index: 2; background: var(--panel); box-shadow: 0 2px 10px rgba(0, 0, 0, .16); cursor: grabbing; }
+.tab.armed { background: color-mix(in srgb, var(--accent) 10%, var(--panel2)); }
+.tab.closing { pointer-events: none; overflow: hidden; }
+.tab { touch-action: pan-x; }
