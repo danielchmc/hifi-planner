@@ -53,31 +53,62 @@
       h('.pcol', null, rowInfo(cat.systemName(b), b.type, null, b.price, { was }),
         h('.sysparts', null, b.parts.map((x) => (x.qty > 1 ? x.qty + '× ' : '') + cat.get(x.id).name).join(' · '))));
   }
-  /* Drag a product or Shortcut from the sidebar onto the canvas.
-     Mouse: drag, or click to add. Touch: the list scrolls normally, a tap adds, a long-press picks it up for dragging. */
+  /* Drag a product from the sidebar onto the canvas.
+     Mouse: drag, or click to add. Touch: the list scrolls normally, a tap adds, a long-press picks it up for dragging.
+     2026-12-01: pulling a card out of the list draws it out like a drop of water from a reservoir: a bubble with the product's
+     picture follows the pointer on a stretching neck of liquid that thins and snaps after a short pull (or as soon as the pointer
+     reaches the canvas); the list card wobbles back and the bubble turns into a see-through copy of the card (C.dragGhost), which
+     shows where it will land. Released before the neck snaps, the drop flows back into the list. On a touch screen the point that
+     counts sits a little above the finger, so the finger does not hide where the card goes. */
   const narrow = () => matchMedia('(max-width: 1024px)').matches;
-  function listDrag(e, label, onDrop, onClick, hover) {
+  const PULL = 64; // px of pull out of the list card before the drop comes loose
+  function listDrag(e, label, onDrop, onClick, hover, pv) {
     if (e.button !== 0) return;
-    const touch = e.pointerType === 'touch' || e.pointerType === 'pen', src = e.currentTarget;
-    const sx = e.clientX, sy = e.clientY; let ghost = null, armed = !touch, cancelled = false, timer = 0;
-    const startGhost = () => {
-      ghost = h('.drag-ghost', null, label); document.body.append(ghost); document.body.classList.add('dragging');
+    const touch = e.pointerType === 'touch' || e.pointerType === 'pen', src = e.currentTarget, lift = touch ? 56 : 0;
+    const sx = e.clientX, sy = e.clientY; let ghost = null, card = null, goo = null, phase = 0, armed = !touch, cancelled = false, timer = 0;
+    const pt = (ev) => ({ x: ev.clientX, y: ev.clientY - lift });
+    const place = (ev) => {
+      const q = pt(ev);
+      if (hover) hover(q.x, q.y);
+      if (card) C().dragGhostMove(q.x, q.y); else ghost.style.transform = 'translate(' + (q.x + 14) + 'px,' + (q.y + 14) + 'px)';
+    };
+    // the drop comes loose: the card's see-through copy (or, for cables, systems and CI marks, the label) pops out of the bubble
+    const detach = (ev) => {
+      phase = 2;
+      if (goo) { goo.release(); goo = null; }
+      card = pv ? C().dragGhost(pv.pid, pv.vsku) : null;
+      if (!card) { ghost = h('.drag-ghost', null, label); document.body.append(ghost); }
       if (narrow()) Pn.drawer(false); // the drawer covers the canvas: slide it away so there is somewhere to drop
+      place(ev);
+      const el = card ? card.box : ghost;
+      if (HP.motion()) el.animate([{ scale: '.3', opacity: 0 }, { scale: '1', opacity: 1 }], { duration: 300, easing: 'cubic-bezier(.34, 1.56, .64, 1)' });
     };
     const block = (ev) => { if (armed) ev.preventDefault(); }; // once picked up, stop the list from scrolling
     const mv = (ev) => {
       if (ev.pointerId !== e.pointerId) return;
       if (!armed) { if (Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10) { clearTimeout(timer); cancelled = true; } return; } // a scroll
-      if (!ghost) { if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6) return; startGhost(); }
-      ghost.style.transform = 'translate(' + (ev.clientX + 14) + 'px,' + (ev.clientY + (touch ? -44 : 14)) + 'px)';
-      hover && hover(ev.clientX, ev.clientY);
+      const d = Math.hypot(ev.clientX - sx, ev.clientY - sy);
+      if (phase === 0) {
+        if (d < 6) return;
+        document.body.classList.add('dragging');
+        if (!HP.motion()) return detach(ev);
+        phase = 1; goo = gooPull(src, e);
+      }
+      if (phase === 1) { const q = pt(ev), out = goo.out(q.x, q.y); if (out < PULL) return goo.move(q.x, q.y, out / PULL); return detach(ev); }
+      place(ev);
     };
     const end = (ev, cancel) => {
       if (ev.pointerId !== e.pointerId) return;
       clearTimeout(timer); src.classList.remove('lifted');
       window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); window.removeEventListener('pointercancel', can); src.removeEventListener('touchmove', block);
-      if (ghost) { ghost.remove(); document.body.classList.remove('dragging'); hover && hover(null); if (!cancel) onDrop(ev.clientX, ev.clientY); }
-      else if (!cancel && !cancelled) { onClick(); if (touch && narrow()) Pn.drawer(false); }
+      if (phase === 1 && !cancel && inViewport(ev.clientX, ev.clientY)) detach(ev); // let go over the canvas before it came loose: it is dropped all the same
+      if (phase === 1) { goo.retract(); goo = null; document.body.classList.remove('dragging'); return; } // not pulled loose: it flows back
+      if (phase === 2) {
+        document.body.classList.remove('dragging'); if (hover) hover(null);
+        const q = pt(ev);
+        if (!cancel) onDrop(q.x, q.y);
+        if (card) C().dragGhostEnd(); else ghost.remove();
+      } else if (!cancel && !cancelled) { onClick(); if (touch && narrow()) Pn.drawer(false); }
     };
     const up = (ev) => end(ev, false), can = (ev) => end(ev, true);
     if (touch) {
@@ -85,6 +116,54 @@
       timer = setTimeout(() => { if (cancelled) return; armed = true; src.classList.add('lifted'); if (navigator.vibrate) navigator.vibrate(12); }, 380);
     }
     window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up); window.addEventListener('pointercancel', can);
+  }
+  /* The liquid pull (2026-12-01): an SVG "goo" layer (blurred shapes cut at a threshold, so overlapping blobs melt into one) over
+     the list card: the card's outline is the reservoir, a drop sits under the pointer, and a row of circles between them is the
+     neck; the further the pull, the thinner the neck. The bubble on top carries the product's picture. */
+  const tween = (ms, fn, done) => { const t0 = performance.now(); const step = (now) => { const k = Math.min(1, (now - t0) / ms); fn(1 - Math.pow(1 - k, 3)); if (k < 1) requestAnimationFrame(step); else if (done) done(); }; requestAnimationFrame(step); };
+  function gooPull(src, e) {
+    const NS = 'http://www.w3.org/2000/svg', mk = (tag, a) => { const el = document.createElementNS(NS, tag); for (const k in a) el.setAttribute(k, a[k]); return el; };
+    const r = src.getBoundingClientRect(), rad = 12;
+    const layer = mk('svg', { class: 'goo-layer' }), defs = mk('defs'), f = mk('filter', { id: 'hp-goo', x: '-20%', y: '-20%', width: '140%', height: '140%' });
+    f.append(mk('feGaussianBlur', { in: 'SourceGraphic', stdDeviation: '5' }), mk('feColorMatrix', { mode: 'matrix', values: '1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9' }));
+    defs.append(f);
+    const g = mk('g', { filter: 'url(#hp-goo)' }), res = mk('rect', { x: r.left, y: r.top, width: r.width, height: r.height, rx: rad });
+    const neck = [1, 2, 3, 4, 5, 6, 7, 8].map(() => mk('circle', { r: 0 })), drop = mk('circle', { r: 0 });
+    g.append(res, ...neck, drop); layer.append(defs, g); document.body.append(layer);
+    const img = src.querySelector('img'), bub = h('.drop-bubble', null, img ? h('img', { src: img.currentSrc || img.src, alt: '', draggable: false }) : null);
+    document.body.append(bub);
+    let cur = { x: e.clientX, y: e.clientY, k: 0 };
+    // the neck starts on the card's edge nearest the pointer; the pull is measured from that edge (inside the card it only bulges)
+    const anchor = (x, y) => ({ x: HP.clamp(x, r.left + 6, r.right - 6), y: HP.clamp(y, r.top + 6, r.bottom - 6) });
+    const draw = (x, y, k, fade) => {
+      const a = anchor(x, y), R = 22 + 3 * k, thin = Math.max(0, 1 - Math.pow(k, 3)); // the drop's halo shows just around the bubble
+      drop.setAttribute('cx', x); drop.setAttribute('cy', y); drop.setAttribute('r', R * (fade == null ? 1 : fade));
+      neck.forEach((c, i) => {
+        const t = (i + 1) / (neck.length + 1), w = (21 - 10 * Math.sin(Math.PI * t) + 6 * t) * thin; // narrowest in the middle
+        c.setAttribute('cx', a.x + (x - a.x) * t); c.setAttribute('cy', a.y + (y - a.y) * t); c.setAttribute('r', Math.max(0, w * (fade == null ? 1 : fade)));
+      });
+      bub.style.translate = x + 'px ' + y + 'px'; bub.style.scale = String(.75 + .35 * k);
+      src.style.translate = (x - e.clientX) * .05 * (1 - k) + 'px ' + (y - e.clientY) * .05 * (1 - k) + 'px';
+    };
+    const settle = () => { src.style.translate = ''; src.animate([{ scale: '1.025' }, { scale: '.99' }, { scale: '1' }], { duration: 320, easing: 'ease-out' }); };
+    draw(cur.x, cur.y, 0);
+    return {
+      out: (x, y) => Math.hypot(Math.max(r.left - x, 0, x - r.right), Math.max(r.top - y, 0, y - r.bottom)),
+      move(x, y, k) { cur = { x, y, k }; draw(x, y, k); },
+      // the neck snaps: it falls back into the list and the bubble bursts into the card's copy
+      release() {
+        const { x, y } = cur;
+        settle();
+        tween(160, (t) => draw(x, y, 1, 1 - t), () => layer.remove());
+        HP.leave(bub, 160, [{ opacity: 1, scale: bub.style.scale }, { opacity: 0, scale: '1.8' }]);
+      },
+      // let go before it came loose: the drop flows back into the list
+      retract() {
+        const from = cur, a = anchor(from.x, from.y);
+        tween(220, (t) => draw(from.x + (a.x - from.x) * t, from.y + (a.y - from.y) * t, from.k * (1 - t), 1 - t * .6), () => { layer.remove(); settle(); });
+        HP.leave(bub, 200, [{ opacity: 1 }, { opacity: 0, scale: '.4' }]);
+      },
+    };
   }
   const inViewport = (cx, cy) => { const r = document.getElementById('viewport').getBoundingClientRect(); return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; };
 
@@ -140,7 +219,7 @@
       genList.replaceChildren(h('p.gen-intro', null, t('The customer\'s own gear, or something HiFi Klubben does not sell. Drawn and wired like any product, never in the price list.', 'Kundens eget udstyr, eller noget HiFi Klubben ikke sælger. Tegnes og forbindes som ethvert produkt, men kommer aldrig med i prislisten.')),
         ...(HP.GENERIC_GROUPS || []).map(([g, en, da]) => { const ps = all.filter((p) => p.g === g); return ps.length ? h('section.gen-grp', null, h('h4', null, t(en, da)), h('.gen-grid', null, ps.map((p) => {
           const tile = h('button.gen-tile', { type: 'button', title: p.name + ' · ' + t('click to add, drag onto the canvas or onto a port', 'klik for at tilføje, træk ind på lærredet eller hen på en port') }, h('span.gen-img', null, HP.imgEl(p.img[0], 'thumb')), h('span.gen-name', null, p.name));
-          tile.addEventListener('pointerdown', (e) => listDrag(e, p.name, (x, y) => C().dropProduct(p.id, x, y), () => { C().addProductCenter(p.id); HP.toast(p.name + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id)));
+          tile.addEventListener('pointerdown', (e) => listDrag(e, p.name, (x, y) => C().dropProduct(p.id, x, y), () => { C().addProductCenter(p.id); HP.toast(p.name + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id), { pid: p.id }));
           return tile;
         }))) : null; }));
     }
@@ -263,7 +342,7 @@
         const onConn = () => p.cable && store.selConn && store.doc.conns.some((c) => c.id === store.selConn);
         const nm = grp && opt ? (C().stripLen(p.name) || p.name) + ' ' + opt.label : grp ? C().stripLen(p.name) || p.name : p.name;
         r._add = () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); HP.toast(p.brand + ' ' + nm + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); };
-        r.addEventListener('pointerdown', (e) => listDrag(e, nm, (x, y) => C().dropProduct(p.id, x, y, vsku), () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id)));
+        r.addEventListener('pointerdown', (e) => listDrag(e, nm, (x, y) => C().dropProduct(p.id, x, y, vsku), () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id), { pid: p.id, vsku }));
         list.append(r);
         rows.push({ p, r });
       });

@@ -1859,3 +1859,20 @@ html[data-theme="dark"] #sb-list .prow:hover { box-shadow: 0 0 0 1px var(--line2
 #sidebar .gen-img { border-radius: 6px; }
 @media (max-width: 1024px) { #sidebar .tabs { margin-right: 50px; padding-right: 3px; } }
 @media (prefers-reduced-motion: reduce) { #sb-list .prow:hover, #sidebar .gen-tile:hover { transform: none; } }
+
+/* v5.3 (2026-12-01): dragging a product in from the sidebar: the liquid pull (an SVG goo layer and a bubble with the picture), then a
+   see-through copy of the card held by its first input's dot, gliding into place beside a card when over a port it can be wired to,
+   with a dashed wire to that port. js/panels.js (listDrag, gooPull) and js/canvas.js (C.dragGhost…). */
+.goo-layer { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; overflow: visible; pointer-events: none; z-index: 9600; }
+.goo-layer g { fill: var(--accent); opacity: .3; }
+.drop-bubble { position: fixed; left: -20px; top: -20px; width: 40px; height: 40px; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: #fff;
+  box-shadow: 0 0 0 2px var(--accent), 0 6px 16px rgba(0, 0, 0, .22); pointer-events: none; z-index: 9650; }
+.drop-bubble img { max-width: 30px; max-height: 30px; }
+.drag-card { position: fixed; left: 0; top: 0; z-index: 9700; pointer-events: none; }
+.drag-card .ghost-world { opacity: .55; filter: drop-shadow(0 12px 18px rgba(0, 0, 0, .18)); transition: opacity .12s; }
+.drag-card.snapped .ghost-world { opacity: .8; }
+.drag-card.glide { transition: translate .16s var(--ease-out); }
+.drag-wire { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; overflow: visible; pointer-events: none; z-index: 9690; }
+.drag-wire path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 6; animation: hp-march .6s linear infinite; }
+@keyframes hp-march { to { stroke-dashoffset: -11; } }
+@media (prefers-reduced-motion: reduce) { .drag-wire path { animation: none; } }

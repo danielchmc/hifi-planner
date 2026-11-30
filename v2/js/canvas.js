@@ -1364,10 +1364,68 @@
   C.dragHover = (cx, cy, pid) => {
     const p = pid && cat.get(pid), conn = p && p.cable ? wireAt(cx, cy) : null;
     const port = cx == null ? (clearPortDrop(), null) : portDrop(cx, cy, p); // over a port: place beside and wire, not replace
+    hoverPort = port;
     const el = cx == null || store.doc.ci || conn || port ? null : cardAt(cx, cy);
     world.querySelectorAll('.drop-replace').forEach((x) => x !== el && x.classList.remove('drop-replace')); if (el) el.classList.add('drop-replace');
     wiresSvg && wiresSvg.querySelectorAll('.wire.drop-cable').forEach((x) => x.classList.remove('drop-cable'));
     if (conn) { const g = wiresSvg.querySelector('.wire[data-id="' + conn.id + '"]'); if (g) g.classList.add('drop-cable'); }
+  };
+  /* ---------- the card being dragged in from the sidebar (2026-12-01) ----------
+     A see-through copy of the card, at the canvas's zoom and card size, follows the pointer instead of a label with the name. The
+     pointer holds it by the dot of its first input (else of its first output, else by its middle): the point under the pointer is
+     what a drop lands on, and the card hangs out to the right of it, which is where it lands when dropped on an output. Over a port
+     it can be wired to, the copy glides to the very place the card will land beside that card, with a dashed wire to the port
+     (as C.addConnected places it); anywhere else, the card lands exactly where the copy is. Not for cables (they go on a wire, and
+     a card would hide the wire) or in CI mode (a mark is placed): those keep the small label. */
+  let dragG = null, hoverPort = null;
+  C.dragGhost = (pid, vsku) => {
+    const p = cat.get(pid);
+    C.dragGhostEnd(true);
+    if (!p || p.cable || store.doc.ci) return null;
+    const s = cardScale(), it = { id: '_ghost', kind: 'product', pid, x: 0, y: 0, face: 0 }; choose(it, p, vsku);
+    const card = buildItem(it); card.classList.add('item', 'k-product');
+    if (s !== 1) card.style.transform = 'scale(' + s + ')';
+    const inner = h('.world.ghost-world', null, card), box = h('.drag-card', null, inner);
+    const wire = svg('svg', { class: 'drag-wire' }), path = svg('path', {}); wire.append(path);
+    document.body.append(wire, box);
+    gridH(card);
+    inner.style.transform = 'scale(' + view.z + ')';
+    const cr = card.getBoundingClientRect();
+    const dots = [...card.querySelectorAll('.port')].map((pe) => { const d = pe.querySelector('.dot').getBoundingClientRect(); return { side: pe.dataset.side, key: pe.dataset.key, x: d.left + d.width / 2 - cr.left, y: d.top + d.height / 2 - cr.top }; });
+    const hot = dots.find((d) => d.side === 'in') || dots.find((d) => d.side === 'out') || { x: cr.width / 2, y: cr.height / 2 };
+    box.style.transformOrigin = hot.x + 'px ' + hot.y + 'px';
+    dragG = { pid, p, box, wire, path, dots, hot, w: cr.width, h: cr.height, free: null, snapped: null };
+    return dragG;
+  };
+  C.dragGhostMove = (cx, cy) => {
+    const g = dragG; if (!g) return;
+    const z = view.z, r = vp.getBoundingClientRect(), pe = hoverPort, T = portItem(pe), tp = pe && portOf(pe);
+    let x, y, snapped = false;
+    g.path.removeAttribute('d');
+    if (T && tp) {
+      const side = pe.dataset.side, q = P.matchPort(tp, side, g.p), s = cardScale(), gT = measure(T), dir = side === 'out' ? 1 : -1;
+      const W = g.w / z, H = g.h / z, qd = q && g.dots.find((d) => d.side === (side === 'out' ? 'in' : 'out') && d.key === q.key);
+      const ty = T.y + (gT.p[side + ':' + tp.key] != null ? gT.p[side + ':' + tp.key] : gT.h / 2), ny = qd ? qd.y / z : H / 2;
+      const f = freeSpot(W, H, dir > 0 ? T.x + gT.w + 120 * s : T.x - 120 * s - W, ty - ny, { scale: s, dirX: dir });
+      x = r.left + view.x + snap(f.x) * z; y = r.top + view.y + snap(f.y) * z; snapped = true; g.free = null;
+      if (qd) {
+        const td = pe.querySelector('.dot').getBoundingClientRect(), ax = td.left + td.width / 2, ay = td.top + td.height / 2, bx = x + qd.x, by = y + qd.y;
+        const k = Math.max(24, Math.abs(bx - ax) / 2) * dir;
+        g.path.setAttribute('d', 'M' + ax + ' ' + ay + ' C' + (ax + k) + ' ' + ay + ' ' + (bx - k) + ' ' + by + ' ' + bx + ' ' + by);
+      }
+    } else { x = cx - g.hot.x; y = cy - g.hot.y; g.free = toWorld(x, y); }
+    if (g.snapped !== null && snapped !== g.snapped && HP.motion()) { // into or out of its place beside a card: glide there
+      g.box.classList.add('glide'); clearTimeout(g.gt); g.gt = setTimeout(() => g.box.classList.remove('glide'), 170);
+    }
+    g.snapped = snapped; g.box.classList.toggle('snapped', snapped);
+    g.box.style.translate = x + 'px ' + y + 'px';
+    // the label ("LINE OUT → AUX IN") goes under the copy, so it does not cover the copy or the dashed wire
+    if (snapped && tipEl) { const tr = tipEl.getBoundingClientRect(); tipEl.style.left = Math.round(Math.min(innerWidth - tr.width - 8, x)) + 'px'; tipEl.style.top = Math.round(Math.min(innerHeight - tr.height - 8, y + g.h + 10)) + 'px'; }
+  };
+  C.dragGhostEnd = (now) => {
+    const g = dragG; if (!g) return; dragG = null; clearTimeout(g.gt);
+    g.wire.remove();
+    if (now) g.box.remove(); else HP.leave(g.box, 90, [{ opacity: 1 }, { opacity: 0 }]);
   };
   // lv: a website length without a card of its own; m: metres (cable sold by the metre; else the metres last used, else 3)
   C.setConnCable = (connId, pid, lv, m) => {
@@ -1392,6 +1450,8 @@
     if (cx < r.left || cx > r.right || cy < r.top || cy > r.bottom) return;
     if (store.doc.ci) { const w = toWorld(cx, cy); return C.placeMark(pid, w.x, w.y); }
     if (el) return C.replaceItem(el.dataset.id, pid);
+    // where the see-through copy was (it is centred on that place's middle, so it lands on the copy exactly)
+    if (dragG && dragG.pid === pid && dragG.free) { const cs = cardSize(p); return C.addProduct(pid, dragG.free.x + cs.w / 2, dragG.free.y + cs.h / 2, vsku); }
     const w = toWorld(cx, cy); C.addProduct(pid, w.x, w.y, vsku);
   };
   /* a system (website bundle) from the sidebar: one card per part, in columns from the sources to the speakers, wired by
