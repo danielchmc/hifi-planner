@@ -283,7 +283,7 @@
       if (e.head) return h('.mhead', null, e.head);
       if (e.el) return h('.mcustom', null, e.el);
       return h('button.mi' + (e.danger ? '.danger' : '') + (e.on ? '.on' : '') + (e.accent ? '.accent' : '') + (e.dim ? '.dim' : ''), { role: 'menuitem', disabled: !!e.disabled, onclick: () => { close(); e.fn(); } },
-        e.swatch ? h('span.sw', { style: { background: e.swatch } }) : e.av ? h('span.mav', null, h('b', null, e.av)) : e.icon ? HP.icon(e.icon, 15) : h('span.ic'), h('span.ml', null, e.label), e.note ? h('span.mn', null, e.note) : e.key ? h('span.mk', null, e.key.split('+').map((k) => h('kbd', null, k))) : null);
+        e.swatch ? h('span.sw', { style: { background: e.swatch } }) : e.iconHtml ? h('span.ic.mi-html', { html: e.iconHtml }) : e.av ? h('span.mav', null, h('b', null, e.av)) : e.icon ? HP.icon(e.icon, 15) : h('span.ic'), h('span.ml', null, e.label), e.note ? h('span.mn', null, e.note) : e.key ? h('span.mk', null, e.key.split('+').map((k) => h('kbd', null, k))) : null);
     }));
     m._anchor = anchor || null; m._close = close; if (anchor) anchor.setAttribute('aria-expanded', 'true');
     document.body.append(m);

@@ -1944,9 +1944,13 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 
 /* v6.2 (2026-12-01): the floating tool dock (js/panels.js buildToolDock) — a Figma-style pill at the bottom of the canvas */
 #tooldock { position: fixed; left: 50%; bottom: calc(51px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 30; /* pinned to the middle of the window (18 px above the 33 px tab strip), so it doesn't move when a side panel opens or closes */ display: flex; flex-direction: column; align-items: center;
-  max-width: calc(100vw - 24px); padding: 5px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
-  border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); box-sizing: border-box; }
-#tooldock.folding { overflow: hidden; }
+  max-width: calc(100vw - 24px); padding: 5px; border-radius: 13px; box-sizing: border-box; }
+/* the pill's look is its own layer (.td-bg), so it can grow upward behind the main row when CI mode opens */
+.td-bg { position: absolute; left: 0; right: 0; top: 0; bottom: 0; z-index: 0; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
+  border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); box-sizing: border-box; pointer-events: none; }
+#tooldock > .td-row, #tooldock > .td-ci-wrap { position: relative; z-index: 1; }
+#tooldock.folding > .td-main { z-index: 2; background: var(--panel); border-radius: 9px; } /* the main row covers the CI row while it lifts off it */
+#tooldock.folding .td-ci-wrap { border-top-color: transparent; }
 .td-row { display: flex; align-items: center; gap: 3px; max-width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 .td-row::-webkit-scrollbar { display: none; }
 @media print { #tooldock { display: none !important; } }
@@ -1972,12 +1976,13 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 
 /* v6.4 (2026-12-01): CI tools fold out of the dock (replacing the strip across the top of the canvas), the hint pill above the dock,
    and the marquee while the Text tool drags out a box */
-.td-ci-wrap { width: 100%; margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
+.td-ci-wrap { width: 0; min-width: 100%; margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); box-sizing: border-box; } /* takes the main row's width, never sets it */
 .td-ci-wrap[hidden] { display: none; }
-.td-ci { justify-content: center; }
-.td-ci-tag { flex: none; height: 26px; display: inline-flex; align-items: center; margin: 0 4px 0 2px; padding: 0 9px; border-radius: 7px; background: var(--tint); color: var(--accent); font: 700 11.5px var(--ui); letter-spacing: .05em; }
+.td-ci { justify-content: flex-start; }
+.td-grow { flex: 1 1 auto; min-width: 0; }
+#ctxmenu .mi-html { display: inline-flex; align-items: center; justify-content: center; line-height: 0; } #ctxmenu .mi-html svg { width: 18px; height: 18px; }
 .td-sym { display: inline-flex; line-height: 0; } .td-sym svg { width: 20px; height: 20px; }
-.td-symbtn { min-width: 36px; padding: 0 6px; }
+.td-symbtn { min-width: 36px; padding: 0 7px 0 8px; gap: 4px; }
 .td-lbl { font: 500 12.5px var(--ui); }
 .td-i.danger { color: var(--err); } .td-i.danger:hover { background: color-mix(in srgb, var(--err) 12%, transparent); }
 .td-i[hidden] { display: none; }

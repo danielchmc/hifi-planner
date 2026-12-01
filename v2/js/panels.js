@@ -689,12 +689,16 @@
     const selecting = () => !C().stamp() && !C().tool(); // not placing a mark or drawing: the plain Select mode
     const scaleTxt = h('span.td-pct');
     const mk = (o) => h('button.td-i' + (o.cls || ''), { id: o.id, type: 'button', title: o.tip + (o.key ? ' · ' + o.key : ''), 'aria-label': o.tip, onclick: (e) => o.fn(e), data: o.data },
-      o.html ? h('span.td-sym', { html: o.html }) : icon(o.ic, o.sz || 18), o.label ? h('span.td-lbl', null, o.label) : null, o.extra || null, o.caret ? icon('down', 10) : null, o.badge ? h('span.td-badge', { hidden: true }) : null);
+      o.html ? h('span.td-sym', { html: o.html }) : o.ic ? icon(o.ic, o.sz || 18) : null, o.label ? h('span.td-lbl', null, o.label) : null, o.extra || null, o.caret ? icon('down', 10) : null, o.badge ? h('span.td-badge', { hidden: true }) : null);
     const sep = () => h('i.td-sep');
-    const scaleMenu = (btn) => { const r = btn.getBoundingClientRect(), S = [0.6, 0.8, 1, 1.25]; // opens upward (HP.menu clamps to the viewport)
-      HP.menu(r.left, r.top, [{ el: Pn.scaleStepper() }, 'sep',
+    // a menu that opens upward, its bottom edge just above the dock
+    const menuUp = (btn, items) => { const r = btn.getBoundingClientRect(), dr = dock.getBoundingClientRect(); HP.menu(r.left, r.top, items, btn);
+      const top = hint.hidden ? dr.top : hint.getBoundingClientRect().top; // above the hint line too, when it shows
+      const m = document.getElementById('ctxmenu'); if (m) m.style.top = Math.max(6, top - m.offsetHeight - 8) + 'px'; };
+    const scaleMenu = (btn) => { const S = [0.6, 0.8, 1, 1.25];
+      menuUp(btn, [{ el: Pn.scaleStepper() }, 'sep',
         ...S.map((v) => ({ label: Math.round(v * 100) + '%', on: Math.abs((store.doc.cardScale || 1) - v) < 0.001, fn: () => C().setCardScale(v, true) })),
-        'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }], btn); };
+        'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }]); };
 
     /* --- the main row --- */
     const main = h('.td-row.td-main', null,
@@ -721,7 +725,13 @@
     /* --- the CI row (folds out of the dock in CI mode) --- */
     const file = h('input', { type: 'file', accept: 'image/*,application/pdf,.pdf', hidden: true, onchange: () => { C().loadPlan(file.files[0]); file.value = ''; } });
     const size = h('input', { type: 'range', min: 18, max: 70, step: 2, oninput: () => C().setMarkSize(+size.value, false), onchange: () => C().setMarkSize(+size.value, true) });
-    const syms = Object.keys(C().GENERIC).map((g) => mk({ cls: '.td-symbtn', data: { k: '@' + g }, html: C().markHtml('@' + g), tip: t(C().GENERIC[g][0], C().GENERIC[g][1]), fn: () => C().startStamp('@' + g) }));
+    // the placeholder symbols (amplifier/rack, router/network …) sit behind one dropdown; the button shows the symbol in use, or the last one
+    const GEN = Object.keys(C().GENERIC), symName = (g) => t(C().GENERIC[g][0], C().GENERIC[g][1]);
+    let lastSym = GEN.includes(LS.get('ciSym', '')) ? LS.get('ciSym', '') : GEN[0];
+    const symFace = h('span.td-sym');
+    const symBtn = mk({ id: 'td-syms', cls: '.td-symbtn', caret: true, extra: symFace, ic: null, tip: t('Symbols: place a placeholder mark', 'Symboler: placér et pladsholder-mærke'),
+      fn: (e) => { const st = C().stamp(); menuUp(e.currentTarget, [{ head: t('Symbols', 'Symboler') }, ...GEN.map((g) => ({ iconHtml: C().markHtml('@' + g), label: symName(g), on: !!st && st.key === '@' + g,
+        fn: () => { lastSym = g; LS.set('ciSym', g); C().startStamp('@' + g); } }))]); } });
     const tools = [
       mk({ ic: 'page', label: t('Room', 'Rum'), data: { tool: 'zone' }, tip: t('Draw a room: marks inside are grouped in the legend', 'Tegn et rum: mærker indeni grupperes i signaturforklaringen'), fn: () => C().startTool('zone') }),
       mk({ ic: 'cable', label: t('Cable', 'Kabel'), data: { tool: 'run' }, tip: t('Draw a cable run and get its length', 'Tegn et kabeltræk og få længden'), fn: () => C().startTool('run') }),
@@ -731,31 +741,34 @@
     const rm = mk({ ic: 'trash', cls: '.danger', tip: t('Remove floor plan', 'Fjern plantegning'), fn: () => C().removePlan() });
     const finish = h('button.td-finish', { type: 'button', hidden: true, onclick: () => C().finishRun() }, icon('check', 15), t('Finish run', 'Afslut træk'));
     const ciRow = h('.td-row.td-ci', { role: 'group', 'aria-label': t('CI tools', 'CI-værktøjer') },
-      h('span.td-ci-tag', { title: t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning') }, 'CI'),
-      ...syms, sep(), ...tools, finish, sep(),
+      symBtn, sep(), ...tools, finish, sep(),
       h('label.td-size', { title: t('Mark size', 'Mærkestørrelse') }, h('span.td-size-ic', { html: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="15" r="3"/><circle cx="16" cy="11" r="6"/></svg>' }), size),
-      sep(), legend, plan, rm, sep(),
+      sep(), legend, plan, rm, h('i.td-grow'), sep(),
       mk({ ic: 'x', tip: t('Leave CI mode', 'Forlad CI-tilstand'), fn: () => C().setCI(false) }), file);
     const ciWrap = h('.td-ci-wrap', { hidden: true }, ciRow);
 
     const hint = h('.td-hint', { hidden: true, role: 'status' });
-    const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, hint, main, ciWrap);
+    const bg = h('.td-bg'); // the pill's background, its own layer so it can grow upward behind the lifting main row
+    const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, bg, hint, main, ciWrap);
 
-    // fold the CI row in/out: the dock's top edge moves (it is anchored at the bottom), so the main row lifts and the CI row shows beneath
+    /* CI row in/out. The CI row lives underneath the main row: switching CI on, the main row lifts up (and the dock's background grows
+       up with it), uncovering the CI row where the main row was; switching off, the main row comes back down over it. Same width both
+       ways (the CI row takes the main row's width), so only the height changes. */
     let ciShown = false;
     const setCI = (on) => {
       if (on === ciShown) return; ciShown = on;
-      if (dock._fold) { dock._fold.cancel(); dock._fold = null; }
-      const r0 = dock.getBoundingClientRect();
-      ciWrap.hidden = false; dock.classList.toggle('ci-open', on);
-      if (!on) ciWrap.hidden = true;
-      if (!HP.motion() || !r0.width) return;
-      const r1 = dock.getBoundingClientRect();
-      if (!on) ciWrap.hidden = false; // keep it in the box while it folds away
+      if (dock._fold) dock._fold.forEach((a) => a.cancel());
+      const h0 = dock.offsetHeight;
+      ciWrap.hidden = false;
+      const lift = ciWrap.offsetHeight + parseFloat(getComputedStyle(ciWrap).marginTop || 0);
+      if (!HP.motion() || !h0) { ciWrap.hidden = !on; return; }
       dock.classList.add('folding');
-      const a = (dock._fold = dock.animate([{ width: r0.width + 'px', height: r0.height + 'px' }, { width: r1.width + 'px', height: r1.height + 'px' }], { duration: on ? 240 : 190, easing: on ? HP.EASE : 'ease-in' }));
-      if (on) ciRow.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 220, delay: 40, easing: HP.EASE, fill: 'backwards' });
-      a.onfinish = a.oncancel = () => { dock._fold = null; dock.classList.remove('folding'); if (!ciShown) ciWrap.hidden = true; };
+      const opt = { duration: on ? 260 : 220, easing: on ? HP.EASE : 'cubic-bezier(.4, 0, .2, 1)' };
+      const from = on ? lift : 0, to = on ? 0 : lift;
+      const anims = (dock._fold = [
+        main.animate([{ transform: `translateY(${from}px)` }, { transform: `translateY(${to}px)` }], Object.assign({ fill: 'forwards' }, opt)),
+        bg.animate([{ top: from + 'px' }, { top: to + 'px' }], Object.assign({ fill: 'forwards' }, opt))]);
+      anims[0].onfinish = () => { dock._fold = null; dock.classList.remove('folding'); anims.forEach((a) => a.cancel()); ciWrap.hidden = !ciShown; };
     };
 
     const HINTS = {
@@ -781,7 +794,9 @@
       // CI row
       setCI(!!d.ci);
       tools.forEach((b) => b.classList.toggle('on', !!tl && tl.type === b.dataset.tool));
-      syms.forEach((b) => b.classList.toggle('on', !!st && st.key === b.dataset.k));
+      const symOn = !!st && st.key[0] === '@' && GEN.includes(st.key.slice(1)); if (symOn) lastSym = st.key.slice(1);
+      symBtn.classList.toggle('on', symOn); if (symFace.dataset.g !== lastSym) { symFace.dataset.g = lastSym; symFace.innerHTML = C().markHtml('@' + lastSym); }
+      symBtn.title = t('Symbols: place a placeholder mark', 'Symboler: placér et pladsholder-mærke') + ' · ' + symName(lastSym);
       tools[2].querySelector('.td-lbl').textContent = t('Scale', 'Målestok') + (d.sc ? ' ✓' : '');
       tools[2].title = d.sc ? t('Scale is set. Click to set it again.', 'Målestokken er sat. Klik for at sætte den igen.') : t('Tell HiFi Planner the real size of the plan', 'Fortæl HiFi Planner planens rigtige størrelse');
       finish.hidden = !(tl && tl.type === 'run' && tl.pts.length > 1);
