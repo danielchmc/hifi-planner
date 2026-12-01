@@ -95,7 +95,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -132,63 +132,65 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En alsidig HDMI-opgradering leverer varmere, klarere og mere engagerende TV-lyd med kraftige detaljer og enklere tilslutninger til kompatible NAD-systemer. Installationen er generelt enkel, og flere brugere beskriver modulet som en fremragende og effektiv forbedring. Kompatibilitetsbegrænsninger, en forældet tidligere version og lejlighedsvis ustabilitet kan forringe oplevelsen i visse opsætninger.",
+   "summary": "NADMDCDDHDMIX2 roses bredt som en enkel og effektiv HDMI-opgradering, der giver kompatible NAD-forstærkere varm, detaljeret og mere omsluttende TV-lyd. Digital lyd kan være klarere og mere slagkraftig end via optiske forbindelser, mens HDMI reducerer kabelrod og behovet for ekstra bokse. Kompatibiliteten er dog ikke universel, og der rapporteres om ustabilitet, forsinket signalregistrering samt begrænsninger med bestemte forstærkere, kilder eller ældre moduler.",
    "headlines": {
-    "clearer, better TV sound": {
-     "sentimentAnalysis": "Modulet roses for at gøre TV-lyden mærkbart bedre end lyden fra TV'ets indbyggede højttalere.",
-     "simpleTitle": "Klarere og bedre TV-lyd",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "f322e9fd-b736-47be-85b3-3bdbb046a428"
-    },
-    "simple, tidy device connections": {
-     "sentimentAnalysis": "HDMI-tilslutningen værdsættes for nem sammenkobling af enheder og færre ekstra kabler og bokse.",
-     "simpleTitle": "Enkle og ryddelige enhedstilslutninger",
-     "bias": "positive",
-     "key": "hdmi_connectivity",
-     "groupId": "28e3791c-e68b-4284-974a-aef6050fcfe3"
-    },
-    "works well with compatible NAD systems": {
-     "sentimentAnalysis": "Kompatible NAD-systemer får en pålidelig HDMI-TV-integration og en tilfredsstillende opgradering.",
-     "simpleTitle": "Fungerer godt med kompatible NAD-systemer",
-     "bias": "positive",
-     "key": "compatibility",
-     "groupId": "28e3791c-e68b-4284-974a-aef6050fcfe3"
-    },
-    "compatibility can limit the value": {
-     "sentimentAnalysis": "Et inkompatibelt system eller et tidligere inkompatibelt modul kan gøre købet til en unødvendig udgift.",
-     "simpleTitle": "Kompatibilitet kan begrænse værdien",
+    "compatibility and stability can be problematic": {
+     "sentimentAnalysis": "Flere anmeldelser nævner inkompatibilitet, ustabil drift, forsinket signalregistrering eller behovet for at udskifte et ældre modul.",
+     "simpleTitle": "Kompatibilitet og stabilitet kan give problemer",
      "bias": "negative",
-     "key": "compatibility",
-     "groupId": "d8c761ce-217f-48ef-8dd0-f7fa26a7294d"
+     "key": "compatibility_issues",
+     "groupId": "3c80d691-bbce-45de-b5a5-f44fc3b32900"
+    },
+    "clearer, more detailed sound than optical": {
+     "sentimentAnalysis": "Anmeldelserne roser en klar og detaljeret forbedring i forhold til optisk lyd og standard-TV-lyd.",
+     "simpleTitle": "Klarere og mere detaljeret lyd end via optisk",
+     "bias": "positive",
+     "key": "sound_quality_clearer",
+     "groupId": "ad54e3d4-648b-41d9-bd02-00a111b96351"
+    },
+    "straightforward TV HDMI integration": {
+     "sentimentAnalysis": "Modulet beskrives som en effektiv måde at tilføje HDMI-TV-tilslutning til en NAD-forstærker.",
+     "simpleTitle": "Enkel HDMI-integration til TV",
+     "bias": "positive",
+     "key": "connectivity_tv",
+     "groupId": "10453eb8-e429-4d50-a7bd-655c74b8e0b4"
+    },
+    "fewer cables and extra boxes": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter enklere systemintegration og mindre kabelrod.",
+     "simpleTitle": "Færre kabler og ekstra bokse",
+     "bias": "positive",
+     "key": "connectivity_simplicity",
+     "groupId": "10453eb8-e429-4d50-a7bd-655c74b8e0b4"
     }
    },
    "grouping": {
-    "28e3791c-e68b-4284-974a-aef6050fcfe3": {
-     "title": "HDMI-tilslutning",
-     "id": "28e3791c-e68b-4284-974a-aef6050fcfe3",
-     "references": [
-      "f4944468-e134-4100-b55a-e4273b87733d",
-      "faba9e79-44fe-4262-b0ce-b83baf05faf4",
-      "fa431ed5-c0c2-405c-a7d0-1dd0f674bdcc",
-      "7599560b-fe56-4e27-8c83-9cba9392653f"
-     ]
-    },
-    "f322e9fd-b736-47be-85b3-3bdbb046a428": {
+    "ad54e3d4-648b-41d9-bd02-00a111b96351": {
      "title": "Lydkvalitet",
-     "id": "f322e9fd-b736-47be-85b3-3bdbb046a428",
+     "id": "ad54e3d4-648b-41d9-bd02-00a111b96351",
      "references": [
       "f4944468-e134-4100-b55a-e4273b87733d",
       "642a3161-59a4-4b6f-99b4-660dbfa7034c",
-      "a8b7e8e7-2ba4-4832-8aa7-2b97eb7aac92"
+      "a8b7e8e7-2ba4-4832-8aa7-2b97eb7aac92",
+      "e481e0e2-b4dd-4adf-8008-94c930cb5d58"
      ]
     },
-    "d8c761ce-217f-48ef-8dd0-f7fa26a7294d": {
-     "title": "Kompatibilitet",
-     "id": "d8c761ce-217f-48ef-8dd0-f7fa26a7294d",
+    "3c80d691-bbce-45de-b5a5-f44fc3b32900": {
+     "title": "Kompatibilitet og stabilitet",
+     "id": "3c80d691-bbce-45de-b5a5-f44fc3b32900",
      "references": [
       "34bb4aae-09fa-4d55-92fe-e84f50fbaff0",
+      "8d7edbf8-75ac-4d58-837a-fb8c36f464c3",
+      "e481e0e2-b4dd-4adf-8008-94c930cb5d58",
       "4491f547-6ba4-4796-8141-fe03a011637d"
+     ]
+    },
+    "10453eb8-e429-4d50-a7bd-655c74b8e0b4": {
+     "title": "HDMI-tilslutning",
+     "id": "10453eb8-e429-4d50-a7bd-655c74b8e0b4",
+     "references": [
+      "faba9e79-44fe-4262-b0ce-b83baf05faf4",
+      "f4944468-e134-4100-b55a-e4273b87733d",
+      "fa431ed5-c0c2-405c-a7d0-1dd0f674bdcc"
      ]
     }
    },

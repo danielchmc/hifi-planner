@@ -21,7 +21,7 @@
    "f7b4c27f-bb1f-4b92-8507-e93f96882446",
    "a427d8ae-5ab5-4821-b45c-a15f86c03040"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 217903,
@@ -114,11 +114,12 @@
      "productCode": "ORT2MRBLUE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -168,56 +169,56 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MRBLU roses bredt for sin varme, klare og medrivende lyd og leverer en markant opgradering til prisen. Den gode værdi for pengene, den musikalske spilleglæde og vellykkede opgraderinger af pladespillere går igen i anmeldelserne. Omhyggelig montering og god service skaber ekstra tryghed, selv om det lidt brede hus bør tages i betragtning ved installationen.",
+   "summary": "ORT2MRBLU leverer en varm, klar og punchy lyd med en imponerende rummelig gengivelse, som gør musikken mere engagerende og afslørende. Den fremragende værdi for pengene, den gode kompatibilitet med Rega-pladespillere og den tydeligt hørbare forbedring gør pickuppen til en overbevisende opgradering. Nem montering og støjsvag drift bidrager til en meget positiv oplevelse.",
    "headlines": {
-    "excellent value for the price": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver, at pickuppen spiller godt og giver fremragende værdi til prisen.",
+    "excellent value for money": {
+     "sentimentAnalysis": "Pickuppen beskrives gentagne gange som et godt køb med stærk ydelse i forhold til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "good_value",
-     "groupId": "be672e2c-2492-4298-8b65-2218eea5cbf5"
+     "key": "value",
+     "groupId": "25d9d9f7-66c1-4674-a806-ed339dd12c79"
     },
-    "clearer, more enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en stærk lydkvalitet og en tydeligt mærkbar forbedring af lytteoplevelsen.",
-     "simpleTitle": "Klarere og mere fornøjelig lyd",
+    "clear, improved sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den fremragende, tydeligt forbedrede lyd og det mere engagerende lydbillede.",
+     "simpleTitle": "Klar og forbedret lyd",
      "bias": "positive",
-     "key": "sound_upgrade",
-     "groupId": "dcbb7868-ef5d-4a89-8bae-3647b20ab4a2"
+     "key": "sound_quality",
+     "groupId": "a8e81f7a-c0dd-48d9-b85d-7c540d07ed14"
     },
-    "smooth, well-supported installation": {
-     "sentimentAnalysis": "Monteringen beskrives som problemfri og omhyggeligt udført med god service.",
-     "simpleTitle": "Problemfri montering med god hjælp",
+    "easy and well-supported installation": {
+     "sentimentAnalysis": "Monteringen beskrives som problemfri, og den omhyggelige butiksbetjening giver ekstra tryghed.",
+     "simpleTitle": "Nem montering med god vejledning",
      "bias": "positive",
-     "key": "easy_installation",
-     "groupId": "16a57def-dd01-4450-9bde-38601c1110d8"
+     "key": "installation",
+     "groupId": "d9a39459-41bd-4600-9fda-4c1562948275"
     }
    },
    "grouping": {
-    "dcbb7868-ef5d-4a89-8bae-3647b20ab4a2": {
+    "a8e81f7a-c0dd-48d9-b85d-7c540d07ed14": {
      "title": "Lydkvalitet",
-     "id": "dcbb7868-ef5d-4a89-8bae-3647b20ab4a2",
+     "id": "a8e81f7a-c0dd-48d9-b85d-7c540d07ed14",
      "references": [
       "4e5319e5-9951-444d-92c2-0f66a5aa8e72",
       "40fb824e-3118-43e2-89af-004ead318c84",
       "b12c6cc5-bae7-4156-8596-b61c3c14ca4b",
       "d3d12cee-71bc-47c7-9764-2c5c8c22e6b8",
-      "02b309b9-f70f-4d60-817d-c9e0eac90642",
-      "de2885ed-53dc-4f65-8fba-0638af6e884"
+      "02b309b9-f70f-4d60-817d-c9e0eac90642"
      ]
     },
-    "be672e2c-2492-4298-8b65-2218eea5cbf5": {
-     "title": "Værdi for pengene",
-     "id": "be672e2c-2492-4298-8b65-2218eea5cbf5",
+    "25d9d9f7-66c1-4674-a806-ed339dd12c79": {
+     "title": "Pris og værdi",
+     "id": "25d9d9f7-66c1-4674-a806-ed339dd12c79",
      "references": [
+      "4e5319e5-9951-444d-92c2-0f66a5aa8e72",
       "40fb824e-3118-43e2-89af-004ead318c84",
       "b12c6cc5-bae7-4156-8596-b61c3c14ca4b",
       "ed27894f-89a5-4d4f-b1e6-6926e4d146a0",
       "d7eb8a45-e771-4af6-bfcf-5524e2547f53"
      ]
     },
-    "16a57def-dd01-4450-9bde-38601c1110d8": {
-     "title": "Montering og service",
-     "id": "16a57def-dd01-4450-9bde-38601c1110d8",
+    "d9a39459-41bd-4600-9fda-4c1562948275": {
+     "title": "Montering",
+     "id": "d9a39459-41bd-4600-9fda-4c1562948275",
      "references": [
       "e34dd64f-3b5b-47fe-9b4b-a0f48246a19f",
       "d7eb8a45-e771-4af6-bfcf-5524e2547f53"

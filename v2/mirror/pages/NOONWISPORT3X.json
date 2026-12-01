@@ -156,10 +156,10 @@
    "id": 69687
   },
   "stockItemAlternative": {
-   "save": "100,-",
+   "save": "80,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=NOONWISPORT3X",
-   "availableQuantity": 1,
-   "lowestPrice": "499,-"
+   "availableQuantity": 2,
+   "lowestPrice": "399,-"
   },
   "variants": [
    {
@@ -170,14 +170,30 @@
     "productCode": "NOONWISPORT3WH",
     "ean": "5706957019533",
     "priceDetails": {
-     "priceValueId": 1144067,
-     "price": 599,
-     "priceFormatted": "599,-",
+     "priceValueId": 1212495,
+     "price": 479,
+     "priceFormatted": "479,-",
+     "priceBefore": 599,
+     "priceBeforeFormatted": "599,-",
+     "priceSavingsFormatted": "120,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 599
+     "offerExpiryDate": "2026-12-24T22:59:00Z",
+     "unitPrice": 479,
+     "unitPriceBefore": 599
     },
+    "ribbons": [
+     {
+      "text": "Spar 20%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -216,7 +232,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 466,
+     "availableQuantity": 455,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -249,12 +265,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -275,62 +296,64 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONWISPORT3X leverer varm, klar og overraskende fyldig lyd til en attraktiv pris samt en sikker pasform, der fungerer godt for mange og under træning. Komfort og værdi for pengene fremhæves ofte, mens overfølsomme touchknapper, svingende samtalekvalitet, middelmådig ANC og lejlighedsvise forbindelsesproblemer er de største svagheder. Samlet giver øretelefonerne en omsluttende og kompetent budgetoplevelse, selv om kræsne lyttere måske foretrækker en mere raffineret model.",
+   "summary": "NOONWISPORT3X leverer varm, klar og ofte fyldig lyd med en omsluttende pasform til en attraktiv pris. Komfortable ørepropper, der sidder sikkert, samt enkel opsætning gør produktet særligt velegnet til hverdagsbrug og motion. Touch-betjening, samtalekvalitet, støjreduktion og skift mellem enheder er gennemgående svagheder, så krævende lyttere vil måske foretrække et mere raffineret alternativ.",
    "headlines": {
-    "warm, clear and powerful sound for the price": {
-     "sentimentAnalysis": "Flere anmeldelser roser den klare, fyldige eller overraskende kraftfulde lyd og fremhæver den gode værdi sammenlignet med dyrere øretelefoner.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd til prisen",
+    "warm, clear sound with strong value": {
+     "sentimentAnalysis": "Lyden roses bredt som klar, behagelig og usædvanligt god til prisen, og nogle fremhæver den kraftige bas og overraskende rummelige gengivelse.",
+     "simpleTitle": "Varm og klar lyd til en god pris",
      "bias": "positive",
      "key": "sound",
-     "groupId": "35ff0c21-160b-4004-a8ed-e7b925fc1e4a"
+     "groupId": "555eb6e3-b18c-4d26-9b1a-7ac45e23ebda"
     },
-    "secure fit for exercise and everyday wear": {
-     "sentimentAnalysis": "Mange anmeldelser beskriver en behagelig og stabil pasform, også under løb, cykling og anden træning.",
-     "simpleTitle": "Sikker pasform til træning og hverdagsbrug",
-     "bias": "positive",
-     "key": "fit",
-     "groupId": "4bc69691-6b0d-4c0b-a255-8b250ddf7b67"
-    },
-    "touch controls are too sensitive": {
-     "sentimentAnalysis": "Flere klager går på, at touchknapperne utilsigtet aktiveres, når øretelefonerne justeres, en hue bæres eller knapperne betjenes.",
-     "simpleTitle": "Touchknapperne er for følsomme",
+    "touch controls are overly sensitive": {
+     "sentimentAnalysis": "Utilsigtede berøringer udløser ofte ændringer i lydstyrken, pauser eller andre funktioner, hvilket gør justering under brug frustrerende.",
+     "simpleTitle": "Touch-betjeningen er for følsom",
      "bias": "negative",
      "key": "controls",
-     "groupId": "34f4a1eb-3bf0-41d9-b4e4-008589ec7592"
+     "groupId": "fc059085-ee04-4523-976e-c54a27b31ba1"
     },
-    "sound quality is inconsistent for demanding listeners": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som blot acceptabel, skuffende eller dårlig, især sammenlignet med dyrere alternativer.",
-     "simpleTitle": "Lydkvaliteten er svingende for kræsne lyttere",
+    "sound quality is limited for demanding listeners": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som blot acceptabel eller dårlig, især sammenlignet med dyrere eller bedre afstemte alternativer.",
+     "simpleTitle": "Lydkvaliteten er begrænset for krævende lyttere",
      "bias": "negative",
      "key": "sound",
-     "groupId": "35ff0c21-160b-4004-a8ed-e7b925fc1e4a"
+     "groupId": "555eb6e3-b18c-4d26-9b1a-7ac45e23ebda"
     },
-    "noise cancellation is weaker than expected": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer ANC som upræcis, svag eller dårlig, mens vindstøj også forringer effekten.",
-     "simpleTitle": "Støjreduktionen er svagere end forventet",
+    "secure and comfortable fit for exercise": {
+     "sentimentAnalysis": "Ørepropperne beskrives ofte som komfortable og stabile, også under løb, cykling og anden motion.",
+     "simpleTitle": "Sikker og komfortabel pasform til motion",
+     "bias": "positive",
+     "key": "fit",
+     "groupId": "0e8fcad3-ac39-4601-ad97-d70fb900c1d7"
+    },
+    "noise cancellation is below expectations": {
+     "sentimentAnalysis": "Støjreduktionen vurderes gentagne gange som svag eller upræcis, og vindstøj mindsker effektiviteten yderligere.",
+     "simpleTitle": "Støjreduktionen lever ikke op til forventningerne",
      "bias": "negative",
-     "key": "anc",
-     "groupId": "b14d88b1-fedb-4f76-96f3-23f00f5011fa"
+     "key": "noise",
+     "groupId": "1447a337-2962-471c-84f8-6cdbeccaa9fb"
     },
-    "call microphones often sound poor": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at samtalepartnere har svært ved at høre stemmen tydeligt, fordi vindstøj og svage mikrofoner påvirker kvaliteten.",
-     "simpleTitle": "Mikrofonerne lyder ofte dårligt under samtaler",
+    "callers often hear the user poorly": {
+     "sentimentAnalysis": "Flere brugere rapporterer svag mikrofonkvalitet, hvor samtalepartnere har svært ved at høre talen tydeligt, især i støj eller vind.",
+     "simpleTitle": "Samtalepartnere hører ofte stemmen dårligt",
      "bias": "negative",
      "key": "calls",
-     "groupId": "f10b86e3-6274-4214-848d-365f1691c24c"
+     "groupId": "99c2fdec-e065-4bd5-8b4d-bd185394355d"
     }
    },
    "grouping": {
-    "35ff0c21-160b-4004-a8ed-e7b925fc1e4a": {
+    "555eb6e3-b18c-4d26-9b1a-7ac45e23ebda": {
      "title": "Lydkvalitet",
-     "id": "35ff0c21-160b-4004-a8ed-e7b925fc1e4a",
+     "id": "555eb6e3-b18c-4d26-9b1a-7ac45e23ebda",
      "references": [
+      "a1b65333-eff9-488b-810a-d4ffb4179be5",
       "c09dd60c-5d75-4885-a794-877da061b595",
       "2e29ac5c-e75d-4117-b147-436afac218eb",
       "4e71d525-8e1f-4f6d-9beb-0f2d4f89ad67",
       "056c1662-031c-4dd0-85cf-d46a25bc03cb",
       "a5c00d79-c45d-4fd6-ac22-027089af88cb",
       "08fd1ab8-2648-40bd-b4d9-ab9e2f3d3d93",
+      "f77f5d09-1e7e-4328-8fb6-1cb7b24b8a01",
       "392d9e70-0b85-4727-a81a-289fbbafd224",
       "9ca76d0a-cb6a-42eb-9b2b-9f2e9f03526a",
       "fdffd185-29e5-4b20-b930-e122857c5e7e",
@@ -359,14 +382,12 @@
       "eb999354-b2b2-4a21-88f9-a63553140d04",
       "1b701d19-874f-456c-8371-bdd60bf3e45a",
       "48ab6ee9-7f0b-40ec-969d-9569a09871d6",
-      "66575c67-5344-4ddb-8be4-459096e582b4",
-      "eeabdce7-fef8-4130-864e-46299b91b332",
       "2cacf6f0-796e-491e-a674-313e04317223"
      ]
     },
-    "4bc69691-6b0d-4c0b-a255-8b250ddf7b67": {
+    "0e8fcad3-ac39-4601-ad97-d70fb900c1d7": {
      "title": "Pasform og komfort",
-     "id": "4bc69691-6b0d-4c0b-a255-8b250ddf7b67",
+     "id": "0e8fcad3-ac39-4601-ad97-d70fb900c1d7",
      "references": [
       "c09dd60c-5d75-4885-a794-877da061b595",
       "8e31867d-8f0c-4e7c-9a13-7fdc973acb8d",
@@ -374,7 +395,6 @@
       "08fd1ab8-2648-40bd-b4d9-ab9e2f3d3d93",
       "392d9e70-0b85-4727-a81a-289fbbafd224",
       "6de9a2e1-6cc9-41e5-a5c0-5d4c9dd940ad",
-      "8add2938-0b61-4937-97a2-c93e28c4876c",
       "f356422f-bcda-4433-9699-0607b59448fd",
       "496d49af-d403-4cea-aa06-c7fc98c76e5b",
       "ed50b758-a2d8-4253-b6b4-2fd81c822326",
@@ -386,22 +406,25 @@
       "dd56a59a-786d-4b13-995c-3cec0f755bd1",
       "ee25dd5f-bde2-4b65-a1a0-5023d8ba5645",
       "c3d81a48-1289-4f22-be86-0c9f697e5f30",
-      "1b701d19-874f-456c-8371-bdd60bf3e45a",
-      "184380b8-9bb5-49b2-8e0c-8d7410915fa6"
+      "f66c80e5-5d30-46d3-80f4-2a3933cc0b44",
+      "1b701d19-874f-456c-8371-bdd60bf3e45a"
      ]
     },
-    "34f4a1eb-3bf0-41d9-b4e4-008589ec7592": {
+    "fc059085-ee04-4523-976e-c54a27b31ba1": {
      "title": "Betjening og brugervenlighed",
-     "id": "34f4a1eb-3bf0-41d9-b4e4-008589ec7592",
+     "id": "fc059085-ee04-4523-976e-c54a27b31ba1",
      "references": [
       "2e29ac5c-e75d-4117-b147-436afac218eb",
       "056c1662-031c-4dd0-85cf-d46a25bc03cb",
+      "c7b7a378-ff65-48cf-973a-4745ed94235c",
+      "392d9e70-0b85-4727-a81a-289fbbafd224",
       "9ca76d0a-cb6a-42eb-9b2b-9f2e9f03526a",
-      "0d06d7eb-a9d5-4e28-9789-92c5e2967761",
-      "ed50b758-a2d8-4253-b6b4-2fd81c822326",
+      "79770789-2b24-432b-a042-6b3e8fd32abd",
+      "11f1bd40-8616-4937-899c-99f06f4f07a5",
       "e9200556-a447-4b4e-b1d6-8df58be43b1f",
       "16495436-802a-4f47-80da-8b893043c544",
       "3bd26d66-8889-430c-8dab-e3c421a49bf4",
+      "64f9db43-9546-4abc-8271-03128d3c0099",
       "f492bd83-00bb-4ee6-98e4-7e4daad9bac5",
       "e35998ea-61b9-40da-b976-7c8250ab3a49",
       "ee25dd5f-bde2-4b65-a1a0-5023d8ba5645",
@@ -410,9 +433,9 @@
       "48ab6ee9-7f0b-40ec-969d-9569a09871d6"
      ]
     },
-    "b14d88b1-fedb-4f76-96f3-23f00f5011fa": {
+    "1447a337-2962-471c-84f8-6cdbeccaa9fb": {
      "title": "Støjreduktion",
-     "id": "b14d88b1-fedb-4f76-96f3-23f00f5011fa",
+     "id": "1447a337-2962-471c-84f8-6cdbeccaa9fb",
      "references": [
       "c09dd60c-5d75-4885-a794-877da061b595",
       "e4b6e280-647b-46ab-a363-48f16d980ceb",
@@ -426,30 +449,31 @@
       "8c5dc71e-f08b-4e96-8f72-7b508d4e8953"
      ]
     },
-    "f10b86e3-6274-4214-848d-365f1691c24c": {
+    "99c2fdec-e065-4bd5-8b4d-bd185394355d": {
      "title": "Samtalekvalitet",
-     "id": "f10b86e3-6274-4214-848d-365f1691c24c",
+     "id": "99c2fdec-e065-4bd5-8b4d-bd185394355d",
      "references": [
       "a5c00d79-c45d-4fd6-ac22-027089af88cb",
       "79770789-2b24-432b-a042-6b3e8fd32abd",
-      "240d75d3-5d61-408f-920e-0ffebc0e213c",
       "11f1bd40-8616-4937-899c-99f06f4f07a5",
+      "240d75d3-5d61-408f-920e-0ffebc0e213c",
       "e9200556-a447-4b4e-b1d6-8df58be43b1f",
+      "16495436-802a-4f47-80da-8b893043c544",
       "f492bd83-00bb-4ee6-98e4-7e4daad9bac5",
       "1b701d19-874f-456c-8371-bdd60bf3e45a",
       "eeabdce7-fef8-4130-864e-46299b91b332"
      ]
     }
    },
-   "rating": 3.96666666666667,
-   "count": 90,
-   "reviewCount": 58,
+   "rating": 3.98913043478261,
+   "count": 92,
+   "reviewCount": 59,
    "distribution": {
     "1": 6,
     "2": 5,
     "3": 20,
     "4": 14,
-    "5": 45
+    "5": 47
    }
   },
   "brandName": "Noon Audio",

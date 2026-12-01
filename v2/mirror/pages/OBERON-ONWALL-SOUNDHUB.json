@@ -176,7 +176,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 137,
+        "availableQuantity": 98,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.499,-",
@@ -188,58 +188,63 @@
      ],
      "parentProductCode": "DALISOUNDHUB",
      "reviews": {
-      "summary": "DALISOUNDHUB leverer en varm, naturlig og medrivende lyd med et kompakt, elegant design og fleksibel trådløs forbindelse. Opsætning og daglig betjening er generelt enkel med nyttige tilslutninger, streamingudvidelser og praktiske betjeningsknapper på fronten. Stabiliteten er mindre konsekvent: trådløse højttaler- og appforbindelser kan falde ud, mens Bluetooth-fjernbetjeningen ofte kritiseres, selv om support og ombytningsservice roses.",
+      "summary": "DALISOUNDHUB leverer en varm, naturlig og dynamisk lyd, især sammen med aktive DALI-højttalere, og giver samtidig et kompakt, fleksibelt og stort set trådløst setup. Enkel betjening, mange tilslutningsmuligheder og streamingudvidelser gør hubben særdeles praktisk til minimalistiske hi-fi-systemer. Driftssikkerheden er dog ikke helt stabil, da flere nævner forbindelsesudfald, problemer med fjernbetjeningen og lejlighedsvise opsætningsvanskeligheder.",
       "headlines": {
-       "warm, natural and highly enjoyable sound": {
-        "sentimentAnalysis": "Lyden beskrives som naturlig, fremragende og meget behagelig, også sammen med aktive DALI-højttalere og 5.1-afspilning.",
-        "simpleTitle": "Varm, naturlig og meget behagelig lyd",
+       "clear, natural and engaging sound": {
+        "sentimentAnalysis": "Lyden beskrives gentagne gange som god, naturlig, fremragende eller meget imponerende, når systemet fungerer korrekt.",
+        "simpleTitle": "Klar, naturlig og engagerende lyd",
         "bias": "positive",
         "key": "sound",
-        "groupId": "de5e5c49-d5bb-411f-8fe5-3df876c3c181"
+        "groupId": "ff492379-c394-45e6-bad5-df9f2e3dbc70"
        },
-       "compact wireless design and straightforward operation": {
-        "sentimentAnalysis": "Hubben roses for sit kompakte, attraktive design, få kabler og en enkel, effektiv betjening.",
-        "simpleTitle": "Kompakt trådløst design og enkel betjening",
-        "bias": "positive",
-        "key": "usability",
-        "groupId": "98c86ed3-5104-420f-bf91-c1e65b91591d"
-       },
-       "bluetooth remote control is unreliable": {
-        "sentimentAnalysis": "Den medfølgende Bluetooth-fjernbetjening beskrives gentagne gange som ustabil med problemer med forbindelse eller reaktion samt fejl efter en opdatering.",
-        "simpleTitle": "Bluetooth-fjernbetjeningen er ustabil",
-        "bias": "negative",
-        "key": "remote",
-        "groupId": "5d43cef8-118e-4865-81cb-14cd97bd0251"
-       },
-       "wireless speaker and app connections can drop": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver periodiske forbindelsesudfald til højttalere eller appen, som nogle gange kræver en genstart ved at afbryde strømmen, selv om ydelsen er god efter forbindelse.",
-        "simpleTitle": "Trådløse højttaler- og appforbindelser kan falde ud",
+       "wireless and speaker connections can drop out": {
+        "sentimentAnalysis": "Flere anmeldelser rapporterer periodisk tab af forbindelsen til højttalere, appen eller lydsignalet, hvilket nogle gange kræver en genstart ved at afbryde strømmen.",
+        "simpleTitle": "Trådløse forbindelser til højttalere kan falde ud",
         "bias": "negative",
         "key": "connectivity",
-        "groupId": "50eab1a6-30bf-400f-872b-bfa9ee2e4a39"
+        "groupId": "ad530ccb-b23e-4607-be5e-0787efbaa488"
+       },
+       "the remote control is unreliable": {
+        "sentimentAnalysis": "Bluetooth-fjernbetjeningen kritiseres ofte for manglende reaktioner, forstyrrelser eller totalt udfald, indtil enheden genstartes.",
+        "simpleTitle": "Fjernbetjeningen er upålidelig",
+        "bias": "negative",
+        "key": "remote",
+        "groupId": "14df5191-b9b1-4742-9e4c-c68a519f2b29"
+       },
+       "controls and setup are generally straightforward": {
+        "sentimentAnalysis": "Flere anmeldelser roser hubben som enkel, brugervenlig og let at sætte op trods enkelte opsætningsproblemer.",
+        "simpleTitle": "Betjening og opsætning er generelt enkel",
+        "bias": "positive",
+        "key": "usability",
+        "groupId": "78b4fb01-54a4-48c2-a05f-10ebae2aba08"
+       },
+       "compact wireless design suits minimalist systems": {
+        "sentimentAnalysis": "Det kompakte design, som reducerer kabelbehovet, værdsættes for fleksibel placering og minimalistiske hi-fi-systemer.",
+        "simpleTitle": "Kompakt trådløst design passer til minimalistiske systemer",
+        "bias": "positive",
+        "key": "features",
+        "groupId": "4018465b-851b-4465-b2e8-98d84682bf29"
        }
       },
       "grouping": {
-       "50eab1a6-30bf-400f-872b-bfa9ee2e4a39": {
-        "title": "Forbindelse og opsætning",
-        "id": "50eab1a6-30bf-400f-872b-bfa9ee2e4a39",
+       "78b4fb01-54a4-48c2-a05f-10ebae2aba08": {
+        "title": "Opsætning og brugervenlighed",
+        "id": "78b4fb01-54a4-48c2-a05f-10ebae2aba08",
         "references": [
          "3464a520-e5bc-4785-97b7-f2f3d3271579",
-         "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
-         "e091c664-d489-4833-b509-443ce890370d",
+         "e1df2262-e532-44a5-92ce-34d898f2d1f3",
          "527e832f-e75a-45b6-a677-d709d8319fc4",
          "c598ba95-c80b-407e-bf6d-c2a14a45cea4",
-         "f60bcd36-164b-49f1-873f-9823d8715067",
-         "934f998a-7107-4000-b259-b3f4ca45409e",
+         "ebcd8654-9ae2-4e0e-be8c-d3d0d9749aef",
+         "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
          "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
-         "948e612f-b373-4102-aa12-db11873c2e42",
-         "c92167eb-17dc-486b-85b6-03564661930d",
-         "8e5e3744-93da-468d-8788-3e9064c36467"
+         "9f01830c-8758-4d1a-a49f-2651286d0356",
+         "2a468d66-8edb-4f1d-a0af-e9d0fe80ac8c"
         ]
        },
-       "de5e5c49-d5bb-411f-8fe5-3df876c3c181": {
+       "ff492379-c394-45e6-bad5-df9f2e3dbc70": {
         "title": "Lydkvalitet",
-        "id": "de5e5c49-d5bb-411f-8fe5-3df876c3c181",
+        "id": "ff492379-c394-45e6-bad5-df9f2e3dbc70",
         "references": [
          "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
          "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
@@ -251,23 +256,23 @@
          "c92167eb-17dc-486b-85b6-03564661930d"
         ]
        },
-       "98c86ed3-5104-420f-bf91-c1e65b91591d": {
-        "title": "Brugervenlighed og design",
-        "id": "98c86ed3-5104-420f-bf91-c1e65b91591d",
+       "ad530ccb-b23e-4607-be5e-0787efbaa488": {
+        "title": "Forbindelse og driftssikkerhed",
+        "id": "ad530ccb-b23e-4607-be5e-0787efbaa488",
         "references": [
-         "54b4c797-e19f-4686-ac7c-97533e7007c6",
-         "2aa8f063-f5b6-4b93-ac3b-7b8d8970c826",
-         "e1df2262-e532-44a5-92ce-34d898f2d1f3",
-         "ebcd8654-9ae2-4e0e-be8c-d3d0d9749aef",
-         "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
-         "8e5e3744-93da-468d-8788-3e9064c36467",
-         "9f01830c-8758-4d1a-a49f-2651286d0356",
-         "2a468d66-8edb-4f1d-a0af-e9d0fe80ac8c"
+         "3464a520-e5bc-4785-97b7-f2f3d3271579",
+         "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
+         "71492704-01d2-427c-a7ba-1bd6ae640416",
+         "f60bcd36-164b-49f1-873f-9823d8715067",
+         "934f998a-7107-4000-b259-b3f4ca45409e",
+         "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
+         "948e612f-b373-4102-aa12-db11873c2e42",
+         "c92167eb-17dc-486b-85b6-03564661930d"
         ]
        },
-       "5d43cef8-118e-4865-81cb-14cd97bd0251": {
+       "14df5191-b9b1-4742-9e4c-c68a519f2b29": {
         "title": "Fjernbetjening",
-        "id": "5d43cef8-118e-4865-81cb-14cd97bd0251",
+        "id": "14df5191-b9b1-4742-9e4c-c68a519f2b29",
         "references": [
          "71492704-01d2-427c-a7ba-1bd6ae640416",
          "f60bcd36-164b-49f1-873f-9823d8715067",
@@ -276,6 +281,17 @@
          "3cae16c4-4e50-42fb-b1d6-a5258e8eb226",
          "8e5e3744-93da-468d-8788-3e9064c36467",
          "049dd02b-43b1-4ab6-ba50-be8ecc9503ce"
+        ]
+       },
+       "4018465b-851b-4465-b2e8-98d84682bf29": {
+        "title": "Funktioner og fleksibilitet",
+        "id": "4018465b-851b-4465-b2e8-98d84682bf29",
+        "references": [
+         "54b4c797-e19f-4686-ac7c-97533e7007c6",
+         "71492704-01d2-427c-a7ba-1bd6ae640416",
+         "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
+         "8e5e3744-93da-468d-8788-3e9064c36467",
+         "948e612f-b373-4102-aa12-db11873c2e42"
         ]
        }
       },
@@ -298,29 +314,6 @@
      "name": "DALI OBERON ON-WALL C Kompakt højtaler – Aktive",
      "bundleVariants": [
       {
-       "imageUrl": "https://images.hifiklubben.com/image/a2156b47-c0c3-47f5-9dce-afaa4121b951",
-       "productCode": "DALIOBERONONWALLCOA",
-       "url": "/dali-oberon-on-wall-c-aktive-hoejtalere/dalioberononwallcoa/",
-       "displayName": "Lys eg",
-       "color": {
-        "inRiverKey": "Wood",
-        "text": "Lys eg",
-        "productCode": "DALIOBERONONWALLCOA"
-       },
-       "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
-        "canBuyOnline": true,
-        "availableQuantity": 27,
-        "inventoryStatusType": "warehouseInStock"
-       },
-       "priceFormatted": "9.998,-",
-       "priceRaw": 4999,
-       "salesUnit": "stk",
-       "rawSalesUnit": "piece",
-       "quantity": 2
-      },
-      {
        "imageUrl": "https://images.hifiklubben.com/image/044e57ff-1fc1-4515-a023-d05fb98a07e0",
        "productCode": "DALIOBERONONWALLCWH",
        "url": "/dali-oberon-on-wall-c-aktive-hoejtalere/dalioberononwallcwh/",
@@ -334,7 +327,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 93,
+        "availableQuantity": 31,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "9.998,-",
@@ -460,7 +453,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 204,
+        "availableQuantity": 164,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.999,-",
@@ -472,56 +465,54 @@
      ],
      "parentProductCode": "DALIBLUOSNPM2IX",
      "reviews": {
-      "summary": "Dette kompakte modul gør DALI Sound Hub til et særdeles alsidigt og fleksibelt streamingsystem med varm, detaljeret og omsluttende lyd. Tabsfri BluOS-afspilning, Tidal Masters samt multiroom- og surroundmuligheder gør integrationen særligt attraktiv i moderne trådløse opsætninger. Forbindelsen kan kræve tålmodighed, og manglen på tonekontrol er en tydelig begrænsning, men stabil drift leverer fyldig hi-fi-lyd og en gennemført helhedsoplevelse.",
+      "summary": "Dette kompakte modul betragtes bredt som en uundværlig tilføjelse til DALI Sound Hub og leverer varm, detaljeret og omsluttende lyd med fremragende integration og fleksible multiroom-muligheder. Musikafspilningen er generelt stabil og lyder mærkbart mere slagkraftig og højopløst end via Bluetooth, hvor Tidal Masters får særlig ros. Forbindelsen kan være frustrerende under opsætning eller lejlighedsvis i brug, og manglen på tonekontrol er en tilbagevendende begrænsning, men en nulstilling genskaber ofte stabil drift.",
       "headlines": {
-       "flexible wireless streaming hub": {
-        "sentimentAnalysis": "Anmeldelserne fremhæver vigtig DALI-integration, mange streamingmuligheder, trådløs styring, tabsfri afspilning samt udvidelse til multiroom eller surround.",
-        "simpleTitle": "Fleksibel trådløs streaminghub",
+       "flexible streaming and DALI integration": {
+        "sentimentAnalysis": "Modulet roses som et must til Sound Hub med omfattende streaming-, kontrol-, netværks-, USB-, multiroom- og surroundfunktioner.",
+        "simpleTitle": "Fleksibel streaming og DALI-integration",
         "bias": "positive",
         "key": "streaming-integration",
-        "groupId": "4ab2ab99-b0c1-443d-8659-38b92662dc21"
+        "groupId": "580a24fe-60b9-4d29-a14d-0e17de2b2e07"
        },
-       "rich, high-fidelity sound": {
-        "sentimentAnalysis": "Modulet roses for tilfredsstillende, fremragende og mærkbart forbedret lyd, især ved streaming i høj opløsning.",
-        "simpleTitle": "Fyldig hi-fi-lyd",
+       "warm, high-quality sound": {
+        "sentimentAnalysis": "Anmeldelserne beskriver tilfredsstillende, fremragende eller meget stabil lyd samt en markant forbedring i forhold til Bluetooth-afspilning.",
+        "simpleTitle": "Varm lyd i høj kvalitet",
         "bias": "positive",
         "key": "sound-quality",
-        "groupId": "5860881c-a7c7-4c0c-b6fb-dab0c30e08a9"
+        "groupId": "1a1f2254-d73d-4afc-ac41-0817a3fbc383"
        },
-       "unreliable connections can interrupt playback": {
-        "sentimentAnalysis": "Flere anmeldelser rapporterer forbindelsesproblemer, udfald eller afbrydelser mellem komponenterne, selv om musikstreaming i sig selv kan være stabil.",
-        "simpleTitle": "Ustabile forbindelser kan afbryde afspilningen",
+       "connection dropouts and setup issues": {
+        "sentimentAnalysis": "Flere anmeldelser rapporterer om forbindelsesproblemer, herunder besværlig første opsætning, lejlighedsvise udfald og behov for en fuld nulstilling.",
+        "simpleTitle": "Forbindelsesudfald og opsætningsproblemer",
         "bias": "negative",
         "key": "connectivity",
-        "groupId": "92c0abfa-0935-407e-83e5-9fa47ca6437c"
+        "groupId": "3028b24d-a6c3-4917-b2fe-5bfaf75b9370"
        },
-       "no tone controls in the app": {
-        "sentimentAnalysis": "Manglen på equalizer eller tonejustering nævnes gentagne gange som en ulempe, og en anmeldelse påpeger, at begrænsningen ikke fremgår tydeligt før køb.",
-        "simpleTitle": "Ingen tonejustering i appen",
+       "no tone adjustment": {
+        "sentimentAnalysis": "Flere anmeldelser kritiserer manglen på equalizer eller tonekontrol, især i kombinationer med DALI Rubicon 8C og Sound Hub.",
+        "simpleTitle": "Ingen tonekontrol",
         "bias": "negative",
-        "key": "tone-control",
-        "groupId": "908d301e-eefb-41ad-90ef-462050a2cd77"
+        "key": "tone-controls",
+        "groupId": "244162ba-3666-4961-8d5e-566f4abd9b4a"
        }
       },
       "grouping": {
-       "4ab2ab99-b0c1-443d-8659-38b92662dc21": {
+       "580a24fe-60b9-4d29-a14d-0e17de2b2e07": {
         "title": "Streaming og integration",
-        "id": "4ab2ab99-b0c1-443d-8659-38b92662dc21",
+        "id": "580a24fe-60b9-4d29-a14d-0e17de2b2e07",
         "references": [
          "2b210153-6790-45ca-9eb3-a0d65b279e6b",
          "221d75d7-3f67-4980-82a8-21738ebe9f8c",
-         "39a27894-ff3b-4bff-bdb6-736bf1793b8d",
+         "2456ccaf-6de2-492c-a499-b6f2cbb5090a",
          "22684bd9-6237-400c-a0da-bc4cf16c4c57",
-         "7ca1541c-2f64-4e62-a981-aa7d5b35b66f",
          "21260d29-eb49-4d70-8bc1-da3088515538",
          "fcefc475-cb7f-43a8-ba73-e3267099f595",
-         "6535ae5a-2b60-471a-ae0a-dc5d8aa7efc1",
-         "cb28eb66-477e-4d1e-a881-511757d0bf94"
+         "6535ae5a-2b60-471a-ae0a-dc5d8aa7efc1"
         ]
        },
-       "92c0abfa-0935-407e-83e5-9fa47ca6437c": {
-        "title": "Forbindelse og opsætning",
-        "id": "92c0abfa-0935-407e-83e5-9fa47ca6437c",
+       "3028b24d-a6c3-4917-b2fe-5bfaf75b9370": {
+        "title": "Forbindelse",
+        "id": "3028b24d-a6c3-4917-b2fe-5bfaf75b9370",
         "references": [
          "cddded41-884f-40fa-a907-a2d45f380063",
          "5b4a0186-5d97-46c7-bf8e-8c4351d1ad9b",
@@ -529,9 +520,9 @@
          "ee06e59c-535f-416a-8a1b-75d9d2a4a1d3"
         ]
        },
-       "5860881c-a7c7-4c0c-b6fb-dab0c30e08a9": {
+       "1a1f2254-d73d-4afc-ac41-0817a3fbc383": {
         "title": "Lydkvalitet",
-        "id": "5860881c-a7c7-4c0c-b6fb-dab0c30e08a9",
+        "id": "1a1f2254-d73d-4afc-ac41-0817a3fbc383",
         "references": [
          "92b1d835-34cc-4b3a-9dc3-5d1613a20c20",
          "2b210153-6790-45ca-9eb3-a0d65b279e6b",
@@ -539,9 +530,9 @@
          "69baca3f-9be1-4fef-be9c-3ab47e029799"
         ]
        },
-       "908d301e-eefb-41ad-90ef-462050a2cd77": {
-        "title": "Tonejustering",
-        "id": "908d301e-eefb-41ad-90ef-462050a2cd77",
+       "244162ba-3666-4961-8d5e-566f4abd9b4a": {
+        "title": "Tonekontrol",
+        "id": "244162ba-3666-4961-8d5e-566f4abd9b4a",
         "references": [
          "2456ccaf-6de2-492c-a499-b6f2cbb5090a",
          "cf6a0061-028f-43c1-bbff-b94f9f69ca1a",

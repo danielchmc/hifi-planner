@@ -315,25 +315,17 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 15 price changes, 0 products added, 0 removed.
+Since the previous build: 7 price changes, 0 products added, 0 removed.
 
 **Price changes**
 
-- Argon Audio SA1 MK2: 2799 → 2299
-- Argon Audio SOLO: 1499 → 999
-- JBL BAR 1300MK2: 13999 → 11999
-- JBL BAR 1000MK2: 9499 → 7499
-- JBL BAR 800MK2: 7499 → 5499
-- JBL Cove X1: 3699 → 2999
-- JBL Cove P1: 3699 → 2999
-- JBL Live Beam 4: 1499 → 799
-- JBL Live Buds 4: 1499 → 799
-- JBL Live Flex 4: 1499 → 799
-- JBL Tour One M3: 2699 → 1873
-- JBL Tour Pro 3: 2499 → 1793
-- Sennheiser BTD 700: 357 → 347
-- Sennheiser MOMENTUM 5 Wireless: 2790 → 2736
-- Sonos Ace: 1499 → 1498
+- KEF KC62: 12970 → 12591
+- KEF KC92: 17995 → 17991
+- KEF KUBE 15 MIE: 8990 → 8091
+- Sennheiser Ambeo Soundbar Mini: 6299 → 4999
+- Sonos Move 2: 3699 → 3690
+- Sonos Roam 2: 1499 → 1490
+- KEF P1 Desk Pad: 1290 → 1161
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 
