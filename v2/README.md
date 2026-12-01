@@ -529,3 +529,11 @@ Each seller keeps their own on/off settings, remembered **per salesman, not per 
 - **Backend-ready:** the only code that knows *where* settings live is the small `prefsStore` adapter in `core.js` (`key`/`load`/`save`). Swap those three functions for a server adapter and nothing else changes. The per-seller key is the sync identity and `updatedAt` gives last-write-wins; keep the localStorage copy as an offline cache and reconcile newest-`updatedAt` on sign-in. Because unset keys fall through to `PREF_DEFS`, a server only has to store a seller's *departures* from the defaults.
 - **Language** is a setting like the others but needs one reload to swap the i18n dictionary (loaded once by `index.html` from `LS 'lang'`, the boot cache). `HP.applyLangPref()` reconciles the active language to the signed-in seller's pref at boot (`HP.startLangPref()` from `main.js`) and on every `seller` change, reloading only when it truly differs — no loops.
 - **Adding a setting:** add one line to `HP.PREF_DEFS` with its default, read it with `HP.prefs.get('key')` where the feature runs, and add a `row('key', …)` to the Behaviour pane in `Pn.settings`. Mark it `{ needsAnim: true }` to dim it when Animations is off, `{ redraw: true }` if changing it should re-render the pane.
+
+## Proposal language for the customer (Send til kunden)
+
+The **Send til kunden** modal has an **In English / På engelsk** toggle (hidden when the app itself is already in English). Off, the customer gets the proposal in the app's local language; on, in English. The choice covers everything the customer sees — their online page, the printed PDF cover, and the QR code.
+
+- The chosen code is stamped onto the proposal as `doc.cv.l` (by `stamp()` in `cover.js`), so it travels inside the `#t=` / `#q=` link. `HP.share.customerUrl` reads `cv.l` (falling back to the seller's app language) and adds `?l=<code>` when it isn't Danish; the customer viewer already applies `?l=` via `HP.useLang`.
+- The printed cover is rendered in the chosen language with `withLang(code, () => build(...))` — a temporary `HP.useLang` that restores the seller's own language straight after (the A4 body pages are product cards and stay language-neutral).
+- Nothing about the customer is stored on their device; `cv.l` only sets which dictionary the read-only page loads.

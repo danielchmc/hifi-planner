@@ -1934,3 +1934,6 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .switch input:checked + .sw-track .sw-thumb { left: 20px; }
 .switch input:focus-visible + .sw-track { outline: 2px solid var(--accent); outline-offset: 2px; }
 .switch input:disabled + .sw-track { background: color-mix(in srgb, var(--fg) 12%, transparent); }
+
+/* v6.1 (2026-12-01): the "In English" language choice in Send til kunden sits on its own full-width row under the include toggles */
+.togs.togs-lang { grid-template-columns: 1fr; margin-top: -4px; }

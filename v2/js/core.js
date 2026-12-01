@@ -701,7 +701,8 @@
     // clickable link in the printed PDF (see js/cover.js)
     async customerUrl(doc, qr, pdf) {
       const base = (/^https?:/.test(location.protocol) ? location.href.split('#')[0] : ((DATA.config || {}).publicUrl || 'https://hifiplanner.dk/v2/')).split('?')[0];
-      const q = [pdf ? 'pdf' : '', lang !== 'da' ? 'l=' + lang : ''].filter(Boolean).join('&');
+      const d0 = doc || store.doc, L = (d0.cv && d0.cv.l) || lang; // the proposal's chosen customer language (cv.l), else the seller's app language
+      const q = [pdf ? 'pdf' : '', L !== 'da' ? 'l=' + L : ''].filter(Boolean).join('&');
       return base + (q ? '?' + q : '') + (qr ? '#q=' : '#t=') + (await HP.share.pack(doc || store.doc, qr));
     },
     async openFromHash() {

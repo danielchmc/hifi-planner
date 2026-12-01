@@ -48,11 +48,14 @@
   }
 
   // what the cover needs to know, kept in the proposal (and in its links)
-  function stamp(customer, related) {
+  function stamp(customer, related, lang) {
     const sp = HP.shopProfile ? HP.shopProfile() : {}, seller = HP.seller ? HP.seller() : null;
-    store.doc.cv = { c: customer || '', s: (seller && seller.name) || '', sh: [sp.name || '', sp.phone || '', sp.email || ''], d: HP.today(), r: related === false ? 0 : 1 };
+    const cv = { c: customer || '', s: (seller && seller.name) || '', sh: [sp.name || '', sp.phone || '', sp.email || ''], d: HP.today(), r: related === false ? 0 : 1 };
+    if (lang) cv.l = lang; // the language the customer's page and PDF open in (chosen in the send modal); read by HP.share.customerUrl and the viewer
+    store.doc.cv = cv;
     store.commit();
   }
+  const withLang = (l, fn) => { const prev = HP.lang(); HP.useLang(l); try { return fn(); } finally { HP.useLang(prev); } }; // render once in another language, then restore
   /* The cover always gets a QR code. The whole proposal travels inside the link, so a big one makes a dense code; tried in turn:
        1. the whole proposal (drawing included), error correction M, up to version 25 (38 mm on paper)
        2. the same with error correction L (7 % instead of 15 % repair: fine on a clean printout), up to version 30, printed larger
@@ -94,7 +97,12 @@
     };
     const withCover = tog(LS.get('cover', true), 'qr', t('Cover with QR code', 'Forside med QR-kode'), t('Cover page first, with the total and a QR code that opens the proposal on the customer’s phone', 'Forside først, med totalen og en QR-kode, der åbner tilbuddet på kundens mobil'));
     const withRel = tog(LS.get('coverRel', true), 'package', t('Related products', 'Relaterede produkter'), t('Show related products on the customer’s page', 'Vis relaterede produkter på kundens side'));
-    const st = () => { LS.set('coverRel', withRel.checked); stamp(name.value.trim(), withRel.checked); };
+    // the customer's proposal in the app's local language or English (off = local, on = English). Hidden when the app is already English.
+    const localCode = HP.lang(), localName = (HP.LANGS.find((x) => x[0] === localCode) || ['da', 'Dansk'])[1], canEN = localCode !== 'en';
+    const inEnglish = canEN ? tog(LS.get('coverLang', '') === 'en', 'globe', t('In English', 'På engelsk'),
+      t('Give the customer the proposal in English instead of ' + localName + ' — their page, the PDF and the QR code.', 'Giv kunden tilbuddet på engelsk i stedet for ' + localName + ' — deres side, PDF\'en og QR-koden.')) : null;
+    const propLang = () => (inEnglish && inEnglish.checked ? 'en' : localCode);
+    const st = () => { LS.set('coverRel', withRel.checked); if (inEnglish) LS.set('coverLang', inEnglish.checked ? 'en' : localCode); stamp(name.value.trim(), withRel.checked, propLang()); };
     const go = async () => {
       LS.set('cover', withCover.checked); close();
       await HP.checkCatalogue(true); // the newest prices, if a newer catalogue is out since the page was opened
@@ -105,7 +113,8 @@
           vaerdi: Math.round(pr.total), produkter: prods.length, system: prods.some((i) => i.sy) ? 'ja' : 'nej', plantegning: d.items.some((i) => i.kind === 'plan') || d.ci ? 'ja' : 'nej' });
       }
       if (!withCover.checked) return C().print();
-      C().print({ cover: build(await qrFor()) });
+      const qd = await qrFor();
+      C().print({ cover: withLang(propLang(), () => build(qd)) }); // the cover in the chosen customer language
     };
     // the customer's link: with the name and choices above in it
     const copyLink = async () => {
@@ -143,12 +152,13 @@
       HP.stat('QR-kode forstørret');
     };
     const qrStale = () => { if (!qrShown || qrBox.classList.contains('stale')) return; qrBox.classList.add('stale'); if (againBtn) againBtn.textContent = t('Changed above: make it again', 'Ændret ovenfor: lav den igen'); };
-    name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale);
+    name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale); if (inEnglish) inEnglish.addEventListener('click', qrStale);
     const drafts = d.items.some((i) => i.kind === 'product' && HP.catalog.draft.products[i.pid]);
     const close = HP.modal({ title: t('Send to the customer', 'Send til kunden'), size: 'md', body: h('.form.send', null,
       h('.share-who.customer', null, icon('user', 15), h('b', null, t('For the customer', 'Til kunden')), h('span', null, t('read only, on any phone, no login', 'kun visning, på enhver mobil, uden login'))),
       h('label', null, t('Customer', 'Kunde'), name),
       h('.togs', { role: 'group', 'aria-label': t('Include', 'Medtag') }, withCover, withRel),
+      canEN ? h('.togs.togs-lang', { role: 'group', 'aria-label': t('Language', 'Sprog') }, inEnglish) : null,
       // old prices: campaign prices are off, and the seller should check the till
       HP.pricesGuarded() ? h('.note-box.warn', null, icon('warn', 15), h('span', null, t('The prices are {} old (read {}), so campaign prices are not shown. Check the prices in the till before you promise them.', 'Priserne er {} gamle (hentet {}), så kampagnepriser vises ikke. Tjek priserne i kassen, før du lover dem.').replace('{}', HP.pricesAgeText()).replace('{}', HP.pricesStamp()))) : null,
       // a reminder: the proposal has price adjustments (e.g. a colleague's link or an older proposal)
