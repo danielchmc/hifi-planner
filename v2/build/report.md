@@ -247,7 +247,7 @@ Read by the next mirror runs.
 `data/own.js` is the master for what HiFi Planner adds; `build/app-products.js` is rebuilt from it and the mirror every hour.
 
 - 721 follow the website through their link, 113 are frozen (not on the website)
-- Prices held by the plausibility check (as the sync does): 6
+- Prices held by the plausibility check (as the sync does): 7
 - Link no longer on the website: Argon Audio FORUS 5 WALL [ARGFORUS5WX], Bowers & Wilkins ISW-6 [BWISW6], DALI Oberon 3 [DALIOBERON3], DALI Oberon Grand Vokal [DALIOBERONGRANDVOK], NAD C328 [NADC328], Sonos Ray [SONRAY], Hisense PX3-PRO [HISPX3PROUSTX], CANVAS HiFi CANVAS [CANVASUNIT], Samsung The Premiere 9 (LPU9D) [SAMLPU9], Sony Bravia 9 [SONYKXR9B], Samsung DU9005 [SAMTQDU9005], Sony Bravia 5 [SONYKXR5B], DALI OBERON 1 C [DALIOBERON1C]
 
 
@@ -315,51 +315,32 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 105 price changes, 0 products added, 1 removed.
+Since the previous build: 15 price changes, 0 products added, 0 removed.
 
 **Price changes**
 
-- Argon Audio STUDIE 3: 3499 → 2699
-- Argon Audio Berlin Sub 10: 5399 → 6699
-- Argon Audio Berlin Sub 12: 6399 → 7999
-- Argon Audio Malmö Sub 6: 1499 → 1999
-- Argon Audio Malmö Sub 8: 2299 → 2999
-- Argon Audio Malmö Sub 10: 2699 → 3499
-- Argon Audio TT-4 MK2: 4799 → 5999
-- Argon Audio TT-3: 2399 → 2999
-- Argon Audio TT-4 Special Edition: 5999 → 7499
-- Argon Audio Aurora: 7999 → 9999
-- Bang & Olufsen Beolit 20: 3669 → 4890
-- Bang & Olufsen Beosound Explore: 1291 → 1899
-- Bang & Olufsen Beosound A1 3rd Gen: 2159 → 2699
-- Essentials Excellence 1 Complete - 3.5m: 2559 → 3199
-- Essentials Excellence 1 Complete - 2.5m: 2239 → 2799
-- Essentials USB CC 2.0m: 199 → 149
-- Essentials USB CC 1.0m: 159 → 119
-- NAD M66: 36999 → 46999
-- NAD M10 V3: 16998 → 19999
-- NAD C 700 V2: 9999 → 12999
-- Sennheiser Ambeo Soundbar Mini: 3990 → 6299
-- Soundboks Soundboks 4 (USB-C): 5999 → 7999
-- Sonos Move 2: 2949 → 3699
-- Sonos Roam 2: 1199 → 1499
-- Marshall Woburn III: 2690 → 4590
-- Marshall Emberton III: 899 → 1390
-- Noon Audio Flixx: 749 → 599
-- Samsung QN90F: 44990 → 169999
-- Vestlyd PRO T2: 2999 → 4499
-- SOUNDBOKS Rider: 3199 → 3999
-- … 75 more
-
-**Removed**
-
-- DALI HDMI AUDIO MODULE
+- Argon Audio SA1 MK2: 2799 → 2299
+- Argon Audio SOLO: 1499 → 999
+- JBL BAR 1300MK2: 13999 → 11999
+- JBL BAR 1000MK2: 9499 → 7499
+- JBL BAR 800MK2: 7499 → 5499
+- JBL Cove X1: 3699 → 2999
+- JBL Cove P1: 3699 → 2999
+- JBL Live Beam 4: 1499 → 799
+- JBL Live Buds 4: 1499 → 799
+- JBL Live Flex 4: 1499 → 799
+- JBL Tour One M3: 2699 → 1873
+- JBL Tour Pro 3: 2499 → 1793
+- Sennheiser BTD 700: 357 → 347
+- Sennheiser MOMENTUM 5 Wireless: 2790 → 2736
+- Sonos Ace: 1499 → 1498
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 
 - AudioQuest Golden Gate 16m: 3399 kept (no discount shown), website 999 (large drop (over -35%))
 - AudioQuest Evergreen - Minijack - RCA 20m: 3099 kept (no discount shown), website 699 (large drop (over -35%))
 - Noon Audio Compose SB201: 2499 kept (no discount shown), website 1249 (large drop (over -35%))
+- JBL BAR 500MK2: 5499 kept (no discount shown), website 3490 (large drop (over -35%))
 - Samsung M72H: 4999 kept (no discount shown), website 2777 (large drop (over -35%))
 - Samsung The Frame 2023 32": 5499 kept (no discount shown), website 3333 (large drop (over -35%))
 - Samsung The Freestyle 2nd Gen.: 7499 kept (no discount shown), website 3999 (large drop (over -35%))

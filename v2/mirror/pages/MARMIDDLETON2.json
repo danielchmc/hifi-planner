@@ -28,7 +28,7 @@
    "6e17e624-fc1c-4f4d-af44-bea2425d2111",
    "a82d95e6-5372-4c33-9e65-cb30c97a6e95"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 259195,
@@ -188,30 +188,14 @@
     "productCode": "MARMIDDLETON2BRASS",
     "ean": "7340055404594",
     "priceDetails": {
-     "priceValueId": 1206371,
-     "price": 1699,
-     "priceFormatted": "1.699,-",
-     "priceBefore": 2290,
-     "priceBeforeFormatted": "2.290,-",
-     "priceSavingsFormatted": "591,-",
+     "priceValueId": 1000264,
+     "price": 2290,
+     "priceFormatted": "2.290,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 1699,
-     "unitPriceBefore": 2290
+     "unitPrice": 2290
     },
-    "ribbons": [
-     {
-      "text": "Spar 26%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -250,12 +234,11 @@
      "productCode": "MARMIDDLETON2BRASS"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 05. december",
+     "deliveryDate": "2026-12-05T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 21,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 14,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -304,12 +287,17 @@
      {
       "sku": "ESSPSUSBAC65WWH",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
+       "price": 199,
+       "priceFormatted": "199,-",
+       "priceBefore": 249,
+       "priceBeforeFormatted": "249,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 249
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 199,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-fast-charger-65w-adapter/esspsusbac65wwh/",
       "imageUrl": "https://images.hifiklubben.com/image/0748b3d4-16c6-479f-98dc-e88afa8bd734",
@@ -363,142 +351,93 @@
    {
     "modelType": "Højtaler med tilbehør",
     "price": {
-     "price": 2248,
-     "priceFormatted": "2.248,-",
-     "priceBefore": 3380,
-     "priceBeforeFormatted": "3.380,-",
-     "priceSavingsFormatted": "1.132,-",
+     "price": 3285,
+     "priceFormatted": "3.285,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 2248,
-     "unitPriceBefore": 3380
-    },
-    "image": "https://images.hifiklubben.com/image/ba45a38c-55d1-4add-8b38-045911b55275",
-    "ribbons": [
-     {
-      "text": "Spar 33%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "Marshall Middleton II + Marshall Major V",
-    "url": "/marmiddleton2-marmajor5/"
-   },
-   {
-    "modelType": "Højtaler med tilbehør",
-    "price": {
-     "price": 2248,
-     "priceFormatted": "2.248,-",
-     "priceBefore": 3257,
-     "priceBeforeFormatted": "3.257,-",
-     "priceSavingsFormatted": "1.009,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 2248,
-     "unitPriceBefore": 3257
+     "unitPrice": 3285,
+     "unitPriceBefore": 3285
     },
     "image": "https://images.hifiklubben.com/image/c5304050-bfd2-4077-a29e-f0a9fb46e914",
-    "ribbons": [
-     {
-      "text": "Spar 31%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Marshall Middleton II + Marshall Minor IV",
     "url": "/marmiddleton2-marminor4/"
    },
    {
     "modelType": "Højtaler med tilbehør",
     "price": {
-     "price": 2598,
-     "priceFormatted": "2.598,-",
-     "priceBefore": 3425,
-     "priceBeforeFormatted": "3.425,-",
-     "priceSavingsFormatted": "827,-",
+     "price": 3680,
+     "priceFormatted": "3.680,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 2598,
-     "unitPriceBefore": 3425
+     "unitPrice": 3680,
+     "unitPriceBefore": 3680
     },
     "image": "https://images.hifiklubben.com/image/0c4869bf-56b9-458e-b906-ed9cd95ee6a4",
-    "ribbons": [
-     {
-      "text": "Spar 24%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Marshall Middleton II + Marshall Emberton III",
     "url": "/marmiddleton2-maremberton3/"
+   },
+   {
+    "modelType": "Højtaler med tilbehør",
+    "price": {
+     "price": 3380,
+     "priceFormatted": "3.380,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 3380,
+     "unitPriceBefore": 3380
+    },
+    "image": "https://images.hifiklubben.com/image/ba45a38c-55d1-4add-8b38-045911b55275",
+    "title": "Marshall Middleton II + Marshall Major V",
+    "url": "/marmiddleton2-marmajor5/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marshall Middleton II roses bredt for sin varme, punchy og bemærkelsesværdigt klare lyd med dyb bas og medrivende 360°-gengivelse. Det robuste retrodesign, den enkle betjening og den gode batteritid gør højttaleren særligt velegnet til daglig lytning og hyggelige sammenkomster. Bas og lydbillede kan virke mindre omfattende udendørs, og batteritiden i praksis kan være kortere end producentens angivelse.",
+   "summary": "Marshall Middleton II leverer varm, fyldig og imponerende klar lyd med særligt kraftig bas og en rummelig 360-graders gengivelse. Høj kvalitet i konstruktionen, det karakteristiske retrodesign, enkel betjening og god mobilitet gør højttaleren særdeles velegnet til hverdagslytning og socialt samvær. Batteritiden er generelt god, men kan ved højere lydstyrke være kortere end de oplyste 30 timer, mens udendørs rækkevidde og dyb bas afhænger af placering og forventninger.",
    "headlines": {
-    "warm, clear and powerful sound": {
-     "sentimentAnalysis": "Højttaleren leverer fyldig, klar og kraftfuld lyd, der overgår forventningerne.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd",
+    "rich, clear sound with powerful bass": {
+     "sentimentAnalysis": "Anmeldelserne roser den varme, kraftige, klare og detaljerede lyd, især bassen.",
+     "simpleTitle": "Fyldig, klar lyd med kraftig bas",
      "bias": "positive",
      "key": "sound",
-     "groupId": "8e4c57aa-9f7c-41e0-aee6-2da788659879"
+     "groupId": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5"
     },
-    "deep, punchy bass and immersive 360° sound": {
-     "sentimentAnalysis": "Bassen har imponerende dybde og kraft, mens 360°-afspilning holder lyden klar rundt om højttaleren.",
-     "simpleTitle": "Dyb, punchy bas og omsluttende 360°-lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "8e4c57aa-9f7c-41e0-aee6-2da788659879"
-    },
-    "useful controls and connections": {
-     "sentimentAnalysis": "Bluetooth, kablet tilslutning samt direkte bas- og diskantkontroller gør betjeningen fleksibel.",
-     "simpleTitle": "Praktisk betjening og tilslutning",
-     "bias": "positive",
-     "key": "controls",
-     "groupId": "4abeed3a-5929-4944-8970-03ace2f04fd2"
-    },
-    "limited soundstage and bass outdoors": {
-     "sentimentAnalysis": "Nogle lyttesituationer afslører mindre dyb bas eller et smallere lydbillede, end krævende lyttere måske ønsker.",
-     "simpleTitle": "Begrænset lydbillede og bas udendørs",
+    "bass and soundstage depend on placement and expectations": {
+     "sentimentAnalysis": "Nogle anmeldelser nævner en tilbageholdende dybbas eller et smallere lydbillede end forventet, mens korrekt placering giver mere fylde.",
+     "simpleTitle": "Bas og lydbillede afhænger af placering og forventninger",
      "bias": "negative",
      "key": "sound",
-     "groupId": "8e4c57aa-9f7c-41e0-aee6-2da788659879"
+     "groupId": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5"
     },
-    "long-lasting battery": {
-     "sentimentAnalysis": "Batteritiden er lang nok til længere tids lytning og kan holde i flere dage ved normal brug.",
-     "simpleTitle": "Lang batteritid",
+    "long-lasting battery for everyday listening": {
+     "sentimentAnalysis": "Anmeldelserne beskriver batteriet som tilstrækkeligt til mange timer eller endda en hel uge, mens hurtig opladning øger komforten.",
+     "simpleTitle": "Lang batteritid til hverdagsbrug",
      "bias": "positive",
      "key": "battery",
-     "groupId": "0fd47377-4134-4bb4-a94b-d1d442f4d22a"
+     "groupId": "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0"
     },
-    "stylish retro design": {
-     "sentimentAnalysis": "Højttaleren kombinerer et attraktivt retrolook med et design, der passer i moderne hjem.",
-     "simpleTitle": "Stilfuldt retrodesign",
+    "retro design and solid construction": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den høje byggekvalitet, det attraktive retrodesign og egnetheden til både hjemmet og mobil brug.",
+     "simpleTitle": "Retrodesign og solid konstruktion",
      "bias": "positive",
      "key": "design",
-     "groupId": "1c1540cf-da84-414e-80db-6d222436dfef"
+     "groupId": "284ac88a-76f7-4013-bb72-c14f56426130"
+    },
+    "useful controls and flexible connectivity": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter Bluetooth, kabeltilslutning, direkte justering af bas og diskant samt enkel betjening.",
+     "simpleTitle": "Praktiske betjeningsmuligheder og fleksibel tilslutning",
+     "bias": "positive",
+     "key": "features",
+     "groupId": "2aacee51-6238-4701-94ab-d48cdb5128ae"
     }
    },
    "grouping": {
-    "8e4c57aa-9f7c-41e0-aee6-2da788659879": {
+    "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5": {
      "title": "Lydkvalitet",
-     "id": "8e4c57aa-9f7c-41e0-aee6-2da788659879",
+     "id": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5",
      "references": [
       "66be59b3-242e-40ea-b93c-368693a82428",
       "12d7d672-6d15-4c0c-980a-199a26ad63a3",
@@ -514,27 +453,28 @@
       "1720b15a-7b36-43e0-9ab6-27e637d744be"
      ]
     },
-    "0fd47377-4134-4bb4-a94b-d1d442f4d22a": {
+    "284ac88a-76f7-4013-bb72-c14f56426130": {
+     "title": "Design og byggekvalitet",
+     "id": "284ac88a-76f7-4013-bb72-c14f56426130",
+     "references": [
+      "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
+      "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
+      "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
+      "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72"
+     ]
+    },
+    "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0": {
      "title": "Batteritid",
-     "id": "0fd47377-4134-4bb4-a94b-d1d442f4d22a",
+     "id": "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0",
      "references": [
       "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
       "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
       "1720b15a-7b36-43e0-9ab6-27e637d744be"
      ]
     },
-    "1c1540cf-da84-414e-80db-6d222436dfef": {
-     "title": "Design",
-     "id": "1c1540cf-da84-414e-80db-6d222436dfef",
-     "references": [
-      "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
-      "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
-      "db0b5321-9a8f-4dc9-9329-8eb5893d2c72"
-     ]
-    },
-    "4abeed3a-5929-4944-8970-03ace2f04fd2": {
-     "title": "Betjening og tilslutning",
-     "id": "4abeed3a-5929-4944-8970-03ace2f04fd2",
+    "2aacee51-6238-4701-94ab-d48cdb5128ae": {
+     "title": "Funktioner og tilslutning",
+     "id": "2aacee51-6238-4701-94ab-d48cdb5128ae",
      "references": [
       "5819f025-a403-44b2-97e6-0c7683fa937f",
       "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",

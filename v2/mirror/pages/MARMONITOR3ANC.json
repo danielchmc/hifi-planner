@@ -31,7 +31,7 @@
    "464a9527-e2d9-4ae0-a55b-63ba4d261f67",
    "db7ce3f3-2c71-44fd-9489-149f50d0dd29"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 238785,
@@ -178,30 +178,14 @@
     "productCode": "MARMONITOR3ANCBK",
     "ean": "7340055401777",
     "priceDetails": {
-     "priceValueId": 1218270,
-     "price": 1499,
-     "priceFormatted": "1.499,-",
-     "priceBefore": 2490,
-     "priceBeforeFormatted": "2.490,-",
-     "priceSavingsFormatted": "991,-",
+     "priceValueId": 1038995,
+     "price": 2490,
+     "priceFormatted": "2.490,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 1499,
-     "unitPriceBefore": 2490
+     "unitPrice": 2490
     },
-    "ribbons": [
-     {
-      "text": "Spar 40%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -232,12 +216,11 @@
      "productCode": "MARMONITOR3ANCBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 05. december",
+     "deliveryDate": "2026-12-05T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
-     "availableQuantity": 35,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 15,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -301,12 +284,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -324,30 +312,14 @@
     "productCode": "MARMONITOR3ANCCREAM",
     "ean": "7340055411479",
     "priceDetails": {
-     "priceValueId": 1221713,
-     "price": 1499,
-     "priceFormatted": "1.499,-",
-     "priceBefore": 2499,
-     "priceBeforeFormatted": "2.499,-",
-     "priceSavingsFormatted": "1.000,-",
+     "priceValueId": 1191237,
+     "price": 2499,
+     "priceFormatted": "2.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 1499,
-     "unitPriceBefore": 2499
+     "unitPrice": 2499
     },
-    "ribbons": [
-     {
-      "text": "Spar 40%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -371,7 +343,7 @@
        },
        {
         "term": "Mål (emballage)",
-        "value": "1,3 x 1,6 x 1,6 cm (bredde x højde x dybde)"
+        "value": "1,26 x 1,6 x 1,6 cm (bredde x højde x dybde)"
        }
       ]
      }
@@ -382,11 +354,11 @@
      "productCode": "MARMONITOR3ANCCREAM"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 15,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -432,12 +404,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -509,156 +486,107 @@
    {
     "modelType": "Høretelefoner",
     "price": {
-     "price": 2048,
-     "priceFormatted": "2.048,-",
-     "priceBefore": 3580,
-     "priceBeforeFormatted": "3.580,-",
-     "priceSavingsFormatted": "1.532,-",
+     "price": 3485,
+     "priceFormatted": "3.485,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 2048,
-     "unitPriceBefore": 3580
-    },
-    "image": "https://images.hifiklubben.com/image/af1bfa68-0384-4bd0-bc92-1b82e598437b",
-    "ribbons": [
-     {
-      "text": "Spar 43%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "Marshall Monitor III A.N.C. + Marshall Major V",
-    "url": "/marmonitor3-marmajor5/"
-   },
-   {
-    "modelType": "Høretelefoner",
-    "price": {
-     "price": 2048,
-     "priceFormatted": "2.048,-",
-     "priceBefore": 3457,
-     "priceBeforeFormatted": "3.457,-",
-     "priceSavingsFormatted": "1.409,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 2048,
-     "unitPriceBefore": 3457
+     "unitPrice": 3485,
+     "unitPriceBefore": 3485
     },
     "image": "https://images.hifiklubben.com/image/3ba8f49b-8c8b-4c46-af95-c63bd194a74f",
-    "ribbons": [
-     {
-      "text": "Spar 41%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Marshall Monitor III A.N.C. + Marshall Minor IV",
     "url": "/marmonitor3anc-marminor4/"
    },
    {
-    "modelType": "Højtaler med tilbehør",
+    "modelType": "Høretelefoner",
     "price": {
-     "price": 2398,
-     "priceFormatted": "2.398,-",
-     "priceBefore": 3625,
-     "priceBeforeFormatted": "3.625,-",
-     "priceSavingsFormatted": "1.227,-",
+     "price": 3580,
+     "priceFormatted": "3.580,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 2398,
-     "unitPriceBefore": 3625
+     "unitPrice": 3580,
+     "unitPriceBefore": 3580
+    },
+    "image": "https://images.hifiklubben.com/image/af1bfa68-0384-4bd0-bc92-1b82e598437b",
+    "title": "Marshall Monitor III A.N.C. + Marshall Major V",
+    "url": "/marmonitor3-marmajor5/"
+   },
+   {
+    "modelType": "Højtaler med tilbehør",
+    "price": {
+     "price": 3880,
+     "priceFormatted": "3.880,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 3880,
+     "unitPriceBefore": 3880
     },
     "image": "https://images.hifiklubben.com/image/9f6ddc0d-12b2-4a09-97cc-e1ce9de4aba9",
-    "ribbons": [
-     {
-      "text": "Spar 34%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Marshall Monitor III + Marshall Emberton III",
     "url": "/marmonitor3-maremberton3/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMONITOR3ANC leverer en varm, klar og medrivende lyd, som især imponerer til rock og metal, men også fungerer alsidigt på tværs af genrer. Behagelige ørepuder, lang batteritid, kompakt sammenfoldning og pålidelig forbindelse gør hovedtelefonerne meget praktiske i hverdagen. Støjdæmpningen er generelt effektiv og til tider fremragende, selv om Bose og Sony ifølge flere anmeldelser kan være bedre, og ANC kan være mindre perfekt ved bevægelse eller brug af briller; byggekvaliteten får også blandede vurderinger.",
+   "summary": "MARMONITOR3ANC leverer varm, klar og omsluttende lyd og imponerer især til rock og metal. Komfortable, bløde ørepuder, lang batteritid og kompakt sammenklapning gør hovedtelefonerne meget praktiske i hverdagen. Støjreduktionen er generelt effektiv og ofte fremragende, men flere anmeldelser vurderer Bose og Sony som stærkere, og effekten kan variere ved bevægelse eller brug af briller.",
    "headlines": {
     "clear, balanced and immersive sound": {
-     "sentimentAnalysis": "Lyden roses gentagne gange som klar, balanceret, fyldig og rummelig og giver stor musikglæde.",
-     "simpleTitle": "Klar, balanceret og medrivende lyd",
+     "sentimentAnalysis": "Lyden roses gentagne gange for klarhed, balance, naturlig rumfornemmelse og musikalske detaljer.",
+     "simpleTitle": "Klar, afbalanceret og omsluttende lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "996a4368-2931-4db4-9c4b-bd9b01eff205"
+     "groupId": "6c0ccc2b-7858-4b11-bdd1-3101a7dd9ec2"
     },
-    "effective everyday noise cancellation": {
-     "sentimentAnalysis": "ANC beskrives som effektiv nok til rolig lytning og dæmper især maskin- og omgivelsesstøj kraftigt; opdateringer kan forbedre ydelsen yderligere.",
-     "simpleTitle": "Effektiv støjreduktion i hverdagen",
+    "effective noise cancellation": {
+     "sentimentAnalysis": "Støjreduktionen dæmper effektivt maskin- og omgivelseslyde, og nogle oplever den som særligt kraftig efter opdateringer.",
+     "simpleTitle": "Effektiv støjreduktion",
      "bias": "positive",
      "key": "anc",
-     "groupId": "a4d1bfc4-c7a5-4dac-a56e-8f2c43384a62"
+     "groupId": "f12b0e08-98eb-48b5-868d-7f64cc0474f0"
     },
     "soft, comfortable fit": {
-     "sentimentAnalysis": "De bløde ørepuder og den behagelige pasform roses gentagne gange til lang tids lytning.",
+     "sentimentAnalysis": "Bløde ørepuder og en behagelig pasform fremhæves gentagne gange, også ved længere tids brug.",
      "simpleTitle": "Blød og behagelig pasform",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "a25c2a09-5234-493c-956b-5c90b00895ab"
+     "groupId": "9f5d64b5-1ff1-4449-9c24-367c41e55076"
     },
-    "anc is not class-leading": {
-     "sentimentAnalysis": "Flere sammenligninger placerer ANC under Bose eller Sony, mens andre anmeldelser nævner ufuldstændig filtrering og ustabilitet ved hovedbevægelser eller brug af briller.",
-     "simpleTitle": "ANC er ikke i topklasse",
+    "anc is not always class-leading": {
+     "sentimentAnalysis": "Sammenligninger med Bose og Sony peger på stærkere alternativer, mens visse baggrundslyde stadig kan høres.",
+     "simpleTitle": "ANC er ikke altid i topklasse",
      "bias": "negative",
      "key": "anc",
-     "groupId": "a4d1bfc4-c7a5-4dac-a56e-8f2c43384a62"
-    },
-    "compact folding and classic design": {
-     "sentimentAnalysis": "Marshall-designet bliver værdsat, og foldemekanismen gør transporten særdeles kompakt.",
-     "simpleTitle": "Kompakt sammenfoldning og klassisk design",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "854ec180-e370-4a0f-b1a2-a7e3406dcc84"
+     "groupId": "f12b0e08-98eb-48b5-868d-7f64cc0474f0"
     },
     "long battery life": {
-     "sentimentAnalysis": "Batteritiden opfattes konsekvent som en stor praktisk fordel, og den lange lyttetid lever op til forventningerne.",
+     "sentimentAnalysis": "Batteritiden vurderes gennemgående som lang og velegnet til hverdagsbrug.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "bb694e37-8364-4cae-a2d2-d002f7e62182"
+     "groupId": "6e5a9cf8-f47e-45e1-9b7b-7a29cff510d7"
     },
-    "mixed build quality": {
-     "sentimentAnalysis": "Nogle anmeldelser beskriver solide materialer og god konstruktion, mens andre rapporterer sårbare samlinger samt knirken eller knagen, hvilket skaber usikkerhed om holdbarheden.",
-     "simpleTitle": "Blandet byggekvalitet",
-     "bias": "negative",
-     "key": "build",
-     "groupId": "0b0f1a27-b658-4eba-93cb-38e271d8c548"
+    "compact folding design": {
+     "sentimentAnalysis": "Sammenklapningsmekanismen og det kompakte etui gør transport særligt nemt.",
+     "simpleTitle": "Kompakt, sammenklappeligt design",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "151072b9-2d0a-4120-b28e-465dc8afb1ba"
     },
-    "exceptional rock and metal performance": {
-     "sentimentAnalysis": "Neutralitet, klarhed og ren separation gør hovedtelefonerne særligt overbevisende til rock og metal, mens den typiske Marshall-lyd tiltaler mange.",
-     "simpleTitle": "Fremragende til rock og metal",
+    "especially compelling for rock and metal": {
+     "sentimentAnalysis": "Tuning og separation passer til guitardrevet musik, mens den typiske Marshall-lyd kan være mindre egnet til klassiske præferencer.",
+     "simpleTitle": "Særligt stærk til rock og metal",
      "bias": "positive",
      "key": "sound",
-     "groupId": "996a4368-2931-4db4-9c4b-bd9b01eff205"
+     "groupId": "6c0ccc2b-7858-4b11-bdd1-3101a7dd9ec2"
     }
    },
    "grouping": {
-    "996a4368-2931-4db4-9c4b-bd9b01eff205": {
+    "6c0ccc2b-7858-4b11-bdd1-3101a7dd9ec2": {
      "title": "Lydkvalitet",
-     "id": "996a4368-2931-4db4-9c4b-bd9b01eff205",
+     "id": "6c0ccc2b-7858-4b11-bdd1-3101a7dd9ec2",
      "references": [
       "03891034-f86d-44d4-b37b-b00374e4c2af",
       "62b2e58f-9eaa-4c3a-9667-d2cb83dbca7f",
@@ -677,28 +605,28 @@
       "b342e86f-01f2-499a-8686-f7735f009d7a",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
+      "390bac93-d365-440f-b934-a2e60271288f",
       "30a40560-0287-428a-ad73-755aed121fe7",
       "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
       "47f5a3fa-0ad6-4284-817d-fdfa359e98aa",
-      "78d9ae26-517f-425f-8bad-7f7481aed5e8",
       "d2f00278-91a6-47f0-b23e-79c585f08cd1",
       "f83ddf6c-41f2-42a3-b965-2faf9cb23f06",
       "626ac89d-6bc8-42ef-b53f-a5d5fc25242e",
       "04167f12-4046-40e7-863e-b35efd24e8fb"
      ]
     },
-    "a4d1bfc4-c7a5-4dac-a56e-8f2c43384a62": {
+    "f12b0e08-98eb-48b5-868d-7f64cc0474f0": {
      "title": "Støjreduktion",
-     "id": "a4d1bfc4-c7a5-4dac-a56e-8f2c43384a62",
+     "id": "f12b0e08-98eb-48b5-868d-7f64cc0474f0",
      "references": [
-      "2cd14133-324f-4e79-9033-9e6a977a2c3a",
       "7490a8e0-fbf6-4410-9671-c4ac6d221608",
       "6be86363-3241-473d-b44d-27985040b330",
+      "c3a5ed9d-f869-40c6-8bee-2e824e5dcfbe",
       "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
       "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
       "c2536fc7-37d2-437b-ba76-ca442903c038",
+      "b342e86f-01f2-499a-8686-f7735f009d7a",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
-      "390bac93-d365-440f-b934-a2e60271288f",
       "5ddd081b-fc76-427f-8642-02aefa721bc5",
       "30a40560-0287-428a-ad73-755aed121fe7",
       "ebd31434-10f8-4141-8f8c-e67c11b0ac73",
@@ -709,55 +637,41 @@
       "782ac2d2-4eac-462a-a304-6eb34ed9756e"
      ]
     },
-    "a25c2a09-5234-493c-956b-5c90b00895ab": {
+    "9f5d64b5-1ff1-4449-9c24-367c41e55076": {
      "title": "Komfort og pasform",
-     "id": "a25c2a09-5234-493c-956b-5c90b00895ab",
+     "id": "9f5d64b5-1ff1-4449-9c24-367c41e55076",
      "references": [
       "684b9071-3205-4f85-8461-8c9792f85170",
       "69280f1d-c004-4cf3-9b02-306af923cbb9",
-      "501b1b3a-5854-4ee9-a2e1-a8b552d9a5aa",
       "6be86363-3241-473d-b44d-27985040b330",
+      "501b1b3a-5854-4ee9-a2e1-a8b552d9a5aa",
       "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
-      "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
       "939b983f-4eb8-4a2d-a66c-e867868b62a7",
       "c893cfca-00d9-4762-b293-4970d8f6bf9d",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
-      "390bac93-d365-440f-b934-a2e60271288f",
       "626ac89d-6bc8-42ef-b53f-a5d5fc25242e",
       "72b390cb-335e-4148-86cc-7b44576f7d47",
       "dfe3f606-2879-4f18-87c2-431a17cf477f"
      ]
     },
-    "854ec180-e370-4a0f-b1a2-a7e3406dcc84": {
+    "151072b9-2d0a-4120-b28e-465dc8afb1ba": {
      "title": "Design og transport",
-     "id": "854ec180-e370-4a0f-b1a2-a7e3406dcc84",
+     "id": "151072b9-2d0a-4120-b28e-465dc8afb1ba",
      "references": [
       "6be86363-3241-473d-b44d-27985040b330",
       "ab870350-d63d-42a3-99b0-601d70d2c2cc",
       "4a927f16-3b9c-4cf9-aa69-6474e47b6c86",
-      "c2536fc7-37d2-437b-ba76-ca442903c038",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
       "5ddd081b-fc76-427f-8642-02aefa721bc5",
-      "30a40560-0287-428a-ad73-755aed121fe7"
+      "30a40560-0287-428a-ad73-755aed121fe7",
+      "c2536fc7-37d2-437b-ba76-ca442903c038",
+      "78d9ae26-517f-425f-8bad-7f7481aed5e8"
      ]
     },
-    "0b0f1a27-b658-4eba-93cb-38e271d8c548": {
-     "title": "Byggekvalitet",
-     "id": "0b0f1a27-b658-4eba-93cb-38e271d8c548",
-     "references": [
-      "6be86363-3241-473d-b44d-27985040b330",
-      "c893cfca-00d9-4762-b293-4970d8f6bf9d",
-      "ebd31434-10f8-4141-8f8c-e67c11b0ac73",
-      "835c5ee5-d81b-42bd-826e-1367ce33a6da",
-      "78d9ae26-517f-425f-8bad-7f7481aed5e8",
-      "04167f12-4046-40e7-863e-b35efd24e8fb",
-      "30a40560-0287-428a-ad73-755aed121fe7"
-     ]
-    },
-    "bb694e37-8364-4cae-a2d2-d002f7e62182": {
+    "6e5a9cf8-f47e-45e1-9b7b-7a29cff510d7": {
      "title": "Batteritid",
-     "id": "bb694e37-8364-4cae-a2d2-d002f7e62182",
+     "id": "6e5a9cf8-f47e-45e1-9b7b-7a29cff510d7",
      "references": [
       "2cd14133-324f-4e79-9033-9e6a977a2c3a",
       "e09b64e5-6c41-495b-96a1-c8c0c04778fa",

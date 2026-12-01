@@ -22,7 +22,7 @@
    "42d2ffba-25e8-4169-bc9f-8de7d3741a9c",
    "942552a6-fe8f-4d41-9b24-cb71cafa05fc"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 283785,
@@ -103,17 +103,6 @@
   "bundle": {
    "name": "Marshall Middleton II + Marshall Emberton III Højtaler med tilbehør",
    "code": "MARMIDDLETON2-MAREMBERTON3",
-   "ribbons": [
-    {
-     "text": "Spar 24%",
-     "ribbonType": "discount",
-     "link": {
-      "title": "",
-      "target": "_blank",
-      "kind": "LinkInfo"
-     }
-    }
-   ],
    "images": [
     {
      "url": "https://images.hifiklubben.com/image/0c4869bf-56b9-458e-b906-ed9cd95ee6a4"
@@ -149,16 +138,13 @@
     }
    ],
    "priceDetails": {
-    "price": 2598,
-    "priceFormatted": "2.598,-",
-    "priceBefore": 3425,
-    "priceBeforeFormatted": "3.425,-",
-    "priceSavingsFormatted": "827,-",
+    "price": 3680,
+    "priceFormatted": "3.680,-",
     "salesUnit": "System",
     "rawSalesUnit": "system",
     "salesQuantity": 1,
-    "unitPrice": 2598,
-    "unitPriceBefore": 3425
+    "unitPrice": 3680,
+    "unitPriceBefore": 3680
    },
    "bundleProducts": [
     {
@@ -181,11 +167,11 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 98,
+        "availableQuantity": 37,
         "inventoryStatusType": "warehouseInStock"
        },
-       "priceFormatted": "899,-",
-       "priceRaw": 899,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -207,8 +193,8 @@
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
-       "priceFormatted": "999,-",
-       "priceRaw": 999,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -227,11 +213,11 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 116,
+        "availableQuantity": 73,
         "inventoryStatusType": "warehouseInStock"
        },
-       "priceFormatted": "999,-",
-       "priceRaw": 999,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -256,14 +242,13 @@
         "productCode": "MARMIDDLETON2BRASS"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager lørdag den 05. december",
+        "deliveryDate": "2026-12-05T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 21,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
-       "priceFormatted": "1.699,-",
-       "priceRaw": 1699,
+       "priceFormatted": "2.290,-",
+       "priceRaw": 2290,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -274,10 +259,10 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager lørdag den 05. december",
+    "deliveryDate": "2026-12-05T00:00:00Z",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 3
+    "numberOfStoresExperience": 1
    }
   },
   "variantNavigationType": "dropDown",

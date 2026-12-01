@@ -24,7 +24,7 @@
    "268d9b09-e9fa-4b1d-b769-17cdd4e6489e",
    "0eb10292-332f-4ce7-972f-8033bd25d506"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 283805,
@@ -127,17 +127,6 @@
   "bundle": {
    "name": "Marshall Monitor III A.N.C. + Marshall Emberton III Højtaler med tilbehør",
    "code": "MARMONITOR3-MAREMBERTON3",
-   "ribbons": [
-    {
-     "text": "Spar 34%",
-     "ribbonType": "discount",
-     "link": {
-      "title": "",
-      "target": "_blank",
-      "kind": "LinkInfo"
-     }
-    }
-   ],
    "images": [
     {
      "url": "https://images.hifiklubben.com/image/9f6ddc0d-12b2-4a09-97cc-e1ce9de4aba9"
@@ -176,16 +165,13 @@
     }
    ],
    "priceDetails": {
-    "price": 2398,
-    "priceFormatted": "2.398,-",
-    "priceBefore": 3625,
-    "priceBeforeFormatted": "3.625,-",
-    "priceSavingsFormatted": "1.227,-",
+    "price": 3880,
+    "priceFormatted": "3.880,-",
     "salesUnit": "System",
     "rawSalesUnit": "system",
     "salesQuantity": 1,
-    "unitPrice": 2398,
-    "unitPriceBefore": 3625
+    "unitPrice": 3880,
+    "unitPriceBefore": 3880
    },
    "bundleProducts": [
     {
@@ -208,11 +194,11 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 98,
+        "availableQuantity": 37,
         "inventoryStatusType": "warehouseInStock"
        },
-       "priceFormatted": "899,-",
-       "priceRaw": 899,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -234,8 +220,8 @@
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
-       "priceFormatted": "999,-",
-       "priceRaw": 999,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -254,11 +240,11 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 116,
+        "availableQuantity": 73,
         "inventoryStatusType": "warehouseInStock"
        },
-       "priceFormatted": "999,-",
-       "priceRaw": 999,
+       "priceFormatted": "1.390,-",
+       "priceRaw": 1390,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -283,14 +269,13 @@
         "productCode": "MARMONITOR3ANCBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager lørdag den 05. december",
+        "deliveryDate": "2026-12-05T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 35,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
-       "priceFormatted": "1.499,-",
-       "priceRaw": 1499,
+       "priceFormatted": "2.490,-",
+       "priceRaw": 2490,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -306,13 +291,13 @@
         "productCode": "MARMONITOR3ANCCREAM"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 11. december",
-        "deliveryDate": "2026-12-11T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
-       "priceFormatted": "1.499,-",
-       "priceRaw": 1499,
+       "priceFormatted": "2.499,-",
+       "priceRaw": 2499,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -323,10 +308,10 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager lørdag den 05. december",
+    "deliveryDate": "2026-12-05T00:00:00Z",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 6
+    "numberOfStoresExperience": 2
    }
   },
   "variantNavigationType": "dropDown",

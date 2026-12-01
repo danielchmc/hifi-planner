@@ -32,7 +32,7 @@
    "dc0b140e-b975-460c-9113-66591fcd81eb",
    "47bf101a-8586-4031-8585-694358936bb8"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 236052,
@@ -177,30 +177,14 @@
     "productCode": "MARMINOR4BK",
     "ean": "7340055398251",
     "priceDetails": {
-     "priceValueId": 1217520,
-     "price": 549,
-     "priceFormatted": "549,-",
-     "priceBefore": 967,
-     "priceBeforeFormatted": "967,-",
-     "priceSavingsFormatted": "418,-",
+     "priceValueId": 1038990,
+     "price": 995,
+     "priceFormatted": "995,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 549,
-     "unitPriceBefore": 967
+     "unitPrice": 995
     },
-    "ribbons": [
-     {
-      "text": "Spar 43%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -231,12 +215,11 @@
      "productCode": "MARMINOR4BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 11. december",
+     "deliveryDate": "2026-12-11T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 20,
-     "availableQuantity": 96,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 14,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -307,12 +290,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -330,30 +318,14 @@
     "productCode": "MARMINOR4CREAM",
     "ean": "7340055405249",
     "priceDetails": {
-     "priceValueId": 1206383,
-     "price": 599,
-     "priceFormatted": "599,-",
-     "priceBefore": 805,
-     "priceBeforeFormatted": "805,-",
-     "priceSavingsFormatted": "206,-",
+     "priceValueId": 1000278,
+     "price": 995,
+     "priceFormatted": "995,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 599,
-     "unitPriceBefore": 805
+     "unitPrice": 995
     },
-    "ribbons": [
-     {
-      "text": "Spar 26%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -392,7 +364,7 @@
      "description": "Forventes på lager mandag den 18. januar",
      "deliveryDate": "2027-01-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
+     "numberOfStoresExperience": 13,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -442,12 +414,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -467,126 +444,99 @@
   "testGroups": [],
   "bundleRelations": [
    {
-    "modelType": "Høretelefoner",
-    "price": {
-     "price": 2048,
-     "priceFormatted": "2.048,-",
-     "priceBefore": 3457,
-     "priceBeforeFormatted": "3.457,-",
-     "priceSavingsFormatted": "1.409,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 2048,
-     "unitPriceBefore": 3457
-    },
-    "image": "https://images.hifiklubben.com/image/3ba8f49b-8c8b-4c46-af95-c63bd194a74f",
-    "ribbons": [
-     {
-      "text": "Spar 41%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "Marshall Monitor III A.N.C. + Marshall Minor IV",
-    "url": "/marmonitor3anc-marminor4/"
-   },
-   {
     "modelType": "Højtaler med tilbehør",
     "price": {
-     "price": 2248,
-     "priceFormatted": "2.248,-",
-     "priceBefore": 3257,
-     "priceBeforeFormatted": "3.257,-",
-     "priceSavingsFormatted": "1.009,-",
+     "price": 3285,
+     "priceFormatted": "3.285,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 2248,
-     "unitPriceBefore": 3257
+     "unitPrice": 3285,
+     "unitPriceBefore": 3285
     },
     "image": "https://images.hifiklubben.com/image/c5304050-bfd2-4077-a29e-f0a9fb46e914",
-    "ribbons": [
-     {
-      "text": "Spar 31%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Marshall Middleton II + Marshall Minor IV",
     "url": "/marmiddleton2-marminor4/"
+   },
+   {
+    "modelType": "Høretelefoner",
+    "price": {
+     "price": 3485,
+     "priceFormatted": "3.485,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 3485,
+     "unitPriceBefore": 3485
+    },
+    "image": "https://images.hifiklubben.com/image/3ba8f49b-8c8b-4c46-af95-c63bd194a74f",
+    "title": "Marshall Monitor III A.N.C. + Marshall Minor IV",
+    "url": "/marmonitor3anc-marminor4/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMINOR4 leverer en varm, fyldig og ofte medrivende lyd samt et stilfuldt, solidt design og nyttig app-styring. Batteritiden roses, og samtalekvaliteten er god i de tilgængelige anmeldelser. Pasformen er den største svaghed: De store earbuds sidder perfekt i nogle ører, men falder ud eller bliver ukomfortable hos andre, især under bevægelse.",
+   "summary": "MARMINOR4 får bred ros for varm, kraftfuld lyd, attraktivt design, solid konstruktion og god værdi for pengene samt nyttige app-funktioner og lang batteritid. Pasformen er den største svaghed: De store, åbne øretelefoner falder ud eller bliver ukomfortable for mange, især under bevægelse. Samlet leverer MARMINOR4 en energisk og medrivende lytteoplevelse, men tilfredsheden afhænger meget af øreform og pasform.",
    "headlines": {
-    "warm, powerful sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som fremragende, klar, kraftfuld og behagelig, trods enkelte markant negative vurderinger.",
-     "simpleTitle": "Varm, kraftfuld lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "193a92d4-90d2-45c8-89ea-7b72a03ca19f"
-    },
-    "large earbuds fall out or cause discomfort": {
-     "sentimentAnalysis": "Pasformen varierer meget: Flere brugere oplever store earbuds, øresmerter eller hyppigt udfald, også under træning og selv når de sidder stille.",
-     "simpleTitle": "Store earbuds falder ud eller giver ubehag",
-     "bias": "negative",
-     "key": "fit",
-     "groupId": "8963842f-410f-4092-8f89-f522fcb7aa6f"
-    },
-    "stylish, solid design": {
-     "sentimentAnalysis": "Designet opfattes bredt som attraktivt og eksklusivt, og etuiet samt den imponerende holdbarhed i en krævende oplevelse får ros.",
-     "simpleTitle": "Stilfuldt, solidt design",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "01fef25a-5ac3-40ec-bd40-79f98becd683"
-    },
     "comfortable fit for some ears": {
-     "sentimentAnalysis": "Flere anmeldelser roser den sikre, komfortable pasform og behagelige brug.",
+     "sentimentAnalysis": "Flere anmeldelser fortæller, at øretelefonerne sidder sikkert og behageligt, hvilket viser, at designet fungerer godt til nogle øreformer.",
      "simpleTitle": "Komfortabel pasform til nogle ører",
      "bias": "positive",
      "key": "fit",
-     "groupId": "8963842f-410f-4092-8f89-f522fcb7aa6f"
+     "groupId": "ac4f1aba-e597-4f97-8c43-640675e9786a"
     },
-    "sound can lack bass or detail": {
-     "sentimentAnalysis": "Nogle lytteoplevelser vurderes som skuffende med for meget diskant, for lidt bas eller generelt dårlig lydkvalitet.",
-     "simpleTitle": "Lyden kan mangle bas eller detaljer",
+    "earbuds fall out or become uncomfortable": {
+     "sentimentAnalysis": "Flere anmeldelser peger på den dårlige eller for store pasform som den største ulempe, fordi øretelefonerne falder ud ved almindelig brug eller giver ubehag.",
+     "simpleTitle": "Øretelefonerne falder ud eller bliver ukomfortable",
+     "bias": "negative",
+     "key": "fit",
+     "groupId": "ac4f1aba-e597-4f97-8c43-640675e9786a"
+    },
+    "rich, powerful sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som fremragende, kraftfuld og behagelig med en bred og engagerende gengivelse.",
+     "simpleTitle": "Fyldig, kraftfuld lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "5caee185-3ff7-4a67-89b6-e0efa10344fe"
+    },
+    "stylish, well-built design": {
+     "sentimentAnalysis": "Produktet opfattes ofte som attraktivt, eksklusivt og solidt fremstillet, især med et etui der får meget ros.",
+     "simpleTitle": "Stilfuldt design i høj kvalitet",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "b8ff769b-6eb2-4dae-b97f-0766afa43e18"
+    },
+    "sound quality is inconsistent": {
+     "sentimentAnalysis": "Et mindretal finder lyden middelmådig eller dårlig og kritiserer blandt andet samtalekvaliteten og den manglende bas.",
+     "simpleTitle": "Uensartet lydkvalitet",
      "bias": "negative",
      "key": "sound",
-     "groupId": "193a92d4-90d2-45c8-89ea-7b72a03ca19f"
+     "groupId": "5caee185-3ff7-4a67-89b6-e0efa10344fe"
     },
-    "useful app and touch controls": {
-     "sentimentAnalysis": "App-tilpasning og enkel touch- eller knapbetjening giver nyttig fleksibilitet, selv om tilpasningsmulighederne ikke er førende.",
-     "simpleTitle": "Nyttig app og touch-betjening",
+    "useful controls and app adjustment": {
+     "sentimentAnalysis": "App-tilpasning, touch-betjening og enkel håndtering giver nyttig fleksibilitet i lytteoplevelsen.",
+     "simpleTitle": "Nyttig betjening og app-justering",
      "bias": "positive",
      "key": "controls",
-     "groupId": "073e9be4-52c3-46a7-ace2-5549ece3959f"
+     "groupId": "85d17a7c-15be-4920-a311-f3bb7fbbeaec"
     },
     "long-lasting battery": {
-     "sentimentAnalysis": "Batteriydelsen roses konsekvent som meget god eller langvarig.",
+     "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk og praktisk funktion.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "343d41b0-335e-47d8-8596-b6d426012c74"
+     "groupId": "93bc3b32-5b04-4412-80e8-a5f12ba9d257"
     }
    },
    "grouping": {
-    "193a92d4-90d2-45c8-89ea-7b72a03ca19f": {
+    "5caee185-3ff7-4a67-89b6-e0efa10344fe": {
      "title": "Lydkvalitet",
-     "id": "193a92d4-90d2-45c8-89ea-7b72a03ca19f",
+     "id": "5caee185-3ff7-4a67-89b6-e0efa10344fe",
      "references": [
       "27361363-113e-4cfc-b738-dc860111c4f7",
       "7cf9b986-304d-479e-bd97-ca845068f47b",
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
+      "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
       "b8742313-02dc-48f0-b8b4-35eceba29d8d",
       "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
       "0530104a-925e-4e10-af4d-f5a9519bb8b4",
@@ -610,9 +560,9 @@
       "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
      ]
     },
-    "8963842f-410f-4092-8f89-f522fcb7aa6f": {
+    "ac4f1aba-e597-4f97-8c43-640675e9786a": {
      "title": "Pasform og komfort",
-     "id": "8963842f-410f-4092-8f89-f522fcb7aa6f",
+     "id": "ac4f1aba-e597-4f97-8c43-640675e9786a",
      "references": [
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
       "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
@@ -632,24 +582,26 @@
       "de8ba144-c957-4f08-9c09-c49db33aba6e"
      ]
     },
-    "01fef25a-5ac3-40ec-bd40-79f98becd683": {
+    "b8ff769b-6eb2-4dae-b97f-0766afa43e18": {
      "title": "Design og konstruktion",
-     "id": "01fef25a-5ac3-40ec-bd40-79f98becd683",
+     "id": "b8ff769b-6eb2-4dae-b97f-0766afa43e18",
      "references": [
       "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
       "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
       "4df3fce0-bc8c-47d2-84be-fa8bd2239066",
       "eafb17c6-0066-43fc-b484-7a0d6dfa96b9",
       "0530104a-925e-4e10-af4d-f5a9519bb8b4",
+      "23809b15-3124-4969-89f6-7362922c3ef4",
+      "d2a76d7c-9828-477d-90ac-9ee113d9a829",
       "339a0f83-19f1-4635-9c93-13183705ae70",
-      "c1c5ebc8-d02d-41bf-893a-a7a320ef2420",
+      "2bc9544e-3854-487f-a79b-077cec7ed19b",
       "2783a289-c004-4aa1-add7-2f70d4a81568",
-      "2bc9544e-3854-487f-a79b-077cec7ed19b"
+      "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
      ]
     },
-    "073e9be4-52c3-46a7-ace2-5549ece3959f": {
+    "85d17a7c-15be-4920-a311-f3bb7fbbeaec": {
      "title": "Betjening og app",
-     "id": "073e9be4-52c3-46a7-ace2-5549ece3959f",
+     "id": "85d17a7c-15be-4920-a311-f3bb7fbbeaec",
      "references": [
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
       "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
@@ -659,9 +611,9 @@
       "c1c5ebc8-d02d-41bf-893a-a7a320ef2420"
      ]
     },
-    "343d41b0-335e-47d8-8596-b6d426012c74": {
+    "93bc3b32-5b04-4412-80e8-a5f12ba9d257": {
      "title": "Batteritid",
-     "id": "343d41b0-335e-47d8-8596-b6d426012c74",
+     "id": "93bc3b32-5b04-4412-80e8-a5f12ba9d257",
      "references": [
       "f480b4b0-c713-412d-9f02-6cccfb96fe41",
       "de8ba144-c957-4f08-9c09-c49db33aba6e",
