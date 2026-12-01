@@ -63,6 +63,26 @@
      Released before the neck snaps, the drop flows back into the list. On a touch screen the point that counts sits a little above
      the finger, so the finger does not hide where the card goes. */
   const narrow = () => matchMedia('(max-width: 1024px)').matches;
+  /* Right-click a product in the list (2026-12-01): copy its SKU (top), copy its name, open it on hifiklubben.dk, add it to the
+     drawing, and (admin) edit it. The SKU and link follow the colour shown in the row (vsku), else the product itself. */
+  function rowMenu(e, p, add, v, vsku) {
+    e.preventDefault();
+    if (document.body.classList.contains('dragging')) return; // not in the middle of a long-press drag
+    const variant = v || (vsku && (p.vars || []).find((x) => x.sku === vsku)) || null;
+    const sku = (variant && variant.sku) || p.site || p.sku || '';
+    const raw = (variant && variant.url) || p.url;
+    const url = raw ? (/^https?:/.test(raw) ? raw : 'https://www.hifiklubben.dk' + raw)
+      : (sku ? 'https://www.hifiklubben.dk/sog/?q=' + encodeURIComponent(sku) : '');
+    const M = [
+      { label: t('Copy SKU', 'Kopiér varenummer'), icon: 'copy', note: sku || undefined, disabled: !sku, fn: () => HP.copyText(sku, t('SKU copied', 'Varenummer kopieret')) },
+      { label: t('Copy name', 'Kopiér navn'), icon: 'text', fn: () => HP.copyText((p.brand ? p.brand + ' ' : '') + p.name) },
+      { label: t('Open on hifiklubben.dk', 'Åbn på hifiklubben.dk'), icon: 'globe', disabled: !url, fn: () => window.open(url, '_blank', 'noopener') },
+      'sep',
+      { label: t('Add to the drawing', 'Tilføj til tegningen'), icon: 'plus', fn: add },
+    ];
+    if (HP.isAdmin()) M.push('sep', { label: t('Edit in the Product Editor', 'Rediger i Produkt-editor'), icon: 'edit', fn: () => HP.editor.open(p.id) });
+    HP.menu(e.clientX, e.clientY, M);
+  }
   const PULL = 64; // px of pull out of the list card before the drop comes loose
   function listDrag(e, label, onDrop, onClick, hover, pv) {
     if (e.button !== 0) return;
@@ -371,6 +391,7 @@
         const onConn = () => p.cable && store.selConn && store.doc.conns.some((c) => c.id === store.selConn);
         const nm = grp && opt ? (C().stripLen(p.name) || p.name) + ' ' + opt.label : grp ? C().stripLen(p.name) || p.name : p.name;
         r._add = () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); HP.toast(p.brand + ' ' + nm + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); };
+        r.addEventListener('contextmenu', (e) => rowMenu(e, p, r._add, v, vsku));
         r.addEventListener('pointerdown', (e) => listDrag(e, nm, (x, y) => C().dropProduct(p.id, x, y, vsku), () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id), { pid: p.id, vsku }));
         list.append(r);
         rows.push({ p, r });
