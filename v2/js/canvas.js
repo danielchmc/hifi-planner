@@ -1311,12 +1311,17 @@
     if (insp) { e.preventDefault(); e.stopPropagation(); return C.inspect(insp.closest('.item').dataset.id); }
     if (e.target.closest('[contenteditable="true"], button, input, #selbar, .zoomer, .cibar')) return;
     e.preventDefault(); blurActive();
-    if (tool && tool.type === 'zone') { // drag a rectangle around the room
-      const a = toWorld(e.clientX, e.clientY), r = vp.getBoundingClientRect();
+    if (tool && (tool.type === 'zone' || tool.type === 'text')) { // drag a rectangle: around a room, or where (and how big) the text box goes
+      const a = toWorld(e.clientX, e.clientY), r = vp.getBoundingClientRect(), isText = tool.type === 'text';
+      marqueeEl.classList.toggle('text-draw', isText);
       return drag(e, (ev) => Object.assign(marqueeEl.style, { display: 'block', left: Math.min(e.clientX, ev.clientX) - r.left + 'px', top: Math.min(e.clientY, ev.clientY) - r.top + 'px', width: Math.abs(ev.clientX - e.clientX) + 'px', height: Math.abs(ev.clientY - e.clientY) + 'px' }),
         (ev, moved, aborted) => {
-          marqueeEl.style.display = 'none'; if (!tool || aborted) return;
+          marqueeEl.style.display = 'none'; marqueeEl.classList.remove('text-draw'); if (!tool || aborted) return;
           const b = toWorld(ev.clientX, ev.clientY); let x = Math.min(a.x, b.x), y = Math.min(a.y, b.y), w = Math.abs(b.x - a.x), hh = Math.abs(b.y - a.y);
+          if (isText) { // a click (or a tiny drag) drops a standard box centred on the spot; a drag sets its size, never smaller than fits
+            if (!moved || (w < 40 && hh < 24)) { w = 240; hh = 90; x = a.x - 120; y = a.y - 45; }
+            return C.addTextBox(snap(x), snap(y), Math.max(120, snap(w)), Math.max(40, snap(hh)));
+          }
           if (!moved || w < 60 || hh < 40) { w = 280; hh = 180; x = a.x - 140; y = a.y - 90; }
           C.addZone(snap(x), snap(y), snap(w), snap(hh));
         });
@@ -1742,6 +1747,14 @@
     store.doc.items.push(it); store.sel = new Set([it.id]); store.commit();
     const el = els.get(it.id); if (el) el.querySelector('.note-title').focus();
   };
+  // the Text tool (T in the dock, Alt+T): drag out where and how big the box goes; afterwards it's back to Select, ready to type
+  C.addTextBox = (x, y, w, hh) => {
+    const it = { id: HP.uid(), kind: 'text', x, y, w, h: hh, title: '', body: '' };
+    store.doc.items.push(it); C.stopTool(); store.sel = new Set([it.id]); store.selConn = null; store.commit();
+    const el = els.get(it.id), f = el && el.querySelector('.note-title'); if (f) f.focus();
+    return it;
+  };
+  C.textTool = () => C.startTool('text'); // toggles: a second press puts the tool down again
   // show/hide the title or the paragraph of a text box (never both); hidden text is kept and comes back when switched on
   C.toggleNotePart = (id, part) => {
     const it = store.item(id); if (!it || it.kind !== 'text') return;
@@ -2101,7 +2114,7 @@
     add(t('Redo', 'Annuller fortryd'), 'Ctrl+Y', 'redo', store.redo, { disabled: !store.canRedo() });
     add(t('Paste', 'Indsæt'), 'Ctrl+V', 'page', () => C.paste(x, y), { disabled: !C.canPaste() });
     M.push('sep');
-    add(t('Add text here', 'Tilføj tekst her'), 'Alt+T', 'text', () => C.addText(x, y));
+    add(t('Add text here', 'Tilføj tekst her'), '', 'text', () => C.addText(x, y));
     add(C.hasPrices() ? t('Hide price list', 'Skjul prisliste') : t('Show price list', 'Vis prisliste'), 'F3', 'tag', C.togglePrices);
     if (C.hasPlan()) add(t('Remove floor plan', 'Fjern plantegning'), '', 'plan', C.removePlan);
     if (!p && store.doc.items.some((x) => x.kind === 'product')) add(t('Related products…', 'Relaterede produkter…'), '', 'plus', () => HP.complete.open(), { accent: true });

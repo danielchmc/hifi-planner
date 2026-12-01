@@ -43,6 +43,7 @@
       const s = list[i];
       // small screens: open the product drawer for the sidebar steps, and point at "More" for top-bar buttons that are tucked away there
       const narrow = matchMedia('(max-width: 1024px)').matches, inSide = !!(s.sel && /^#(sb-|sidebar|tab-)/.test(s.sel));
+      if (!narrow && inSide && HP.panels.sidebar && !HP.panels.sidebarOpen()) { HP.panels.sidebar(true); return setTimeout(show, 260); } // folded away: open it first
       if (narrow && HP.panels.drawer && document.body.classList.contains('drawer-open') !== inSide) { HP.panels.drawer(inSide); return setTimeout(show, 260); } // wait for the slide
       s.before && s.before();
       const visible = (e) => { if (!e.getClientRects().length || e.closest('[hidden]')) return false; const b = e.getBoundingClientRect(); return b.width > 0 && b.right > 0 && b.left < innerWidth; };

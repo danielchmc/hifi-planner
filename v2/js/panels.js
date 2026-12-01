@@ -420,7 +420,7 @@
     Pn.showTab = setTab;
     Pn.focusSearch = () => { setTab('products'); search.focus(); search.select(); };
     // a key typed on the canvas starts a new search with that character (on a narrow screen the product drawer opens)
-    Pn.typeSearch = (ch) => { setTab('products'); if (narrow()) Pn.drawer(true); search.value = ch; search.focus(); search.setSelectionRange(1, 1); filter(); };
+    Pn.typeSearch = (ch) => { setTab('products'); Pn.sidebar(true); search.value = ch; search.focus(); search.setSelectionRange(1, 1); filter(); };
     return el;
   }
 
@@ -430,6 +430,30 @@
     const on = open === undefined ? !document.body.classList.contains('drawer-open') : !!open;
     document.body.classList.toggle('drawer-open', on);
     if (on && !matchMedia('(pointer: coarse)').matches) setTimeout(() => { const s = document.getElementById('sb-search'); if (s) s.focus(); }, 200);
+    HP.emit('sidebar');
+  };
+  /* 2026-12-01: the product sidebar folds away on desktop too (Produkter in the tool dock, or the top bar). Open/closed is remembered per
+     seller (HP.prefs 'sidebar'). On narrow screens it stays the slide-over drawer. The sidebar slides out by easing its left margin, so
+     the canvas widens along with it, the same way the right panel does. */
+  let sbClosing = false; // true while the sidebar slides away, so the dock already shows it as closed
+  Pn.sidebarOpen = () => (narrow() ? document.body.classList.contains('drawer-open') : !sbClosing && !document.body.classList.contains('sb-collapsed'));
+  Pn.sidebar = (open) => {
+    if (narrow()) return Pn.drawer(open);
+    const el = document.getElementById('sidebar'); if (!el) return;
+    const on = open === undefined ? !Pn.sidebarOpen() : !!open;
+    if (on === Pn.sidebarOpen()) return;
+    HP.prefs.set('sidebar', on);
+    if (el._slide) { el._slide.cancel(); el._slide = null; }
+    const w = el.offsetWidth || 308;
+    sbClosing = false;
+    if (HP.motion()) {
+      if (on) document.body.classList.remove('sb-collapsed'); else sbClosing = true;
+      const a = (el._slide = el.animate(on ? [{ marginLeft: -w + 'px' }, { marginLeft: '0px' }] : [{ marginLeft: '0px' }, { marginLeft: -w + 'px' }], { duration: on ? 210 : 180, easing: on ? HP.EASE : 'ease-in' }));
+      a.onfinish = () => { el._slide = null; sbClosing = false; if (!on) document.body.classList.add('sb-collapsed'); };
+      a.oncancel = () => { sbClosing = false; };
+    } else document.body.classList.toggle('sb-collapsed', !on);
+    if (on && !matchMedia('(pointer: coarse)').matches) setTimeout(() => { const s = document.getElementById('sb-search'); if (s) s.focus({ preventScroll: true }); }, 220);
+    HP.emit('sidebar');
   };
 
   /* ---------- top bar ----------
@@ -556,7 +580,7 @@
     const undo = ib('tb-undo', 'undo', t('Undo', 'Fortryd'), store.undo, { key: 'Ctrl+Z' }), redo = ib('tb-redo', 'redo', t('Redo', 'Annuller fortryd'), store.redo, { key: 'Ctrl+Y' });
     // the undo history as a list (like Photoshop's History panel): click a step to go back (or forward) to it
     const histBtn = h('button.tb-i#tb-hist', { 'aria-haspopup': 'menu', title: t('History: go back several steps', 'Historik: gå flere trin tilbage'), onclick: (e) => Pn.history(e.currentTarget) }, icon('history', 16));
-    const text = ib('tb-text', 'text', t('Add text', 'Tilføj tekst'), () => C().addText(), { key: 'Alt+T' });
+    const text = ib('tb-text', 'text', t('Text tool: drag out a text box', 'Tekstværktøj: træk en tekstboks ud'), () => C().textTool(), { key: 'Alt+T' });
     const prices = ib('tb-prices', 'tag', t('Price list', 'Prisliste'), () => C().togglePrices(), { key: 'F3' });
     const ci = ib('tb-ci', 'plan', t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning'), () => C().setCI(!store.doc.ci));
     const layers = ib('tb-layers', 'panel-right', t('Side panel: overview, prices and Send to the customer', 'Sidepanel: oversigt, priser og Send til kunden'), () => Pn.rpanel(), { key: 'Alt+1' });
@@ -595,7 +619,7 @@
     HP.on('prices', drawStale);
     const bar = h('header#topbar', null,
       h('.tb-left', null,
-        h('button.tb-btn.primary#tb-drawer', { title: t('Products', 'Produkter'), onclick: () => Pn.drawer() }, icon('plus', 15), h('span', null, t('Products', 'Produkter'))),
+        h('button.tb-btn.primary#tb-drawer', { title: t('Products', 'Produkter'), onclick: () => Pn.sidebar() }, icon('plus', 15), h('span', null, t('Products', 'Produkter'))),
         h('.brandmark', { title: 'HiFi Planner' }, h('img', { src: 'assets/hifi-planner-logo.png', alt: 'HiFi Planner' })),
         h('.tb-grp#tb-filegrp', null, file), sep(),
         h('.tb-grp#tb-edit', null, undo, redo, histBtn), sep(),
@@ -648,70 +672,33 @@
 
   /* ---------- CI bar (inside the viewport) ---------- */
   /* CI mode: a second row of the top menu, shown while CI mode is on. Same buttons and groups as the top bar. */
-  function buildCIBar() {
-    const file = h('input', { type: 'file', accept: 'image/*,application/pdf,.pdf', hidden: true, onchange: () => { C().loadPlan(file.files[0]); file.value = ''; } });
-    const size = h('input', { type: 'range', min: 18, max: 70, step: 2, oninput: () => C().setMarkSize(+size.value, false), onchange: () => C().setMarkSize(+size.value, true) });
-    const hint = h('span.ci-hint');
-    const tb = (cls, ic, label, tip, fn, data) => h('button.tbtn' + (cls || ''), { title: tip || label, onclick: fn, data }, ic && icon(ic, 15), label && h('span', null, label));
-    const syms = Object.keys(C().GENERIC).map((g) => h('button.tbtn.symbtn', { data: { k: '@' + g }, title: t(C().GENERIC[g][0], C().GENERIC[g][1]), html: C().markHtml('@' + g), onclick: () => C().startStamp('@' + g) }));
-    const tools = [
-      tb('', 'page', t('Room', 'Rum'), t('Draw a room: marks inside are grouped in the legend', 'Tegn et rum: mærker indeni grupperes i signaturforklaringen'), () => C().startTool('zone'), { tool: 'zone' }),
-      tb('', 'cable', t('Cable', 'Kabel'), t('Draw a cable run and get its length', 'Tegn et kabeltræk og få længden'), () => C().startTool('run'), { tool: 'run' }),
-      tb('', 'ruler', t('Scale', 'Målestok'), t('Tell HiFi Planner the real size of the plan', 'Fortæl HiFi Planner planens rigtige størrelse'), () => C().startTool('scale'), { tool: 'scale' })];
-    const HINTS = { zone: ['Drag a rectangle around the room', 'Træk et rektangel rundt om rummet'], run: ['Click along the cable route · double-click or Enter to finish · Esc to stop', 'Klik langs kabelvejen · dobbeltklik eller Enter afslutter · Esc stopper'],
-      scale: ['Click the two ends of a wall or door you know the length of', 'Klik på de to ender af en væg eller dør, du kender længden på'] };
-    const finish = h('button.btn.sm.primary', { hidden: true, onclick: () => C().finishRun() }, icon('check', 14), t('Finish run', 'Afslut træk'));
-    const legend = tb('', 'tag', t('Legend', 'Forklaring'), t('Show or hide the legend', 'Vis eller skjul signaturforklaringen'), () => C().toggleLegend());
-    const plan = tb('', 'upload', t('Floor plan', 'Plantegning'), '', () => file.click());
-    const rm = tb('.danger', 'trash', '', t('Remove floor plan', 'Fjern plantegning'), () => C().removePlan());
-    const bar = h('#cibar.cibar', { hidden: true },
-      h('.ci-tag', { title: t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning') }, icon('plan', 15), h('span', null, 'CI')),
-      h('.tgroup.ci-syms', { title: t('Symbols', 'Symboler') }, syms),
-      h('.tgroup', null, tools),
-      h('label.tgroup.ci-size', { title: t('Mark size', 'Mærkestørrelse') }, h('span.ci-size-ic', { html: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="15" r="3"/><circle cx="16" cy="11" r="6"/></svg>' }), size),
-      h('.tgroup', null, legend, plan, rm),
-      hint, finish,
-      h('.tgroup', null, tb('', 'x', t('Exit', 'Afslut'), t('Leave CI mode', 'Forlad CI-tilstand'), () => C().setCI(false))), file);
-    const sync = () => {
-      const st = C().stamp(), tl = C().tool(), on = !!store.doc.ci;
-      if (bar.hidden === on) { bar.hidden = !on; document.getElementById('main').classList.toggle('ci-on', on); }
-      tools.forEach((b) => b.classList.toggle('on', !!tl && tl.type === b.dataset.tool));
-      tools[2].lastChild.textContent = t('Scale', 'Målestok') + (store.doc.sc ? ' ✓' : '');
-      tools[2].title = store.doc.sc ? t('Scale is set. Click to set it again.', 'Målestokken er sat. Klik for at sætte den igen.') : t('Tell HiFi Planner the real size of the plan', 'Fortæl HiFi Planner planens rigtige størrelse');
-      finish.hidden = !(tl && tl.type === 'run' && tl.pts.length > 1);
-      size.value = store.doc.ms || 34; rm.hidden = !C().hasPlan(); legend.classList.toggle('on', C().hasLegend());
-      plan.lastChild.textContent = C().hasPlan() ? t('Replace plan', 'Udskift plan') : t('Floor plan', 'Plantegning');
-      plan.title = plan.lastChild.textContent;
-      hint.classList.toggle('active', !!st || !!tl);
-      hint.textContent = tl ? t(HINTS[tl.type][0], HINTS[tl.type][1]) : st ? t('Placing ', 'Placerer ') + C().markTitle(st.key) + t(' · click on the plan · Esc to stop', ' · klik på planen · Esc stopper') : t('Click a product or a symbol, then click on the plan', 'Klik på et produkt eller et symbol, og klik så på planen');
-      hint.title = hint.textContent;
-      syms.forEach((b) => b.classList.toggle('on', !!st && st.key === b.dataset.k));
-    };
-    HP.on('doc', sync); HP.on('stamp', sync); setTimeout(sync);
-    return bar;
-  }
-
   /* ---------- floating tool dock (2026-12-01) ----------
-     A Figma-style pill at the bottom of the canvas with the most-used tools from the top bar and the canvas right-click menu, so the
-     seller reaches them without going to the top. Global tools only — the per-selection actions (replace, variant, duplicate, delete)
-     keep their own bar next to the selected item. Data-driven: each entry is one line below; add or remove one and the dock follows.
-     State (which tool is active, prices/CI on, undo/redo available, the card-size %, the related-products count) refreshes on the
-     'doc', 'sel', 'stamp', 'prices' and 'layers' events. */
+     A Figma-style pill at the bottom of the canvas with the most-used tools from the top bar and the canvas right-click menu.
+     Global tools only — the per-selection actions (replace, variant, duplicate, delete) keep their own bar next to the selected item.
+     Data-driven: each entry is one mk({...}) line; add or remove one and the dock follows.
+     Layout:  [Produkter] | [Select, Text, CI, Prices] | [Connect, Centre, Fit] | [Undo, Redo] | [Card size, Side panel] | [Related, Send]
+     CI mode no longer has its own strip across the top of the canvas: switching it on folds a second row out of the dock (the dock
+     grows downward from its own top edge, so the main tools lift up and the CI tools appear underneath them). A small hint pill above
+     the dock says what a click will do whenever a tool is active (placing a mark, drawing a room/cable/scale, dragging out a text box).
+     State refreshes on 'doc', 'sel', 'stamp', 'prices', 'layers' and 'sidebar'. */
   function buildToolDock() {
     const C = () => HP.canvas;
-    const selecting = () => !C().stamp() && !C().tool(); // not placing a mark or drawing a line: the plain Select mode
+    const selecting = () => !C().stamp() && !C().tool(); // not placing a mark or drawing: the plain Select mode
     const scaleTxt = h('span.td-pct');
-    const mk = (o) => h('button.td-i' + (o.cls || ''), { id: o.id, type: 'button', title: o.tip + (o.key ? ' · ' + o.key : ''), 'aria-label': o.tip, onclick: (e) => o.fn(e) },
-      icon(o.ic, o.sz || 18), o.extra || null, o.caret ? icon('down', 10) : null, o.badge ? h('span.td-badge', { hidden: true }) : null);
+    const mk = (o) => h('button.td-i' + (o.cls || ''), { id: o.id, type: 'button', title: o.tip + (o.key ? ' · ' + o.key : ''), 'aria-label': o.tip, onclick: (e) => o.fn(e), data: o.data },
+      o.html ? h('span.td-sym', { html: o.html }) : icon(o.ic, o.sz || 18), o.label ? h('span.td-lbl', null, o.label) : null, o.extra || null, o.caret ? icon('down', 10) : null, o.badge ? h('span.td-badge', { hidden: true }) : null);
     const sep = () => h('i.td-sep');
     const scaleMenu = (btn) => { const r = btn.getBoundingClientRect(), S = [0.6, 0.8, 1, 1.25]; // opens upward (HP.menu clamps to the viewport)
       HP.menu(r.left, r.top, [{ el: Pn.scaleStepper() }, 'sep',
         ...S.map((v) => ({ label: Math.round(v * 100) + '%', on: Math.abs((store.doc.cardScale || 1) - v) < 0.001, fn: () => C().setCardScale(v, true) })),
         'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }], btn); };
-    const items = [
-      mk({ id: 'td-select', ic: 'pointer', tip: t('Select', 'Markér'), fn: () => { C().stopTool(true); C().stopStamp(true); HP.emit('stamp'); } }),
-      mk({ id: 'td-products', ic: 'plus', cls: '.accent', tip: t('Products', 'Produkter'), fn: () => Pn.drawer() }),
-      mk({ id: 'td-text', ic: 'text', tip: t('Add text', 'Tilføj tekst'), key: 'Alt+T', fn: () => C().addText() }),
+
+    /* --- the main row --- */
+    const main = h('.td-row.td-main', null,
+      mk({ id: 'td-products', ic: 'speaker', tip: t('Products: show or hide the product list', 'Produkter: vis eller skjul produktlisten'), fn: () => Pn.sidebar() }),
+      sep(),
+      mk({ id: 'td-select', ic: 'pointer', tip: t('Select', 'Markér'), key: 'Esc', fn: () => { C().stopTool(true); C().stopStamp(true); HP.emit('stamp'); } }),
+      mk({ id: 'td-text', ic: 'text', tip: t('Text: drag out where the text box goes and how big', 'Tekst: træk ud, hvor tekstboksen skal være, og hvor stor'), key: 'Alt+T', fn: () => C().textTool() }),
       mk({ id: 'td-ci', ic: 'plan', tip: t('CI mode (marks on a floor plan)', 'CI-tilstand (mærker på en plantegning)'), fn: () => C().setCI(!store.doc.ci) }),
       mk({ id: 'td-prices', ic: 'tag', tip: t('Price list', 'Prisliste'), key: 'F3', fn: () => C().togglePrices() }),
       sep(),
@@ -725,13 +712,59 @@
       mk({ id: 'td-scale', ic: 'scale', cls: '.td-wide', caret: true, extra: scaleTxt, tip: t('Card size', 'Kortstørrelse'), fn: (e) => scaleMenu(e.currentTarget) }),
       mk({ id: 'td-panel', ic: 'panel-right', tip: t('Side panel (overview, prices, send)', 'Sidepanel (oversigt, priser, send)'), key: 'Alt+1', fn: () => Pn.rpanel() }),
       sep(),
-      mk({ id: 'td-related', ic: 'package', cls: '.td-related', badge: true, tip: t('Related products', 'Relaterede produkter'), fn: () => HP.complete.open() }),
-      mk({ id: 'td-send', ic: 'send', cls: '.accent', tip: t('Send to the customer', 'Send til kunden'), key: 'Ctrl+P', fn: () => HP.cover.dialog() }),
-    ];
-    const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, items);
+      mk({ id: 'td-related', ic: 'puzzle', cls: '.td-related', badge: true, tip: t('Related products: cables and accessories', 'Relaterede produkter: kabler og tilbehør'), fn: () => HP.complete.open() }),
+      mk({ id: 'td-send', ic: 'send', cls: '.accent', tip: t('Send to the customer', 'Send til kunden'), key: 'Ctrl+P', fn: () => HP.cover.dialog() }));
+
+    /* --- the CI row (folds out of the dock in CI mode) --- */
+    const file = h('input', { type: 'file', accept: 'image/*,application/pdf,.pdf', hidden: true, onchange: () => { C().loadPlan(file.files[0]); file.value = ''; } });
+    const size = h('input', { type: 'range', min: 18, max: 70, step: 2, oninput: () => C().setMarkSize(+size.value, false), onchange: () => C().setMarkSize(+size.value, true) });
+    const syms = Object.keys(C().GENERIC).map((g) => mk({ cls: '.td-symbtn', data: { k: '@' + g }, html: C().markHtml('@' + g), tip: t(C().GENERIC[g][0], C().GENERIC[g][1]), fn: () => C().startStamp('@' + g) }));
+    const tools = [
+      mk({ ic: 'page', label: t('Room', 'Rum'), data: { tool: 'zone' }, tip: t('Draw a room: marks inside are grouped in the legend', 'Tegn et rum: mærker indeni grupperes i signaturforklaringen'), fn: () => C().startTool('zone') }),
+      mk({ ic: 'cable', label: t('Cable', 'Kabel'), data: { tool: 'run' }, tip: t('Draw a cable run and get its length', 'Tegn et kabeltræk og få længden'), fn: () => C().startTool('run') }),
+      mk({ ic: 'ruler', label: t('Scale', 'Målestok'), data: { tool: 'scale' }, tip: t('Tell HiFi Planner the real size of the plan', 'Fortæl HiFi Planner planens rigtige størrelse'), fn: () => C().startTool('scale') })];
+    const legend = mk({ ic: 'list', tip: t('Show or hide the legend', 'Vis eller skjul signaturforklaringen'), fn: () => C().toggleLegend() });
+    const plan = mk({ ic: 'upload', tip: t('Floor plan', 'Plantegning'), fn: () => file.click() });
+    const rm = mk({ ic: 'trash', cls: '.danger', tip: t('Remove floor plan', 'Fjern plantegning'), fn: () => C().removePlan() });
+    const finish = h('button.td-finish', { type: 'button', hidden: true, onclick: () => C().finishRun() }, icon('check', 15), t('Finish run', 'Afslut træk'));
+    const ciRow = h('.td-row.td-ci', { role: 'group', 'aria-label': t('CI tools', 'CI-værktøjer') },
+      h('span.td-ci-tag', { title: t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning') }, 'CI'),
+      ...syms, sep(), ...tools, finish, sep(),
+      h('label.td-size', { title: t('Mark size', 'Mærkestørrelse') }, h('span.td-size-ic', { html: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="15" r="3"/><circle cx="16" cy="11" r="6"/></svg>' }), size),
+      sep(), legend, plan, rm, sep(),
+      mk({ ic: 'x', tip: t('Leave CI mode', 'Forlad CI-tilstand'), fn: () => C().setCI(false) }), file);
+    const ciWrap = h('.td-ci-wrap', { hidden: true }, ciRow);
+
+    const hint = h('.td-hint', { hidden: true, role: 'status' });
+    const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, hint, main, ciWrap);
+
+    // fold the CI row in/out: the dock's top edge moves (it is anchored at the bottom), so the main row lifts and the CI row shows beneath
+    let ciShown = false;
+    const setCI = (on) => {
+      if (on === ciShown) return; ciShown = on;
+      if (dock._fold) { dock._fold.cancel(); dock._fold = null; }
+      const r0 = dock.getBoundingClientRect();
+      ciWrap.hidden = false; dock.classList.toggle('ci-open', on);
+      if (!on) ciWrap.hidden = true;
+      if (!HP.motion() || !r0.width) return;
+      const r1 = dock.getBoundingClientRect();
+      if (!on) ciWrap.hidden = false; // keep it in the box while it folds away
+      dock.classList.add('folding');
+      const a = (dock._fold = dock.animate([{ width: r0.width + 'px', height: r0.height + 'px' }, { width: r1.width + 'px', height: r1.height + 'px' }], { duration: on ? 240 : 190, easing: on ? HP.EASE : 'ease-in' }));
+      if (on) ciRow.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 220, delay: 40, easing: HP.EASE, fill: 'backwards' });
+      a.onfinish = a.oncancel = () => { dock._fold = null; dock.classList.remove('folding'); if (!ciShown) ciWrap.hidden = true; };
+    };
+
+    const HINTS = {
+      zone: ['Drag a rectangle around the room', 'Træk et rektangel rundt om rummet'],
+      run: ['Click along the cable route · double-click or Enter to finish · Esc to stop', 'Klik langs kabelvejen · dobbeltklik eller Enter afslutter · Esc stopper'],
+      scale: ['Click the two ends of a wall or door you know the length of', 'Klik på de to ender af en væg eller dør, du kender længden på'],
+      text: ['Drag out the text box · a click gives a standard one · Esc to stop', 'Træk tekstboksen ud · et klik giver en standardboks · Esc stopper'] };
     const refresh = () => {
-      const q = (id) => dock.querySelector('#' + id), d = store.doc;
+      const q = (id) => main.querySelector('#' + id), d = store.doc, st = C().stamp(), tl = C().tool();
+      q('td-products').classList.toggle('on', Pn.sidebarOpen());
       q('td-select').classList.toggle('on', selecting());
+      q('td-text').classList.toggle('on', !!tl && tl.type === 'text');
       q('td-ci').classList.toggle('on', !!d.ci);
       q('td-prices').classList.toggle('on', C().hasPrices());
       q('td-panel').classList.toggle('on', document.body.classList.contains('rp-on'));
@@ -742,8 +775,22 @@
       scaleTxt.textContent = Math.round((d.cardScale || 1) * 100) + '%';
       const miss = (HP.complete && HP.complete.missing && HP.complete.missing()) || 0, bdg = q('td-related').querySelector('.td-badge');
       if (bdg) { bdg.textContent = miss || ''; bdg.hidden = !miss; }
+      // CI row
+      setCI(!!d.ci);
+      tools.forEach((b) => b.classList.toggle('on', !!tl && tl.type === b.dataset.tool));
+      syms.forEach((b) => b.classList.toggle('on', !!st && st.key === b.dataset.k));
+      tools[2].querySelector('.td-lbl').textContent = t('Scale', 'Målestok') + (d.sc ? ' ✓' : '');
+      tools[2].title = d.sc ? t('Scale is set. Click to set it again.', 'Målestokken er sat. Klik for at sætte den igen.') : t('Tell HiFi Planner the real size of the plan', 'Fortæl HiFi Planner planens rigtige størrelse');
+      finish.hidden = !(tl && tl.type === 'run' && tl.pts.length > 1);
+      size.value = d.ms || 34; rm.hidden = !C().hasPlan(); legend.classList.toggle('on', C().hasLegend());
+      plan.title = C().hasPlan() ? t('Replace floor plan', 'Udskift plantegning') : t('Add a floor plan (image or PDF)', 'Tilføj en plantegning (billede eller PDF)');
+      // the hint pill above the dock: what a click does right now
+      const msg = tl && HINTS[tl.type] ? t(HINTS[tl.type][0], HINTS[tl.type][1])
+        : st ? t('Placing ', 'Placerer ') + C().markTitle(st.key) + t(' · click on the plan · Esc to stop', ' · klik på planen · Esc stopper')
+        : d.ci ? t('Click a product or a symbol, then click on the plan', 'Klik på et produkt eller et symbol, og klik så på planen') : '';
+      hint.textContent = msg; hint.title = msg; hint.hidden = !msg; hint.classList.toggle('active', !!(tl || st));
     };
-    ['doc', 'sel', 'stamp', 'prices', 'layers'].forEach((ev) => HP.on(ev, refresh));
+    ['doc', 'sel', 'stamp', 'prices', 'layers', 'sidebar'].forEach((ev) => HP.on(ev, refresh));
     setTimeout(refresh);
     return dock;
   }
@@ -752,8 +799,9 @@
     const main = h('#main');
     // the project tabs sit under the drawing, like the sheet tabs in Excel (2026-11-30; first above it)
     root.append(buildTopbar(), h('#body', null, buildSidebar(), h('#workcol', null, main, buildTabs())));
+    const sbState = () => document.body.classList.toggle('sb-collapsed', HP.prefs.get('sidebar') === false); // the seller's last open/closed
+    sbState(); HP.on('seller', () => { sbState(); HP.emit('sidebar'); });
     HP.canvas.init(main);
-    main.prepend(buildCIBar()); // docked above the canvas
     main.append(buildToolDock()); // the floating tool pill at the bottom of the canvas
     // the right panel: open unless closed last time (on small screens it floats over the canvas and starts closed)
     setTimeout(() => Pn.rpanel(LS.get('rpanel', LS.get('layersShown', true)) && !matchMedia('(max-width: 1100px)').matches));

@@ -1939,11 +1939,12 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .togs.togs-lang { grid-template-columns: 1fr; margin-top: -4px; }
 
 /* v6.2 (2026-12-01): the floating tool dock (js/panels.js buildToolDock) — a Figma-style pill at the bottom of the canvas */
-#tooldock { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 30; display: flex; align-items: center; gap: 3px;
+#tooldock { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 30; display: flex; flex-direction: column; align-items: center;
   max-width: calc(100% - 24px); padding: 5px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
-  border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); overflow-x: auto; scrollbar-width: none; }
-#tooldock::-webkit-scrollbar { display: none; }
-#main.ci-on #tooldock { bottom: 18px; } /* CI bar is at the top, so the dock stays put */
+  border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); box-sizing: border-box; }
+#tooldock.folding { overflow: hidden; }
+.td-row { display: flex; align-items: center; gap: 3px; max-width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.td-row::-webkit-scrollbar { display: none; }
 @media print { #tooldock { display: none !important; } }
 .td-i { flex: none; height: 38px; min-width: 38px; padding: 0 9px; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
   border: 0; border-radius: 9px; background: none; color: var(--fg); cursor: pointer; transition: background .13s ease, color .13s ease, transform .08s ease; }
@@ -1960,4 +1961,31 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .td-related { position: relative; }
 .td-badge { position: absolute; top: 2px; right: 2px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 8px; background: var(--accent); color: #fff;
   font: 700 10px var(--ui); display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
-@media (max-width: 760px) { #tooldock { justify-content: flex-start; } }
+@media (max-width: 760px) { .td-row { justify-content: flex-start; } }
+
+/* v6.3 (2026-12-01): the product sidebar folds away on desktop (Pn.sidebar); on narrow screens it stays the slide-over drawer */
+@media (min-width: 1025px) { body.sb-collapsed #sidebar { display: none; } }
+
+/* v6.4 (2026-12-01): CI tools fold out of the dock (replacing the strip across the top of the canvas), the hint pill above the dock,
+   and the marquee while the Text tool drags out a box */
+.td-ci-wrap { width: 100%; margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
+.td-ci-wrap[hidden] { display: none; }
+.td-ci { justify-content: center; }
+.td-ci-tag { flex: none; height: 26px; display: inline-flex; align-items: center; margin: 0 4px 0 2px; padding: 0 9px; border-radius: 7px; background: var(--tint); color: var(--accent); font: 700 11.5px var(--ui); letter-spacing: .05em; }
+.td-sym { display: inline-flex; line-height: 0; } .td-sym svg { width: 20px; height: 20px; }
+.td-symbtn { min-width: 36px; padding: 0 6px; }
+.td-lbl { font: 500 12.5px var(--ui); }
+.td-i.danger { color: var(--err); } .td-i.danger:hover { background: color-mix(in srgb, var(--err) 12%, transparent); }
+.td-i[hidden] { display: none; }
+.td-size { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 8px; color: var(--muted); }
+.td-size input[type="range"] { width: 84px; accent-color: var(--accent); }
+.td-finish { flex: none; height: 30px; display: inline-flex; align-items: center; gap: 5px; margin: 0 3px; padding: 0 11px; border: 0; border-radius: 8px; background: var(--accent); color: var(--accent-fg); font: 600 12.5px var(--ui); cursor: pointer; }
+.td-finish[hidden] { display: none; }
+.td-hint { position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); max-width: min(560px, calc(100vw - 40px)); padding: 5px 12px; border-radius: 999px;
+  background: color-mix(in srgb, var(--panel) 94%, transparent); border: 1px solid var(--line); box-shadow: 0 3px 12px -6px rgba(0,0,0,.3);
+  color: var(--muted); font: 500 12px var(--ui); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+.td-hint.active { color: var(--accent); font-weight: 600; }
+.td-hint[hidden] { display: none; }
+#tooldock.folding .td-hint { display: none; }
+.marquee.text-draw, .text-draw { border: 1.5px dashed var(--accent) !important; background: color-mix(in srgb, var(--accent) 6%, transparent) !important; border-radius: 6px; }
+@media (pointer: coarse) { .td-i { height: 42px; min-width: 42px; } .td-symbtn svg { width: 22px; height: 22px; } }

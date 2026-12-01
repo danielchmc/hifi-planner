@@ -33,7 +33,7 @@
       const c = e.code, act = {
         KeyK: () => HP.katalog.open(), // the Katalog (K in both languages)
         KeyW: () => C.autoConnect(), // Forbind automatisk: the selected products, or all (W for wire)
-        KeyT: () => C.addText(),
+        KeyT: () => C.textTool(), // Alt+T: the Text tool (drag out the box)
         KeyN: () => HP.panels.newTab(), // Nyt projekt: a new tab (2026-11-30)
         // the next / previous tab; with Shift: move the shown tab right / left (2026-11-30)
         PageDown: () => (e.shiftKey ? HP.panels.tabShift(1) : HP.panels.tabStep(1)), PageUp: () => (e.shiftKey ? HP.panels.tabShift(-1) : HP.panels.tabStep(-1)),

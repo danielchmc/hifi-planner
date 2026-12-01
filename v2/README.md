@@ -540,9 +540,14 @@ The **Send til kunden** modal has an **In English / På engelsk** toggle (hidden
 
 ## Floating tool dock (bottom of the canvas)
 
-A Figma-style pill floats at the bottom-centre of the canvas (`buildToolDock` in `panels.js`), holding the most-used tools from the top bar and the global right-click actions so the seller reaches them without going to the top: **Select, Products, Add text, CI mode, Price list | Connect all, Centre on page, Fit | Undo, Redo | Card size (with %), Side panel | Related products, Send to the customer**.
+A Figma-style pill floats at the bottom-centre of the canvas (`buildToolDock` in `panels.js`):
 
-- It carries **global** tools only. The per-selection actions (replace, variant, duplicate, delete) keep their own bar next to the selected item, so nothing is shown in two places.
-- **Data-driven:** every button is one `mk({...})` line in the `items` array — add, remove or reorder there and the dock follows. A `.accent` class makes a button solid orange; `caret: true` adds a dropdown chevron; `badge: true` adds the little count bubble.
-- **Live state** (`refresh()`) updates on the `doc`, `sel`, `stamp`, `prices` and `layers` events: Select lights up when no mark/line tool is active, CI and Price list show their on/off state, the side-panel button follows `body.rp-on`, Undo/Redo disable when there's nothing to undo/redo, Connect-all disables below two visible products, the card-size button shows the current %, and the Related-products badge shows how many connections still need a cable.
-- It is hidden in print and never built on the read-only customer view. It sits 18 px above the Excel-style project tabs.
+**Produkter** │ **Select · Text · CI mode · Price list** │ **Connect all · Centre on page · Fit** │ **Undo · Redo** │ **Card size (with %) · Side panel** │ **Related products · Send to the customer**
+
+- **Produkter** (speaker icon) shows or hides the product sidebar. On desktop the sidebar now folds away (`Pn.sidebar()`, sliding its left margin so the canvas widens with it); open/closed is remembered per seller (`HP.prefs` key `sidebar`, not shown in Settings). On screens up to 1024 px it stays the slide-over drawer. `Pn.sidebarOpen()` reports the state and `'sidebar'` is emitted on change. Typing to search and the tour open it when needed.
+- **Select** is the resting mode; it lights up when no tool is active and cancels any tool (as does Esc).
+- **Text** is a tool (Alt+T, or T in the dock / top bar): press and drag on the canvas to set where the text box goes and how big; a plain click drops a standard 240×90 box. Afterwards it's back to Select with the cursor in the title. Pressing it again puts the tool down. It is `tool.type === 'text'` and shares the rectangle drag with the CI Room tool (`C.addTextBox`). The right-click *Add text here* still drops a box instantly.
+- **CI mode** no longer has a strip across the top of the canvas. Switching it on folds a second row out of the dock — CI tag, the symbols, Room / Cable / Scale, Finish run (while drawing a run), mark size, legend, floor plan, remove plan, and exit. The dock is anchored at the bottom, so it grows upward: the main tools lift and the CI tools appear underneath. The fold is a width/height FLIP animation (skipped when animations are off).
+- A small **hint pill** above the dock says what a click does whenever a tool is active (placing a mark, drawing a room/cable/scale, dragging out a text box), and gives the CI starting hint in CI mode.
+- **Related products** (puzzle icon: the pieces that complete the system) carries a badge with the number of connections still missing a cable.
+- It carries **global** tools only; per-selection actions keep their bar next to the selected item. Every button is one `mk({...})` line — add, remove or reorder there. `refresh()` runs on `doc`, `sel`, `stamp`, `prices`, `layers` and `sidebar`. Hidden in print, never built on the customer view.
