@@ -976,8 +976,18 @@
       el.style.width = it.w + 'px'; el.style[it.kind === 'plan' || it.kind === 'zone' ? 'height' : 'minHeight'] = it.h + 'px';
     }, (ev, moved, aborted) => { if (aborted) { it.w = w0; it.h = h0; return render(); } if (moved) { geom.delete(it.id); store.commit(); } });
   }
+  /* A click on a wire or its label selects the connection (2026-12-01; before, a click opened the cable picker at once). A double
+     click, Enter or Kabel on the selection bar opens the cable picker. Two clicks on the same wire within 400 ms count as a double
+     click, also with a finger, and also when the first one was on the wire and the second on its label. */
+  let lastWireClick = { id: null, t: 0 };
+  const wireClick = (id) => {
+    const now = performance.now(), dbl = lastWireClick.id === id && now - lastWireClick.t < 400;
+    lastWireClick = dbl ? { id: null, t: 0 } : { id, t: now };
+    refreshSel();
+    if (dbl) HP.panels.cablePicker(id);
+  };
   // dragging a wire's cable label moves it along the wire (stored as c.lp, 0–1 of the wire's length, so it follows the wire when
-  // cards move); a click without moving opens the cable picker, as a click on the wire does
+  // cards move); a click without moving selects the connection, as a click on the wire does
   function startChipDrag(e, id) {
     const c = store.doc.conns.find((x) => x.id === id); if (!c) return;
     const lp0 = c.lp;
@@ -985,14 +995,14 @@
       c.lp = Math.round(clampLp(r.pts, pathFrac(r.pts, p.x, p.y), ch ? ch.offsetWidth : 0) * 1000) / 1000; renderWires(); },
       (ev, moved, aborted) => {
         if (aborted) { if (lp0 == null) delete c.lp; else c.lp = lp0; return renderWires(); }
-        store.sel.clear(); store.selConn = id; if (moved) store.commit(); else { refreshSel(); HP.panels.cablePicker(id); }
+        store.sel.clear(); store.selConn = id; if (moved) store.commit(); else wireClick(id);
       }, longMenu);
   }
   function startWireDrag(e, id) {
     const c = store.doc.conns.find((x) => x.id === id); if (!c) return;
     const r = routes.get(id), s0 = c.shift || 0;
     drag(e, (ev, dx, dy) => { c.shift = Math.round((s0 + (r.axis === 'x' ? dx : dy) / view.z) / 5) * 5; renderWires(); },
-      (ev, moved, aborted) => { if (aborted) { c.shift = s0; return renderWires(); } store.sel.clear(); store.selConn = id; if (moved) store.commit(); else { refreshSel(); HP.panels.cablePicker(id); } }, longMenu);
+      (ev, moved, aborted) => { if (aborted) { c.shift = s0; return renderWires(); } store.sel.clear(); store.selConn = id; if (moved) store.commit(); else wireClick(id); }, longMenu);
   }
 
   /* ---- wiring ---- */
