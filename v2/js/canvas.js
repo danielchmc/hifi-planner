@@ -664,8 +664,59 @@
     const l = parseFloat(el.style.left), tp = parseFloat(el.style.top); // as before: across the middle of the wire
     taken.push({ x: l - w / 2, y: tp - hh / 2, w, h: hh });
   }
+  /* ---------- wires that move like wires (2026-12-01) ----------
+     A wire no longer jumps to its new route when a card moves: each wire is held as 64 points spread evenly along it, and those
+     points are pulled towards the new route by a soft spring (a little overshoot, settled in about half a second). The two ends
+     stay on their ports; the further a point is from an end, the more it trails behind, so the middle of a wire sways after a card
+     like a real cable. When a route turns inside out (the cards change sides and the wire has to go round a card), the points
+     travel from the old shape to the new one instead of the wire jumping. While a wire moves it is drawn as a smooth curve through
+     its points; once it has settled, as before (straight runs and rounded bends). Off with "reduce motion", in print and when the
+     tab changes (another drawing). */
+  const NW = 64, wireState = new Map();
+  let wireGen = 0, wireRaf = 0;
+  function resample(pts, n) {
+    const L = [0]; for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    const tot = L[L.length - 1] || 1, out = []; let j = 1;
+    for (let k = 0; k < n; k++) {
+      const s = (tot * k) / (n - 1); while (j < pts.length - 1 && L[j] < s) j++;
+      const seg = L[j] - L[j - 1] || 1, f = Math.max(0, Math.min(1, (s - L[j - 1]) / seg));
+      out.push([pts[j - 1][0] + (pts[j][0] - pts[j - 1][0]) * f, pts[j - 1][1] + (pts[j][1] - pts[j - 1][1]) * f]);
+    }
+    return out;
+  }
+  const smoothD = (P) => { let d = 'M' + P[0][0].toFixed(1) + ',' + P[0][1].toFixed(1); for (let i = 1; i < P.length - 1; i++) d += ' Q' + P[i][0].toFixed(1) + ',' + P[i][1].toFixed(1) + ' ' + ((P[i][0] + P[i + 1][0]) / 2).toFixed(1) + ',' + ((P[i][1] + P[i + 1][1]) / 2).toFixed(1); const l = P[P.length - 1]; return d + ' L' + l[0].toFixed(1) + ',' + l[1].toFixed(1); };
+  const wireFree = (i) => { const e = Math.min(i, NW - 1 - i) / 8; return e >= 1 ? 1 : e * e * (3 - 2 * e); }; // 0 at the ends (pinned), 1 from the 8th point in
+  function wireTick() {
+    wireRaf = 0; let busy = false;
+    wireState.forEach((s) => {
+      if (!s.moving) return;
+      let err = 0;
+      for (let i = 0; i < NW; i++) {
+        const x = s.x[i], v = s.v[i], T = s.T[i], f = wireFree(i);
+        v[0] = v[0] * 0.72 + (T[0] - x[0]) * 0.17; v[1] = v[1] * 0.72 + (T[1] - x[1]) * 0.17;
+        x[0] += v[0]; x[1] += v[1];
+        x[0] = T[0] + (x[0] - T[0]) * f; x[1] = T[1] + (x[1] - T[1]) * f; // the ends stay on the ports
+        err = Math.max(err, Math.abs(T[0] - x[0]) + Math.abs(T[1] - x[1]), Math.abs(v[0]) + Math.abs(v[1]));
+      }
+      if (err < 0.25) { s.moving = false; s.x = s.T.map((p) => p.slice()); s.v.forEach((v) => { v[0] = v[1] = 0; }); s.els.forEach((el) => el.isConnected && el.setAttribute('d', s.final)); return; }
+      busy = true; const dd = smoothD(s.x); s.els.forEach((el) => el.isConnected && el.setAttribute('d', dd));
+    });
+    if (busy) wireRaf = requestAnimationFrame(wireTick);
+  }
+  // the route a wire should take now; returns the path to draw this frame (the route itself, or where the wire has got to)
+  function wireTo(id, pts, final) {
+    const T = resample(pts, NW); let s = wireState.get(id);
+    if (!s || !HP.motion() || document.body.classList.contains('printing')) { s = { x: T.map((p) => p.slice()), v: T.map(() => [0, 0]), moving: false }; wireState.set(id, s); }
+    s.T = T; s.final = final; s.gen = wireGen; s.els = [];
+    if (!s.moving) s.moving = s.x.some((p, i) => Math.abs(p[0] - T[i][0]) + Math.abs(p[1] - T[i][1]) > 0.5);
+    if (s.moving && !wireRaf) wireRaf = requestAnimationFrame(wireTick);
+    return s.moving ? smoothD(s.x) : final;
+  }
+  HP.on('swapped', () => wireState.clear()); // another tab's drawing: its wires are drawn where they are
+  function settleWires() { wireState.forEach((s) => { if (!s.moving) return; s.moving = false; s.x = s.T.map((p) => p.slice()); s.v.forEach((v) => { v[0] = v[1] = 0; }); s.els.forEach((el) => el.setAttribute('d', s.final)); }); }
   function renderWires() {
     const d = store.doc, taken = [], later = []; // labels placed by hand first, the automatic ones then keep clear of them
+    wireGen++;
     wiresSvg.textContent = ''; chipsEl.textContent = ''; routes.clear();
     world.querySelectorAll('.port.on').forEach((e) => e.classList.remove('on'));
     const bySrc = {};
@@ -677,12 +728,13 @@
       if (C.isHidden(c.a.item) || C.isHidden(c.b.item)) return; // a wire to a hidden card is hidden with it (and its cable is not priced)
       const r = route(c, lanes.get(c.id) || 0); if (!r) return;
       routes.set(c.id, r);
-      const info = connInfo(c), dd = pathD(r.pts, 7), sel = store.selConns.has(c.id);
+      const info = connInfo(c), fin = pathD(r.pts, 7), dd = wireTo(c.id, r.pts, fin), sel = store.selConns.has(c.id);
       const g = svg('g', { class: 'wire c-' + info.color + (sel ? ' sel' : '') + (info.warn ? ' warn' : ''), 'data-id': c.id });
       const line = svg('path', { class: 'line', d: dd });
       { const t0 = freshW.get(c.id), age = t0 ? performance.now() - t0 : 1e9; // a wire just drawn by Forbind automatisk draws itself in
         if (age < 700) { g.classList.add('fresh'); line.setAttribute('pathLength', 1); line.style.animationDelay = -age + 'ms'; } else if (t0) freshW.delete(c.id); }
-      g.append(svg('path', { class: 'hit', d: dd }), line);
+      const hit = svg('path', { class: 'hit', d: dd });
+      g.append(hit, line); wireState.get(c.id).els = [hit, line]; // the spring moves these until the wire has settled
       wiresSvg.append(g);
       [[c.a, 'out'], [c.b, 'in']].forEach(([e, side]) => { const el = els.get(e.item), pe = el && el.querySelector('.port.' + side + '[data-key="' + e.key + '"]'); if (pe) pe.classList.add('on'); });
       if (info.cable || info.ad || info.warn) {
@@ -697,6 +749,7 @@
       }
     });
     later.forEach(([el, pts]) => placeChip(el, pts, taken));
+    wireState.forEach((s, id) => { if (s.gen !== wireGen) wireState.delete(id); }); // wires that are gone
   }
 
   /* ================= pages ================= */
@@ -2035,6 +2088,7 @@
   C.sheets = () => {
     const d = store.doc, px = (m) => (m * 96) / 25.4;
     store.sel.clear(); store.selConn = null; refreshSel();
+    settleWires(); // a wire still swaying is printed where it belongs
     const out = [];
     for (let i = 0; i < d.pages; i++) {
       const s = pageSize(i), port = ori(i) === 'portrait', mm = port ? [210, 297] : [297, 210];
