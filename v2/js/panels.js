@@ -75,13 +75,14 @@
       : (sku ? 'https://www.hifiklubben.dk/sog/?q=' + encodeURIComponent(sku) : '');
     const M = [
       { label: t('Copy SKU', 'Kopiér varenummer'), icon: 'copy', note: sku || undefined, disabled: !sku, fn: () => HP.copyText(sku, t('SKU copied', 'Varenummer kopieret')) },
+      ((ean) => ean ? { label: t('Copy EAN', 'Kopiér EAN'), icon: 'copy', note: ean, fn: () => HP.copyText(ean, t('EAN copied', 'EAN kopieret')) } : null)(HP.eanOf(p, variant)),
       { label: t('Copy name', 'Kopiér navn'), icon: 'text', fn: () => HP.copyText((p.brand ? p.brand + ' ' : '') + p.name) },
       { label: t('Open on hifiklubben.dk', 'Åbn på hifiklubben.dk'), icon: 'globe', disabled: !url, fn: () => window.open(url, '_blank', 'noopener') },
       'sep',
       { label: t('Add to the drawing', 'Tilføj til tegningen'), icon: 'plus', fn: add },
     ];
     if (HP.isAdmin()) M.push('sep', { label: t('Edit in the Product Editor', 'Rediger i Produkt-editor'), icon: 'edit', fn: () => HP.editor.open(p.id) });
-    HP.menu(e.clientX, e.clientY, M);
+    HP.menu(e.clientX, e.clientY, M.filter(Boolean));
   }
   const PULL = 64; // px of pull out of the list card before the drop comes loose
   function listDrag(e, label, onDrop, onClick, hover, pv) {

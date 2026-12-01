@@ -9,7 +9,7 @@
   const SVGNS = 'http://www.w3.org/2000/svg';
   const svg = (tag, attrs) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 
-  let vp, world, pagesEl, planEl, wiresSvg, itemsEl, chipsEl, tempSvg, overlay, selbar, marqueeEl, zoomLbl;
+  let vp, world, pagesEl, planEl, wiresSvg, itemsEl, chipsEl, guidesSvg, tempSvg, overlay, selbar, marqueeEl, zoomLbl;
   const view = { x: 40, y: 40, z: 0.6 };
   const els = new Map(), geom = new Map(), routes = new Map();
   let stamp = null, ghost = null, tool = null, toolSvg, lastCable = null;
@@ -904,6 +904,29 @@
     viewTo((r.width - (x1 - x0) * z) / 2 - x0 * z, (r.height - (y1 - y0) * z) / 2 - y0 * z, z, instant === true);
   };
   const centerWorld = () => { const r = vp.getBoundingClientRect(); return toWorld(r.left + r.width / 2, r.top + r.height / 2); };
+  /* Center all cards (2026-12-01): move the whole diagram (product cards, text, prices, legend — not the floor plan or its marks) so
+     its bounding box sits in the middle of the page it is mostly on, clamped inside that page, snapped to the grid, one Undo step.
+     Wires follow because they hang on the ports. Nothing to do if it is already centred. */
+  C.centerAll = () => {
+    const d = store.doc, movable = d.items.filter((i) => GUIDE_KIND[i.kind] && !(i.kind === 'plan' && i.lock));
+    if (!movable.length) return;
+    let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity;
+    movable.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); });
+    const pg = Math.max(0, Math.min(d.pages - 1, pageAt((L + R) / 2))), pr = pageRect(pg);
+    const w = R - L, hgt = B - T;
+    let dx = snapGrid(pr.x + (pr.w - w) / 2 - L), dy = snapGrid(pr.y + (pr.h - hgt) / 2 - T);
+    if (w <= pr.w) dx = clamp(L + dx, pr.x, pr.x + pr.w - w) - L; else dx = pr.x - L; // keep it on the page if it fits
+    if (hgt <= pr.h) dy = clamp(T + dy, pr.y, pr.y + pr.h - hgt) - T; else dy = pr.y - T;
+    if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return HP.toast(t('Already centred', 'Allerede centreret'));
+    const from = movable.map((i) => [i.x, i.y]), T0 = HP.reducedMotion() ? 0 : 220, t0 = performance.now();
+    const step = (now) => {
+      const k = T0 ? Math.min(1, (now - t0) / T0) : 1, e2 = 1 - Math.pow(1 - k, 3);
+      movable.forEach((i, j) => { i.x = from[j][0] + dx * e2; i.y = from[j][1] + dy * e2; const el = els.get(i.id); if (el) { el.style.left = i.x + 'px'; el.style.top = i.y + 'px'; } });
+      renderWires();
+      if (k < 1) requestAnimationFrame(step); else { movable.forEach((i, j) => { i.x = from[j][0] + dx; i.y = from[j][1] + dy; }); store.commit(); }
+    };
+    requestAnimationFrame(step);
+  };
 
   /* ================= selection bar ================= */
   // the item number of a card: the chosen colour's own SKU, else the product's
@@ -1033,10 +1056,49 @@
       else if (!moved && !aborted && fresh && (store.sel.size || store.selConn)) { store.sel.clear(); store.selConn = null; refreshSel(); } // a click on empty canvas deselects
     });
   }
+  /* ---------- smart alignment guides (2026-12-01) ----------
+     While cards are dragged, the moving box's edges and centre snap to other cards' edges and centres and to the page centre when
+     they come within a few screen pixels, and an orange guide line is drawn where they line up. The snap is small (it only nudges
+     within the threshold), so free placement is unaffected; the guide is a world-layer line with a non-scaling stroke, so it stays
+     1 px at any zoom. Not for floor-plan items (marks, runs, rooms), which belong to the plan. clearGuides() wipes the lines. */
+  const GUIDE_KIND = { product: 1, text: 1, prices: 1, legend: 1 };
+  const clearGuides = () => { if (guidesSvg) guidesSvg.textContent = ''; };
+  const groupBox = (group) => { let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity; group.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); }); return { L, R, T, B, CX: (L + R) / 2, CY: (T + B) / 2 }; };
+  // the candidate lines to snap to: every other card's left/centre/right and top/middle/bottom, and the nearest page's centre lines
+  function alignCands(group) {
+    const gids = new Set(group.map((i) => i.id)), vx = [], hy = [];
+    store.doc.items.forEach((it) => {
+      if (gids.has(it.id) || !GUIDE_KIND[it.kind]) return; const g = measure(it);
+      vx.push({ v: it.x, a: it.y, b: it.y + g.h }, { v: it.x + g.w / 2, a: it.y, b: it.y + g.h }, { v: it.x + g.w, a: it.y, b: it.y + g.h });
+      hy.push({ v: it.y, a: it.x, b: it.x + g.w }, { v: it.y + g.h / 2, a: it.x, b: it.x + g.w }, { v: it.y + g.h, a: it.x, b: it.x + g.w });
+    });
+    const box = groupBox(group), pr = pageRect(Math.max(0, Math.min(store.doc.pages - 1, pageAt(box.CX))));
+    vx.push({ v: pr.x + pr.w / 2, a: pr.y, b: pr.y + pr.h, page: 1 });
+    hy.push({ v: pr.y + pr.h / 2, a: pr.x, b: pr.x + pr.w, page: 1 });
+    return { vx, hy };
+  }
+  const pageAt = (cx) => { const d = store.doc; for (let j = 0; j < d.pages; j++) { const r = pageRect(j); if (cx < r.x + r.w + GAP / 2) return j; } return d.pages - 1; };
+  // nudge the group so an edge/centre lands on a candidate line within the threshold; returns the shift and what to draw
+  function alignSnap(group, draw) {
+    if (!group.length || group.some((i) => !GUIDE_KIND[i.kind])) { if (draw) clearGuides(); return { dx: 0, dy: 0 }; }
+    const SNAP = Math.min(16, Math.max(3, 6 / view.z)), { vx, hy } = alignCands(group), box = groupBox(group);
+    const pick = (anchors, cands) => { let best = null; anchors.forEach((a) => cands.forEach((c) => { const d = c.v - a; if (Math.abs(d) <= SNAP && (!best || Math.abs(d) < Math.abs(best.d))) best = { d, c }; })); return best; };
+    const bx = pick([box.L, box.CX, box.R], vx), by = pick([box.T, box.CY, box.B], hy);
+    const dx = bx ? bx.d : 0, dy = by ? by.d : 0;
+    if (draw) {
+      clearGuides();
+      const nb = { L: box.L + dx, R: box.R + dx, T: box.T + dy, B: box.B + dy };
+      if (bx) guidesSvg.append(svg('line', { class: 'gl' + (bx.c.page ? ' page' : ''), x1: bx.c.v, x2: bx.c.v, y1: Math.min(nb.T, bx.c.a), y2: Math.max(nb.B, bx.c.b), 'vector-effect': 'non-scaling-stroke' }));
+      if (by) guidesSvg.append(svg('line', { class: 'gl' + (by.c.page ? ' page' : ''), y1: by.c.v, y2: by.c.v, x1: Math.min(nb.L, by.c.a), x2: Math.max(nb.R, by.c.b), 'vector-effect': 'non-scaling-stroke' }));
+    }
+    return { dx, dy };
+  }
   function startItemDrag(e, it) {
     const add = e.shiftKey || e.ctrlKey || e.metaKey, was = store.sel.has(it.id), onImg = !!e.target.closest('.card-img');
     if (!was) { if (!add) { store.sel.clear(); store.selConn = null; } store.sel.add(it.id); refreshSel(); } // Shift/Ctrl keeps the selected wires too
-    const group = [...store.sel].map(store.item).filter((i) => i && !(i.kind === 'plan' && i.lock)), start = group.map((i) => [i.x, i.y]);
+    let group = [...store.sel].map(store.item).filter((i) => i && !(i.kind === 'plan' && i.lock)), start = group.map((i) => [i.x, i.y]);
+    // Alt-drag duplicates: on the first move the cards are copied in place and the copies are dragged, leaving the originals (2026-12-01)
+    const DUP_KIND = { product: 1, text: 1, mark: 1, run: 1, zone: 1 }, altDup = e.altKey && group.some((i) => DUP_KIND[i.kind]);
     // while dragging, the cards follow the pointer exactly (no jumping from grid point to grid point); on release they settle
     // onto the grid with a short ease, the wires following frame by frame
     const snapOf = (i) => (i.kind === 'mark' || i.kind === 'run' ? snap5 : i.kind === 'plan' ? snapGrid : snap);
@@ -1055,16 +1117,19 @@
     const lit = () => wiresSvg && wiresSvg.querySelectorAll('.wire.drop-cable').forEach((x) => x.classList.remove('drop-cable'));
     let lastX = e.clientX, lastT = performance.now(), vx = 0;
     drag(e, (ev, dx, dy) => {
-      if (!raised) raise();
+      if (!raised) { if (altDup) { group = duplicateInPlace(group); start = group.map((i) => [i.x, i.y]); } raise(); }
       const now = performance.now(), dt = Math.max(8, now - lastT); vx = vx * 0.6 + ((ev.clientX - lastX) / dt) * 0.4; lastX = ev.clientX; lastT = now; // px per ms
       const lean = Math.max(-3, Math.min(3, vx * 2.2));
-      group.forEach((i, k) => { i.x = start[k][0] + dx / view.z; i.y = start[k][1] + dy / view.z; place(i); const el = els.get(i.id); if (el) el.classList.add('lifting'); liftTo(i, { s: 1.04, ty: -5, r: group.length === 1 ? lean : 0 }); });
+      group.forEach((i, k) => { i.x = start[k][0] + dx / view.z; i.y = start[k][1] + dy / view.z; });
+      if (!cablePid) { const a = alignSnap(group, true); if (a.dx || a.dy) group.forEach((i) => { i.x += a.dx; i.y += a.dy; }); } // smart guides nudge the whole group into line
+      group.forEach((i) => { place(i); const el = els.get(i.id); if (el) el.classList.add('lifting'); liftTo(i, { s: 1.04, ty: -5, r: group.length === 1 ? lean : 0 }); });
       clearTimeout(group._still); group._still = setTimeout(() => group.forEach((i) => lifts.has(i.id) && liftTo(i, { s: 1.04, ty: -5, r: 0 })), 90); // stopped: it straightens
       renderWires(); placeBar();
       if (cablePid) { lit(); const c = wireAt(ev.clientX, ev.clientY), g = c && wiresSvg.querySelector('.wire[data-id="' + c.id + '"]'); if (g) g.classList.add('drop-cable'); }
     }, (ev, moved, aborted) => {
       const onWire = cablePid && moved && !aborted ? wireAt(ev.clientX, ev.clientY) : null;
       if (cablePid) lit();
+      clearGuides();
       clearTimeout(group._still);
       group.forEach((i) => { const el = els.get(i.id); if (el) el.classList.remove('lifting'); if (lifts.has(i.id)) liftTo(i, { s: 1, ty: 0, r: 0, done: true }); }); // set down
       if (onWire) {
@@ -1075,6 +1140,14 @@
       if (aborted) { group.forEach((i, k) => { i.x = start[k][0]; i.y = start[k][1]; }); if (before) store.doc.items = before; return render(); } // second finger: put things back, pinch instead
       if (moved) {
         const from = group.map((i) => [i.x, i.y]), to = group.map((i) => [snapOf(i)(i.x), snapOf(i)(i.y)]);
+        // keep an active alignment through the grid rounding, so a lined-up card stays lined up after it settles
+        if (!cablePid && !group.some((i) => !GUIDE_KIND[i.kind])) {
+          const saved = group.map((i) => [i.x, i.y]);
+          group.forEach((i, j) => { i.x = to[j][0]; i.y = to[j][1]; });
+          const a = alignSnap(group, false);
+          group.forEach((i, j) => { i.x = saved[j][0]; i.y = saved[j][1]; });
+          if (a.dx || a.dy) to.forEach((p) => { p[0] += a.dx; p[1] += a.dy; });
+        }
         const T = HP.reducedMotion() ? 0 : 110, t0 = performance.now();
         const step = (now) => {
           const k = T ? Math.min(1, (now - t0) / T) : 1, e2 = 1 - Math.pow(1 - k, 3);
@@ -1691,6 +1764,17 @@
     d.conns = d.conns.filter((c) => !store.sel.has(c.a.item) && !store.sel.has(c.b.item));
     normMarks(); store.sel.clear(); store.commit();
   };
+  // clone items at the same spot (for Alt-drag): new ids, internal wires carried over, the clones selected. Renders, does not commit
+  // (the drag that follows commits once, so duplicate + move is a single Undo). Returns the clone items.
+  function duplicateInPlace(src0) {
+    const d = store.doc, map = {}, src = src0.filter((i) => i.kind !== 'prices' && i.kind !== 'plan' && i.kind !== 'legend');
+    if (!src.length) return src0;
+    const clones = [];
+    src.forEach((i) => { const n = JSON.parse(JSON.stringify(i)); n.id = map[i.id] = HP.uid(); d.items.push(n); clones.push(n); });
+    d.conns.slice().forEach((c) => { if (map[c.a.item] && map[c.b.item]) d.conns.push(Object.assign({}, c, { id: HP.uid(), a: { item: map[c.a.item], key: c.a.key }, b: { item: map[c.b.item], key: c.b.key } })); });
+    store.sel = new Set(clones.map((n) => n.id)); render();
+    return clones;
+  }
   C.duplicateSelection = () => {
     const d = store.doc, map = {}, src = d.items.filter((i) => store.sel.has(i.id) && i.kind !== 'prices' && i.kind !== 'plan' && i.kind !== 'legend');
     if (!src.length) return;
@@ -1973,6 +2057,9 @@
         if (full && HP.imagesOf(p, one).length) add(t('Inspect image', 'Se billedet nærmere'), 'Alt+I', 'search', () => C.inspect(one.id));
         add(t('Related products…', 'Relaterede produkter…'), '', 'plus', () => HP.complete.open({ pid: p.id }), { accent: true });
         if (sku) add(t('Copy item no.', 'Kopiér varenr.'), '', 'copy', () => HP.copyText(sku, t('Item number copied: ', 'Varenr. kopieret: ') + sku), { note: sku });
+        { const ean = HP.eanOf(p, one); if (ean) add(t('Copy EAN', 'Kopiér EAN'), '', 'copy', () => HP.copyText(ean, t('EAN copied: ', 'EAN kopieret: ') + ean), { note: ean }); }
+        add(t('Copy name', 'Kopiér navn'), '', 'text', () => HP.copyText((p.brand ? p.brand + ' ' : '') + p.name));
+        { const url = HP.productUrl(p, one); if (url && !p.generic) add(t('Open on hifiklubben.dk', 'Åbn på hifiklubben.dk'), '', 'globe', () => window.open(url, '_blank', 'noopener')); }
         if (!one.np) { const k = C.rowKeyOf(one), r = C.priceRows().list.find((q) => q.key === k); add(t('Change price…', 'Ændr pris…'), '', 'tag', () => HP.panels.projectPrices(k), { note: r ? HP.money(r.price) + (r.custom ? ' •' : '') : '' });
           if (r && r.custom) add(t('Remove price adjustment', 'Fjern prisjustering'), '', 'undo', () => { const d = store.doc; delete d.pr.l[k]; if (!HP.hasPr(d.pr)) delete d.pr; store.commit(); HP.toast(t('Back to the website price', 'Tilbage til hjemmesidens pris'), { kind: 'ok', action: { label: t('Undo', 'Fortryd'), fn: store.undo } }); }); }
         if (full && admin && !p.generic) add(t('Edit product…', 'Redigér produkt…'), '', 'edit', () => HP.editor.open(p.id)); // generic devices are the app's (js/generic.js)
@@ -2018,6 +2105,7 @@
     if (!ids.length && store.doc.items.filter((x) => x.kind === 'product' && !x.hid).length >= 2) add(t('Connect all products automatically', 'Forbind alle produkter automatisk'), 'Alt+W', 'wand', C.autoConnect);
     add(t('Select all', 'Markér alt'), 'Ctrl+A', 'layers', C.selectAll);
     add(t('Fit to window', 'Tilpas til vindue'), 'Shift+1', 'fit', C.fit);
+    if (d.items.some((i) => GUIDE_KIND[i.kind])) add(t('Centre on the page', 'Centrér på siden'), 'Shift+2', 'maximize', C.centerAll);
     M.push({ el: HP.panels.scaleStepper() });
     M.push('sep');
     add(t('Save', 'Gem'), 'Ctrl+S', 'download', HP.panels.save);
@@ -2196,7 +2284,7 @@
   let glowEl = null;
   C.init = (mount) => {
     vp = h('#viewport', null, (glowEl = h('.vp-glow')), // the dots darken in a circle around the pointer (as in Google Stitch)
-      (world = h('#world.world', null, (pagesEl = h('.layer.pages')), (planEl = h('.layer.plans')), (wiresSvg = svg('svg', { class: 'layer wires' })), (itemsEl = h('.layer.items')), (chipsEl = h('.layer.chips')), (tempSvg = svg('svg', { class: 'layer wires temp' })), (toolSvg = svg('svg', { class: 'layer wires temp tool' })))),
+      (world = h('#world.world', null, (pagesEl = h('.layer.pages')), (planEl = h('.layer.plans')), (wiresSvg = svg('svg', { class: 'layer wires' })), (itemsEl = h('.layer.items')), (chipsEl = h('.layer.chips')), (guidesSvg = svg('svg', { class: 'layer guides' })), (tempSvg = svg('svg', { class: 'layer wires temp' })), (toolSvg = svg('svg', { class: 'layer wires temp tool' })))),
       (overlay = h('.overlay', null, (selbar = h('#selbar', { hidden: true })), (marqueeEl = h('.marquee')))),
       h('.zoomer', null,
         h('button', { title: t('Zoom out', 'Zoom ud'), onclick: () => C.zoomBy(1 / 1.25) }, icon('minus')),

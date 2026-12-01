@@ -48,6 +48,7 @@
     }
     if (mod) return;
     if (e.code === 'Digit1' && e.shiftKey) { e.preventDefault(); return C.fit(); } // Shift+1: fit to window, as in Figma and Miro
+    if (e.code === 'Digit2' && e.shiftKey) { e.preventDefault(); return C.centerAll(); } // Shift+2: centre the diagram on the page
     if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); return C.deleteSelection(); }
     if (e.key === 'Escape') return C.select([]);
     if (k === '/') { e.preventDefault(); return HP.panels.focusSearch(); }

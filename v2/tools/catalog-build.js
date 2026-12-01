@@ -90,7 +90,7 @@ for (const p of listing) {
     const o = { sku: U(v.sku), label: v.label || v.color || '', price: pd.price || 0 };
     if (pd.priceBefore > pd.price) o.was = pd.priceBefore;
     if (v.colorKey) o.colorKey = v.colorKey; if (v.colorCode) o.hex = v.colorCode;
-    if (pv.ean) o.ean = pv.ean; if (v.url) o.url = v.url; const im = uuid(v.image); if (im) o.img = im;
+    const ean = pv.ean || pv.eanCode || pv.gtin || v.ean; if (ean) o.ean = String(ean); if (v.url) o.url = v.url; const im = uuid(v.image); if (im) o.img = im;
     if (pv.inventoryStatus && pv.inventoryStatus.inventoryStatusType) o.stock = pv.inventoryStatus.inventoryStatusType;
     const vs = flatSpecs(pv.techSpecs); delete vs.Farve; delete vs['Model / Variant']; if (Object.keys(vs).length) o.specs = vs;
     return o;
@@ -312,6 +312,20 @@ if (fs.existsSync(ownFile)) {
     return p;
   };
   const next = generated.map((g, i) => enrich(Object.assign({}, g), g.site ? webBySku.get(U(g.site)) : null, learnt(own[i]), own[i]));
+  /* EAN alongside the SKU (2026-12-01): the website carries EAN per variant (parsed above into products[].variants[].ean). Attach it
+     to each app product and each of its colour variants, keyed by SKU, so it is ready for POS / Business Central and the official
+     API without another scrape. The till SKU (p.sku) is a variant SKU for a single-item product, so its EAN lands on p.ean. */
+  const eanBySku = new Map();
+  products.forEach((w) => (w.variants || []).forEach((v) => { if (v.ean && v.sku) eanBySku.set(U(v.sku), v.ean); }));
+  const eanOf = (sku) => sku && eanBySku.get(U(sku));
+  RT.ean = 0;
+  next.forEach((p) => {
+    let any = false;
+    if (p.vars) p.vars.forEach((v) => { const e = eanOf(v.sku); if (e) { v.ean = e; any = true; } });
+    const e = eanOf(p.sku) || (p.vars && p.vars.length === 1 && eanOf(p.vars[0].sku)) || (!p.vars && eanOf(p.site));
+    if (e) p.ean = e;
+    if (e || any) RT.ean++;
+  });
   const ignored = new Set((() => { try { global.window.HP_DATA = {}; new Function('window', fs.readFileSync(path.join(APP, 'data', 'site-ignore.js'), 'utf8'))(global.window); return global.window.HP_DATA.siteIgnore || []; } catch (e) { return []; } })().map(U));
   const linked = new Set(next.map((p) => p.site && U(p.site)).filter(Boolean));
   let added = 0;
@@ -449,6 +463,7 @@ if (fs.existsSync(ownFile)) {
     '- Prices held by the plausibility check (as the sync does): ' + RT.held.length,
     RT.lost.length ? '- Link no longer on the website: ' + RT.lost.join(', ') : '- Every link points at a product the website lists', '');
   P('', '**App catalogue** (`build/app-products.js`' + (SWITCHED ? ', used by the app' : ', not used by the app yet') + '): ' + RT.next.products + ' products (' + RT.next.added + ' from the website that HiFi Planner does not have yet, without ports), ' + (RT.next.uncategorised.length ? RT.next.uncategorised.length + ' without a category: ' + RT.next.uncategorised.slice(0, 20).join(', ') : 'every product has a category') + '.', '');
+  P('**EAN**: ' + RT.ean + ' products carry an EAN from the website (on the product and its colour variants; ready for POS / the official API).');
   P('**Cable ends**: ' + Object.entries(RT.ends).map(([k, n]) => n + ' ' + ({ hand: 'set by hand', name: 'from the name', 'name+spec': 'from the name and the website\'s connector list', spec: 'from the website\'s connector list', type: 'from the cable type', set: 'from the old connector list', guess: 'guessed' }[k] || k)).join(', ') + '.', '');
   if (RT.endsGuess.length) { P('Guessed cable ends (check in the Editor: open the cable and set End A / End B):', ''); RT.endsGuess.slice(0, 60).forEach((x) => P('- ' + x)); if (RT.endsGuess.length > 60) P('- … ' + (RT.endsGuess.length - 60) + ' more'); P(''); }
   // male/female and mono/stereo: cables decided by name or type, guesses listed; device ports by rules (js/ports.js), the

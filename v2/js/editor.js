@@ -223,8 +223,14 @@
           h('.lab', null, t('Card preview', 'Forhåndsvisning')), (prevBox = h('.ed-preview')));
         preview();
       }
+      const inReview = mode === 'review' && cur && cur.review && !isNew, left = inReview ? reviewQueue().length : 0;
       form.append(h('.ed-actions', null,
-        h('button.btn.primary', { onclick: save }, icon('check', 14), t('Save', 'Gem')),
+        inReview
+          ? h('button.btn.primary', { onclick: () => approveNext(false), title: t('Fill suggested ports if empty, save, and go to the next (Ctrl+Enter)', 'Udfyld foreslåede porte hvis tomme, gem, og gå til næste (Ctrl+Enter)') }, icon('check', 14), t('Approve & next', 'Godkend og næste'), h('span.kbd', null, 'Ctrl+⏎'))
+          : h('button.btn.primary', { onclick: save }, icon('check', 14), t('Save', 'Gem')),
+        inReview && h('button.btn', { onclick: save }, t('Save only', 'Gem kun')),
+        inReview && h('button.btn', { onclick: () => approveNext(true), title: t('Leave it for later and go to the next', 'Lad den vente og gå til næste') }, t('Skip', 'Spring over')),
+        inReview && h('span.rev-left', null, left + ' ' + t('left to check', 'tilbage at tjekke')),
         !isNew && h('button.btn', { onclick: () => edit(Object.assign({}, cur, { name: cur.name + ' (copy)', sku: '' }), true) }, icon('copy', 14), t('Duplicate as new', 'Dublér som ny')),
         !isNew && h('button.btn.danger', { onclick: () => HP.confirm(t('Delete ' + cur.name + ' from the catalogue?', 'Slet ' + cur.name + ' fra kataloget?'), t('Delete', 'Slet'), () => { cat.removeProduct(cur.id); cur = null; drawList(); drawForm(); }) }, icon('trash', 14), t('Delete', 'Slet')),
         h('span.muted', null, t('Saved changes are drafts on this PC until you Publish.', 'Gemte ændringer er kladder på denne PC, indtil du udgiver.'))));
@@ -250,7 +256,7 @@
         !cur.cable && specRows.length ? [h('.sublab', null, t('Connections listed on the website', 'Tilslutninger angivet på hjemmesiden')), h('table.spec', null, specRows),
           h('button.btn.sm', { onclick: apply }, icon('bolt', 13), t('Use suggested ports', 'Brug foreslåede porte'))] : '');
     }
-    function save() {
+    function save(quiet) {
       cur.brand = cur.brand.trim(); cur.name = cur.name.trim();
       if (!cur.brand || !cur.name) return HP.toast(t('Brand and model name are required.', 'Brand og modelnavn skal udfyldes.'), { kind: 'err' });
       // every product needs a SKU (it ties the planner to HiFi Klubben's other systems); only stand-ins (generic devices) have none
@@ -264,10 +270,31 @@
       if (!(+out.was > out.price)) delete out.was; else out.was = +out.was;
       if (HP.NEXT && !out.cable) { const deep = HP.catDeepest(out.cats); out.cats = deep ? HP.catChain(deep) : []; }
       if (!out.cable) { ['in', 'out'].forEach((s) => { out[s] = P.uniqueKeys(out[s].map((x) => Object.assign({}, x, { key: x.key || P.slug(x.label) }))); }); if (!out.bt) delete out.bt; if (!out.wifi) delete out.wifi; } // keys are kept: saved drawings stay wired
-      cat.putProduct(out); isNew = false; cur = JSON.parse(JSON.stringify(out)); drawModes(); drawList(); drawForm();
-      HP.toast(t('Saved as draft. Publish to send it to all shops.', 'Gemt som kladde. Udgiv for at sende det til alle butikker.'), { kind: 'ok' });
+      cat.putProduct(out); cat.rebuild(); isNew = false; cur = JSON.parse(JSON.stringify(out)); drawModes(); drawList(); drawForm(); // rebuild so the Tjek/Katalog counts and the list reflect the save at once
+      if (!quiet) HP.toast(t('Saved as draft. Publish to send it to all shops.', 'Gemt som kladde. Udgiv for at sende det til alle butikker.'), { kind: 'ok' });
     }
-    HP.modal({ title: t('Product Editor', 'Produkt-editor'), size: 'xl', flush: true, onClose: E.closePeek,
+    /* Faster Review queue (2026-12-01): the products the sync added automatically wait under Tjek with their ports suggested from the
+       website. "Godkend og næste" (Ctrl+Enter) fills the suggested ports if none are set, saves the product (which marks it checked),
+       and jumps to the next one still waiting — so the backlog clears with one key per product. "Spring over" moves on without saving. */
+    const reviewQueue = () => cat.list.filter((p) => p.review && !p.generic);
+    function approveNext(skip) {
+      if (!(mode === 'review' && cur && cur.review)) return;
+      const q = reviewQueue(), i = Math.max(0, q.findIndex((p) => p.id === cur.id));
+      if (!skip) {
+        if (!cur.cable && !((cur.in || []).length || (cur.out || []).length)) { // nothing set yet: take the website's suggestion
+          const d = cur.site && (window.HP_DATA.siteDetails || {})[cur.site];
+          if (d && d.spec) { const sug = HP.site.suggestPorts(d.spec, cur.lcats || cur.cats); cur.in = sug.in; cur.out = sug.out; }
+        }
+        save(true); // deletes review (= checked) and redraws; quiet, the shrinking count is feedback enough
+      }
+      const nq = reviewQueue();
+      if (!nq.length) { HP.toast(t('Review queue cleared — nice work.', 'Tjek-køen er tom — godt gået.'), { kind: 'ok' }); drawModes(); drawList(); drawForm(); return; }
+      edit(nq[Math.min(skip ? i + 1 : i, nq.length - 1)]);
+      const fm = document.querySelector('.editor .ed-form'); if (fm) fm.scrollTop = 0;
+    }
+    const onEdKey = (e) => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && mode === 'review' && cur && cur.review) { e.preventDefault(); e.stopPropagation(); approveNext(false); } };
+    document.addEventListener('keydown', onEdKey, true); // document-level: works wherever focus is in the editor
+    HP.modal({ title: t('Product Editor', 'Produkt-editor'), size: 'xl', flush: true, onClose: () => { document.removeEventListener('keydown', onEdKey, true); E.closePeek(); },
       body: h('.editor', null, h('.ed-side', null, modes, h('.searchbox.pad', null, icon('search', 15), q),
         h('.row.pad', null, h('button.btn.sm', { onclick: () => edit(blankProduct(false), true) }, icon('plus', 13), t('New product', 'Nyt produkt')), h('button.btn.sm', { onclick: () => edit(blankProduct(true), true) }, icon('plus', 13), t('New cable', 'Nyt kabel'))), list), form) });
     // website data is admin-only and loaded on demand

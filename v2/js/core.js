@@ -76,6 +76,8 @@
   HP.imgEl = (u, size, props) => h('img', Object.assign({ src: HP.site.src(u, size), data: { fb: HP.site.fallback(u, size) }, onerror: HP.site.onerr, draggable: false, alt: '' }, props));
   // colour variant chosen on a canvas item (item.v = variant SKU)
   // the product's page on hifiklubben.dk (the chosen colour's page when it has one), else the website's search for the SKU
+  // the EAN of the shown colour, else the product's, else its only variant's (from the website, kept alongside the SKU)
+  HP.eanOf = (p, item) => { if (!p) return ''; const v = HP.variantOf(p, item); return (v && v.ean) || p.ean || (p.vars && p.vars.length === 1 && p.vars[0].ean) || ''; };
   HP.productUrl = (p, item) => {
     if (!p) return '';
     const v = HP.variantOf(p, item), u = (v && v.url) || p.url;
