@@ -708,16 +708,15 @@
     const l = parseFloat(el.style.left), tp = parseFloat(el.style.top); // as before: across the middle of the wire
     taken.push({ x: l - w / 2, y: tp - hh / 2, w, h: hh });
   }
-  /* ---------- wires that move like wires (2026-12-01) ----------
-     A wire no longer jumps to its new route when a card moves: each wire is held as 64 points spread evenly along it, and those
-     points are pulled towards the new route by a soft spring (a little overshoot, settled in about half a second). The two ends
-     stay on their ports; the further a point is from an end, the more it trails behind, so the middle of a wire sways after a card
-     like a real cable. When a route turns inside out (the cards change sides and the wire has to go round a card), the points
-     travel from the old shape to the new one instead of the wire jumping. While a wire moves it is drawn as a smooth curve through
-     its points; once it has settled, as before (straight runs and rounded bends). Off with "reduce motion", in print and when the
-     tab changes (another drawing). */
+  /* ---------- wires that do not jump (2026-12-01; made subtler the same day) ----------
+     While a card is dragged, its wires follow it exactly, as before. Only when a wire's route changes shape all at once (the cards
+     change sides and the wire has to go round a card, a lane shifts, a card is undone back into place) does the wire glide from its
+     old shape to the new one, in about a fifth of a second, easing out with no overshoot; its ends stay on the ports throughout.
+     For that each wire is held as 64 points spread evenly along it; a jump is a change in the directions of its runs (right, down,
+     left…), or its points moving more than 40 units differently from its two ends. While gliding a wire is drawn as a smooth curve through its points; settled, as
+     before (straight runs and rounded bends). Off with "reduce motion", in print and when the tab changes (another drawing). */
   const NW = 64, wireState = new Map();
-  let wireGen = 0, wireRaf = 0;
+  let wireGen = 0, wireRaf = 0, wireT = 0;
   function resample(pts, n) {
     const L = [0]; for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
     const tot = L[L.length - 1] || 1, out = []; let j = 1;
@@ -729,35 +728,51 @@
     return out;
   }
   const smoothD = (P) => { let d = 'M' + P[0][0].toFixed(1) + ',' + P[0][1].toFixed(1); for (let i = 1; i < P.length - 1; i++) d += ' Q' + P[i][0].toFixed(1) + ',' + P[i][1].toFixed(1) + ' ' + ((P[i][0] + P[i + 1][0]) / 2).toFixed(1) + ',' + ((P[i][1] + P[i + 1][1]) / 2).toFixed(1); const l = P[P.length - 1]; return d + ' L' + l[0].toFixed(1) + ',' + l[1].toFixed(1); };
-  const wireFree = (i) => { const e = Math.min(i, NW - 1 - i) / 8; return e >= 1 ? 1 : e * e * (3 - 2 * e); }; // 0 at the ends (pinned), 1 from the 8th point in
-  function wireTick() {
-    wireRaf = 0; let busy = false;
+  // a route's shape: the directions of its runs (right, down, left…); a wire changes shape when the cards change sides
+  const routeSig = (pts) => { let o = ''; for (let i = 1; i < pts.length; i++) { const dx = pts[i][0] - pts[i - 1][0], dy = pts[i][1] - pts[i - 1][1]; if (Math.abs(dx) + Math.abs(dy) < 0.5) continue; const c = Math.abs(dx) >= Math.abs(dy) ? (dx > 0 ? 'r' : 'l') : dy > 0 ? 'd' : 'u'; if (o[o.length - 1] !== c) o += c; } return o; };
+  // how far the wire's shape changed: each point's move, less the move the two ends would give it
+  function shapeJump(X, T) {
+    const a0 = [T[0][0] - X[0][0], T[0][1] - X[0][1]], a1 = [T[NW - 1][0] - X[NW - 1][0], T[NW - 1][1] - X[NW - 1][1]];
+    let m = 0;
+    for (let i = 1; i < NW - 1; i++) { const f = i / (NW - 1), ex = a0[0] + (a1[0] - a0[0]) * f, ey = a0[1] + (a1[1] - a0[1]) * f; m = Math.max(m, Math.abs(T[i][0] - X[i][0] - ex) + Math.abs(T[i][1] - X[i][1] - ey)); }
+    return m;
+  }
+  function wireTick(now) {
+    wireRaf = 0; const dt = Math.min(50, now - (wireT || now - 16)); wireT = now;
+    const k = 1 - Math.exp(-dt / 55); // eases out: about 95 % of the way in 165 ms
+    let busy = false;
     wireState.forEach((s) => {
       if (!s.moving) return;
       let err = 0;
       for (let i = 0; i < NW; i++) {
-        const x = s.x[i], v = s.v[i], T = s.T[i], f = wireFree(i);
-        v[0] = v[0] * 0.72 + (T[0] - x[0]) * 0.17; v[1] = v[1] * 0.72 + (T[1] - x[1]) * 0.17;
-        x[0] += v[0]; x[1] += v[1];
-        x[0] = T[0] + (x[0] - T[0]) * f; x[1] = T[1] + (x[1] - T[1]) * f; // the ends stay on the ports
-        err = Math.max(err, Math.abs(T[0] - x[0]) + Math.abs(T[1] - x[1]), Math.abs(v[0]) + Math.abs(v[1]));
+        const x = s.x[i], T = s.T[i];
+        if (i === 0 || i === NW - 1) { x[0] = T[0]; x[1] = T[1]; continue; } // the ends stay on the ports
+        x[0] += (T[0] - x[0]) * k; x[1] += (T[1] - x[1]) * k;
+        err = Math.max(err, Math.abs(T[0] - x[0]) + Math.abs(T[1] - x[1]));
       }
-      if (err < 0.25) { s.moving = false; s.x = s.T.map((p) => p.slice()); s.v.forEach((v) => { v[0] = v[1] = 0; }); s.els.forEach((el) => el.isConnected && el.setAttribute('d', s.final)); return; }
+      if (err < 0.4) { s.moving = false; s.x = s.T.map((p) => p.slice()); s.els.forEach((el) => el.isConnected && el.setAttribute('d', s.final)); return; }
       busy = true; const dd = smoothD(s.x); s.els.forEach((el) => el.isConnected && el.setAttribute('d', dd));
     });
-    if (busy) wireRaf = requestAnimationFrame(wireTick);
+    if (busy) wireRaf = requestAnimationFrame(wireTick); else wireT = 0;
   }
   // the route a wire should take now; returns the path to draw this frame (the route itself, or where the wire has got to)
   function wireTo(id, pts, final) {
-    const T = resample(pts, NW); let s = wireState.get(id);
-    if (!s || !HP.motion() || document.body.classList.contains('printing')) { s = { x: T.map((p) => p.slice()), v: T.map(() => [0, 0]), moving: false }; wireState.set(id, s); }
-    s.T = T; s.final = final; s.gen = wireGen; s.els = [];
-    if (!s.moving) s.moving = s.x.some((p, i) => Math.abs(p[0] - T[i][0]) + Math.abs(p[1] - T[i][1]) > 0.5);
+    const T = resample(pts, NW), sig = routeSig(pts); let s = wireState.get(id);
+    if (!s || !HP.motion() || document.body.classList.contains('printing')) { s = { x: T.map((p) => p.slice()), moving: false }; wireState.set(id, s); }
+    s.final = final; s.gen = wireGen; s.els = [];
+    if (s.moving && sig === s.sig) { // gliding, and the card goes on moving: the glide moves along with it, so it still ends on time
+      for (let i = 0; i < NW; i++) { s.x[i][0] += T[i][0] - s.T[i][0]; s.x[i][1] += T[i][1] - s.T[i][1]; }
+      s.T = T;
+    } else if (s.moving) { // gliding, and the shape changes again: it heads for the new shape; the ends go with the card at once
+      s.T = T; s.x[0] = T[0].slice(); s.x[NW - 1] = T[NW - 1].slice();
+    } else if (s.sig !== undefined && (sig !== s.sig || shapeJump(s.x, T) > 40)) { s.T = T; s.moving = true; s.x[0] = T[0].slice(); s.x[NW - 1] = T[NW - 1].slice(); }
+    else { s.T = T; s.x = T.map((p) => p.slice()); } // the same shape (a card being dragged): follow exactly
+    s.sig = sig;
     if (s.moving && !wireRaf) wireRaf = requestAnimationFrame(wireTick);
     return s.moving ? smoothD(s.x) : final;
   }
   HP.on('swapped', () => wireState.clear()); // another tab's drawing: its wires are drawn where they are
-  function settleWires() { wireState.forEach((s) => { if (!s.moving) return; s.moving = false; s.x = s.T.map((p) => p.slice()); s.v.forEach((v) => { v[0] = v[1] = 0; }); s.els.forEach((el) => el.setAttribute('d', s.final)); }); }
+  function settleWires() { wireState.forEach((s) => { if (!s.moving) return; s.moving = false; s.x = s.T.map((p) => p.slice()); s.els.forEach((el) => el.setAttribute('d', s.final)); }); }
   function renderWires() {
     const d = store.doc, taken = [], later = []; // labels placed by hand first, the automatic ones then keep clear of them
     wireGen++;
