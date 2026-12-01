@@ -21,7 +21,7 @@
    "e53ab7bc-53a3-4ccb-965d-004e3e58f955",
    "7c1848fa-af20-4bae-bd10-c4909e3d5dfd"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 217901,
@@ -47,11 +47,11 @@
   "recommendedAlternatives": {
    "productCodes": [
     "ORT2MBL",
-    "ORTOM5EX",
     "ORT2MRE",
-    "ORT2MRBLU",
     "ORT2MRBRONZ",
-    "ORT2MRBLAC"
+    "ORT2MRBLAC",
+    "ORTOM5EX",
+    "ORT2MRBLU"
    ],
    "isOutlet": "false"
   },
@@ -115,12 +115,11 @@
      "productCode": "ORT2MRRED"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 14. december",
+     "deliveryDate": "2026-12-14T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -175,27 +174,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MRRE giver vinylafspilningen et varmt, kraftfuldt og medrivende løft med en tydeligt klarere og mere engagerende lyd. Pickup'en afslører flere musikalske detaljer og giver de dybe frekvenser større nærvær, så velkendte plader føles levende på ny. Den stærke værdi for pengene og den pålidelige ydelse gør opgraderingen særligt overbevisende.",
+   "summary": "ORT2MRRE roses bredt som en markant opgradering, der leverer en varm, slagkraftig og mere detaljeret lyd fra vinyl. Tydeligere dybe frekvenser og større musikalsk indsigt får velkendte plader til at føles mere medrivende, mens pickup'en byder på imponerende kvalitet til prisen. God service, hurtig levering og sikker emballage styrker det samlede indtryk yderligere.",
    "headlines": {
-    "a clearly improved, engaging sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende en markant forbedring af den samlede lyd med klarere, mere behagelig og kraftfuld gengivelse.",
-     "simpleTitle": "En tydeligt forbedret og engagerende lyd",
+    "clearly improved sound": {
+     "sentimentAnalysis": "Anmelderne beskriver en markant, umiddelbart hørbar forbedring i forhold til tidligere eller nedslidte pickupper, især med tydeligere bas.",
+     "simpleTitle": "Tydeligt forbedret lyd",
      "bias": "positive",
-     "key": "sound_upgrade",
-     "groupId": "cc693bc5-63e7-496d-ad0a-88546f56e723"
+     "key": "sound-improvement",
+     "groupId": "ae6ce242-c8f3-447d-a265-25c5f07cf25c"
     },
-    "strong value at a low price": {
-     "sentimentAnalysis": "Pickup'en opfattes som en overkommelig opgradering, der leverer stærk ydelse og kvalitet til prisen.",
-     "simpleTitle": "God værdi til en lav pris",
+    "strong overall sound": {
+     "sentimentAnalysis": "Korte anmeldelser roser konsekvent pickup'ens lyd som fremragende, fantastisk eller af høj kvalitet.",
+     "simpleTitle": "Stærk lydoplevelse",
      "bias": "positive",
-     "key": "good_value",
-     "groupId": "b6f4a76e-838e-44bb-b294-00358918a2d1"
+     "key": "overall-sound",
+     "groupId": "ae6ce242-c8f3-447d-a265-25c5f07cf25c"
+    },
+    "good value for money": {
+     "sentimentAnalysis": "Pickup'en anses for prisvenlig og leverer samtidig høj kvalitet og god ydeevne.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "good-value",
+     "groupId": "2c1fc205-02d0-43c2-be66-f282ebb57d79"
+    },
+    "helpful service and delivery": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver god rådgivning, problemfri håndtering, hurtig levering og sikker emballage.",
+     "simpleTitle": "God service og levering",
+     "bias": "positive",
+     "key": "service-delivery",
+     "groupId": "1a546188-02a3-4a5a-805c-e500fc384043"
     }
    },
    "grouping": {
-    "cc693bc5-63e7-496d-ad0a-88546f56e723": {
+    "ae6ce242-c8f3-447d-a265-25c5f07cf25c": {
      "title": "Lydkvalitet",
-     "id": "cc693bc5-63e7-496d-ad0a-88546f56e723",
+     "id": "ae6ce242-c8f3-447d-a265-25c5f07cf25c",
      "references": [
       "e6ba51f5-e18c-4613-8853-cd6ad570ff9a",
       "eda0acfa-2ae5-4ae7-a863-840455ae82e9",
@@ -209,12 +222,20 @@
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"
      ]
     },
-    "b6f4a76e-838e-44bb-b294-00358918a2d1": {
+    "2c1fc205-02d0-43c2-be66-f282ebb57d79": {
      "title": "Værdi for pengene",
-     "id": "b6f4a76e-838e-44bb-b294-00358918a2d1",
+     "id": "2c1fc205-02d0-43c2-be66-f282ebb57d79",
      "references": [
       "9d948991-5cd4-4dff-b3d1-ec64300f9019",
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"
+     ]
+    },
+    "1a546188-02a3-4a5a-805c-e500fc384043": {
+     "title": "Service og levering",
+     "id": "1a546188-02a3-4a5a-805c-e500fc384043",
+     "references": [
+      "6aee5f41-6fae-446d-9712-90212b851b0d",
+      "01d52f6e-abc3-4b16-a66b-839b5c4e174b"
      ]
     }
    },

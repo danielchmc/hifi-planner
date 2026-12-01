@@ -253,6 +253,7 @@ Read by the next mirror runs.
 
 **App catalogue** (`build/app-products.js`, used by the app): 1288 products (454 from the website that HiFi Planner does not have yet, without ports), every product has a category.
 
+**EAN**: 643 products carry an EAN from the website (on the product and its colour variants; ready for POS / the official API).
 **Cable ends**: 28 set by hand, 52 from the cable type, 36 from the website's connector list, 104 from the name, 2 from the old connector list, 4 guessed.
 
 Guessed cable ends (check in the Editor: open the cable and set End A / End B):
@@ -278,7 +279,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 - MoFi Electronics Fender x MoFi Precisiondeck (mofi-electronics-fender-x-mofi-precisiondeck)
 - Sinox SXA 1800 - DIN Female - 4xRCA (sinox-sxa-1800-din-female-4xrca)
 
-**Only outlet units on the website** (20): marked discontinued (`gone`, `goneWhy: outlet`) until the website sells them new again.
+**Only outlet units on the website** (21): marked discontinued (`gone`, `goneWhy: outlet`) until the website sells them new again.
 
 - Bang & Olufsen Beosound Stage [BOSTAGE]
 - Bluesound Pulse Soundbar+ [BLSSOUNDBARPLUS]
@@ -299,6 +300,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 - NAD C338 [NADC338]
 - NAD C328 [NADC328]
 - NAD CI 16-60 DSP [NADCI16-60DSP]
+- Sony Bravia 9 [SONYKXR9B]
 - Sony Bravia 5 [SONYKXR5B]
 
 **Not linked, but the website sells them** (2): left as they are (no price updates); link them to the website product in the Editor.
@@ -315,17 +317,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 7 price changes, 0 products added, 0 removed.
-
-**Price changes**
-
-- KEF KC62: 12970 → 12591
-- KEF KC92: 17995 → 17991
-- KEF KUBE 15 MIE: 8990 → 8091
-- Sennheiser Ambeo Soundbar Mini: 6299 → 4999
-- Sonos Move 2: 3699 → 3690
-- Sonos Roam 2: 1499 → 1490
-- KEF P1 Desk Pad: 1290 → 1161
+Since the previous build: 0 price changes, 0 products added, 0 removed.
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 

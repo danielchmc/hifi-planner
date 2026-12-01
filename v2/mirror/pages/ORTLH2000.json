@@ -36,7 +36,6 @@
    "productCodes": [
     "ORT2MRE",
     "ORT2MRRE",
-    "ORT2MREDVERSO",
     "ORT2MBL",
     "ORT2MRBLU",
     "ORT2MBR",
@@ -46,6 +45,7 @@
     "ORT2MBLACKLVB250X",
     "ORT2MRBLACKLVB25",
     "ORT2M78X",
+    "ORT2MREDVERSO",
     "ORT2MR7"
    ],
    "isOutlet": "false"
@@ -104,11 +104,11 @@
      "productCode": "ORTLH2000BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 14. december",
-     "deliveryDate": "2026-12-14T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

@@ -32,7 +32,7 @@
    "f33daa1d-3b4a-434b-abc8-a06f70f32b95",
    "33c1df95-6f6e-4c56-89c3-adbeacbffbe1"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 230776,
@@ -220,12 +220,11 @@
      "productCode": "PANDPUB820ABK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 4-5 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 22,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -282,45 +281,46 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PANDPUB820 leverer en imponerende hjemmebiografoplevelse med varm, kraftfuld lyd og et detaljeret, medrivende 4K-billede. Den nemme opsætning, problemfri betjening og stærke Blu-ray-ydeevne gør afspilleren særdeles tilfredsstillende. Streaming og visse diskformater er mindre overbevisende, mens fjernbetjening og cd-afspilning får lejlighedsvis kritik.",
+   "summary": "PANDPUB820 leverer et varmt, kraftfuldt og medrivende billede og lyd med særligt stærk 4K-ydeevne og imponerende Blu-ray-opskalering. Nem installation, enkel betjening og stille afspilning gør afspilleren til et vellykket hjemmebiografvalg. Den fremragende værdi og klare fordel frem for streaming opvejes kun af enkelte bekymringer om MKV-understøttelse, CD-afspilning, fjernbetjeningen og langsommere internetfunktioner.",
    "headlines": {
-    "excellent picture and sound quality": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående det detaljerede, fremragende billede og den stærke, tilfredsstillende lyd.",
-     "simpleTitle": "Fremragende billed- og lydkvalitet",
+    "detailed, powerful picture and sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den detaljerede, kraftfulde og meget underholdende billed- og lydgengivelse, inklusive den stærke 4K-ydeevne.",
+     "simpleTitle": "Detaljeret, kraftfuldt billede og lyd",
      "bias": "positive",
-     "key": "av-quality",
-     "groupId": "d288aa42-457e-414d-9dcb-6bb4dd5bc917"
+     "key": "picture_sound",
+     "groupId": "d5875afe-02c1-4fca-863c-5babe5735382"
     },
-    "better than streaming for sound and picture": {
-     "sentimentAnalysis": "Fysisk Blu-ray- og 4K-afspilning beskrives som en klar audiovisuel forbedring i forhold til streaming.",
-     "simpleTitle": "Bedre end streaming til lyd og billede",
+    "easy to install and operate": {
+     "sentimentAnalysis": "Installation og daglig betjening beskrives konsekvent som nem og enkel.",
+     "simpleTitle": "Nem at installere og betjene",
      "bias": "positive",
-     "key": "streaming",
-     "groupId": "3e978775-23b1-4e70-aadb-40cea7aabfb0"
+     "key": "setup_usability",
+     "groupId": "4139d032-b3d8-4276-a821-1ba12e918895"
     },
-    "streaming features are useful but internet functions can be slow": {
-     "sentimentAnalysis": "Onlinefunktionerne får blandede vurderinger: YouTube og lignende tjenester er velkomne, men internethastigheden opleves som langsom.",
-     "simpleTitle": "Streamingfunktioner er nyttige, men internetfunktioner kan være langsomme",
-     "bias": "meh",
-     "key": "streaming",
-     "groupId": "3e978775-23b1-4e70-aadb-40cea7aabfb0"
+    "a clear improvement over streaming": {
+     "sentimentAnalysis": "Fysisk Blu-ray- og 4K-afspilning beskrives som markant bedre end streaming, især hvad angår lyden.",
+     "simpleTitle": "En klar forbedring i forhold til streaming",
+     "bias": "positive",
+     "key": "picture_sound",
+     "groupId": "d5875afe-02c1-4fca-863c-5babe5735382"
     },
-    "the remote control feels inconvenient and cheap": {
-     "sentimentAnalysis": "Fjernbetjeningen kritiseres for en uhensigtsmæssigt placeret Netflix-knap og en billig følelse.",
-     "simpleTitle": "Fjernbetjeningen virker upraktisk og billig",
-     "bias": "negative",
-     "key": "remote",
-     "groupId": "9fa8bb0a-6f70-4b49-be9b-82bd549a6c7b"
+    "quiet during playback": {
+     "sentimentAnalysis": "Afspilleren roses for at være stille og diskret under film.",
+     "simpleTitle": "Stille under afspilning",
+     "bias": "positive",
+     "key": "noise",
+     "groupId": "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f"
     }
    },
    "grouping": {
-    "d288aa42-457e-414d-9dcb-6bb4dd5bc917": {
+    "d5875afe-02c1-4fca-863c-5babe5735382": {
      "title": "Billed- og lydkvalitet",
-     "id": "d288aa42-457e-414d-9dcb-6bb4dd5bc917",
+     "id": "d5875afe-02c1-4fca-863c-5babe5735382",
      "references": [
       "0784caf1-976f-4108-b5fe-a75528281104",
       "3ac00205-0de3-4f7a-89b7-f07400974419",
       "e8fe0a76-1f9f-4d4a-8a88-ea387bc57f83",
+      "2f795f08-60c4-4e7e-924a-844e235c360a",
       "5ae0d7dc-49c0-45d2-9835-0e4a846bde76",
       "b143869b-1b2a-4721-9928-e27c3a0cfd8b",
       "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
@@ -335,21 +335,21 @@
       "8e54500a-6d58-4d0a-943d-3da9ac1e6cbb"
      ]
     },
-    "3e978775-23b1-4e70-aadb-40cea7aabfb0": {
-     "title": "Streaming- og internetfunktioner",
-     "id": "3e978775-23b1-4e70-aadb-40cea7aabfb0",
+    "4139d032-b3d8-4276-a821-1ba12e918895": {
+     "title": "Installation og brugervenlighed",
+     "id": "4139d032-b3d8-4276-a821-1ba12e918895",
      "references": [
-      "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
-      "cc1a7996-0775-44b9-8a76-9d2f628d06a4",
-      "ac270873-e5e9-44ac-8e24-ec2adae76f3c"
+      "0784caf1-976f-4108-b5fe-a75528281104",
+      "654b4fa0-af88-4b93-b1f7-42945014dc8f",
+      "e8aefb5e-3cdc-42ec-a360-708b4f79d78b"
      ]
     },
-    "9fa8bb0a-6f70-4b49-be9b-82bd549a6c7b": {
-     "title": "Fjernbetjening",
-     "id": "9fa8bb0a-6f70-4b49-be9b-82bd549a6c7b",
+    "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f": {
+     "title": "Støjniveau",
+     "id": "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f",
      "references": [
       "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
-      "ac270873-e5e9-44ac-8e24-ec2adae76f3c"
+      "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a"
      ]
     }
    },

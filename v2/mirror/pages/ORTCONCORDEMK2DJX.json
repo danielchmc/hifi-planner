@@ -24,7 +24,7 @@
    "41d6fe91-7fb3-4113-9c8c-c4d7d2495acd",
    "b1617dc5-da12-4d33-a0c9-6f8862aa6312"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 154219,
@@ -41,13 +41,13 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "ORTCONCORDEMK2TW:ORTCONCORDEMK2DJTW",
     "ORTCONCORDEMK2CLUBX",
     "ORTCONCORDEMK2TW",
     "ORTVNLX",
     "ORTCONCORDEMK2SCRATX",
     "ORTCONCORDEMK2DIGIX",
-    "ORTCONCORDEMK2MIXX"
+    "ORTCONCORDEMK2MIXX",
+    "ORTCONCORDEMK2TW:ORTCONCORDEMK2DJTW"
    ],
    "isOutlet": "false"
   },
@@ -168,10 +168,11 @@
      "productCode": "ORTCONCORDEMK2DJ"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 27. november",
-     "deliveryDate": "2026-11-27T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

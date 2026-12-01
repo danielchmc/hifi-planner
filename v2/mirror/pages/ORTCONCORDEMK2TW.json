@@ -390,12 +390,11 @@
      "productCode": "ORTCONCORDEMK2MIXTW"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -571,7 +570,7 @@
        },
        {
         "term": "Mål (emballage)",
-        "value": "12,4 x 16,6 x 4,3999999999999995 cm (bredde x højde x dybde)"
+        "value": "12,4 x 16,6 x 4,4 cm (bredde x højde x dybde)"
        }
       ]
      }

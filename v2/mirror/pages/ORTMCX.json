@@ -168,12 +168,11 @@
      "productCode": "ORTMCX10"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 4,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -328,7 +327,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -484,7 +483,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -896,34 +895,41 @@
   "variantNavigationTypeHeader": "Type",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTMCX leverer en begejstrende, meget detaljeret og velafbalanceret lyd med varm musikalitet, kontant dynamik og et medrivende, rummeligt lydbillede. Klare højder, fyldig mellemtone og præcis bas fremhæver mikrodetaljer, vokaler og instrumenternes lagdeling uden at virke skarpt; især orkester- og progrockoptagelser får glæde af den fine separation. En omhyggelig tilspilning på 20–30 timer og præcis justering frigiver det fulde potentiale og gør denne MC-pickup til en overbevisende allrounder med stærk værdi.",
+   "summary": "ORTMCX leverer en begejstrende, meget detaljeret analog lyd med varm balance, slagkraftig dynamik og et bredt, medrivende lydbillede. Instrumentseparation, mikrodetaljer i vokaler og klarhed i diskanten forbedres yderligere efter cirka 20–30 timers tilspilning, mens bas og mellemtone forbliver fyldige og kontrollerede. Omhyggelig præcis opsætning samt en passende transformer eller phonoforstærker er vigtig, men resultatet vurderes bredt som en fremragende allround-pickup og en overbevisende opgradering.",
    "headlines": {
-    "detailed, dynamic and spacious sound": {
-     "sentimentAnalysis": "Pickuppen roses for høj detaljeopløsning, livlig dynamik, et bredt lydbillede og tydeligt lagdelte instrumenter.",
-     "simpleTitle": "Detaljeret, dynamisk og rummelig lyd",
+    "warm, balanced and energetic sound": {
+     "sentimentAnalysis": "Pickuppen roses for en blød, balanceret og levende gengivelse med fyldig bas og mellemtone samt klar, ikke-aggressiv diskant.",
+     "simpleTitle": "Varm, balanceret og energisk lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "42933de7-2f88-409b-bd5d-c5e8c1cebd94"
+     "key": "sound",
+     "groupId": "87aacb83-0104-4b29-a288-fde99223c1fa"
     },
-    "balanced, clear and non-aggressive tonality": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en balanceret, afslappet og åben gengivelse med ren diskant uden sibilans eller aggressivitet samt stærk bas og mellemtone.",
-     "simpleTitle": "Balanceret, klar og ikke-aggressiv klang",
+    "wide, deep and highly detailed soundstage": {
+     "sentimentAnalysis": "Fin detaljeopløsning, mikrodetaljer i vokaler, instrumentseparation samt en bredere og dybere scene er gennemgående styrker, som får velkendte plader til at lyde nye.",
+     "simpleTitle": "Bredt, dybt og detaljeret lydbillede",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "42933de7-2f88-409b-bd5d-c5e8c1cebd94"
+     "key": "detail-stage",
+     "groupId": "2f46e988-1839-4905-a4c6-bf43c3f52337"
     },
-    "requires patience during break-in": {
-     "sentimentAnalysis": "Den ønskede lyd udvikler sig først efter cirka 20–30 timer, så tålmodighed er nødvendig, men belønnes.",
+    "excellent value and upgrade potential": {
+     "sentimentAnalysis": "Produktet anses for usædvanligt godt til prisen, og ydelsen er stærk nok til at berettige en endnu højere vurdering, selv om mere kan opnås til en højere pris.",
+     "simpleTitle": "Fremragende værdi og opgraderingspotentiale",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "040eb6c7-e072-437d-bd87-379a221aa3c3"
+    },
+    "needs patience during break-in": {
+     "sentimentAnalysis": "Pickuppen når først sin bedste ydelse efter cirka 20–30 timer, men ventetiden vurderes som det værd.",
      "simpleTitle": "Kræver tålmodighed under tilspilning",
      "bias": "meh",
      "key": "break-in",
-     "groupId": "c5b54c07-b562-4d0f-a6d9-ada8386e277e"
+     "groupId": "04fc3159-190b-46d6-bf55-058c2ac0711b"
     }
    },
    "grouping": {
-    "42933de7-2f88-409b-bd5d-c5e8c1cebd94": {
+    "87aacb83-0104-4b29-a288-fde99223c1fa": {
      "title": "Lydkvalitet",
-     "id": "42933de7-2f88-409b-bd5d-c5e8c1cebd94",
+     "id": "87aacb83-0104-4b29-a288-fde99223c1fa",
      "references": [
       "a5bf5dab-3f5f-4276-86cb-94c9e28da0e5",
       "a88426db-da1b-4d05-8a55-2bb348ab884d",
@@ -939,9 +945,29 @@
       "35818c06-7978-48c8-bb53-14879326e64b"
      ]
     },
-    "c5b54c07-b562-4d0f-a6d9-ada8386e277e": {
+    "2f46e988-1839-4905-a4c6-bf43c3f52337": {
+     "title": "Detaljer og lydbillede",
+     "id": "2f46e988-1839-4905-a4c6-bf43c3f52337",
+     "references": [
+      "a5bf5dab-3f5f-4276-86cb-94c9e28da0e5",
+      "a88426db-da1b-4d05-8a55-2bb348ab884d",
+      "a1154986-b835-49cb-b1c1-7ccca71d27a2",
+      "58a8b180-a674-4fd7-afe3-8e07cb92b6c6",
+      "35818c06-7978-48c8-bb53-14879326e64b"
+     ]
+    },
+    "040eb6c7-e072-437d-bd87-379a221aa3c3": {
+     "title": "Værdi for pengene",
+     "id": "040eb6c7-e072-437d-bd87-379a221aa3c3",
+     "references": [
+      "c4fe2ef4-46ab-4494-9936-610b5a129fa1",
+      "c7a0ff5e-1b58-40f3-88f6-d6cb59c5d859",
+      "45f6cd02-7919-4a4f-a5d8-fa7c78366642"
+     ]
+    },
+    "04fc3159-190b-46d6-bf55-058c2ac0711b": {
      "title": "Tilspilningstid",
-     "id": "c5b54c07-b562-4d0f-a6d9-ada8386e277e",
+     "id": "04fc3159-190b-46d6-bf55-058c2ac0711b",
      "references": [
       "a5bf5dab-3f5f-4276-86cb-94c9e28da0e5",
       "a1154986-b835-49cb-b1c1-7ccca71d27a2"
