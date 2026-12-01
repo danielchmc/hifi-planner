@@ -788,8 +788,22 @@
     let showAll = false;
     // the chosen cable, with its length: lv = the website length (a cable without its own card for that length), m = metres for
     // cable sold by the metre. The last length used is remembered and pre-selected next time.
-    const pick = (id, o) => { c.cable = id; delete c.lv; delete c.m; if (o && o.lv) c.lv = o.lv; if (o && o.m) c.m = o.m; if (o && o.len) LS.set('cableLen', o.len);
-      if (id && ad) c.ad = ad.id; else delete c.ad; store.commit(); close(); };
+    /* Several wires selected (2026-12-01): the chosen cable (and length) goes on every selected connection it fits (both plugs, and
+       digital/analogue); the others keep what they had, and a toast says how many. No cable: taken off all of them. */
+    const others = [...store.selConns].filter((id) => id !== c.id).map((id) => store.doc.conns.find((x) => x.id === id)).filter(Boolean);
+    const put = (k, id, o) => { k.cable = id; delete k.lv; delete k.m; if (o && o.lv) k.lv = o.lv; if (o && o.m) k.m = o.m; };
+    const pick = (id, o) => { put(c, id, o); if (o && o.len) LS.set('cableLen', o.len);
+      if (id && ad) c.ad = ad.id; else delete c.ad;
+      let done = 0;
+      others.forEach((k) => {
+        const ki = C().connInfo(k), cp = id && cat.get(id);
+        if (!id) { put(k, null); delete k.ad; done++; return; }
+        if (cp && ki.a && ki.b && P.cableFit(cp, ki.a, ki.b) === 2 && !P.plugIssues(cp, ki.a, ki.b).some((x) => x.code === 'dom')) { put(k, id, o); delete k.ad; done++; }
+      });
+      store.commit(); close();
+      if (others.length) HP.toast((id ? t('Cable put on {n} of {m} connections', 'Kablet er sat på {n} af {m} forbindelser') : t('Cable taken off {n} connections', 'Kablet er fjernet fra {n} forbindelser')).replace('{n}', done + 1).replace('{m}', others.length + 1)
+        + (id && done < others.length ? ' · ' + t('it does not fit the others', 'det passer ikke til resten') : ''), { kind: id && done < others.length ? 'warn' : 'ok' });
+    };
     // an adapter in the chain (a Y-splitter, an extender): offered when one fits the in port; the cables are then matched to the
     // adapter's socket instead of the port. E.g. SUB OUT → sub cable → Y-Split 1F/2M → the subwoofer's LINE IN L and R.
     // only adapters that some cable can reach cleanly from the out port (a DIN socket is no use after an RCA output)
@@ -887,6 +901,7 @@
         (() => { const cd = P.connDom(a, b); return !info.clash && cd ? h('span.dom-tag.d-' + cd, { title: cd === 'd' ? t('This connection takes a digital cable', 'Forbindelsen skal have et digitalt kabel') : t('This connection takes an analogue cable', 'Forbindelsen skal have et analogt kabel') }, t(P.DOM_LABEL[cd].en, P.DOM_LABEL[cd].da)) : null; })(),
         info.clash ? h('.warnline', null, icon('warn', 14), t(info.plugs[0].en, info.plugs[0].da) + '.')
           : info.warn && h('.warnline', null, icon('warn', 14), t('These connector types do not normally fit together.', 'Disse stiktyper passer normalt ikke sammen.')),
+        others.length ? h('.multiline', null, icon('cable', 14), t('{n} connections are selected: the cable goes on all of them it fits.', '{n} forbindelser er markeret: kablet sættes på alle dem, det passer til.').replace('{n}', others.length + 1)) : null,
         adSel && h('label.adline', null, h('span.muted', null, t('With adapter', 'Med adapter')), adSel, h('small.muted', null, t('e.g. a Y-splitter to feed both inputs', 'fx et Y-stik til begge indgange')))),
         h('.searchbox.pad', null, icon('search', 15), q), list],
       foot: [h('button.btn.danger', { onclick: () => { store.selConn = c.id; C().deleteSelection(); close(); } }, icon('trash', 14), t('Delete connection', 'Slet forbindelse')), h('.spacer'),

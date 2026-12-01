@@ -1135,5 +1135,10 @@
   "Analogue (signal, sub, minijack, speaker…)": "Analoginen (signaali, sub, miniplugi, kaiutin…)",
   "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: verkkosivun kaapelityypin mukaan (Coaxial-, Digital-, Optisk kabel…), muuten liittimien ja nimen mukaan. Kaapelinvalitsin varoittaa, jos tyyppi ei sovi liitäntään.",
   "Click a wire to select it; double-click it (or press Enter) to choose a cable. Matching cables are listed first. Drag a wire sideways to tidy its route.": "Napsauta johtoa valitaksesi sen; kaksoisnapsauta sitä (tai paina Enter) valitaksesi kaapelin. Sopivat kaapelit näytetään ensin. Vedä johtoa sivuttain siistiäksesi reitin.",
-  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Kaksoisnapsauta johtoa (tai napsauta sitä ja paina Enter) valitaksesi kaapelin. Molempiin päihin sopivat kaapelit näytetään ensin, ja kaapeli lisätään hinnastoon."
+  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Kaksoisnapsauta johtoa (tai napsauta sitä ja paina Enter) valitaksesi kaapelin. Molempiin päihin sopivat kaapelit näytetään ensin, ja kaapeli lisätään hinnastoon.",
+  "Cable for the selected connections": "Kaapeli valituille liitännöille",
+  "Cable put on {n} of {m} connections": "Kaapeli asetettu {n}/{m} liitäntään",
+  "Cable taken off {n} connections": "Kaapeli poistettu {n} liitännästä",
+  "it does not fit the others": "se ei sovi muihin",
+  "{n} connections are selected: the cable goes on all of them it fits.": "{n} liitäntää valittu: kaapeli asetetaan kaikkiin, joihin se sopii."
 };

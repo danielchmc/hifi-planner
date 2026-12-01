@@ -1135,5 +1135,10 @@
   "Analogue (signal, sub, minijack, speaker…)": "Analog (signal, sub, minijack, høyttaler…)",
   "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: ut fra nettsidens kabeltype (Coaxial-, Digital-, Optisk kabel…), ellers pluggene og navnet. Kabelvelgeren advarer når typen ikke passer til forbindelsen.",
   "Click a wire to select it; double-click it (or press Enter) to choose a cable. Matching cables are listed first. Drag a wire sideways to tidy its route.": "Klikk på en ledning for å markere den; dobbeltklikk på den (eller trykk Enter) for å velge en kabel. Passende kabler vises først. Dra en ledning sidelengs for å rydde opp i føringen.",
-  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Dobbeltklikk på en ledning (eller klikk på den og trykk Enter) for å velge kabel. Kabler som passer i begge ender vises først, og kabelen kommer med på prislisten."
+  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Dobbeltklikk på en ledning (eller klikk på den og trykk Enter) for å velge kabel. Kabler som passer i begge ender vises først, og kabelen kommer med på prislisten.",
+  "Cable for the selected connections": "Kabel til de markerte forbindelsene",
+  "Cable put on {n} of {m} connections": "Kabelen er satt på {n} av {m} forbindelser",
+  "Cable taken off {n} connections": "Kabelen er fjernet fra {n} forbindelser",
+  "it does not fit the others": "den passer ikke til resten",
+  "{n} connections are selected: the cable goes on all of them it fits.": "{n} forbindelser er markert: kabelen settes på alle den passer til."
 };

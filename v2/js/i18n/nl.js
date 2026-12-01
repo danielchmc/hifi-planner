@@ -1135,5 +1135,10 @@
   "Analogue (signal, sub, minijack, speaker…)": "Analoog (signaal, sub, minijack, luidspreker…)",
   "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: op basis van het kabeltype op de website (Coaxial-, Digital-, Optisk kabel…), anders de stekkers en de naam. De kabelkiezer waarschuwt als het soort niet bij de verbinding past.",
   "Click a wire to select it; double-click it (or press Enter) to choose a cable. Matching cables are listed first. Drag a wire sideways to tidy its route.": "Klik op een draad om hem te selecteren; dubbelklik erop (of druk op Enter) om een kabel te kiezen. Passende kabels staan bovenaan. Sleep een draad opzij om het verloop op te ruimen.",
-  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Dubbelklik op een draad (of klik erop en druk op Enter) om een kabel te kiezen. Kabels die aan beide kanten passen staan bovenaan, en de kabel komt in de prijslijst."
+  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Dubbelklik op een draad (of klik erop en druk op Enter) om een kabel te kiezen. Kabels die aan beide kanten passen staan bovenaan, en de kabel komt in de prijslijst.",
+  "Cable for the selected connections": "Kabel voor de geselecteerde verbindingen",
+  "Cable put on {n} of {m} connections": "Kabel op {n} van {m} verbindingen gezet",
+  "Cable taken off {n} connections": "Kabel van {n} verbindingen gehaald",
+  "it does not fit the others": "hij past niet bij de rest",
+  "{n} connections are selected: the cable goes on all of them it fits.": "{n} verbindingen geselecteerd: de kabel komt op alle verbindingen waar hij past."
 };

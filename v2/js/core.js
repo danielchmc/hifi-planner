@@ -570,7 +570,14 @@
     }
     doc.v = 3;
   };
-  const store = (HP.store = { doc: migrate(Object.assign(blank(), LS.get('doc', {}))), planSrc: LS.get('plan', null), sel: new Set(), selConn: null });
+  const store = (HP.store = { doc: migrate(Object.assign(blank(), LS.get('doc', {}))), planSrc: LS.get('plan', null), sel: new Set() });
+  /* Selected connections (2026-12-01: several, like cards). selConns: all of them; selConn: the one clicked last (the cable picker,
+     Enter and the selection bar's Kabel open for it). Setting selConn selects only that one (null: none), as before, so every
+     place that clears or sets one connection keeps working; setConns(set, primary) sets several. */
+  let selC = new Set(), selP = null;
+  Object.defineProperty(store, 'selConns', { get: () => selC });
+  Object.defineProperty(store, 'selConn', { get: () => (selP && selC.has(selP) ? selP : selC.values().next().value || null), set: (v) => { selC = new Set(v ? [v] : []); selP = v || null; } });
+  store.setConns = (s, primary) => { selC = new Set(s); selP = primary && selC.has(primary) ? primary : selP && selC.has(selP) ? selP : selC.values().next().value || null; };
   // Undo history: each state is the drawing as JSON, with the time it was made (shown in the history list, Pn.history)
   let hist = [], fut = [], last = JSON.stringify(store.doc), lastT = Date.now();
   const push = () => { hist.push({ s: last, t: lastT }); if (hist.length > 120) hist.shift(); };

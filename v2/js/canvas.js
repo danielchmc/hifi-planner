@@ -677,7 +677,7 @@
       if (C.isHidden(c.a.item) || C.isHidden(c.b.item)) return; // a wire to a hidden card is hidden with it (and its cable is not priced)
       const r = route(c, lanes.get(c.id) || 0); if (!r) return;
       routes.set(c.id, r);
-      const info = connInfo(c), dd = pathD(r.pts, 7), sel = store.selConn === c.id;
+      const info = connInfo(c), dd = pathD(r.pts, 7), sel = store.selConns.has(c.id);
       const g = svg('g', { class: 'wire c-' + info.color + (sel ? ' sel' : '') + (info.warn ? ' warn' : ''), 'data-id': c.id });
       const line = svg('path', { class: 'line', d: dd });
       { const t0 = freshW.get(c.id), age = t0 ? performance.now() - t0 : 1e9; // a wire just drawn by Forbind automatisk draws itself in
@@ -803,10 +803,11 @@
     let anchor = null;
     // icons only (the name is the tooltip); the SKU is the one button with text
     const btn = (ic, label, fn, cls) => h('button' + (cls || ''), { title: label, 'aria-label': label, onclick: fn }, icon(ic));
-    if (store.selConn && routes.get(store.selConn)) {
-      const r = routes.get(store.selConn);
+    if (store.selConn && routes.get(store.selConn) && !ids.length) {
+      const r = routes.get(store.selConn), n = [...store.selConns].filter((id) => routes.get(id)).length;
       anchor = { x: r.mid[0], y: Math.min(...r.pts.map((p) => p[1])) };
-      selbar.append(btn('cable', t('Cable', 'Kabel'), () => HP.panels.cablePicker(store.selConn)), btn('trash', t('Delete', 'Slet'), C.deleteSelection, '.danger'));
+      if (n > 1) selbar.append(h('span.sb-count', null, n + ' ' + t('connections', 'forbindelser'))); // several: the cable goes on all of them where it fits
+      selbar.append(btn('cable', n > 1 ? t('Cable for the selected connections', 'Kabel til de markerede forbindelser') : t('Cable', 'Kabel'), () => HP.panels.cablePicker(store.selConn)), btn('trash', t('Delete', 'Slet'), C.deleteSelection, '.danger'));
     } else if (ids.length) {
       let x0 = Infinity, y0 = Infinity, x1 = -Infinity;
       ids.forEach((id) => { const it = store.item(id), g = measure(it); x0 = Math.min(x0, it.x); x1 = Math.max(x1, it.x + g.w); y0 = Math.min(y0, it.y); });
@@ -895,15 +896,25 @@
       (ev, moved) => { vp.classList.remove('panning'); if (!moved && clickClears && (store.sel.size || store.selConn)) { store.sel.clear(); store.selConn = null; refreshSel(); } },
       clickClears ? (ev) => { vp.classList.remove('panning'); store.sel.clear(); store.selConn = null; refreshSel(); startMarquee(ev, (up) => longMenu(ev, up)); } : null);
   }
+  // does a wire's route (a polyline in world units) touch the rectangle x0,y0–x1,y1?
+  function polyInRect(pts, x0, y0, x1, y1) {
+    const inside = (p) => p[0] >= x0 && p[0] <= x1 && p[1] >= y0 && p[1] <= y1;
+    const cross = (a, b, c, d) => { const o = (p, q, r) => Math.sign((q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])); return o(a, b, c) !== o(a, b, d) && o(c, d, a) !== o(c, d, b); };
+    const E = [[[x0, y0], [x1, y0]], [[x1, y0], [x1, y1]], [[x1, y1], [x0, y1]], [[x0, y1], [x0, y0]]];
+    for (let i = 0; i < pts.length; i++) { if (inside(pts[i])) return true; if (i && E.some(([c, d]) => cross(pts[i - 1], pts[i], c, d))) return true; }
+    return false;
+  }
   function startMarquee(e, onTap, fresh) { // fresh: replace the selection (plain drag); otherwise add to it (Shift/Ctrl)
-    const r = vp.getBoundingClientRect(), a = toWorld(e.clientX, e.clientY), base = fresh ? new Set() : new Set(store.sel);
+    const r = vp.getBoundingClientRect(), a = toWorld(e.clientX, e.clientY), base = fresh ? new Set() : new Set(store.sel), baseC = fresh ? new Set() : new Set(store.selConns);
     if (onTap) vp.classList.add('selecting');
     drag(e, (ev) => {
       const b = toWorld(ev.clientX, ev.clientY), x0 = Math.min(a.x, b.x), y0 = Math.min(a.y, b.y), x1 = Math.max(a.x, b.x), y1 = Math.max(a.y, b.y);
       Object.assign(marqueeEl.style, { display: 'block', left: Math.min(e.clientX, ev.clientX) - r.left + 'px', top: Math.min(e.clientY, ev.clientY) - r.top + 'px', width: Math.abs(ev.clientX - e.clientX) + 'px', height: Math.abs(ev.clientY - e.clientY) + 'px' });
       store.sel = new Set(base);
       store.doc.items.forEach((it) => { if (it.kind === 'plan' || it.kind === 'zone') return; const g = measure(it); if (it.x < x1 && it.x + g.w > x0 && it.y < y1 && it.y + g.h > y0) store.sel.add(it.id); });
-      store.selConn = null; refreshSel();
+      // wires the rectangle touches are selected too (2026-12-01)
+      const hits = new Set(baseC); routes.forEach((rt, id) => { if (rt && rt.pts && polyInRect(rt.pts, x0, y0, x1, y1)) hits.add(id); });
+      store.setConns(hits); refreshSel();
     }, (ev, moved, aborted) => {
       marqueeEl.style.display = 'none'; vp.classList.remove('selecting');
       if (!moved && !aborted && onTap) onTap(ev);
@@ -912,7 +923,7 @@
   }
   function startItemDrag(e, it) {
     const add = e.shiftKey || e.ctrlKey || e.metaKey, was = store.sel.has(it.id), onImg = !!e.target.closest('.card-img');
-    if (!was) { if (!add) store.sel.clear(); store.sel.add(it.id); store.selConn = null; refreshSel(); }
+    if (!was) { if (!add) { store.sel.clear(); store.selConn = null; } store.sel.add(it.id); refreshSel(); } // Shift/Ctrl keeps the selected wires too
     const group = [...store.sel].map(store.item).filter((i) => i && !(i.kind === 'plan' && i.lock)), start = group.map((i) => [i.x, i.y]);
     // while dragging, the cards follow the pointer exactly (no jumping from grid point to grid point); on release they settle
     // onto the grid with a short ease, the wires following frame by frame
@@ -980,10 +991,14 @@
      click, Enter or Kabel on the selection bar opens the cable picker. Two clicks on the same wire within 400 ms count as a double
      click, also with a finger, and also when the first one was on the wire and the second on its label. */
   let lastWireClick = { id: null, t: 0 };
-  const wireClick = (id) => {
+  const wireClick = (id, e) => {
+    if (e && (e.shiftKey || e.ctrlKey || e.metaKey)) { // Shift/Ctrl-click: add the wire to the selection, or take it out, as with cards
+      const s = new Set(store.selConns), on = !s.has(id); if (on) s.add(id); else s.delete(id);
+      store.setConns(s, on ? id : null); lastWireClick = { id: null, t: 0 }; return refreshSel();
+    }
     const now = performance.now(), dbl = lastWireClick.id === id && now - lastWireClick.t < 400;
     lastWireClick = dbl ? { id: null, t: 0 } : { id, t: now };
-    refreshSel();
+    store.sel.clear(); store.selConn = id; refreshSel();
     if (dbl) HP.panels.cablePicker(id);
   };
   // dragging a wire's cable label moves it along the wire (stored as c.lp, 0–1 of the wire's length, so it follows the wire when
@@ -995,14 +1010,14 @@
       c.lp = Math.round(clampLp(r.pts, pathFrac(r.pts, p.x, p.y), ch ? ch.offsetWidth : 0) * 1000) / 1000; renderWires(); },
       (ev, moved, aborted) => {
         if (aborted) { if (lp0 == null) delete c.lp; else c.lp = lp0; return renderWires(); }
-        store.sel.clear(); store.selConn = id; if (moved) store.commit(); else wireClick(id);
+        if (moved) { store.sel.clear(); store.selConn = id; store.commit(); } else wireClick(id, e);
       }, longMenu);
   }
   function startWireDrag(e, id) {
     const c = store.doc.conns.find((x) => x.id === id); if (!c) return;
     const r = routes.get(id), s0 = c.shift || 0;
     drag(e, (ev, dx, dy) => { c.shift = Math.round((s0 + (r.axis === 'x' ? dx : dy) / view.z) / 5) * 5; renderWires(); },
-      (ev, moved, aborted) => { if (aborted) { c.shift = s0; return renderWires(); } store.sel.clear(); store.selConn = id; if (moved) store.commit(); else wireClick(id); }, longMenu);
+      (ev, moved, aborted) => { if (aborted) { c.shift = s0; return renderWires(); } if (moved) { store.sel.clear(); store.selConn = id; store.commit(); } else wireClick(id, e); }, longMenu);
   }
 
   /* ---- wiring ---- */
@@ -1552,7 +1567,8 @@
   };
   C.deleteSelection = () => {
     const d = store.doc;
-    if (store.selConn) { d.conns = d.conns.filter((c) => c.id !== store.selConn); store.selConn = null; return store.commit(); }
+    const gone = new Set(store.selConns); // every selected wire, and the selected cards (with their wires)
+    if (gone.size) { d.conns = d.conns.filter((c) => !gone.has(c.id)); store.selConn = null; if (!store.sel.size) return store.commit(); }
     if (!store.sel.size) return;
     d.items = d.items.filter((i) => !store.sel.has(i.id));
     d.conns = d.conns.filter((c) => !store.sel.has(c.a.item) && !store.sel.has(c.b.item));
@@ -1810,7 +1826,7 @@
     if (stamp) return C.stopStamp(); // right-click ends placing
     if (wiring) cancelWire();
     const itemEl = e.target.closest('.item'), wireEl = e.target.closest('.wire, .chip'), d = store.doc, admin = HP.isAdmin();
-    if (wireEl) { store.sel.clear(); store.selConn = wireEl.dataset.id; refreshSel(); }
+    if (wireEl) { if (!store.selConns.has(wireEl.dataset.id)) { store.sel.clear(); store.selConn = wireEl.dataset.id; } else store.setConns(store.selConns, wireEl.dataset.id); refreshSel(); }
     else if (itemEl && !store.sel.has(itemEl.dataset.id)) { store.sel = new Set([itemEl.dataset.id]); store.selConn = null; refreshSel(); }
     else if (!itemEl && !e.target.closest('.overlay')) { if (store.sel.size || store.selConn) { store.sel.clear(); store.selConn = null; refreshSel(); } }
     menuAt(e.clientX, e.clientY, false);

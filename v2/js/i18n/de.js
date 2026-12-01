@@ -1135,5 +1135,10 @@
   "Analogue (signal, sub, minijack, speaker…)": "Analog (Signal, Sub, Miniklinke, Lautsprecher…)",
   "Auto: from the website's cable type (Coaxial-, Digital-, Optisk kabel…), else the plugs and the name. The cable picker warns when the kind does not match the connection.": "Auto: nach dem Kabeltyp der Website (Coaxial-, Digital-, Optisk kabel…), sonst nach Steckern und Name. Die Kabelauswahl warnt, wenn die Art nicht zur Verbindung passt.",
   "Click a wire to select it; double-click it (or press Enter) to choose a cable. Matching cables are listed first. Drag a wire sideways to tidy its route.": "Eine Leitung anklicken, um sie zu markieren; doppelklicken (oder Enter drücken), um ein Kabel zu wählen. Passende Kabel stehen oben. Eine Leitung seitlich ziehen, um den Verlauf aufzuräumen.",
-  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Eine Leitung doppelklicken (oder anklicken und Enter drücken), um ein Kabel zu wählen. Kabel, die an beiden Enden passen, stehen oben, und das Kabel kommt in die Preisliste."
+  "Double-click a wire (or click it and press Enter) to pick a cable. Cables that fit both ends are listed first, and the cable is added to the price list.": "Eine Leitung doppelklicken (oder anklicken und Enter drücken), um ein Kabel zu wählen. Kabel, die an beiden Enden passen, stehen oben, und das Kabel kommt in die Preisliste.",
+  "Cable for the selected connections": "Kabel für die markierten Verbindungen",
+  "Cable put on {n} of {m} connections": "Kabel an {n} von {m} Verbindungen gesetzt",
+  "Cable taken off {n} connections": "Kabel von {n} Verbindungen entfernt",
+  "it does not fit the others": "es passt nicht zu den übrigen",
+  "{n} connections are selected: the cable goes on all of them it fits.": "{n} Verbindungen markiert: das Kabel kommt an alle, zu denen es passt."
 };
