@@ -37,7 +37,7 @@
    "f3dbc1d9-dbe3-4b77-b595-e5cf0e964ae3",
    "d2621d10-d02d-4e63-8f18-dd2262532766"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 294026,
@@ -298,12 +298,11 @@
      "productCode": "MARAMCR60NDABBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 14,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -404,12 +403,11 @@
      "productCode": "MARAMCR60NDABCHAM"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "availableQuantity": 18,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 17,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -480,65 +478,50 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette kompakte system leverer varm, fyldig og overraskende kraftfuld lyd med en medrivende gengivelse til både musik og TV. Alsidig streaming samt tilslutninger til pladespiller, CD og andre enheder gør forstærkeren til en særdeles kompetent allrounder i denne størrelse. Begrænsninger ved fjernbetjeningen og lidt besværlig betjening er de største ulemper, mens manglen på en hovedtelefonudgang også bemærkes.",
+   "summary": "MARAMCR60NDAB leverer en varm, kraftfuld og imponerende fyldig lyd fra et kompakt kabinet og er især attraktiv til streaming samt vinyl- og cd-afspilning. De mange tilslutninger, understøttelsen af højttalere i flere rum og designet, der passer ind i eksisterende tv-opstillinger, gør systemet alsidigt. Betjeningen virker mindre gennemarbejdet med en besværlig brugerflade, dårligt synlige knapper og en enkel IR-fjernbetjening, mens et hovedtelefonstik også mangler.",
    "headlines": {
-    "full, powerful sound from a compact system": {
-     "sentimentAnalysis": "Systemet roses for en klar, fyldig og kraftfuld lyd, der overgår forventningerne til den kompakte størrelse.",
-     "simpleTitle": "Fyldig og kraftfuld lyd fra et kompakt system",
+    "warm, powerful and full-bodied sound": {
+     "sentimentAnalysis": "Lyden roses konsekvent som klar, fyldig, kraftfuld og imponerende stor for et kompakt system.",
+     "simpleTitle": "Varm, kraftfuld og fyldig lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "0e2fb1eb-2f1f-4cda-8554-8d0e8c984bff"
+     "key": "sound",
+     "groupId": "22e1abf6-05d1-4feb-b3d0-f32ee5dee73b"
     },
-    "versatile playback and connections": {
-     "sentimentAnalysis": "Streaming, understøttelse af pladespiller og CD, styring af højttalere i flere rum samt mange tilslutninger gør systemet velegnet til forskellige opsætninger.",
-     "simpleTitle": "Alsidig afspilning og mange tilslutninger",
-     "bias": "positive",
-     "key": "connectivity-features",
-     "groupId": "bf278f67-497b-4519-9e1f-fb008fa3b151"
-    },
-    "operation and remote control can be inconvenient": {
-     "sentimentAnalysis": "Den infrarøde fjernbetjening kræver fri sigtelinje, og betjeningen beskrives generelt som besværlig.",
-     "simpleTitle": "Betjening og fjernbetjening kan være besværlig",
+    "the interface is awkward to use": {
+     "sentimentAnalysis": "Betjeningen kritiseres som ikke-brugervenlig og unødigt kompliceret.",
+     "simpleTitle": "Betjeningen er besværlig",
      "bias": "negative",
      "key": "controls",
-     "groupId": "b33a9999-9e53-4f2b-9e15-571cff1c33e7"
+     "groupId": "c01427df-3723-4b54-a93a-b63bca0796b5"
     }
    },
    "grouping": {
-    "0e2fb1eb-2f1f-4cda-8554-8d0e8c984bff": {
+    "22e1abf6-05d1-4feb-b3d0-f32ee5dee73b": {
      "title": "Lydkvalitet",
-     "id": "0e2fb1eb-2f1f-4cda-8554-8d0e8c984bff",
+     "id": "22e1abf6-05d1-4feb-b3d0-f32ee5dee73b",
      "references": [
+      "2b8524b9-d775-4183-b7d5-f73fe1b06e55",
       "12997ada-6eb5-4f57-8d93-2dcc2af855f5",
       "db6573d7-92c5-4100-affe-45e7d1881430",
       "c8e4e33e-1f95-468f-b8ae-2dba1565569e"
      ]
     },
-    "bf278f67-497b-4519-9e1f-fb008fa3b151": {
-     "title": "Tilslutninger og funktioner",
-     "id": "bf278f67-497b-4519-9e1f-fb008fa3b151",
+    "c01427df-3723-4b54-a93a-b63bca0796b5": {
+     "title": "Betjening og brugervenlighed",
+     "id": "c01427df-3723-4b54-a93a-b63bca0796b5",
      "references": [
-      "12997ada-6eb5-4f57-8d93-2dcc2af855f5",
-      "c8e4e33e-1f95-468f-b8ae-2dba1565569e",
-      "53005f80-40dc-4632-b106-ae50754fd348"
-     ]
-    },
-    "b33a9999-9e53-4f2b-9e15-571cff1c33e7": {
-     "title": "Betjening og fjernbetjening",
-     "id": "b33a9999-9e53-4f2b-9e15-571cff1c33e7",
-     "references": [
-      "2b8524b9-d775-4183-b7d5-f73fe1b06e55",
+      "d3baa5ff-cc02-4169-81f6-438acf632151",
       "54fd5b9c-8f1a-4d20-8ea5-5c5855980ea5"
      ]
     }
    },
-   "rating": 4.92307692307692,
-   "count": 13,
-   "reviewCount": 8,
+   "rating": 4.78571428571429,
+   "count": 14,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
+    "3": 1,
     "4": 1,
     "5": 12
    }

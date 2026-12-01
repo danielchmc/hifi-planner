@@ -30,7 +30,7 @@
    "11931397-330e-424f-bddd-0e707a532aca",
    "2468bdd7-b315-4c29-b3c4-f1be39a662fe"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 34661,
@@ -235,12 +235,10 @@
      "productCode": "LYNGSDA2400BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 06. december",
+     "deliveryDate": "2026-12-06T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -268,54 +266,56 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En meget kompetent og stilfuld forstærker med ren, neutral og kraftfuld lyd, stærk baskontrol og imponerende detaljegengivelse. Forstærkeren passer især godt sammen med Lyngdorf-komponenter og giver en markant opgradering i dynamik, punch og klarhed. Fremragende værdi for pengene og høj byggekvalitet gør den til en stærk anbefaling, selv om betjening på bagsiden og mulig brummen fra et triggerkabel kan være upraktisk.",
+   "summary": "LYNGSDA2400 roses bredt som en kraftfuld, ren og musikalsk forstærker med kontrolleret bas, stærk dynamik og en engagerende, rummelig gengivelse. Det slanke design i høj kvalitet og den fleksible systemintegration gør den endnu mere attraktiv og føles som en markant opgradering for pengene. Støj fra et triggerkabel og den bagmonterede tænd/sluk-knap er praktiske ulemper, men den samlede vurdering er meget begejstret.",
    "headlines": {
-    "clean, detailed and accurate sound": {
-     "sentimentAnalysis": "Forstærkeren afslører flere detaljer og gengiver instrumenter og vokaler klart og naturligt.",
-     "simpleTitle": "Ren, detaljeret og præcis lyd",
+    "powerful, clear and musical sound": {
+     "sentimentAnalysis": "Forstærkeren roses for en ren, neutral og kraftfuld gengivelse med overbevisende musikalsk realisme og kontrollerede lave frekvenser.",
+     "simpleTitle": "Kraftfuld, ren og musikalsk lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "a03e50eb-da9e-4bff-b6e8-f5563376f7fd"
+     "groupId": "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385"
     },
-    "powerful sound with strong bass control": {
-     "sentimentAnalysis": "Forstærkeren kombinerer stor effekt med kontrollerede og veldefinerede basfrekvenser.",
-     "simpleTitle": "Kraftfuld lyd med stærk baskontrol",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a03e50eb-da9e-4bff-b6e8-f5563376f7fd"
-    },
-    "major gains in dynamics and punch": {
-     "sentimentAnalysis": "Forstærkeren roses for at gøre gengivelsen mere dynamisk, kraftfuld og slagkraftig.",
-     "simpleTitle": "Markant forbedring af dynamik og punch",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a03e50eb-da9e-4bff-b6e8-f5563376f7fd"
-    },
-    "slim, high-quality construction": {
-     "sentimentAnalysis": "Forstærkeren vurderes som veldesignet, velbygget og praktisk slank.",
+    "slim, high-quality design": {
+     "sentimentAnalysis": "Den fysiske konstruktion og især det slanke format vurderes positivt.",
      "simpleTitle": "Slankt design i høj kvalitet",
      "bias": "positive",
-     "key": "design-build",
-     "groupId": "b091e512-1eeb-4a8c-a928-847f17e5c8be"
+     "key": "design",
+     "groupId": "390b625d-89eb-42cf-a2de-4efd751a7208"
+    },
+    "works well in Lyngdorf systems": {
+     "sentimentAnalysis": "Kombinationen med Lyngdorf-elektronik beskrives som særdeles vellykket og som en mærkbar opgradering.",
+     "simpleTitle": "Fungerer godt i Lyngdorf-systemer",
+     "bias": "positive",
+     "key": "system-integration",
+     "groupId": "6067ca7f-5de6-4500-a36a-d34d459bd98e"
     }
    },
    "grouping": {
-    "a03e50eb-da9e-4bff-b6e8-f5563376f7fd": {
+    "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385": {
      "title": "Lydkvalitet",
-     "id": "a03e50eb-da9e-4bff-b6e8-f5563376f7fd",
+     "id": "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385",
      "references": [
       "b4760988-9484-47fe-a10c-102927b4e467",
       "85220474-c3d4-40b1-aeea-b5a6b4b3ea2b",
+      "1880d955-06ce-4184-8adf-d05ad13efad5",
       "925f609e-6e38-4868-81bd-a2bff086f552",
       "ff0ac66e-a92d-426f-a2a9-5655578cea8d"
      ]
     },
-    "b091e512-1eeb-4a8c-a928-847f17e5c8be": {
-     "title": "Design og byggekvalitet",
-     "id": "b091e512-1eeb-4a8c-a928-847f17e5c8be",
+    "390b625d-89eb-42cf-a2de-4efd751a7208": {
+     "title": "Design",
+     "id": "390b625d-89eb-42cf-a2de-4efd751a7208",
      "references": [
       "1880d955-06ce-4184-8adf-d05ad13efad5",
       "ff0ac66e-a92d-426f-a2a9-5655578cea8d"
+     ]
+    },
+    "6067ca7f-5de6-4500-a36a-d34d459bd98e": {
+     "title": "Systemintegration",
+     "id": "6067ca7f-5de6-4500-a36a-d34d459bd98e",
+     "references": [
+      "b4760988-9484-47fe-a10c-102927b4e467",
+      "a9160db4-6011-4987-8af8-beed76543e4b"
      ]
     }
    },

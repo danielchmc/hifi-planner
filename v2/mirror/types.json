@@ -170,28 +170,6 @@
    ]
   },
   {
-   "type": "Gulvhøjtaler",
-   "keys": {
-    "FloorStandingLoudspeaker": 29
-   },
-   "cats": {
-    "Højtaler > Gulvhøjtaler": 29
-   },
-   "count": 32,
-   "bundles": 0,
-   "outlet": 3,
-   "products": 29,
-   "inCatalogue": 29,
-   "variantAxes": {
-    "colorOptions": 32
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Passive Speakers",
-    "Floorstanding Speakers"
-   ]
-  },
-  {
    "type": "Integreret forstærker",
    "keys": {
     "IntegratedAmplifier": 31
@@ -234,6 +212,28 @@
    "hifiPlanner": [
     "Passive Speakers",
     "Compact Speakers"
+   ]
+  },
+  {
+   "type": "Gulvhøjtaler",
+   "keys": {
+    "FloorStandingLoudspeaker": 29
+   },
+   "cats": {
+    "Højtaler > Gulvhøjtaler": 29
+   },
+   "count": 31,
+   "bundles": 0,
+   "outlet": 2,
+   "products": 29,
+   "inCatalogue": 29,
+   "variantAxes": {
+    "colorOptions": 31
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Passive Speakers",
+    "Floorstanding Speakers"
    ]
   },
   {
@@ -469,28 +469,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Videoprojektor",
-   "keys": {
-    "VideoProjector": 18
-   },
-   "cats": {
-    "TV > Projektor": 18
-   },
-   "count": 18,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 18,
-   "inCatalogue": 18,
-   "variantAxes": {
-    "colorOptions": 17,
-    "dropDown": 1
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV"
-   ]
-  },
-  {
    "type": "USB-kabel",
    "keys": {
     "USBCabel": 16
@@ -510,6 +488,28 @@
    "mapped": "cable",
    "hifiPlanner": [
     "Cable: usb"
+   ]
+  },
+  {
+   "type": "Videoprojektor",
+   "keys": {
+    "VideoProjector": 17
+   },
+   "cats": {
+    "TV > Projektor": 17
+   },
+   "count": 17,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 17,
+   "inCatalogue": 17,
+   "variantAxes": {
+    "colorOptions": 16,
+    "dropDown": 1
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV"
    ]
   },
   {
@@ -1618,25 +1618,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Opgradering",
-   "keys": {
-    "Upgrade": 4
-   },
-   "cats": {
-    "Tilbehør": 4
-   },
-   "count": 5,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 4,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 5
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "QLED TV",
    "keys": {
     "QLEDTV": 3
@@ -1970,6 +1951,25 @@
    ]
   },
   {
+   "type": "Opgradering",
+   "keys": {
+    "Upgrade": 3
+   },
+   "cats": {
+    "Tilbehør": 3
+   },
+   "count": 4,
+   "bundles": 0,
+   "outlet": 1,
+   "products": 3,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 4
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
    "type": "Y-splitter/Y-adapter",
    "keys": {
     "YSplitYAdapter": 4
@@ -2148,28 +2148,6 @@
    "mapped": "cats",
    "hifiPlanner": [
     "Compact Amplifiers"
-   ]
-  },
-  {
-   "type": "LED TV",
-   "keys": {
-    "LEDTV": 3
-   },
-   "cats": {
-    "TV > TV": 3
-   },
-   "count": 3,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 3,
-   "inCatalogue": 3,
-   "variantAxes": {
-    "colorOptions": 1,
-    "sizeSelector": 2
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV"
    ]
   },
   {
@@ -2364,6 +2342,27 @@
    },
    "mapped": null,
    "hifiPlanner": []
+  },
+  {
+   "type": "LED TV",
+   "keys": {
+    "LEDTV": 2
+   },
+   "cats": {
+    "TV > TV": 2
+   },
+   "count": 2,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 2,
+   "inCatalogue": 2,
+   "variantAxes": {
+    "sizeSelector": 2
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV"
+   ]
   },
   {
    "type": "Radio",

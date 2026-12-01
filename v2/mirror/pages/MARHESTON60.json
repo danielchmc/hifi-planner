@@ -187,30 +187,14 @@
     "productCode": "MARHESTON60BK",
     "ean": "7340055406956",
     "priceDetails": {
-     "priceValueId": 1206351,
-     "price": 3399,
-     "priceFormatted": "3.399,-",
-     "priceBefore": 4699,
-     "priceBeforeFormatted": "4.699,-",
-     "priceSavingsFormatted": "1.300,-",
+     "priceValueId": 1009091,
+     "price": 4699,
+     "priceFormatted": "4.699,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 3399,
-     "unitPriceBefore": 4699
+     "unitPrice": 4699
     },
-    "ribbons": [
-     {
-      "text": "Spar 28%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -249,7 +233,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 26,
+     "availableQuantity": 15,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -333,34 +317,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARHESTON60 leverer en varm, kraftfuld og medrivende lyd til tv og film med overbevisende Dolby Atmos og en fyldig gengivelse selv uden subwoofer. Musik lyder behagelig og detaljerig, især ved rolige optagelser, men komplekse passager mangler dynamikken og adskillelsen fra dedikerede højttalere. Designet er flot, og betjeningen er som regel enkel, men appen kan være langsom eller svær at forbinde, og lejlighedsvise HDMI-udfald mindsker brugervenligheden.",
+   "summary": "MARHESTON60 leverer en varm, fyldig og punchy lyd, der især fungerer godt til tv og film, mens Dolby Atmos eller surround giver en omsluttende rumfornemmelse. Musikafspilning er fornøjelig med roligere musik, men komplekse arrangementer mangler dynamikken og adskillelsen fra dedikerede højttalere. Appen er en tydelig svaghed med langsom parring og ustabile forbindelser, men den samlede brugervenlighed og lydkvalitet giver et meget positivt indtryk.",
    "headlines": {
-    "full, powerful sound for films and TV": {
-     "sentimentAnalysis": "Soundbaren leverer en fyldig og behagelig gengivelse til tv og film, hvor Dolby Atmos giver en medrivende effekt uden et umiddelbart behov for en subwoofer.",
-     "simpleTitle": "Fyldig og kraftfuld lyd til film og tv",
+    "full, punchy sound": {
+     "sentimentAnalysis": "Lyden roses som fyldig, kraftfuld og behagelig, med stærk ydelse i forhold til soundbarens størrelse og uden et umiddelbart behov for en ekstra subwoofer.",
+     "simpleTitle": "Fyldig, punchy lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "3104c0c5-7e7e-4f1e-a9f7-ca3d9bdc4eb3"
+     "key": "full-punchy-sound",
+     "groupId": "180c3f7d-e7a9-4ecb-8c60-1b6e12caa29e"
     },
-    "music lacks the dynamics of dedicated speakers": {
-     "sentimentAnalysis": "Rolig musik lyder behageligt, men komplekse arrangementer er mindre tydeligt adskilt og når ikke dynamikken fra en god forstærker med separate højttalere.",
-     "simpleTitle": "Musik mangler dynamikken fra separate højttalere",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "3104c0c5-7e7e-4f1e-a9f7-ca3d9bdc4eb3"
+    "good for films and television": {
+     "sentimentAnalysis": "Lyden til film og tv vurderes som mere end tilstrækkelig, hvor Dolby Atmos eller surround giver en engagerende gengivelse, selv om separate højttalere er mere omsluttende.",
+     "simpleTitle": "God til film og tv",
+     "bias": "positive",
+     "key": "films-television",
+     "groupId": "180c3f7d-e7a9-4ecb-8c60-1b6e12caa29e"
     },
-    "app is slow and difficult to connect": {
-     "sentimentAnalysis": "Appoplevelsen kritiseres gentagne gange for vanskelig parring og langsom ydeevne, især på nyere telefoner.",
-     "simpleTitle": "Appen er langsom og svær at forbinde",
+    "music lacks dedicated-speaker dynamics": {
+     "sentimentAnalysis": "Musikgengivelsen er behagelig, men når især ikke niveauet fra en god forstærker og separate high-end-højttalere, når arrangementerne bliver tætte eller komplekse.",
+     "simpleTitle": "Musik mangler separate højttaleres dynamik",
      "bias": "negative",
-     "key": "app",
-     "groupId": "bf4a3b2c-2f5f-4239-ba03-672c7461a7be"
+     "key": "music-limitations",
+     "groupId": "180c3f7d-e7a9-4ecb-8c60-1b6e12caa29e"
+    },
+    "app pairing is slow and unreliable": {
+     "sentimentAnalysis": "Appen kritiseres for vanskelig parring, langsom ydelse og upålidelige forbindelser til flere telefoner.",
+     "simpleTitle": "Parring i appen er langsom og ustabil",
+     "bias": "negative",
+     "key": "app-pairing",
+     "groupId": "28fd89fc-2464-4e6f-bc3c-62bfc7fbb13b"
     }
    },
    "grouping": {
-    "3104c0c5-7e7e-4f1e-a9f7-ca3d9bdc4eb3": {
+    "180c3f7d-e7a9-4ecb-8c60-1b6e12caa29e": {
      "title": "Lydkvalitet",
-     "id": "3104c0c5-7e7e-4f1e-a9f7-ca3d9bdc4eb3",
+     "id": "180c3f7d-e7a9-4ecb-8c60-1b6e12caa29e",
      "references": [
       "c1a72dd9-8130-4cc9-ba55-7b9c1a13c743",
       "96d8d7b3-579e-4eac-bced-6699216037f2",
@@ -368,9 +359,9 @@
       "ffc819dd-d025-44ca-bca3-886bdcdb1aef"
      ]
     },
-    "bf4a3b2c-2f5f-4239-ba03-672c7461a7be": {
+    "28fd89fc-2464-4e6f-bc3c-62bfc7fbb13b": {
      "title": "App",
-     "id": "bf4a3b2c-2f5f-4239-ba03-672c7461a7be",
+     "id": "28fd89fc-2464-4e6f-bc3c-62bfc7fbb13b",
      "references": [
       "96d8d7b3-579e-4eac-bced-6699216037f2",
       "07dd4650-6585-4f5e-b825-ed0d3a7237f0"
