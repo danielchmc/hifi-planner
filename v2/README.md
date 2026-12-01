@@ -551,4 +551,5 @@ A Figma-style pill floats at the bottom-centre of the **window** (`buildToolDock
 - Dock menus (card size, symbols) open upward with their bottom just above the dock and the hint line (`menuUp`).
 - A small **hint pill** above the dock says what a click does whenever a tool is active (placing a mark, drawing a room/cable/scale, dragging out a text box), and gives the CI starting hint in CI mode.
 - **Related products** (puzzle icon: the pieces that complete the system) carries a badge with the number of connections still missing a cable.
+- **The top bar no longer repeats them** (2026-12-02): it keeps the proposal — logo, File, History, the name with its saved/unsaved/price chips, Admin and the seller menu (⋯ on narrow screens, which still lists everything). The tour's steps for card size, text/prices/CI, the side panel and Send point at the dock buttons.
 - It carries **global** tools only; per-selection actions keep their bar next to the selected item. Every button is one `mk({...})` line — add, remove or reorder there. `refresh()` runs on `doc`, `sel`, `stamp`, `prices`, `layers` and `sidebar`. Hidden in print, never built on the customer view.

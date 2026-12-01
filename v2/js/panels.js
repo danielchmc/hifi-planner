@@ -577,24 +577,11 @@
     Pn.focusName = () => { setTimeout(() => { name.focus(); name.select(); }, 0); };
     // the shop's name: click for the shop's projects (and Skift butik)
     const shopCrumb = h('button.tb-crumb', { type: 'button', title: t('The shop\'s projects', 'Butikkens projekter'), onclick: () => Pn.projects() });
-    const undo = ib('tb-undo', 'undo', t('Undo', 'Fortryd'), store.undo, { key: 'Ctrl+Z' }), redo = ib('tb-redo', 'redo', t('Redo', 'Annuller fortryd'), store.redo, { key: 'Ctrl+Y' });
     // the undo history as a list (like Photoshop's History panel): click a step to go back (or forward) to it
     const histBtn = h('button.tb-i#tb-hist', { 'aria-haspopup': 'menu', title: t('History: go back several steps', 'Historik: gå flere trin tilbage'), onclick: (e) => Pn.history(e.currentTarget) }, icon('history', 16));
-    const text = ib('tb-text', 'text', t('Text tool: drag out a text box', 'Tekstværktøj: træk en tekstboks ud'), () => C().textTool(), { key: 'Alt+T' });
-    const prices = ib('tb-prices', 'tag', t('Price list', 'Prisliste'), () => C().togglePrices(), { key: 'F3' });
-    const ci = ib('tb-ci', 'plan', t('CI mode: marks on a floor plan', 'CI-tilstand: mærker på en plantegning'), () => C().setCI(!store.doc.ci));
-    const layers = ib('tb-layers', 'panel-right', t('Side panel: overview, prices and Send to the customer', 'Sidepanel: oversigt, priser og Send til kunden'), () => Pn.rpanel(), { key: 'Alt+1' });
-    // card size, like Figma's zoom menu: the percentage, and a menu with − / + and common sizes
-    const scaleTxt = h('span.ml'), STEPS = [0.6, 0.8, 1, 1.25];
-    const scaleBtn = h('button.tb-i.tb-menu#tb-scale', { title: t('Card size relative to the A4 page', 'Kortstørrelse i forhold til A4-siden'), onclick: (e) => dropAt(e.currentTarget, [
-      { el: Pn.scaleStepper() }, 'sep',
-      ...STEPS.map((v) => ({ label: Math.round(v * 100) + '%', on: Math.abs((store.doc.cardScale || 1) - v) < 0.001, fn: () => C().setCardScale(v, true) })),
-      'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }], true) }, icon('scale', 16), scaleTxt, icon('down', 11));
-    // "Relaterede produkter": cables for the connections without one and the website's accessories; the badge counts the connections without a cable
-    const doneN = h('span.badge'), done = h('button.tb-btn#tb-complete', { onclick: () => HP.complete.open() }, icon('plus', 15), h('span.tl', null, t('Related products', 'Relaterede produkter')), doneN);
-    const doneUpd = () => { const n = HP.complete.missing(); doneN.textContent = n || ''; doneN.hidden = !n; done.title = n ? n + t(' connections without a cable: related products', ' forbindelser uden kabel: relaterede produkter') : t('Related products: cables and accessories', 'Relaterede produkter: kabler og tilbehør'); };
-    HP.on('doc', doneUpd); setTimeout(doneUpd);
-    const print = h('button.tb-btn.primary#tb-print', { title: t('Send to the customer: print / PDF or the customer\'s link (Ctrl+P)', 'Send til kunden: print / PDF eller kundens link (Ctrl+P)'), onclick: () => HP.cover.dialog() }, icon('send', 15), h('span.tl', null, t('Send to the customer', 'Send til kunden')));
+    /* 2026-12-02: Produkter, Undo/Redo, Text, Price list, CI, the side panel, card size, Related products and Send to the customer moved
+       to the tool dock at the bottom (buildToolDock); the top bar keeps the proposal: File, History, the name and its status, Admin and
+       the seller. On narrow screens ⋯ (moreMenu) still lists everything. */
     const adminN = h('i.tb-dot'), admin = h('button.tb-i.tb-menu#tb-admin', { 'aria-haspopup': 'menu', title: t('Admin: product editor, statistics, publish', 'Admin: produkt-editor, statistik, udgiv'), onclick: (e) => dropAt(e.currentTarget, adminItems(), true) }, icon('shield', 17), h('span.tl', null, 'Admin'), adminN, icon('down', 11));
     const avIni = h('b'), avatar = h('span.tb-av', null, avIni), seller = h('button.tb-i.tb-menu#tb-seller', { 'aria-haspopup': 'menu', onclick: (e) => dropAt(e.currentTarget, [...sellerItems(), ...userItems().filter((x) => !x.head)], true) }, avatar, icon('down', 11));
     const file = dropBtn('tb-file', t('File', 'Filer'), fileItems, { tip: t('The proposal: new, projects, share, print, price adjustments', 'Tilbuddet: nyt, projekter, del, print, prisjusteringer') });
@@ -619,17 +606,13 @@
     HP.on('prices', drawStale);
     const bar = h('header#topbar', null,
       h('.tb-left', null,
-        h('button.tb-btn.primary#tb-drawer', { title: t('Products', 'Produkter'), onclick: () => Pn.sidebar() }, icon('plus', 15), h('span', null, t('Products', 'Produkter'))),
         h('.brandmark', { title: 'HiFi Planner' }, h('img', { src: 'assets/hifi-planner-logo.png', alt: 'HiFi Planner' })),
         h('.tb-grp#tb-filegrp', null, file), sep(),
-        h('.tb-grp#tb-edit', null, undo, redo, histBtn), sep(),
-        h('.tb-grp#tb-insert', null, text, prices, ci)),
+        h('.tb-grp#tb-edit', null, histBtn)),
       h('.tb-mid', null, shopCrumb, name, unsavedDot, savedLbl, ppChip, staleChip),
       h('.tb-right', null,
-        h('.tb-grp#tb-view', null, layers, scaleBtn), sep(),
         h('.tb-grp#tb-admingrp', null, admin),
         h('.tb-grp#tb-sellergrp', null, seller),
-        h('.tb-grp#tb-actions', null, done, print),
         h('button.tb-i#tb-more', { title: t('More', 'Mere'), onclick: (e) => moreMenu(e.currentTarget) }, icon('more', 17))));
     const drawSeller = () => {
       const s = HP.seller(), ini = initials(s && s.name);
@@ -638,10 +621,7 @@
     };
     drawSeller(); HP.on('seller', drawSeller);
     const sync = () => {
-      undo.disabled = !store.canUndo(); redo.disabled = !store.canRedo(); histBtn.disabled = undo.disabled && redo.disabled;
-      prices.classList.toggle('on', C().hasPrices()); ci.classList.toggle('on', !!store.doc.ci);
-      layers.classList.toggle('on', !!(Pn.layersOpen && Pn.layersOpen()));
-      scaleTxt.textContent = Math.round((store.doc.cardScale || 1) * 100) + '%';
+      histBtn.disabled = !store.canUndo() && !store.canRedo();
       if (document.activeElement !== name) name.value = store.doc.name || '';
       fitName();
       unsavedDot.hidden = !Pn.unsaved(); drawSaved(); drawStale();
