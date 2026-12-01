@@ -1897,3 +1897,10 @@ html[data-theme="dark"] .dom-tag.d-d { color: #8fb0f0; }
 .item.k-product.lifting .card { cursor: grabbing; }
 html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 0, 0, .3), 0 12px 22px rgba(0, 0, 0, .4), 0 26px 48px rgba(0, 0, 0, .45); }
 @media (prefers-reduced-motion: reduce) { .item.k-product { transition: none; } }
+
+/* v5.7 (2026-12-01): the product list is a cancel zone — a bubble dragged out and held back over the sidebar turns red with a trash
+   icon ("let go to discard"); releasing there adds nothing (listDrag / overSidebar in js/panels.js) */
+.drop-bubble .db-bin { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; opacity: 0; scale: .6; transition: opacity .14s, scale .14s var(--ease-out); pointer-events: none; }
+.drop-bubble.trash { background: var(--err); box-shadow: 0 0 0 2px var(--err), 0 0 0 7px color-mix(in srgb, var(--err) 26%, transparent), 0 6px 16px rgba(0, 0, 0, .22); scale: .92; transition: box-shadow .14s ease-out, background .14s, scale .14s var(--ease-out); }
+.drop-bubble.trash img { opacity: .28; }
+.drop-bubble.trash .db-bin { opacity: 1; scale: 1; }

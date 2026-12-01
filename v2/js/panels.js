@@ -99,11 +99,14 @@
       bub.style.translate = q.x + 'px ' + q.y + 'px';
       if (!raf) raf = requestAnimationFrame(() => { raf = 0; work(lastQ); });
     };
+    let overBin = false;
     const work = (q) => {
       if (phase !== 2) return;
       if (hover) hover(q.x, q.y);
       if (pv && card === null && C().dragOverPort()) makeCard();
       const open = card ? C().dragGhostMove(q.x, q.y) : false;
+      overBin = !open && overSidebar(q.x, q.y); // back over the list: show the bubble as a "drop to discard"
+      if (bub) bub.classList.toggle('trash', overBin);
       if (open !== shut) { // over a port the bubble gives way to the card's copy; off it, it comes back
         shut = open; bub.getAnimations().forEach((a) => a.cancel());
         if (HP.motion()) bub.animate(open ? [{ scale: '1', opacity: 1 }, { scale: '.3', opacity: 0 }] : [{ scale: '.3', opacity: 0 }, { scale: '1', opacity: 1 }], { duration: open ? 140 : 220, easing: open ? 'ease-in' : 'cubic-bezier(.34, 1.56, .64, 1)', fill: 'forwards' });
@@ -141,11 +144,13 @@
       if (phase === 1) { goo.retract(); goo = null; document.body.classList.remove('dragging'); return; } // not pulled loose: it flows back
       if (phase === 2) {
         document.body.classList.remove('dragging'); if (hover) hover(null);
-        const q = pt(ev);
-        if (!cancel) onDrop(q.x, q.y);
+        const q = pt(ev), binned = !shut && !cancel && overSidebar(q.x, q.y); // let go over the list: discard it
+        if (!cancel && !binned) onDrop(q.x, q.y);
         if (card) C().dragGhostEnd();
-        // the bubble bursts into the card (or, when the card's copy was showing, is already gone)
-        if (shut) bub.remove(); else HP.leave(bub, 180, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: cancel ? '.4' : '2' }]);
+        // the bubble bursts into the card; over the list it shrinks away to nothing; otherwise it is already gone
+        if (shut) bub.remove();
+        else if (binned) HP.leave(bub, 200, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: '.2' }]);
+        else HP.leave(bub, 180, [{ opacity: 1, scale: '1' }, { opacity: 0, scale: cancel ? '.4' : '2' }]);
       } else if (!cancel && !cancelled) { onClick(); if (touch && narrow()) Pn.drawer(false); }
     };
     const up = (ev) => end(ev, false), can = (ev) => end(ev, true);
@@ -161,7 +166,8 @@
   const tween = (ms, fn, done) => { const t0 = performance.now(); const step = (now) => { const k = Math.min(1, (now - t0) / ms); fn(1 - Math.pow(1 - k, 3)); if (k < 1) requestAnimationFrame(step); else if (done) done(); }; requestAnimationFrame(step); };
   // the round bubble with the product's picture (the first picture in the list card)
   function dropBubble(src) {
-    const img = src.querySelector('img'), bub = h('.drop-bubble', null, img ? h('img', { src: img.currentSrc || img.src, alt: '', draggable: false }) : null);
+    const img = src.querySelector('img');
+    const bub = h('.drop-bubble', null, img ? h('img', { src: img.currentSrc || img.src, alt: '', draggable: false }) : null, h('span.db-bin', null, icon('trash', 18)));
     document.body.append(bub);
     return bub;
   }
@@ -215,6 +221,8 @@
     };
   }
   const inViewport = (cx, cy) => { const r = document.getElementById('viewport').getBoundingClientRect(); return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; };
+  // the product list as a cancel zone (2026-12-01): a bubble dragged out and let go back over the sidebar is discarded, not added
+  const overSidebar = (cx, cy) => { if (narrow()) return false; const el = document.getElementById('sidebar'); if (!el || el.hidden) return false; const r = el.getBoundingClientRect(); return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; };
 
   /* ---------- sidebar ---------- */
   function buildSidebar() {
