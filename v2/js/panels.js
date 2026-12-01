@@ -131,7 +131,7 @@
       if (phase === 0) {
         if (d < 6) return;
         document.body.classList.add('dragging');
-        if (!HP.motion()) return detach(ev);
+        if (!HP.motion() || HP.prefs.get('dropEffect') === false) return detach(ev); // calm mode / water-drop off: plain bubble, no liquid pull
         phase = 1; goo = gooPull(src, e);
       }
       if (phase === 1) { const q = pt(ev), out = goo.out(q.x, q.y); if (out < PULL) return goo.move(q.x, q.y, out / PULL); return detach(ev); } // (goo.move draws once a frame)
@@ -491,7 +491,7 @@
   // so the chosen language's dictionary (js/i18n/) is loaded before anything is drawn
   Pn.langMenu = () => {
     const b = [...document.querySelectorAll('#tb-seller, #tb-more')].find((e) => e.offsetParent), r = b ? b.getBoundingClientRect() : { right: innerWidth - 10, bottom: 48 };
-    HP.menu(r.right - 250, r.bottom + 4, [{ head: t('Language', 'Sprog') }].concat(HP.LANGS.map(([code, name]) => ({ label: name, on: code === HP.lang(), fn: () => { if (code === HP.lang()) return; HP.setLang(code); HP.leaving = true; location.reload(); } }))), b);
+    HP.menu(r.right - 250, r.bottom + 4, [{ head: t('Language', 'Sprog') }].concat(HP.LANGS.map(([code, name]) => ({ label: name, on: code === HP.lang(), fn: () => { if (code === HP.lang()) return; HP.prefs.set('language', code); HP.setLang(code); HP.leaving = true; location.reload(); } }))), b); // remembered for this seller
   };
   // the shop's sellers on this PC, for one-click switching from the avatar menu (and ⋯ on tablets)
   const initials = (nm) => (nm || '').split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase() || '?';
@@ -2275,13 +2275,50 @@
           h('button.btn', { onclick: () => { LS.set('admin', false); HP.emit('admin'); HP.emit('catalog'); drawAdmin(); } }, t('Leave admin mode', 'Forlad admin-tilstand'))));
     }
     drawAdmin();
+
+    /* Behaviour: the seller's own on/off settings (per salesman, not per shop). Every toggle reads HP.prefs live at the moment its
+       feature runs, so a change takes effect on the next drag/click with no redraw. The two motion sub-toggles dim when the master
+       Animations switch is off, so this pane redraws itself on change. */
+    const behPane = h('.beh-pane');
+    const drawBeh = () => {
+      behPane.textContent = '';
+      const anim = HP.prefs.get('animations') !== false;
+      const row = (key, label, hint, opt) => {
+        const dim = opt && opt.needsAnim && !anim;
+        const sw = Pn.switch(HP.prefs.get(key) !== false, (v) => { HP.prefs.set(key, v); if (opt && opt.redraw) drawBeh(); }, dim);
+        return h('.pref-row' + (dim ? '.dim' : ''), null, h('.pref-txt', null, h('span', null, label), hint ? h('small', null, hint) : null), sw);
+      };
+      behPane.append(
+        h('h4', null, t('Canvas', 'Lærred')),
+        row('alignGuides', t('Alignment guides', 'Justeringslinjer'), t('Snap cards into line and show guide lines as you drag.', 'Fastgør kort på linje og vis hjælpelinjer, mens du trækker.')),
+        row('snap', t('Snap to grid', 'Fastgør til gitter'), t('Keep cards on a tidy grid. Off lets you place them freely.', 'Hold kort på et pænt gitter. Fra lader dig placere dem frit.')),
+        h('h4', null, t('Motion', 'Bevægelse')),
+        row('animations', t('Animations', 'Animationer'), t('Opening, folding, lifting and wire motion. Off is calmer and a little faster.', 'Åbning, foldning, løft og kabelbevægelse. Fra er roligere og lidt hurtigere.'), { redraw: true }),
+        row('cardLift', t('Lift cards while dragging', 'Løft kort under træk'), t('Cards rise off the canvas while you move them.', 'Kort hæver sig fra lærredet, mens du flytter dem.'), { needsAnim: true }),
+        row('dropEffect', t('Water-drop drag from the list', 'Vanddråbe-træk fra listen'), t('Products pull out of the list like a drop of water.', 'Produkter trækkes ud af listen som en vanddråbe.'), { needsAnim: true }),
+        h('h4', null, t('Language', 'Sprog')),
+        h('.pref-row', null, h('.pref-txt', null, h('span', null, t('Language', 'Sprog')), h('small', null, t('Remembered for you on every computer you sign in to.', 'Husket for dig på hver computer, du logger ind på.'))),
+          (() => { const sel = h('select.pref-lang', null, ...HP.LANGS.map(([c, n]) => { const o = h('option', { value: c }, n); if (c === HP.lang()) o.selected = true; return o; }));
+            sel.onchange = () => { const c = sel.value; if (c === HP.lang()) return; HP.prefs.set('language', c); HP.setLang(c); HP.leaving = true; location.reload(); }; return sel; })()),
+        HP.seller() ? null : h('small.muted', null, t('You are not signed in as a seller, so these are kept for this computer until you do.', 'Du er ikke logget ind som sælger, så disse gemmes for denne computer, indtil du gør.')));
+    };
+    drawBeh();
+
     const closeSettings = HP.modal({ title: t('Settings', 'Indstillinger'), size: 'md', onClose: () => { if (HP.isAdmin()) saveGh(); },
       body: [h('h3', null, t('Shop account', 'Butikskonto')), Pn.shopForm(HP.shop(), () => HP.toast(t('Shop details saved', 'Butiksoplysninger gemt'), { kind: 'ok' })),
         h('.row', null, h('span.muted', null, t('Signed in as shop ', 'Logget ind som butik ') + HP.shop() + '.'), h('button.link', { onclick: () => { closeSettings(); Pn.switchShop(); } }, t('Switch shop', 'Skift butik'))),
         h('h3', null, t('Seller', 'Sælger')), HP.seller() ? Pn.sellerForm(HP.seller().no, () => HP.toast(t('Seller saved', 'Sælger gemt'), { kind: 'ok' })) : '',
         h('.row', null, h('button.link', { onclick: () => { closeSettings(); Pn.switchSeller(); } }, t('Switch seller', 'Skift sælger'))),
         HP.statsNotice && HP.config.analytics && HP.config.analytics.umami ? h('p.muted.stats-note', null, HP.statsNotice()) : null,
+        h('h3', null, t('Behaviour', 'Opførsel')), behPane,
         h('h3', null, 'Admin'), adminPane] });
+  };
+
+  /* a small on/off switch bound to a callback (used by the Behaviour settings) */
+  Pn.switch = (on, onchange, disabled) => {
+    const inp = h('input', { type: 'checkbox', role: 'switch' }); inp.checked = !!on; if (disabled) inp.disabled = true;
+    inp.onchange = () => onchange(inp.checked);
+    return h('label.switch' + (disabled ? '.off' : ''), null, inp, h('span.sw-track', null, h('span.sw-thumb')));
   };
 
   /* ---------- shop account (stored in this browser; printed in the A4 footer) ---------- */

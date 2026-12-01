@@ -106,7 +106,7 @@
   HP.reducedMotion = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   /* Motion helpers (2026-11-30): things that open also close with a short fade, and things that fold open or shut change height
      smoothly. All of it is skipped on a "reduce motion" system (and where the browser has no Web Animations). */
-  HP.motion = () => !HP.reducedMotion() && typeof Element.prototype.animate === 'function';
+  HP.motion = () => !HP.reducedMotion() && (!HP.prefs || HP.prefs.get('animations') !== false) && typeof Element.prototype.animate === 'function';
   HP.EASE = 'cubic-bezier(.2, .8, .2, 1)';
   // fade an element out (by default also shrinking it a little), then remove it; clicks go through it meanwhile
   HP.leave = (el, ms, kf, done) => {
@@ -747,4 +747,48 @@
   HP.seller = () => { const s = LS.get('sellers', {})[LS.get('seller', '')]; return s && s.shop === HP.shop() ? s : null; };
   HP.saveSeller = (s) => { const all = LS.get('sellers', {}); all[s.no] = s; LS.set('sellers', all); LS.set('seller', s.no); HP.emit('doc'); HP.emit('seller'); };
   HP.removeSeller = (no) => { const all = LS.get('sellers', {}); delete all[no]; LS.set('sellers', all); if (LS.get('seller', '') === no) LS.del('seller'); };
+
+  /* ---------- per-seller preferences (2026-12-01) ----------
+     Every setting and its default is declared once in PREF_DEFS. The app reads settings only through HP.prefs.get / .set and never
+     touches storage directly, so the store can move from this browser to a backend later without changing a single caller.
+     Each seller's settings are kept apart (prefs.<sellerNo>, or prefs._device before anyone signs in) as { v, updatedAt, values }:
+     the sellerNo key and the updatedAt stamp are what a server will sync on (last-write-wins, newest updatedAt), and v lets future
+     versions migrate old blobs. Only departures from the default are stored, so new defaults reach everyone and the blob stays small. */
+  const PREF_DEFS = (HP.PREF_DEFS = {
+    alignGuides: { def: true, group: 'canvas' }, // smart alignment guides while dragging cards
+    snap: { def: true, group: 'canvas' }, // snap cards to the grid (off = free placement)
+    animations: { def: true, group: 'motion' }, // the open/close, fold, lift, water-drop and wire motion (off = calmer and faster)
+    cardLift: { def: true, group: 'motion' }, // cards lift off the canvas while dragged
+    dropEffect: { def: true, group: 'motion' }, // the water-drop pull when a product is dragged in from the list
+    language: { def: '', group: 'general' }, // '' = follow the browser; else a code from HP.LANGS, applied for this seller
+  });
+  const prefsStore = { // the one place that knows where settings live; swap these two for a backend adapter later
+    key: (seller) => 'prefs.' + (seller || '_device'),
+    load: (seller) => LS.get(prefsStore.key(seller), null),
+    save: (seller, blob) => LS.set(prefsStore.key(seller), blob),
+  };
+  let prefsCache = null, prefsSeller;
+  const loadPrefs = () => { prefsSeller = (HP.seller() && HP.seller().no) || null; const b = prefsStore.load(prefsSeller); prefsCache = (b && b.values) || {}; };
+  HP.prefs = {
+    get(k) { if (!prefsCache) loadPrefs(); const v = prefsCache[k]; return v === undefined ? (PREF_DEFS[k] ? PREF_DEFS[k].def : undefined) : v; },
+    set(k, v) {
+      if (!prefsCache) loadPrefs();
+      if (PREF_DEFS[k] && v === PREF_DEFS[k].def) delete prefsCache[k]; else prefsCache[k] = v; // store only what differs from the default
+      prefsStore.save(prefsSeller, { v: 1, updatedAt: Date.now(), values: prefsCache });
+      HP.emit('prefs', k);
+    },
+    all() { if (!prefsCache) loadPrefs(); const o = {}; Object.keys(PREF_DEFS).forEach((k) => (o[k] = HP.prefs.get(k))); return o; },
+    reset() { prefsCache = {}; prefsStore.save(prefsSeller, { v: 1, updatedAt: Date.now(), values: {} }); HP.emit('prefs'); },
+  };
+  /* Language is held per seller like any other setting, but the i18n dictionary is loaded once by index.html at boot (from LS 'lang'),
+     so applying a different language means a single reload. LS 'lang' is just the boot cache; the seller's pref is the source of truth.
+     We reconcile at startup (after main calls HP.startLangPref) and whenever a seller signs in, and only reload when it truly differs. */
+  let langReady = false;
+  HP.applyLangPref = () => {
+    const p = HP.prefs.get('language');
+    if (langReady && p && known(p) && p !== lang && !HP.leaving) { HP.leaving = true; HP.setLang(p); location.reload(); return true; }
+    return false;
+  };
+  HP.startLangPref = () => { langReady = true; HP.applyLangPref(); }; // called once by main after boot
+  HP.on('seller', () => { loadPrefs(); HP.emit('prefs'); HP.applyLangPref(); }); // a different seller signs in: load their settings, match their language
 })();

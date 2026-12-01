@@ -594,7 +594,7 @@
     if (busy) liftRaf = requestAnimationFrame(liftTick);
   }
   function liftTo(it, tgt) {
-    if (it.kind !== 'product' || !HP.motion()) return;
+    if (it.kind !== 'product' || !HP.motion() || HP.prefs.get('cardLift') === false) return; // seller can turn the lift-off effect off
     if (!lifts.has(it.id)) lifts.set(it.id, { s: 1, ty: 0, r: 0, vs: 0, vty: 0, vr: 0 });
     lifts.get(it.id).tgt = tgt;
     if (!liftRaf) liftRaf = requestAnimationFrame(liftTick);
@@ -1080,6 +1080,7 @@
   const pageAt = (cx) => { const d = store.doc; for (let j = 0; j < d.pages; j++) { const r = pageRect(j); if (cx < r.x + r.w + GAP / 2) return j; } return d.pages - 1; };
   // nudge the group so an edge/centre lands on a candidate line within the threshold; returns the shift and what to draw
   function alignSnap(group, draw) {
+    if (HP.prefs.get('alignGuides') === false) { if (draw) clearGuides(); return { dx: 0, dy: 0 }; } // seller turned guides off
     if (!group.length || group.some((i) => !GUIDE_KIND[i.kind])) { if (draw) clearGuides(); return { dx: 0, dy: 0 }; }
     const SNAP = Math.min(16, Math.max(3, 6 / view.z)), { vx, hy } = alignCands(group), box = groupBox(group);
     const pick = (anchors, cands) => { let best = null; anchors.forEach((a) => cands.forEach((c) => { const d = c.v - a; if (Math.abs(d) <= SNAP && (!best || Math.abs(d) < Math.abs(best.d))) best = { d, c }; })); return best; };
@@ -1101,7 +1102,9 @@
     const DUP_KIND = { product: 1, text: 1, mark: 1, run: 1, zone: 1 }, altDup = e.altKey && group.some((i) => DUP_KIND[i.kind]);
     // while dragging, the cards follow the pointer exactly (no jumping from grid point to grid point); on release they settle
     // onto the grid with a short ease, the wires following frame by frame
-    const snapOf = (i) => (i.kind === 'mark' || i.kind === 'run' ? snap5 : i.kind === 'plan' ? snapGrid : snap);
+    // CI markup (mark/run) and the floor plan keep their fine grid for accuracy; product cards follow the seller's snap pref
+    const gridOff = HP.prefs.get('snap') === false, free = (v) => Math.round(v);
+    const snapOf = (i) => (i.kind === 'mark' || i.kind === 'run' ? snap5 : i.kind === 'plan' ? snapGrid : gridOff ? free : snap);
     const place = (i) => { const el = els.get(i.id); if (el) { el.style.left = i.x + 'px'; el.style.top = i.y + 'px'; } };
     // the cards being moved go on top of all others (the last moved is the topmost); the floor plan and rooms stay underneath
     let raised = false, before = null;

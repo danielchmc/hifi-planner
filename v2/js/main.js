@@ -64,6 +64,7 @@
     // a customer's link (#t=…, from the QR code on a printed proposal): the proposal read only, without logging in
     const tv = /^#[tq]=(.+)$/.exec(location.hash); if (tv) return HP.cover.viewer(tv[1]); // #q= is the same link from the QR code
     HP.panels.login(() => {
+      if (HP.startLangPref()) return; // the signed-in seller prefers another language: reload into it before building
       HP.panels.build(document.getElementById('app'));
       HP.share.openFromHash();
       window.addEventListener('hashchange', () => HP.share.openFromHash());
