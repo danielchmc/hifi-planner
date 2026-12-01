@@ -532,7 +532,7 @@ Each seller keeps their own on/off settings, remembered **per salesman, not per 
 
 ## Proposal language for the customer (Send til kunden)
 
-The **Send til kunden** modal has an **In English / På engelsk** toggle (hidden when the app itself is already in English). Off, the customer gets the proposal in the app's local language; on, in English. The choice covers everything the customer sees — their online page, the printed PDF cover, and the QR code.
+The **Send til kunden** modal has a small **DA | EN** switch at the right of the green "Til kunden" line (the left side shows the app's own language code — DA, NB, SV …; hidden when the app itself is in English). It always opens on the app's language — the choice is deliberately not remembered, so English is a per-proposal decision. It covers everything the customer sees: their online page, the printed PDF cover and the QR code.
 
 - The chosen code is stamped onto the proposal as `doc.cv.l` (by `stamp()` in `cover.js`), so it travels inside the `#t=` / `#q=` link. `HP.share.customerUrl` reads `cv.l` (falling back to the seller's app language) and adds `?l=<code>` when it isn't Danish; the customer viewer already applies `?l=` via `HP.useLang`.
 - The printed cover is rendered in the chosen language with `withLang(code, () => build(...))` — a temporary `HP.useLang` that restores the seller's own language straight after (the A4 body pages are product cards and stay language-neutral).
@@ -540,11 +540,11 @@ The **Send til kunden** modal has an **In English / På engelsk** toggle (hidden
 
 ## Floating tool dock (bottom of the canvas)
 
-A Figma-style pill floats at the bottom-centre of the canvas (`buildToolDock` in `panels.js`):
+A Figma-style pill floats at the bottom-centre of the **window** (`buildToolDock` in `panels.js`; `position: fixed`, 18 px above the tab strip), so it stays put when the product sidebar or the side panel opens or closes:
 
 **Produkter** │ **Select · Text · CI mode · Price list** │ **Connect all · Centre on page · Fit** │ **Undo · Redo** │ **Card size (with %) · Side panel** │ **Related products · Send to the customer**
 
-- **Produkter** (speaker icon) shows or hides the product sidebar. On desktop the sidebar now folds away (`Pn.sidebar()`, sliding its left margin so the canvas widens with it); open/closed is remembered per seller (`HP.prefs` key `sidebar`, not shown in Settings). On screens up to 1024 px it stays the slide-over drawer. `Pn.sidebarOpen()` reports the state and `'sidebar'` is emitted on change. Typing to search and the tour open it when needed.
+- **Produkter** (the orange HiFi badge from the favicon, drawn as an inline SVG cropped from `assets/logo.svg`) shows or hides the product sidebar. On desktop the sidebar now folds away (`Pn.sidebar()`, sliding its left margin so the canvas widens with it); open/closed is remembered per seller (`HP.prefs` key `sidebar`, not shown in Settings). On screens up to 1024 px it stays the slide-over drawer. `Pn.sidebarOpen()` reports the state and `'sidebar'` is emitted on change. Typing to search and the tour open it when needed.
 - **Select** is the resting mode; it lights up when no tool is active and cancels any tool (as does Esc).
 - **Text** is a tool (Alt+T, or T in the dock / top bar): press and drag on the canvas to set where the text box goes and how big; a plain click drops a standard 240×90 box. Afterwards it's back to Select with the cursor in the title. Pressing it again puts the tool down. It is `tool.type === 'text'` and shares the rectangle drag with the CI Room tool (`C.addTextBox`). The right-click *Add text here* still drops a box instantly.
 - **CI mode** no longer has a strip across the top of the canvas. Switching it on folds a second row out of the dock — CI tag, the symbols, Room / Cable / Scale, Finish run (while drawing a run), mark size, legend, floor plan, remove plan, and exit. The dock is anchored at the bottom, so it grows upward: the main tools lift and the CI tools appear underneath. The fold is a width/height FLIP animation (skipped when animations are off).

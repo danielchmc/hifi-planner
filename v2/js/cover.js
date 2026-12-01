@@ -97,12 +97,17 @@
     };
     const withCover = tog(LS.get('cover', true), 'qr', t('Cover with QR code', 'Forside med QR-kode'), t('Cover page first, with the total and a QR code that opens the proposal on the customer’s phone', 'Forside først, med totalen og en QR-kode, der åbner tilbuddet på kundens mobil'));
     const withRel = tog(LS.get('coverRel', true), 'package', t('Related products', 'Relaterede produkter'), t('Show related products on the customer’s page', 'Vis relaterede produkter på kundens side'));
-    // the customer's proposal in the app's local language or English (off = local, on = English). Hidden when the app is already English.
+    /* the customer's language: a small DA|EN switch in the "For the customer" line. It always starts on the app's own language (the
+       choice is not remembered) and covers the customer's page, the PDF cover and the QR code. Hidden when the app is already English. */
     const localCode = HP.lang(), localName = (HP.LANGS.find((x) => x[0] === localCode) || ['da', 'Dansk'])[1], canEN = localCode !== 'en';
-    const inEnglish = canEN ? tog(LS.get('coverLang', '') === 'en', 'globe', t('In English', 'På engelsk'),
-      t('Give the customer the proposal in English instead of ' + localName + ' — their page, the PDF and the QR code.', 'Giv kunden tilbuddet på engelsk i stedet for ' + localName + ' — deres side, PDF\'en og QR-koden.')) : null;
-    const propLang = () => (inEnglish && inEnglish.checked ? 'en' : localCode);
-    const st = () => { LS.set('coverRel', withRel.checked); if (inEnglish) LS.set('coverLang', inEnglish.checked ? 'en' : localCode); stamp(name.value.trim(), withRel.checked, propLang()); };
+    let propCode = localCode;
+    const langSeg = canEN ? h('.langseg', { role: 'radiogroup', 'aria-label': t('The customer\'s language', 'Kundens sprog'),
+      title: t('The customer\'s language: their page, the PDF and the QR code', 'Kundens sprog: deres side, PDF\'en og QR-koden') },
+      [localCode, 'en'].map((c) => h('button', { type: 'button', role: 'radio', data: { c }, title: c === 'en' ? 'English' : localName, onclick: () => { if (propCode === c) return; propCode = c; paintLang(); qrStale(); } }, c.toUpperCase()))) : null;
+    const paintLang = () => langSeg && langSeg.querySelectorAll('button').forEach((b) => { const on = b.dataset.c === propCode; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
+    paintLang();
+    const propLang = () => propCode;
+    const st = () => { LS.set('coverRel', withRel.checked); stamp(name.value.trim(), withRel.checked, propLang()); };
     const go = async () => {
       LS.set('cover', withCover.checked); close();
       await HP.checkCatalogue(true); // the newest prices, if a newer catalogue is out since the page was opened
@@ -152,13 +157,12 @@
       HP.stat('QR-kode forstørret');
     };
     const qrStale = () => { if (!qrShown || qrBox.classList.contains('stale')) return; qrBox.classList.add('stale'); if (againBtn) againBtn.textContent = t('Changed above: make it again', 'Ændret ovenfor: lav den igen'); };
-    name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale); if (inEnglish) inEnglish.addEventListener('click', qrStale);
+    name.addEventListener('input', qrStale); withRel.addEventListener('click', qrStale);
     const drafts = d.items.some((i) => i.kind === 'product' && HP.catalog.draft.products[i.pid]);
     const close = HP.modal({ title: t('Send to the customer', 'Send til kunden'), size: 'md', body: h('.form.send', null,
-      h('.share-who.customer', null, icon('user', 15), h('b', null, t('For the customer', 'Til kunden')), h('span', null, t('read only, on any phone, no login', 'kun visning, på enhver mobil, uden login'))),
+      h('.share-who.customer', null, icon('user', 15), h('b', null, t('For the customer', 'Til kunden')), h('span', null, t('read only, on any phone, no login', 'kun visning, på enhver mobil, uden login')), langSeg),
       h('label', null, t('Customer', 'Kunde'), name),
       h('.togs', { role: 'group', 'aria-label': t('Include', 'Medtag') }, withCover, withRel),
-      canEN ? h('.togs.togs-lang', { role: 'group', 'aria-label': t('Language', 'Sprog') }, inEnglish) : null,
       // old prices: campaign prices are off, and the seller should check the till
       HP.pricesGuarded() ? h('.note-box.warn', null, icon('warn', 15), h('span', null, t('The prices are {} old (read {}), so campaign prices are not shown. Check the prices in the till before you promise them.', 'Priserne er {} gamle (hentet {}), så kampagnepriser vises ikke. Tjek priserne i kassen, før du lover dem.').replace('{}', HP.pricesAgeText()).replace('{}', HP.pricesStamp()))) : null,
       // a reminder: the proposal has price adjustments (e.g. a colleague's link or an older proposal)

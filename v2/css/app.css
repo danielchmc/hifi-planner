@@ -1935,12 +1935,16 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .switch input:focus-visible + .sw-track { outline: 2px solid var(--accent); outline-offset: 2px; }
 .switch input:disabled + .sw-track { background: color-mix(in srgb, var(--fg) 12%, transparent); }
 
-/* v6.1 (2026-12-01): the "In English" language choice in Send til kunden sits on its own full-width row under the include toggles */
-.togs.togs-lang { grid-template-columns: 1fr; margin-top: -4px; }
+/* v6.1 (2026-12-01; v6.5 made it a small DA|EN switch): the customer's language, right-aligned in the "Til kunden" line of Send til kunden */
+.share-who .langseg { margin-left: auto; flex: none; display: inline-flex; padding: 2px; gap: 1px; border-radius: 7px; background: color-mix(in srgb, currentColor 10%, transparent); }
+.langseg button { height: 22px; min-width: 30px; padding: 0 7px; border: 0; border-radius: 5px; background: none; color: inherit; opacity: .6; font: 700 10.5px var(--ui); letter-spacing: .05em; cursor: pointer; transition: background .13s, opacity .13s; }
+.langseg button:hover { opacity: .9; }
+.langseg button.on { background: var(--panel); opacity: 1; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.langseg button:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
 
 /* v6.2 (2026-12-01): the floating tool dock (js/panels.js buildToolDock) — a Figma-style pill at the bottom of the canvas */
-#tooldock { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 30; display: flex; flex-direction: column; align-items: center;
-  max-width: calc(100% - 24px); padding: 5px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
+#tooldock { position: fixed; left: 50%; bottom: calc(51px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 30; /* pinned to the middle of the window (18 px above the 33 px tab strip), so it doesn't move when a side panel opens or closes */ display: flex; flex-direction: column; align-items: center;
+  max-width: calc(100vw - 24px); padding: 5px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
   border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); box-sizing: border-box; }
 #tooldock.folding { overflow: hidden; }
 .td-row { display: flex; align-items: center; gap: 3px; max-width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: none; }
@@ -1989,3 +1993,7 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 #tooldock.folding .td-hint { display: none; }
 .marquee.text-draw, .text-draw { border: 1.5px dashed var(--accent) !important; background: color-mix(in srgb, var(--accent) 6%, transparent) !important; border-radius: 6px; }
 @media (pointer: coarse) { .td-i { height: 42px; min-width: 42px; } .td-symbtn svg { width: 22px; height: 22px; } }
+
+/* v6.5 (2026-12-01): Produkter in the dock carries the HiFi badge from the favicon */
+.td-hifi .td-sym svg { width: 25px; height: 16px; border-radius: 2px; display: block; }
+.td-hifi.on { background: color-mix(in srgb, #b84232 13%, transparent); }
