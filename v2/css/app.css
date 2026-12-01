@@ -1889,3 +1889,11 @@ html[data-theme="dark"] .dom-tag.d-d { color: #8fb0f0; }
 /* v5.5 (2026-12-01): several wires selected: the count on the selection bar, and a line in the cable picker */
 #selbar .sb-count { display: inline-flex; align-items: center; height: 30px; padding: 0 10px; font: 600 12px var(--ui); color: var(--panel); border-right: 1px solid color-mix(in srgb, var(--panel) 25%, transparent); white-space: nowrap; }
 .multiline { display: flex; align-items: center; gap: 6px; width: 100%; color: var(--accent); font-size: 12.5px; }
+
+/* v5.6 (2026-12-01): a product card picked up lifts off the canvas: a deeper, softer shadow (it grows, rises and leans in JS: liftTo
+   in js/canvas.js); set down, the shadow eases back */
+.item.k-product { transition: box-shadow .2s var(--ease-out); }
+.item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 0, 0, .06), 0 10px 18px rgba(0, 0, 0, .11), 0 24px 44px rgba(0, 0, 0, .14); cursor: grabbing; }
+.item.k-product.lifting .card { cursor: grabbing; }
+html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 0, 0, .3), 0 12px 22px rgba(0, 0, 0, .4), 0 26px 48px rgba(0, 0, 0, .45); }
+@media (prefers-reduced-motion: reduce) { .item.k-product { transition: none; } }

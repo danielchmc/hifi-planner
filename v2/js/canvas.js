@@ -539,6 +539,8 @@
     let g = geom.get(it.id);
     const el = els.get(it.id);
     if (!g && el) {
+      const lifted = el.style.scale || el.style.rotate || el.style.translate, keep = lifted && [el.style.translate, el.style.rotate, el.style.scale];
+      if (lifted) { el.style.translate = el.style.rotate = el.style.scale = ''; } // measured flat, not while lifted
       const s = it.kind === 'product' ? cardScale() : 1;
       g = { w: el.offsetWidth * s, h: el.offsetHeight * s, p: {}, x: {} };
       // each port: the centre of its dot, measured on screen relative to the card and divided by the zoom, so borders, fractions of a
@@ -554,13 +556,55 @@
         else g.p[k] = (pe.offsetTop + pe.offsetHeight / 2) * s;
       });
       geom.set(it.id, g);
+      if (lifted) [el.style.translate, el.style.rotate, el.style.scale] = keep;
     }
     return g || { w: 0, h: 0, p: {} };
+  }
+  /* ---------- lifting a card off the canvas (2026-12-01) ----------
+     A product card picked up grows a little (4 %), rises a few units and casts a deeper, softer shadow; while it moves it leans a
+     little in the direction it is going (up to 3°, from the pointer's speed), and when it stops it straightens. Let go, it settles
+     back onto the canvas with a slight give. Everything turns about the card's middle, and the wires stay on the ports: a port's
+     place is worked out the same way (liftPt), so they lean and rise with it. Springs, per card; off with "reduce motion". */
+  const lifts = new Map(); let liftRaf = 0;
+  function liftPt(it, qx, qy) { // where a point of a card (units from its corner) is on the canvas while the card is lifted
+    const L = lifts.get(it.id); if (!L) return [qx, qy];
+    const g = measure(it), cx = g.w / 2, cy = g.h / 2, a = (L.r * Math.PI) / 180, c = Math.cos(a), s = Math.sin(a);
+    const dx = (qx - cx) * L.s, dy = (qy - cy) * L.s;
+    return [cx + dx * c - dy * s, cy + dx * s + dy * c + L.ty];
+  }
+  function liftApply(it) {
+    const el = els.get(it.id), L = lifts.get(it.id); if (!el) return;
+    if (!L) { el.style.translate = el.style.rotate = el.style.scale = ''; return; }
+    const [x0, y0] = liftPt(it, 0, 0); // the card's corner: translate, then turn and scale about the corner (the transform origin)
+    el.style.translate = x0 + 'px ' + y0 + 'px'; el.style.rotate = L.r.toFixed(2) + 'deg'; el.style.scale = L.s.toFixed(4);
+  }
+  function liftTick() {
+    liftRaf = 0; let busy = false;
+    lifts.forEach((L, id) => {
+      const it = store.item(id); if (!it) return lifts.delete(id);
+      const T = L.tgt; let err = 0;
+      [['s', 'vs', 0.22, 0.62], ['ty', 'vty', 0.22, 0.62], ['r', 'vr', 0.16, 0.7]].forEach(([k, v, kk, damp]) => {
+        L[v] = L[v] * damp + (T[k] - L[k]) * kk; L[k] += L[v]; err = Math.max(err, Math.abs(T[k] - L[k]) * (k === 's' ? 100 : 1), Math.abs(L[v]) * (k === 's' ? 100 : 1));
+      });
+      if (T.done && err < 0.02) { lifts.delete(id); liftApply(it); return; }
+      if (!T.done || err >= 0.02) busy = true;
+      liftApply(it);
+    });
+    renderWires(); placeBar();
+    if (busy) liftRaf = requestAnimationFrame(liftTick);
+  }
+  function liftTo(it, tgt) {
+    if (it.kind !== 'product' || !HP.motion()) return;
+    if (!lifts.has(it.id)) lifts.set(it.id, { s: 1, ty: 0, r: 0, vs: 0, vty: 0, vr: 0 });
+    lifts.get(it.id).tgt = tgt;
+    if (!liftRaf) liftRaf = requestAnimationFrame(liftTick);
   }
   function portPos(itemId, side, key) {
     const it = store.item(itemId); if (!it) return null;
     const g = measure(it), k = side + ':' + key, y = g.p[k];
-    return y == null ? null : { x: it.x + (g.x && g.x[k] != null ? g.x[k] : side === 'in' ? 0 : g.w), y: it.y + y };
+    if (y == null) return null;
+    const [qx, qy] = liftPt(it, g.x && g.x[k] != null ? g.x[k] : side === 'in' ? 0 : g.w, y); // lifted: where the port has gone with the card
+    return { x: it.x + qx, y: it.y + qy };
   }
   const portDef = (itemId, side, key) => { const it = store.item(itemId), p = it && cat.get(it.pid); return p && (p[side] || []).find((x) => x.key === key); };
   function connInfo(c) {
@@ -994,15 +1038,20 @@
     // one cable card dragged onto a wire goes on that connection (and the card goes away), as from the product list
     const cablePid = group.length === 1 && it.kind === 'product' && (cat.get(it.pid) || {}).cable ? it.pid : null;
     const lit = () => wiresSvg && wiresSvg.querySelectorAll('.wire.drop-cable').forEach((x) => x.classList.remove('drop-cable'));
+    let lastX = e.clientX, lastT = performance.now(), vx = 0;
     drag(e, (ev, dx, dy) => {
       if (!raised) raise();
-      group.forEach((i, k) => { i.x = start[k][0] + dx / view.z; i.y = start[k][1] + dy / view.z; place(i); const el = els.get(i.id); if (el) el.classList.add('lifting'); });
+      const now = performance.now(), dt = Math.max(8, now - lastT); vx = vx * 0.6 + ((ev.clientX - lastX) / dt) * 0.4; lastX = ev.clientX; lastT = now; // px per ms
+      const lean = Math.max(-3, Math.min(3, vx * 2.2));
+      group.forEach((i, k) => { i.x = start[k][0] + dx / view.z; i.y = start[k][1] + dy / view.z; place(i); const el = els.get(i.id); if (el) el.classList.add('lifting'); liftTo(i, { s: 1.04, ty: -5, r: group.length === 1 ? lean : 0 }); });
+      clearTimeout(group._still); group._still = setTimeout(() => group.forEach((i) => lifts.has(i.id) && liftTo(i, { s: 1.04, ty: -5, r: 0 })), 90); // stopped: it straightens
       renderWires(); placeBar();
       if (cablePid) { lit(); const c = wireAt(ev.clientX, ev.clientY), g = c && wiresSvg.querySelector('.wire[data-id="' + c.id + '"]'); if (g) g.classList.add('drop-cable'); }
     }, (ev, moved, aborted) => {
       const onWire = cablePid && moved && !aborted ? wireAt(ev.clientX, ev.clientY) : null;
       if (cablePid) lit();
-      group.forEach((i) => { const el = els.get(i.id); if (el) el.classList.remove('lifting'); });
+      clearTimeout(group._still);
+      group.forEach((i) => { const el = els.get(i.id); if (el) el.classList.remove('lifting'); if (lifts.has(i.id)) liftTo(i, { s: 1, ty: 0, r: 0, done: true }); }); // set down
       if (onWire) {
         if (before) store.doc.items = before; // the order before raising, so Undo gives the card back where it was
         store.doc.items = store.doc.items.filter((i) => i.id !== it.id); store.sel = new Set();
