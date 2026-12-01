@@ -1937,3 +1937,27 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 
 /* v6.1 (2026-12-01): the "In English" language choice in Send til kunden sits on its own full-width row under the include toggles */
 .togs.togs-lang { grid-template-columns: 1fr; margin-top: -4px; }
+
+/* v6.2 (2026-12-01): the floating tool dock (js/panels.js buildToolDock) — a Figma-style pill at the bottom of the canvas */
+#tooldock { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 30; display: flex; align-items: center; gap: 3px;
+  max-width: calc(100% - 24px); padding: 5px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line);
+  border-radius: 13px; box-shadow: 0 6px 24px -8px rgba(0,0,0,.35), 0 2px 6px -2px rgba(0,0,0,.2); backdrop-filter: blur(8px); overflow-x: auto; scrollbar-width: none; }
+#tooldock::-webkit-scrollbar { display: none; }
+#main.ci-on #tooldock { bottom: 18px; } /* CI bar is at the top, so the dock stays put */
+@media print { #tooldock { display: none !important; } }
+.td-i { flex: none; height: 38px; min-width: 38px; padding: 0 9px; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  border: 0; border-radius: 9px; background: none; color: var(--fg); cursor: pointer; transition: background .13s ease, color .13s ease, transform .08s ease; }
+.td-i .ic { flex: none; }
+.td-i:hover { background: color-mix(in srgb, var(--fg) 9%, transparent); }
+.td-i:active { transform: translateY(1px); }
+.td-i.on { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent); }
+.td-i.accent { background: var(--accent); color: var(--accent-fg); }
+.td-i.accent:hover { background: color-mix(in srgb, var(--accent) 86%, #000); }
+.td-i:disabled { opacity: .36; pointer-events: none; }
+.td-i.td-wide { padding: 0 8px; }
+.td-pct { font: 600 12px var(--ui); min-width: 34px; text-align: left; }
+.td-sep { flex: none; width: 1px; align-self: stretch; margin: 5px 3px; background: var(--line); }
+.td-related { position: relative; }
+.td-badge { position: absolute; top: 2px; right: 2px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 8px; background: var(--accent); color: #fff;
+  font: 700 10px var(--ui); display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+@media (max-width: 760px) { #tooldock { justify-content: flex-start; } }

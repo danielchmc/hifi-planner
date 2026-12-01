@@ -537,3 +537,12 @@ The **Send til kunden** modal has an **In English / På engelsk** toggle (hidden
 - The chosen code is stamped onto the proposal as `doc.cv.l` (by `stamp()` in `cover.js`), so it travels inside the `#t=` / `#q=` link. `HP.share.customerUrl` reads `cv.l` (falling back to the seller's app language) and adds `?l=<code>` when it isn't Danish; the customer viewer already applies `?l=` via `HP.useLang`.
 - The printed cover is rendered in the chosen language with `withLang(code, () => build(...))` — a temporary `HP.useLang` that restores the seller's own language straight after (the A4 body pages are product cards and stay language-neutral).
 - Nothing about the customer is stored on their device; `cv.l` only sets which dictionary the read-only page loads.
+
+## Floating tool dock (bottom of the canvas)
+
+A Figma-style pill floats at the bottom-centre of the canvas (`buildToolDock` in `panels.js`), holding the most-used tools from the top bar and the global right-click actions so the seller reaches them without going to the top: **Select, Products, Add text, CI mode, Price list | Connect all, Centre on page, Fit | Undo, Redo | Card size (with %), Side panel | Related products, Send to the customer**.
+
+- It carries **global** tools only. The per-selection actions (replace, variant, duplicate, delete) keep their own bar next to the selected item, so nothing is shown in two places.
+- **Data-driven:** every button is one `mk({...})` line in the `items` array — add, remove or reorder there and the dock follows. A `.accent` class makes a button solid orange; `caret: true` adds a dropdown chevron; `badge: true` adds the little count bubble.
+- **Live state** (`refresh()`) updates on the `doc`, `sel`, `stamp`, `prices` and `layers` events: Select lights up when no mark/line tool is active, CI and Price list show their on/off state, the side-panel button follows `body.rp-on`, Undo/Redo disable when there's nothing to undo/redo, Connect-all disables below two visible products, the card-size button shows the current %, and the Related-products badge shows how many connections still need a cable.
+- It is hidden in print and never built on the read-only customer view. It sits 18 px above the Excel-style project tabs.

@@ -691,12 +691,70 @@
     return bar;
   }
 
+  /* ---------- floating tool dock (2026-12-01) ----------
+     A Figma-style pill at the bottom of the canvas with the most-used tools from the top bar and the canvas right-click menu, so the
+     seller reaches them without going to the top. Global tools only — the per-selection actions (replace, variant, duplicate, delete)
+     keep their own bar next to the selected item. Data-driven: each entry is one line below; add or remove one and the dock follows.
+     State (which tool is active, prices/CI on, undo/redo available, the card-size %, the related-products count) refreshes on the
+     'doc', 'sel', 'stamp', 'prices' and 'layers' events. */
+  function buildToolDock() {
+    const C = () => HP.canvas;
+    const selecting = () => !C().stamp() && !C().tool(); // not placing a mark or drawing a line: the plain Select mode
+    const scaleTxt = h('span.td-pct');
+    const mk = (o) => h('button.td-i' + (o.cls || ''), { id: o.id, type: 'button', title: o.tip + (o.key ? ' · ' + o.key : ''), 'aria-label': o.tip, onclick: (e) => o.fn(e) },
+      icon(o.ic, o.sz || 18), o.extra || null, o.caret ? icon('down', 10) : null, o.badge ? h('span.td-badge', { hidden: true }) : null);
+    const sep = () => h('i.td-sep');
+    const scaleMenu = (btn) => { const r = btn.getBoundingClientRect(), S = [0.6, 0.8, 1, 1.25]; // opens upward (HP.menu clamps to the viewport)
+      HP.menu(r.left, r.top, [{ el: Pn.scaleStepper() }, 'sep',
+        ...S.map((v) => ({ label: Math.round(v * 100) + '%', on: Math.abs((store.doc.cardScale || 1) - v) < 0.001, fn: () => C().setCardScale(v, true) })),
+        'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }], btn); };
+    const items = [
+      mk({ id: 'td-select', ic: 'pointer', tip: t('Select', 'Markér'), fn: () => { C().stopTool(true); C().stopStamp(true); HP.emit('stamp'); } }),
+      mk({ id: 'td-products', ic: 'plus', cls: '.accent', tip: t('Products', 'Produkter'), fn: () => Pn.drawer() }),
+      mk({ id: 'td-text', ic: 'text', tip: t('Add text', 'Tilføj tekst'), key: 'Alt+T', fn: () => C().addText() }),
+      mk({ id: 'td-ci', ic: 'plan', tip: t('CI mode (marks on a floor plan)', 'CI-tilstand (mærker på en plantegning)'), fn: () => C().setCI(!store.doc.ci) }),
+      mk({ id: 'td-prices', ic: 'tag', tip: t('Price list', 'Prisliste'), key: 'F3', fn: () => C().togglePrices() }),
+      sep(),
+      mk({ id: 'td-connect', ic: 'wand', tip: t('Connect products automatically', 'Forbind produkter automatisk'), key: 'Alt+W', fn: () => C().autoConnect() }),
+      mk({ id: 'td-centre', ic: 'maximize', tip: t('Centre the system on the page', 'Centrér systemet på siden'), key: 'Shift+2', fn: () => C().centerAll() }),
+      mk({ id: 'td-fit', ic: 'fit', tip: t('Fit to window', 'Tilpas til vindue'), key: 'Shift+1', fn: () => C().fit() }),
+      sep(),
+      mk({ id: 'td-undo', ic: 'undo', tip: t('Undo', 'Fortryd'), key: 'Ctrl+Z', fn: () => store.undo() }),
+      mk({ id: 'td-redo', ic: 'redo', tip: t('Redo', 'Annuller fortryd'), key: 'Ctrl+Y', fn: () => store.redo() }),
+      sep(),
+      mk({ id: 'td-scale', ic: 'scale', cls: '.td-wide', caret: true, extra: scaleTxt, tip: t('Card size', 'Kortstørrelse'), fn: (e) => scaleMenu(e.currentTarget) }),
+      mk({ id: 'td-panel', ic: 'panel-right', tip: t('Side panel (overview, prices, send)', 'Sidepanel (oversigt, priser, send)'), key: 'Alt+1', fn: () => Pn.rpanel() }),
+      sep(),
+      mk({ id: 'td-related', ic: 'package', cls: '.td-related', badge: true, tip: t('Related products', 'Relaterede produkter'), fn: () => HP.complete.open() }),
+      mk({ id: 'td-send', ic: 'send', cls: '.accent', tip: t('Send to the customer', 'Send til kunden'), key: 'Ctrl+P', fn: () => HP.cover.dialog() }),
+    ];
+    const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, items);
+    const refresh = () => {
+      const q = (id) => dock.querySelector('#' + id), d = store.doc;
+      q('td-select').classList.toggle('on', selecting());
+      q('td-ci').classList.toggle('on', !!d.ci);
+      q('td-prices').classList.toggle('on', C().hasPrices());
+      q('td-panel').classList.toggle('on', document.body.classList.contains('rp-on'));
+      q('td-undo').disabled = !store.canUndo();
+      q('td-redo').disabled = !store.canRedo();
+      q('td-connect').disabled = d.items.filter((i) => i.kind === 'product' && !i.hid).length < 2;
+      q('td-centre').disabled = !d.items.length;
+      scaleTxt.textContent = Math.round((d.cardScale || 1) * 100) + '%';
+      const miss = (HP.complete && HP.complete.missing && HP.complete.missing()) || 0, bdg = q('td-related').querySelector('.td-badge');
+      if (bdg) { bdg.textContent = miss || ''; bdg.hidden = !miss; }
+    };
+    ['doc', 'sel', 'stamp', 'prices', 'layers'].forEach((ev) => HP.on(ev, refresh));
+    setTimeout(refresh);
+    return dock;
+  }
+
   Pn.build = (root) => {
     const main = h('#main');
     // the project tabs sit under the drawing, like the sheet tabs in Excel (2026-11-30; first above it)
     root.append(buildTopbar(), h('#body', null, buildSidebar(), h('#workcol', null, main, buildTabs())));
     HP.canvas.init(main);
     main.prepend(buildCIBar()); // docked above the canvas
+    main.append(buildToolDock()); // the floating tool pill at the bottom of the canvas
     // the right panel: open unless closed last time (on small screens it floats over the canvas and starts closed)
     setTimeout(() => Pn.rpanel(LS.get('rpanel', LS.get('layersShown', true)) && !matchMedia('(max-width: 1100px)').matches));
   };
