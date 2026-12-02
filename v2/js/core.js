@@ -748,7 +748,15 @@
   HP.saveShop = (p) => { const all = HP.shops(); all[p.no] = p; LS.set('shops', all); HP.emit('doc'); };
   // Sellers (staff logins, 5-7 digits) are kept per browser and belong to a shop: { "44240": { no, name, shop } }
   HP.sellerRe = /^\d{5,7}$/;
-  HP.sellers = (shop) => Object.values(LS.get('sellers', {})).filter((s) => !shop || s.shop === shop).sort((a, b) => a.name.localeCompare(b.name));
+  /* sellers in the order they joined (2026-12-02; was alphabetical), so a colleague joining never moves anyone's place or number key
+     in the switcher. Each seller carries `joined` (ms). Sellers saved before this get one, once, in the order they were shown then
+     (by name), so nobody's number changes on the day this arrives. */
+  HP.sellers = (shop) => {
+    const all = LS.get('sellers', {}), list = Object.values(all);
+    const old = list.filter((x) => !x.joined).sort((a, b) => a.name.localeCompare(b.name));
+    if (old.length) { old.forEach((x, i) => { all[x.no].joined = i + 1; }); LS.set('sellers', all); } // 1, 2, 3 …: before anyone who joins from now on
+    return Object.values(all).filter((x) => !shop || x.shop === shop).sort((a, b) => (a.joined - b.joined) || a.name.localeCompare(b.name));
+  };
   HP.seller = () => { const s = LS.get('sellers', {})[LS.get('seller', '')]; return s && s.shop === HP.shop() ? s : null; };
   /* each seller has their own colour, used on the seller button and in the switcher, so being on someone else's profile is visible
      at a glance. 2026-12-02: no two sellers of a shop share a colour. A seller's colour is picked once — the one their number
@@ -776,7 +784,7 @@
     return map[no];
   };
   HP.sellerColor = (no) => (no ? SELLER_HUES[hueFor(String(no))] : SELLER_HUES[0]);
-  HP.saveSeller = (s) => { const all = LS.get('sellers', {}); all[s.no] = s; LS.set('sellers', all); LS.set('seller', s.no); HP.emit('doc'); HP.emit('seller'); };
+  HP.saveSeller = (s) => { const all = LS.get('sellers', {}); s = Object.assign({}, s, { joined: (all[s.no] && all[s.no].joined) || s.joined || Date.now() }); all[s.no] = s; /* keeps their place when edited */ LS.set('sellers', all); LS.set('seller', s.no); HP.emit('doc'); HP.emit('seller'); };
   HP.removeSeller = (no) => { const all = LS.get('sellers', {}); delete all[no]; LS.set('sellers', all); if (LS.get('seller', '') === no) LS.del('seller');
     const hues = LS.get('sellerHues', {}); if (no in hues) { delete hues[no]; LS.set('sellerHues', hues); } }; // their colour is free again
 
