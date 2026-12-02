@@ -750,6 +750,10 @@
   HP.sellerRe = /^\d{5,7}$/;
   HP.sellers = (shop) => Object.values(LS.get('sellers', {})).filter((s) => !shop || s.shop === shop).sort((a, b) => a.name.localeCompare(b.name));
   HP.seller = () => { const s = LS.get('sellers', {})[LS.get('seller', '')]; return s && s.shop === HP.shop() ? s : null; };
+  /* each seller has their own colour (picked from their number), used on the seller button and in the switcher, so being on someone
+     else's profile is visible at a glance. Ten hues that hold white initials and stay apart from each other and from the HiFi orange. */
+  const SELLER_HUES = ['#2f6fdb', '#1f9d74', '#8a4bd6', '#c27c0e', '#0e8fa8', '#c2417f', '#4f6b2a', '#3d4fc2', '#8a5a2b', '#6b6f78'];
+  HP.sellerColor = (no) => { let n = 0; for (const c of String(no || '')) n = (n * 31 + c.charCodeAt(0)) >>> 0; return SELLER_HUES[n % SELLER_HUES.length]; };
   HP.saveSeller = (s) => { const all = LS.get('sellers', {}); all[s.no] = s; LS.set('sellers', all); LS.set('seller', s.no); HP.emit('doc'); HP.emit('seller'); };
   HP.removeSeller = (no) => { const all = LS.get('sellers', {}); delete all[no]; LS.set('sellers', all); if (LS.get('seller', '') === no) LS.del('seller'); };
 
@@ -766,6 +770,7 @@
     cardLift: { def: true, group: 'motion' }, // cards lift off the canvas while dragged
     dropEffect: { def: true, group: 'motion' }, // the water-drop pull when a product is dragged in from the list
     language: { def: '', group: 'general' }, // '' = follow the browser; else a code from HP.LANGS, applied for this seller
+    stillYou: { def: true, group: 'seller' }, // after 20 minutes away, the seller button asks "Still you?" (shared shop PCs)
     sidebar: { def: true, group: 'state' }, // the product sidebar is open (desktop); toggled by Produkter, not shown in Settings
   });
   const prefsStore = { // the one place that knows where settings live; swap these two for a backend adapter later

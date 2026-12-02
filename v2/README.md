@@ -553,3 +553,10 @@ A Figma-style pill floats at the bottom-centre of the **window** (`buildToolDock
 - **Related products** (puzzle icon: the pieces that complete the system) carries a badge with the number of connections still missing a cable.
 - **The top bar no longer repeats them** (2026-12-02): it keeps the proposal — logo, File, History, the name with its saved/unsaved/price chips, Admin and the seller menu (⋯ on narrow screens, which still lists everything). The tour's steps for card size, text/prices/CI, the side panel and Send point at the dock buttons.
 - It carries **global** tools only; per-selection actions keep their bar next to the selected item. Every button is one `mk({...})` line — add, remove or reorder there. `refresh()` runs on `doc`, `sel`, `stamp`, `prices`, `layers` and `sidebar`. Hidden in print, never built on the customer view.
+
+## Seller button and switcher
+
+The seller is shown top right as a pill in **their own colour** (`HP.sellerColor(no)`, ten hues picked from the seller number) with initials and first name, so being on someone else's profile is obvious at a glance. It stays visible on tablets (avatar + first name) and phones (avatar only).
+
+- **Switching** (`Pn.sellerSwitcher`): click the pill or press **Alt+S**. The shop's sellers on this PC show as tiles in their colours with a number; click one, or press **1–9**. *Anden…* logs in another seller number. Help, Language, Theme and Settings sit below. Switching shows *Logget ind som …* and the pill gives a small pop.
+- **"Still you?"** (`Pn.stillYou`): after 20 minutes with no mouse or keyboard, the pill pulses and reads *Stadig Daniel?*; the next person to touch the PC gets a message with a *Skift sælger* button. It clears when the switcher is opened or another seller is picked. Per-seller setting `stillYou` (Settings › Behaviour › Sælger).

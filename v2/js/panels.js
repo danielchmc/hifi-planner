@@ -538,7 +538,64 @@
     HP.loginNoticeShown = shown;
     HP.toast(t('Signed in as ', 'Logget ind som ') + x.name, { kind: 'ok' });
   };
-  const dropAt = (btn, items, right) => { const r = btn.getBoundingClientRect(); HP.menu(right ? r.right - 250 : r.left, r.bottom + 4, items, btn); };
+  const dropAt = (btn, items, right) => { const r = btn.getBoundingClientRect(); return HP.menu(right ? r.right - 250 : r.left, r.bottom + 4, items, btn); };
+
+  /* ---------- the seller switcher (2026-12-02) ----------
+     Click the seller button (or Alt+S): the shop's sellers on this PC as big tiles in their own colours, each with a number key, so
+     switching is one click or one key (1–9). Below them: Another seller…, then Help, Language, Theme and Settings. Opening it also
+     answers the "Still you?" prompt. */
+  const firstName = (nm) => ((nm || '').trim().split(/\s+/)[0] || '');
+  Pn.sellerSwitcher = (anchor) => {
+    anchor = anchor || document.getElementById('tb-seller') || document.getElementById('tb-more');
+    if (!anchor) return;
+    Pn.stillYou(false);
+    const cur = HP.seller(), list = HP.sellers(HP.shop()), sp = HP.shopProfile();
+    let close = () => {};
+    const pick = (x) => { close(); if (!cur || x.no !== cur.no) Pn.useSeller(x); };
+    const tiles = list.map((x, i) => h('button.sw-tile' + (cur && x.no === cur.no ? '.on' : ''), { type: 'button',
+      title: x.name + ' · ' + x.no + (i < 9 ? ' (' + (i + 1) + ')' : ''), onclick: () => pick(x) },
+      h('span.sw-av', null, h('b', null, initials(x.name))), h('span.sw-nm', null, firstName(x.name)), i < 9 ? h('kbd.sw-k', null, String(i + 1)) : null,
+      cur && x.no === cur.no ? h('span.sw-ok', null, icon('check', 11)) : null));
+    tiles.forEach((el, i) => el.style.setProperty('--sc', HP.sellerColor(list[i].no))); // each seller in their own colour
+    tiles.push(h('button.sw-tile.sw-add', { type: 'button', title: t('Another seller: log in with a seller number', 'Anden sælger: log ind med et sælgernummer'), onclick: () => { close(); Pn.switchSeller(); } },
+      h('span.sw-av', null, icon('user-plus', 16)), h('span.sw-nm', null, t('Another…', 'Anden…'))));
+    const grid = h('.sw-grid', null, tiles);
+    const r = anchor.getBoundingClientRect();
+    close = HP.menu(Math.max(6, r.right - 312), r.bottom + 6, [
+      { head: sp.name ? t('Who is selling? · ', 'Hvem sælger? · ') + sp.name : t('Who is selling?', 'Hvem sælger?') },
+      { el: grid }, 'sep', ...userItems().filter((x) => !x.head)], anchor);
+    const m = document.getElementById('ctxmenu'); if (m) m.classList.add('sw-menu');
+    // 1–9 picks a seller while the switcher is open
+    const keys = (e) => {
+      if (!grid.isConnected || !m || m._shut) return window.removeEventListener('keydown', keys, true);
+      const n = /^Digit([1-9])$/.exec(e.code); if (!n || e.ctrlKey || e.metaKey || e.altKey) return;
+      const x = list[+n[1] - 1]; if (!x) return;
+      e.preventDefault(); e.stopPropagation(); pick(x);
+    };
+    window.addEventListener('keydown', keys, true);
+    setTimeout(() => { const on = grid.querySelector('.sw-tile.on') || grid.querySelector('.sw-tile'); if (on) on.focus({ preventScroll: true }); });
+  };
+
+  /* "Still you?": on a shared shop PC, after 20 minutes with no mouse or keyboard the seller button starts asking (a soft pulse and
+     "Still Daniel?"), and the next person to touch the PC gets a message with Switch seller. It stays until the switcher is opened or
+     another seller is picked. Per-seller setting stillYou (Settings › Behaviour). */
+  const IDLE_MS = 20 * 60 * 1000;
+  let lastAct = Date.now(), asking = false, toldAsk = false;
+  Pn.stillYou = (on) => {
+    asking = !!on; if (!on) toldAsk = false;
+    const b = document.getElementById('tb-seller'); if (!b) return;
+    b.classList.toggle('ask', asking); b.classList.toggle('pulse', asking && HP.motion());
+    const s = HP.seller(), nm = b.querySelector('.tb-sname');
+    if (nm) nm.textContent = asking && s ? t('Still ', 'Stadig ') + firstName(s.name) + '?' : s ? firstName(s.name) : t('Log in', 'Log ind');
+  };
+  const touched = () => {
+    lastAct = Date.now();
+    if (asking && !toldAsk) { toldAsk = true; const s = HP.seller();
+      HP.toast(t('Is this still ', 'Er det stadig ') + (s ? s.name : '') + '?', { ms: 9000, action: { label: t('Switch seller', 'Skift sælger'), fn: () => Pn.sellerSwitcher() } }); }
+  };
+  window.addEventListener('pointerdown', touched, { capture: true, passive: true });
+  window.addEventListener('keydown', touched, { capture: true, passive: true });
+  setInterval(() => { if (!asking && HP.seller() && HP.prefs.get('stillYou') !== false && Date.now() - lastAct > IDLE_MS) Pn.stillYou(true); }, 30000);
 
   /* everything in the top bar, as one menu, for phones */
   function moreMenu(btn) {
@@ -583,7 +640,9 @@
        to the tool dock at the bottom (buildToolDock); the top bar keeps the proposal: File, History, the name and its status, Admin and
        the seller. On narrow screens ⋯ (moreMenu) still lists everything. */
     const adminN = h('i.tb-dot'), admin = h('button.tb-i.tb-menu#tb-admin', { 'aria-haspopup': 'menu', title: t('Admin: product editor, statistics, publish', 'Admin: produkt-editor, statistik, udgiv'), onclick: (e) => dropAt(e.currentTarget, adminItems(), true) }, icon('shield', 17), h('span.tl', null, 'Admin'), adminN, icon('down', 11));
-    const avIni = h('b'), avatar = h('span.tb-av', null, avIni), seller = h('button.tb-i.tb-menu#tb-seller', { 'aria-haspopup': 'menu', onclick: (e) => dropAt(e.currentTarget, [...sellerItems(), ...userItems().filter((x) => !x.head)], true) }, avatar, icon('down', 11));
+    // the seller button: the seller's colour, initials and first name, so who is logged in can't be missed; click (or Alt+S) to switch
+    const avIni = h('b'), avatar = h('span.tb-av', null, avIni), sname = h('span.tb-sname');
+    const seller = h('button.tb-seller#tb-seller', { type: 'button', 'aria-haspopup': 'menu', onclick: (e) => Pn.sellerSwitcher(e.currentTarget) }, avatar, sname, icon('down', 11));
     const file = dropBtn('tb-file', t('File', 'Filer'), fileItems, { tip: t('The proposal: new, projects, share, print, price adjustments', 'Tilbuddet: nyt, projekter, del, print, prisjusteringer') });
     // the Prisjusteringer chip: shown while the proposal has price adjustments; click edits them, × clears them (Undo in the toast)
     const ppTxt = h('span.ppc-t'), ppChip = h('.tb-pp#tb-pp', { hidden: true },
@@ -616,7 +675,12 @@
         h('button.tb-i#tb-more', { title: t('More', 'Mere'), onclick: (e) => moreMenu(e.currentTarget) }, icon('more', 17))));
     const drawSeller = () => {
       const s = HP.seller(), ini = initials(s && s.name);
-      avIni.textContent = ini; seller.title = (s ? s.name + ' · ' + s.no + '. ' : '') + t('Switch seller, help, language, theme, settings', 'Skift sælger, hjælp, sprog, tema, indstillinger');
+      avIni.textContent = ini; seller.title = (s ? s.name + ' · ' + s.no + '. ' : '') + t('Switch seller (Alt+S), help, language, theme, settings', 'Skift sælger (Alt+S), hjælp, sprog, tema, indstillinger');
+      seller.style.setProperty('--sc', s ? HP.sellerColor(s.no) : 'var(--muted)');
+      sname.textContent = s ? firstName(s.name) : t('Log in', 'Log ind');
+      Pn.stillYou(false); // a seller was just picked (or the page opened): nothing to ask
+      if (seller.isConnected && HP.motion() && drawSeller.done) seller.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.08)' }, { transform: 'scale(1)' }], { duration: 360, easing: HP.EASE });
+      drawSeller.done = true;
       const sp = HP.shopProfile(); shopCrumb.textContent = sp.name ? sp.name : HP.shop() ? t('Shop ', 'Butik ') + HP.shop() : ''; shopCrumb.hidden = !shopCrumb.textContent;
     };
     drawSeller(); HP.on('seller', drawSeller);
@@ -2400,6 +2464,8 @@
         row('animations', t('Animations', 'Animationer'), t('Opening, folding, lifting and wire motion. Off is calmer and a little faster.', 'Åbning, foldning, løft og kabelbevægelse. Fra er roligere og lidt hurtigere.'), { redraw: true }),
         row('cardLift', t('Lift cards while dragging', 'Løft kort under træk'), t('Cards rise off the canvas while you move them.', 'Kort hæver sig fra lærredet, mens du flytter dem.'), { needsAnim: true }),
         row('dropEffect', t('Water-drop drag from the list', 'Vanddråbe-træk fra listen'), t('Products pull out of the list like a drop of water.', 'Produkter trækkes ud af listen som en vanddråbe.'), { needsAnim: true }),
+        h('h4', null, t('Seller', 'Sælger')),
+        row('stillYou', t('Ask "Still you?" after 20 minutes away', 'Spørg "Stadig dig?" efter 20 minutter væk'), t('On a shared shop PC, the seller button asks whether you are still the one logged in.', 'På en delt butiks-PC spørger sælgerknappen, om det stadig er dig, der er logget ind.')),
         h('h4', null, t('Language', 'Sprog')),
         h('.pref-row', null, h('.pref-txt', null, h('span', null, t('Language', 'Sprog')), h('small', null, t('Remembered for you on every computer you sign in to.', 'Husket for dig på hver computer, du logger ind på.'))),
           (() => { const sel = h('select.pref-lang', null, ...HP.LANGS.map(([c, n]) => { const o = h('option', { value: c }, n); if (c === HP.lang()) o.selected = true; return o; }));

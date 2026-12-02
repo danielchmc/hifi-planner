@@ -431,7 +431,7 @@ html { -webkit-text-size-adjust: 100%; touch-action: manipulation; }
 @media (max-width: 1024px) {
   #tb-drawer, #tb-more { display: inline-flex; }
   #tb-drawer .ic { stroke-width: 2.2; }
-  .brandmark, .tb-crumb, #tb-view, #tb-filegrp, #tb-sellergrp, #tb-admingrp, #tb-complete, #topbar .tb-right > .tb-sep, #topbar .tb-left > .tb-sep { display: none !important; }
+  .brandmark, .tb-crumb, #tb-view, #tb-filegrp, #tb-admingrp, #tb-complete, #topbar .tb-right > .tb-sep, #topbar .tb-left > .tb-sep { display: none !important; }
   #topbar { padding-top: env(safe-area-inset-top); box-sizing: content-box; grid-template-columns: auto minmax(0, 1fr) auto; }
   #topbar .tb-mid { justify-content: flex-start; padding-left: 6px; }
 
@@ -2002,3 +2002,33 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 /* v6.5 (2026-12-01): Produkter in the dock carries the HiFi badge from the favicon */
 .td-hifi .td-sym svg { width: 25px; height: 16px; border-radius: 2px; display: block; }
 .td-hifi.on { background: color-mix(in srgb, #b84232 13%, transparent); }
+
+/* v6.6 (2026-12-02): the seller button — in the seller's own colour, with first name, always visible (also on tablets and phones);
+   it opens the switcher (Pn.sellerSwitcher; Alt+S). After 20 minutes away it asks "Stadig Daniel?" with a soft pulse. */
+#tb-seller.tb-seller { --sc: var(--muted); height: 34px; display: inline-flex; align-items: center; gap: 8px; padding: 0 9px 0 4px; border-radius: 999px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--sc) 40%, var(--line)); background: color-mix(in srgb, var(--sc) 9%, var(--panel)); color: var(--fg);
+  font: 600 13px var(--ui); transition: background .14s, border-color .14s, box-shadow .2s; }
+#tb-seller.tb-seller:hover, #tb-seller.tb-seller[aria-expanded="true"] { background: color-mix(in srgb, var(--sc) 17%, var(--panel)); border-color: color-mix(in srgb, var(--sc) 65%, var(--line)); }
+#tb-seller.tb-seller:focus-visible { outline: 2px solid var(--sc); outline-offset: 2px; }
+#tb-seller .tb-av { width: 26px; height: 26px; background: var(--sc); color: #fff; font-size: 10.5px; }
+#tb-seller .tb-sname { max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#tb-seller > .ic:last-child { opacity: .55; margin-left: -2px; }
+#tb-seller.ask { border-color: var(--sc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sc) 25%, transparent); }
+#tb-seller.ask.pulse { animation: sellerAsk 1.8s ease-in-out infinite; }
+@keyframes sellerAsk { 0%, 100% { box-shadow: 0 0 0 2px color-mix(in srgb, var(--sc) 30%, transparent); } 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--sc) 10%, transparent); } }
+@media (max-width: 1024px) { #tb-sellergrp { display: inline-flex !important; } }
+@media (max-width: 700px) { #tb-seller .tb-sname, #tb-seller > .ic:last-child { display: none; } #tb-seller.tb-seller { padding: 0 3px; } }
+/* the switcher */
+#ctxmenu.sw-menu { width: 312px; max-width: calc(100vw - 12px); }
+.sw-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 4px 6px 6px; }
+.sw-tile { --sc: var(--muted); position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 11px 4px 9px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel); color: var(--fg); cursor: pointer; font: 600 12.5px var(--ui); transition: background .12s, border-color .12s, transform .08s; }
+.sw-tile:hover, .sw-tile:focus-visible { background: color-mix(in srgb, var(--sc) 10%, var(--panel)); border-color: color-mix(in srgb, var(--sc) 55%, var(--line)); outline: none; }
+.sw-tile:active { transform: translateY(1px); }
+.sw-tile.on { border-color: var(--sc); background: color-mix(in srgb, var(--sc) 12%, var(--panel)); box-shadow: inset 0 0 0 1px var(--sc); }
+.sw-av { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--sc); color: #fff; font: 700 13px/1 var(--ui); }
+.sw-av b { display: block; font: inherit; text-box: trim-both cap alphabetic; }
+.sw-nm { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 2px; }
+.sw-k { position: absolute; top: 5px; left: 6px; font: 600 9.5px var(--mono); color: var(--muted); }
+.sw-ok { position: absolute; top: 5px; right: 5px; width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; background: var(--sc); color: #fff; }
+.sw-add { border-style: dashed; color: var(--muted); } .sw-add .sw-av { background: var(--panel2); color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); }

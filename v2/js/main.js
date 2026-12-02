@@ -32,6 +32,7 @@
     if (e.altKey && !mod) {
       const c = e.code, act = {
         KeyK: () => HP.katalog.open(), // the Katalog (K in both languages)
+        KeyS: () => HP.panels.sellerSwitcher(), // Skift sælger (S for seller / sælger) (2026-12-02)
         KeyW: () => C.autoConnect(), // Forbind automatisk: the selected products, or all (W for wire)
         KeyT: () => C.textTool(), // Alt+T: the Text tool (drag out the box)
         KeyN: () => HP.panels.newTab(), // Nyt projekt: a new tab (2026-11-30)
