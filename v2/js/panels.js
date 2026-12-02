@@ -2140,7 +2140,8 @@
       rows.forEach((r, i) => {
         const it = r.it, p = r.p, sel = r.ids.every((id) => store.sel.has(id));
         const v = p && !r.mark && HP.variantOf(p, it), key = p && !r.mark ? C().rowKeyOf(it) : p ? p.id + '|' : '', pr = key && priceOfKey.get(key);
-        const thumb = r.html ? h('span.ly-mk', { html: r.html }) : p ? HP.imgEl((HP.imagesOf(p, it) || [])[0] || (p.img || [])[0] || '', 'thumb') : icon(r.ic, 15);
+        // no product photos here (2026-12-02): rows stay compact; marks and the other kinds keep their small icon
+        const thumb = r.html ? h('span.ly-mk', { html: r.html }) : p ? null : icon(r.ic, 14);
         const row = h('.ly-row' + (sel ? '.sel' : '') + (r.other ? '.other' : '') + (p && p.gone ? '.gone' : '') + (it.np ? '.np' : '') + (r.ids.every((id) => store.item(id).hid) ? '.hid' : ''), { data: { i: String(i) }, draggable: false },
           h('span.ly-grip', { title: t('Drag to change what lies on top', 'Træk for at ændre, hvad der ligger øverst') }, '⋮⋮'),
           h('span.ly-th', null, thumb),
