@@ -2044,3 +2044,33 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 #rpanel .ly-th, #rpanel .ly-row.other .ly-th { width: 18px; height: 18px; background: none; box-shadow: none; display: flex; align-items: center; justify-content: center; color: var(--muted); }
 #rpanel .ly-row .icon-btn.sm { width: 24px; height: 24px; }
 #rpanel .ly-mk { width: 18px; height: 18px; } #rpanel .ly-mk svg { width: 16px; height: 16px; }
+
+/* v6.8 (2026-12-02): BC-tilbud (test) — js/bc.js */
+.bc-pane { display: flex; flex-direction: column; gap: 14px; }
+.bc-mode { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 9px 12px; border-radius: 9px; background: var(--tint); color: var(--fg); font-size: 13px; }
+.bc-mode .ic { flex: none; margin-top: 2px; color: var(--accent); }
+.bc-head { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.bc-head label { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.bc-head label > span { font: 600 10.5px var(--ui); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.bc-head b { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 30px; }
+.bc-cust { height: 30px; padding: 0 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); color: var(--fg); font: 13px var(--mono); min-width: 0; }
+.bc-seg { align-self: flex-start; color: var(--fg); background: color-mix(in srgb, var(--fg) 7%, transparent); }
+.bc-seg button { height: 26px; font-size: 11.5px; letter-spacing: 0; text-transform: none; padding: 0 9px; }
+.bc-checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.bc-checks li { display: flex; gap: 8px; align-items: flex-start; padding: 6px 10px; border-radius: 8px; font-size: 12.5px; line-height: 1.4; background: var(--panel2); color: var(--fg); }
+.bc-checks li .ic { flex: none; margin-top: 2px; }
+.bc-checks li.error { background: color-mix(in srgb, #f05252 10%, var(--panel)); } .bc-checks li.error .ic { color: #e03e3e; }
+.bc-checks li.warn { background: color-mix(in srgb, #e8a13a 12%, var(--panel)); } .bc-checks li.warn .ic { color: #c98414; }
+.bc-checks li.info .ic { color: var(--muted); } .bc-checks li.ok .ic { color: var(--ok); }
+.bc-lines { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.bc-lines th { text-align: left; font: 600 10.5px var(--ui); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.bc-lines td { padding: 7px 8px; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); vertical-align: top; }
+.bc-lines .n { text-align: right; white-space: nowrap; } .bc-lines .mono { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.bc-lines tr.bad td { background: color-mix(in srgb, #f05252 7%, transparent); }
+.bc-lines tr.bc-total td { font-weight: 600; border-bottom: 0; }
+.bc-sum { margin: -4px 0 0; color: var(--muted); font-size: 12.5px; text-align: right; }
+.bc-status { display: flex; gap: 7px; align-items: center; margin: 0; font-size: 12.5px; color: var(--ok); }
+.bc-status.changed { color: #c98414; }
+.bc-json summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+.bc-json pre { margin: 8px 0 0; max-height: 280px; overflow: auto; padding: 10px 12px; border-radius: 8px; background: var(--panel2); font: 11.5px/1.5 var(--mono); white-space: pre; }
+@media (max-width: 760px) { .bc-head { grid-template-columns: 1fr 1fr; } }

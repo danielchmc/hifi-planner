@@ -497,6 +497,7 @@
     return [
       { label: t('Product Editor', 'Produkt-editor'), icon: 'edit', fn: () => HP.editor.open() },
       { label: t('Statistics', 'Statistik'), icon: 'chart', fn: () => Pn.stats() },
+      { label: t('BC quote (test)', 'BC-tilbud (test)'), icon: 'send', note: 'Business Central', fn: () => HP.bc.open() }, // js/bc.js (2026-12-02)
       n ? 'sep' : null,
       n ? { label: t('Publish', 'Udgiv') + ' (' + n + ')', icon: 'cloud', accent: true, note: t('to all shops', 'til alle butikker'), fn: () => HP.editor.publish() } : null,
     ].filter(Boolean);
