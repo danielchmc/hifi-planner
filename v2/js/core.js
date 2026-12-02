@@ -750,12 +750,35 @@
   HP.sellerRe = /^\d{5,7}$/;
   HP.sellers = (shop) => Object.values(LS.get('sellers', {})).filter((s) => !shop || s.shop === shop).sort((a, b) => a.name.localeCompare(b.name));
   HP.seller = () => { const s = LS.get('sellers', {})[LS.get('seller', '')]; return s && s.shop === HP.shop() ? s : null; };
-  /* each seller has their own colour (picked from their number), used on the seller button and in the switcher, so being on someone
-     else's profile is visible at a glance. Ten hues that hold white initials and stay apart from each other and from the HiFi orange. */
-  const SELLER_HUES = ['#2f6fdb', '#1f9d74', '#8a4bd6', '#c27c0e', '#0e8fa8', '#c2417f', '#4f6b2a', '#3d4fc2', '#8a5a2b', '#6b6f78'];
-  HP.sellerColor = (no) => { let n = 0; for (const c of String(no || '')) n = (n * 31 + c.charCodeAt(0)) >>> 0; return SELLER_HUES[n % SELLER_HUES.length]; };
+  /* each seller has their own colour, used on the seller button and in the switcher, so being on someone else's profile is visible
+     at a glance. 2026-12-02: no two sellers of a shop share a colour. A seller's colour is picked once — the one their number
+     points at, or the next free one if a colleague already has it — and remembered (LS 'sellerHues', seller number → palette index),
+     so nobody's colour changes when a new seller joins. Ten hues that are clearly apart from each other and from the HiFi orange;
+     an 11th seller in one shop shares with whoever has the fewest. (When accounts move to a backend, the index goes with the seller.) */
+  const SELLER_HUES = ['#2f6fdb', '#1f9d74', '#8a4bd6', '#c27c0e', '#0e8fa8', '#c2417f', '#5b7a1f', '#1f3f8f', '#8a5a2b', '#555b66'];
+  //                    blue       green      purple     amber      teal       magenta    olive      navy       brown      graphite
+  const hueHash = (no) => { let n = 0; for (const c of String(no || '')) n = (n * 31 + c.charCodeAt(0)) >>> 0; return n % SELLER_HUES.length; };
+  const hueFor = (no) => {
+    const map = LS.get('sellerHues', {});
+    if (map[no] != null && SELLER_HUES[map[no]]) return map[no];
+    const me = (LS.get('sellers', {}))[no], shop = me ? me.shop : HP.shop();
+    // give every seller of this shop who has no colour yet one, in number order, so the result is the same on every run
+    const mates = HP.sellers(shop).map((x) => x.no); if (!mates.includes(no)) mates.push(no);
+    mates.sort((a, b) => String(a).localeCompare(String(b), undefined, { numeric: true })).forEach((m) => {
+      if (map[m] != null && SELLER_HUES[map[m]]) return;
+      const count = SELLER_HUES.map(() => 0); mates.forEach((o) => { if (o !== m && map[o] != null) count[map[o]]++; });
+      const pref = hueHash(m), N = SELLER_HUES.length;
+      let pick = -1; for (let k = 0; k < N; k++) { const i = (pref + k) % N; if (!count[i]) { pick = i; break; } }
+      if (pick < 0) pick = count.indexOf(Math.min(...count)); // more sellers than colours: share with the least used
+      map[m] = pick;
+    });
+    LS.set('sellerHues', map);
+    return map[no];
+  };
+  HP.sellerColor = (no) => (no ? SELLER_HUES[hueFor(String(no))] : SELLER_HUES[0]);
   HP.saveSeller = (s) => { const all = LS.get('sellers', {}); all[s.no] = s; LS.set('sellers', all); LS.set('seller', s.no); HP.emit('doc'); HP.emit('seller'); };
-  HP.removeSeller = (no) => { const all = LS.get('sellers', {}); delete all[no]; LS.set('sellers', all); if (LS.get('seller', '') === no) LS.del('seller'); };
+  HP.removeSeller = (no) => { const all = LS.get('sellers', {}); delete all[no]; LS.set('sellers', all); if (LS.get('seller', '') === no) LS.del('seller');
+    const hues = LS.get('sellerHues', {}); if (no in hues) { delete hues[no]; LS.set('sellerHues', hues); } }; // their colour is free again
 
   /* ---------- per-seller preferences (2026-12-01) ----------
      Every setting and its default is declared once in PREF_DEFS. The app reads settings only through HP.prefs.get / .set and never
