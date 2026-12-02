@@ -223,7 +223,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 44,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -355,48 +355,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENNHEISER AMBEO Plus leverer en varm, detaljeret og kraftfuld lyd, der løfter tv, film og musik markant, med imponerende bas selv uden subwoofer. Immersiv lyd fra fronten, overbevisende 3D-effekter og særdeles tydelig dialog skaber biografstemning i et kompakt og elegant design. Opsætning og stabilitet i daglig brug kan dog være ujævn, da appnedbrud, forbindelsesproblemer og lejlighedsvise opstartsforsinkelser forhindrer en helt fejlfri oplevelse.",
+   "summary": "SENNHEISER AMBEO Plus leverer et varmt, slagkraftigt og omsluttende lydbillede med usædvanligt dyb bas, tydelige dialoger og imponerende musikgengivelse, ofte uden subwoofer. AMBEO-behandlingen skaber en overbevisende biograflignende lyd og forbedrer TV-lyden markant, selv om surroundeffekterne bagfra er begrænsede sammenlignet med et komplet højttalersystem. Opsætning og daglig betjening er som regel enkel, men problemer med app, forbindelse, opstart og opdateringer forhindrer en konsekvent fejlfri oplevelse for nogle enheder.",
    "headlines": {
-    "rich, powerful sound with strong bass": {
-     "sentimentAnalysis": "Anmelderne roser den fyldige, klare og kraftfulde gengivelse, især den dybe bas selv uden ekstra subwoofer.",
-     "simpleTitle": "Fyldig og kraftfuld lyd med stærk bas",
+    "rich, powerful sound with deep bass": {
+     "sentimentAnalysis": "Anmelderne roser den fyldige, afbalancerede og slagkraftige gengivelse, især den usædvanligt kraftige bas selv uden ekstra subwoofer.",
+     "simpleTitle": "Fyldig og kraftfuld lyd med dyb bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "9b70ee5d-c5e0-4253-b671-4f5f9b85b541"
+     "key": "sound-quality",
+     "groupId": "19119277-72cf-491c-a589-9f3b5cfce6b1"
     },
-    "clear dialogue and balanced detail": {
-     "sentimentAnalysis": "Tydelig tale, taleforstærkning og en naturlig, afbalanceret klang gør dialoger nemme at følge i film, tv og spil.",
-     "simpleTitle": "Tydelig dialog og afbalancerede detaljer",
+    "immersive cinema sound and clear dialogue": {
+     "sentimentAnalysis": "AMBEO-effekten, lydbilledet og taleforbedringen beskrives gentagne gange som biograflignende, rummelige og særdeles tydelige.",
+     "simpleTitle": "Omsluttende bioglyd og tydelig dialog",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "9b70ee5d-c5e0-4253-b671-4f5f9b85b541"
+     "key": "sound-quality",
+     "groupId": "19119277-72cf-491c-a589-9f3b5cfce6b1"
     },
-    "app and startup reliability issues": {
-     "sentimentAnalysis": "Flere anmeldelser nævner appnedbrud, fastfrysninger, opdateringsproblemer, manglende lyd ved opstart samt langsom eller ustabil opstart, der kræver nulstilling eller genstart.",
-     "simpleTitle": "Problemer med app og opstart",
+    "limited rear surround effects": {
+     "sentimentAnalysis": "Flere anmeldelser roser det brede lydfelt foran og fra siderne, men bemærker, at effekterne bagfra ikke kan måle sig med et komplet surroundsystem.",
+     "simpleTitle": "Begrænsede surroundeffekter bagfra",
+     "bias": "negative",
+     "key": "sound-quality",
+     "groupId": "19119277-72cf-491c-a589-9f3b5cfce6b1"
+    },
+    "app and connection stability issues": {
+     "sentimentAnalysis": "Nogle ejere rapporterer appnedbrud, forbindelsesudfald, fastlåsning og nødvendige nulstillinger, hvilket gør driftssikkerhed til den største kritik.",
+     "simpleTitle": "Problemer med app- og forbindelsesstabilitet",
      "bias": "negative",
      "key": "reliability",
-     "groupId": "56b0d454-d48f-4dc5-9469-d350d0085a26"
+     "groupId": "d2f21612-1fe4-4297-ba06-6ebe3c971372"
     },
-    "convincing 3D sound, but limited rear surround": {
-     "sentimentAnalysis": "Lydscenen og 3D-behandlingen roses bredt, mens effekter bagfra er mindre overbevisende end den brede gengivelse forfra og fra siderne.",
-     "simpleTitle": "Overbevisende 3D-lyd, men begrænset surround bagfra",
-     "bias": "meh",
-     "key": "surround",
-     "groupId": "21e69dad-39b2-4818-84c9-d1544f7ed51c"
-    },
-    "easy app-based setup and adjustment": {
-     "sentimentAnalysis": "App, manual og indstillingsmuligheder gør opsætning og lydtilpasning enkel for mange brugere.",
-     "simpleTitle": "Nem opsætning og justering via app",
+    "easy app-based setup and control": {
+     "sentimentAnalysis": "Appen, manualen og betjeningsmulighederne gør opsætning og lydjustering enkel for mange brugere.",
+     "simpleTitle": "Nem opsætning og betjening via app",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "29411992-2c82-4147-b2aa-d91028124f2a"
+     "key": "setup-app",
+     "groupId": "400be2c5-0903-4cd7-adb7-673a913c1aac"
+    },
+    "startup and source-switching delays": {
+     "sentimentAnalysis": "Opstart, HDMI-lyd og skift mellem TV-kanaler kan lejlighedsvis tage for lang tid eller kræve en genstart.",
+     "simpleTitle": "Forsinket opstart og kildeskift",
+     "bias": "negative",
+     "key": "reliability",
+     "groupId": "d2f21612-1fe4-4297-ba06-6ebe3c971372"
     }
    },
    "grouping": {
-    "9b70ee5d-c5e0-4253-b671-4f5f9b85b541": {
+    "19119277-72cf-491c-a589-9f3b5cfce6b1": {
      "title": "Lydkvalitet",
-     "id": "9b70ee5d-c5e0-4253-b671-4f5f9b85b541",
+     "id": "19119277-72cf-491c-a589-9f3b5cfce6b1",
      "references": [
       "7612093c-da71-410f-8dab-e92d523f7923",
       "8e43d287-7b5c-488a-aaff-c81c208451d2",
@@ -423,7 +430,6 @@
       "452db3bf-d2c0-4936-9684-4bd856810b67",
       "546c3c65-85f4-4a83-abe4-df692f6197ae",
       "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
-      "9a24a576-bf1d-4ea6-987b-99d21308710f",
       "c7e0db72-8c19-46a8-a478-1e0bf3d0c125",
       "5fe0b60e-a083-4446-8d03-484222a1e1f0",
       "22db60bf-fd31-4849-beaf-ecae0586adb9",
@@ -432,52 +438,41 @@
       "40a48cdc-4edc-492e-b76e-ff8a89da17ab",
       "04a54858-2798-41b1-a3c6-58f38338c7a4",
       "6ee113dd-b32d-4fe8-8bfd-4560bb78cbb8",
-      "23bcb8f5-87f8-4f17-9c37-7c7bb7b9306d",
       "e0273fa4-2703-43a3-9768-60b5b80a139a",
       "ff43c54b-2f74-4782-bc1c-3e861bd47188"
      ]
     },
-    "56b0d454-d48f-4dc5-9469-d350d0085a26": {
-     "title": "Stabilitet og forbindelser",
-     "id": "56b0d454-d48f-4dc5-9469-d350d0085a26",
-     "references": [
-      "57066ff1-3c93-4444-974b-ced4f72d84a3",
-      "a15a746d-4fad-4904-81d2-c94ef1c38fa9",
-      "fdbc1cd3-e04d-4251-bf32-41767e8d9f69",
-      "44b35fc8-e397-4417-9979-0c462204df8f",
-      "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
-      "af5d0140-a7be-4509-a132-378449692d38",
-      "8619d0c5-42fd-405f-8dc9-6fab37554daf",
-      "e0273fa4-2703-43a3-9768-60b5b80a139a",
-      "ff43c54b-2f74-4782-bc1c-3e861bd47188"
-     ]
-    },
-    "29411992-2c82-4147-b2aa-d91028124f2a": {
-     "title": "Opsætning og betjening",
-     "id": "29411992-2c82-4147-b2aa-d91028124f2a",
+    "400be2c5-0903-4cd7-adb7-673a913c1aac": {
+     "title": "Opsætning og app",
+     "id": "400be2c5-0903-4cd7-adb7-673a913c1aac",
      "references": [
       "8e43d287-7b5c-488a-aaff-c81c208451d2",
-      "26f66d38-7bbf-424d-96bc-659c48eefa63",
+      "1478473a-11aa-4b8d-a6d6-27b04e510a11",
       "8c3466bc-a0c2-48fa-a4a2-a8f610dcf449",
       "8da9c15d-775d-4436-9f5e-0e81c4f63b5e",
       "44b35fc8-e397-4417-9979-0c462204df8f",
       "957bd61a-f83f-40ae-bc51-8c2295cfe951",
       "546c3c65-85f4-4a83-abe4-df692f6197ae",
-      "e0273fa4-2703-43a3-9768-60b5b80a139a"
+      "af5d0140-a7be-4509-a132-378449692d38",
+      "e0273fa4-2703-43a3-9768-60b5b80a139a",
+      "8619d0c5-42fd-405f-8dc9-6fab37554daf",
+      "ff43c54b-2f74-4782-bc1c-3e861bd47188"
      ]
     },
-    "21e69dad-39b2-4818-84c9-d1544f7ed51c": {
-     "title": "Surround og rumlig lyd",
-     "id": "21e69dad-39b2-4818-84c9-d1544f7ed51c",
+    "d2f21612-1fe4-4297-ba06-6ebe3c971372": {
+     "title": "Driftsikkerhed og forbindelse",
+     "id": "d2f21612-1fe4-4297-ba06-6ebe3c971372",
      "references": [
-      "8cf2cff0-e013-46be-90bb-b8fe86dea816",
-      "668ce6a6-3114-489c-9b27-8abcf5413f66",
-      "6daffb82-06a4-4599-bd45-c2a9e6e28ccb",
-      "1d92363f-3b29-4d2b-9fc2-7b0af4ade418",
-      "452db3bf-d2c0-4936-9684-4bd856810b67",
-      "5fe0b60e-a083-4446-8d03-484222a1e1f0",
+      "57066ff1-3c93-4444-974b-ced4f72d84a3",
+      "a15a746d-4fad-4904-81d2-c94ef1c38fa9",
+      "fdbc1cd3-e04d-4251-bf32-41767e8d9f69",
+      "44b35fc8-e397-4417-9979-0c462204df8f",
+      "546c3c65-85f4-4a83-abe4-df692f6197ae",
       "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
-      "957bd61a-f83f-40ae-bc51-8c2295cfe951"
+      "af5d0140-a7be-4509-a132-378449692d38",
+      "8619d0c5-42fd-405f-8dc9-6fab37554daf",
+      "e0273fa4-2703-43a3-9768-60b5b80a139a",
+      "ff43c54b-2f74-4782-bc1c-3e861bd47188"
      ]
     }
    },
