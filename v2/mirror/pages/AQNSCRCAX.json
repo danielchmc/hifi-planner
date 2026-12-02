@@ -18,7 +18,7 @@
   "gallery": [
    "e7f8600e-67c8-4b8c-abb0-b7e767e855dc"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 178831,
@@ -79,10 +79,11 @@
      "productCode": "AQNSCRCA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 4-5 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -102,15 +103,15 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.75,
-   "count": 4,
+   "rating": 4.8,
+   "count": 5,
    "reviewCount": 2,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 3
+    "5": 4
    }
   },
   "brandName": "AudioQuest",

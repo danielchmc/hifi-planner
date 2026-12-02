@@ -25,7 +25,7 @@
    "67f17767-fc74-422c-851e-c208d0c0308a",
    "94c8c560-eb94-42af-a442-7b9b1a9e38fe"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 218444,
@@ -115,11 +115,12 @@
      "productCode": "AQPOWERQUEST303"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 6,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

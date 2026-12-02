@@ -137,7 +137,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 121,
+     "availableQuantity": 321,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -203,11 +203,12 @@
      "productCode": "AQROCKET22SCBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 4-5 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 50,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [],
     "lifestyleImages": [],
@@ -224,105 +225,82 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET22SC leverer en varm, fyldig og omsluttende lyd med forbedret bas, flere detaljer samt et bredere og dybere lydbillede. Byggekvaliteten og den generelle kabelkvalitet bliver i høj grad rost, mens flere brugere synes, at prisen er høj. Begejstrede lyttere oplever en tydelig lydforbedring, selv om omhyggelige sammenligninger delvist ikke viser nogen målbar eller hørbar fordel i forhold til billigere alternativer.",
+   "summary": "AQROCKET22SC leverer en varm, kraftfuld og mere omsluttende gengivelse i mange anlæg med forbedret bas, flere detaljer samt større bredde og dybde. Byggekvaliteten og den generelle kabelkvalitet får overvejende ros, mens bi-wire-designet værdsættes i kompatible opsætninger. Den høje pris er dog omdiskuteret, da nogle lyttere oplever en imponerende lydforbedring, mens andre ikke måler nogen væsentlig forskel fra billigere kabel.",
    "headlines": {
-    "richer, more spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig lydforbedring med mere fylde, detaljer, bredde og dybde.",
-     "simpleTitle": "Fyldigere og mere rummelig lyd",
+    "clearer, richer and more immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig forbedring med mere fylde, kraftigere bas, flere detaljer samt et bredere og dybere lydbillede.",
+     "simpleTitle": "Klarere, fyldigere og mere omsluttende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "f60fc1b0-7b16-419b-b958-93291b3a4ce7"
+     "key": "sound_quality",
+     "groupId": "fb85f871-5502-415d-ac9d-ac6f07423ceb"
     },
-    "premium pricing": {
-     "sentimentAnalysis": "Flere anmeldelser synes, at kablet er dyrt, og stiller spørgsmål ved værdien sammenlignet med billigere alternativer.",
-     "simpleTitle": "Høj premiumpris",
+    "premium pricing divides opinion": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som dyrt, og værdien betvivles trods ros af lyden.",
+     "simpleTitle": "Premiumprisen deler vandene",
      "bias": "negative",
-     "key": "price",
-     "groupId": "1df3285c-9fd3-44fa-9095-9004fa20ac10"
+     "key": "price_value",
+     "groupId": "d4685ee3-3caf-4bc2-b458-1f64ba2f3098"
     },
-    "helpful retailer service": {
-     "sentimentAnalysis": "Butikspersonalet roses for at være venligt, hjælpsomt og opmærksomt på behovene ved opsætningen.",
-     "simpleTitle": "Hjælpsom forhandlerservice",
+    "good-quality cable construction": {
+     "sentimentAnalysis": "Korte anmeldelser roser konsekvent kabel og tilbehør som værende af god eller meget god kvalitet.",
+     "simpleTitle": "Kabelkonstruktion i god kvalitet",
      "bias": "positive",
-     "key": "service",
-     "groupId": "3c601981-bbed-494d-a8fe-e41421b80873"
+     "key": "build_quality",
+     "groupId": "9b51fc90-2e8d-49d0-b6ec-38021890668e"
     },
-    "improved bass and musical detail": {
-     "sentimentAnalysis": "Kablet tilskrives kraftigere bas, flere klangfarver og tydeligere musikalske detaljer.",
-     "simpleTitle": "Forbedret bas og flere musikalske detaljer",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "f60fc1b0-7b16-419b-b958-93291b3a4ce7"
-    },
-    "limited improvement over cheaper cables": {
-     "sentimentAnalysis": "Nogle sammenligninger vurderer lydforbedringen som oversolgt eller umulig at skelne fra billigere alternativer.",
-     "simpleTitle": "Begrænset forbedring i forhold til billigere kabler",
+    "sound improvement is not consistently convincing": {
+     "sentimentAnalysis": "Nogle anmeldelser vurderer den påståede forbedring som overdrevet og rapporterer ingen målbar forskel fra billigere kabel.",
+     "simpleTitle": "Lydforbedringen overbeviser ikke konsekvent",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "f60fc1b0-7b16-419b-b958-93291b3a4ce7"
-    },
-    "strong cable quality": {
-     "sentimentAnalysis": "Kablet beskrives generelt som vellavet og af høj kvalitet.",
-     "simpleTitle": "Høj kabelkvalitet",
-     "bias": "positive",
-     "key": "quality",
-     "groupId": "62608432-50f0-4e3f-bd82-688562213b44"
+     "key": "sound_quality",
+     "groupId": "fb85f871-5502-415d-ac9d-ac6f07423ceb"
     }
    },
    "grouping": {
-    "f60fc1b0-7b16-419b-b958-93291b3a4ce7": {
+    "fb85f871-5502-415d-ac9d-ac6f07423ceb": {
      "title": "Lydkvalitet",
-     "id": "f60fc1b0-7b16-419b-b958-93291b3a4ce7",
+     "id": "fb85f871-5502-415d-ac9d-ac6f07423ceb",
      "references": [
       "f4f4a098-45de-4e6e-8ff8-58bacbabd9f5",
-      "7a5552cf-9528-4787-82a5-84956e00590a",
       "d5636723-8bb2-4a14-9dfa-05c3988e4908",
       "e9f361bf-15bb-4108-abc4-fdebff4f3e59",
       "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
-      "a8957cf0-a509-4f79-9f72-e512f6ec7b7d",
       "45fd0fad-68e1-4a3e-a7c9-8457520b9877",
       "404732b7-8286-4ae3-a545-210b45e0ab1b",
       "b067e7ad-ebee-4ab3-825b-98c7f91aee7e",
+      "14eb7cb4-c095-4f9e-abff-50e8f6b24d25",
       "ccad2266-d253-4286-8e28-8f2de90e485d"
      ]
     },
-    "1df3285c-9fd3-44fa-9095-9004fa20ac10": {
-     "title": "Pris",
-     "id": "1df3285c-9fd3-44fa-9095-9004fa20ac10",
+    "d4685ee3-3caf-4bc2-b458-1f64ba2f3098": {
+     "title": "Pris og værdi",
+     "id": "d4685ee3-3caf-4bc2-b458-1f64ba2f3098",
      "references": [
       "7a5552cf-9528-4787-82a5-84956e00590a",
-      "0c48b931-3a73-446c-951f-c3fabb723185",
+      "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
       "a8957cf0-a509-4f79-9f72-e512f6ec7b7d",
-      "fd3b8728-25a9-4b53-9bf3-3e6379c27679"
+      "0c48b931-3a73-446c-951f-c3fabb723185"
      ]
     },
-    "3c601981-bbed-494d-a8fe-e41421b80873": {
-     "title": "Kundeservice",
-     "id": "3c601981-bbed-494d-a8fe-e41421b80873",
-     "references": [
-      "469d3f20-2dcb-48b9-a396-5a905a2b7dc3",
-      "4b98f020-edaa-4955-a4ed-bdfad04374a9",
-      "14eb7cb4-c095-4f9e-abff-50e8f6b24d25"
-     ]
-    },
-    "62608432-50f0-4e3f-bd82-688562213b44": {
-     "title": "Produktkvalitet",
-     "id": "62608432-50f0-4e3f-bd82-688562213b44",
+    "9b51fc90-2e8d-49d0-b6ec-38021890668e": {
+     "title": "Byggekvalitet",
+     "id": "9b51fc90-2e8d-49d0-b6ec-38021890668e",
      "references": [
       "1833495f-03c3-41bf-88dd-2f7d5f66d147",
-      "a2904af8-ebe2-434e-8606-c3f3f4a2ad21"
+      "a2904af8-ebe2-434e-8606-c3f3f4a2ad21",
+      "4b98f020-edaa-4955-a4ed-bdfad04374a9"
      ]
     }
    },
-   "rating": 4.69565217391304,
-   "count": 69,
+   "rating": 4.7,
+   "count": 70,
    "reviewCount": 21,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 4,
     "4": 9,
-    "5": 55
+    "5": 56
    }
   },
   "brandName": "AudioQuest",

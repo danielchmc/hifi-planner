@@ -18,7 +18,7 @@
   "gallery": [
    "19535f68-915e-45dd-acaf-a4eac6b1555b"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 277690,
@@ -153,10 +153,11 @@
      "productCode": "AQSLIPMAX14-4SC"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 4-5 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 100,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

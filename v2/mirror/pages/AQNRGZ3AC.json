@@ -199,7 +199,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 33,
+     "availableQuantity": 30,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -273,11 +273,11 @@
      "productCode": "AQNRGZ3AC3,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager søndag den 20. december",
+     "deliveryDate": "2026-12-20T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -297,41 +297,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette strømkabel roses bredt for at give en klarere, mere dynamisk og mere rummelig lyd, ofte med en sortere baggrund og strammere bas. Kvaliteten opleves som solid og eksklusiv, og flere anmeldelser mener, at lydforbedringen er pengene værd. Et mindretal synes, at merprisen er for høj, og det stive kabel kan kræve ekstra plads bag udstyret.",
+   "summary": "Dette strømkabel giver konsekvent en varmere, mere punchy og mere fordybende gengivelse med sortere baggrund, større dynamik og et mere rummeligt lydbillede. Den solide konstruktion og brede systemkompatibilitet gør opgraderingen premiumpræget og musikalsk givende. Den høje pris er den primære reservation, men den samlede vurdering er meget begejstret og anbefaler klart kablet til anlæg i den højere klasse.",
    "headlines": {
-    "clearer, more dynamic and spacious sound": {
-     "sentimentAnalysis": "Kablet får gentagne gange æren for at gøre gengivelsen fyldigere, mere dynamisk, mere rummelig og mere musikalsk.",
-     "simpleTitle": "Klarere, mere dynamisk og rummelig lyd",
+    "more dynamic and spacious sound": {
+     "sentimentAnalysis": "Den mest gennemgående lydforbedring er en mere rummelig, dynamisk og kraftfuld gengivelse.",
+     "simpleTitle": "Mere dynamisk og rummelig lyd",
      "bias": "positive",
-     "key": "sound-dynamics",
-     "groupId": "9917177b-f767-4bbd-a6c8-44a462d09d58"
+     "key": "dynamics-space",
+     "groupId": "f0084302-bec6-4012-a277-ef13bc1693ae"
+    },
+    "strong value despite the premium price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer den hørbare forbedring som pengene værd og beskriver kablet som et godt eller fremragende køb.",
+     "simpleTitle": "God værdi trods premiumprisen",
+     "bias": "positive",
+     "key": "value-for-money",
+     "groupId": "39743a53-3f1c-497e-b4f9-ba5bcb70d8e2"
+    },
+    "darker, quieter backgrounds": {
+     "sentimentAnalysis": "Kablet reducerer den oplevede støj og skaber en markant sortere og roligere baggrund.",
+     "simpleTitle": "Sortere og roligere baggrunde",
+     "bias": "positive",
+     "key": "blacker-background",
+     "groupId": "f0084302-bec6-4012-a277-ef13bc1693ae"
     },
     "solid, premium construction": {
-     "sentimentAnalysis": "Kablet opleves generelt som velbygget, robust og af høj kvalitet.",
-     "simpleTitle": "Solid, eksklusiv konstruktion",
+     "sentimentAnalysis": "Flere anmeldelser beskriver kablet som solidt, velbygget og repræsentativt for AudioQuest-kvaliteten.",
+     "simpleTitle": "Solid konstruktion i høj kvalitet",
      "bias": "positive",
      "key": "solid-construction",
-     "groupId": "59455ca0-fda3-476f-8fdb-3bff9c1d4b9b"
+     "groupId": "3a7c769e-a04a-4771-969f-0aba54c23def"
     },
-    "blacker background and tighter bass": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en roligere, sortere baggrund, og der nævnes også strammere bas og mere præcis rumgengivelse.",
-     "simpleTitle": "Sortere baggrund og strammere bas",
-     "bias": "positive",
-     "key": "quiet-background",
-     "groupId": "9917177b-f767-4bbd-a6c8-44a462d09d58"
-    },
-    "worth the investment": {
-     "sentimentAnalysis": "Trods premiumprisen mener flere anmeldelser, at den hørbare forbedring og ydelse er pengene værd.",
-     "simpleTitle": "Pengene værd",
-     "bias": "positive",
-     "key": "worth-price",
-     "groupId": "7df80b1c-ee93-4aa9-a667-07775e26e406"
+    "premium pricing feels excessive": {
+     "sentimentAnalysis": "Den vigtigste kritik gælder den høje merpris, især i forhold til plaststikkene og modviljen mod at købe kablet igen.",
+     "simpleTitle": "Premiumprisen virker for høj",
+     "bias": "negative",
+     "key": "high-price",
+     "groupId": "39743a53-3f1c-497e-b4f9-ba5bcb70d8e2"
     }
    },
    "grouping": {
-    "9917177b-f767-4bbd-a6c8-44a462d09d58": {
+    "f0084302-bec6-4012-a277-ef13bc1693ae": {
      "title": "Lydkvalitet",
-     "id": "9917177b-f767-4bbd-a6c8-44a462d09d58",
+     "id": "f0084302-bec6-4012-a277-ef13bc1693ae",
      "references": [
       "4ebfb548-af25-4d4e-8fa8-8effe4a16385",
       "0403cbd3-06b5-4fc9-90da-4362f831d2ca",
@@ -347,9 +354,9 @@
       "6c862bff-979d-4363-91a5-89a71db5c0d3"
      ]
     },
-    "59455ca0-fda3-476f-8fdb-3bff9c1d4b9b": {
+    "3a7c769e-a04a-4771-969f-0aba54c23def": {
      "title": "Byggekvalitet",
-     "id": "59455ca0-fda3-476f-8fdb-3bff9c1d4b9b",
+     "id": "3a7c769e-a04a-4771-969f-0aba54c23def",
      "references": [
       "8f453d9e-6195-4f4c-bb77-96775c2228ed",
       "9fa60fb5-a25f-4081-b1b5-907eeb81839a",
@@ -358,16 +365,15 @@
       "6a819955-3199-4f01-8653-4aef3b7598c8",
       "6c8433f6-4956-47c5-8b9c-79f788d505af",
       "bab94a8d-5514-4ff9-875f-f927a2f6f7c5",
-      "fe819f79-8edd-495f-9117-1634d7fc8694",
-      "77188567-336f-47cf-92fd-29c904299f5d",
-      "42c55c5f-4781-4c78-9491-2337e73c55af"
+      "fe819f79-8edd-495f-9117-1634d7fc8694"
      ]
     },
-    "7df80b1c-ee93-4aa9-a667-07775e26e406": {
-     "title": "Værdi for pengene",
-     "id": "7df80b1c-ee93-4aa9-a667-07775e26e406",
+    "39743a53-3f1c-497e-b4f9-ba5bcb70d8e2": {
+     "title": "Pris og værdi",
+     "id": "39743a53-3f1c-497e-b4f9-ba5bcb70d8e2",
      "references": [
       "5b912c23-f9b2-4f33-869c-f6248e4056c7",
+      "a5cd1ae4-d46d-4c48-b630-a26a44dec5b3",
       "b7b27d95-334d-4095-b0a2-8da217ebfcd9",
       "42c55c5f-4781-4c78-9491-2337e73c55af",
       "018f3bed-c26f-44f2-9ca2-97977dddbdce",
@@ -376,14 +382,14 @@
      ]
     }
    },
-   "rating": 4.91836734693878,
-   "count": 49,
+   "rating": 4.9,
+   "count": 50,
    "reviewCount": 21,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 2,
+    "4": 3,
     "5": 46
    }
   },

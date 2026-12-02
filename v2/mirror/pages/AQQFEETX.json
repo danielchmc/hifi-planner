@@ -21,7 +21,7 @@
    "6bf00a8d-d4e6-4b50-b7b6-1ab224e61dcd",
    "761aabd4-2d55-4797-9ddc-4a70c35c8fec"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 250064,
@@ -93,11 +93,12 @@
      "productCode": "AQQFEET"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 4-5 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
