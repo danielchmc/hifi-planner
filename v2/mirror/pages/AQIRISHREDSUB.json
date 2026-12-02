@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 24,
+     "availableQuantity": 22,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -217,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 44,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -621,41 +621,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQIRISHREDSUB leverer en fyldig, dynamisk og klar gengivelse til subwooferen, og flere anmeldelser beskriver en tydelig forbedring sammenlignet med tidligere kabler. Kablet fungerer pålideligt, er fleksibelt og nemt at installere og har en solid kvalitet til mange anlæg. Den stærke ydelse og de tilfredsstillende resultater dominerer tilbagemeldingerne, selv om AudioQuest-tillægget af nogle opfattes som dyrt.",
+   "summary": "AQIRISHREDSUB får stor ros for fyldigere, klarere, mere kontant og mere omsluttende subwooferlyd, og flere anmeldelser beskriver en tydelig forbedring i forhold til tidligere kabler. Den fleksible konstruktion og enkle installation gør kablet nemt at bruge, mens stabil funktion og solid kvalitet skaber ekstra tryghed. Kablet leverer overbevisende ydelse og god værdi i mange anlæg, selv om AudioQuest-tillægget virker dyrt for nogle.",
    "headlines": {
-    "noticeably fuller and clearer sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en tydeligt forbedret, fyldigere, renere og kraftigere subwooferlyd, som nogle gange kræver lavere volumen.",
-     "simpleTitle": "Mærkbart fyldigere og klarere lyd",
+    "clearer and more immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende renere, fyldigere og tydeligt forbedret lyd sammenlignet med almindelige eller tidligere kabler.",
+     "simpleTitle": "Klarere og mere omsluttende lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "8ee09478-30dc-4f41-a4f1-74adc3fb5f2b"
+     "key": "clear_sound",
+     "groupId": "4e87f10e-ff96-43c0-9836-5d89ca3063f8"
     },
-    "reliable everyday operation": {
-     "sentimentAnalysis": "Kablet beskrives konsekvent som velfungerende og uden funktionsproblemer.",
-     "simpleTitle": "Pålidelig funktion i hverdagen",
+    "fuller and more powerful subwoofer sound": {
+     "sentimentAnalysis": "Kablet tilskrives mere fylde, tryk og niveau i subwooferens gengivelse.",
+     "simpleTitle": "Fyldigere og kraftigere subwooferlyd",
      "bias": "positive",
-     "key": "functionality",
-     "groupId": "374954f7-81a5-449f-b3ab-4fb9ca70296b"
-    },
-    "good value, but the premium is noticeable": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter ydelsen og forholdet mellem pris og kvalitet, mens en anmeldelse finder AudioQuest-tillægget dyrt.",
-     "simpleTitle": "God værdi, men tillægget kan mærkes",
-     "bias": "meh",
-     "key": "value",
-     "groupId": "bab30e8f-3236-472e-8170-36c594821bef"
+     "key": "fuller_sound",
+     "groupId": "4e87f10e-ff96-43c0-9836-5d89ca3063f8"
     },
     "flexible and easy to install": {
-     "sentimentAnalysis": "Kablet er nemt at føre og bruge og fleksibelt nok til snævrere bøjninger og praktisk placering.",
+     "sentimentAnalysis": "Kablet værdsættes for passende dimensioner, fleksibilitet og nem placering.",
      "simpleTitle": "Fleksibelt og nemt at installere",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "be034832-c076-41d3-a12a-c6b0a6b0a196"
+     "key": "easy_installation",
+     "groupId": "d7958986-ef46-4888-b2b8-e66f4d8fffb5"
+    },
+    "good value for the performance": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som et godt køb i forhold til den leverede ydelse.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "good_value",
+     "groupId": "656a515f-04b5-4c10-a2c8-81bc55b4cade"
+    },
+    "audioQuest premium feels expensive": {
+     "sentimentAnalysis": "Trods den oplevede lydforbedring anses kablet for dyrt sammenlignet med billigere alternativer.",
+     "simpleTitle": "AudioQuest-tillægget virker dyrt",
+     "bias": "negative",
+     "key": "expensive_premium",
+     "groupId": "656a515f-04b5-4c10-a2c8-81bc55b4cade"
     }
    },
    "grouping": {
-    "8ee09478-30dc-4f41-a4f1-74adc3fb5f2b": {
+    "4e87f10e-ff96-43c0-9836-5d89ca3063f8": {
      "title": "Lydkvalitet",
-     "id": "8ee09478-30dc-4f41-a4f1-74adc3fb5f2b",
+     "id": "4e87f10e-ff96-43c0-9836-5d89ca3063f8",
      "references": [
       "cda8b0d9-9eb7-4b17-93d3-28fdc9f8ae9b",
       "10767cdb-832a-491f-989f-9e0b1477d436",
@@ -669,31 +676,24 @@
       "9ae241fd-328e-4292-a707-29acd9c704d3"
      ]
     },
-    "374954f7-81a5-449f-b3ab-4fb9ca70296b": {
-     "title": "Funktionalitet",
-     "id": "374954f7-81a5-449f-b3ab-4fb9ca70296b",
+    "d7958986-ef46-4888-b2b8-e66f4d8fffb5": {
+     "title": "Brugervenlighed",
+     "id": "d7958986-ef46-4888-b2b8-e66f4d8fffb5",
      "references": [
       "bb7d13e4-b8c9-4655-b9cd-0fc12f1cb6a8",
+      "10767cdb-832a-491f-989f-9e0b1477d436",
       "88935582-9d09-48ed-9ffb-fec1449c53ad",
-      "ef8af8a6-72e6-4d63-ad9b-da741518f0ef",
       "b96e29f4-27f5-4b31-ae25-e0e2454f9253"
      ]
     },
-    "bab30e8f-3236-472e-8170-36c594821bef": {
+    "656a515f-04b5-4c10-a2c8-81bc55b4cade": {
      "title": "Pris og værdi",
-     "id": "bab30e8f-3236-472e-8170-36c594821bef",
+     "id": "656a515f-04b5-4c10-a2c8-81bc55b4cade",
      "references": [
       "c5941845-fed7-47aa-9380-2a4ac1208ad6",
       "3ea7532c-0ed5-4a93-8927-a504b0496f46",
-      "07b99692-9830-4b83-8b91-3534b411d257"
-     ]
-    },
-    "be034832-c076-41d3-a12a-c6b0a6b0a196": {
-     "title": "Installation og fleksibilitet",
-     "id": "be034832-c076-41d3-a12a-c6b0a6b0a196",
-     "references": [
-      "bb7d13e4-b8c9-4655-b9cd-0fc12f1cb6a8",
-      "10767cdb-832a-491f-989f-9e0b1477d436"
+      "07b99692-9830-4b83-8b91-3534b411d257",
+      "9ae241fd-328e-4292-a707-29acd9c704d3"
      ]
     }
    },

@@ -149,7 +149,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 79,
+     "availableQuantity": 78,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 17,
+     "availableQuantity": 13,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -303,12 +303,11 @@
      "productCode": "AQEVERGREENIN2"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 5,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -382,8 +381,8 @@
      "productCode": "AQEVERGREENIN3"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
      "inventoryStatusType": "notInStockAtpDate"
@@ -791,55 +790,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQ Evergreen-kablerne roses bredt for ren, afbalanceret og til tider varm og rumlig lyd samt solid konstruktion og et sikkert greb. Flere anmeldelser beskriver tydelige forbedringer i forhold til standardkabler og fremragende værdi, mens det annoncerede stikdesign skuffer nogle købere, og ét setup gav brum med en pladespiller. Samlet leverer kablerne en fyldig, neutral til varm lyd og imponerende ydeevne til prisen.",
+   "summary": "AQEVERGREENIN roses bredt som et velbygget kabel med god værdi for pengene samt ren, afbalanceret og engagerende lyd. Gengivelsen beskrives som ren, varm, rummelig og detaljeret, mens den solide konstruktion og det sikre greb giver tillid. De vigtigste forbehold gælder misvisende billeder af stik og et rapporteret brumproblem ved tilslutning af en pladespiller.",
    "headlines": {
-    "balanced, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klar, neutral eller varm klangbalance med forbedret diskant, flere detaljer og større rumlighed.",
-     "simpleTitle": "Balanceret, detaljeret og rumlig lyd",
+    "neutral and clear sound": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som neutral, god, klar eller som en tydelig forbedring i forhold til standardkabler.",
+     "simpleTitle": "Neutral og klar lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "d52c7d21-96a3-4e81-a553-66e69b193eca"
+     "key": "neutral-clear-sound",
+     "groupId": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9"
     },
-    "solid construction and secure connections": {
-     "sentimentAnalysis": "Anmeldelserne roser kablet for at være solidt, pænt udført, pålideligt og sidde fast.",
-     "simpleTitle": "Solid konstruktion og sikre forbindelser",
+    "solid, neatly finished construction": {
+     "sentimentAnalysis": "Kablet opfattes som solidt, pænt udført og sikkert siddende med et stærkt kvalitetsindtryk.",
+     "simpleTitle": "Solid og pænt udført konstruktion",
      "bias": "positive",
-     "key": "build",
-     "groupId": "a059c888-53f1-4d8e-a98d-4a901459ff18"
+     "key": "solid-neat-construction",
+     "groupId": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d"
     },
-    "excellent value for the price": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som attraktivt prissat og meget tilfredsstillende i forhold til ydelsen.",
-     "simpleTitle": "Fremragende værdi til prisen",
+    "strong value for the price": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som prisvenligt og pengene værd, selv om en anmeldelse mener, at det burde følge med det tilhørende Bluesound-produkt.",
+     "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "6417ddf3-108a-46cf-a7c2-d1aaf21a4141"
+     "key": "strong-value",
+     "groupId": "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8"
     },
-    "audible improvement over standard cables": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en mærkbar forbedring af klarhed, balance eller musikalsk indlevelse i forhold til simple kabler.",
-     "simpleTitle": "Hørbar forbedring i forhold til standardkabler",
+    "warm, spacious and detailed sound": {
+     "sentimentAnalysis": "Kablet roses for ren, varm, rummelig og afbalanceret gengivelse med tydeligere diskant og en fordybende rumfornemmelse.",
+     "simpleTitle": "Varm, rummelig og detaljeret lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "d52c7d21-96a3-4e81-a553-66e69b193eca"
+     "key": "warm-spacious-detailed-sound",
+     "groupId": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9"
     },
-    "plug appearance falls short of the photos": {
-     "sentimentAnalysis": "Anmeldelserne kritiserer de mørke plastikhætter, fordi produktbilleder og emballage viser lysere metalgrønne stik.",
-     "simpleTitle": "Stikkenes udseende lever ikke op til billederne",
+    "plug appearance disappoints": {
+     "sentimentAnalysis": "De faktiske mørke plastikhætter kritiseres, fordi website og emballage viser attraktive lysegrønne metalstik.",
+     "simpleTitle": "Stikkenes udseende skuffer",
      "bias": "negative",
-     "key": "build",
-     "groupId": "a059c888-53f1-4d8e-a98d-4a901459ff18"
+     "key": "plug-appearance-disappoints",
+     "groupId": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d"
     }
    },
    "grouping": {
-    "d52c7d21-96a3-4e81-a553-66e69b193eca": {
+    "f840e919-5dac-42c2-8d86-d4e8fba1b5d9": {
      "title": "Lydkvalitet",
-     "id": "d52c7d21-96a3-4e81-a553-66e69b193eca",
+     "id": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
+      "d46aee7f-1dc7-4cbd-a4c5-8e568ae4bb68",
       "6a7f2690-5e61-491f-ad35-8e2f9f9bad34",
       "5fa29e30-ba07-428b-a79b-05053376eec5",
-      "d46aee7f-1dc7-4cbd-a4c5-8e568ae4bb68",
       "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
       "e95be396-9ce8-4439-bfac-4fff280ba1d7",
       "f12075ee-8207-471d-8cb3-8fcf8f8743c0",
@@ -847,9 +846,9 @@
       "861dd9a8-241c-4937-9aa7-1d6a35170d23"
      ]
     },
-    "a059c888-53f1-4d8e-a98d-4a901459ff18": {
-     "title": "Byggekvalitet",
-     "id": "a059c888-53f1-4d8e-a98d-4a901459ff18",
+    "ffdba593-a367-40d8-a9dc-3b2a4e74a53d": {
+     "title": "Konstruktion og design",
+     "id": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "17ac1969-338b-4021-ba0e-16fe147aa15f",
@@ -859,20 +858,22 @@
       "cda1577c-4698-4625-8729-7ee1b45499ae",
       "44f8e460-5208-4100-9585-b54177985171",
       "30e85871-9ee0-4c1f-99a3-1108ee5a1b54",
-      "76eea446-8c62-4db1-a39d-0b3f17ba3cde"
+      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
+      "e95be396-9ce8-4439-bfac-4fff280ba1d7",
+      "f12075ee-8207-471d-8cb3-8fcf8f8743c0"
      ]
     },
-    "6417ddf3-108a-46cf-a7c2-d1aaf21a4141": {
+    "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8": {
      "title": "Værdi for pengene",
-     "id": "6417ddf3-108a-46cf-a7c2-d1aaf21a4141",
+     "id": "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8",
      "references": [
+      "7eb882ed-c157-4ad7-ae6e-2d5336cc649e",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
       "23c1f521-5dfc-4f66-9689-771bfde147b5",
       "69bc3c73-6f68-42b9-ad4d-709ae424e418",
       "cda1577c-4698-4625-8729-7ee1b45499ae",
-      "e95be396-9ce8-4439-bfac-4fff280ba1d7",
-      "6a7f2690-5e61-491f-ad35-8e2f9f9bad34"
+      "e95be396-9ce8-4439-bfac-4fff280ba1d7"
      ]
     }
    },

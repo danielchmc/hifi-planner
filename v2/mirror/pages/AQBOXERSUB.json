@@ -215,7 +215,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
+     "numberOfStoresExperience": 4,
      "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -622,32 +622,40 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQBOXERSUB leverer ren signaloverførsel i høj kvalitet og giver en slagkraftig, dynamisk og mere detaljeret subwoofer-gengivelse. Flere anmeldelser beskriver en tydeligt hørbar forbedring i forhold til enkle kabler eller standardkabler, herunder dybere og kraftigere bas. Den effektive ydeevne roses meget, selv om én anmelder bemærker den høje pris.",
+   "summary": "AQBOXERSUB roses bredt for ren signaloverførsel i høj kvalitet med en fyldig, kraftfuld og detaljeret bas. Kablet kan give en tydeligt hørbar forbedring i forhold til simple alternativer, herunder dybere og højere subwoofergengivelse. AQBOXERSUB føles som en god investering til krævende anlæg, selv om den høje pris bliver bemærket.",
    "headlines": {
-    "clearly improves sound over basic cables": {
-     "sentimentAnalysis": "Kablet opleves som en tydeligt hørbar forbedring i forhold til standardalternativer.",
-     "simpleTitle": "Giver tydeligt bedre lyd end simple kabler",
+    "deeper, louder and more powerful bass": {
+     "sentimentAnalysis": "Kablet forbindes med renere, dybere, højere og mere dynamisk subwooferbas.",
+     "simpleTitle": "Dybere, højere og kraftigere bas",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "dffe484a-9a79-45f9-9b55-0625d028f564"
+     "key": "deeper-bass",
+     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
     },
-    "provides high-quality signal transmission": {
-     "sentimentAnalysis": "Anmeldelserne roser den pålidelige signaloverførsel og forbinder den med detaljeret, kraftfuld og dynamisk subwooferlyd.",
-     "simpleTitle": "Giver signaloverførsel i høj kvalitet",
+    "clearer detail and dynamic signal transfer": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en meget god overførsel samt detaljer i høj kvalitet og kraftfuld dynamik.",
+     "simpleTitle": "Klarere detaljer og dynamisk signaloverførsel",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "dffe484a-9a79-45f9-9b55-0625d028f564"
+     "key": "signal-quality",
+     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
+    },
+    "clearly audible improvement over basic cables": {
+     "sentimentAnalysis": "Kablet siges at gøre en mærkbar forskel sammenlignet med et introduktionskabel eller andre simple alternativer.",
+     "simpleTitle": "Tydeligt hørbar forbedring i forhold til simple kabler",
+     "bias": "positive",
+     "key": "audible-improvement",
+     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
     }
    },
    "grouping": {
-    "dffe484a-9a79-45f9-9b55-0625d028f564": {
+    "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9": {
      "title": "Lydkvalitet",
-     "id": "dffe484a-9a79-45f9-9b55-0625d028f564",
+     "id": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9",
      "references": [
       "43680c1d-b06c-4182-b7f8-14735eff895e",
       "222bd407-f725-46cc-803f-467eff4d9f6b",
       "53e8fc6b-9ccd-4c8e-902c-f3ab76c8eda0",
       "272fd993-dab6-4ec9-baa5-013f84d1a1cb",
+      "ca984c2a-29b2-4f0b-b1da-27b37fafe1ca",
       "7ce067a4-63af-46c4-ba4b-f0af2806bd00"
      ]
     }

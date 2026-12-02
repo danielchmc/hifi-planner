@@ -124,7 +124,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 13,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -282,7 +282,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -357,12 +357,11 @@
      "productCode": "AQEVERGREENMJIN5,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -690,27 +689,34 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQEVERGREENMJIN er et førsteklasses kabel med solid konstruktion, som leverer ren og pålidelig lyd med effektiv afskærmning og ingen mærkbar støj eller forsinkelse. Installationen er enkel, med stabile forbindelser og pålidelig ydeevne fra kilde til forstærker eller aktiv højttaler. Et kvalitetskabel med flot udseende og fremragende værdi til lydanlæg.",
+   "summary": "AQEVERGREENMJIN er et førsteklasses kabel med solid konstruktion, der leverer ren og pålidelig lyd med god afskærmning og uden mærkbar støj eller forsinkelse. Installationen er enkel, og sikre forbindelser samt hjælpsom support gør opsætningen ubesværet. Den attraktive grønne finish, den solide byggekvalitet og den pålidelige ydeevne gør kablet til en klar anbefaling til hi-res-afspillere, pladespillere og forstærkere.",
    "headlines": {
     "solid, premium construction": {
-     "sentimentAnalysis": "Kablet roses konsekvent for høj kvalitet, solid konstruktion, førsteklasses udførelse og god afskærmning.",
-     "simpleTitle": "Solid førsteklasses konstruktion",
+     "sentimentAnalysis": "Kablet roses gentagne gange for sin høje kvalitet, holdbarhed og robuste konstruktion.",
+     "simpleTitle": "Solid konstruktion i premiumkvalitet",
      "bias": "positive",
      "key": "build-quality",
-     "groupId": "927672ad-804f-4fd5-bc4f-dc097ce28c45"
+     "groupId": "aeb76345-434b-4e58-8cbd-8ab1fbfa2b10"
     },
-    "clean, noise-free signal": {
-     "sentimentAnalysis": "Kablet overfører lyd godt og fungerer uden mærkbar støj eller forsinkelse.",
-     "simpleTitle": "Rent, støjfrit signal",
+    "clean, interference-free audio": {
+     "sentimentAnalysis": "Kablet forbindes med god signaloverførsel, effektiv afskærmning og afspilning uden støj eller forsinkelse.",
+     "simpleTitle": "Ren lyd uden forstyrrelser",
      "bias": "positive",
-     "key": "signal-performance",
-     "groupId": "74a4ecdd-649f-4951-9dfc-49bef880c254"
+     "key": "audio-performance",
+     "groupId": "1625c8f9-6fb6-4f13-a42e-4304272fbf39"
+    },
+    "effortless setup and connection": {
+     "sentimentAnalysis": "Opsætningen beskrives som enkel, udstyret forbindes uden problemer, og supporten hjælper med at sikre en problemfri installation.",
+     "simpleTitle": "Nem opsætning og tilslutning",
+     "bias": "positive",
+     "key": "installation",
+     "groupId": "9213ae03-d7cb-480f-a61e-a3d1c37b3ac1"
     }
    },
    "grouping": {
-    "927672ad-804f-4fd5-bc4f-dc097ce28c45": {
+    "aeb76345-434b-4e58-8cbd-8ab1fbfa2b10": {
      "title": "Byggekvalitet",
-     "id": "927672ad-804f-4fd5-bc4f-dc097ce28c45",
+     "id": "aeb76345-434b-4e58-8cbd-8ab1fbfa2b10",
      "references": [
       "e47a5553-8ae7-4573-ae35-50f5865cd7c0",
       "df30e827-b6af-4196-8b87-5abe39ef0c49",
@@ -718,12 +724,21 @@
       "19059b39-93ff-4e5b-b9fd-6ae4c312fe41"
      ]
     },
-    "74a4ecdd-649f-4951-9dfc-49bef880c254": {
-     "title": "Signalydeevne",
-     "id": "74a4ecdd-649f-4951-9dfc-49bef880c254",
+    "1625c8f9-6fb6-4f13-a42e-4304272fbf39": {
+     "title": "Lydydelse",
+     "id": "1625c8f9-6fb6-4f13-a42e-4304272fbf39",
      "references": [
       "df30e827-b6af-4196-8b87-5abe39ef0c49",
-      "c761e6b5-8744-4b57-bf66-c5f870e686ee"
+      "c761e6b5-8744-4b57-bf66-c5f870e686ee",
+      "19059b39-93ff-4e5b-b9fd-6ae4c312fe41"
+     ]
+    },
+    "9213ae03-d7cb-480f-a61e-a3d1c37b3ac1": {
+     "title": "Installation",
+     "id": "9213ae03-d7cb-480f-a61e-a3d1c37b3ac1",
+     "references": [
+      "e47a5553-8ae7-4573-ae35-50f5865cd7c0",
+      "be8e86e7-1533-407c-8006-708b3aec2387"
      ]
     }
    },

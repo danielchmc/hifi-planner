@@ -217,11 +217,11 @@
      "productCode": "AQMACKENZIEIN0,75"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -691,38 +691,47 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEIN betragtes som et RCA-kabel i høj kvalitet med en raffineret, præcis og omsluttende lyd. Kablet giver stemmer og instrumenter mere klarhed, krop og kontur samt et mere stabilt og tredimensionelt lydbillede, samtidig med at det giver en tydelig opgradering i forhold til standardkabler. Den solide konstruktion og den eksklusive kvalitet gør investeringen værdifuld.",
+   "summary": "AQMACKENZIEIN bliver bredt rost som et førsteklasses RCA-kabel med ren, præcis og medrivende lyd. Kablet giver en tydelig hørbar forbedring, bedre definition og en mere overbevisende rumfornemmelse, med fyldige stemmer og instrumenter samt en varm og slagkraftig dybbas. Elegant forarbejdning og et eksklusivt udtryk fuldender en stærkt anbefalelsesværdig løsning.",
    "headlines": {
-    "clear, immersive sound upgrade": {
-     "sentimentAnalysis": "Kablet roses for en tydeligt hørbar forbedring med større præcision, krop, kontur og tredimensional stabilitet end tidligere kabler eller standardkabler.",
-     "simpleTitle": "Tydelig og omsluttende lydopgradering",
+    "clear, precise and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående lyden som fremragende, imponerende og rummelig.",
+     "simpleTitle": "Klar, præcis og medrivende lyd",
      "bias": "positive",
-     "key": "sound-upgrade",
-     "groupId": "f0c394c5-e649-4386-ae45-33f1c82e5a6e"
+     "key": "sound-quality",
+     "groupId": "c1f92c30-9ca1-41ba-8da8-841ea23accfb"
     },
-    "attractive, solid construction": {
-     "sentimentAnalysis": "Kablet får positive bemærkninger for sit flotte udseende og sin høje forarbejdningskvalitet.",
-     "simpleTitle": "Flot og solid konstruktion",
+    "audible improvement and greater definition": {
+     "sentimentAnalysis": "Flere anmeldelser rapporterer en tydeligt hørbar opgradering med større præcision og en mere stabil, tredimensionel gengivelse.",
+     "simpleTitle": "Hørbar forbedring og større definition",
      "bias": "positive",
-     "key": "solid-construction",
-     "groupId": "b6ad885c-e13d-4565-a720-8e78fb9de591"
+     "key": "sound-quality",
+     "groupId": "c1f92c30-9ca1-41ba-8da8-841ea23accfb"
+    },
+    "premium cable construction": {
+     "sentimentAnalysis": "Kablet roses for et attraktivt udseende og solid forarbejdning.",
+     "simpleTitle": "Førsteklasses kabelforarbejdning",
+     "bias": "positive",
+     "key": "build-quality",
+     "groupId": "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0"
     }
    },
    "grouping": {
-    "f0c394c5-e649-4386-ae45-33f1c82e5a6e": {
+    "c1f92c30-9ca1-41ba-8da8-841ea23accfb": {
      "title": "Lydkvalitet",
-     "id": "f0c394c5-e649-4386-ae45-33f1c82e5a6e",
+     "id": "c1f92c30-9ca1-41ba-8da8-841ea23accfb",
      "references": [
       "3a6ced73-7431-49fa-a2df-4cd306f07f2f",
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "032f2b16-162e-4a50-ac3f-29e436478956",
+      "75f07582-a85f-4a08-bf68-51cdd6533fd2",
       "0425b082-08ed-4a94-80bb-b8babf10b968",
-      "5d5f53bc-98ae-4318-bdc6-3cf099fcdad3"
+      "5d5f53bc-98ae-4318-bdc6-3cf099fcdad3",
+      "e227fd76-7521-414a-9c74-a28df3216811"
      ]
     },
-    "b6ad885c-e13d-4565-a720-8e78fb9de591": {
+    "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0": {
      "title": "Byggekvalitet",
-     "id": "b6ad885c-e13d-4565-a720-8e78fb9de591",
+     "id": "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0",
      "references": [
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "43a1ae99-12bf-470b-8d81-9d101c825250"

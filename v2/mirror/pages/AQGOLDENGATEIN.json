@@ -137,8 +137,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 63,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 56,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -216,8 +216,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 54,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 44,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -295,7 +295,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 25,
+     "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -373,7 +373,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 6,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -447,11 +447,11 @@
      "productCode": "AQGOLDENGATEIN5,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -698,48 +698,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGOLDENGATEIN får stor ros som et velbygget og flot signalkabel, der leverer ren, detaljeret og mærkbart bedre lyd end simple medfølgende kabler. Kablet giver god værdi som opgradering på begynderniveau, selv om flere synes, at prisen er høj, og enkelte ikke hører nogen større forskel fra allerede gode kabler. Samlet set er kablet et solidt, varmt og dynamisk valg til hi-fi- eller pladespilleropsætninger, når stik og længde passer til udstyret.",
+   "summary": "AQGOLDENGATEIN roses bredt som et velbygget og attraktivt signalkabel, der leverer en ren, detaljeret og ofte mærkbart bedre lyd end standardkabler. Kablet giver mange anlæg en varm, dynamisk og medrivende gengivelse, især sammen med pladespillere og forstærkere. Meningerne om prisen er delte, men den solide konstruktion, pålidelige funktion og raffinerede lyd gør det til en overbevisende opgradering for mange lyttere.",
    "headlines": {
-    "cleaner, more detailed sound": {
-     "sentimentAnalysis": "Kablet forbindes med mindre støj, renere signaloverførsel og en tydelig forbedring i forhold til simple medfølgende kabler.",
-     "simpleTitle": "Renere og mere detaljeret lyd",
+    "good value for a noticeable upgrade": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som rimeligt prissat eller pengene værd på grund af ydelsen og forbedringen i forhold til simple alternativer.",
+     "simpleTitle": "God værdi for en mærkbar opgradering",
      "bias": "positive",
-     "key": "cleaner-sound",
-     "groupId": "bf09590f-0115-4312-bfd2-2417a339acfd"
+     "key": "price_value",
+     "groupId": "bb61b59b-d1ce-4774-8e2c-b95f613a46b7"
     },
-    "strong construction and attractive finish": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver solid konstruktion, gode stik eller kabelkappe samt et flot udseende.",
+    "solid construction and attractive finish": {
+     "sentimentAnalysis": "Byggekvalitet, holdbare materialer, flot udseende og omhyggelig finish fremhæves gentagne gange som styrker.",
      "simpleTitle": "Solid konstruktion og flot finish",
      "bias": "positive",
-     "key": "solid-construction",
-     "groupId": "bc66c10b-820b-4ce0-a0fe-45d2df388f42"
+     "key": "build_quality",
+     "groupId": "97289b1e-5cb3-442f-a558-eed8215f0e17"
     },
-    "good value for an entry-level upgrade": {
-     "sentimentAnalysis": "Ved udskiftning af et simpelt medfølgende kabel opleves prisen som rimelig, og ydelsen er overbevisende i klassen.",
-     "simpleTitle": "God værdi som opgradering på begynderniveau",
+    "cleaner, more detailed sound than standard cables": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som en tydelig lydmæssig forbedring i forhold til billige eller medfølgende kabler med renere lydgengivelse af højere kvalitet.",
+     "simpleTitle": "Renere og mere detaljeret lyd end med standardkabler",
      "bias": "positive",
-     "key": "good-value",
-     "groupId": "c087bcab-82da-46ef-ac45-83d64eede9b0"
+     "key": "sound_quality",
+     "groupId": "115d844c-198e-4908-a708-032965c5e30e"
     },
-    "price feels high compared with alternatives": {
-     "sentimentAnalysis": "Nogle anmeldelser synes, at kablet er dyrt i forhold til funktionen, og peger på billigere alternativer med tilsvarende resultater.",
-     "simpleTitle": "Dyr sammenlignet med alternativer",
-     "bias": "negative",
-     "key": "expensive-alternatives",
-     "groupId": "c087bcab-82da-46ef-ac45-83d64eede9b0"
+    "excellent, engaging sound in turntable systems": {
+     "sentimentAnalysis": "Pladespilleranlæg forbindes med mindre støj, bedre klarhed og en mere fornøjelig musikgengivelse.",
+     "simpleTitle": "Fremragende og medrivende lyd i pladespilleranlæg",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "115d844c-198e-4908-a708-032965c5e30e"
     },
-    "improvement is not always audible": {
-     "sentimentAnalysis": "En mindre del af anmeldelserne oplever kun en lille hørbar forskel, især når de eksisterende kabler eller andre komponenter allerede er gode.",
-     "simpleTitle": "Forbedringen er ikke altid hørbar",
+    "neutral presentation and limited audible difference for some systems": {
+     "sentimentAnalysis": "Et mindretal af anmeldelserne beskriver en overvejende neutral karakter eller en lille hørbar forbedring, hvilket viser, at sammensætningen af anlægget har betydning.",
+     "simpleTitle": "Neutral gengivelse og begrænset hørbar forskel i visse anlæg",
      "bias": "negative",
-     "key": "limited-audible-difference",
-     "groupId": "bf09590f-0115-4312-bfd2-2417a339acfd"
+     "key": "sound_quality",
+     "groupId": "115d844c-198e-4908-a708-032965c5e30e"
+    },
+    "premium pricing is questioned": {
+     "sentimentAnalysis": "Nogle teknisk orienterede anmeldere synes, at kablet er dyrt, og mener, at billigere studieinterconnects kan levere tilsvarende resultater.",
+     "simpleTitle": "Premiumprisen bliver betvivlet",
+     "bias": "negative",
+     "key": "price_value",
+     "groupId": "bb61b59b-d1ce-4774-8e2c-b95f613a46b7"
     }
    },
    "grouping": {
-    "bf09590f-0115-4312-bfd2-2417a339acfd": {
+    "115d844c-198e-4908-a708-032965c5e30e": {
      "title": "Lydkvalitet",
-     "id": "bf09590f-0115-4312-bfd2-2417a339acfd",
+     "id": "115d844c-198e-4908-a708-032965c5e30e",
      "references": [
       "7c7fff8b-d08a-4c77-875c-1e9171e04c6b",
       "aa732d68-67d2-4410-ad7f-1ac4a1d8e48c",
@@ -749,6 +756,7 @@
       "30b4ed4a-0d28-41ab-b585-e8bb4279de95",
       "a5caf50d-8445-4b37-b927-4ebc375c0b2a",
       "c20bcaa5-dcc3-429e-bb81-1d269b8e2c21",
+      "558070d0-4011-4691-bec0-7d317863b17d",
       "23408b94-a5f7-4e07-88a9-ed33846be16a",
       "0d96a4d9-5e4c-404d-a95f-5f048d4c010f",
       "c83a86ad-0ce4-4ea5-916a-d8dae8146a51",
@@ -762,37 +770,35 @@
       "d7157bfa-12a6-43a2-94e2-6354305d0ec5"
      ]
     },
-    "bc66c10b-820b-4ce0-a0fe-45d2df388f42": {
-     "title": "Byggekvalitet",
-     "id": "bc66c10b-820b-4ce0-a0fe-45d2df388f42",
-     "references": [
-      "221d62dd-3b40-4986-bc41-bb2377f14568",
-      "1ec8fe12-8a82-476a-8422-83ab18a6e226",
-      "fbc8a508-dc0a-49cf-827f-532e1623dd11",
-      "85995d05-bbf9-4151-ba1c-5a6778ef0f71",
-      "f0148b86-692d-408c-a42c-d037562d2770",
-      "15b01817-f5be-423e-9aa4-d24ff691b306",
-      "12d942b4-963b-4e5c-b8d6-2a51524f11ac",
-      "30735139-29e7-403f-b14e-5c21332a32c6",
-      "6e38ff9f-601b-4f66-b5a7-ceadbe6f07f2",
-      "58596aff-3103-4a8d-9d95-c8e77363a849",
-      "802493f5-5689-43aa-8283-337f7d62aa3e"
-     ]
-    },
-    "c087bcab-82da-46ef-ac45-83d64eede9b0": {
+    "bb61b59b-d1ce-4774-8e2c-b95f613a46b7": {
      "title": "Pris og værdi",
-     "id": "c087bcab-82da-46ef-ac45-83d64eede9b0",
+     "id": "bb61b59b-d1ce-4774-8e2c-b95f613a46b7",
      "references": [
       "fbc8a508-dc0a-49cf-827f-532e1623dd11",
       "6e7e1e3b-549d-4f86-877e-f223ebbdbdfd",
       "ef643451-f183-41ea-afde-c652109b9c1f",
       "8032d323-8e2e-4972-a39b-7651575a7c30",
       "23408b94-a5f7-4e07-88a9-ed33846be16a",
+      "dc322b89-7d82-4838-98b4-479f4f462979",
       "a7117259-8607-4df7-a025-90dfecb213ab",
       "769a3612-ec2c-4450-b412-6bbc3ae1e0bf",
       "426ee26f-ff0e-4223-8ec5-8c3387e45ef3",
-      "dc322b89-7d82-4838-98b4-479f4f462979",
       "b8cf6864-34be-48c7-abc8-370e0e951ca1"
+     ]
+    },
+    "97289b1e-5cb3-442f-a558-eed8215f0e17": {
+     "title": "Byggekvalitet og design",
+     "id": "97289b1e-5cb3-442f-a558-eed8215f0e17",
+     "references": [
+      "221d62dd-3b40-4986-bc41-bb2377f14568",
+      "1ec8fe12-8a82-476a-8422-83ab18a6e226",
+      "85995d05-bbf9-4151-ba1c-5a6778ef0f71",
+      "f0148b86-692d-408c-a42c-d037562d2770",
+      "12d942b4-963b-4e5c-b8d6-2a51524f11ac",
+      "30735139-29e7-403f-b14e-5c21332a32c6",
+      "6e38ff9f-601b-4f66-b5a7-ceadbe6f07f2",
+      "58596aff-3103-4a8d-9d95-c8e77363a849",
+      "802493f5-5689-43aa-8283-337f7d62aa3e"
      ]
     }
    },
