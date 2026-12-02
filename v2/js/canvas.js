@@ -780,9 +780,14 @@
     world.querySelectorAll('.port.on').forEach((e) => e.classList.remove('on'));
     const bySrc = {};
     d.conns.forEach((c) => (bySrc[c.a.item] = bySrc[c.a.item] || []).push(c));
+    // lanes: wires from different outputs of one card are spread 8 apart so their bends don't run on top of each other; wires from
+    // the SAME output share one lane (2026-12-02), so they leave the port as one line and only part where their routes do
     const lanes = new Map();
-    Object.values(bySrc).forEach((list) => list.map((c) => [c, (portPos(c.a.item, 'out', c.a.key) || { y: 0 }).y]).sort((p, q) => p[1] - q[1])
-      .forEach(([c], i, arr) => lanes.set(c.id, (i - (arr.length - 1) / 2) * 8)));
+    Object.values(bySrc).forEach((list) => {
+      const ports = [...new Set(list.map((c) => c.a.key))].map((k) => [k, (portPos(list[0].a.item, 'out', k) || { y: 0 }).y]).sort((p, q) => p[1] - q[1]);
+      const laneOf = new Map(ports.map(([k], i) => [k, (i - (ports.length - 1) / 2) * 8]));
+      list.forEach((c) => lanes.set(c.id, laneOf.get(c.a.key)));
+    });
     d.conns.forEach((c) => {
       if (C.isHidden(c.a.item) || C.isHidden(c.b.item)) return; // a wire to a hidden card is hidden with it (and its cable is not priced)
       const r = route(c, lanes.get(c.id) || 0); if (!r) return;

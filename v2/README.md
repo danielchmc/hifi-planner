@@ -576,3 +576,7 @@ The seller is shown top right as a pill in **their own colour** (`HP.sellerColor
 
 - **Price list:** every line in the side panel's price list and in Prisjusteringer has a copy button (shown on hover, always on touch screens) that copies that line's SKU, the chosen colour or length included. It doesn't open the line.
 - **Cables on the canvas:** click a wire or its cable label and the selection bar shows the cable's SKU as a chip, like a product card's; click it to copy. Right-click the wire or label for *Kopiér varenr.* (and *Kopiér adapterens varenr.* when there is an adapter). **Ctrl+C** on a selected wire copies the cable's SKU. A cable in a chosen length gives that length's own SKU (`C.connSkus`); a cable by the metre gives the cable's SKU. CI cable runs get the same chip and menu entry.
+
+## Wire lanes
+
+Wires leaving one card are spread 8 apart per **output port** (`renderWires`, `lanes`), so the bends of different outputs don't run on top of each other. Wires from the **same** output share one lane (2026-12-02): they leave the port as one line and part only where their routes do, like a split.
