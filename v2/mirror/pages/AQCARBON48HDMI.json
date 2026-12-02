@@ -245,12 +245,11 @@
      "productCode": "AQCARBON48HDMI1,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 06. december",
+     "deliveryDate": "2026-12-06T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -503,39 +502,44 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AudioQuest Carbon 48 HDMI roses bredt som et premiumkabel, der giver en varm, kraftfuld og omsluttende forbedring af både lyd og billede. Især avancerede anlæg får glæde af den klare signaloverførsel og de fine detaljer, mens den solide forarbejdning understøtter premiumindtrykket. Prisen er høj, men den stærke ydeevne og fremragende kvalitet gør investeringen værdifuld med kompatibelt udstyr.",
+   "summary": "AudioQuest Carbon 48 roses bredt for at give et klart, varmt og omsluttende løft i både lyd og billede, især i avancerede systemer. Kablet bevarer detaljerne rent og hjælper førsteklasses komponenter med at yde deres bedste, og flere anmeldelser beskriver en levende og punchy forbedring i forhold til ældre eller billigere HDMI-kabler. Den førsteklasses konstruktion og ydelse har dog en høj pris, mens det stive design kan gøre installationen mindre bekvem.",
    "headlines": {
-    "clear improvements in sound and picture": {
-     "sentimentAnalysis": "Kablet får gentagne gange æren for at gøre lyd og billede mere detaljeret, klart og imponerende, især i avancerede anlæg.",
-     "simpleTitle": "Tydelige forbedringer i lyd og billede",
+    "clear, immersive improvement in sound and picture": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig og levende forbedring af både lyd og billede, især med avanceret udstyr.",
+     "simpleTitle": "Klart, omsluttende løft i lyd og billede",
      "bias": "positive",
-     "key": "audio_video",
-     "groupId": "a050fc95-5979-4916-aa6f-d0a4a961c2cb"
+     "key": "av-quality",
+     "groupId": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d"
     },
-    "good quality for the price": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer kabellets resultat og kvalitet som rimelig eller god i forhold til prisen trods premiumplaceringen.",
-     "simpleTitle": "God kvalitet til prisen",
-     "bias": "positive",
+    "good quality at a premium price": {
+     "sentimentAnalysis": "Produktet anses for effektivt og vellavet, men den høje pris gør værdien mindre entydig.",
+     "simpleTitle": "God kvalitet til en høj pris",
+     "bias": "meh",
      "key": "value",
-     "groupId": "c626d7d0-a9b3-4f2f-82c3-d84d40da293a"
+     "groupId": "a012b911-2e47-42b2-a7ff-3f3778f26cda"
     },
-    "premium, well-finished construction": {
-     "sentimentAnalysis": "Forarbejdningen beskrives som førsteklasses og flot udført, hvilket understøtter kablets premiumkarakter.",
-     "simpleTitle": "Premiumforarbejdning og flot finish",
+    "clean signal transmission reveals fine detail": {
+     "sentimentAnalysis": "Kablet roses for transparent overførsel, der afslører fine forskelle med nyere og mere kapable kilder.",
+     "simpleTitle": "Ren signaloverførsel viser fine detaljer",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "ddbb5f3b-a12f-43b5-a618-71fe72687846"
+     "key": "av-quality",
+     "groupId": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d"
+    },
+    "premium construction is stiff and inconvenient": {
+     "sentimentAnalysis": "Den solide kabelkonstruktion kritiseres for begrænset fleksibilitet og et stik, der kan miste grebet ved små bevægelser.",
+     "simpleTitle": "Den førsteklasses konstruktion er stiv og upraktisk",
+     "bias": "negative",
+     "key": "build",
+     "groupId": "abcb5e12-aea0-4736-9510-c9b7966dcd71"
     }
    },
    "grouping": {
-    "a050fc95-5979-4916-aa6f-d0a4a961c2cb": {
+    "0c02988d-2f93-4b5f-babf-1202ebbd0f8d": {
      "title": "Lyd- og billedkvalitet",
-     "id": "a050fc95-5979-4916-aa6f-d0a4a961c2cb",
+     "id": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d",
      "references": [
       "baaed9e8-1b37-439a-a620-b0284d77074a",
       "e862afcc-662e-4175-bff3-ff1720fb110a",
-      "cd57a536-8793-4044-a28b-36e90cba290a",
-      "3c8bfa44-19eb-4872-8e0e-95321317da98",
       "7bd5cec7-0943-4796-acc9-b37da3e1c478",
       "42635ea8-d920-452f-afea-e6f224d736de",
       "9628574b-4564-4530-a71e-b20bfe0fbe7c",
@@ -543,9 +547,9 @@
       "8cdad242-854d-4794-987f-0352dd46f726"
      ]
     },
-    "c626d7d0-a9b3-4f2f-82c3-d84d40da293a": {
+    "a012b911-2e47-42b2-a7ff-3f3778f26cda": {
      "title": "Pris og værdi",
-     "id": "c626d7d0-a9b3-4f2f-82c3-d84d40da293a",
+     "id": "a012b911-2e47-42b2-a7ff-3f3778f26cda",
      "references": [
       "c3a6b3c6-fc49-4100-9111-74486e62da50",
       "cd57a536-8793-4044-a28b-36e90cba290a",
@@ -553,11 +557,12 @@
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     },
-    "ddbb5f3b-a12f-43b5-a618-71fe72687846": {
-     "title": "Byggekvalitet",
-     "id": "ddbb5f3b-a12f-43b5-a618-71fe72687846",
+    "abcb5e12-aea0-4736-9510-c9b7966dcd71": {
+     "title": "Byggekvalitet og fleksibilitet",
+     "id": "abcb5e12-aea0-4736-9510-c9b7966dcd71",
      "references": [
       "7e95c6a3-afd8-4261-82bc-4e2f1150db64",
+      "a99b9edb-cdc9-41d2-8ae8-c0e245abd0e9",
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     }

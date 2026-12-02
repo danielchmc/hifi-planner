@@ -117,10 +117,10 @@
      "productCode": "AQFORESTUSBBC0,75"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -208,7 +208,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -230,39 +230,54 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQFORESTUSBBC leverer en varm, ren og kraftfuld lyd med fremragende ydeevne i lydopsætninger. Den solide konstruktion og pålidelige funktion i hverdagen giver tryghed, også ved hyppig brug. Samlet set føles kablet som en førsteklasses og prisvenlig opgradering til digitale lydforbindelser.",
+   "summary": "AQFORESTUSBBC leverer varm, ren og dynamisk lyd med imponerende klarhed for et USB-kabel. Den solide konstruktion og pålidelige funktion gør kablet velegnet til hyppig brug og gentagne tilslutninger. Stærk lydkvalitet, praktisk anvendelighed og god værdi giver et begejstret helhedsindtryk.",
    "headlines": {
     "clean, high-quality sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en fremragende lyd, som især i dedikerede lydopsætninger opleves renere end med et standard-USB-kabel.",
+     "sentimentAnalysis": "Kablet roses for at levere klar, ren og mærkbart forbedret lyd i forskellige opsætninger.",
      "simpleTitle": "Ren lyd i høj kvalitet",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "969b2876-ef0c-44fe-aa3e-6aed96d7938a"
+     "key": "sound-clean-quality",
+     "groupId": "fb45195f-beab-40e6-aad3-070a23cda22d"
     },
-    "solid and durable construction": {
-     "sentimentAnalysis": "Kablet roses for den førsteklasses forarbejdning og robuste konstruktion, som bør kunne klare hyppige skift mellem kilder og modtagere.",
-     "simpleTitle": "Solid og holdbar konstruktion",
+    "sturdy construction for frequent use": {
+     "sentimentAnalysis": "Konstruktionen føles førsteklasses og holdbar og skaber tryghed ved hyppige kabelskift.",
+     "simpleTitle": "Robust konstruktion til hyppig brug",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "99386a3a-9466-4e4b-a3a7-6d2e62a076ef"
+     "key": "durable-construction",
+     "groupId": "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2"
+    },
+    "reliable plug-and-play operation": {
+     "sentimentAnalysis": "Kablet udfører pålideligt sin tilsigtede forbindelsesfunktion uden rapporterede problemer.",
+     "simpleTitle": "Pålidelig plug-and-play-funktion",
+     "bias": "positive",
+     "key": "reliable-operation",
+     "groupId": "6ae23e9e-ae72-4042-adbc-e1dce3433d20"
     }
    },
    "grouping": {
-    "969b2876-ef0c-44fe-aa3e-6aed96d7938a": {
+    "fb45195f-beab-40e6-aad3-070a23cda22d": {
      "title": "Lydkvalitet",
-     "id": "969b2876-ef0c-44fe-aa3e-6aed96d7938a",
+     "id": "fb45195f-beab-40e6-aad3-070a23cda22d",
      "references": [
       "8538d5f8-30eb-4e3e-9b61-d0c04d1e247c",
       "e078a949-74b8-48a7-8bee-edf5c814a605",
       "e023ee40-4960-40ea-b894-2fb8702b40cc"
      ]
     },
-    "99386a3a-9466-4e4b-a3a7-6d2e62a076ef": {
+    "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2": {
      "title": "Byggekvalitet",
-     "id": "99386a3a-9466-4e4b-a3a7-6d2e62a076ef",
+     "id": "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2",
      "references": [
       "e023ee40-4960-40ea-b894-2fb8702b40cc",
       "77660b1d-2a56-4200-ad63-2dfa352d89b6"
+     ]
+    },
+    "6ae23e9e-ae72-4042-adbc-e1dce3433d20": {
+     "title": "Funktionalitet",
+     "id": "6ae23e9e-ae72-4042-adbc-e1dce3433d20",
+     "references": [
+      "ad938814-ac88-4277-9337-5d565c03b231",
+      "01bb35bf-15b1-4752-916c-430041a67cd4"
      ]
     }
    },
