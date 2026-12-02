@@ -2074,3 +2074,12 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .bc-json summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
 .bc-json pre { margin: 8px 0 0; max-height: 280px; overflow: auto; padding: 10px 12px; border-radius: 8px; background: var(--panel2); font: 11.5px/1.5 var(--mono); white-space: pre; }
 @media (max-width: 760px) { .bc-head { grid-template-columns: 1fr 1fr; } }
+
+/* v6.9 (2026-12-02): Kopiér varenummer on every price-list line (side panel and Prisjusteringer), shown on hover / always on touch */
+.ppc-top, #rpanel .ppc-top { grid-template-columns: 36px minmax(0, 1fr) auto auto; }
+.ppc-top { grid-template-columns: 30px minmax(0, 1fr) auto auto; }
+.pp-sku { width: 24px; height: 24px; opacity: 0; transition: opacity .12s; color: var(--muted); }
+.ppc-row:hover .pp-sku, .pp-row:hover .pp-sku, .pp-sku:focus-visible { opacity: 1; }
+.pp-sku:hover { color: var(--accent); }
+.pp-name small { display: inline-flex; align-items: center; gap: 4px; } .pp-name .pp-sku { width: 20px; height: 20px; }
+@media (hover: none) { .pp-sku { opacity: .7; } }

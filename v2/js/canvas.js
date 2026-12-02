@@ -931,6 +931,22 @@
   /* ================= selection bar ================= */
   // the item number of a card: the chosen colour's own SKU, else the product's
   C.skuOf = (it) => { const p = it && it.kind === 'product' && cat.get(it.pid); return p ? ((HP.variantOf(p, it) || {}).sku || p.sku || '') : ''; };
+  // the item numbers on a wire (2026-12-02): its cable in the chosen length (the length's own SKU), or by the metre (the cable's
+  // SKU), then its adapter; a CI cable run counts by the metre. [{ sku, name, part: 'cable' | 'adapter' }], empty when nothing is set
+  C.connSkus = (c) => {
+    if (!c) return [];
+    const out = [], cp = c.cable && cat.get(c.cable), ap = c.ad && cat.get(c.ad);
+    if (cp) { const sku = (!c.m && c.lv && (HP.variantOf(cp, { len: c.lv }) || {}).sku) || cp.sku || ''; if (sku) out.push({ sku, name: cp.brand + ' ' + cp.name, part: 'cable' }); }
+    if (ap && ap.sku) out.push({ sku: ap.sku, name: ap.brand + ' ' + ap.name, part: 'adapter' });
+    return out;
+  };
+  const runSku = (it) => { const cp = it && it.kind === 'run' && it.cable && cat.get(it.cable); return cp && cp.sku ? cp.sku : ''; };
+  const skuChip = (sku, title) => h('button.sku', { title: title || t('Copy item number', 'Kopiér varenummer'), onclick: () => HP.copyText(sku, t('Item number copied: ', 'Varenr. kopieret: ') + sku) }, h('span', null, sku), icon('copy'));
+  C.copyConnSku = () => { // Ctrl+C on a selected wire
+    const c = store.selConn && store.doc.conns.find((q) => q.id === store.selConn), s0 = C.connSkus(c)[0];
+    if (!s0) return HP.toast(t('No cable chosen on this connection yet', 'Der er ikke valgt et kabel på forbindelsen endnu'), { kind: 'warn' });
+    HP.copyText(s0.sku, t('Item number copied: ', 'Varenr. kopieret: ') + s0.sku);
+  };
   function placeBar() {
     if (!selbar) return;
     const d = store.doc, ids = [...store.sel].filter((id) => store.item(id));
@@ -942,6 +958,7 @@
       const r = routes.get(store.selConn), n = [...store.selConns].filter((id) => routes.get(id)).length;
       anchor = { x: r.mid[0], y: Math.min(...r.pts.map((p) => p[1])) };
       if (n > 1) selbar.append(h('span.sb-count', null, n + ' ' + t('connections', 'forbindelser'))); // several: the cable goes on all of them where it fits
+      else { const k = C.connSkus(d.conns.find((q) => q.id === store.selConn))[0]; if (k) selbar.append(skuChip(k.sku, t('Copy the cable\'s item number', 'Kopiér kablets varenummer'))); } // one wire: its cable's SKU, like a card's
       selbar.append(btn('cable', n > 1 ? t('Cable for the selected connections', 'Kabel til de markerede forbindelser') : t('Cable', 'Kabel'), () => HP.panels.cablePicker(store.selConn)), btn('trash', t('Delete', 'Slet'), C.deleteSelection, '.danger'));
     } else if (ids.length) {
       let x0 = Infinity, y0 = Infinity, x1 = -Infinity;
@@ -950,7 +967,7 @@
       const one = ids.length === 1 && store.item(ids[0]);
       if (one && one.kind === 'product') {
         const p = cat.get(one.pid), sku = C.skuOf(one);
-        if (sku) selbar.append(h('button.sku', { title: t('Copy item number', 'Kopiér varenummer'), onclick: () => HP.copyText(sku, t('Item number copied: ', 'Varenr. kopieret: ') + sku) }, h('span', null, sku), icon('copy')));
+        if (sku) selbar.append(skuChip(sku));
         selbar.append(btn('swap', t('Replace', 'Udskift'), () => HP.panels.replacePicker(one.id)));
         if (p && HP.imagesOf(p, one).length > 1) selbar.append(btn('flip', t('Flip', 'Vend'), () => C.flip(one.id)));
         if (p && (p.vars || []).length > 1) selbar.append(btn('layers', t('Variant', 'Variant'), (e) => C.colourMenu(one.id, e.currentTarget)));
@@ -961,7 +978,7 @@
         btn('text-sm', t('Paragraph', 'Afsnit'), () => C.toggleNotePart(one.id, 'body'), (one.noBody ? '' : '.on') + (one.noTitle ? '.locked' : '')));
       if (one && one.kind === 'mark' && one.k[0] !== '@') selbar.append(btn('swap', t('Replace all ', 'Udskift alle ') + letter(markIndex(one.k)), () => HP.panels.replacePicker(one.id)),
         btn('layers', t('Select all ', 'Markér alle ') + letter(markIndex(one.k)), () => C.selectMarks(one.k)));
-      if (one && one.kind === 'run') selbar.append(btn('cable', t('Cable', 'Kabel'), () => HP.panels.runCablePicker(one.id)));
+      if (one && one.kind === 'run') { if (runSku(one)) selbar.append(skuChip(runSku(one), t('Copy the cable\'s item number', 'Kopiér kablets varenummer'))); selbar.append(btn('cable', t('Cable', 'Kabel'), () => HP.panels.runCablePicker(one.id))); }
       if (one && one.kind === 'plan') selbar.append(btn(one.lock ? 'move' : 'lock', one.lock ? t('Unlock to move', 'Lås op for at flytte') : t('Lock', 'Lås'), () => { one.lock = !one.lock; store.commit(); }), btn('trash', t('Remove floor plan', 'Fjern plantegning'), C.removePlan, '.danger'));
       const pr = ids.map((id) => store.item(id)).filter(priceable);
       if (pr.length) selbar.append(btn('tag', pr[0].np ? t('Not priced', 'Ikke i pris') : t('In price list', 'I prislisten'), C.togglePriced, pr[0].np ? '.off' : '.on'));
@@ -2058,6 +2075,7 @@
     if (store.selConn) {
       const c = d.conns.find((q) => q.id === store.selConn);
       M.push({ head: t('Connection', 'Forbindelse') });
+      C.connSkus(c).forEach((k, i) => add(k.part === 'adapter' ? t('Copy adapter item no.', 'Kopiér adapterens varenr.') : t('Copy item no.', 'Kopiér varenr.'), i ? '' : 'Ctrl+C', 'copy', () => HP.copyText(k.sku, t('Item number copied: ', 'Varenr. kopieret: ') + k.sku), { note: k.sku }));
       add(t('Choose cable…', 'Vælg kabel…'), 'Enter', 'cable', () => HP.panels.cablePicker(store.selConn));
       if (c && c.lp != null) add(t('Place cable label automatically', 'Placér kabelnavn automatisk'), '', 'fit', () => { delete c.lp; store.commit(); });
       if (c && (c.cable || c.ad)) add(t('Remove cable', 'Fjern kabel'), '', 'x', () => { c.cable = null; delete c.lv; delete c.m; delete c.ad; store.commit(); });
@@ -2085,6 +2103,7 @@
         add(t('Select all ', 'Markér alle ') + letter(markIndex(one.k)), '', 'layers', () => C.selectMarks(one.k));
         add(t('Place more of these', 'Placér flere af disse'), '', 'plus', () => C.startStamp(one.k));
       }
+      if (one && one.kind === 'run' && runSku(one)) add(t('Copy item no.', 'Kopiér varenr.'), '', 'copy', () => HP.copyText(runSku(one), t('Item number copied: ', 'Varenr. kopieret: ') + runSku(one)), { note: runSku(one) });
       if (one && one.kind === 'run') add(t('Choose cable…', 'Vælg kabel…'), '', 'cable', () => HP.panels.runCablePicker(one.id));
       if (one && one.kind === 'prices') add(t('Edit prices…', 'Rediger priser…'), '', 'tag', () => HP.panels.projectPrices(), { note: HP.panels.priceSummary() });
       if (one && one.kind === 'text') {

@@ -2295,6 +2295,9 @@
     };
     const selectRow = (k) => { selKey = k; table.querySelectorAll('.pp-row').forEach((r) => r.classList.toggle('sel', r.dataset.key === k)); };
     const pctOff = (part, whole) => (whole > 0 ? Math.round(part / whole * 1000) / 10 : 0);
+    // Kopiér varenummer on every line (2026-12-02): for typing the order into the till or BC
+    const copySku = (sku) => h('button.icon-btn.sm.pp-sku', { type: 'button', title: t('Copy item number ', 'Kopiér varenummer ') + sku, 'aria-label': t('Copy item number ', 'Kopiér varenummer ') + sku,
+      onclick: (e) => { e.stopPropagation(); HP.copyText(sku, t('Item number copied: ', 'Varenr. kopieret: ') + sku); } }, icon('copy', 13));
     function draw() {
       d = store.doc;
       const R = C().priceRows(), L = (d.pr && d.pr.l) || {}, keys = R.list.map((r) => r.key);
@@ -2311,7 +2314,7 @@
         const o = L[r.key] || {}, unit = r.cableM ? ' / m' : '', g = gross(r), camp = isCamp(r), off = pctOff(r.base * r.qty - r.amount, r.base * r.qty);
         const row = h('.pp-row' + (r.custom ? '.custom' : '') + (r.key === selKey ? '.sel' : ''), { data: { key: r.key }, onclick: (e) => { if (!e.target.closest('input, button')) selectRow(r.key); } },
           h('span.pp-img', null, r.img ? HP.imgEl(r.img, 'thumb') : null),
-          h('span.pp-name', null, h('b', null, r.name), h('small', null, (r.sku || '') + (r.sys ? ' · system' : ''))),
+          h('span.pp-name', null, h('b', null, r.name), h('small', null, (r.sku || '') + (r.sys ? ' · system' : ''), r.sku ? copySku(r.sku) : null)),
           h('span.n', null, r.cableM ? r.qty + ' m' : r.qty),
           h('span.n.muted', null, HP.money(r.base) + unit, camp ? h('em.pp-camp', { title: t('The website\'s campaign price: ', 'Hjemmesidens kampagnepris: ') + HP.money(r.list) }, t('campaign ', 'kampagne ') + '−' + fmt(pctOff(r.base - r.list, r.base), 1) + ' %') : null),
           h('span.n', null, field('up', o.p != null ? o.p : null, fmt(r.list), (v) => { if (o.d && !o.r && g) setLine(r.key, { d: undefined, r: r.ldisc / g * 100 }); setLine(r.key, { p: v == null || v === r.list ? undefined : v }); commit(); },
@@ -2361,6 +2364,7 @@
           selKey = r.key; draw(); setTimeout(() => focusIn('.ppc-row[data-key="' + CSS.escape(r.key) + '"] input.up')); } },
           h('.ppc-top', null, h('span.pp-img', null, r.img ? HP.imgEl(r.img, 'thumb') : null),
             h('span.ppc-name', null, h('b', null, r.name), h('small', null, (r.cableM ? r.qty + ' m' : r.qty + ' × ') + (r.cableM ? ' × ' : '') + HP.money(g / (r.qty || 1)) + unit + (camp ? ' · ' + t('campaign', 'kampagne') : '') + (r.sys ? ' · system' : ''))),
+            r.sku ? copySku(r.sku) : null,
             h('span.ppc-amt', null, r.was || off > 0 ? h('s', null, HP.money(r.base * r.qty)) : null, h('b', null, HP.money(r.amount)), off > 0 ? h('em.pp-off', null, '−' + fmt(off, 1) + ' %') : null)),
           open ? h('.ppc-edit', null,
             h('label', null, h('span', null, t('Unit price', 'Enhedspris')), field('up', o.p != null ? o.p : null, fmt(r.list), (v) => { if (o.d && !o.r && g) setLine(r.key, { d: undefined, r: r.ldisc / g * 100 }); setLine(r.key, { p: v == null || v === r.list ? undefined : v }); commit(); },

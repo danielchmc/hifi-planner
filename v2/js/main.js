@@ -23,6 +23,7 @@
     if (typing) { if (e.key === 'Escape') e.target.blur(); return; }
     if (mod && k === 'd') { e.preventDefault(); return C.duplicateSelection(); }
     if (mod && k === 'a') { e.preventDefault(); return C.selectAll(); }
+    if (mod && k === 'c' && !window.getSelection().toString() && store.selConn && !store.sel.size) { e.preventDefault(); C.copyConnSku(); return; } // a wire: copy its cable's item number (2026-12-02)
     if (mod && k === 'c' && !window.getSelection().toString()) { if (C.copy()) e.preventDefault(); return; }
     if (mod && k === 'v') { e.preventDefault(); return C.paste(); }
     if (e.key === ']' || e.key === '[') { e.preventDefault(); return C.order(e.key === ']'); } // AltGr+8/9 on Danish keyboards arrives with Ctrl+Alt
