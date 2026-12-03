@@ -421,6 +421,16 @@
      "unitPrice": 22222,
      "unitPriceBefore": 22222
     },
+    "ribbons": [
+     {
+      "text": "Skarp pris",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 9,
@@ -643,11 +653,11 @@
      "productCode": "SONYK65XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 03. december",
-     "deliveryDate": "2026-12-03T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -738,6 +748,16 @@
      "unitPrice": 25999,
      "unitPriceBefore": 25999
     },
+    "ribbons": [
+     {
+      "text": "Skarp pris",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 9,
@@ -960,8 +980,8 @@
      "productCode": "SONYK75XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 28. november",
-     "deliveryDate": "2026-11-28T00:00:00Z",
+     "description": "Forventes på lager fredag den 04. december",
+     "deliveryDate": "2026-12-04T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
      "inventoryStatusType": "notInStockAtpDate"
@@ -1055,6 +1075,16 @@
      "unitPrice": 33990,
      "unitPriceBefore": 33990
     },
+    "ribbons": [
+     {
+      "text": "Skarp pris",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 9,
@@ -1277,8 +1307,8 @@
      "productCode": "SONYK85XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 03. december",
-     "deliveryDate": "2026-12-03T00:00:00Z",
+     "description": "Forventes på lager fredag den 04. december",
+     "deliveryDate": "2026-12-04T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
      "inventoryStatusType": "notInStockAtpDate"
@@ -1390,41 +1420,43 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sony Bravia 9 leverer et fremragende, varmt og medrivende billede med levende, men naturlige farver, høj 4K-lysstyrke og fremragende blooming-håndtering. Den matte skærm med antirefleksbehandling gør TV’et særligt velegnet til lyse rum, fordi kontrast og detaljer bevares med næsten ingen refleksioner. Den kraftfulde, klare lyd og den solide premium-fornemmelse fuldender en usædvanligt imponerende pakke.",
+   "summary": "Sony Bravia 9 leverer et enestående, varmt og medrivende billede med levende, men naturlige farver, kraftig 4K-lysstyrke og fremragende detaljer. Skærmen er især imponerende i lyse rum, hvor antirefleksbehandlingen bevarer kontrasten og gør billedet behageligt at se på. Den samlede kvalitet føles førsteklasses og overbevisende, med en fremragende seeroplevelse og god værdi for pengene.",
    "headlines": {
-    "vivid, natural picture with excellent colour and contrast": {
-     "sentimentAnalysis": "Anmelderne roser de levende, mættede og naturlige farver, den exceptionelle billedkvalitet, den stærke 4K-lysstyrke og den effektive blooming-håndtering.",
-     "simpleTitle": "Levende, naturligt billede med fremragende farver og kontrast",
+    "vivid, natural colors and excellent overall picture quality": {
+     "sentimentAnalysis": "Anmelderne roser de levende, naturlige farver, den kraftige 4K-lysstyrke, de imponerende detaljer og den fremragende håndtering af blooming.",
+     "simpleTitle": "Levende, naturlige farver og fremragende billedkvalitet",
      "bias": "positive",
      "key": "picture-quality",
-     "groupId": "963583e9-c787-40b9-b9d2-f6961c679d24"
+     "groupId": "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a"
     },
-    "excellent for bright rooms with minimal reflections": {
-     "sentimentAnalysis": "Den matte skærm og antirefleksydelsen vurderes som særligt velegnede til lyse rum og rum med meget dagslys.",
-     "simpleTitle": "Fremragende til lyse rum med næsten ingen refleksioner",
+    "excellent picture in bright rooms with minimal reflections": {
+     "sentimentAnalysis": "Skærmen vurderes gentagne gange som særligt velegnet til lyse stuer, hvor den matte eller antirefleksbehandlede overflade hjælper med at bevare kontrast og synlighed.",
+     "simpleTitle": "Fremragende billede i lyse rum med minimale refleksioner",
      "bias": "positive",
-     "key": "reflection-handling",
-     "groupId": "2908b2aa-f4d3-4403-a842-2c0dafa7c47e"
+     "key": "bright-room-viewing",
+     "groupId": "12a22cb3-3b03-4bc2-adda-80dcf7ddd685"
     }
    },
    "grouping": {
-    "963583e9-c787-40b9-b9d2-f6961c679d24": {
+    "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a": {
      "title": "Billedkvalitet",
-     "id": "963583e9-c787-40b9-b9d2-f6961c679d24",
+     "id": "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a",
      "references": [
       "60d35c46-aea3-40cd-990c-7622568a9301",
+      "9b96e2c4-00bd-4625-b936-93690a888573",
       "9eafade7-b8c0-43b8-a201-0bb5cf887aed",
       "de6fe5be-a07e-4868-a277-2caa129bfd7d",
       "30c246d3-974d-43a0-aeeb-0570db75d9b5"
      ]
     },
-    "2908b2aa-f4d3-4403-a842-2c0dafa7c47e": {
-     "title": "Refleksionshåndtering",
-     "id": "2908b2aa-f4d3-4403-a842-2c0dafa7c47e",
+    "12a22cb3-3b03-4bc2-adda-80dcf7ddd685": {
+     "title": "Billedvisning i lyse rum",
+     "id": "12a22cb3-3b03-4bc2-adda-80dcf7ddd685",
      "references": [
       "9eafade7-b8c0-43b8-a201-0bb5cf887aed",
       "de6fe5be-a07e-4868-a277-2caa129bfd7d",
-      "ccc3e148-9e24-4474-a0bc-0a03873191f6"
+      "ccc3e148-9e24-4474-a0bc-0a03873191f6",
+      "30c246d3-974d-43a0-aeeb-0570db75d9b5"
      ]
     }
    },

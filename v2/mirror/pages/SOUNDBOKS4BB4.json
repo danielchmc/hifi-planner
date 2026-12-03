@@ -31,7 +31,7 @@
    "87874db7-24d7-4ee9-9dba-e8a32c2579f4",
    "8978329e-0a2c-4cee-84c2-7ee9933d337d"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 233556,
@@ -189,12 +189,6 @@
    "url": "/hojtalere/bluetooth-tradlos-hojtaler/",
    "id": 69679
   },
-  "stockItemAlternative": {
-   "save": "399,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SOUNDBOKS4BB4",
-   "availableQuantity": 1,
-   "lowestPrice": "5.600,-"
-  },
   "variants": [
    {
     "id": 233590,
@@ -204,30 +198,14 @@
     "productCode": "SOUNDBOKS4BB4BK",
     "ean": "5714295004609",
     "priceDetails": {
-     "priceValueId": 1199263,
-     "price": 5999,
-     "priceFormatted": "5.999,-",
-     "priceBefore": 7999,
-     "priceBeforeFormatted": "7.999,-",
-     "priceSavingsFormatted": "2.000,-",
+     "priceValueId": 944205,
+     "price": 7999,
+     "priceFormatted": "7.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 5999,
-     "unitPriceBefore": 7999
+     "unitPrice": 7999
     },
-    "ribbons": [
-     {
-      "text": "Spar 25%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -258,12 +236,11 @@
      "productCode": "SOUNDBOKS4BB4BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 07. december",
+     "deliveryDate": "2026-12-07T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 27,
-     "availableQuantity": 110,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 26,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -312,17 +289,13 @@
      {
       "sku": "SOUNDCHARGERUSBC1",
       "priceDetails": {
-       "price": 399,
-       "priceFormatted": "399,-",
-       "priceBefore": 499,
-       "priceBeforeFormatted": "499,-",
-       "priceSavingsFormatted": "100,-",
+       "price": 499,
+       "priceFormatted": "499,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-11-30T22:59:00Z",
-       "unitPrice": 399,
-       "unitPriceBefore": 499
+       "unitPrice": 499,
+       "unitPriceBefore": 399
       },
       "url": "/soundboks-charger-usb-c-stroemforsyning/soundchargerusbc1/",
       "imageUrl": "https://images.hifiklubben.com/image/613fa50c-a8bf-45a1-bd88-73da96da506a",
@@ -340,30 +313,14 @@
     "productCode": "SOUNDBOKS4BB4TI",
     "ean": "5714295004616",
     "priceDetails": {
-     "priceValueId": 1199272,
-     "price": 5999,
-     "priceFormatted": "5.999,-",
-     "priceBefore": 7999,
-     "priceBeforeFormatted": "7.999,-",
-     "priceSavingsFormatted": "2.000,-",
+     "priceValueId": 944210,
+     "price": 7999,
+     "priceFormatted": "7.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 5999,
-     "unitPriceBefore": 7999
+     "unitPrice": 7999
     },
-    "ribbons": [
-     {
-      "text": "Spar 25%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -398,7 +355,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 26,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -463,17 +420,13 @@
      {
       "sku": "SOUNDCHARGERUSBC1",
       "priceDetails": {
-       "price": 399,
-       "priceFormatted": "399,-",
-       "priceBefore": 499,
-       "priceBeforeFormatted": "499,-",
-       "priceSavingsFormatted": "100,-",
+       "price": 499,
+       "priceFormatted": "499,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-11-30T22:59:00Z",
-       "unitPrice": 399,
-       "unitPriceBefore": 499
+       "unitPrice": 499,
+       "unitPriceBefore": 399
       },
       "url": "/soundboks-charger-usb-c-stroemforsyning/soundchargerusbc1/",
       "imageUrl": "https://images.hifiklubben.com/image/613fa50c-a8bf-45a1-bd88-73da96da506a",
@@ -493,213 +446,153 @@
   "testGroups": [],
   "bundleRelations": [
    {
-    "modelType": "Højtaler med tilbehør",
-    "price": {
-     "price": 7598,
-     "priceFormatted": "7.598,-",
-     "priceBefore": 10498,
-     "priceBeforeFormatted": "10.498,-",
-     "priceSavingsFormatted": "2.900,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 7598,
-     "unitPriceBefore": 10498
-    },
-    "image": "https://images.hifiklubben.com/image/c21936b4-1057-4a26-8a22-ccb379cb712b",
-    "ribbons": [
-     {
-      "text": "Spar 28%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "SOUNDBOKS 4 + Lightboks",
-    "url": "/soundboks4-lightboks/"
-   },
-   {
     "modelType": "Trådløs højtaler med batteri",
     "price": {
-     "price": 6798,
-     "priceFormatted": "6.798,-",
-     "priceBefore": 8998,
-     "priceBeforeFormatted": "8.998,-",
-     "priceSavingsFormatted": "2.200,-",
+     "price": 9498,
+     "priceFormatted": "9.498,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 6798,
-     "unitPriceBefore": 8998
-    },
-    "image": "https://images.hifiklubben.com/image/b2e89e8c-55ba-4270-a4de-f05797571e09",
-    "ribbons": [
-     {
-      "text": "Spar 24%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "SOUNDBOKS 4 + Backpack",
-    "url": "/soundboks4-soundboks-backpack/"
-   },
-   {
-    "modelType": "Trådløs højtaler med batteri",
-    "price": {
-     "price": 7198,
-     "priceFormatted": "7.198,-",
-     "priceBefore": 9498,
-     "priceBeforeFormatted": "9.498,-",
-     "priceSavingsFormatted": "2.300,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 7198,
+     "unitPrice": 9498,
      "unitPriceBefore": 9498
     },
     "image": "https://images.hifiklubben.com/image/22c3e587-67aa-4c17-89e5-ec0659fa5e63",
-    "ribbons": [
-     {
-      "text": "Spar 24%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Batteryboks + SOUNDBOKS 4",
     "url": "/soundboks4-batteryboks/"
    },
    {
     "modelType": "Trådløs højtaler med batteri",
     "price": {
-     "price": 7997,
-     "priceFormatted": "7.997,-",
-     "priceBefore": 10497,
-     "priceBeforeFormatted": "10.497,-",
-     "priceSavingsFormatted": "2.500,-",
+     "price": 8998,
+     "priceFormatted": "8.998,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 7997,
-     "unitPriceBefore": 10497
+     "unitPrice": 8998,
+     "unitPriceBefore": 8998
     },
-    "image": "https://images.hifiklubben.com/image/b15a1161-2ac6-4344-a21a-bf09888c9445",
-    "ribbons": [
-     {
-      "text": "Spar 24%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "SOUNDBOKS 4 + Batteryboks + Backpack (V2)",
-    "url": "/soundboks4-batteryboks-soundbackpack2/"
+    "image": "https://images.hifiklubben.com/image/b2e89e8c-55ba-4270-a4de-f05797571e09",
+    "title": "SOUNDBOKS 4 + Backpack",
+    "url": "/soundboks4-soundboks-backpack/"
    },
    {
     "modelType": "Trådløs højtaler med batteri",
     "price": {
-     "price": 6698,
-     "priceFormatted": "6.698,-",
-     "priceBefore": 8698,
-     "priceBeforeFormatted": "8.698,-",
-     "priceSavingsFormatted": "2.000,-",
+     "price": 8698,
+     "priceFormatted": "8.698,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 6698,
+     "unitPrice": 8698,
      "unitPriceBefore": 8698
     },
     "image": "https://images.hifiklubben.com/image/cee837dd-4445-48fd-a3ff-ee5b878908cb",
-    "ribbons": [
-     {
-      "text": "Spar 23%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "SOUNDBOKS (Gen. 4) + SOUNDLOCK",
     "url": "/soundboks-gen-4-soundlock/"
+   },
+   {
+    "modelType": "Højtaler med tilbehør",
+    "price": {
+     "price": 10498,
+     "priceFormatted": "10.498,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 10498,
+     "unitPriceBefore": 10498
+    },
+    "image": "https://images.hifiklubben.com/image/c21936b4-1057-4a26-8a22-ccb379cb712b",
+    "title": "SOUNDBOKS 4 + Lightboks",
+    "url": "/soundboks4-lightboks/"
+   },
+   {
+    "modelType": "Trådløs højtaler med batteri",
+    "price": {
+     "price": 10497,
+     "priceFormatted": "10.497,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 10497,
+     "unitPriceBefore": 10497
+    },
+    "image": "https://images.hifiklubben.com/image/b15a1161-2ac6-4344-a21a-bf09888c9445",
+    "title": "SOUNDBOKS 4 + Batteryboks + Backpack (V2)",
+    "url": "/soundboks4-batteryboks-soundbackpack2/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDBOKS4BB4 leverer en varm, kraftfuld og medrivende lyd med imponerende lydstyrke, tydelig dynamik og stærk præstation udendørs. Batteritiden er konsekvent fremragende, mens det robuste, transportable design og den enkle app gør højttaleren meget praktisk til fester, festivaler og arrangementer. Mindre forbehold gælder basbalancen, vægten, prisen, manglende opladertilbehør samt enkelte forbindelses- eller opsætningsproblemer, men den samlede vurdering er særdeles begejstret.",
+   "summary": "SOUNDBOKS4BB4 leverer varm, kraftfuld og omsluttende lyd med imponerende volumen, stærk udendørs ydeevne og meget lang batteritid. Den robuste konstruktion, den nemme appstyring og den alsidige brug til fester og arrangementer gør højttaleren meget attraktiv. Bassen kan virke lidt svag i forhold til prisen, mens manglende opladere, langsom parring og begrænset Bluetooth-rækkevidde er mærkbare ulemper.",
    "headlines": {
-    "powerful, clear and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den høje lydstyrke, klarhed, kraft og overraskende stærke dynamik, også ved høj volumen.",
-     "simpleTitle": "Kraftfuld, klar og dynamisk lyd",
+    "powerful, clear sound with impressive volume": {
+     "sentimentAnalysis": "Højttaleren roses bredt for høj, klar, dynamisk og kraftfuld lyd, der egner sig både inde og ude.",
+     "simpleTitle": "Kraftfuld, klar lyd med imponerende volumen",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "88ebe0a6-8b5c-4756-b23f-9fdce3c242f1"
+     "key": "sound-power",
+     "groupId": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39"
     },
-    "long-lasting battery": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent fremragende batteritid, også til en hel weekend og afspilning ved høj volumen.",
-     "simpleTitle": "Langtidsholdbart batteri",
+    "battery lasts through long sessions": {
+     "sentimentAnalysis": "Den lange batteritid er en klar styrke og rækker også til weekender og længere arrangementer.",
+     "simpleTitle": "Batteriet holder til lange sessioner",
      "bias": "positive",
-     "key": "battery_life",
-     "groupId": "61f8825c-f433-44d5-9943-855198aeee09"
+     "key": "battery-endurance",
+     "groupId": "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14"
     },
-    "robust and effective outdoors": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter højttalerens robusthed, mobilitet og særligt stærke præstation udendørs.",
-     "simpleTitle": "Robust og stærk udendørs",
+    "rugged and well suited to outdoor use": {
+     "sentimentAnalysis": "Højttaleren værdsættes for sin robuste konstruktion, mobilitet og evne til især at fungere godt udendørs og til arrangementer.",
+     "simpleTitle": "Robust og velegnet til udendørs brug",
      "bias": "positive",
-     "key": "portability_durability",
-     "groupId": "2c221528-3b74-46da-841c-758559ef8bb3"
+     "key": "rugged-outdoor",
+     "groupId": "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc"
     },
-    "simple app control and pairing": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver enkel opsætning, ukompliceret Bluetooth-forbindelse og nyttig appstyring.",
-     "simpleTitle": "Enkel appstyring og parring",
+    "easy app control and setup": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver opsætning, appstyring og sammenkobling af flere højttalere som enkelt og praktisk.",
+     "simpleTitle": "Nem appstyring og opsætning",
      "bias": "positive",
-     "key": "setup_connectivity",
-     "groupId": "9c6e2dd4-5b67-41ac-aff4-927739319c77"
+     "key": "easy-setup",
+     "groupId": "203e2023-9d38-40e2-9f0b-a939343cb9ab"
     },
-    "bass can feel underwhelming": {
-     "sentimentAnalysis": "Trods den generelt stærke lyd synes to anmeldelser, at bassen er for beskeden i forhold til pris eller forventninger.",
-     "simpleTitle": "Bassen kan skuffe",
+    "bass can feel too restrained for the price": {
+     "sentimentAnalysis": "Trods den generelt stærke lydkvalitet finder to anmeldelser bassen skuffende i forhold til den høje pris.",
+     "simpleTitle": "Bassen kan virke for tilbageholdende i forhold til prisen",
      "bias": "negative",
-     "key": "sound_quality",
-     "groupId": "88ebe0a6-8b5c-4756-b23f-9fdce3c242f1"
+     "key": "bass-limit",
+     "groupId": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39"
+    },
+    "pairing and wireless microphone issues": {
+     "sentimentAnalysis": "Forbindelsen er ikke fejlfri, med klager over en ubrugelig trådløs mikrofon, langsom Bluetooth-parring og kort rækkevidde.",
+     "simpleTitle": "Problemer med parring og trådløs mikrofon",
+     "bias": "negative",
+     "key": "connectivity-issues",
+     "groupId": "203e2023-9d38-40e2-9f0b-a939343cb9ab"
+    },
+    "charger is not included": {
+     "sentimentAnalysis": "Manglen på oplader og ladekabel er frustrerende, fordi højttaleren ikke kan bruges med det samme uden ekstra udstyr.",
+     "simpleTitle": "Oplader medfølger ikke",
+     "bias": "negative",
+     "key": "missing-charger",
+     "groupId": "8118e017-a098-4a4e-9be2-6c2d760143d8"
     }
    },
    "grouping": {
-    "88ebe0a6-8b5c-4756-b23f-9fdce3c242f1": {
+    "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39": {
      "title": "Lydkvalitet",
-     "id": "88ebe0a6-8b5c-4756-b23f-9fdce3c242f1",
+     "id": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39",
      "references": [
-      "696d00ba-9b26-418d-8e55-41d04f65ab50",
       "97c9e110-fd79-4822-929e-d836a6f347d3",
-      "c5cb843f-5db7-4992-8030-fe0677d8ec73",
       "6154afe5-f62b-458b-93e2-516729bf4e3f",
       "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
       "39cd76db-6552-48f0-9010-ffbb158837a4",
       "c1e26889-ce5f-4715-8d2f-9d9fa5ce9447",
       "0429b95c-59c5-403f-a705-30fb7742663c",
       "788744b0-068d-468e-b039-68bb9c4f7717",
-      "da3244a3-c506-4d38-b131-063a3230052b",
       "4fb6f3a0-0202-477b-b0e9-98f15c90fb32",
       "1bccab0c-ca53-46e9-99c2-77fcb32ee109",
       "7b3fee1c-1862-4809-bdfe-f0fa09abf673",
       "0bf5d731-967f-4e38-bc52-573973d36341",
       "a71adf28-3a04-4379-9a2f-a167b6e8235d",
       "4c536d0b-b1bd-4481-8ae0-e5d5419d6bcd",
-      "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
       "dbf4af27-8a37-4a68-b0cd-65cfeaa14a78",
       "9cf418c8-5e58-4300-987a-5cf4e4b8a01d",
       "f8a248cb-a8df-4c6e-a5e9-45b418c8d5f2",
@@ -709,7 +602,8 @@
       "15d96995-b232-401e-a137-48808d8ba5c6",
       "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7",
       "e458ed7f-ee15-410d-92f5-2d3698b7536d",
-      "f2bce601-d16d-4c5a-89f2-b30aacfbfed8",
+      "f2bce601-d16c-4c5a-89f2-b30aacfbfed8",
+      "29b1f241-2836-49e4-be2e-10c1eb5ee12e",
       "1af16a3d-b501-4fc2-9dd2-d42ed0de4713",
       "100ebc06-2bb3-424c-86a0-aa083173dc80",
       "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
@@ -720,14 +614,13 @@
       "9b2d386d-2eb9-4a5d-bb05-4985730fe0d7",
       "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad",
       "f351aca2-1653-4113-b614-089c5b05a1ab",
-      "419ebf3f-1c20-4f0c-90bd-7d339e60672e",
       "ea9ba595-e84d-44c0-9588-25f4adf622b8",
       "0014da28-aab7-4628-b069-23041abd10a6"
      ]
     },
-    "61f8825c-f433-44d5-9943-855198aeee09": {
+    "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14": {
      "title": "Batteritid",
-     "id": "61f8825c-f433-44d5-9943-855198aeee09",
+     "id": "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14",
      "references": [
       "6154afe5-f62b-458b-93e2-516729bf4e3f",
       "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
@@ -735,39 +628,50 @@
       "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
       "cfac94ef-285b-4453-9ed8-6cc5632fc29d",
       "15d96995-b232-401e-a137-48808d8ba5c6",
-      "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7",
       "9e04b921-d1a8-412b-82b5-f0b4030d43d1",
       "f351aca2-1653-4113-b614-089c5b05a1ab",
       "46d32b1f-595c-4d44-b0be-a4b7061ee55b",
       "419ebf3f-1c20-4f0c-90bd-7d339e60672e",
-      "bf62d835-3838-4f71-b7aa-cad9a9bdda52"
+      "bf62d835-3838-4f71-b7aa-cad9a9bdda52",
+      "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7"
      ]
     },
-    "2c221528-3b74-46da-841c-758559ef8bb3": {
-     "title": "Mobilitet og holdbarhed",
-     "id": "2c221528-3b74-46da-841c-758559ef8bb3",
+    "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc": {
+     "title": "Robusthed og mobilitet",
+     "id": "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc",
      "references": [
       "c1e26889-ce5f-4715-8d2f-9d9fa5ce9447",
+      "0429b95c-59c5-403f-a705-30fb7742663c",
       "da3244a3-c506-4d38-b131-063a3230052b",
-      "4c536d0b-b1bd-4481-8ae0-e5d5419d6bcd",
-      "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
       "9e04b921-d1a8-412b-82b5-f0b4030d43d1",
       "9c7aafd2-a905-4568-8b25-6c9cda090d24",
-      "f351aca2-1653-4113-b614-089c5b05a1ab",
-      "bf62d835-3838-4f71-b7aa-cad9a9bdda52"
+      "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
+      "bf62d835-3838-4f71-b7aa-cad9a9bdda52",
+      "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad"
      ]
     },
-    "9c6e2dd4-5b67-41ac-aff4-927739319c77": {
-     "title": "Opsætning og tilslutning",
-     "id": "9c6e2dd4-5b67-41ac-aff4-927739319c77",
+    "203e2023-9d38-40e2-9f0b-a939343cb9ab": {
+     "title": "Forbindelse og opsætning",
+     "id": "203e2023-9d38-40e2-9f0b-a939343cb9ab",
      "references": [
-      "696d00ba-9b26-418d-8e55-41d04f65ab50",
       "6154afe5-f62b-458b-93e2-516729bf4e3f",
       "7b3fee1c-1862-4809-bdfe-f0fa09abf673",
       "b1793cbb-0dbc-4770-a986-f55dc6d5ccbf",
+      "23cd557d-0007-425d-ad1c-307411dd5e91",
       "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
       "15d96995-b232-401e-a137-48808d8ba5c6",
-      "23cd557d-0007-425d-ad1c-307411dd5e91"
+      "419ebf3f-1c20-4f0c-90bd-7d339e60672e"
+     ]
+    },
+    "8118e017-a098-4a4e-9be2-6c2d760143d8": {
+     "title": "Opladning og tilbehør",
+     "id": "8118e017-a098-4a4e-9be2-6c2d760143d8",
+     "references": [
+      "fedf6f59-5dcd-4262-a59b-734c2076ff53",
+      "cfac94ef-285b-4453-9ed8-6cc5632fc29d",
+      "e074fe6a-eaba-4650-9a0f-bcfa5d1435f8",
+      "12f09704-3bcb-4525-9e65-ce50bb2da8b9",
+      "419ebf3f-1c20-4f0c-90bd-7d339e60672e"
      ]
     }
    },

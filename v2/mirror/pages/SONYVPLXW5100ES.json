@@ -28,7 +28,7 @@
    "ddcf5ced-a9c4-46cb-8f8c-7d1af19941d7",
    "5f98ee12-18c0-4f4a-a83a-eefe0980558b"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 260632,
@@ -274,11 +274,12 @@
      "productCode": "SONYVPLXW5100ESBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 03. december",
-     "deliveryDate": "2026-12-03T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

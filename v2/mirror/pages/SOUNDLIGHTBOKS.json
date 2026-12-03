@@ -26,7 +26,7 @@
    "12766634-b788-4c94-85df-5063d0c1b1c8",
    "334d0cf5-7a30-4e75-895f-03b38edc1c08"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 260771,
@@ -136,30 +136,14 @@
     "productCode": "SOUNDLIGHTBOKSBK",
     "ean": "5714295004722",
     "priceDetails": {
-     "priceValueId": 1199290,
-     "price": 1599,
-     "priceFormatted": "1.599,-",
-     "priceBefore": 2499,
-     "priceBeforeFormatted": "2.499,-",
-     "priceSavingsFormatted": "900,-",
+     "priceValueId": 1216187,
+     "price": 2499,
+     "priceFormatted": "2.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 1599,
-     "unitPriceBefore": 2499
+     "unitPrice": 2499
     },
-    "ribbons": [
-     {
-      "text": "Spar 36%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -194,12 +178,11 @@
      "productCode": "SOUNDLIGHTBOKSBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 07. december",
+     "deliveryDate": "2026-12-07T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 35,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 24,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -266,17 +249,13 @@
      {
       "sku": "SOUNDCHARGERUSBC1",
       "priceDetails": {
-       "price": 399,
-       "priceFormatted": "399,-",
-       "priceBefore": 499,
-       "priceBeforeFormatted": "499,-",
-       "priceSavingsFormatted": "100,-",
+       "price": 499,
+       "priceFormatted": "499,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-11-30T22:59:00Z",
-       "unitPrice": 399,
-       "unitPriceBefore": 499
+       "unitPrice": 499,
+       "unitPriceBefore": 399
       },
       "url": "/soundboks-charger-usb-c-stroemforsyning/soundchargerusbc1/",
       "imageUrl": "https://images.hifiklubben.com/image/613fa50c-a8bf-45a1-bd88-73da96da506a",
@@ -332,92 +311,50 @@
    {
     "modelType": "Højtaler med tilbehør",
     "price": {
-     "price": 5598,
-     "priceFormatted": "5.598,-",
-     "priceBefore": 7798,
-     "priceBeforeFormatted": "7.798,-",
-     "priceSavingsFormatted": "2.200,-",
+     "price": 10498,
+     "priceFormatted": "10.498,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 5598,
-     "unitPriceBefore": 7798
+     "unitPrice": 10498,
+     "unitPriceBefore": 10498
     },
-    "image": "https://images.hifiklubben.com/image/510e033a-722b-4691-9cf1-53128d09cdaa",
-    "ribbons": [
-     {
-      "text": "Spar 28%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "SOUNDBOKS MIX + LIGHTBOKS",
-    "url": "/soundboksmix-lightboks/"
+    "image": "https://images.hifiklubben.com/image/c21936b4-1057-4a26-8a22-ccb379cb712b",
+    "title": "SOUNDBOKS 4 + Lightboks",
+    "url": "/soundboks4-lightboks/"
    },
    {
     "modelType": "Højtaler med tilbehør",
     "price": {
-     "price": 7598,
-     "priceFormatted": "7.598,-",
-     "priceBefore": 10498,
-     "priceBeforeFormatted": "10.498,-",
-     "priceSavingsFormatted": "2.900,-",
+     "price": 7798,
+     "priceFormatted": "7.798,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 7598,
-     "unitPriceBefore": 10498
+     "unitPrice": 7798,
+     "unitPriceBefore": 7798
     },
-    "image": "https://images.hifiklubben.com/image/c21936b4-1057-4a26-8a22-ccb379cb712b",
-    "ribbons": [
-     {
-      "text": "Spar 28%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "SOUNDBOKS 4 + Lightboks",
-    "url": "/soundboks4-lightboks/"
+    "image": "https://images.hifiklubben.com/image/510e033a-722b-4691-9cf1-53128d09cdaa",
+    "title": "SOUNDBOKS MIX + LIGHTBOKS",
+    "url": "/soundboksmix-lightboks/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDLIGHTBOKS leverer levende og stemningsfuld festbelysning med god spredning og en imponerende, immersiv effekt. Lyset fungerer særligt godt sammen med Soundboks-højttalere og bliver endnu mere imponerende, når flere enheder kobles sammen. Den nemme betjening og de musikresponsive effekter giver en gennemført og energisk oplevelse både i stuen og i store sale.",
+   "summary": "SOUNDLIGHTBOKS leverer levende, immersiv festbelysning med stor visuel effekt både i stuen og i store sale. Den brede lysfordeling, musikstyrede effekter og muligheden for at koble flere enheder sammen skaber en dynamisk stemning, der passer perfekt til Soundboks-højttalere. Nem betjening, appstyring, solid kvalitet og god batteritid gør oplevelsen særligt overbevisende.",
    "headlines": {
-    "vibrant lighting creates an impressive atmosphere": {
-     "sentimentAnalysis": "Belysningen beskrives som levende, stemningsfuld og imponerende både hjemme og i store lokaler.",
-     "simpleTitle": "Levende lys skaber en imponerende atmosfære",
+    "vibrant, immersive party lighting": {
+     "sentimentAnalysis": "Belysningen roses for at være levende og stemningsfuld med bred spredning, imponerende effekter og et stærkt bidrag til fester og Soundboks-opstillinger.",
+     "simpleTitle": "Levende, immersiv festbelysning",
      "bias": "positive",
      "key": "lighting",
-     "groupId": "6d8db785-1f70-40bb-b1dc-a6ee4efb2062"
-    },
-    "good light spread complements Soundboks speakers": {
-     "sentimentAnalysis": "Den brede lysdækning værdsættes som et stærkt visuelt supplement til Soundboks-højttalere.",
-     "simpleTitle": "God lysspredning supplerer Soundboks-højttalere",
-     "bias": "positive",
-     "key": "lighting",
-     "groupId": "6d8db785-1f70-40bb-b1dc-a6ee4efb2062"
-    },
-    "linking multiple units enhances the party effect": {
-     "sentimentAnalysis": "Flere sammenkoblede enheder forbindes med en stærkere og mere imponerende festbelysning.",
-     "simpleTitle": "Sammenkobling af flere enheder forstærker festeffekten",
-     "bias": "positive",
-     "key": "lighting",
-     "groupId": "6d8db785-1f70-40bb-b1dc-a6ee4efb2062"
+     "groupId": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d"
     }
    },
    "grouping": {
-    "6d8db785-1f70-40bb-b1dc-a6ee4efb2062": {
+    "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d": {
      "title": "Belysning",
-     "id": "6d8db785-1f70-40bb-b1dc-a6ee4efb2062",
+     "id": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d",
      "references": [
       "e8780c54-d50f-4605-a425-3c0a42863667",
       "0731d00f-874e-4fea-8c30-a64a7ab41fd5",
