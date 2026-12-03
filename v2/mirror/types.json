@@ -22,19 +22,19 @@
   {
    "type": "Trådløs højtaler",
    "keys": {
-    "WirelessLoudspeaker": 39
+    "WirelessLoudspeaker": 38
    },
    "cats": {
-    "Højtaler > Trådløs / Bluetooth højtaler": 39
+    "Højtaler > Trådløs / Bluetooth højtaler": 38
    },
-   "count": 39,
-   "bundles": 11,
+   "count": 38,
+   "bundles": 10,
    "outlet": 0,
    "products": 28,
    "inCatalogue": 28,
    "variantAxes": {
     "colorOptions": 27,
-    "none": 11,
+    "none": 10,
     "dropDown": 1
    },
    "mapped": "cats",
@@ -262,18 +262,18 @@
   {
    "type": "Soundbar",
    "keys": {
-    "Soundbar": 25
+    "Soundbar": 26
    },
    "cats": {
-    "TV > Soundbar højtaler / TV-lyd": 25
+    "TV > Soundbar højtaler / TV-lyd": 26
    },
-   "count": 27,
+   "count": 28,
    "bundles": 4,
    "outlet": 2,
-   "products": 21,
-   "inCatalogue": 21,
+   "products": 22,
+   "inCatalogue": 22,
    "variantAxes": {
-    "colorOptions": 21,
+    "colorOptions": 22,
     "none": 4,
     "sizeSelector": 1,
     "dropDown": 1
@@ -293,9 +293,9 @@
    },
    "count": 27,
    "bundles": 1,
-   "outlet": 0,
-   "products": 26,
-   "inCatalogue": 26,
+   "outlet": 1,
+   "products": 25,
+   "inCatalogue": 25,
    "variantAxes": {
     "colorOptions": 26,
     "none": 1
@@ -344,27 +344,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Head-fi høretelefoner",
-   "keys": {
-    "Headfi": 22
-   },
-   "cats": {
-    "Høretelefoner > Head-Fi høretelefoner": 22
-   },
-   "count": 22,
-   "bundles": 1,
-   "outlet": 0,
-   "products": 21,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 19,
-    "dropDown": 2,
-    "none": 1
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "Hjemmebio-receiver",
    "keys": {
     "HomeCinemaReceiver": 17
@@ -383,6 +362,29 @@
    "mapped": "cats",
    "hifiPlanner": [
     "Home Cinema Receivers"
+   ]
+  },
+  {
+   "type": "Kompakt højtaler – Aktive",
+   "keys": {
+    "CompactSpeakerActive": 22
+   },
+   "cats": {
+    "Højtaler > Kompakt højtaler": 22
+   },
+   "count": 22,
+   "bundles": 6,
+   "outlet": 0,
+   "products": 16,
+   "inCatalogue": 15,
+   "variantAxes": {
+    "colorOptions": 16,
+    "none": 6
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Active Speakers",
+    "Compact Speakers"
    ]
   },
   {
@@ -405,27 +407,25 @@
    "hifiPlanner": []
   },
   {
-   "type": "Kompakt højtaler – Aktive",
+   "type": "Head-fi høretelefoner",
    "keys": {
-    "CompactSpeakerActive": 20
+    "Headfi": 21
    },
    "cats": {
-    "Højtaler > Kompakt højtaler": 20
+    "Høretelefoner > Head-Fi høretelefoner": 21
    },
-   "count": 20,
-   "bundles": 6,
+   "count": 21,
+   "bundles": 1,
    "outlet": 0,
-   "products": 14,
-   "inCatalogue": 14,
+   "products": 20,
+   "inCatalogue": 0,
    "variantAxes": {
-    "colorOptions": 14,
-    "none": 6
+    "colorOptions": 18,
+    "dropDown": 2,
+    "none": 1
    },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Active Speakers",
-    "Compact Speakers"
-   ]
+   "mapped": null,
+   "hifiPlanner": []
   },
   {
    "type": "Pladespiller",
@@ -491,28 +491,6 @@
    ]
   },
   {
-   "type": "Videoprojektor",
-   "keys": {
-    "VideoProjector": 17
-   },
-   "cats": {
-    "TV > Projektor": 17
-   },
-   "count": 17,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 17,
-   "inCatalogue": 17,
-   "variantAxes": {
-    "colorOptions": 16,
-    "dropDown": 1
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV"
-   ]
-  },
-  {
    "type": "CD-afspiller",
    "keys": {
     "CDPlayer": 16
@@ -552,6 +530,28 @@
    },
    "mapped": null,
    "hifiPlanner": []
+  },
+  {
+   "type": "Videoprojektor",
+   "keys": {
+    "VideoProjector": 16
+   },
+   "cats": {
+    "TV > Projektor": 16
+   },
+   "count": 16,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 16,
+   "inCatalogue": 16,
+   "variantAxes": {
+    "colorOptions": 15,
+    "dropDown": 1
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV"
+   ]
   },
   {
    "type": "Frontgrill",
@@ -614,27 +614,6 @@
    ]
   },
   {
-   "type": "Signalkabel",
-   "keys": {
-    "SignalCable": 14
-   },
-   "cats": {
-    "Kabler > Signalkabel": 14
-   },
-   "count": 15,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 14,
-   "inCatalogue": 14,
-   "variantAxes": {
-    "sizeSelector": 15
-   },
-   "mapped": "cable",
-   "hifiPlanner": [
-    "Cable: rca"
-   ]
-  },
-  {
    "type": "Vægbeslag for højtalere",
    "keys": {
     "WallMountForLoudspeakers": 14
@@ -667,33 +646,10 @@
    "products": 14,
    "inCatalogue": 1,
    "variantAxes": {
-    "colorOptions": 13,
-    "none": 1
+    "colorOptions": 14
    },
    "mapped": null,
    "hifiPlanner": []
-  },
-  {
-   "type": "Kompaktanlæg med Streaming",
-   "keys": {
-    "Musicsystemwithstreaming": 13
-   },
-   "cats": {
-    "HiFi > Mini anlæg": 13
-   },
-   "count": 14,
-   "bundles": 4,
-   "outlet": 1,
-   "products": 9,
-   "inCatalogue": 9,
-   "variantAxes": {
-    "colorOptions": 10,
-    "none": 4
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Compact Amplifiers with Streaming"
-   ]
   },
   {
    "type": "Møbeltilbehør",
@@ -732,6 +688,27 @@
    },
    "mapped": null,
    "hifiPlanner": []
+  },
+  {
+   "type": "Signalkabel",
+   "keys": {
+    "SignalCable": 14
+   },
+   "cats": {
+    "Kabler > Signalkabel": 14
+   },
+   "count": 14,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 14,
+   "inCatalogue": 14,
+   "variantAxes": {
+    "sizeSelector": 14
+   },
+   "mapped": "cable",
+   "hifiPlanner": [
+    "Cable: rca"
+   ]
   },
   {
    "type": "Vægbeslag for Sonos",
@@ -793,23 +770,26 @@
    ]
   },
   {
-   "type": "Højtalersystem",
+   "type": "Kompaktanlæg med Streaming",
    "keys": {
-    "LoudSpeakerSystem": 12
+    "Musicsystemwithstreaming": 13
    },
    "cats": {
-    "Højtaler > Højtalersystemer": 12
+    "HiFi > Mini anlæg": 13
    },
    "count": 13,
-   "bundles": 13,
+   "bundles": 4,
    "outlet": 0,
-   "products": 0,
-   "inCatalogue": 0,
+   "products": 9,
+   "inCatalogue": 9,
    "variantAxes": {
-    "none": 13
+    "colorOptions": 9,
+    "none": 4
    },
-   "mapped": null,
-   "hifiPlanner": []
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Compact Amplifiers with Streaming"
+   ]
   },
   {
    "type": "Centerhøjtaler",
@@ -834,20 +814,39 @@
    ]
   },
   {
-   "type": "TV-beslag",
+   "type": "Højtalersystem",
    "keys": {
-    "TvBracket": 11
+    "LoudSpeakerSystem": 11
    },
    "cats": {
-    "Tilbehør > TV tilbehør": 11
+    "Højtaler > Højtalersystemer": 11
    },
-   "count": 11,
-   "bundles": 0,
+   "count": 12,
+   "bundles": 12,
    "outlet": 0,
+   "products": 0,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "none": 12
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "TV-beslag",
+   "keys": {
+    "TvBracket": 12
+   },
+   "cats": {
+    "Tilbehør > TV tilbehør": 12
+   },
+   "count": 12,
+   "bundles": 0,
+   "outlet": 1,
    "products": 11,
    "inCatalogue": 0,
    "variantAxes": {
-    "colorOptions": 11
+    "colorOptions": 12
    },
    "mapped": null,
    "hifiPlanner": []
@@ -930,6 +929,25 @@
    "hifiPlanner": []
   },
   {
+   "type": "Møbel",
+   "keys": {
+    "Furniture": 10
+   },
+   "cats": {
+    "Tilbehør > Møbler": 10
+   },
+   "count": 10,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 10,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 10
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
    "type": "Møbelsystem",
    "keys": {
     "FurnitureSystem": 10
@@ -969,6 +987,28 @@
    "hifiPlanner": [
     "TV",
     "QLED"
+   ]
+  },
+  {
+   "type": "Passiv subwoofer",
+   "keys": {
+    "PassiveSubwoofer": 10
+   },
+   "cats": {
+    "Højtaler > Subwoofer": 10
+   },
+   "count": 10,
+   "bundles": 1,
+   "outlet": 0,
+   "products": 9,
+   "inCatalogue": 9,
+   "variantAxes": {
+    "colorOptions": 9,
+    "none": 1
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Subwoofers"
    ]
   },
   {
@@ -1114,28 +1154,6 @@
    "hifiPlanner": [
     "TV",
     "OLED"
-   ]
-  },
-  {
-   "type": "Passiv subwoofer",
-   "keys": {
-    "PassiveSubwoofer": 9
-   },
-   "cats": {
-    "Højtaler > Subwoofer": 9
-   },
-   "count": 9,
-   "bundles": 1,
-   "outlet": 0,
-   "products": 8,
-   "inCatalogue": 8,
-   "variantAxes": {
-    "colorOptions": 8,
-    "none": 1
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Subwoofers"
    ]
   },
   {
@@ -1599,25 +1617,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Møbel",
-   "keys": {
-    "Furniture": 5
-   },
-   "cats": {
-    "Tilbehør > Møbler": 5
-   },
-   "count": 5,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 5,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 5
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "QLED TV",
    "keys": {
     "QLEDTV": 3
@@ -2019,6 +2018,25 @@
    },
    "cats": {
     "Tilbehør > Højtaler tilbehør": 3
+   },
+   "count": 3,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 3,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 3
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "Fødder",
+   "keys": {
+    "Foot": 3
+   },
+   "cats": {
+    "Tilbehør > Møbel tilbehør": 3
    },
    "count": 3,
    "bundles": 0,

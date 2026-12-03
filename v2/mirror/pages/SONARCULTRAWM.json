@@ -90,8 +90,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
-     "availableQuantity": 367,
+     "numberOfStoresExperience": 18,
+     "availableQuantity": 258,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -131,63 +131,47 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SONOS ARCULTRAWM leverer et elegant og stabilt vægbeslag, der passer til soundbaren og understøtter en immersiv, varm og kraftfuld hjemmebiografoplevelse. Monteringen er ofte enkel, men nogle købere synes, at den er besværlig og ønsker mere plads til kabler. Den høje pris er den vigtigste tilbagevendende kritik, trods stor tilfredshed og tillid til Sonos-kvaliteten.",
+   "summary": "SONARCULTRAWM opfattes generelt som et solidt og vellavet vægbeslag, der passer pænt til soundbaren og i nogle tilfælde er nemt at montere. Det flade design understøtter en ren og medrivende hjemmebiograf med fyldig, rummelig lyd sammen med kompatible Sonos-komponenter. Værdien betvivles på grund af den høje pris, mens monteringsudstyr og plads til kabler får kritik.",
    "headlines": {
-    "easy installation": {
-     "sentimentAnalysis": "Monteringen beskrives som enkel og ukompliceret.",
-     "simpleTitle": "Nem montering",
+    "easy to install": {
+     "sentimentAnalysis": "Monteringen beskrives som enkel og ligetil.",
+     "simpleTitle": "Nem at montere",
      "bias": "positive",
-     "key": "easy-installation",
-     "groupId": "0899dd89-07b7-4c63-a18d-0f7ad875c171"
+     "key": "easy_installation",
+     "groupId": "4646fbf8-596c-4416-be39-e98bd76757c4"
     },
-    "mounting can be awkward": {
-     "sentimentAnalysis": "Nogle købere oplever begrænset kabelplads eller en besværlig montering.",
-     "simpleTitle": "Monteringen kan være besværlig",
+    "mounting hardware can be difficult": {
+     "sentimentAnalysis": "Nogle anmeldelser beskriver besværlig montering og skruer, hvis gevind hurtigt bliver ødelagt.",
+     "simpleTitle": "Monteringsbeslag kan være besværligt",
      "bias": "negative",
-     "key": "awkward-mounting",
-     "groupId": "0899dd89-07b7-4c63-a18d-0f7ad875c171"
+     "key": "difficult_hardware",
+     "groupId": "4646fbf8-596c-4416-be39-e98bd76757c4"
     },
-    "stable, high-quality construction": {
-     "sentimentAnalysis": "Produktet vurderes som stabilt og på niveau med Sonos' kvalitetsstandarder.",
-     "simpleTitle": "Stabil konstruktion i høj kvalitet",
-     "bias": "positive",
-     "key": "stable-quality",
-     "groupId": "8006d294-0c7f-4be6-8857-0b533664d6a4"
-    },
-    "price feels too high": {
-     "sentimentAnalysis": "Beslaget anses for overprissat, og et køb før et tilbud opleves som dårlig værdi for pengene.",
-     "simpleTitle": "Prisen føles for høj",
+    "the mount is overpriced": {
+     "sentimentAnalysis": "Prisen opfattes som urimelig både for det simple metalbeslag og det samlede Sonos-køb.",
+     "simpleTitle": "Beslaget er overpriset",
      "bias": "negative",
-     "key": "high-price",
-     "groupId": "03f5f7d5-4e5c-4720-b0f4-436fc0efec0e"
+     "key": "overpriced",
+     "groupId": "1dc43fb1-fbc0-4b38-b610-282a461525d7"
     }
    },
    "grouping": {
-    "0899dd89-07b7-4c63-a18d-0f7ad875c171": {
-     "title": "Montering",
-     "id": "0899dd89-07b7-4c63-a18d-0f7ad875c171",
+    "4646fbf8-596c-4416-be39-e98bd76757c4": {
+     "title": "Montering og ophængning",
+     "id": "4646fbf8-596c-4416-be39-e98bd76757c4",
      "references": [
-      "3f29f79e-1e09-4bae-94a0-a7b2949135c0",
       "18ce309b-41a8-4d07-be83-f687412b6b0f",
-      "980d459c-c77c-4678-95fe-85a4bcf54df6",
       "1ce20313-f17a-4535-9505-30b12a6fd9c8",
       "fe81eea0-753f-4630-b29f-e3faecd1829e",
       "ed30078b-8d9f-4f82-a463-36f097bec4a7",
+      "980d459c-c77c-4678-95fe-85a4bcf54df6",
       "731bbc99-a9eb-41d7-a122-a1e17cfeae9b",
       "8308b1c4-adcd-4581-9380-b2e722418c97"
      ]
     },
-    "8006d294-0c7f-4be6-8857-0b533664d6a4": {
-     "title": "Byggekvalitet",
-     "id": "8006d294-0c7f-4be6-8857-0b533664d6a4",
-     "references": [
-      "aae95b40-974b-47ff-80e7-e135ab786665",
-      "aa928ed5-89ca-4308-9416-8e03f7c04414"
-     ]
-    },
-    "03f5f7d5-4e5c-4720-b0f4-436fc0efec0e": {
-     "title": "Pris",
-     "id": "03f5f7d5-4e5c-4720-b0f4-436fc0efec0e",
+    "1dc43fb1-fbc0-4b38-b610-282a461525d7": {
+     "title": "Pris og værdi",
+     "id": "1dc43fb1-fbc0-4b38-b610-282a461525d7",
      "references": [
       "731bbc99-a9eb-41d7-a122-a1e17cfeae9b",
       "e797784b-5734-4c68-8eb5-169230392cc3"
