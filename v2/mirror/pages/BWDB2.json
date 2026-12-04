@@ -194,7 +194,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -288,41 +288,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWDB2 leverer varm, slagkraftig og usædvanligt dyb bas til både musik og film med en medrivende fornemmelse af skala og detaljer. Avanceret DSP og appstyring gør finjusteringen fleksibel, mens den sømløse integration med krævende hi-fi-systemer løfter den samlede gengivelse. Stor musikalitet, filmisk gennemslagskraft og bred kompatibilitet gør BWDB2 til en begejstret anbefaling til seriøse lytteanlæg.",
+   "summary": "BWDB2 leverer varm, slagkraftig og usædvanligt dyb bas, som giver film mere biografvægt og musik flere detaljer. Avanceret DSP og appstyring gør integration og finjustering bemærkelsesværdigt fleksibel på tværs af film, musik og forskellige højttalersystemer. Resultatet er en medrivende og kraftfuld opgradering, der især passer godt sammen med avancerede B&W- og DALI-systemer.",
    "headlines": {
-    "deep, detailed bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt dybe, bredtgående og detaljerede basgengivelse.",
-     "simpleTitle": "Dyb og detaljeret bas",
+    "exceptionally deep, detailed bass": {
+     "sentimentAnalysis": "Subwooferen roses for at levere meget dyb bas og samtidig bevare detaljer i både musik og film.",
+     "simpleTitle": "Exceptionelt dyb og detaljeret bas",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "4b0f00b8-f078-486d-bda8-1b2883b8bd4f"
+     "key": "bass_sound",
+     "groupId": "9ac68511-0a8a-45e6-93f8-6a9d4f5593bd"
     },
-    "seamless speaker matching": {
-     "sentimentAnalysis": "Subwooferen integrerer ifølge anmeldelserne særdeles godt med avancerede højttalersystemer.",
-     "simpleTitle": "Problemfri tilpasning til højttalere",
+    "excellent speaker matching": {
+     "sentimentAnalysis": "Subwooferen beskrives konsekvent som et stærkt match til krævende DALI- og B&W-højttalersystemer.",
+     "simpleTitle": "Fremragende matchning med højttalere",
      "bias": "positive",
-     "key": "system-integration",
-     "groupId": "3fd6f7a6-9640-4584-b4e1-51a00b8b5607"
+     "key": "system_matching",
+     "groupId": "14f9736b-2650-4367-b0bf-e59023ff9a01"
     },
-    "excellent for music and film": {
-     "sentimentAnalysis": "Subwooferen roses for at forbedre både musikgengivelse og filmlyd.",
-     "simpleTitle": "Fremragende til musik og film",
+    "flexible app-based tuning": {
+     "sentimentAnalysis": "Avanceret DSP og appstyring værdsættes for at gøre personlig lydjustering nem og effektiv.",
+     "simpleTitle": "Fleksibel appbaseret justering",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "4b0f00b8-f078-486d-bda8-1b2883b8bd4f"
-    },
-    "flexible app tuning": {
-     "sentimentAnalysis": "Appstyring og DSP giver praktisk tilpasning til personlige præferencer og systemets behov.",
-     "simpleTitle": "Fleksibel justering via app",
-     "bias": "positive",
-     "key": "app-control",
-     "groupId": "87dd1fc8-eb05-4831-a778-1a5668c0f232"
+     "key": "app_control",
+     "groupId": "6ebfda81-92ed-4cfa-8d96-2c74f5fcc016"
     }
    },
    "grouping": {
-    "4b0f00b8-f078-486d-bda8-1b2883b8bd4f": {
-     "title": "Lydkvalitet",
-     "id": "4b0f00b8-f078-486d-bda8-1b2883b8bd4f",
+    "9ac68511-0a8a-45e6-93f8-6a9d4f5593bd": {
+     "title": "Bas- og lydkvalitet",
+     "id": "9ac68511-0a8a-45e6-93f8-6a9d4f5593bd",
      "references": [
       "37517ea7-180d-4dd2-8654-eb54c858806b",
       "7495651e-67ea-4867-a073-685a668d2f13",
@@ -330,18 +323,18 @@
       "aca23c58-3667-41b9-ad61-dc254d77b44d"
      ]
     },
-    "3fd6f7a6-9640-4584-b4e1-51a00b8b5607": {
+    "14f9736b-2650-4367-b0bf-e59023ff9a01": {
      "title": "Systemintegration",
-     "id": "3fd6f7a6-9640-4584-b4e1-51a00b8b5607",
+     "id": "14f9736b-2650-4367-b0bf-e59023ff9a01",
      "references": [
       "37517ea7-180d-4dd2-8654-eb54c858806b",
       "76bbe7bb-4944-4b7d-a68f-501070cad642",
       "aca23c58-3667-41b9-ad61-dc254d77b44d"
      ]
     },
-    "87dd1fc8-eb05-4831-a778-1a5668c0f232": {
-     "title": "Appstyring",
-     "id": "87dd1fc8-eb05-4831-a778-1a5668c0f232",
+    "6ebfda81-92ed-4cfa-8d96-2c74f5fcc016": {
+     "title": "App- og DSP-styring",
+     "id": "6ebfda81-92ed-4cfa-8d96-2c74f5fcc016",
      "references": [
       "37517ea7-180d-4dd2-8654-eb54c858806b",
       "7495651e-67ea-4867-a073-685a668d2f13"

@@ -200,11 +200,10 @@
      "productCode": "BWDB3DWH"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Ukendt leveringstid",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "numberOfStoresExperience": 5,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -226,40 +225,49 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWDB3 leverer dyb, ren og kraftfuld bas, som tilfører et varmt og kontant fundament til krævende hi-fi-anlæg. Den stramme og afbalancerede integration får musikken til at lyde fyldigere og mere komplet, uden at subwooferen bliver dominerende. Kompakte mål, high-end-ydelse og sømløs understøttelse af B&W-højttalere gør BWDB3 til en særdeles overbevisende opgradering.",
+   "summary": "BWDB3 leverer dyb, ren og kraftfuld bas i et kompakt og elegant format. Varm og slagkraftig bas gør musikken fyldigere og mere medrivende og integrerer sig ubesværet med kompatible Bowers & Wilkins-højttalere. En stærkt anbefalelsesværdig subwoofer til et komplet og velafbalanceret hi-fi-anlæg.",
    "headlines": {
-    "deep, clean and powerful bass": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent subwooferens dybe, rene og kraftfulde basgengivelse.",
-     "simpleTitle": "Dyb, ren og kraftfuld bas",
+    "deep, powerful and clean bass": {
+     "sentimentAnalysis": "Subwooferen roses for at levere dyb, kraftfuld, ren og meget dyb bas.",
+     "simpleTitle": "Dyb, kraftfuld og ren bas",
      "bias": "positive",
-     "key": "deep_clean_powerful_bass",
-     "groupId": "30cd52da-7b97-4455-9f81-fd80bad5c079"
+     "key": "deep-powerful-clean-bass",
+     "groupId": "c2212a81-7483-4704-87ac-f2b61963d0e1"
     },
-    "tight, balanced integration": {
-     "sentimentAnalysis": "Subwooferen roses for at integrere sig naturligt med eksisterende højttalere og tilføre fylde uden at tiltrække opmærksomhed.",
-     "simpleTitle": "Stram og afbalanceret integration",
+    "integrates smoothly with compatible speakers": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den gode matchning med Bowers & Wilkins-højttalere og det afbalancerede, diskrete bidrag.",
+     "simpleTitle": "Integrerer problemfrit med kompatible højttalere",
      "bias": "positive",
-     "key": "tight_balanced_integration",
-     "groupId": "30cd52da-7b97-4455-9f81-fd80bad5c079"
+     "key": "smooth-speaker-integration",
+     "groupId": "ba1e063f-7990-4b6a-847f-af3efed1afa4"
     },
-    "lifts the entire hi-fi system": {
-     "sentimentAnalysis": "Den ekstra understøttelse i de dybe frekvenser beskrives som en markant forbedring, der holder de kompetente hovedhøjttalere i topform.",
-     "simpleTitle": "Løfter hele hi-fi-anlægget",
+    "makes the system fuller and more complete": {
+     "sentimentAnalysis": "Subwooferen opleves som en stærk tilføjelse, der løfter hele anlægget og fuldender musikoplevelsen.",
+     "simpleTitle": "Gør anlægget fyldigere og mere komplet",
      "bias": "positive",
-     "key": "system_enhancement",
-     "groupId": "30cd52da-7b97-4455-9f81-fd80bad5c079"
+     "key": "fuller-complete-system",
+     "groupId": "ba1e063f-7990-4b6a-847f-af3efed1afa4"
     }
    },
    "grouping": {
-    "30cd52da-7b97-4455-9f81-fd80bad5c079": {
+    "c2212a81-7483-4704-87ac-f2b61963d0e1": {
      "title": "Basgengivelse",
-     "id": "30cd52da-7b97-4455-9f81-fd80bad5c079",
+     "id": "c2212a81-7483-4704-87ac-f2b61963d0e1",
      "references": [
       "80e44137-a45e-4aa6-b62c-797aa77b7234",
       "d4624bd8-ce59-4857-8733-f6214bdf56de",
       "d0696a5f-50d9-4716-8791-adbe048ac514",
       "6e974a68-ea3b-4d29-b347-656b890be7a6",
       "ba92f418-e82c-4c04-aee4-291e5bac3ebe"
+     ]
+    },
+    "ba1e063f-7990-4b6a-847f-af3efed1afa4": {
+     "title": "Systemintegration",
+     "id": "ba1e063f-7990-4b6a-847f-af3efed1afa4",
+     "references": [
+      "80e44137-a45e-4aa6-b62c-797aa77b7234",
+      "d4624bd8-ce59-4857-8733-f6214bdf56de",
+      "d0696a5f-50d9-4716-8791-adbe048ac514"
      ]
     }
    },

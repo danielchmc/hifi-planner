@@ -108,7 +108,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 13,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -179,7 +179,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 17,
+     "availableQuantity": 13,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -202,41 +202,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWFS700S3-stativene giver Bowers & Wilkins-højttalere et stilfuldt og eksklusivt fundament med et varmt udtryk og en gennemført, medrivende lytteoplevelse. Solid konstruktion, god stabilitet og et fremragende designmatch gør stativerne til en naturlig afslutning på højttalerne. Den største indvending er den høje pris, mens kompatibiliteten er bedst med de beregnede S3-modeller og kan kræve en løsning til ældre versioner.",
+   "summary": "BWFS700S3-stativerne passer elegant og eksklusivt til Bowers & Wilkins-højttalere og skaber en flot og immersiv lytteoplevelse. Den solide konstruktion, de attraktive overflader og den målrettede pasform gør stativerne til en vigtig del af anlægget. Den største ulempe er den høje pris samt visse forbehold over for materialerne og kompatibiliteten med ældre 700 S2-højttalere.",
    "headlines": {
-    "elegant, premium design completes the speaker setup": {
-     "sentimentAnalysis": "Stativerne roses gentagne gange for deres attraktive og stilfulde udseende samt for evnen til at få hele højttalersystemet til at fremstå komplet og eksklusivt.",
-     "simpleTitle": "Elegant og eksklusivt design fuldender højttaleropsætningen",
+    "elegant, premium-looking design": {
+     "sentimentAnalysis": "Stativerne roses gentagne gange for deres stilfulde og attraktive udseende samt evnen til at fuldende højttaleropsætningen.",
+     "simpleTitle": "Elegant design med eksklusivt udtryk",
      "bias": "positive",
      "key": "design",
-     "groupId": "f72938a6-2266-4b80-b6f6-f9308289e2fa"
+     "groupId": "73fc8239-c29f-4201-825b-3bc1ae490593"
     },
-    "premium styling comes at a steep price": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver stativerne som dyre eller overprissatte, selv om det eksklusive udseende gør prisen lettere at acceptere.",
-     "simpleTitle": "Eksklusivt design har en høj pris",
+    "premium pricing feels excessive": {
+     "sentimentAnalysis": "Designet værdsættes, men flere anmeldelser finder stativerne dyre, og en enkelt stiller spørgsmål ved, om konstruktionen retfærdiggør prisen.",
+     "simpleTitle": "Premiumprisen føles for høj",
      "bias": "negative",
      "key": "price",
-     "groupId": "218a60d5-9d9f-45d4-a9a0-7284bd35d7bf"
+     "groupId": "35fd2c3e-0608-448f-9b8f-78e3bd4a49be"
     },
-    "designed to match B&W speakers and models": {
-     "sentimentAnalysis": "Stativerne opfattes som et naturligt match til flere B&W-højttalermodeller, især 705S3 og 606S3, hvor den modelspecifikke montering ses som en stor fordel.",
-     "simpleTitle": "Udviklet til B&W-højttalere og -modeller",
+    "tailored fit for B&W speakers": {
+     "sentimentAnalysis": "Stativerne opfattes som specialdesignede til flere B&W-højttalermodeller, og monteringen beskrives som enkel på kompatible modeller.",
+     "simpleTitle": "Skræddersyet pasform til B&W-højttalere",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "e492db21-4b68-43e4-ab48-e7d4116ea579"
+     "groupId": "6858d82a-a991-4b5d-9be8-3d2c83b3a660"
     },
-    "sturdy, well-finished construction": {
-     "sentimentAnalysis": "Konstruktionen opfattes generelt som solid, stabil og ordentligt udført, hvilket giver tillid til langvarig brug.",
+    "solid and well-finished construction": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver stativerne som solide, stabile og veludførte, hvilket understøtter tillid til langvarig brug.",
      "simpleTitle": "Solid og veludført konstruktion",
      "bias": "positive",
      "key": "build",
-     "groupId": "58d025c6-2ca9-4bed-9ada-2040766c70ca"
+     "groupId": "3040e18e-9da9-4a28-8c9b-95c7c39a03a3"
+    },
+    "older 700 S2 mounting holes may not fit": {
+     "sentimentAnalysis": "Stativerne er designet til monteringspunkterne på de nyere 700 S3, hvilket skaber en kompatibilitetsbegrænsning for mindst én ældre 700 S2-opstilling.",
+     "simpleTitle": "Monteringshullerne til ældre 700 S2 passer muligvis ikke",
+     "bias": "negative",
+     "key": "compatibility",
+     "groupId": "6858d82a-a991-4b5d-9be8-3d2c83b3a660"
     }
    },
    "grouping": {
-    "f72938a6-2266-4b80-b6f6-f9308289e2fa": {
+    "73fc8239-c29f-4201-825b-3bc1ae490593": {
      "title": "Design og udseende",
-     "id": "f72938a6-2266-4b80-b6f6-f9308289e2fa",
+     "id": "73fc8239-c29f-4201-825b-3bc1ae490593",
      "references": [
       "93087fe4-e94b-4750-a54a-6adfe7bb245a",
       "63a84cd7-b9cc-4341-ac18-2454a2f293a7",
@@ -254,20 +261,22 @@
       "28864dd5-b584-400b-abb0-96e029246137"
      ]
     },
-    "e492db21-4b68-43e4-ab48-e7d4116ea579": {
-     "title": "Højttalerkompatibilitet",
-     "id": "e492db21-4b68-43e4-ab48-e7d4116ea579",
+    "6858d82a-a991-4b5d-9be8-3d2c83b3a660": {
+     "title": "Kompatibilitet og pasform",
+     "id": "6858d82a-a991-4b5d-9be8-3d2c83b3a660",
      "references": [
       "37fca228-6620-4aed-aee5-1e42771f63f6",
       "63a84cd7-b9cc-4341-ac18-2454a2f293a7",
       "361c976a-9734-4988-8510-4503bce40021",
+      "07cbe394-ad02-4deb-b029-f1508ca2304a",
       "178dc30c-e93c-4da9-8450-f50bd0e4221c",
-      "3263a81a-63ec-4429-8cc2-f28656d5cbfd"
+      "3263a81a-63ec-4429-8cc2-f28656d5cbfd",
+      "8bf6ba66-b8a6-40be-a798-e18b58e5ecc5"
      ]
     },
-    "218a60d5-9d9f-45d4-a9a0-7284bd35d7bf": {
-     "title": "Pris",
-     "id": "218a60d5-9d9f-45d4-a9a0-7284bd35d7bf",
+    "35fd2c3e-0608-448f-9b8f-78e3bd4a49be": {
+     "title": "Pris og værdi",
+     "id": "35fd2c3e-0608-448f-9b8f-78e3bd4a49be",
      "references": [
       "93087fe4-e94b-4750-a54a-6adfe7bb245a",
       "2fad5764-3b30-4770-8b65-bd9a48ff4200",
@@ -276,25 +285,26 @@
       "7aa8ae12-a570-4109-9741-4dcf96086473"
      ]
     },
-    "58d025c6-2ca9-4bed-9ada-2040766c70ca": {
+    "3040e18e-9da9-4a28-8c9b-95c7c39a03a3": {
      "title": "Byggekvalitet og stabilitet",
-     "id": "58d025c6-2ca9-4bed-9ada-2040766c70ca",
+     "id": "3040e18e-9da9-4a28-8c9b-95c7c39a03a3",
      "references": [
       "6cbc2dc7-688f-44ac-abaa-af2fb356f5c4",
       "07cbe394-ad02-4deb-b029-f1508ca2304a",
-      "258e3775-c19d-4127-80e0-769c3975c98b"
+      "258e3775-c19d-4127-80e0-769c3975c98b",
+      "be0fca08-68e0-4cab-96ed-ca9552cba00b"
      ]
     }
    },
-   "rating": 4.78947368421053,
-   "count": 38,
-   "reviewCount": 21,
+   "rating": 4.7948717948718,
+   "count": 39,
+   "reviewCount": 22,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 5,
-    "5": 32
+    "5": 33
    }
   },
   "brandName": "Bowers & Wilkins",
