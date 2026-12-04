@@ -636,16 +636,50 @@
     const x1 = a.x + S + Math.abs(lane), x2 = b.x - S - Math.abs(lane);
     return { pts: [[a.x, a.y], [x1, a.y], [x1, my], [x2, my], [x2, b.y], [b.x, b.y]], axis: 'y', mid: [(x1 + x2) / 2, my] };
   }
-  function pathD(pts, r) {
-    let d = 'M' + pts[0][0] + ',' + pts[0][1];
+  /* Crossings (2026-12-02): where a horizontal run of one wire crosses a vertical run of another, the horizontal one dips under it in
+     a small half circle (a U), so crossing wires never look connected. `hops` = [{ x, y }] on this wire's horizontal runs. */
+  const HOP = 7, HOP_DOWN = true; // radius; true = a U under the crossing wire, false = a bridge over it
+  function pathD(pts, r, hops) {
+    let px = pts[0][0], py = pts[0][1], d = 'M' + px + ',' + py;
+    const line = (x, y) => {
+      if (hops && hops.length && Math.abs(y - py) < 0.5 && Math.abs(x - px) > 2 * HOP) {
+        const dir = x > px ? 1 : -1, sweep = (dir > 0) === HOP_DOWN ? 0 : 1;
+        const xs = hops.filter((q) => Math.abs(q.y - y) < 0.5 && (q.x - px) * dir > HOP && (x - q.x) * dir > HOP).map((q) => q.x).sort((a, b) => (a - b) * dir);
+        // crossings closer than one dip apart (wires side by side in their lanes) share one wider dip; the same crossing twice, once
+        const groups = []; xs.forEach((q) => { const g = groups[groups.length - 1]; if (g && (q - g[1]) * dir < 2 * HOP + 2) g[1] = q; else groups.push([q, q]); });
+        groups.forEach(([a, b]) => { const rx = Math.abs(b - a) / 2 + HOP;
+          d += ' L' + (a - HOP * dir) + ',' + y + ' A' + rx + ',' + HOP + ' 0 0 ' + sweep + ' ' + (b + HOP * dir) + ',' + y; });
+      }
+      d += ' L' + x + ',' + y; px = x; py = y;
+    };
     for (let i = 1; i < pts.length - 1; i++) {
       const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
       const d1 = Math.hypot(x1 - x0, y1 - y0), d2 = Math.hypot(x2 - x1, y2 - y1), rr = Math.min(r, d1 / 2, d2 / 2);
-      if (rr < 0.5) { d += ' L' + x1 + ',' + y1; continue; }
-      d += ' L' + (x1 - ((x1 - x0) / d1) * rr) + ',' + (y1 - ((y1 - y0) / d1) * rr) + ' Q' + x1 + ',' + y1 + ' ' + (x1 + ((x2 - x1) / d2) * rr) + ',' + (y1 + ((y2 - y1) / d2) * rr);
+      if (rr < 0.5) { line(x1, y1); continue; }
+      line(x1 - ((x1 - x0) / d1) * rr, y1 - ((y1 - y0) / d1) * rr);
+      px = x1 + ((x2 - x1) / d2) * rr; py = y1 + ((y2 - y1) / d2) * rr;
+      d += ' Q' + x1 + ',' + y1 + ' ' + px + ',' + py;
     }
     const l = pts[pts.length - 1];
-    return d + ' L' + l[0] + ',' + l[1];
+    line(l[0], l[1]);
+    return d;
+  }
+  // every crossing between wires: a horizontal run of one wire through a vertical run of another, clear of both runs' ends (so a
+  // wire's own bend, a T-junction or a corner never counts). Wires from the same output are a split, not a crossing: skipped.
+  function wireHops(list) {
+    const M = 7 + HOP + 2, out = new Map();
+    const runs = list.map(({ c, r }) => { const P = simplify(r.pts), H = [], V = [];
+      for (let i = 0; i < P.length - 1; i++) { const [x0, y0] = P[i], [x1, y1] = P[i + 1];
+        if (Math.abs(y1 - y0) < 0.5 && Math.abs(x1 - x0) > 0.5) H.push({ y: y0, lo: Math.min(x0, x1), hi: Math.max(x0, x1) });
+        else if (Math.abs(x1 - x0) < 0.5 && Math.abs(y1 - y0) > 0.5) V.push({ x: x0, lo: Math.min(y0, y1), hi: Math.max(y0, y1) }); }
+      return { c, H, V, src: c.a.item + '|' + c.a.key }; });
+    runs.forEach((A) => runs.forEach((B) => {
+      if (A === B || A.src === B.src) return;
+      A.H.forEach((hh) => B.V.forEach((vv) => {
+        if (vv.x > hh.lo + M && vv.x < hh.hi - M && hh.y > vv.lo + M && hh.y < vv.hi - M) { const l = out.get(A.c.id) || []; l.push({ x: vv.x, y: hh.y }); out.set(A.c.id, l); }
+      }));
+    }));
+    return out;
   }
   /* A wire's cable label sits on the wire where it takes the least room: on the longest horizontal stretch it fits on, else turned
      90° on a vertical stretch (reading upwards), else (no stretch long enough) across the middle as before. A label slides along its
@@ -788,11 +822,15 @@
       const laneOf = new Map(ports.map(([k], i) => [k, (i - (ports.length - 1) / 2) * 8]));
       list.forEach((c) => lanes.set(c.id, laneOf.get(c.a.key)));
     });
+    const drawn = []; // every visible wire's route first, so the crossings between them are known before any is drawn
     d.conns.forEach((c) => {
       if (C.isHidden(c.a.item) || C.isHidden(c.b.item)) return; // a wire to a hidden card is hidden with it (and its cable is not priced)
-      const r = route(c, lanes.get(c.id) || 0); if (!r) return;
+      const r = route(c, lanes.get(c.id) || 0); if (r) drawn.push({ c, r });
+    });
+    const hops = wireHops(drawn);
+    drawn.forEach(({ c, r }) => {
       routes.set(c.id, r);
-      const info = connInfo(c), fin = pathD(r.pts, 7), dd = wireTo(c.id, r.pts, fin), sel = store.selConns.has(c.id);
+      const info = connInfo(c), fin = pathD(r.pts, 7, hops.get(c.id)), dd = wireTo(c.id, r.pts, fin), sel = store.selConns.has(c.id);
       const g = svg('g', { class: 'wire c-' + info.color + (sel ? ' sel' : '') + (info.warn ? ' warn' : ''), 'data-id': c.id });
       const line = svg('path', { class: 'line', d: dd });
       { const t0 = freshW.get(c.id), age = t0 ? performance.now() - t0 : 1e9; // a wire just drawn by Forbind automatisk draws itself in
@@ -912,26 +950,54 @@
   /* Center all cards (2026-12-01): move the whole diagram (product cards, text, prices, legend — not the floor plan or its marks) so
      its bounding box sits in the middle of the page it is mostly on, clamped inside that page, snapped to the grid, one Undo step.
      Wires follow because they hang on the ports. Nothing to do if it is already centred. */
-  C.centerAll = () => {
+  /* Centre the system on its page (Shift+2, the dock). centerOffset() says how far it is off: { dx, dy, movable } in grid steps, or
+     null when there is nothing to centre or the system is bigger than a page (then centring means nothing). 2026-12-04: the dock's
+     Centre button shows a dot when the system is off centre, and Auto-centre (HP.prefs autoCenter) centres it after every change. */
+  C.centerOffset = () => {
     const d = store.doc, movable = d.items.filter((i) => GUIDE_KIND[i.kind] && !(i.kind === 'plan' && i.lock));
-    if (!movable.length) return;
+    if (!movable.length) return null;
     let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity;
     movable.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); });
     const pg = Math.max(0, Math.min(d.pages - 1, pageAt((L + R) / 2))), pr = pageRect(pg);
-    const w = R - L, hgt = B - T;
+    const w = R - L, hgt = B - T, fits = w <= pr.w && hgt <= pr.h;
     let dx = snapGrid(pr.x + (pr.w - w) / 2 - L), dy = snapGrid(pr.y + (pr.h - hgt) / 2 - T);
     if (w <= pr.w) dx = clamp(L + dx, pr.x, pr.x + pr.w - w) - L; else dx = pr.x - L; // keep it on the page if it fits
     if (hgt <= pr.h) dy = clamp(T + dy, pr.y, pr.y + pr.h - hgt) - T; else dy = pr.y - T;
-    if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return HP.toast(t('Already centred', 'Allerede centreret'));
-    const from = movable.map((i) => [i.x, i.y]), T0 = HP.reducedMotion() ? 0 : 220, t0 = performance.now();
+    return { dx, dy, movable, fits };
+  };
+  C.isCentred = () => { const o = C.centerOffset(); return !o || !o.fits || (Math.abs(o.dx) < 0.5 && Math.abs(o.dy) < 0.5); };
+  let centring = false;
+  C.centerAll = (auto) => {
+    const o = C.centerOffset(); if (!o) return;
+    const { dx, dy, movable } = o;
+    if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return auto ? null : HP.toast(t('Already centred', 'Allerede centreret'));
+    const from = movable.map((i) => [i.x, i.y]), T0 = HP.motion() ? 220 : 0, t0 = performance.now();
+    centring = true;
     const step = (now) => {
       const k = T0 ? Math.min(1, (now - t0) / T0) : 1, e2 = 1 - Math.pow(1 - k, 3);
       movable.forEach((i, j) => { i.x = from[j][0] + dx * e2; i.y = from[j][1] + dy * e2; const el = els.get(i.id); if (el) { el.style.left = i.x + 'px'; el.style.top = i.y + 'px'; } });
       renderWires();
-      if (k < 1) requestAnimationFrame(step); else { movable.forEach((i, j) => { i.x = from[j][0] + dx; i.y = from[j][1] + dy; }); store.commit(); }
+      if (k < 1) return requestAnimationFrame(step);
+      movable.forEach((i, j) => { i.x = from[j][0] + dx; i.y = from[j][1] + dy; });
+      centring = false; auto ? store.amend() : store.commit(); // auto: part of the change that caused it, so one Undo takes both back
     };
-    requestAnimationFrame(step);
+    T0 ? requestAnimationFrame(step) : step(t0);
   };
+  // Auto-centre: a moment after a change the seller made (not undo/redo, not while dragging, not in CI mode where the floor plan
+  // decides where things are, not for a system bigger than a page), the system slides back to the middle of its page
+  let autoT = 0;
+  const autoCentre = () => {
+    clearTimeout(autoT);
+    if (HP.prefs.get('autoCenter') !== true || store.view) return;
+    autoT = setTimeout(() => {
+      if (store.doc.ci) return;
+      if (centring || curDrag || document.body.classList.contains('dragging')) return autoCentre(); // still moving: try again shortly
+      const o = C.centerOffset(); if (o && o.fits) C.centerAll(true);
+    }, 260);
+  };
+  HP.on('changed', autoCentre);
+  // switching it on centres straight away (its own undo step: the seller asked for it)
+  C.setAutoCentre = (on) => { HP.prefs.set('autoCenter', !!on); if (on && !store.doc.ci) { const o = C.centerOffset(); if (o && o.fits && !C.isCentred()) C.centerAll(); } };
 
   /* ================= selection bar ================= */
   // the item number of a card: the chosen colour's own SKU, else the product's

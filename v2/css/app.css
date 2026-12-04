@@ -2083,3 +2083,7 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .pp-sku:hover { color: var(--accent); }
 .pp-name small { display: inline-flex; align-items: center; gap: 4px; } .pp-name .pp-sku { width: 20px; height: 20px; }
 @media (hover: none) { .pp-sku { opacity: .7; } }
+
+/* v6.10 (2026-12-04): Centre in the dock shows a dot when the system is off centre; Auto-centre sits beside it */
+.td-i.td-centre { position: relative; }
+.td-i.td-centre.off-centre::after { content: ''; position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--panel); }

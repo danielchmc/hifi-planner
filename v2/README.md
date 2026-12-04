@@ -580,3 +580,12 @@ The seller is shown top right as a pill in **their own colour** (`HP.sellerColor
 ## Wire lanes
 
 Wires leaving one card are spread 8 apart per **output port** (`renderWires`, `lanes`), so the bends of different outputs don't run on top of each other. Wires from the **same** output share one lane (2026-12-02): they leave the port as one line and part only where their routes do, like a split.
+
+## Wire crossings
+
+Where a horizontal run of one wire crosses a vertical run of another, the horizontal one dips under it in a small half circle (a U, radius 7 units, the same as the wire bends), so crossing wires never look connected (`wireHops` + `pathD` in `canvas.js`; all routes are worked out first, then drawn). Crossings at a wire's own bend, at a T-junction or between wires from the same output (a split) don't count. Crossings closer than one dip apart (wires side by side in their lanes) share one wider dip. It prints too. `HOP_DOWN = false` turns the U into a bridge over the crossing wire.
+
+## Centring on the page
+
+- **Off-centre dot:** the dock's Centre button (Shift+2) gets a small orange dot when the system isn't centred on its page (`C.isCentred`, from `C.centerOffset`). No dot when there's nothing to centre, in CI mode (the floor plan decides where marks go), or when the system is bigger than a page.
+- **Auto-centre** (the target button next to Centre, or Settings › Opførsel › Lærred; per seller, `HP.prefs` `autoCenter`, off by default): a moment after every change you make, the system slides back to the middle of its page. It waits while a card is being dragged, skips undo/redo and CI mode, and folds the centring into the same undo step (`store.amend`), so one Ctrl+Z takes back the change and the centring together. Switching it on centres straight away.

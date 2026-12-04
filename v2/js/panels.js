@@ -755,7 +755,8 @@
       mk({ id: 'td-prices', ic: 'tag', tip: t('Price list', 'Prisliste'), key: 'F3', fn: () => C().togglePrices() }),
       sep(),
       mk({ id: 'td-connect', ic: 'wand', tip: t('Connect products automatically', 'Forbind produkter automatisk'), key: 'Alt+W', fn: () => C().autoConnect() }),
-      mk({ id: 'td-centre', ic: 'maximize', tip: t('Centre the system on the page', 'Centrér systemet på siden'), key: 'Shift+2', fn: () => C().centerAll() }),
+      mk({ id: 'td-centre', ic: 'maximize', cls: '.td-centre', tip: t('Centre the system on the page', 'Centrér systemet på siden'), key: 'Shift+2', fn: () => C().centerAll() }),
+      mk({ id: 'td-autocentre', ic: 'locate', tip: t('Auto-centre: keep the system centred on its page after every change', 'Auto-centrér: hold systemet centreret på siden efter hver ændring'), fn: () => C().setAutoCentre(HP.prefs.get('autoCenter') !== true) }),
       mk({ id: 'td-fit', ic: 'fit', tip: t('Fit to window', 'Tilpas til vindue'), key: 'Shift+1', fn: () => C().fit() }),
       sep(),
       mk({ id: 'td-undo', ic: 'undo', tip: t('Undo', 'Fortryd'), key: 'Ctrl+Z', fn: () => store.undo() }),
@@ -833,6 +834,11 @@
       q('td-redo').disabled = !store.canRedo();
       q('td-connect').disabled = d.items.filter((i) => i.kind === 'product' && !i.hid).length < 2;
       q('td-centre').disabled = !d.items.length;
+      // off centre: a dot on Centre (2026-12-04); with Auto-centre on, the dock shows that instead
+      const auto = HP.prefs.get('autoCenter') === true, off = !!d.items.length && !d.ci && !C().isCentred();
+      q('td-autocentre').classList.toggle('on', auto); q('td-autocentre').setAttribute('aria-pressed', String(auto));
+      q('td-centre').classList.toggle('off-centre', off && !auto);
+      q('td-centre').title = (off && !auto ? t('Not centred: click to centre the system on the page', 'Ikke centreret: klik for at centrere systemet på siden') : t('Centre the system on the page', 'Centrér systemet på siden')) + ' · Shift+2';
       scaleTxt.textContent = Math.round((d.cardScale || 1) * 100) + '%';
       const miss = (HP.complete && HP.complete.missing && HP.complete.missing()) || 0, bdg = q('td-related').querySelector('.td-badge');
       if (bdg) { bdg.textContent = miss || ''; bdg.hidden = !miss; }
@@ -853,7 +859,7 @@
         : d.ci ? t('Click a product or a symbol, then click on the plan', 'Klik på et produkt eller et symbol, og klik så på planen') : '';
       hint.textContent = msg; hint.title = msg; hint.hidden = !msg; hint.classList.toggle('active', !!(tl || st));
     };
-    ['doc', 'sel', 'stamp', 'prices', 'layers', 'sidebar'].forEach((ev) => HP.on(ev, refresh));
+    ['doc', 'sel', 'stamp', 'prices', 'layers', 'sidebar', 'prefs'].forEach((ev) => HP.on(ev, refresh));
     setTimeout(refresh);
     return dock;
   }
@@ -2459,12 +2465,13 @@
       const anim = HP.prefs.get('animations') !== false;
       const row = (key, label, hint, opt) => {
         const dim = opt && opt.needsAnim && !anim;
-        const sw = Pn.switch(HP.prefs.get(key) !== false, (v) => { HP.prefs.set(key, v); if (opt && opt.redraw) drawBeh(); }, dim);
+        const sw = Pn.switch(opt && opt.on ? opt.on() : HP.prefs.get(key) !== false, (v) => { if (opt && opt.set) opt.set(v); else HP.prefs.set(key, v); if (opt && opt.redraw) drawBeh(); }, dim);
         return h('.pref-row' + (dim ? '.dim' : ''), null, h('.pref-txt', null, h('span', null, label), hint ? h('small', null, hint) : null), sw);
       };
       behPane.append(
         h('h4', null, t('Canvas', 'Lærred')),
         row('alignGuides', t('Alignment guides', 'Justeringslinjer'), t('Snap cards into line and show guide lines as you drag.', 'Fastgør kort på linje og vis hjælpelinjer, mens du trækker.')),
+        row('autoCenter', t('Auto-centre', 'Auto-centrér'), t('After every change the system slides back to the middle of its page. Also in the tool dock.', 'Efter hver ændring glider systemet tilbage til midten af siden. Findes også i værktøjslinjen.'), { on: () => HP.prefs.get('autoCenter') === true, set: (v) => C().setAutoCentre(v) }),
         row('snap', t('Snap to grid', 'Fastgør til gitter'), t('Keep cards on a tidy grid. Off lets you place them freely.', 'Hold kort på et pænt gitter. Fra lader dig placere dem frit.')),
         h('h4', null, t('Motion', 'Bevægelse')),
         row('animations', t('Animations', 'Animationer'), t('Opening, folding, lifting and wire motion. Off is calmer and a little faster.', 'Åbning, foldning, løft og kabelbevægelse. Fra er roligere og lidt hurtigere.'), { redraw: true }),
