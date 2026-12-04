@@ -26,7 +26,7 @@
    "66e047eb-76f3-4a02-8a64-6f6c31b049e6",
    "fb668fdc-0a20-44ea-9c3c-e3a46f19fe0e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 169513,
@@ -207,11 +207,10 @@
      "productCode": "BOBEOAMP2BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 10. december",
+     "deliveryDate": "2026-12-10T00:00:00Z",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {

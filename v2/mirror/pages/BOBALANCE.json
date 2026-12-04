@@ -24,7 +24,7 @@
    "927dcac6-df94-4f48-902a-367475839c57",
    "cbdfc0ac-013f-442b-8a40-6fddcaafbfcc"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 149086,
@@ -219,11 +219,12 @@
      "productCode": "BOBALANCENATOAKX"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 02. december",
-     "deliveryDate": "2026-12-02T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 13,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -393,7 +394,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -466,41 +467,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOBALANCE leverer varm, klar, detaljeret og medrivende lyd med en overraskende kraftfuld tilstedeværelse i forhold til størrelsen, pakket ind i et elegant design, der løfter rummet. Raffinerede høje frekvenser og et bredt, engagerende lydbillede får velkendt musik til at føles levende på ny. App- og softwareopsætningen kan være frustrerende, og lidt mere tryk i bassen ville gøre oplevelsen endnu mere komplet.",
+   "summary": "BOBALANCE leverer en varm, klar og medrivende lyd med imponerende kraft i forhold til den kompakte størrelse, så musikken opleves rigere og mere detaljeret. Det elegante og iøjnefaldende design giver rummet et stærkt visuelt udtryk. Appen og softwareopsætningen kan være frustrerende, men den raffinerede lydkvalitet og den høje generelle tilfredshed imponerer stadig.",
    "headlines": {
-    "clear, detailed and powerful sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent som fremragende, klar, detaljeret og kraftfuld i forhold til højttalerens størrelse.",
-     "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
+    "rich, clear and powerful sound": {
+     "sentimentAnalysis": "Lyden roses bredt for at være klar, detaljeret, kraftfuld og imponerende i forhold til højttalerens størrelse.",
+     "simpleTitle": "Fyldig, klar og kraftfuld lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "96169ffa-666a-4eaa-afbb-8d81aa83c4f2"
+     "groupId": "a245fae8-8096-4d84-9d70-6440ccd6cddf"
     },
-    "refined, immersive musical presentation": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver raffinerede detaljer i de høje frekvenser, et medrivende lydbillede og en lytteoplevelse, der løfter rummet.",
-     "simpleTitle": "Raffineret og medrivende musikgengivelse",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "96169ffa-666a-4eaa-afbb-8d81aa83c4f2"
-    },
-    "elegant design enhances the room": {
-     "sentimentAnalysis": "Produktet beskrives gentagne gange som smukt og stilfuldt og roses for at forbedre rummets visuelle atmosfære.",
-     "simpleTitle": "Elegant design løfter rummet",
+    "elegant, room-enhancing design": {
+     "sentimentAnalysis": "Udseendet beskrives konsekvent som smukt, stilfuldt og egnet til at løfte rummet.",
+     "simpleTitle": "Elegant design, der løfter rummet",
      "bias": "positive",
      "key": "design",
-     "groupId": "de427e15-22b2-4047-bcda-42a493ec1e00"
+     "groupId": "65602ae4-2891-4727-868c-5f4f1c9826a4"
     },
     "app and software setup can be troublesome": {
-     "sentimentAnalysis": "Flere anmeldelser nævner begrænsninger i appen, problemer med opsætningen og softwarerelateret frustration, især i begyndelsen.",
-     "simpleTitle": "App- og softwareopsætningen kan være besværlig",
+     "sentimentAnalysis": "Softwaretilgængelighed, appens brugervenlighed og den første opsætning giver gentagne gange frustrationer og fejl.",
+     "simpleTitle": "App og softwareopsætning kan give problemer",
      "bias": "negative",
      "key": "app-software",
-     "groupId": "342f5721-ec6b-4ec2-ada3-c270dcc3cf60"
+     "groupId": "5eddccbd-0cfd-4bb3-9618-4fda99286f4d"
     }
    },
    "grouping": {
-    "96169ffa-666a-4eaa-afbb-8d81aa83c4f2": {
+    "a245fae8-8096-4d84-9d70-6440ccd6cddf": {
      "title": "Lydkvalitet",
-     "id": "96169ffa-666a-4eaa-afbb-8d81aa83c4f2",
+     "id": "a245fae8-8096-4d84-9d70-6440ccd6cddf",
      "references": [
       "0ec150d6-67e3-454f-ae7b-287f27ab62f3",
       "e3cf6166-20fa-472f-b2bc-06d72e78477a",
@@ -515,9 +509,9 @@
       "80852450-e21c-456c-bd06-68f7a8f0950a"
      ]
     },
-    "de427e15-22b2-4047-bcda-42a493ec1e00": {
+    "65602ae4-2891-4727-868c-5f4f1c9826a4": {
      "title": "Design",
-     "id": "de427e15-22b2-4047-bcda-42a493ec1e00",
+     "id": "65602ae4-2891-4727-868c-5f4f1c9826a4",
      "references": [
       "8794fb72-4fd8-459f-8c68-142682ee629f",
       "17835e94-74a4-46af-8179-48a3a814b6ee",
@@ -526,9 +520,9 @@
       "7f320d3f-5f2e-44ac-bc47-3f9aca82fbc9"
      ]
     },
-    "342f5721-ec6b-4ec2-ada3-c270dcc3cf60": {
+    "5eddccbd-0cfd-4bb3-9618-4fda99286f4d": {
      "title": "App og software",
-     "id": "342f5721-ec6b-4ec2-ada3-c270dcc3cf60",
+     "id": "5eddccbd-0cfd-4bb3-9618-4fda99286f4d",
      "references": [
       "8794fb72-4fd8-459f-8c68-142682ee629f",
       "f397828b-a877-476a-9659-70b489fbf5c6",
