@@ -589,3 +589,9 @@ Where a horizontal run of one wire crosses a vertical run of another, the horizo
 
 - **Off-centre dot:** the dock's Centre button (Shift+2) gets a small orange dot when the system isn't centred on its page (`C.isCentred`, from `C.centerOffset`). No dot when there's nothing to centre, in CI mode (the floor plan decides where marks go), or when the system is bigger than a page.
 - **Auto-centre** (the target button next to Centre, or Settings › Opførsel › Lærred; per seller, `HP.prefs` `autoCenter`, off by default): a moment after every change you make, the system slides back to the middle of its page. It waits while a card is being dragged, skips undo/redo and CI mode, and folds the centring into the same undo step (`store.amend`), so one Ctrl+Z takes back the change and the centring together. Switching it on centres straight away.
+
+## Package types sold as one item (catalogue build, 2026-12-04)
+
+`tools/taxonomy.js` maps the website's package types (Møbelsystem, Møbel med anlæg, TV/stereo sets…) to *bundle*: they become parts lists for Systems, not products. The website's own `isBundle` flag now wins over that: a product of a package type that the website sells as one item becomes a product of the type's `single` kind (furniture for *FurnitureSystem* and *HiFiFurniture*). Without a `single` kind it is left out and listed in `build/report.md` under *Package types sold as one item*.
+
+This brought in **HITH 231** (a "Møbelsystem" sold as one piece of furniture, which was being turned into an empty bundle), and with it the three HITH systems in Systems (231 + DALI Sonik 3 + BLS N331, 231 + Fenris A4, 231 + Forte A5 WiFi). Still reported: **Sony BRAVIA Theatre Trio** (a package type with no `single` kind yet).

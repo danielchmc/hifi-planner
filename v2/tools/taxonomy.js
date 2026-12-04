@@ -143,9 +143,12 @@ const TYPES = {
   Foot: T('furniture'), Shelf: T('furniture'), TopCover: T('furniture'),
   // records, gift cards
   CD: T('media', {}, { cat: '/tilbehor/andet-tilbehor/' }), LPdisc: T('media'), Giftcard: T('other', {}, { cat: '/tilbehor/andet-tilbehor/' }),
-  // packages: become parts lists, not products
+  // packages: become parts lists, not products. The website's own isBundle flag decides, though: a product of a package type that the
+  // website sells as one item (isBundle false, e.g. HITH 231, a "Møbelsystem" that is a single piece of furniture) becomes a product
+  // of the type's `single` kind; without one it is reported and left out (2026-12-04)
   TVStereo: T('bundle'), StereoSystem: T('bundle'), LoudSpeakerSystem: T('bundle'), InstallationSystem: T('bundle'), HomeCinemaSystem: T('bundle'),
-  TurntableSystem: T('bundle'), SoundbarSystem: T('bundle'), Speakerswithaccessories: T('bundle'), HiFiFurniture: T('bundle'), FurnitureSystem: T('bundle'),
+  TurntableSystem: T('bundle'), SoundbarSystem: T('bundle'), Speakerswithaccessories: T('bundle'),
+  HiFiFurniture: T('bundle', {}, { single: 'furniture' }), FurnitureSystem: T('bundle', {}, { single: 'furniture' }),
 };
 
 module.exports = { KIND_SCOPE, CATEGORIES, TYPES, SECTION_ORDER, EN };

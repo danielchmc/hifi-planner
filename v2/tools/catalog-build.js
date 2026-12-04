@@ -54,7 +54,7 @@ for (const p of listing) {
 for (const c of CATEGORIES) addCat(Object.assign({ website: false }, c));
 
 /* ---------- products ---------- */
-const R = { unknownTypes: {}, noPage: [], corrected: {}, products: 0, bundles: 0, outlet: 0, overrides: [] };
+const R = { unknownTypes: {}, noPage: [], corrected: {}, products: 0, bundles: 0, outlet: 0, overrides: [], single: [] };
 const products = [], bundles = [];
 const flatSpecs = (groups) => { const o = {}; for (const g of groups || []) for (const c of g.content || []) { if (!c.term) continue; const v = String(c.value == null ? '' : c.value).trim(); if (v && !/^0([,.]0+)?$/.test(v) && !/^0 x 0 x 0/.test(v) && !(c.term in o)) o[c.term] = v; } return o; };
 for (const p of listing) {
@@ -68,7 +68,9 @@ for (const p of listing) {
   const webCat = d && d.breadcrumb.length ? d.breadcrumb[d.breadcrumb.length - 1].url : '';
   const cat = (ov && ov.cat) || (rule && rule.cat) || webCat;
   if (rule && rule.cat && rule.cat !== webCat) R.corrected[key] = { from: webCat, to: rule.cat, n: (R.corrected[key] || { n: 0 }).n + 1 };
-  const kind = ov && ov.kind ? ov.kind : p.isBundle ? 'bundle' : rule ? rule.kind : 'other';
+  // the website's isBundle flag beats the type: a package type sold as one item is a product of the type's `single` kind (2026-12-04)
+  let kind = ov && ov.kind ? ov.kind : p.isBundle ? 'bundle' : rule ? rule.kind : 'other';
+  if (kind === 'bundle' && !p.isBundle && !(ov && ov.kind)) { kind = (rule && rule.single) || 'other'; R.single.push(p.brandName + ' ' + p.modelName + ' [' + sku + '] → ' + kind); }
   const base = { sku, brand: p.brandName, model: p.modelName, type: { key, da: p.modelType || '' }, cat, url: p.url };
   if (cats.has(cat)) cats.get(cat)[kind === 'bundle' ? 'bundles' : 'products']++;
   if (kind === 'bundle') {
@@ -142,6 +144,7 @@ const walk = (c, d) => { P('  '.repeat(d) + '- ' + (c.website ? '' : '★ ') + c
 roots.sort((a, b) => b.all - a.all).forEach((c) => walk(c, 0));
 
 if (R.overrides.length) P('## Corrections of website facts (tools/overrides.js)', '', ...R.overrides.map((x) => '- ' + x), '');
+if (R.single.length) P('## Package types sold as one item', '', 'The website files these under a package type but sells each as one item (isBundle false), so they are products here, of the type\'s `single` kind (tools/taxonomy.js). `other` means the type has no `single` kind yet and the product is left out.', '', ...R.single.map((x) => '- ' + x), '');
 P('', '## Corrections applied (tools/taxonomy.js)', '', '| Type key | Products | Website category | Moved to |', '|---|---:|---|---|',
   ...Object.entries(R.corrected).map(([k, v]) => '| ' + k + ' | ' + v.n + ' | ' + catTitle(v.from) + ' | ' + catTitle(v.to) + ' |'));
 
