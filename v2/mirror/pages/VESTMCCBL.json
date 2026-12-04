@@ -18,7 +18,7 @@
   "gallery": [
    "d782c63e-9237-43b8-a86e-389f9ea8ba15"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 298865,
@@ -100,12 +100,11 @@
      "productCode": "VESTMCCBL1000BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 21. januar",
+     "deliveryDate": "2027-01-21T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -271,11 +270,12 @@
      "productCode": "VESTMCCBL500BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 21. januar",
-     "deliveryDate": "2027-01-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

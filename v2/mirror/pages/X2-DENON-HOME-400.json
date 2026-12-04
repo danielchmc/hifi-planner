@@ -234,7 +234,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 212,
+        "availableQuantity": 152,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.998,-",
@@ -257,7 +257,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 167,
+        "availableQuantity": 96,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.998,-",
@@ -269,41 +269,34 @@
      ],
      "parentProductCode": "DENHOME400",
      "reviews": {
-      "summary": "Denon Home 400 roses bredt for sin fyldige, detaljerede og rummelige lyd, det flotte design samt den enkle opsætning og betjening. HEOS-integration og multiroom-brug giver ekstra fleksibilitet, selv om multiroom-funktionen kan være uklar, og manglen på en rigtig standbyknap er frustrerende. Samlet leverer højttaleren en varm, punchy og omsluttende lyd med stærk værdi i prisklassen.",
+      "summary": "Denon Home 400 får stor ros for varm, detaljeret og slagkraftig lyd med en medrivende, rumfyldende gengivelse. Nem installation, smidig HEOS-betjening og et flot design gør højttaleren særligt attraktiv til multiroom-lytning. En manglende tænd/sluk- eller standbyknap og lejlighedsvis usikkerhed om aktivering af multiroom er bemærkelsesværdige betjeningsmangler, men den samlede kvalitet er stadig fremragende til prisen.",
       "headlines": {
+       "easy installation and HEOS control": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver enkel opsætning, bekvem betjening og en velfungerende HEOS-app.",
+        "simpleTitle": "Nem installation og HEOS-betjening",
+        "bias": "positive",
+        "key": "heos-usability",
+        "groupId": "eff66619-ab5b-4474-823c-e63b2fda11b6"
+       },
        "detailed, room-filling sound": {
-        "sentimentAnalysis": "Anmeldelserne roser højttalerens klare, detaljerede, rummelige lyd i høj kvalitet.",
+        "sentimentAnalysis": "Anmeldelserne roser konsekvent den detaljerede lyd i høj kvalitet, som fylder rummet.",
         "simpleTitle": "Detaljeret, rumfyldende lyd",
         "bias": "positive",
         "key": "sound-quality",
-        "groupId": "31bfc94c-fb1c-41b7-8fbe-87e64912500a"
-       },
-       "easy installation and operation": {
-        "sentimentAnalysis": "Anmeldelserne beskriver opsætning, app-brug og daglig betjening som nem og brugervenlig.",
-        "simpleTitle": "Nem opsætning og betjening",
-        "bias": "positive",
-        "key": "setup-control",
-        "groupId": "83f6193e-97ea-4924-99ae-0f0e4e254d76"
+        "groupId": "bb97b06a-3bb3-40ed-973f-9316b0ab3e01"
        },
        "attractive design": {
-        "sentimentAnalysis": "Flere anmeldelser værdsætter højttalerens flotte og veludførte udseende.",
+        "sentimentAnalysis": "Højttaleren roses gentagne gange for sit flotte udseende og veludførte design.",
         "simpleTitle": "Flot design",
         "bias": "positive",
         "key": "design",
-        "groupId": "a19809de-5da9-4914-920d-ad5386342a76"
-       },
-       "multiroom behavior can be unclear": {
-        "sentimentAnalysis": "Multiroom-integrationen er nyttig, men aktiveringen af højttaleren fungerer ikke altid forudsigeligt.",
-        "simpleTitle": "Multiroom-funktionen kan være uklar",
-        "bias": "negative",
-        "key": "setup-control",
-        "groupId": "83f6193e-97ea-4924-99ae-0f0e4e254d76"
+        "groupId": "5941e79c-43a2-4a50-bc6a-dc413494b024"
        }
       },
       "grouping": {
-       "31bfc94c-fb1c-41b7-8fbe-87e64912500a": {
+       "bb97b06a-3bb3-40ed-973f-9316b0ab3e01": {
         "title": "Lydkvalitet",
-        "id": "31bfc94c-fb1c-41b7-8fbe-87e64912500a",
+        "id": "bb97b06a-3bb3-40ed-973f-9316b0ab3e01",
         "references": [
          "2de1d657-328f-4ad1-86cf-a2d8cd6e7d71",
          "06d6c790-69c5-457f-9283-0fb077d38bb6",
@@ -311,29 +304,29 @@
          "dd95f98f-1346-44f8-8573-788434e5719c",
          "9e5adeb1-11cb-44f1-9de4-93db819a98aa",
          "29c673ec-59c4-4bdd-ab2a-e712989523a3",
-         "f3a7b800-3631-4812-8851-fe9f49c79e",
+         "f3a7b800-3631-4812-8851-fe9f49c79ba9",
          "79526833-9b5f-4b0c-b8ca-6b3cebd618be",
          "924823eb-978c-46be-aec5-3cd28b031e2e",
          "75de4e57-9d92-4bcf-9778-91d972831e3d",
          "d80c3eb9-d4c3-47b0-9658-c4c5c0a612a8"
         ]
        },
-       "83f6193e-97ea-4924-99ae-0f0e4e254d76": {
-        "title": "Opsætning og betjening",
-        "id": "83f6193e-97ea-4924-99ae-0f0e4e254d76",
+       "eff66619-ab5b-4474-823c-e63b2fda11b6": {
+        "title": "HEOS og betjening",
+        "id": "eff66619-ab5b-4474-823c-e63b2fda11b6",
         "references": [
          "0548f4d6-b15d-4a8f-b0b3-b10d16ac4787",
+         "dd95f98f-1346-44f8-8573-788434e5719c",
          "9e5adeb1-11cb-44f1-9de4-93db819a98aa",
          "29c673ec-59c4-4bdd-ab2a-e712989523a3",
-         "f3a7b800-3631-4812-8851-fe9f49c79e",
+         "f3a7b800-3631-4812-8851-fe9f49c79ba9",
          "79526833-9b5f-4b0c-b8ca-6b3cebd618be",
-         "dd95f98f-1346-44f8-8573-788434e5719c",
          "75de4e57-9d92-4bcf-9778-91d972831e3d"
         ]
        },
-       "a19809de-5da9-4914-920d-ad5386342a76": {
+       "5941e79c-43a2-4a50-bc6a-dc413494b024": {
         "title": "Design",
-        "id": "a19809de-5da9-4914-920d-ad5386342a76",
+        "id": "5941e79c-43a2-4a50-bc6a-dc413494b024",
         "references": [
          "2de1d657-328f-4ad1-86cf-a2d8cd6e7d71",
          "29c673ec-59c4-4bdd-ab2a-e712989523a3",

@@ -24,7 +24,7 @@
    "b6fe7ca9-e265-401f-8cca-e5cecfeafd39",
    "62d59c6a-45c1-47b1-9444-7829f0eda90b"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285371,
@@ -130,30 +130,14 @@
     "productCode": "WAVJUNIORCABL",
     "ean": "5745000424634",
     "priceDetails": {
-     "priceValueId": 1206880,
-     "price": 399,
-     "priceFormatted": "399,-",
-     "priceBefore": 499,
-     "priceBeforeFormatted": "499,-",
-     "priceSavingsFormatted": "100,-",
+     "priceValueId": 1152622,
+     "price": 499,
+     "priceFormatted": "499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 399,
-     "unitPriceBefore": 499
+     "unitPrice": 499
     },
-    "ribbons": [
-     {
-      "text": "Spar 20%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -188,11 +172,12 @@
      "productCode": "WAVJUNIORCABL"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 30. november",
-     "deliveryDate": "2026-11-30T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 50,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -235,12 +220,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -304,7 +294,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 1,
+     "availableQuantity": 24,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -345,12 +335,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -362,17 +357,34 @@
    }
   ],
   "featureLogos": [],
-  "testGroups": [],
+  "testGroups": [
+   {
+    "title": "Wavell Junior Trådløst headset",
+    "tests": [
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "Tweak.dk",
+       "url": "https://tweak.dk/headset/wavell-junior"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/tweak.dk_9.png",
+       "altText": ""
+      }
+     }
+    ]
+   }
+  ],
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 5,
-   "count": 6,
-   "reviewCount": 2,
+   "rating": 4.71428571428571,
+   "count": 7,
+   "reviewCount": 3,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
+    "3": 1,
     "4": 0,
     "5": 6
    }

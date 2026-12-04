@@ -123,7 +123,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 7,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "26.980,-",
@@ -143,11 +143,10 @@
         "productCode": "BOLEVELNATURALX"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager torsdag den 17. december",
+        "deliveryDate": "2026-12-17T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "22.980,-",
        "priceRaw": 11490,
@@ -156,7 +155,19 @@
        "quantity": 2
       }
      ],
-     "parentProductCode": "BOLEVEL"
+     "parentProductCode": "BOLEVEL",
+     "reviews": {
+      "rating": 4.38888888888889,
+      "count": 18,
+      "reviewCount": 4,
+      "distribution": {
+       "1": 2,
+       "2": 0,
+       "3": 0,
+       "4": 3,
+       "5": 13
+      }
+     }
     }
    ],
    "sellableOnWeb": true,

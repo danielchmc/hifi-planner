@@ -26,7 +26,7 @@
    "0c72a456-75ce-46db-8c20-3fd8da514c8a",
    "c48f90cd-27f3-43fb-b995-8e2a5eee97f3"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 178800,
@@ -160,12 +160,11 @@
      "productCode": "VOGTVM5645BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 11. december",
+     "deliveryDate": "2026-12-11T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 11,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -259,7 +258,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 3,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -304,41 +303,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et førsteklasses og stabilt TV-vægbeslag med smidig fuld bevægelighed, nem montering og et imponerende slankt og flot design. Den robuste konstruktion håndterer store og tunge TV-apparater sikkert og giver nem adgang til tilslutningerne på bagsiden. Varm, punchy og medrivende lyd og billedoplevelse bliver lettere at opnå med præcis placering, mens beslaget ligger tæt ind mod væggen, når det er slået ind.",
+   "summary": "VOGTVM5645X er en varm, punchy og medrivende opgradering til vægmonterede TV’er og kombinerer fremragende stabilitet med smidig bevægelighed. Monteringen virker enkel takket være skabeloner, app og alsidigt tilbehør, mens det slanke og attraktive design holder TV’et tæt på væggen. Den solide kvalitet og stærke støtte til store, tunge skærme giver en særdeles tryg og raffineret oplevelse.",
    "headlines": {
-    "easy to install": {
-     "sentimentAnalysis": "Monteringen beskrives gentagne gange som enkel og understøttes af skabeloner og en app.",
-     "simpleTitle": "Nem at montere",
+    "exceptionally stable for heavy TVs": {
+     "sentimentAnalysis": "Anmeldelserne roser den robuste konstruktion, som blandt andet understøtter TV’er på op til 35 kg pålideligt.",
+     "simpleTitle": "Enestående stabilt til tunge TV’er",
      "bias": "positive",
-     "key": "easy_installation",
-     "groupId": "37ca732f-931d-4819-bf83-ab15e7095294"
+     "key": "stability",
+     "groupId": "691ea3ad-4ac8-4f33-bbec-613e985ea531"
     },
-    "very stable for large TVs": {
-     "sentimentAnalysis": "Beslaget roses for at være særdeles stabilt med 35 kg tunge og 77 tommer store TV-apparater.",
-     "simpleTitle": "Meget stabilt til store TV",
+    "easy installation with helpful accessories": {
+     "sentimentAnalysis": "Beslaget beskrives som nemt og ligetil at montere, mens skabeloner, app, skruer og afstandsstykker gør monteringen mere bekvem.",
+     "simpleTitle": "Nem montering med nyttigt tilbehør",
      "bias": "positive",
-     "key": "large_tv_stability",
-     "groupId": "eb3ca2a8-f400-40a0-9050-a503f99ade4c"
+     "key": "installation",
+     "groupId": "5ebe915d-4367-4183-9c86-0c4740051fb2"
     },
-    "smooth, flexible positioning": {
-     "sentimentAnalysis": "Den fulde bevægelighed værdsættes for nem vinkling, justering og adgang til tilslutninger på bagsiden.",
-     "simpleTitle": "Smidig og fleksibel justering",
+    "smooth movement and flexible viewing angles": {
+     "sentimentAnalysis": "Full-Motion-designet gør det nemt at justere, trække ud og vinkle TV’et fra forskellige siddepositioner.",
+     "simpleTitle": "Smidig bevægelse og fleksible betragtningsvinkler",
      "bias": "positive",
-     "key": "smooth_adjustment",
-     "groupId": "d807ef7e-b0d6-4086-a88c-a4ec40bdb642"
+     "key": "adjustability",
+     "groupId": "84ae1dc4-23ea-4f91-9732-dc2b04c44048"
     },
-    "slim, attractive appearance": {
-     "sentimentAnalysis": "Det smalle og kraftfulde design opfattes som flot og mindre synligt, når TV'et er vinklet.",
-     "simpleTitle": "Slankt og flot udseende",
+    "slim, discreet appearance close to the wall": {
+     "sentimentAnalysis": "Det smalle og attraktive beslag virker diskret, når TV’et vinkles, og bringer det meget tæt på væggen, når det skubbes ind.",
+     "simpleTitle": "Slankt og diskret design tæt på væggen",
      "bias": "positive",
-     "key": "slim_design",
-     "groupId": "a71d4891-401c-47d3-b71e-e8e5508781ae"
+     "key": "design",
+     "groupId": "840f494c-cb86-4d3f-adb8-3f29eec4350b"
     }
    },
    "grouping": {
-    "eb3ca2a8-f400-40a0-9050-a503f99ade4c": {
-     "title": "Stabilitet",
-     "id": "eb3ca2a8-f400-40a0-9050-a503f99ade4c",
+    "691ea3ad-4ac8-4f33-bbec-613e985ea531": {
+     "title": "Stabilitet og styrke",
+     "id": "691ea3ad-4ac8-4f33-bbec-613e985ea531",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "9da4e06f-27a9-43dd-9616-ccbd452e6f3f",
@@ -347,27 +346,27 @@
       "880be15e-c7a4-4e9a-a841-f5d07647042a"
      ]
     },
-    "37ca732f-931d-4819-bf83-ab15e7095294": {
+    "5ebe915d-4367-4183-9c86-0c4740051fb2": {
      "title": "Montering",
-     "id": "37ca732f-931d-4819-bf83-ab15e7095294",
+     "id": "5ebe915d-4367-4183-9c86-0c4740051fb2",
      "references": [
       "3b258b89-5dfc-4be4-bea8-413be2c39bf1",
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "9da4e06f-27a9-43dd-9616-ccbd452e6f3f"
      ]
     },
-    "a71d4891-401c-47d3-b71e-e8e5508781ae": {
-     "title": "Design",
-     "id": "a71d4891-401c-47d3-b71e-e8e5508781ae",
+    "840f494c-cb86-4d3f-adb8-3f29eec4350b": {
+     "title": "Design og afstand til væggen",
+     "id": "840f494c-cb86-4d3f-adb8-3f29eec4350b",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "49337088-ec34-4980-9b43-da8e81fde62f",
       "880be15e-c7a4-4e9a-a841-f5d07647042a"
      ]
     },
-    "d807ef7e-b0d6-4086-a88c-a4ec40bdb642": {
-     "title": "Justerbarhed",
-     "id": "d807ef7e-b0d6-4086-a88c-a4ec40bdb642",
+    "84ae1dc4-23ea-4f91-9732-dc2b04c44048": {
+     "title": "Justerbarhed og bevægelse",
+     "id": "84ae1dc4-23ea-4f91-9732-dc2b04c44048",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "bc5a2682-3f30-424c-88ac-06e16b7e9fba"

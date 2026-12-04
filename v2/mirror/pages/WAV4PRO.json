@@ -23,7 +23,7 @@
    "5741ef74-d03a-4b55-b834-dc1f7a11b075",
    "c99af670-7692-4929-b928-3e1cffce1788"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285681,
@@ -173,30 +173,14 @@
     "productCode": "WAV4PROBK",
     "ean": "5745000424559",
     "priceDetails": {
-     "priceValueId": 1222956,
-     "price": 599,
-     "priceFormatted": "599,-",
-     "priceBefore": 999,
-     "priceBeforeFormatted": "999,-",
-     "priceSavingsFormatted": "400,-",
+     "priceValueId": 1152603,
+     "price": 999,
+     "priceFormatted": "999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 599,
-     "unitPriceBefore": 999
+     "unitPrice": 999
     },
-    "ribbons": [
-     {
-      "text": "Spar 40%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -227,11 +211,12 @@
      "productCode": "WAV4PROBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 30. november",
-     "deliveryDate": "2026-11-30T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 22,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -274,12 +259,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -291,69 +281,141 @@
    }
   ],
   "featureLogos": [],
-  "testGroups": [],
+  "testGroups": [
+   {
+    "title": "Wavell 4 Pro Trådløse in-ear høretelefoner",
+    "tests": [
+     {
+      "awardLanguage": "Svensk",
+      "link": {
+       "title": "Diginytt.se",
+       "url": "https://diginytt.se/test/wavell-4-pro/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/kih1ujtr.jpg",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Norsk",
+      "link": {
+       "title": "Pulssonen.no",
+       "url": "https://pulssonen.no/wavell-4-pro-test/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/logo_pulssonen_1080-1.png",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "Computerworld",
+       "url": "https://www.computerworld.dk/art/294635/test-du-faar-rigtigt-meget-for-pengene-hvis-du-toer-tage-chancen-med-denne-lille-danske-headset-producent"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/computerworld-4-af-62.webp",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "Gaffa.dk",
+       "url": "https://gaffa.dk/artikler/2025/marts/tech-anmeldelse-sa-godt-kan-et-in-ear-headset-blive/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/gaffatech_award_logo_6stars.svg",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "Tweak.dk",
+       "url": "https://tweak.dk/headset/wavell-4-pro"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/tweak.dk_9.png",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "AvisenDanmark",
+       "url": "https://avisendanmark.dk/digitalt/test-danske-wavell-har-nogle-af-de-bedste-oeretelefoner-paa-budget-med-wavell-4-pro"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/avisendanmark2.svg",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Dansk",
+      "link": {
+       "title": "Aarhus Stiftstidende",
+       "url": "https://stiften.dk/bolig-og-livsstil/test-danske-wavell-har-nogle-af-de-bedste-oeretelefoner-paa-budget-med-wavell-4-pro"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/aarhus-stiftstidende_logo.svg",
+       "altText": ""
+      }
+     }
+    ]
+   }
+  ],
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "WAV4PRO leverer varm, fyldig og punchy lyd samt pålidelig ydeevne i hverdagen. Nem betjening, god pasform og hurtig service bidrager til en overbevisende oplevelse. Den medrivende lytteoplevelse begrænses dog lidt for nogle brugere af komforten ved ørepropperne samt følsomhed over for vind- og værktøjsstøj.",
+   "summary": "WAV4PRO leverer en varm, fyldig og kraftfuld lyd samt pålidelig ydeevne i hverdagen til en attraktiv pris. Øretelefonerne er nemme at bruge og kan sidde sikkert i ørerne, mens gummidutterne kan begrænse komforten ved længere tids brug. Vindstøj og forstyrrelser fra batteriværktøj kan forringe lytteoplevelsen i krævende omgivelser.",
    "headlines": {
-    "warm and full-bodied sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent som god, fyldig og rig, hvilket giver en tiltalende lytteoplevelse.",
+    "strong overall satisfaction": {
+     "sentimentAnalysis": "Produktet opfattes generelt som pålideligt, pengene værd og i overensstemmelse med forventningerne.",
+     "simpleTitle": "Stor samlet tilfredshed",
+     "bias": "positive",
+     "key": "overall-satisfaction",
+     "groupId": "023b4156-cf8b-45d8-9b4d-a2b85e146069"
+    },
+    "warm, full sound": {
+     "sentimentAnalysis": "Lyden roses gennemgående som god, fyldig og rig.",
      "simpleTitle": "Varm og fyldig lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "36a3e47d-172a-46df-a07e-41cadcb0809d"
-    },
-    "fast and helpful service": {
-     "sentimentAnalysis": "Servicen beskrives positivt, især hurtighed og kvalitet får tydelig ros.",
-     "simpleTitle": "Hurtig og god service",
-     "bias": "positive",
-     "key": "service",
-     "groupId": "1e9d6bb8-64d8-4ee4-b4de-3973121870d9"
-    },
-    "reliable everyday operation": {
-     "sentimentAnalysis": "Produktet fungerer ifølge anmeldelserne som forventet og pålideligt fra begyndelsen.",
-     "simpleTitle": "Pålidelig brug i hverdagen",
-     "bias": "positive",
-     "key": "reliability",
-     "groupId": "f30e6452-fd3f-4acc-8311-e305970d39d9"
+     "key": "sound-quality",
+     "groupId": "268a15c7-dc1f-4106-8c7f-675cc3990d80"
     }
    },
    "grouping": {
-    "36a3e47d-172a-46df-a07e-41cadcb0809d": {
+    "023b4156-cf8b-45d8-9b4d-a2b85e146069": {
+     "title": "Samlet tilfredshed",
+     "id": "023b4156-cf8b-45d8-9b4d-a2b85e146069",
+     "references": [
+      "b7b70792-797d-4743-89d6-0fe18d840395",
+      "82c7574c-2078-49d3-a598-26ca74abaf18",
+      "8f88189d-efe3-46f9-ab78-cfa5dd12a41f",
+      "92b0c125-a48d-4b7c-b1ac-5efd77c7eead",
+      "def8a2a3-d391-4e0f-879d-cf3a094c15cb",
+      "60a3cc73-5222-4535-889e-18e9c0b2b5cc"
+     ]
+    },
+    "268a15c7-dc1f-4106-8c7f-675cc3990d80": {
      "title": "Lydkvalitet",
-     "id": "36a3e47d-172a-46df-a07e-41cadcb0809d",
+     "id": "268a15c7-dc1f-4106-8c7f-675cc3990d80",
      "references": [
       "b1a1e6b8-6f1c-4277-a36e-9f7e7661ab68",
       "b97ec164-71fd-45ba-9c6e-f58bd3dc3469"
      ]
-    },
-    "1e9d6bb8-64d8-4ee4-b4de-3973121870d9": {
-     "title": "Service",
-     "id": "1e9d6bb8-64d8-4ee4-b4de-3973121870d9",
-     "references": [
-      "82c7574c-2078-49d3-a598-26ca74abaf18",
-      "8f88189d-efe3-46f9-ab78-cfa5dd12a41f"
-     ]
-    },
-    "f30e6452-fd3f-4acc-8311-e305970d39d9": {
-     "title": "Driftsikkerhed og betjening",
-     "id": "f30e6452-fd3f-4acc-8311-e305970d39d9",
-     "references": [
-      "92b0c125-a48d-4b7c-b1ac-5efd77c7eead",
-      "60a3cc73-5222-4535-889e-18e9c0b2b5cc"
-     ]
     }
    },
-   "rating": 4.7,
-   "count": 20,
-   "reviewCount": 7,
+   "rating": 4.71428571428571,
+   "count": 21,
+   "reviewCount": 8,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 2,
-    "5": 16
+    "5": 17
    }
   },
   "boxContent": [
