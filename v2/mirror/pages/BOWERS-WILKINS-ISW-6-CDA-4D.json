@@ -91,10 +91,10 @@
         "productCode": "BWCDA4DBK"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager lørdag den 12. december",
+        "deliveryDate": "2026-12-12T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "16.499,-",
        "priceRaw": 16499,
@@ -152,10 +152,10 @@
         "productCode": "BWISW6WH"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager lørdag den 26. december",
+        "deliveryDate": "2026-12-26T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "12.599,-",
        "priceRaw": 12599,
@@ -169,7 +169,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Ukendt leveringstid",
+    "description": "Forventes på lager lørdag den 26. december",
+    "deliveryDate": "2026-12-26T00:00:00Z",
     "canBuyOnline": true
    }
   },

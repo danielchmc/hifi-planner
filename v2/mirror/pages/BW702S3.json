@@ -22,7 +22,7 @@
    "0f273515-aca8-4dfc-b98c-767a6b93f0b5",
    "da2595b2-cd35-4b03-8250-bf7d529c486a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 190135,
@@ -208,7 +208,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 8,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -301,12 +301,11 @@
      "productCode": "BW702S3HGBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 2-4 hverdage",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -396,7 +395,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 10,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -480,55 +479,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BW702S3 leverer en fremragende, meget detaljeret og naturlig lyd med punchy bas, præcis diskant, stærk dynamik og et omsluttende lydbillede. Den raffinerede konstruktion, de flotte finishmuligheder og den brede musikalske alsidighed gør højttalerne til en markant opgradering, der bringer indspilningerne til live. Kraftig forstærkning kan frigive endnu mere ydelse, mens den høje pris generelt anses som rimelig.",
+   "summary": "BW702S3 leverer en exceptionelt klar, detaljeret og naturlig lyd med stærk rumgengivelse, imponerende dynamik og stram, kontrolleret bas. Gengivelsen er afslørende og tro mod optagelsen frem for varm og bringer lytteren tæt på musikken, samtidig med at den fungerer alsidigt til musik, film og hjemmebio. Den førsteklasses konstruktion, de flotte overflader og den gode opgraderingsværdi øger appellen, selv om højttalerne har gavn af kraftig forstærkning, og nogle lyttere kunne ønske sig fyldigere bas eller britisk produktion.",
    "headlines": {
-    "detailed, natural and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, meget detaljerede, naturlige og omsluttende gengivelse med mange nuancer og stærk tilstedeværelse.",
-     "simpleTitle": "Detaljeret, naturlig og omsluttende lyd",
+    "clear, detailed and faithful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser samstemmende den særdeles klare, detaljerede, naturlige og optagelsestro gengivelse.",
+     "simpleTitle": "Klar, detaljeret og troværdig lyd",
      "bias": "positive",
-     "key": "detailed-natural-immersive",
-     "groupId": "0dc21238-9751-448a-aa53-7086c2960a39"
+     "key": "sound",
+     "groupId": "9a4c0eed-4ee5-43be-9d42-6ab301bb1102"
     },
-    "elegant finish and solid construction": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmende det attraktive udseende, den møbellignende finish og den solide byggekvalitet.",
-     "simpleTitle": "Elegant finish og solid konstruktion",
+    "powerful dynamics and immersive presentation": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver kraftfuld dynamik, stort lydbillede og en usædvanligt omsluttende forbindelse til musikken.",
+     "simpleTitle": "Kraftfuld dynamik og omsluttende gengivelse",
      "bias": "positive",
-     "key": "elegant-build",
-     "groupId": "2b8b7164-7ff4-4d5d-873e-d307c927c096"
+     "key": "sound",
+     "groupId": "9a4c0eed-4ee5-43be-9d42-6ab301bb1102"
     },
-    "precise, dynamic bass and treble": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den stramme, kontrollerede bas, den klare eller bløde diskant, den fremragende dynamik og den forbedrede transientgengivelse.",
-     "simpleTitle": "Præcis og dynamisk bas og diskant",
+    "attractive, premium construction": {
+     "sentimentAnalysis": "Anmeldelserne roser gentagne gange højttalerne for et flot design, høj kvalitet og møbelværdigt udtryk.",
+     "simpleTitle": "Flot konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "precise-dynamic-range",
-     "groupId": "0dc21238-9751-448a-aa53-7086c2960a39"
+     "key": "design",
+     "groupId": "21f8ebe4-4c06-4e0e-9215-421fe1a2a478"
     },
-    "benefits from a capable amplifier": {
-     "sentimentAnalysis": "Højttalerne fungerer godt med flere forstærkere, men kan vise endnu mere potentiale med kraftigere forstærkning.",
-     "simpleTitle": "Drager fordel af en kraftig forstærker",
+    "tight, precise bass with one request for more fullness": {
+     "sentimentAnalysis": "Den overvejende vurdering er, at bassen er kontrolleret, præcis og tilstrækkelig, mens én anmeldelse ønsker lidt mere fylde.",
+     "simpleTitle": "Stram og præcis bas med ønske om mere fylde",
      "bias": "positive",
-     "key": "amplifier-scaling",
-     "groupId": "8ba37c45-7d4c-41ae-89f1-2c4e9a240a64"
+     "key": "sound",
+     "groupId": "9a4c0eed-4ee5-43be-9d42-6ab301bb1102"
     },
-    "strong upgrade for the price": {
-     "sentimentAnalysis": "Anmeldelserne beskriver højttalerne som en god investering med en markant opgradering og ydelse tæt på en højere serie til en lavere pris.",
-     "simpleTitle": "Stor opgradering til prisen",
-     "bias": "positive",
-     "key": "upgrade-value",
-     "groupId": "0ddba5b5-7ba5-44cd-b5b3-ec4ae123eb0a"
-    },
-    "bass can feel slightly lean": {
-     "sentimentAnalysis": "En mindre gruppe ønsker sig en fyldigere basgengivelse, selv om den samlede klangbalance stadig er tilfredsstillende.",
-     "simpleTitle": "Bassen kan virke en anelse slank",
-     "bias": "negative",
-     "key": "lean-bass",
-     "groupId": "0dc21238-9751-448a-aa53-7086c2960a39"
+    "benefits from capable amplification": {
+     "sentimentAnalysis": "Højttalerne fungerer godt med flere forstærkere, men flere anmeldelser vurderer, at de kan yde endnu bedre med kraftigere forstærkning.",
+     "simpleTitle": "Har gavn af kraftig forstærkning",
+     "bias": "meh",
+     "key": "amplification",
+     "groupId": "c1bcf4b8-8205-40be-bd1b-dfca55987e14"
     }
    },
    "grouping": {
-    "0dc21238-9751-448a-aa53-7086c2960a39": {
+    "9a4c0eed-4ee5-43be-9d42-6ab301bb1102": {
      "title": "Lydkvalitet",
-     "id": "0dc21238-9751-448a-aa53-7086c2960a39",
+     "id": "9a4c0eed-4ee5-43be-9d42-6ab301bb1102",
      "references": [
       "a9b6afd1-ae1a-4c81-8c63-8a6155b5f995",
       "1d48ab0f-304b-46c5-b92e-aba4f5b68749",
@@ -543,6 +535,7 @@
       "1bfab40f-202b-40a7-934a-bcf76e12ad52",
       "1d045999-0e6c-4b7a-a05f-9baa2506c984",
       "6171782d-819f-474c-8c84-ce6e6f50498d",
+      "180f2187-af28-464a-9483-87f33f6323b0",
       "dd04d408-876d-4c52-beb9-0f6db905c697",
       "c2553da0-0159-42e7-9de4-36cb4d20b228",
       "20e9604e-a6ec-4d64-ab2e-af4b5296a34e",
@@ -550,7 +543,6 @@
       "f3c7831d-bb4a-4a89-829c-39c138c46f5d",
       "64ced58c-dfc2-4738-8668-c4cc486cb1c6",
       "ff248848-8772-4edc-aa78-3cb832ce9d30",
-      "764d6954-dec1-41f6-9069-58321741cb2d",
       "e28f3645-b2a5-4a3c-bd21-105b8f83cff0",
       "d5e63c6b-fce7-479b-9092-05e475fb5c5f",
       "eaf0a658-f4f5-4844-bb43-7c8dcbd078ac",
@@ -566,11 +558,10 @@
       "7ee15c0a-3a87-4ec7-9417-41d4fa0a8ca9"
      ]
     },
-    "2b8b7164-7ff4-4d5d-873e-d307c927c096": {
+    "21f8ebe4-4c06-4e0e-9215-421fe1a2a478": {
      "title": "Design og byggekvalitet",
-     "id": "2b8b7164-7ff4-4d5d-873e-d307c927c096",
+     "id": "21f8ebe4-4c06-4e0e-9215-421fe1a2a478",
      "references": [
-      "8f635eff-3fac-43bf-a1bf-23649912fa96",
       "180f2187-af28-464a-9483-87f33f6323b0",
       "dd04d408-876d-4c52-beb9-0f6db905c697",
       "20e9604e-a6ec-4d64-ab2e-af4b5296a34e",
@@ -581,29 +572,18 @@
       "764d6954-dec1-41f6-9069-58321741cb2d"
      ]
     },
-    "8ba37c45-7d4c-41ae-89f1-2c4e9a240a64": {
-     "title": "Forstærkerkompatibilitet",
-     "id": "8ba37c45-7d4c-41ae-89f1-2c4e9a240a64",
+    "c1bcf4b8-8205-40be-bd1b-dfca55987e14": {
+     "title": "Forstærkning og kombination",
+     "id": "c1bcf4b8-8205-40be-bd1b-dfca55987e14",
      "references": [
-      "a9b6afd1-ae1a-4c81-8c63-8a6155b5f995",
       "8f635eff-3fac-43bf-a1bf-23649912fa96",
-      "6171782d-819f-474c-8c84-ce6e6f50498d",
       "d0116152-51d2-47ee-a2e5-e11f818a93bc",
+      "6171782d-819f-474c-8c84-ce6e6f50498d",
       "f3c7831d-bb4a-4a89-829c-39c138c46f5d",
       "e28f3645-b2a5-4a3c-bd21-105b8f83cff0",
       "7de981a7-8968-44b7-b638-c80cb6ce1e4c",
       "cd804462-abb3-4bd2-b2e3-77d454c79041",
       "7ee15c0a-3a87-4ec7-9417-41d4fa0a8ca9"
-     ]
-    },
-    "0ddba5b5-7ba5-44cd-b5b3-ec4ae123eb0a": {
-     "title": "Værdi for pengene",
-     "id": "0ddba5b5-7ba5-44cd-b5b3-ec4ae123eb0a",
-     "references": [
-      "180f2187-af28-464a-9483-87f33f6323b0",
-      "afe41856-daa8-41f1-9551-327f013de413",
-      "64ced58c-dfc2-4738-8668-c4cc486cb1c6",
-      "f3c7831d-bb4a-4a89-829c-39c138c46f5d"
      ]
     }
    },

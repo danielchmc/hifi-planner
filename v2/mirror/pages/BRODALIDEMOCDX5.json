@@ -14,7 +14,7 @@
    "fa14a118-3614-4446-a0d8-f25a8798302e",
    "28c68d85-4e0c-4349-bc4c-941140b0f189"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 90281,
@@ -83,11 +83,12 @@
      "productCode": "BRODALIDEMOCD5"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -110,13 +111,13 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 5,
-   "count": 5,
-   "reviewCount": 2,
+   "rating": 4.66666666666667,
+   "count": 6,
+   "reviewCount": 3,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
+    "3": 1,
     "4": 0,
     "5": 5
    }

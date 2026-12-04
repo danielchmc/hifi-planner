@@ -21,7 +21,7 @@
    "6591b9be-291c-4009-a19b-6bcce2a02440",
    "406e1ea1-c939-40fe-b882-b278a291625c"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 190131,
@@ -211,7 +211,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 12,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -313,7 +313,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 28,
+     "availableQuantity": 26,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -417,12 +417,11 @@
      "productCode": "BW705S3HGBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 6,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -513,62 +512,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "B&W 705S3 roses bredt for en usædvanligt klar, detaljeret og rummelig lyd fra et kompakt kabinet, med en varm men præcis karakter, livlig diskant og overraskende kompetent bas. Kraftig forstærkning, omhyggelig placering og i større rum en passende subwoofer hjælper højttalerne med at yde deres bedste. Et lille mindretal synes, at diskanten er for fremtrædende, mens nogle kritiserer den høje pris og tilbehøret, men samlet set betragtes 705S3 som en fremragende og meget musikalsk opgradering.",
+   "summary": "B&W 705S3 leverer en usædvanligt klar, detaljeret og rummelig lyd fra det kompakte kabinet med luftig diskant, præcis stereogengivelse og overraskende kompetent bas. Gengivelsen er levende, omsluttende og meget afslørende, især med god forstærkning, omhyggelig placering og tilstrækkelig tilspilning. Bassen kan imponere, men kan have gavn af en subwoofer i større rum, mens den lyse, afslørende klang og høje pris ikke passer til alle.",
    "headlines": {
     "clear, detailed and spacious sound": {
-     "sentimentAnalysis": "Højttalerne leverer konsekvent en åben, præcis og meget opløst gengivelse med tydelig instrumentseparation, dybde og detaljer.",
+     "sentimentAnalysis": "Højttalerne roses gentagne gange for en åben, præcis og omsluttende gengivelse med fremragende detaljer, separation og stereodybde.",
      "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "169d0382-3af7-4e1c-a501-85ca65b97c16"
-    },
-    "lively, precise treble and realistic vocals": {
-     "sentimentAnalysis": "Nautilus-diskanten roses gentagne gange for sin funklende, krystalklare gengivelse, mens stemmer og mellemtoner beskrives som naturlige og livagtige.",
-     "simpleTitle": "Livlig og præcis diskant samt realistiske stemmer",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "169d0382-3af7-4e1c-a501-85ca65b97c16"
+     "groupId": "5115edb3-b9eb-482b-b410-d7a743036d36"
     },
     "surprisingly deep and powerful bass": {
-     "sentimentAnalysis": "De kompakte højttalere leverer dybere, fyldigere og mere fysisk bas end forventet, og flere systemer fungerer glimrende uden subwoofer.",
-     "simpleTitle": "Overraskende dyb og kraftfuld bas",
+     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som uventet dyb, fysisk og kontrolleret, og nogle finder ingen subwoofer nødvendig i et passende rum.",
+     "simpleTitle": "Overraskende dyb og kraftig bas",
      "bias": "positive",
      "key": "bass",
-     "groupId": "bd31c615-00e7-4f1c-9dbf-91f7660ea669"
+     "groupId": "4b1b6dc3-d037-433d-ba12-c3ea9e12128c"
     },
     "careful placement and amplification matter": {
-     "sentimentAnalysis": "Anmelderne oplever især gode resultater, når højttalerne placeres væk fra væggene og kombineres med en kompetent, velafstemt forstærker.",
+     "sentimentAnalysis": "705S3 skulle yde bedst med passende forstærkning og omhyggelig placering, herunder passende afstand til vægge samt gode standere eller kabler.",
      "simpleTitle": "Omhyggelig placering og forstærkning er vigtig",
      "bias": "positive",
      "key": "setup",
-     "groupId": "e9500de4-2f5d-42fc-b51c-eb793bfb5338"
+     "groupId": "e0b95a29-33c6-4a6b-bcf9-667add76fc26"
     },
-    "compact, attractive and well finished": {
-     "sentimentAnalysis": "De kompakte mål, det markante udseende og den flotte finish værdsættes ofte, især i mindre rum.",
-     "simpleTitle": "Kompakt, attraktiv og flot udført",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "4e1d90a6-74b1-4899-912b-19c34a8f225e"
-    },
-    "limited bass in larger rooms": {
-     "sentimentAnalysis": "Nogle lytterum afslører begrænsningerne ved det kompakte kabinet, så en subwoofer anbefales for mere kraft i den dybe bas.",
-     "simpleTitle": "Begrænset bas i større rum",
+    "subwoofer helps in larger rooms": {
+     "sentimentAnalysis": "Nogle anmeldelser oplever, at højttalerne har gavn af en subwoofer, især i større rum, ved højere lydstyrke eller for mere dybbas.",
+     "simpleTitle": "En subwoofer hjælper i større rum",
      "bias": "negative",
      "key": "bass",
-     "groupId": "bd31c615-00e7-4f1c-9dbf-91f7660ea669"
+     "groupId": "4b1b6dc3-d037-433d-ba12-c3ea9e12128c"
     },
-    "the treble can sound too forward": {
-     "sentimentAnalysis": "Den åbne og lyse diskant er en styrke for detaljeelskere, men kan virke trættende eller for fremtrædende i visse anlæg og på bestemte indspilninger.",
-     "simpleTitle": "Diskanten kan virke for fremtrædende",
+    "bright treble can be unforgiving": {
+     "sentimentAnalysis": "Den afslørende Nautilus-diskant viser dårlige optagelser tydeligt og kan lyde lys eller diskantdomineret, hvilket gør klangbalancen mindre universel.",
+     "simpleTitle": "Lys diskant kan være afslørende",
      "bias": "negative",
      "key": "sound",
-     "groupId": "169d0382-3af7-4e1c-a501-85ca65b97c16"
+     "groupId": "5115edb3-b9eb-482b-b410-d7a743036d36"
     }
    },
    "grouping": {
-    "169d0382-3af7-4e1c-a501-85ca65b97c16": {
+    "5115edb3-b9eb-482b-b410-d7a743036d36": {
      "title": "Lydkvalitet",
-     "id": "169d0382-3af7-4e1c-a501-85ca65b97c16",
+     "id": "5115edb3-b9eb-482b-b410-d7a743036d36",
      "references": [
       "d3e8b39b-0169-41d1-8060-fa9e20806ba5",
       "e91adfc6-a13f-4fa5-aa81-16545fa79491",
@@ -596,37 +581,22 @@
       "c08fb413-5880-4377-b80e-82ce50bae5ab",
       "3b552889-47bf-4d6d-8a0f-7199c3629476",
       "2c3a4a63-5185-4b1e-81d5-444fa6a7a105",
+      "2aff04f4-db83-4d96-a6a4-b6b4d2e59502",
+      "b01d16cd-87c5-4aaf-afef-f88b72934e71",
       "8646fb93-74f3-43a6-9878-bd154d192969",
       "a7c2dd4f-69f7-47d5-8315-e506bd733fdf",
       "0ff9c7df-983e-440b-9031-f4c7f4838ae2",
       "17ad7567-428e-48b0-9143-fb21bce83756",
       "c184d461-e619-420d-9505-ed275578c748",
+      "dc233854-8fea-46c8-8dda-59b3b8aed7cd",
       "40e40234-0848-4758-b785-b418f21795d6",
       "56095fe8-a637-431a-9cde-704e339392b6",
       "bcafb479-2c6b-4ede-afc5-c8dd4553704d"
      ]
     },
-    "e9500de4-2f5d-42fc-b51c-eb793bfb5338": {
-     "title": "Systemopsætning",
-     "id": "e9500de4-2f5d-42fc-b51c-eb793bfb5338",
-     "references": [
-      "e91adfc6-a13f-4fa5-aa81-16545fa79491",
-      "59926c25-e7bc-46de-8baf-a2221d0aaf43",
-      "b3e5cc04-6351-43f2-80cd-3b59d5353f4b",
-      "ac584202-dc25-45a9-ac57-531906ce4b47",
-      "09f3a7b7-0681-4787-b26d-be04c9b0eefb",
-      "27b2658e-54d9-4211-be12-57f3ca733406",
-      "b697c19b-0bed-42f2-afbb-56980aa04acb",
-      "7ed1e130-fd51-4fc3-b2fa-e0c2f354be59",
-      "a5f89cba-e42c-4f57-baac-ac8dd796dd1a",
-      "3b552889-47bf-4d6d-8a0f-7199c3629476",
-      "8646fb93-74f3-43a6-9878-bd154d192969",
-      "f7307c8e-fd7e-48c4-865a-225d63cf7df8"
-     ]
-    },
-    "bd31c615-00e7-4f1c-9dbf-91f7660ea669": {
-     "title": "Bas",
-     "id": "bd31c615-00e7-4f1c-9dbf-91f7660ea669",
+    "4b1b6dc3-d037-433d-ba12-c3ea9e12128c": {
+     "title": "Basgengivelse",
+     "id": "4b1b6dc3-d037-433d-ba12-c3ea9e12128c",
      "references": [
       "e91adfc6-a13f-4fa5-aa81-16545fa79491",
       "59926c25-e7bc-46de-8baf-a2221d0aaf43",
@@ -635,21 +605,23 @@
       "06c7f143-c5bf-4442-b425-7e00d543adde",
       "b697c19b-0bed-42f2-afbb-56980aa04acb",
       "3b552889-47bf-4d6d-8a0f-7199c3629476",
-      "c184d461-e619-420d-9505-ed275578c748",
+      "f7307c8e-fd7e-48c4-865a-225d63cf7df8",
+      "8646fb93-74f3-43a6-9878-bd154d192969",
       "40e40234-0848-4758-b785-b418f21795d6",
-      "bcafb479-2c6b-4ede-afc5-c8dd4553704d"
+      "c184d461-e619-420d-9505-ed275578c748"
      ]
     },
-    "4e1d90a6-74b1-4899-912b-19c34a8f225e": {
-     "title": "Design og finish",
-     "id": "4e1d90a6-74b1-4899-912b-19c34a8f225e",
+    "e0b95a29-33c6-4a6b-bcf9-667add76fc26": {
+     "title": "Placering og systemmatchning",
+     "id": "e0b95a29-33c6-4a6b-bcf9-667add76fc26",
      "references": [
-      "480b05bc-5721-4f9d-91ea-90802a1491b0",
-      "889bb2aa-0d6a-43d6-b7ae-751ecf5eee0",
-      "7ed1e130-fd51-4fc3-b2fa-e0c2f354be59",
-      "4af5f3d5-965a-4d20-9cd1-979f12d8ed79",
-      "0ff9c7df-983e-440b-9031-f4c7f4838ae2",
-      "bcafb479-2c6b-4ede-afc5-c8dd4553704d"
+      "b3e5cc04-6351-43f2-80cd-3b59d5353f4b",
+      "ac584202-dc25-45a9-ac57-531906ce4b47",
+      "09f3a7b7-0681-4787-b26d-be04c9b0eefb",
+      "27b2658e-54d9-4211-be12-57f3ca733406",
+      "b697c19b-0bed-42f2-afbb-56980aa04acb",
+      "a5f89cba-e42c-4f57-baac-ac8dd796dd1a",
+      "8646fb93-74f3-43a6-9878-bd154d192969"
      ]
     }
    },
