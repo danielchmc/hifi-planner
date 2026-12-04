@@ -170,7 +170,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 4,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -211,41 +211,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AUDLCD2CLASSIC leverer en fyldig, varm og særdeles detaljeret lytteoplevelse med punchy, kontrolleret bas, et rummeligt lydbillede og en imponerende naturlig gengivelse. Den solide komfort og brede anvendelighed til forskellige musikgenrer øger attraktiviteten, mens den tunge konstruktion og behovet for en kraftig forstærker begrænser hverdagsbrug. Samlet set gør den immersive lydkvalitet AUDLCD2CLASSIC til et overbevisende valg til seriøs lytning og omhyggelig systemtilpasning.",
+   "summary": "AUDLCD2CLASSIC leverer en varm, rummelig og særdeles detaljeret lyd med dyb, slagkraftig bas og en medrivende gengivelse. Komforten er generelt god under længere lytning, mens den solide metalkonstruktion medfører en betydelig vægt og visse begrænsninger i hverdagen. En kraftig hovedtelefonforstærker og lejlighedsvis EQ kan få det fulde udbytte af den præcise og fleksible ydelse.",
    "headlines": {
-    "detailed, spacious and natural sound": {
-     "sentimentAnalysis": "Hovedtelefonerne roses for imponerende detaljegrad, naturlig og afbalanceret klang samt en bred og rummelig gengivelse.",
-     "simpleTitle": "Detaljeret, rummelig og naturlig lyd",
+    "detailed and natural sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, naturlige, afbalancerede og meget detaljerede gengivelse.",
+     "simpleTitle": "Detaljeret og naturlig lyd",
      "bias": "positive",
-     "key": "detailed-spacious-natural-sound",
-     "groupId": "3f0915e7-b4ee-4c2a-a189-956ebb813851"
+     "key": "detailed-natural-sound",
+     "groupId": "3c7df519-9b03-4fb5-8743-b665141399c4"
+    },
+    "spacious sound with strong bass": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver et medrivende lydbillede samt en fyldig, dyb og særligt behagelig bas.",
+     "simpleTitle": "Rummelig lyd med kraftig bas",
+     "bias": "positive",
+     "key": "spacious-bass",
+     "groupId": "3c7df519-9b03-4fb5-8743-b665141399c4"
     },
     "comfortable for extended listening": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver pasformen som komfortabel og egnet til længere lyttesessioner.",
+     "sentimentAnalysis": "Anmeldelserne beskriver hovedtelefonerne som komfortable, også under længere lytning.",
      "simpleTitle": "Komfortabel ved længere tids lytning",
      "bias": "positive",
-     "key": "comfortable-extended-listening",
-     "groupId": "2f162b84-6c89-497d-bc77-c4383c0773e7"
+     "key": "long-session-comfort",
+     "groupId": "07f5f3ec-7471-4c55-9947-37d124626180"
     },
-    "heavy construction limits everyday use": {
-     "sentimentAnalysis": "Den solide metalkonstruktion opfattes som en ulempe, fordi hovedtelefonerne kan føles meget tunge og mindre egnede til hverdagsbrug.",
-     "simpleTitle": "Tung konstruktion begrænser hverdagsbrug",
+    "heavy for everyday use": {
+     "sentimentAnalysis": "Anmeldelserne peger gentagne gange på metalkonstruktionen og den høje vægt som ulemper, især til daglig brug.",
+     "simpleTitle": "Tung til hverdagsbrug",
      "bias": "negative",
      "key": "heavy-everyday-use",
-     "groupId": "2f162b84-6c89-497d-bc77-c4383c0773e7"
-    },
-    "warm, powerful bass": {
-     "sentimentAnalysis": "Lyden beskrives som behageligt varm med kraftfuld, dyb og tilfredsstillende bas.",
-     "simpleTitle": "Varm og kraftfuld bas",
-     "bias": "positive",
-     "key": "warm-powerful-bass",
-     "groupId": "3f0915e7-b4ee-4c2a-a189-956ebb813851"
+     "groupId": "9e3ff6ce-f913-4381-be98-0a238a80f2f3"
     }
    },
    "grouping": {
-    "3f0915e7-b4ee-4c2a-a189-956ebb813851": {
+    "3c7df519-9b03-4fb5-8743-b665141399c4": {
      "title": "Lydkvalitet",
-     "id": "3f0915e7-b4ee-4c2a-a189-956ebb813851",
+     "id": "3c7df519-9b03-4fb5-8743-b665141399c4",
      "references": [
       "6eea646b-c382-4346-91c4-57fd049eba80",
       "08172722-aed0-4707-a9bd-65f3f562b753",
@@ -256,15 +256,24 @@
       "645a1e4c-c029-497e-b41a-b81ddff32e31"
      ]
     },
-    "2f162b84-6c89-497d-bc77-c4383c0773e7": {
-     "title": "Komfort og vægt",
-     "id": "2f162b84-6c89-497d-bc77-c4383c0773e7",
+    "07f5f3ec-7471-4c55-9947-37d124626180": {
+     "title": "Komfort",
+     "id": "07f5f3ec-7471-4c55-9947-37d124626180",
      "references": [
-      "6eea646b-c382-4346-91c4-57fd049eba80",
       "9beeb8d1-3b27-45da-bc02-22c0229ea944",
       "08172722-aed0-4707-a9bd-65f3f562b753",
       "ae880f1f-aa68-4a6b-ba73-c92e5f6fe9a2",
       "4b47fc4d-695a-4708-a79e-2f4c46fb4ccc",
+      "58e24462-e9a7-4bd8-9a23-740c6a2f5541"
+     ]
+    },
+    "9e3ff6ce-f913-4381-be98-0a238a80f2f3": {
+     "title": "Konstruktion og vægt",
+     "id": "9e3ff6ce-f913-4381-be98-0a238a80f2f3",
+     "references": [
+      "6eea646b-c382-4346-91c4-57fd049eba80",
+      "9beeb8d1-3b27-45da-bc02-22c0229ea944",
+      "08172722-aed0-4707-a9bd-65f3f562b753",
       "58e24462-e9a7-4bd8-9a23-740c6a2f5541"
      ]
     }

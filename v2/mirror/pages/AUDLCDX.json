@@ -22,7 +22,7 @@
    "473ffa96-3901-46ec-8f17-a55535d5bc21",
    "51a1035e-568c-48bd-aba5-7bea0bc0fb28"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 135816,
@@ -177,11 +177,12 @@
      "productCode": "AUDLCDXBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 29. november",
-     "deliveryDate": "2026-11-29T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 7,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -353,44 +354,50 @@
   "variantNavigationTypeHeader": "Type",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AUDLCDX leverer en varm, detaljeret og meget opløst lyd med dyb, kontrolleret bas, klare mellemtoner og en bred, præcis gengivelse. Det åbne design skaber en luftig og medrivende lytteoplevelse, der især udmærker sig med optagelser i høj kvalitet, klassisk musik og studiearbejde, mens EQ kan finjustere klangbalancen yderligere. Den førsteklasses konstruktion, det nyttige tilbehør og den overraskende gode ydelse med moderat udstyr øger attraktiviteten, selv om den høje vægt og pris bør overvejes.",
+   "summary": "AUDLCDX leverer en enestående klar, detaljeret og omsluttende lyd med dyb, kontrolleret bas, naturlige mellemtoner og fremragende dynamik. Den åbne gengivelse fungerer fremragende til kritisk lytning, mixing og musik i høj opløsning, mens komforten er overraskende god trods den høje vægt. Den førsteklasses konstruktion og det medfølgende tilbehør understøtter high-end-oplevelsen, selv om nogle indspilninger kan lyde ubarmhjertige, enkelte diskanttoppe kan forekomme, og lidt EQ kan hjælpe med den ideelle balance.",
    "headlines": {
-    "warm, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den naturlige, varme, klare og meget detaljerede gengivelse med et luftigt lydbillede og stærk musikalitet.",
-     "simpleTitle": "Varm, detaljeret og medrivende lyd",
+    "deep, controlled and natural bass": {
+     "sentimentAnalysis": "Anmelderne roser en bas, der går dybt, har vægt og forbliver kontrolleret uden at blive overdreven.",
+     "simpleTitle": "Dyb, kontrolleret og naturlig bas",
      "bias": "positive",
-     "key": "sound_warm_detailed",
-     "groupId": "d93ad45a-aadd-4d2b-9d4e-40255df28cc4"
+     "key": "sound",
+     "groupId": "d955edef-4a10-496d-982b-34c8fae61bcf"
     },
-    "deep, controlled and punchy bass": {
-     "sentimentAnalysis": "Bassen beskrives gentagne gange som dyb, fyldig og detaljeret uden at blive overdrevet eller påtrængende.",
-     "simpleTitle": "Dyb, kontrolleret og slagkraftig bas",
+    "clear, detailed and immersive sound": {
+     "sentimentAnalysis": "Den åbne gengivelse, høje opløsning og præcise placering skaber en engagerende lytteoplevelse i studiekvalitet.",
+     "simpleTitle": "Klar, detaljeret og omsluttende lyd",
      "bias": "positive",
-     "key": "sound_bass",
-     "groupId": "d93ad45a-aadd-4d2b-9d4e-40255df28cc4"
+     "key": "sound",
+     "groupId": "d955edef-4a10-496d-982b-34c8fae61bcf"
     },
-    "eq can refine an already strong tuning": {
-     "sentimentAnalysis": "EQ opfattes som usædvanligt effektiv: Nogle finder det næsten unødvendigt, mens andre bruger det til at frigøre hovedtelefonens fulde potentiale eller dæmpe lejlighedsvis skarphed.",
-     "simpleTitle": "EQ kan finjustere en allerede stærk tuning",
+    "comfortable for extended listening": {
+     "sentimentAnalysis": "Trods den tunge konstruktion giver de rummelige puder og den sikre pasform komfortabel lytning i lange sessioner.",
+     "simpleTitle": "Komfortabel til lange lyttesessioner",
      "bias": "positive",
-     "key": "equalization_refinement",
-     "groupId": "5b9d9eed-033d-445b-a66e-06ce39e1aa66"
+     "key": "comfort",
+     "groupId": "afb231ca-a891-4a9c-abed-63fb0bdc7d6a"
     },
-    "the heavy design remains comfortable": {
-     "sentimentAnalysis": "Hovedtelefonerne føles tunge i hånden, men polstringen, pladsen til ørerne og pasformen gør lang tids lytning behagelig.",
-     "simpleTitle": "Det tunge design er stadig komfortabelt",
+    "works well with a range of sources": {
+     "sentimentAnalysis": "Den lave impedans og effektive konstruktion giver god ydelse fra flere forstærkere og afspillere, mens bedre kilder yderligere afslører hovedtelefonens kvalitet.",
+     "simpleTitle": "Fungerer godt med forskellige kilder",
      "bias": "positive",
-     "key": "comfort_heavy",
-     "groupId": "553a3567-c16b-437d-b5de-81c8b252286f"
+     "key": "amplification",
+     "groupId": "22ae9fd3-1f80-4c25-bb35-42456a6e59c4"
+    },
+    "eq can refine the treble balance": {
+     "sentimentAnalysis": "Nogle lyttere finder EQ nyttigt, fordi diskanten kan lyde en smule lys, eller fordi klangen kan forbedres med justering.",
+     "simpleTitle": "EQ kan finjustere diskantbalancen",
+     "bias": "negative",
+     "key": "eq",
+     "groupId": "c84d456a-bcb1-400d-86c4-95e30fc5f5fa"
     }
    },
    "grouping": {
-    "d93ad45a-aadd-4d2b-9d4e-40255df28cc4": {
+    "d955edef-4a10-496d-982b-34c8fae61bcf": {
      "title": "Lydkvalitet",
-     "id": "d93ad45a-aadd-4d2b-9d4e-40255df28cc4",
+     "id": "d955edef-4a10-496d-982b-34c8fae61bcf",
      "references": [
       "e5aa22cc-00d9-402f-bf9a-30d19a546926",
-      "9d47b213-cb11-4978-a8b1-ab7c98a7df7f",
       "230bfad2-258d-4b12-b7f1-0514cc3defe4",
       "7075145c-66e9-4edf-ac15-5040bcaf1126",
       "f18f33f8-2992-4c05-b087-1dc5ec588ca2",
@@ -408,22 +415,34 @@
       "ce9d621a-a39d-4333-b30b-de7ea6278a3c"
      ]
     },
-    "553a3567-c16b-437d-b5de-81c8b252286f": {
-     "title": "Komfort og vægt",
-     "id": "553a3567-c16b-437d-b5de-81c8b252286f",
+    "afb231ca-a891-4a9c-abed-63fb0bdc7d6a": {
+     "title": "Komfort og pasform",
+     "id": "afb231ca-a891-4a9c-abed-63fb0bdc7d6a",
      "references": [
       "7075145c-66e9-4edf-ac15-5040bcaf1126",
       "3ccdeb71-cecf-438c-84b7-3f962e05a656",
-      "d0f2ad8d-fa10-40c6-98c5-fa3fdb652fd6"
+      "d0f2ad8d-fa10-40c6-98c5-fa3fdb652fd6",
+      "cf5f260f-8022-4d1a-98b1-1373244a52f3"
      ]
     },
-    "5b9d9eed-033d-445b-a66e-06ce39e1aa66": {
-     "title": "Equalisering",
-     "id": "5b9d9eed-033d-445b-a66e-06ce39e1aa66",
+    "c84d456a-bcb1-400d-86c4-95e30fc5f5fa": {
+     "title": "Equalizer",
+     "id": "c84d456a-bcb1-400d-86c4-95e30fc5f5fa",
      "references": [
       "e5aa22cc-00d9-402f-bf9a-30d19a546926",
       "3d7a2f20-dbaa-48d0-8962-094c2fb2367f",
+      "a5d88f97-946a-426a-ac0d-59ec2383412a",
       "ce9d621a-a39d-4333-b30b-de7ea6278a3c"
+     ]
+    },
+    "22ae9fd3-1f80-4c25-bb35-42456a6e59c4": {
+     "title": "Forstærkning og kilder",
+     "id": "22ae9fd3-1f80-4c25-bb35-42456a6e59c4",
+     "references": [
+      "9d47b213-cb11-4978-a8b1-ab7c98a7df7f",
+      "230bfad2-258d-4b12-b7f1-0514cc3defe4",
+      "1ebc7963-3c02-4467-bc22-311860dd071d",
+      "3ccdeb71-cecf-438c-84b7-3f962e05a656"
      ]
     }
    },

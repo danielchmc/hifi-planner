@@ -107,8 +107,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 7,
-     "availableQuantity": 106,
+     "numberOfStoresExperience": 8,
+     "availableQuantity": 56,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -143,21 +143,21 @@
    {
     "modelType": "Musikstreamer",
     "price": {
-     "price": 8757,
-     "priceFormatted": "8.757,-",
+     "price": 9097,
+     "priceFormatted": "9.097,-",
      "priceBefore": 11097,
      "priceBeforeFormatted": "11.097,-",
-     "priceSavingsFormatted": "2.340,-",
+     "priceSavingsFormatted": "2.000,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 8757,
+     "unitPrice": 9097,
      "unitPriceBefore": 11097
     },
     "image": "https://images.hifiklubben.com/image/57c80949-37e1-4582-b9ca-59db092b2db6",
     "ribbons": [
      {
-      "text": "Spar 21%",
+      "text": "Spar 18%",
       "ribbonType": "discount",
       "link": {
        "title": "",
@@ -172,21 +172,21 @@
    {
     "modelType": "Musikstreamer",
     "price": {
-     "price": 5757,
-     "priceFormatted": "5.757,-",
+     "price": 6097,
+     "priceFormatted": "6.097,-",
      "priceBefore": 7097,
      "priceBeforeFormatted": "7.097,-",
-     "priceSavingsFormatted": "1.340,-",
+     "priceSavingsFormatted": "1.000,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 5757,
+     "unitPrice": 6097,
      "unitPriceBefore": 7097
     },
     "image": "https://images.hifiklubben.com/image/2b5b0c1e-2364-4004-8f16-048aeea65e22",
     "ribbons": [
      {
-      "text": "Spar 19%",
+      "text": "Spar 14%",
       "ribbonType": "discount",
       "link": {
        "title": "",
@@ -201,41 +201,59 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BLSDIRACCALKITX er et brugervenligt og prisvenligt mikrofonsæt, der fungerer pålideligt med kompatibelt Bluesound- og NAD-udstyr. Sammen med Dirac leverer sættet en varm, slagkraftig og mere omsluttende lyd med bredere stereoperspektiv, strammere bas og tydeligere rumkorrektion. Den enkle opsætning og de stærke resultater gør sættet til en særdeles god investering i en bedre lytteoplevelse.",
+   "summary": "Dette Dirac-mikrofonkit betragtes generelt som en nem og effektiv opgradering til kompatible Bluesound- og NAD-systemer. Dirac-rumkorrektionen giver en varmere, fyldigere, bredere, mere præcist kontrolleret og mere omsluttende lyd, især med en markant forbedret bas. Den enkle installation, brede kompatibilitet og attraktive værdi gør kittet til en stærkt anbefalelsesværdig investering, selv om den manglende mikrofonholder er en mindre ulempe.",
    "headlines": {
-    "easy to install and use": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver sættet som nemt at tilslutte, installere og betjene.",
-     "simpleTitle": "Nem at installere og bruge",
+    "installation and operation are easy": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver tilslutning, installation og daglig brug som enkel og problemfri.",
+     "simpleTitle": "Installation og betjening er nem",
      "bias": "positive",
-     "key": "setup-use",
-     "groupId": "5d4ee394-4ef5-4577-8926-b9c02dff8238"
+     "key": "setup",
+     "groupId": "3753c62f-eac6-4d46-b946-c7eacb25b093"
     },
-    "dirac creates a much wider, clearer and tighter sound": {
-     "sentimentAnalysis": "Dirac roses gentagne gange for en tydelig hørbar forbedring med fyldigere lyd, bredere stereoperspektiv, strammere bas og bedre definition.",
-     "simpleTitle": "Dirac giver en meget bredere, klarere og strammere lyd",
+    "the kit offers strong value for the price": {
+     "sentimentAnalysis": "Anmeldelserne beskriver kittet som en god investering med stærkt pris-ydelsesforhold og attraktiv samlet værdi.",
+     "simpleTitle": "Kittet giver stor værdi for pengene",
      "bias": "positive",
-     "key": "dirac-results",
-     "groupId": "939047fa-fc65-4d70-af0b-da46de656951"
+     "key": "value",
+     "groupId": "3bf7e0d5-038e-41ce-98e5-a7af5e3be326"
     },
-    "reliable compatibility with NAD and Bluesound devices": {
-     "sentimentAnalysis": "Ifølge anmeldelserne fungerer sættet perfekt med flere NAD- og Bluesound-komponenter, herunder NAD C658, Powernode 331 og Powernode N330.",
-     "simpleTitle": "Pålidelig kompatibilitet med NAD- og Bluesound-enheder",
+    "dirac creates fuller, wider and tighter sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en tydeligt hørbar forbedring af fylde, stereobredde, definition og baskontrol efter Dirac-kalibrering.",
+     "simpleTitle": "Dirac giver en fyldigere, bredere og strammere lyd",
+     "bias": "positive",
+     "key": "sound_correction",
+     "groupId": "b59c9f09-c2e7-450e-868c-82149fe06b0c"
+    },
+    "room correction is more effective than alternatives": {
+     "sentimentAnalysis": "Dirac roses for at tilpasse lyden til rummet og give bedre korrektion end Audyssey i mindst én sammenligning.",
+     "simpleTitle": "Rumskorrektionen er mere effektiv end alternativer",
+     "bias": "positive",
+     "key": "sound_correction",
+     "groupId": "b59c9f09-c2e7-450e-868c-82149fe06b0c"
+    },
+    "compatible with several NAD and Bluesound products": {
+     "sentimentAnalysis": "Konkrete anmeldelser rapporterer om fremragende funktion med NAD C658, Powernode 331 og Powernode N330.",
+     "simpleTitle": "Kompatibel med flere NAD- og Bluesound-produkter",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "bea307bc-22bb-4ecd-8cb6-441b607c2a26"
-    },
-    "good value for the quality and results": {
-     "sentimentAnalysis": "Anmeldelserne beskriver sættet som af høj kvalitet, rimeligt prissat og investeringen værd.",
-     "simpleTitle": "God værdi for kvalitet og resultater",
-     "bias": "positive",
-     "key": "value-quality",
-     "groupId": "f7d01652-4057-4f85-8bdf-fed8cee29efe"
+     "groupId": "752f4cbd-0eb1-4d5d-9ba5-c4e40b5bcdbe"
     }
    },
    "grouping": {
-    "5d4ee394-4ef5-4577-8926-b9c02dff8238": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "5d4ee394-4ef5-4577-8926-b9c02dff8238",
+    "b59c9f09-c2e7-450e-868c-82149fe06b0c": {
+     "title": "Lyd- og rumkorrektion",
+     "id": "b59c9f09-c2e7-450e-868c-82149fe06b0c",
+     "references": [
+      "655c0e45-c9f4-432a-909a-e9199e334566",
+      "b963a18a-e187-4b79-9743-917d6992290f",
+      "ddd90d6f-7761-457f-9556-e6f6f05bbb66",
+      "4cf74824-8074-4cd6-8826-f00b963bac1f",
+      "48f3e5c3-5b0c-4d81-9a7a-49ea36eead12"
+     ]
+    },
+    "3753c62f-eac6-4d46-b946-c7eacb25b093": {
+     "title": "Installation og brugervenlighed",
+     "id": "3753c62f-eac6-4d46-b946-c7eacb25b093",
      "references": [
       "ab2f131c-e7ed-4590-aa11-5cb2f159f538",
       "ddd90d6f-7761-457f-9556-e6f6f05bbb66",
@@ -244,44 +262,35 @@
       "9ee1d29e-6d2f-4756-90b9-3078b5d26e9a"
      ]
     },
-    "939047fa-fc65-4d70-af0b-da46de656951": {
-     "title": "Lydforbedring med Dirac",
-     "id": "939047fa-fc65-4d70-af0b-da46de656951",
+    "3bf7e0d5-038e-41ce-98e5-a7af5e3be326": {
+     "title": "Værdi for pengene",
+     "id": "3bf7e0d5-038e-41ce-98e5-a7af5e3be326",
      "references": [
       "b963a18a-e187-4b79-9743-917d6992290f",
-      "ddd90d6f-7761-457f-9556-e6f6f05bbb66",
-      "4cf74824-8074-4cd6-8826-f00b963bac1f",
-      "48f3e5c3-5b0c-4d81-9a7a-49ea36eead12"
+      "2676e493-9736-4809-8c63-8f8fc52bb63e",
+      "56bec6fd-3d8c-487e-9074-12cd536c596b",
+      "c43f4650-b143-4c13-b6e1-bf1336449521"
      ]
     },
-    "bea307bc-22bb-4ecd-8cb6-441b607c2a26": {
+    "752f4cbd-0eb1-4d5d-9ba5-c4e40b5bcdbe": {
      "title": "Enhedskompatibilitet",
-     "id": "bea307bc-22bb-4ecd-8cb6-441b607c2a26",
+     "id": "752f4cbd-0eb1-4d5d-9ba5-c4e40b5bcdbe",
      "references": [
       "0d209d38-c3e9-4f0a-b9a8-be4b2e23b1fd",
       "39d40030-6692-4ed7-850a-714e4228745b",
       "2676e493-9736-4809-8c63-8f8fc52bb63e"
      ]
-    },
-    "f7d01652-4057-4f85-8bdf-fed8cee29efe": {
-     "title": "Kvalitet og værdi",
-     "id": "f7d01652-4057-4f85-8bdf-fed8cee29efe",
-     "references": [
-      "2676e493-9736-4809-8c63-8f8fc52bb63e",
-      "56bec6fd-3d8c-487e-9074-12cd536c596b",
-      "c43f4650-b143-4c13-b6e1-bf1336449521"
-     ]
     }
    },
-   "rating": 4.62068965517241,
-   "count": 29,
-   "reviewCount": 17,
+   "rating": 4.64516129032258,
+   "count": 31,
+   "reviewCount": 18,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 2,
     "4": 3,
-    "5": 23
+    "5": 25
    }
   },
   "brandName": "Bluesound",
