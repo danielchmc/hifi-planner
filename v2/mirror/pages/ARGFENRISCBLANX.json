@@ -110,8 +110,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
-     "availableQuantity": 110,
+     "numberOfStoresExperience": 7,
+     "availableQuantity": 105,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -190,7 +190,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 246,
+     "availableQuantity": 204,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -269,7 +269,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 107,
+     "availableQuantity": 96,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -291,70 +291,69 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et vellavet og pålideligt kabel, der leverer klar og behagelig lyd samt enkel betjening til en fair pris. Fleksible længdemuligheder og hurtig levering giver ekstra praktisk værdi. Varm, ren lyd og solid anvendelighed i hverdagen gør produktet nemt at anbefale.",
+   "summary": "ARGFENRISCBLANX er et vellavet og praktisk kabel, der leverer klar og behagelig lyd til en fair pris. Fleksible kabellængder, enkel betjening og hurtig levering giver ekstra bekvemmelighed i hverdagen. Helhedsindtrykket er varmt, fyldigt og pålideligt tilfredsstillende.",
    "headlines": {
-    "solid overall quality": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent kablet som af god kvalitet, pålideligt og som forventet.",
-     "simpleTitle": "Solid overordnet kvalitet",
+    "reliable build quality": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som af god kvalitet, pålideligt og fuldt ud i overensstemmelse med forventningerne.",
+     "simpleTitle": "Pålidelig byggekvalitet",
      "bias": "positive",
      "key": "build_quality",
-     "groupId": "89c165df-0f53-44d0-8a17-867279809aed"
+     "groupId": "cb143e1a-04a7-471c-bed2-194f8b5a3743"
     },
-    "flexible cable length options": {
-     "sentimentAnalysis": "Muligheden for at vælge eller få et længere kabel værdsættes for den praktiske fleksibilitet.",
+    "flexible cable lengths": {
+     "sentimentAnalysis": "Muligheden for at vælge eller bruge et længere kabel værdsættes på grund af den ekstra bekvemmelighed og fleksibilitet.",
      "simpleTitle": "Fleksible kabellængder",
      "bias": "positive",
      "key": "cable_length",
-     "groupId": "aba7fd24-db64-4325-8c32-1056351c43cb"
+     "groupId": "28ff5617-0746-4510-b20a-d44415d3a404"
     },
-    "clear, pleasing sound": {
-     "sentimentAnalysis": "Kablet forbindes med velfungerende højttalere og god lyd til prisen.",
+    "clear, enjoyable sound": {
+     "sentimentAnalysis": "Lyden vurderes som god til prisen, og højttalerne giver en behagelig og klar lytteoplevelse.",
      "simpleTitle": "Klar og behagelig lyd",
      "bias": "positive",
      "key": "sound_quality",
-     "groupId": "ee47c7d2-65e7-4aed-84cf-37c6363c8979"
+     "groupId": "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3"
     },
     "fast delivery": {
-     "sentimentAnalysis": "Bestillingsoplevelsen roses for hurtig levering.",
+     "sentimentAnalysis": "Begge leveringsoplevelser beskrives som hurtige og effektive.",
      "simpleTitle": "Hurtig levering",
      "bias": "positive",
-     "key": "delivery_service",
-     "groupId": "c0a44029-cd53-4016-866d-356b23961e08"
+     "key": "delivery",
+     "groupId": "a35de76e-a1ed-4612-9e1a-c4642adb3862"
     }
    },
    "grouping": {
-    "89c165df-0f53-44d0-8a17-867279809aed": {
+    "cb143e1a-04a7-471c-bed2-194f8b5a3743": {
      "title": "Byggekvalitet",
-     "id": "89c165df-0f53-44d0-8a17-867279809aed",
+     "id": "cb143e1a-04a7-471c-bed2-194f8b5a3743",
      "references": [
       "d7b04f80-6ea2-45a1-936b-c6f6bdb1563a",
       "bd14ed95-0faf-418e-a4d7-85849e9cd8a6",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
      ]
     },
-    "c0a44029-cd53-4016-866d-356b23961e08": {
-     "title": "Levering og service",
-     "id": "c0a44029-cd53-4016-866d-356b23961e08",
-     "references": [
-      "8562431f-f54f-40b5-9834-441a9f5692ba",
-      "a664b35c-3141-4e55-bad7-3e662664c855",
-      "0345d05f-5be2-41b4-a5c6-9e0048dca510"
-     ]
-    },
-    "aba7fd24-db64-4325-8c32-1056351c43cb": {
+    "28ff5617-0746-4510-b20a-d44415d3a404": {
      "title": "Kabellængde",
-     "id": "aba7fd24-db64-4325-8c32-1056351c43cb",
+     "id": "28ff5617-0746-4510-b20a-d44415d3a404",
      "references": [
       "09a3f0e3-1626-414d-8af9-946a18c9ffa0",
       "befc6eab-0e85-4f4a-a2b1-f78a19c01d02"
      ]
     },
-    "ee47c7d2-65e7-4aed-84cf-37c6363c8979": {
+    "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3": {
      "title": "Lydkvalitet",
-     "id": "ee47c7d2-65e7-4aed-84cf-37c6363c8979",
+     "id": "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3",
      "references": [
       "9fe20440-8d1f-4dff-b5f8-cfac724335d1",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
+     ]
+    },
+    "a35de76e-a1ed-4612-9e1a-c4642adb3862": {
+     "title": "Levering",
+     "id": "a35de76e-a1ed-4612-9e1a-c4642adb3862",
+     "references": [
+      "a664b35c-3141-4e55-bad7-3e662664c855",
+      "0345d05f-5be2-41b4-a5c6-9e0048dca510"
      ]
     }
    },

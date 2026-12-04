@@ -26,7 +26,7 @@
    "14e82b39-9336-4313-9672-52257a6026eb",
    "c9f38626-0f99-4bd8-a549-33f7fbb8777b"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 292165,
@@ -168,17 +168,6 @@
      "salesQuantity": 1,
      "unitPrice": 2999
     },
-    "ribbons": [
-     {
-      "text": "Nyhed",
-      "ribbonType": "new",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -209,12 +198,11 @@
      "productCode": "ARGCD1BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 16. februar",
+     "deliveryDate": "2027-02-16T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 25,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -265,17 +253,6 @@
      "salesQuantity": 1,
      "unitPrice": 2999
     },
-    "ribbons": [
-     {
-      "text": "Nyhed",
-      "ribbonType": "new",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -309,8 +286,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 86,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 47,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -355,48 +332,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGCD1 leverer en varm, detaljeret og åben lyd med punch og musikalitet, især sammen med kompatible Argon- eller Bluesound-systemer. Det kompakte design, den enkle betjening og den solide kvalitet gør afspilleren nem at integrere og nyde. En mindre begrænsning ved genoptagelse af afspilning og lejlighedsvis mekanisk støj ændrer kun lidt ved det overvejende begejstrede indtryk.",
+   "summary": "ARGCD1 roses bredt som en kompakt, velbygget og brugervenlig cd-afspiller med varm, detaljeret og åben lyd. Samspillet med Argon-, Bluesound- og andre audiosystemer fungerer særligt godt og giver en medrivende og behagelig lytteoplevelse. Mindre ulemper er lejlighedsvis mekanisk støj og manglende genoptagelse af afspilningen efter slukning.",
    "headlines": {
-    "detailed, open and enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den detaljerede, åbne og behagelige lyd samt den stærke ydelse i komplette lydsystemer.",
-     "simpleTitle": "Detaljeret, åben og behagelig lyd",
+    "open, detailed and enjoyable sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en hochwertig, åben og behagelig gengivelse med mange detaljer og musikalitet.",
+     "simpleTitle": "Åben, detaljeret og behagelig lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "27d61db7-5056-41ac-a864-5aae777be315"
+     "key": "open-detailed-sound",
+     "groupId": "e23dd695-b741-4608-bcc4-f39d95900005"
     },
-    "strong match with Argon and Bluesound systems": {
-     "sentimentAnalysis": "Afspilleren fungerer især godt med Argon-udstyr og roses også sammen med Bluesound-komponenter.",
-     "simpleTitle": "God kombination med Argon- og Bluesound-systemer",
+    "excellent with other audio components": {
+     "sentimentAnalysis": "Afspilleren fungerer særligt godt sammen med Argon- og Bluesound-udstyr og løfter komplette systemer.",
+     "simpleTitle": "Fremragende med andre lydkomponenter",
      "bias": "positive",
-     "key": "compatibility",
-     "groupId": "e94430bc-f844-40ac-8c05-ff1ae6d3c959"
+     "key": "audio-system-matching",
+     "groupId": "81ffa155-19e9-4d18-90cb-153698aa38ae"
     },
-    "good quality for the price": {
-     "sentimentAnalysis": "Anmeldelserne beskriver produktet som overraskende kompetent, velbygget og med god værdi for pengene.",
-     "simpleTitle": "God kvalitet til prisen",
+    "high-quality construction": {
+     "sentimentAnalysis": "Byggekvalitet og finish vurderes konsekvent som imponerende gode i produktklassen.",
+     "simpleTitle": "Høj byggekvalitet",
      "bias": "positive",
-     "key": "quality",
-     "groupId": "ff09145a-33ef-4641-8509-5a3c6a62a24b"
+     "key": "high-quality-build",
+     "groupId": "d5a39315-2829-47af-ae31-0caf5910813c"
     },
     "easy to operate": {
-     "sentimentAnalysis": "Afspilleren opleves som enkel og nem at betjene.",
+     "sentimentAnalysis": "Den enkle betjening gør afspilleren tilgængelig og praktisk.",
      "simpleTitle": "Nem betjening",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "f8414266-377b-48b1-b4e8-ddff8eca5391"
+     "key": "easy-to-operate",
+     "groupId": "b2595ce9-e97a-418f-a130-f6f4ec59194b"
     },
-    "compact and attractive design": {
-     "sentimentAnalysis": "Den kompakte størrelse og det flotte design fremhæves som praktiske og attraktive.",
+    "compact, attractive design": {
+     "sentimentAnalysis": "Det kompakte format og det flotte udseende passer godt ind i lydopsætninger.",
      "simpleTitle": "Kompakt og flot design",
      "bias": "positive",
-     "key": "design",
-     "groupId": "3479364a-87b2-4a85-9dfb-dd39879828ad"
+     "key": "compact-design",
+     "groupId": "2669e9a0-bd03-408a-a010-2b45ae29e5c4"
     }
    },
    "grouping": {
-    "27d61db7-5056-41ac-a864-5aae777be315": {
+    "e23dd695-b741-4608-bcc4-f39d95900005": {
      "title": "Lydkvalitet",
-     "id": "27d61db7-5056-41ac-a864-5aae777be315",
+     "id": "e23dd695-b741-4608-bcc4-f39d95900005",
      "references": [
       "6b9dbd68-c56f-4dfa-8ce4-6a45a790dbb0",
       "5b07e365-1ac7-4342-9792-70dc5aba38b2",
@@ -404,50 +381,51 @@
       "ea98de18-2634-4706-8aa9-3795dc5c7f12"
      ]
     },
-    "e94430bc-f844-40ac-8c05-ff1ae6d3c959": {
+    "81ffa155-19e9-4d18-90cb-153698aa38ae": {
      "title": "Systemkompatibilitet",
-     "id": "e94430bc-f844-40ac-8c05-ff1ae6d3c959",
+     "id": "81ffa155-19e9-4d18-90cb-153698aa38ae",
      "references": [
       "bc33c4e7-991c-4744-968d-9e8ae24205a0",
       "5c7075ec-8355-4cba-9b64-e314854d1666",
+      "5b07e365-1ac7-4342-9792-70dc5aba38b2",
       "ea98de18-2634-4706-8aa9-3795dc5c7f12"
      ]
     },
-    "ff09145a-33ef-4641-8509-5a3c6a62a24b": {
-     "title": "Byggekvalitet og værdi",
-     "id": "ff09145a-33ef-4641-8509-5a3c6a62a24b",
+    "d5a39315-2829-47af-ae31-0caf5910813c": {
+     "title": "Byggekvalitet",
+     "id": "d5a39315-2829-47af-ae31-0caf5910813c",
      "references": [
       "0b55c502-db59-4cf0-8492-47ec17fdebc7",
-      "e08286fd-6b6f-4ff3-b8a2-cdd6784771b1",
-      "0bde58a1-8979-4beb-a892-5ee6b4e8036c"
+      "5c7075ec-8355-4cba-9b64-e314854d1666",
+      "e08286fd-6b6f-4ff3-b8a2-cdd6784771b1"
      ]
     },
-    "f8414266-377b-48b1-b4e8-ddff8eca5391": {
+    "b2595ce9-e97a-418f-a130-f6f4ec59194b": {
      "title": "Brugervenlighed",
-     "id": "f8414266-377b-48b1-b4e8-ddff8eca5391",
+     "id": "b2595ce9-e97a-418f-a130-f6f4ec59194b",
      "references": [
       "0b55c502-db59-4cf0-8492-47ec17fdebc7",
       "1d85501e-33ca-49a3-9a57-a82551ea5f72"
      ]
     },
-    "3479364a-87b2-4a85-9dfb-dd39879828ad": {
+    "2669e9a0-bd03-408a-a010-2b45ae29e5c4": {
      "title": "Design og størrelse",
-     "id": "3479364a-87b2-4a85-9dfb-dd39879828ad",
+     "id": "2669e9a0-bd03-408a-a010-2b45ae29e5c4",
      "references": [
       "1d85501e-33ca-49a3-9a57-a82551ea5f72",
       "5c7075ec-8355-4cba-9b64-e314854d1666"
      ]
     }
    },
-   "rating": 4.8,
-   "count": 20,
-   "reviewCount": 12,
+   "rating": 4.77272727272727,
+   "count": 22,
+   "reviewCount": 13,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
-    "4": 4,
-    "5": 16
+    "4": 5,
+    "5": 17
    }
   },
   "boxContent": [
