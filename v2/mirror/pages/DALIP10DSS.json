@@ -23,7 +23,7 @@
    "284875aa-891a-4406-92c4-4245b8f52cee",
    "53beaa6b-24bf-4e01-91a1-79e812ca25fa"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 987,
@@ -274,10 +274,11 @@
      "productCode": "DALIP10DSSHGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -302,27 +303,20 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIP10DSS leverer varm, dyb og slagkraftig bas med hurtig, stram og naturlig kontrol. Lyden føles omsluttende og rummelig, mens den samlede ydelse er imponerende kraftfuld for en kompakt subwoofer. Kraftige hovedhøjttalere kan kræve et lavere subwooferniveau, men det samlede lydindtryk er meget begejstrende.",
+   "summary": "DALIP10DSS leverer varm, dyb og punchy bas med imponerende hurtighed, kontrol og naturlige detaljer. Den kompakte subwoofer kan skabe en omsluttende, rumfyldende gengivelse og er nem at finjustere med fjernbetjeningen. I anlæg med meget kraftige hovedhøjttalere kan niveauet være nødt til at blive holdt lavt, mens finishen på undersiden virker mindre gennemført.",
    "headlines": {
     "deep, punchy bass": {
-     "sentimentAnalysis": "Subwooferen roses for at levere dyb, behagelig og kraftfuld bas trods den kompakte størrelse.",
-     "simpleTitle": "Dyb, slagkraftig bas",
+     "sentimentAnalysis": "Subwooferen roses for at levere dyb og kraftfuld bas trods den kompakte størrelse.",
+     "simpleTitle": "Dyb, punchy bas",
      "bias": "positive",
      "key": "deep-punchy-bass",
-     "groupId": "5f6462bf-4e50-431c-8568-a8ec65a41b70"
-    },
-    "immersive, natural sound": {
-     "sentimentAnalysis": "Lyden beskrives som fremragende, stram, hurtig, responsiv, naturlig og rummelig med en omsluttende gengivelse.",
-     "simpleTitle": "Omsluttende, naturlig lyd",
-     "bias": "positive",
-     "key": "immersive-natural-sound",
-     "groupId": "5f6462bf-4e50-431c-8568-a8ec65a41b70"
+     "groupId": "d1b1ebbb-4555-4155-89a7-da342ae01a38"
     }
    },
    "grouping": {
-    "5f6462bf-4e50-431c-8568-a8ec65a41b70": {
+    "d1b1ebbb-4555-4155-89a7-da342ae01a38": {
      "title": "Lydkvalitet",
-     "id": "5f6462bf-4e50-431c-8568-a8ec65a41b70",
+     "id": "d1b1ebbb-4555-4155-89a7-da342ae01a38",
      "references": [
       "212ddd8c-5f84-4e20-b209-f5556bcab66d",
       "41b15687-ed73-4f4f-9335-e3c7e3119816",

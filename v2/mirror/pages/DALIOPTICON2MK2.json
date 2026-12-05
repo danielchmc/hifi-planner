@@ -22,7 +22,7 @@
    "22d7ac5f-1fc2-4ecf-b5ee-15f6cf963190",
    "e457bae8-a6fc-47c9-9359-24148520091c"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 142817,
@@ -236,7 +236,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 160,
+     "availableQuantity": 144,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -357,7 +357,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 56,
+     "availableQuantity": 48,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -470,12 +470,11 @@
      "productCode": "DALIOPTICON2MK2DOA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 08. januar",
+     "deliveryDate": "2027-01-08T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 42,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -522,52 +521,23 @@
   "testGroups": [],
   "bundleRelations": [
    {
-    "modelType": "Stereosystem",
-    "price": {
-     "price": 24296,
-     "priceFormatted": "24.296,-",
-     "priceBefore": 29397,
-     "priceBeforeFormatted": "29.397,-",
-     "priceSavingsFormatted": "5.101,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 24296,
-     "unitPriceBefore": 29397
-    },
-    "image": "https://images.hifiklubben.com/image/1eca32b7-6f26-4c1a-8943-a1d035a8b179",
-    "ribbons": [
-     {
-      "text": "Spar 17%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "NAD M10 V3 + DALIOPTICON 2 MK2",
-    "url": "/nadm10v3-opticon2mk2/"
-   },
-   {
     "modelType": "Stereosystem til TV",
     "price": {
-     "price": 10097,
-     "priceFormatted": "10.097,-",
+     "price": 9597,
+     "priceFormatted": "9.597,-",
      "priceBefore": 12197,
      "priceBeforeFormatted": "12.197,-",
-     "priceSavingsFormatted": "2.100,-",
+     "priceSavingsFormatted": "2.600,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 10097,
+     "unitPrice": 9597,
      "unitPriceBefore": 12197
     },
     "image": "https://images.hifiklubben.com/image/b39d70ef-c7dd-47c4-9410-a0463f153fa9",
     "ribbons": [
      {
-      "text": "Spar 17%",
+      "text": "Spar 21%",
       "ribbonType": "discount",
       "link": {
        "title": "",
@@ -578,67 +548,91 @@
     ],
     "title": "SA1 MK2 + Dali Opticon 2 Mk2",
     "url": "/argsa1mk2-daliopticon2mk2/"
+   },
+   {
+    "modelType": "Stereosystem",
+    "price": {
+     "price": 27297,
+     "priceFormatted": "27.297,-",
+     "priceBefore": 29397,
+     "priceBeforeFormatted": "29.397,-",
+     "priceSavingsFormatted": "2.100,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 27297,
+     "unitPriceBefore": 29397
+    },
+    "image": "https://images.hifiklubben.com/image/1eca32b7-6f26-4c1a-8943-a1d035a8b179",
+    "ribbons": [
+     {
+      "text": "Spar 7%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
+    "title": "NAD M10 V3 + DALIOPTICON 2 MK2",
+    "url": "/nadm10v3-opticon2mk2/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIOPTICON2MK2 leverer en varm, klar og bemærkelsesværdigt detaljeret lyd med et omsluttende stereoperspektiv og imponerende fylde for en kompakt højttaler. Afbalanceret mellemtone, transparente diskanter og overraskende dyb bas gør musik, film og tv meget engagerende, ofte uden behov for en subwoofer i mindre rum. Det stærke forhold mellem pris og kvalitet, det kompakte format og den raffinerede musikalitet gør højttalerne til en begejstrende anbefaling, selv om enkelte lyttere finder diskanten eller kabinettets finish mindre overbevisende.",
+   "summary": "DALIOPTICON2MK2 leverer en usædvanligt klar, varm og rumlig lyd, der føles langt større, end det kompakte kabinet antyder. Detaljerede diskanttoner, transparente mellemtoner, en slagkraftig bas og et overbevisende stereoperspektiv gør musik, film og tale meget engagerende, mens mange lyttere finder balancen tilfredsstillende uden subwoofer. Højttalerne giver fremragende værdi og alsidighed, selv om lyttere, der ønsker meget dyb bas eller ekstra glitrende diskant, måske vil foretrække en subwoofer eller en større model.",
    "headlines": {
-    "warm, clear and detailed sound": {
-     "sentimentAnalysis": "Anmelderne roser den afbalancerede, varme, klare, transparente og meget detaljerede gengivelse.",
-     "simpleTitle": "Varm, klar og detaljeret lyd",
+    "big sound and strong value from a small cabinet": {
+     "sentimentAnalysis": "Det kompakte format roses gentagne gange for at levere en overraskende stor lydoplevelse og fremragende pris/ydelse, også som reol- eller surroundhøjttaler.",
+     "simpleTitle": "Stor lyd og god værdi fra et kompakt kabinet",
      "bias": "positive",
-     "key": "warm-clear-detail",
-     "groupId": "1889aaaf-ec49-4a1e-94a1-1ac102a2bca5"
+     "key": "size-value",
+     "groupId": "7a427161-bd05-4581-8245-3778be5056ba"
     },
-    "powerful bass for the size": {
-     "sentimentAnalysis": "Flere anmeldelser oplever basgengivelsen som usædvanligt dyb, stram og kraftfuld for en kompakt højttaler, med tilstrækkelig bas i mange rum uden subwoofer.",
-     "simpleTitle": "Kraftig bas i forhold til størrelsen",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, transparente og meget detaljerede gengivelse med god instrumentadskillelse, rumlig præsentation og en stærk følelse af nærvær.",
+     "simpleTitle": "Klar, detaljeret og rumlig lyd",
      "bias": "positive",
-     "key": "compact-bass",
-     "groupId": "96cc96bc-58f3-44a6-bbf6-d741f977f74b"
+     "key": "sound-quality",
+     "groupId": "00af904c-7867-4dc3-b86d-6bae2a0a9f34"
     },
-    "strong value for money": {
-     "sentimentAnalysis": "Højttalerne beskrives gentagne gange som særdeles gode til prisen, især i forhold til deres kompakte format og ydeevne.",
-     "simpleTitle": "Stærkt forhold mellem pris og kvalitet",
+    "warm, balanced and engaging tonal character": {
+     "sentimentAnalysis": "Klangbalancen beskrives ofte som varm, fyldig, naturlig og ikke-trættende med tilstrækkelig dynamik og klarhed til musik, film og hverdagslytning.",
+     "simpleTitle": "Varm, afbalanceret og engagerende klang",
      "bias": "positive",
-     "key": "value-for-money",
-     "groupId": "4879ce17-eab5-4d24-908a-fe287ccdfd66"
+     "key": "sound-quality",
+     "groupId": "00af904c-7867-4dc3-b86d-6bae2a0a9f34"
     },
-    "immersive spacious presentation": {
-     "sentimentAnalysis": "Anmeldelserne beskriver et overbevisende stereoperspektiv, bred spredning og en omsluttende oplevelse af, at instrumenter og stemmer fylder rummet.",
-     "simpleTitle": "Omsluttende og rummelig gengivelse",
+    "strong bass for a compact speaker": {
+     "sentimentAnalysis": "De kompakte kabinetter leverer overraskende stram, dyb og rumfyldende bas; flere lyttere finder en subwoofer unødvendig i mindre rum.",
+     "simpleTitle": "Kraftig bas for en kompakt højttaler",
      "bias": "positive",
-     "key": "spacious-presentation",
-     "groupId": "1889aaaf-ec49-4a1e-94a1-1ac102a2bca5"
+     "key": "bass",
+     "groupId": "9cfc8f3a-4b5c-4c96-a6ab-ef8eb5888d9f"
     },
-    "compact speakers with big sound": {
-     "sentimentAnalysis": "Anmelderne er imponerede over den lydstyrke, fylde og ydeevne, som det lille kabinet leverer.",
-     "simpleTitle": "Kompakte højttalere med stor lyd",
-     "bias": "positive",
-     "key": "big-sound-compact",
-     "groupId": "4d0b6282-bef8-46e4-b732-902e1f05be82"
-    },
-    "subwoofer helps with deeper impact": {
-     "sentimentAnalysis": "Nogle lyttere finder bassen tilstrækkelig, men anbefaler en subwoofer eller større højttalere for mere tyngde og dybere detaljer.",
-     "simpleTitle": "Subwoofer giver mere dybde",
+    "limited very deep bass without a subwoofer": {
+     "sentimentAnalysis": "Nogle anmeldelser oplever kun moderat bas eller manglende dybde og anbefaler en subwoofer eller en større Opticon-model for mere tyngde i bunden.",
+     "simpleTitle": "Begrænset dybbas uden subwoofer",
      "bias": "negative",
-     "key": "subwoofer-needed",
-     "groupId": "96cc96bc-58f3-44a6-bbf6-d741f977f74b"
+     "key": "bass",
+     "groupId": "9cfc8f3a-4b5c-4c96-a6ab-ef8eb5888d9f"
     },
-    "treble can sound underdefined": {
-     "sentimentAnalysis": "Et mindretal af anmeldelserne kritiserer diskanten for at være mindre sprød eller detaljeret end hos andre højttalere.",
-     "simpleTitle": "Diskanten kan virke utydelig",
+    "treble can sound insufficiently sparkling": {
+     "sentimentAnalysis": "Et lille mindretal kritiserer diskanten for at være mindre defineret eller detaljeret end hos andre højttalere, trods de generelt positive kommentarer om klarhed og opløsning.",
+     "simpleTitle": "Diskanten kan virke for lidt sprudlende",
      "bias": "negative",
-     "key": "treble-criticism",
-     "groupId": "1889aaaf-ec49-4a1e-94a1-1ac102a2bca5"
+     "key": "sound-quality",
+     "groupId": "00af904c-7867-4dc3-b86d-6bae2a0a9f34"
     }
    },
    "grouping": {
-    "1889aaaf-ec49-4a1e-94a1-1ac102a2bca5": {
+    "00af904c-7867-4dc3-b86d-6bae2a0a9f34": {
      "title": "Lydkvalitet",
-     "id": "1889aaaf-ec49-4a1e-94a1-1ac102a2bca5",
+     "id": "00af904c-7867-4dc3-b86d-6bae2a0a9f34",
      "references": [
+      "9bff6c94-782f-4727-aa1e-d14d938d18da",
+      "25ef7638-2ea6-4620-b669-50a0785be0c2",
       "f5baacba-57d5-4022-9df2-f56c39f460b0",
       "a42bf348-a010-4e59-aec0-9454d20565a7",
       "5765c372-6274-48eb-8497-c376371ef9d0",
@@ -650,47 +644,104 @@
       "3741444d-f773-4b55-8c99-1f65911a291d",
       "708f4cf9-d571-4bc4-bd3f-894f87f9399f",
       "79c99cdf-952b-4996-957d-73802f515395",
-      "ed6c9b14-b710-4575-bbe7-73d4fbf3ad50",
+      "e61dcc24-8a22-44f9-bb85-e2bd35210961",
       "740f8208-c8d1-4fcc-b063-fe887c900db5",
       "3471c5b0-749a-47d6-af65-71b54cc4a3eb",
-      "e61dcc24-8a22-44f9-bb85-e2bd35210961",
+      "ed6c9b14-b710-4575-bbe7-73d4fbf3ad50",
       "d61b7de6-c7dd-4fe6-8e21-04ff50cb9074",
+      "a42393ad-a665-4097-8e3d-e061b42090bb",
       "3b3ed197-8e3a-4b51-9ea4-2a4d30ae23ed",
+      "13ec2a61-291a-43e1-a66b-d4f24498dac3",
+      "3a2c545f-1d56-4d8b-8a6d-15cc0bfc6880",
+      "4995f9c1-80bc-47b9-a532-2048898594e7",
+      "b22c697e-e72b-4b2d-9cc4-030e46ae844f",
+      "0b558dd6-70a5-4da0-888b-acc04b734f0f",
       "372d2c26-200c-4154-b392-b978fafb210d",
+      "24e36548-7a91-4b02-a450-8a95ccf7c1f3",
       "22fd4396-0695-40dd-b225-328a0a8515d2",
+      "9e609427-546f-4a8c-b271-baca10b15578",
       "6b843719-8f1b-4bbe-bd5b-5338616e3346",
       "eb74d3b6-fc58-469a-b17f-3ace9214fd9b",
+      "8e7aba30-069d-4fd6-abae-e0055c12e337",
       "d3794203-86ba-4a4b-b525-a52c7c85a5bf",
+      "b7958967-cdd6-4c1b-96e3-86dcfd2d0f79",
+      "4c23958f-fe9a-4dbe-8428-c33cd85844f9",
+      "57a5cb46-d8dc-441b-8007-9194315eda6c",
+      "c8bf4ae5-2f92-4fe2-a46e-2ae3e9bcb3b6",
       "4d168c9b-5049-42ed-81bf-f2566c9d38ea",
       "a924a16f-0727-4616-876d-e3a62dc2ca17",
+      "bbc82384-7e75-4ee8-8d04-297d30a7c7e4",
+      "c88644bb-d207-4782-a674-18eb6337f02d",
+      "97928606-49a9-48da-8681-6c950aa31eda",
       "e5f2c413-6eb5-41fa-8f0e-ab75e0183579",
+      "4951c2c0-252d-4f17-a2ab-3fdaf422c038",
       "6c8ed3d3-d0db-4e28-8b71-a47dfcbc5236",
+      "298da901-85e7-4582-90a2-f4e7e7043e78",
       "56e6bdba-f0c0-4fc0-97ec-c0a71f6b89c2",
       "fda1a7f9-5c2a-47fb-866e-db6257337301",
+      "c727a75b-1254-4c49-8607-0e5d6b1f3c7e",
       "2292812c-f91d-4041-bb7f-45ebe77f3130",
       "8cb7f1ec-8aec-4cb5-ba04-95daa3bcf3c1",
+      "fc821292-8dd6-4840-b160-f5d2215e0ad7",
       "3a926ad8-03a5-45eb-8572-1250a6533af6",
       "a2219da6-8e1e-42b5-bd6b-9e1b47ed2096",
+      "515920c7-e78d-43be-82fc-39d0a3bd1c02",
       "c9e581ee-8978-4eef-b398-4fa34ea39511",
+      "537c93dd-1837-4258-8010-9b1f05b6d2a8",
+      "3f19fa05-60f9-4f70-aac0-431d64b4d7aa",
       "854bfd39-7a52-41c8-bd8f-a72c9e13ff9a",
       "a46cdde7-7c4f-4b90-a8e9-7ac3903c8167",
+      "0d70cd82-221b-4c5f-9011-aeeff0206dbf",
       "c2c02f06-a43b-4635-b4aa-7647beabe9e0",
+      "08828b9d-cbf2-4520-8fa7-e4ba87462a3a",
       "d9944ed1-fb30-441f-944f-fc3a125ceb32",
       "f51f93c0-bfa4-412d-b720-286e34cfda31",
       "da7ad68d-cf3b-4a31-ab7b-9fb032f9d756",
+      "fb2fab04-bf45-460b-b26b-be8e874b1844",
       "e0edbfa2-2156-4801-807b-49ce6ac4fd4c",
+      "c153d1eb-2262-4c5e-8c86-d33251b9062c",
       "a8c4e4c0-8920-4427-9a45-69a09b39ad52",
+      "55111472-b4a6-4598-866c-16187c27af91",
       "7274831b-ef71-4fac-99bb-55a2ae70c69f",
+      "43ac3454-a9b9-4189-b07e-7e76403be2dd",
+      "2628e85c-c522-470a-a0ff-21c1e4c4fdc9",
       "c87cbe39-882d-4756-8833-9f696f8d3039",
       "34070e6a-14f4-42bb-9425-b32b3a0cf481",
+      "8cb64524-1287-48b8-aad4-934e2a12cb2f",
+      "55261577-ff9d-457c-808a-290341b8e838",
+      "e2162cf4-0140-4d7a-b12b-352b5c20eee5",
       "fb1ae41e-85db-47ca-8685-934f86423b88",
       "dae7f4a1-34a0-4f94-9424-fef41585f705",
       "a835afbd-4650-4178-99b5-d1398e2df60a"
      ]
     },
-    "96cc96bc-58f3-44a6-bbf6-d741f977f74b": {
+    "7a427161-bd05-4581-8245-3778be5056ba": {
+     "title": "Størrelse og værdi",
+     "id": "7a427161-bd05-4581-8245-3778be5056ba",
+     "references": [
+      "9bff6c94-782f-4727-aa1e-d14d938d18da",
+      "dc6317ba-a6f5-4349-98e9-5b44fbc55802",
+      "63f16728-3c55-4c47-a304-a270c74bb6a6",
+      "9eeb61d0-18a0-40dc-a064-5efac404ad9c",
+      "3741444d-f773-4b55-8c99-1f65911a291d",
+      "88255ed4-6ccf-40ba-8d0b-8ec5966f2cff",
+      "12a82d39-f3fb-435f-acb4-9a38f9829d22",
+      "49561c53-8c4d-48b0-af1b-c5ad035721cf",
+      "24e36548-7a91-4b02-a450-8a95ccf7c1f3",
+      "fda1a7f9-5c2a-47fb-866e-db6257337301",
+      "537c93dd-1837-4258-8010-9b1f05b6d2a8",
+      "0d70cd82-221b-4c5f-9011-aeeff0206dbf",
+      "8cb64524-1287-48b8-aad4-934e2a12cb2f",
+      "c9e581ee-8978-4eef-b398-4fa34ea39511",
+      "22fd4396-0695-40dd-b225-328a0a8515d2",
+      "eb74d3b6-fc58-469a-b17f-3ace9214fd9b",
+      "56e6bdba-f0c0-4fc0-97ec-c0a71f6b89c2",
+      "c1fa9bb5-8ecb-4fe8-8adf-d711c31edd5a"
+     ]
+    },
+    "9cfc8f3a-4b5c-4c96-a6ab-ef8eb5888d9f": {
      "title": "Basgengivelse",
-     "id": "96cc96bc-58f3-44a6-bbf6-d741f977f74b",
+     "id": "9cfc8f3a-4b5c-4c96-a6ab-ef8eb5888d9f",
      "references": [
       "a42bf348-a010-4e59-aec0-9454d20565a7",
       "56a5a567-ed23-4cc5-9519-da755cf1e7e1",
@@ -698,65 +749,28 @@
       "3471c5b0-749a-47d6-af65-71b54cc4a3eb",
       "0b558dd6-70a5-4da0-888b-acc04b734f0f",
       "372d2c26-200c-4154-b392-b978fafb210d",
-      "22fd4396-0695-40dd-b225-328a0a8515d2",
       "9e609427-546f-4a8c-b271-baca10b15578",
       "6b843719-8f1b-4bbe-bd5b-5338616e3346",
       "a924a16f-0727-4616-876d-e3a62dc2ca17",
-      "f51f93c0-bfa4-412d-b720-286e34cfda31",
       "c153d1eb-2262-4c5e-8c86-d33251b9062c",
       "7274831b-ef71-4fac-99bb-55a2ae70c69f",
-      "34070e6a-14f4-42bb-9425-b32b3a0cf481",
-      "a835afbd-4650-4178-99b5-d1398e2df60a",
-      "fb2fab04-bf45-460b-b26b-be8e874b1844",
-      "8cb64524-1287-48b8-aad4-934e2a12cb2f"
-     ]
-    },
-    "4d0b6282-bef8-46e4-b732-902e1f05be82": {
-     "title": "Kompakt design",
-     "id": "4d0b6282-bef8-46e4-b732-902e1f05be82",
-     "references": [
-      "9eeb61d0-18a0-40dc-a064-5efac404ad9c",
-      "12a82d39-f3fb-435f-acb4-9a38f9829d22",
-      "88255ed4-6ccf-40ba-8d0b-8ec5966f2cff",
-      "e61dcc24-8a22-44f9-bb85-e2bd35210961",
-      "b7958967-cdd6-4c1b-96e3-86dcfd2d0f79",
-      "9e609427-546f-4a8c-b271-baca10b15578",
-      "eb74d3b6-fc58-469a-b17f-3ace9214fd9b",
-      "fda1a7f9-5c2a-47fb-866e-db6257337301",
-      "0d70cd82-221b-4c5f-9011-aeeff0206dbf",
       "f51f93c0-bfa4-412d-b720-286e34cfda31",
-      "6c8ed3d3-d0db-4e28-8b71-a47dfcbc5236",
-      "0b382ce7-af1a-4389-91c8-bea80ce2f508",
-      "3f7bb861-98c8-4493-b15e-76c5cc6cccf7",
-      "8cb64524-1287-48b8-aad4-934e2a12cb2f"
-     ]
-    },
-    "4879ce17-eab5-4d24-908a-fe287ccdfd66": {
-     "title": "Pris-ydelse",
-     "id": "4879ce17-eab5-4d24-908a-fe287ccdfd66",
-     "references": [
-      "dc6317ba-a6f5-4349-98e9-5b44fbc55802",
-      "63f16728-3c55-4c47-a304-a270c74bb6a6",
-      "9eeb61d0-18a0-40dc-a064-5efac404ad9c",
-      "3741444d-f773-4b55-8c99-1f65911a291d",
-      "49561c53-8c4d-48b0-af1b-c5ad035721cf",
-      "eb74d3b6-fc58-469a-b17f-3ace9214fd9b",
-      "56e6bdba-f0c0-4fc0-97ec-c0a71f6b89c2",
-      "537c93dd-1837-4258-8010-9b1f05b6d2a8",
-      "2292812c-f91d-4041-bb7f-45ebe77f3130",
-      "c1fa9bb5-8ecb-4fe8-8adf-d711c31edd5a"
+      "fb2fab04-bf45-460b-b26b-be8e874b1844",
+      "a835afbd-4650-4178-99b5-d1398e2df60a",
+      "34070e6a-14f4-42bb-9425-b32b3a0cf481",
+      "6c8ed3d3-d0db-4e28-8b71-a47dfcbc5236"
      ]
     }
    },
-   "rating": 4.83653846153846,
-   "count": 208,
-   "reviewCount": 106,
+   "rating": 4.83809523809524,
+   "count": 210,
+   "reviewCount": 108,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 3,
     "4": 21,
-    "5": 182
+    "5": 184
    }
   },
   "displayDecadeWarranty": true,
