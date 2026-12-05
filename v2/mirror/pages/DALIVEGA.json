@@ -32,7 +32,7 @@
    "9fbd36ab-53e7-4a80-bc33-079313a7fd54",
    "903190b5-ee29-4440-994e-1ae633498355"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285055,
@@ -273,7 +273,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 5,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -411,11 +411,12 @@
      "productCode": "DALIVEGANOAK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 02. december",
-     "deliveryDate": "2026-12-02T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -212,8 +212,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
-     "availableQuantity": 107,
+     "numberOfStoresExperience": 7,
+     "availableQuantity": 97,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -310,35 +310,6 @@
    }
   ],
   "bundleRelations": [
-   {
-    "modelType": "Hjemmebio-system",
-    "price": {
-     "price": 11992,
-     "priceFormatted": "11.992,-",
-     "priceBefore": 34492,
-     "priceBeforeFormatted": "34.492,-",
-     "priceSavingsFormatted": "22.500,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 11992,
-     "unitPriceBefore": 34492
-    },
-    "image": "https://images.hifiklubben.com/image/c67d4ed8-830a-4302-9343-987f4f23cc46",
-    "ribbons": [
-     {
-      "text": "Spar 65%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "DALI OBERON 1 C + ON-WALL C + SOUNDHUB",
-    "url": "/oberon1c-onwallc-soundhub/"
-   },
    {
     "modelType": "Kompakt højtaler – Aktive",
     "price": {
@@ -454,96 +425,59 @@
     ],
     "title": "DALI Rubicon 6 C + Soundhub",
     "url": "/rubicon6c-soundhub/"
-   },
-   {
-    "modelType": "Hjemmebio-system",
-    "price": {
-     "price": 29494,
-     "priceFormatted": "29.494,-",
-     "priceBefore": 36992,
-     "priceBeforeFormatted": "36.992,-",
-     "priceSavingsFormatted": "7.498,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 29494,
-     "unitPriceBefore": 36992
-    },
-    "image": "https://images.hifiklubben.com/image/ea62a75d-1ddc-482d-9975-f9ab01ff89b7",
-    "ribbons": [
-     {
-      "text": "Spar 20%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "DALI OBERON C SURROUND",
-    "url": "/oberononwallc-surround/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALISOUNDHUB leverer en varm, naturlig og dynamisk lyd, især sammen med aktive DALI-højttalere, og giver samtidig et kompakt, fleksibelt og stort set trådløst setup. Enkel betjening, mange tilslutningsmuligheder og streamingudvidelser gør hubben særdeles praktisk til minimalistiske hi-fi-systemer. Driftssikkerheden er dog ikke helt stabil, da flere nævner forbindelsesudfald, problemer med fjernbetjeningen og lejlighedsvise opsætningsvanskeligheder.",
+   "summary": "DALISOUNDHUB roses bredt som en kompakt og fleksibel hub med varm, naturlig og omsluttende lyd, især sammen med aktive DALI-højttalere. Enkel betjening, trådløs drift, mange tilslutningsmuligheder og streamingudvidelser gør systemet attraktivt til minimalistiske high-end-anlæg. Stabilitetsproblemer og udfordringer med Bluetooth-fjernbetjeningen er de største kritikpunkter, da udfald og firmwareproblemer lejlighedsvis forringer den ellers fremragende oplevelse.",
    "headlines": {
-    "clear, natural and engaging sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som god, naturlig, fremragende eller meget imponerende, når systemet fungerer korrekt.",
-     "simpleTitle": "Klar, naturlig og engagerende lyd",
+    "warm, natural and immersive sound": {
+     "sentimentAnalysis": "Anmelderne beskriver gennemgående lyden som meget god, naturlig og high-end, især med aktive DALI-højttalere.",
+     "simpleTitle": "Varm, naturlig og omsluttende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "ff492379-c394-45e6-bad5-df9f2e3dbc70"
+     "key": "sound-quality",
+     "groupId": "86087730-ab29-4f1f-ae06-6f451bc91b64"
     },
-    "wireless and speaker connections can drop out": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer periodisk tab af forbindelsen til højttalere, appen eller lydsignalet, hvilket nogle gange kræver en genstart ved at afbryde strømmen.",
-     "simpleTitle": "Trådløse forbindelser til højttalere kan falde ud",
+    "speaker and app connections can drop": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver periodiske forbindelsesbrud til højttalere eller app, pludselige lydudfald og behov for genstart.",
+     "simpleTitle": "Forbindelser til højttalere og app kan falde ud",
      "bias": "negative",
      "key": "connectivity",
-     "groupId": "ad530ccb-b23e-4607-be5e-0787efbaa488"
+     "groupId": "71125447-5b16-4e76-a213-0ab65f74ffeb"
     },
-    "the remote control is unreliable": {
-     "sentimentAnalysis": "Bluetooth-fjernbetjeningen kritiseres ofte for manglende reaktioner, forstyrrelser eller totalt udfald, indtil enheden genstartes.",
-     "simpleTitle": "Fjernbetjeningen er upålidelig",
+    "bluetooth remote control is unreliable": {
+     "sentimentAnalysis": "Den medfølgende Bluetooth-fjernbetjening kritiseres gentagne gange for ikke at reagere, miste signalet eller blive ubrugelig efter en opdatering.",
+     "simpleTitle": "Bluetooth-fjernbetjeningen er ustabil",
      "bias": "negative",
-     "key": "remote",
-     "groupId": "14df5191-b9b1-4742-9e4c-c68a519f2b29"
+     "key": "remote-control",
+     "groupId": "b0ffd9d4-e94f-4562-a752-528156f00b29"
     },
-    "controls and setup are generally straightforward": {
-     "sentimentAnalysis": "Flere anmeldelser roser hubben som enkel, brugervenlig og let at sætte op trods enkelte opsætningsproblemer.",
-     "simpleTitle": "Betjening og opsætning er generelt enkel",
+    "easy everyday operation": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver enkel betjening og ukompliceret brug efter opsætningen.",
+     "simpleTitle": "Enkel daglig betjening",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "78b4fb01-54a4-48c2-a05f-10ebae2aba08"
+     "key": "ease-of-use",
+     "groupId": "0c5957fb-0696-436d-93cf-adc0332f985e"
     },
-    "compact wireless design suits minimalist systems": {
-     "sentimentAnalysis": "Det kompakte design, som reducerer kabelbehovet, værdsættes for fleksibel placering og minimalistiske hi-fi-systemer.",
-     "simpleTitle": "Kompakt trådløst design passer til minimalistiske systemer",
+    "flexible streaming and expansion options": {
+     "sentimentAnalysis": "BluOS-integration, streamingadgang og understøttelse af fleksible aktive højttaler- eller multiroom-opsætninger ses som klare fordele.",
+     "simpleTitle": "Fleksible streaming- og udvidelsesmuligheder",
      "bias": "positive",
-     "key": "features",
-     "groupId": "4018465b-851b-4465-b2e8-98d84682bf29"
+     "key": "features-and-flexibility",
+     "groupId": "1bc326fe-06c3-4c13-86dd-632edf5765a3"
+    },
+    "compact wireless design": {
+     "sentimentAnalysis": "Hubben værdsættes for det pladsbesparende design og et ryddeligt setup med få kabler.",
+     "simpleTitle": "Kompakt trådløst design",
+     "bias": "positive",
+     "key": "features-and-flexibility",
+     "groupId": "1bc326fe-06c3-4c13-86dd-632edf5765a3"
     }
    },
    "grouping": {
-    "78b4fb01-54a4-48c2-a05f-10ebae2aba08": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "78b4fb01-54a4-48c2-a05f-10ebae2aba08",
-     "references": [
-      "3464a520-e5bc-4785-97b7-f2f3d3271579",
-      "e1df2262-e532-44a5-92ce-34d898f2d1f3",
-      "527e832f-e75a-45b6-a677-d709d8319fc4",
-      "c598ba95-c80b-407e-bf6d-c2a14a45cea4",
-      "ebcd8654-9ae2-4e0e-be8c-d3d0d9749aef",
-      "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
-      "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
-      "9f01830c-8758-4d1a-a49f-2651286d0356",
-      "2a468d66-8edb-4f1d-a0af-e9d0fe80ac8c"
-     ]
-    },
-    "ff492379-c394-45e6-bad5-df9f2e3dbc70": {
+    "86087730-ab29-4f1f-ae06-6f451bc91b64": {
      "title": "Lydkvalitet",
-     "id": "ff492379-c394-45e6-bad5-df9f2e3dbc70",
+     "id": "86087730-ab29-4f1f-ae06-6f451bc91b64",
      "references": [
       "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
       "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
@@ -555,42 +489,56 @@
       "c92167eb-17dc-486b-85b6-03564661930d"
      ]
     },
-    "ad530ccb-b23e-4607-be5e-0787efbaa488": {
-     "title": "Forbindelse og driftssikkerhed",
-     "id": "ad530ccb-b23e-4607-be5e-0787efbaa488",
+    "71125447-5b16-4e76-a213-0ab65f74ffeb": {
+     "title": "Forbindelse og stabilitet",
+     "id": "71125447-5b16-4e76-a213-0ab65f74ffeb",
      "references": [
       "3464a520-e5bc-4785-97b7-f2f3d3271579",
       "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
-      "71492704-01d2-427c-a7ba-1bd6ae640416",
       "f60bcd36-164b-49f1-873f-9823d8715067",
       "934f998a-7107-4000-b259-b3f4ca45409e",
       "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
       "948e612f-b373-4102-aa12-db11873c2e42",
-      "c92167eb-17dc-486b-85b6-03564661930d"
+      "c92167eb-17dc-486b-85b6-03564661930d",
+      "8e5e3744-93da-468d-8788-3e9064c36467"
      ]
     },
-    "14df5191-b9b1-4742-9e4c-c68a519f2b29": {
+    "0c5957fb-0696-436d-93cf-adc0332f985e": {
+     "title": "Betjening og opsætning",
+     "id": "0c5957fb-0696-436d-93cf-adc0332f985e",
+     "references": [
+      "e1df2262-e532-44a5-92ce-34d898f2d1f3",
+      "ebcd8654-9ae2-4e0e-be8c-d3d0d9749aef",
+      "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
+      "9f01830c-8758-4d1a-a49f-2651286d0356",
+      "2a468d66-8edb-4f1d-a0af-e9d0fe80ac8c",
+      "527e832f-e75a-45b6-a677-d709d8319fc4",
+      "c598ba95-c80b-407e-bf6d-c2a14a45cea4",
+      "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d"
+     ]
+    },
+    "b0ffd9d4-e94f-4562-a752-528156f00b29": {
      "title": "Fjernbetjening",
-     "id": "14df5191-b9b1-4742-9e4c-c68a519f2b29",
+     "id": "b0ffd9d4-e94f-4562-a752-528156f00b29",
      "references": [
       "71492704-01d2-427c-a7ba-1bd6ae640416",
       "f60bcd36-164b-49f1-873f-9823d8715067",
       "934f998a-7107-4000-b259-b3f4ca45409e",
-      "527e832f-e75a-45b6-a677-d709d8319fc4",
       "3cae16c4-4e50-42fb-b1d6-a5258e8eb226",
       "8e5e3744-93da-468d-8788-3e9064c36467",
       "049dd02b-43b1-4ab6-ba50-be8ecc9503ce"
      ]
     },
-    "4018465b-851b-4465-b2e8-98d84682bf29": {
+    "1bc326fe-06c3-4c13-86dd-632edf5765a3": {
      "title": "Funktioner og fleksibilitet",
-     "id": "4018465b-851b-4465-b2e8-98d84682bf29",
+     "id": "1bc326fe-06c3-4c13-86dd-632edf5765a3",
      "references": [
-      "54b4c797-e19f-4686-ac7c-97533e7007c6",
       "71492704-01d2-427c-a7ba-1bd6ae640416",
       "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
+      "934f998a-7107-4000-b259-b3f4ca45409e",
+      "948e612f-b373-4102-aa12-db11873c2e42",
       "8e5e3744-93da-468d-8788-3e9064c36467",
-      "948e612f-b373-4102-aa12-db11873c2e42"
+      "fb72b224-11c0-47eb-8461-865bd907fc8b"
      ]
     }
    },

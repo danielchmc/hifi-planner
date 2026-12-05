@@ -287,6 +287,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
+     "numberOfStoresExperience": 1,
      "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -371,7 +372,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 16,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -400,41 +401,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIRUBICONLCR leverer en varm, krystalklar og medrivende lyd med imponerende detaljer, dynamik og slagkraft. Den dybe og fyldige bas gør ofte en subwoofer overflødig, selv om den allerlaveste bas i nogle anlæg kan have gavn af ekstra støtte. Det elegante, vægvenlige design, den stærke surround-gengivelse og den musikalske involvering gør DALIRUBICONLCR til et overbevisende valg til kompakte hi-fi-systemer.",
+   "summary": "DALIRUBICONLCR leverer en meget rost lytteoplevelse med klar, detaljeret, dynamisk og slagkraftig lyd, som ofte overgår forventningerne til en væghøjttaler. Den dybe og velkontrollerede bas fremhæves ofte, og flere opsætninger klarer sig uden subwoofer, selv om én lytter savner lidt mere fylde i de dybeste toner. Det elegante design, den stærke stereo- og surroundgengivelse samt den pladsbesparende vægmontering gør højttaleren særligt attraktiv til kompakte hi-fi-systemer.",
    "headlines": {
-    "clear, detailed and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den krystalklare, detaljerede, velseparerede og dynamiske gengivelse med god slagkraft.",
-     "simpleTitle": "Klar, detaljeret og dynamisk lyd",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "61316922-68a1-47cb-91e1-9782deb3676c"
-    },
     "deep bass can eliminate the need for a subwoofer": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som dyb og tilfredsstillende nok til at undvære en subwoofer.",
-     "simpleTitle": "Dyb bas kan gøre en subwoofer overflødig",
+     "sentimentAnalysis": "Flere lyttere oplever bassen som dyb og tilfredsstillende nok til at bruge højttalerne uden subwoofer.",
+     "simpleTitle": "Dybbas kan gøre en subwoofer overflødig",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "a776cbf0-9114-49ef-8c41-5aad9e1636e6"
+     "key": "deep-bass",
+     "groupId": "500ee551-5c59-4fc4-961d-de0f3e06b0cf"
     },
-    "the lowest bass may need extra support": {
-     "sentimentAnalysis": "Nogle anmeldelser bemærker, at den dybeste bas mangler lidt fylde, eller planlægger derfor en subwoofer.",
-     "simpleTitle": "Den dybeste bas kan have brug for ekstra støtte",
+    "detailed, dynamic and punchy sound": {
+     "sentimentAnalysis": "Lyden roses for fremragende detaljegengivelse, dynamik, instrumentadskillelse og slagkraft.",
+     "simpleTitle": "Detaljeret, dynamisk og slagkraftig lyd",
+     "bias": "positive",
+     "key": "detailed-dynamic-sound",
+     "groupId": "3eb6de32-40a4-47e9-97bb-e0a00439ebea"
+    },
+    "clear and refined across stereo and surround": {
+     "sentimentAnalysis": "Gengivelsen beskrives som krystalklar uden skarphed og fungerer overbevisende i både stereo- og surroundsystemer.",
+     "simpleTitle": "Klar og præcis i stereo og surround",
+     "bias": "positive",
+     "key": "clear-stereo-surround",
+     "groupId": "3eb6de32-40a4-47e9-97bb-e0a00439ebea"
+    },
+    "some setups may benefit from a subwoofer": {
+     "sentimentAnalysis": "To anmeldelser antyder, at en subwoofer kan tilføre mere vægt eller fylde i de dybeste toner.",
+     "simpleTitle": "Nogle opsætninger kan have gavn af en subwoofer",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "a776cbf0-9114-49ef-8c41-5aad9e1636e6"
+     "key": "subwoofer-needed",
+     "groupId": "500ee551-5c59-4fc4-961d-de0f3e06b0cf"
     },
-    "elegant wall-friendly design": {
-     "sentimentAnalysis": "Det slanke vægformat, den flotte finish og det pladsbesparende udtryk får tydelig ros.",
-     "simpleTitle": "Elegant, vægvenligt design",
+    "elegant, space-saving wall-mounted design": {
+     "sentimentAnalysis": "Højttalerne roses for den flotte finish, udseendet på væggen og den frigivne gulvplads.",
+     "simpleTitle": "Elegant og pladsbesparende vægdesign",
      "bias": "positive",
-     "key": "design-installation",
-     "groupId": "7baeaf78-7626-4bf3-8774-07f7ecd2973e"
+     "key": "elegant-wall-design",
+     "groupId": "e15949f5-864d-4879-8ab8-624d0c23b09e"
     }
    },
    "grouping": {
-    "61316922-68a1-47cb-91e1-9782deb3676c": {
+    "3eb6de32-40a4-47e9-97bb-e0a00439ebea": {
      "title": "Lydkvalitet",
-     "id": "61316922-68a1-47cb-91e1-9782deb3676c",
+     "id": "3eb6de32-40a4-47e9-97bb-e0a00439ebea",
      "references": [
       "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "4b4315dc-a862-4ace-b281-ff30577ae9cb",
@@ -450,25 +458,25 @@
       "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     },
-    "a776cbf0-9114-49ef-8c41-5aad9e1636e6": {
-     "title": "Basgengivelse",
-     "id": "a776cbf0-9114-49ef-8c41-5aad9e1636e6",
+    "500ee551-5c59-4fc4-961d-de0f3e06b0cf": {
+     "title": "Bas",
+     "id": "500ee551-5c59-4fc4-961d-de0f3e06b0cf",
      "references": [
+      "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",
       "b89f4365-b0a3-40ef-b89c-44f8976e8b6e",
       "443dcf2d-a828-49fa-9245-247b5237f9f2",
-      "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     },
-    "7baeaf78-7626-4bf3-8774-07f7ecd2973e": {
-     "title": "Design og installation",
-     "id": "7baeaf78-7626-4bf3-8774-07f7ecd2973e",
+    "e15949f5-864d-4879-8ab8-624d0c23b09e": {
+     "title": "Design og placering",
+     "id": "e15949f5-864d-4879-8ab8-624d0c23b09e",
      "references": [
+      "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",
-      "6fb4cd48-8d32-4214-9984-be3469d284c2",
-      "d56380fd-1022-4abe-b524-c1324f8e00df"
+      "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     }
    },

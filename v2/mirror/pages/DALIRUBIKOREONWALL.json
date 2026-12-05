@@ -157,12 +157,6 @@
    "url": "/hojtalere/kompakt-hojtaler/",
    "id": 69678
   },
-  "stockItemAlternative": {
-   "save": "5.000,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=DALIRUBIKOREONWALL",
-   "availableQuantity": 1,
-   "lowestPrice": "19.998,-"
-  },
   "variants": [
    {
     "id": 232251,
@@ -221,8 +215,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
-     "availableQuantity": 5,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -324,7 +318,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
+     "numberOfStoresExperience": 25,
      "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -420,8 +414,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
-     "availableQuantity": 12,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -489,98 +483,71 @@
     ]
    }
   ],
-  "bundleRelations": [
-   {
-    "modelType": "Højtalersystem",
-    "price": {
-     "price": 93494,
-     "priceFormatted": "93.494,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 93494,
-     "unitPriceBefore": 93494
-    },
-    "image": "https://images.hifiklubben.com/image/ca33a697-13ee-4154-91e2-cf543b2f071f",
-    "title": "DALI RUBIKORE 6 Speaker pack",
-    "url": "/rubikore-6-speakers/"
-   },
-   {
-    "modelType": "Hjemmebio-system",
-    "price": {
-     "price": 104684,
-     "priceFormatted": "104.684,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 104684,
-     "unitPriceBefore": 104684
-    },
-    "image": "https://images.hifiklubben.com/image/6559f073-c6a2-4c7f-ba69-61d5a990db40",
-    "title": "Denon AVC-X3900H + DALI RUBIKORE 6 surround system",
-    "url": "/avc-x3900h-rubikore-6/"
-   }
-  ],
+  "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIRUBIKOREONWALL-højttalerne roses bredt for en varm, klar, detaljeret og omsluttende lyd, der virker overraskende stor for et vægmonteret design. Den neutrale og dynamiske gengivelse fungerer især godt til musik, film og hjemmebiograf, mens det slanke format sparer gulvplads og passer flot ind i indretningen. Enkelte bemærkninger går på det krævende vægophæng og den relativt høje pris, men den samlede værdi og tilfredshed er meget høj.",
+   "summary": "DALIRUBIKOREONWALL leverer varm, fyldig og bemærkelsesværdigt klar lyd fra et slankt vægmonteret design. Højttalerne skaber en stor og omsluttende gengivelse til både musik og hjemmebiograf med imponerende neutralitet, bas og tydelige stemmer i forhold til størrelsen. Det attraktive udseende og den gulvbesparende montering giver stor værdi i hverdagen, selv om vægbeslaget virker unødigt besværligt, og prisen er høj.",
    "headlines": {
-    "warm, clear and immersive sound": {
-     "sentimentAnalysis": "Højttalerne leverer varm, blød, klar og rumfyldende lyd med en omsluttende gengivelse.",
-     "simpleTitle": "Varm, klar og omsluttende lyd",
+    "warm, spacious and clear sound": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den varme, bløde, klare og meget behagelige lyd.",
+     "simpleTitle": "Varm, stor og klar lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "2dd8a591-cc4e-413a-a532-16d9e082d2f5"
+     "groupId": "0a80f6e1-b59d-43b5-b892-352c684fd0b5"
     },
-    "large sound from a compact wall speaker": {
-     "sentimentAnalysis": "Højttalerne leverer et bredt og kraftfuldt lydbillede samt imponerende bas trods den vægmonterede størrelse.",
-     "simpleTitle": "Stor lyd fra en kompakt væghøjttaler",
+    "impressive scale, bass and home-cinema performance": {
+     "sentimentAnalysis": "Højttalerne roses for rumfyldende lyd, kraftig bas, et stort sweet spot og overbevisende filmgengivelse trods de kompakte mål.",
+     "simpleTitle": "Imponerende størrelse, bas og hjemmebiograflyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "2dd8a591-cc4e-413a-a532-16d9e082d2f5"
+     "groupId": "0a80f6e1-b59d-43b5-b892-352c684fd0b5"
     },
-    "neutral and versatile for music and home cinema": {
-     "sentimentAnalysis": "Den neutrale gengivelse passer til forskellig musik og film med tydelige stemmer og mange detaljer.",
-     "simpleTitle": "Neutral og alsidig til musik og hjemmebiograf",
+    "wall mounting saves floor space": {
+     "sentimentAnalysis": "Det vægmonterede format værdsættes, fordi højttalerne ikke står i vejen og passer diskret ind i rummet.",
+     "simpleTitle": "Vægmontering sparer gulvplads",
      "bias": "positive",
+     "key": "design-and-space",
+     "groupId": "95ef74ba-78e9-48db-8745-26e2e4a79904"
+    },
+    "detailed recordings can expose poor mixes": {
+     "sentimentAnalysis": "Den høje detaljegrad og neutralitet værdsættes, men dårlige indspilninger kan lyde særligt ubarmhjertige.",
+     "simpleTitle": "Detaljeret lyd kan afsløre dårlige mix",
+     "bias": "negative",
      "key": "sound-quality",
-     "groupId": "2dd8a591-cc4e-413a-a532-16d9e082d2f5"
+     "groupId": "0a80f6e1-b59d-43b5-b892-352c684fd0b5"
     },
-    "saves floor space and suits modern interiors": {
-     "sentimentAnalysis": "Det vægmonterede format holder højttalerne af vejen og opfylder både praktiske og æstetiske behov.",
-     "simpleTitle": "Sparer gulvplads og passer til moderne indretning",
+    "attractive, well-finished appearance": {
+     "sentimentAnalysis": "Udseendet og byggekvaliteten får tydelig ros.",
+     "simpleTitle": "Attraktivt og veludført udseende",
      "bias": "positive",
-     "key": "wall-mounted-design",
-     "groupId": "aafb50da-42be-4e40-b3cb-69818e687176"
+     "key": "design-and-space",
+     "groupId": "95ef74ba-78e9-48db-8745-26e2e4a79904"
     },
-    "worth the premium price": {
-     "sentimentAnalysis": "Lyd, byggekvalitet og udseende vurderes at retfærdiggøre prisen.",
-     "simpleTitle": "Prisen værd",
+    "strong value despite a high price": {
+     "sentimentAnalysis": "Prisen opleves som høj, men ydelsen vurderes at retfærdiggøre den.",
+     "simpleTitle": "God værdi trods høj pris",
      "bias": "positive",
-     "key": "value",
-     "groupId": "a6536ebb-221e-4ea2-83a5-78fe301268f5"
+     "key": "price-value",
+     "groupId": "c3d241dc-7094-423d-b4d6-1c085cbf1590"
     }
    },
    "grouping": {
-    "2dd8a591-cc4e-413a-a532-16d9e082d2f5": {
+    "0a80f6e1-b59d-43b5-b892-352c684fd0b5": {
      "title": "Lydkvalitet",
-     "id": "2dd8a591-cc4e-413a-a532-16d9e082d2f5",
+     "id": "0a80f6e1-b59d-43b5-b892-352c684fd0b5",
      "references": [
-      "cd502594-8edd-4352-8560-f902151882aa",
       "2a8cc140-afb4-41e6-8aff-2b410cacd46e",
       "b3572f60-eecc-4441-a32b-d848e278b8b3",
       "bde53112-1cba-4bbd-8930-16582c5d381e",
-      "2590b78a-ac86-4557-bcc2-5e6bf5607a2d",
       "b5960dae-aca1-4fb0-a008-561738119d9f",
       "4d8fee60-8a1e-4995-8a58-0719e4bb7c06",
       "ff139773-b8fb-4565-ad97-d087ab0d85ce",
-      "77e242cc-6c4b-437a-bbcc-75e6d1764b59",
       "c35eb1bd-a29b-4404-9b40-9f7c0e10c6a2",
       "2f606d06-da5e-4312-8bec-f20c59f013ec",
       "a9261bff-a3d6-439d-a1f0-8a00a4306802",
-      "d65335f8-39c0-49d3-9f15-e488bc595c83",
       "7140c76a-e8b1-43e2-8071-a3b9a637a741",
       "bb5d4342-f6eb-4eeb-b38f-040712ef5e61",
+      "76c5c990-27a4-4a9a-8bd8-9eb2cf263a66",
       "679b946f-f553-4521-80cb-fb1d0d72e4d9",
       "e32940bd-add2-4f89-8c41-f823e3696bd5",
       "ac7f3772-54ad-47e6-88ab-a0f9c8fc4a52",
@@ -588,22 +555,21 @@
       "901951c1-778c-4f07-acea-03aa4b549b74"
      ]
     },
-    "aafb50da-42be-4e40-b3cb-69818e687176": {
-     "title": "Vægmonteret design",
-     "id": "aafb50da-42be-4e40-b3cb-69818e687176",
+    "95ef74ba-78e9-48db-8745-26e2e4a79904": {
+     "title": "Design og pladsbesparelse",
+     "id": "95ef74ba-78e9-48db-8745-26e2e4a79904",
      "references": [
-      "b5960dae-aca1-4fb0-a008-561738119d9f",
       "2f606d06-da5e-4312-8bec-f20c59f013ec",
+      "a9261bff-a3d6-439d-a1f0-8a00a4306802",
       "d65335f8-39c0-49d3-9f15-e488bc595c83",
-      "bb5d4342-f6eb-4eeb-b38f-040712ef5e61",
-      "76c5c990-27a4-4a9a-8bd8-9eb2cf263a66"
+      "7140c76a-e8b1-43e2-8071-a3b9a637a741",
+      "bb5d4342-f6eb-4eeb-b38f-040712ef5e61"
      ]
     },
-    "a6536ebb-221e-4ea2-83a5-78fe301268f5": {
-     "title": "Værdi for pengene",
-     "id": "a6536ebb-221e-4ea2-83a5-78fe301268f5",
+    "c3d241dc-7094-423d-b4d6-1c085cbf1590": {
+     "title": "Pris og værdi",
+     "id": "c3d241dc-7094-423d-b4d6-1c085cbf1590",
      "references": [
-      "a9261bff-a3d6-439d-a1f0-8a00a4306802",
       "7140c76a-e8b1-43e2-8071-a3b9a637a741",
       "ac7f3772-54ad-47e6-88ab-a0f9c8fc4a52"
      ]
