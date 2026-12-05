@@ -229,7 +229,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 35,
+     "availableQuantity": 30,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -294,12 +294,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -363,7 +368,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -416,12 +421,17 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 149,
-       "priceFormatted": "149,-",
+       "price": 99,
+       "priceFormatted": "99,-",
+       "priceBefore": 149,
+       "priceBeforeFormatted": "149,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 149
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 99,
+       "unitPriceBefore": 149
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -498,48 +508,61 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALI IO-12 opfattes bredt som en fremragende trådløs hovedtelefon til audiofile med varm, klar, naturlig og meget detaljeret lyd samt imponerende dybde, rumfornemmelse og instrumentseparation. De store ørekopper og generelt behagelige puder gør lange lytte-sessioner komfortable, mens kabel- og USB-forbindelser kan løfte ydelsen yderligere. De største forbehold er den høje pris, det klodsede design, de begrænsede app- og EQ-muligheder samt støjreduktionen, som ofte vurderes svagere end hos Bose, Sony eller Apple.",
+   "summary": "DALI IO-12 bliver bredt betragtet som en fremragende trådløs premium-hovedtelefon med varm, klar og meget detaljeret lyd samt et stort og medrivende lydbillede. Komforten er generelt fremragende ved lange lytte-sessioner, især for større ører, mens kablet og USB-afspilning kan løfte ydelsen yderligere. De største forbehold gælder den middelmådige ANC, de begrænsede app- og EQ-muligheder, den høje pris samt den klodsede eller ved aktiv brug til tider usikre pasform.",
    "headlines": {
-    "comfortable for long listening": {
-     "sentimentAnalysis": "De store ørekopper og bløde puder opleves ofte som behagelige selv efter flere timer.",
-     "simpleTitle": "Komfortable ved lang tids lytning",
-     "bias": "positive",
-     "key": "comfort",
-     "groupId": "00517c40-55ea-4744-84f3-36fb61be474f"
-    },
-    "noise cancellation is only moderate": {
-     "sentimentAnalysis": "Støjreduktionen er brugbar, men flere anmeldelser vurderer Bose-, Sony- og Apple-modeller som bedre.",
-     "simpleTitle": "Støjreduktionen er kun middelmådig",
-     "bias": "negative",
-     "key": "anc",
-     "groupId": "bbe6e1a4-352f-4eba-923b-c27775a2945e"
-    },
-    "high price, but often considered worthwhile": {
-     "sentimentAnalysis": "Trods den høje pris mener mange ejere, at lyd, kvalitet og oplevelse giver god værdi.",
-     "simpleTitle": "Høj pris, men ofte pengene værd",
-     "bias": "positive",
-     "key": "price",
-     "groupId": "474e2f36-39ef-4736-8bf9-9af33e5397e2"
-    },
-    "exceptional, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den naturlige, klare og meget opløste gengivelse med god dybde, separation og rumfornemmelse.",
-     "simpleTitle": "Exceptionel, detaljeret og rummelig lyd",
+    "exceptional clarity, detail and spaciousness": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en usædvanligt klar, naturlig og højopløst gengivelse med god separation, dybde og et medrivende lydbillede, der afslører hidtil uhørte musikalske detaljer.",
+     "simpleTitle": "Enestående klarhed, detaljering og rummelighed",
      "bias": "positive",
      "key": "sound",
-     "groupId": "3f795919-855e-439e-9f3e-27e6483603f2"
+     "groupId": "e65223f9-b5b0-4f4a-b314-b5a4b0e32288"
+    },
+    "comfortable for long listening, especially with large ears": {
+     "sentimentAnalysis": "De store ørekopper og den afslappede pasform roses gentagne gange, og mange anmeldelser beskriver komfort i flere timer eller hele dagen.",
+     "simpleTitle": "Komfortable ved lang tids lytning, især til store ører",
+     "bias": "positive",
+     "key": "comfort",
+     "groupId": "de477689-fbcc-4fee-b3b3-98366499d2fa"
+    },
+    "warm, powerful and musical across genres": {
+     "sentimentAnalysis": "Lyttere roser den velafbalancerede klang, den præcise bas, de luftige mellemtoner og diskant, den stærke dynamik og den overbevisende gengivelse på tværs af genrer.",
+     "simpleTitle": "Varm, kraftfuld og musikalsk på tværs af genrer",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "e65223f9-b5b0-4f4a-b314-b5a4b0e32288"
+    },
+    "noise cancellation is useful but behind leading rivals": {
+     "sentimentAnalysis": "ANC vurderes generelt som tilstrækkelig og uden negativ indvirkning på lyden, men flere anmeldelser mener, at Apple, Sony eller Bose isolerer bedre.",
+     "simpleTitle": "Støjreduktionen er brugbar, men halter efter de førende konkurrenter",
+     "bias": "negative",
+     "key": "anc",
+     "groupId": "057c88bf-f8a3-4686-80f9-0f9f302a4fce"
+    },
+    "premium performance comes at a very high price": {
+     "sentimentAnalysis": "Prisen beskrives gentagne gange som høj, men mange ejere mener stadig, at lyd, byggekvalitet og helhedsoplevelse retfærdiggør merprisen.",
+     "simpleTitle": "Premiumydelse til en meget høj pris",
+     "bias": "meh",
+     "key": "price",
+     "groupId": "a6fbc97a-02f0-498f-8f40-a677e2642114"
+    },
+    "minimal app support limits sound customization": {
+     "sentimentAnalysis": "Manglen på en ledsager-app og fuldt justerbar EQ frustrerer nogle lyttere, mens andre værdsætter den enkle betjening og finder de indbyggede Hi-Fi- og basfunktioner tilstrækkelige.",
+     "simpleTitle": "Den manglende app begrænser lydtilpasningen",
+     "bias": "negative",
+     "key": "features",
+     "groupId": "e2b1df38-f3e8-490a-bb2c-28f8ce743a65"
     }
    },
    "grouping": {
-    "3f795919-855e-439e-9f3e-27e6483603f2": {
+    "e65223f9-b5b0-4f4a-b314-b5a4b0e32288": {
      "title": "Lydkvalitet",
-     "id": "3f795919-855e-439e-9f3e-27e6483603f2",
+     "id": "e65223f9-b5b0-4f4a-b314-b5a4b0e32288",
      "references": [
       "1add7c44-a13b-4568-bf27-306aa3aa0747",
       "36936927-16f4-4837-901e-704d111b7af4",
       "f9a81259-0b36-463a-a74b-cab6f1fbd511",
       "b66876ef-6f26-4ae4-8700-019a0853cf06",
       "257fd50c-df01-468a-8d26-974f39160246",
-      "ba285548-77fb-41af-8dfe-95d21d7572e8",
       "c21d0fa1-1ca2-4ad6-8811-c5bb1e3829ba",
       "c9d8a76f-44f4-49c1-b1e1-12e1c021458c",
       "ab20996e-40b2-4140-9b24-0212ac78ccf8",
@@ -551,12 +574,9 @@
       "7d59e1c0-5912-4ad5-bacc-323122fcab5c",
       "0ce17975-8847-4af6-9d15-7c9a7e7273a3",
       "1876fede-0246-4899-8b0c-deab48fd9676",
-      "a5b6442a-9fc7-45cc-a953-589c83dea25e",
       "da4db658-1d18-4f3d-b350-2aa9a49a7dc1",
-      "94e9323c-e86e-47d7-b3be-e721fd5b9410",
       "c693fd2a-4314-41da-bb13-4da8413940a4",
       "65f01e53-fbb2-49c3-8582-d56d7ab63410",
-      "3c4d89e3-2399-4a99-823c-e70d7a630ede",
       "2b6ff0f0-bfe6-4244-a399-961576ccad39",
       "41325640-da72-4b47-98c3-78ef1826fa80",
       "7919a0ee-c4f2-48d5-b4b3-e1b876efc2c4",
@@ -565,7 +585,6 @@
       "e0f5f19a-3261-412b-8659-e61887f081c4",
       "e04d90ad-667d-42b1-b962-bf3c5e329818",
       "ddc99ea3-a7f4-4292-bd91-232fe3c54855",
-      "b882ae03-720c-4854-a74b-70284441e9cc",
       "c3278f95-6bbe-4583-8156-f1d62e85dd68",
       "80776769-cb66-4068-92ef-e4650943ed06",
       "a6c48a32-97db-44c3-b937-99c82d3864ba",
@@ -588,14 +607,13 @@
       "70ebf4fd-de22-4e2d-8168-873704190c2e",
       "047de842-c9d0-46bb-9b28-579cd639f9ed",
       "5f9e03c7-95f1-4ada-9318-4eb4682461fa",
+      "c4ba3eda-b7b1-4852-8563-c8686044eef6",
       "4336fd8f-386a-486d-92f3-8e8b5c7b1954",
       "befd7811-f487-46d7-9a9c-e6c7e0ef3ddd",
-      "eca3b420-f507-4b9a-a25b-fa97a35f8102",
       "6ec7621b-be8b-4662-afc8-ef1930e7d251",
       "50373da4-1c38-4944-979e-cc5e39269fc9",
       "bbcbecb1-b6d1-4884-ad75-3131abd9b996",
       "3c4631fa-e8db-43b5-b59a-2e2e072c4914",
-      "31e73bd5-74a2-4cb6-bfda-c2d395950164",
       "83e9560f-4c15-41b7-916f-5c3a2f903c74",
       "b35536e5-dd9d-4ce9-93ac-6d33c59ca604",
       "267db75e-15cb-439b-90a7-88aaf7b4b0f9",
@@ -625,7 +643,6 @@
       "29b4a7ab-26af-4d1a-910a-448fcbff8e34",
       "c732c1cb-b9e0-411f-9289-033e8420378b",
       "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
-      "08aebdc4-58df-4372-b6aa-f44283667d27",
       "8e8f7429-bdbc-466c-84f3-02a75a392637",
       "5440fa86-e694-4a51-a459-fe4431ae8deb",
       "98cd2444-2bcf-46c3-a8dd-ccc62d80dfc3",
@@ -643,9 +660,9 @@
       "c1c4f000-b9b2-4d46-8533-0937aa051510"
      ]
     },
-    "00517c40-55ea-4744-84f3-36fb61be474f": {
+    "de477689-fbcc-4fee-b3b3-98366499d2fa": {
      "title": "Komfort",
-     "id": "00517c40-55ea-4744-84f3-36fb61be474f",
+     "id": "de477689-fbcc-4fee-b3b3-98366499d2fa",
      "references": [
       "257fd50c-df01-468a-8d26-974f39160246",
       "3c653789-2bb4-41d5-983f-1a7a09cc911d",
@@ -658,60 +675,77 @@
       "e0f5f19a-3261-412b-8659-e61887f081c4",
       "ddc99ea3-a7f4-4292-bd91-232fe3c54855",
       "b882ae03-720c-4854-a74b-70284441e9cc",
-      "c3278f95-6bbe-4583-8156-f1d62e85dd68",
       "80776769-cb66-4068-92ef-e4650943ed06",
       "5730a475-4e0f-4e1b-895d-4716506f1494",
       "f9543201-1d63-4371-9732-f4d750462103",
       "6d5f106a-f8c4-4ff7-8f28-86fd4f95d804",
-      "a66f0349-52e5-405e-b737-30cbabe414f7",
-      "dcfa7070-9dca-4ecd-a0c4-dc8a05759665",
-      "af4ae884-a050-41e9-8724-e3381c3d09e3",
+      "a5b6442a-9fc7-45cc-a953-589c83dea25e",
       "047de842-c9d0-46bb-9b28-579cd639f9ed",
-      "c4ba3eda-b7b1-4852-8563-c8686044eef6",
-      "6ec7621b-be8b-4662-afc8-ef1930e7d251",
-      "31e73bd5-74a2-4cb6-bfda-c2d395950164",
       "b35536e5-dd9d-4ce9-93ac-6d33c59ca604",
       "9f642170-20ad-4ed1-8966-9810dc856217",
+      "31e73bd5-74a2-4cb6-bfda-c2d395950164",
+      "6ec7621b-be8b-4662-afc8-ef1930e7d251",
+      "1d12e2f3-3c23-46eb-943a-0f7e36c78100",
       "bfbcbd5f-bbb3-4257-83b3-1f831716b823",
       "eb22c557-1a1e-4517-a7e7-2770141853e3",
       "2db8709e-8770-42d6-8256-f6bc613a0aba",
-      "fad61311-2b6f-45c2-a77e-d2744a1e4cec",
       "5ef5f9df-9c2a-452b-973b-20aee22e3e2a",
       "29b4a7ab-26af-4d1a-910a-448fcbff8e34",
+      "c732c1cb-b9e0-411f-9289-033e8420378b",
       "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
+      "a5dbe9bf-64d8-45d2-8a9c-d4bc35bb48cc",
       "59b41da8-a701-46f1-a9ad-9ddee6e3225d",
       "4dc88209-98b3-47a0-bb5b-c63b5c19ff64",
-      "c732c1cb-b9e0-411f-9289-033e8420378b",
       "54062bab-ef9a-44c0-8704-bcaf87ffb825",
-      "315b93ef-28d4-4275-aa8b-9a12c82be3d3"
+      "c1c4f000-b9b2-4d46-8533-0937aa051510"
      ]
     },
-    "474e2f36-39ef-4736-8bf9-9af33e5397e2": {
+    "a6fbc97a-02f0-498f-8f40-a677e2642114": {
      "title": "Pris og værdi",
-     "id": "474e2f36-39ef-4736-8bf9-9af33e5397e2",
+     "id": "a6fbc97a-02f0-498f-8f40-a677e2642114",
      "references": [
       "195f4902-2213-4e4c-946d-4a3cf7bf811b",
       "1876fede-0246-4899-8b0c-deab48fd9676",
       "c48c4850-a302-47ba-8879-ec086a618632",
       "6d5f106a-f8c4-4ff7-8f28-86fd4f95d804",
-      "c48c4850-a302-47ba-8879-ec086a618632",
-      "c3278f95-6bbe-4583-8156-f1d62e85dd68",
+      "41421767-49bf-40bf-a784-7aedec9eeab9",
       "5440fa86-e694-4a51-a459-fe4431ae8deb",
-      "08aebdc4-58df-4372-b6aa-f44283667d27",
-      "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
       "98cd2444-2bcf-46c3-a8dd-ccc62d80dfc3",
       "40738098-b564-485a-8d51-ded6b1b48bd6",
       "a5dbe9bf-64d8-45d2-8a9c-d4bc35bb48cc",
+      "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
+      "08aebdc4-58df-4372-b6aa-f44283667d27",
+      "fad61311-2b46-45c2-a77e-d2744a1e4cec",
       "2610314c-aa53-43e5-821d-4a4cda84cf09",
       "eb22c557-1a1e-4517-a7e7-2770141853e3",
-      "fad61311-2b6f-45c2-a77e-d2744a1e4cec",
-      "5ef5f9df-9c2a-452b-973b-20aee22e3e2a",
-      "c1c4f000-b9b2-4d46-8533-0937aa051510"
+      "243eaaf5-f975-4fde-bdcb-4c0879b46002",
+      "bfbcbd5f-bbb3-4257-83b3-1f831716b823",
+      "c48c4850-a302-47ba-8879-ec086a618632"
      ]
     },
-    "bbe6e1a4-352f-4eba-923b-c27775a2945e": {
+    "e2b1df38-f3e8-490a-bb2c-28f8ce743a65": {
+     "title": "Funktioner og betjening",
+     "id": "e2b1df38-f3e8-490a-bb2c-28f8ce743a65",
+     "references": [
+      "41325640-da72-4b47-98c3-78ef1826fa80",
+      "7919a0ee-c4f2-48d5-b4b3-e1b876efc2c4",
+      "e04d90ad-667d-42b1-b962-bf3c5e329818",
+      "c3278f95-6bbe-4583-8156-f1d62e85dd68",
+      "249650e3-500c-4a2b-ba68-6c9284faa5c5",
+      "60041541-6634-4ba1-8ba9-f541584d4fe5",
+      "33031009-e033-48df-b89c-162756d51a5f",
+      "5f9e03c7-95f1-4ada-9318-4eb4682461fa",
+      "4ce26c32-398e-4262-85a6-2ecadf07d924",
+      "c4ba3eda-b7b1-4852-8563-c8686044eef6",
+      "617c1eff-123c-4916-b201-0cee85cd946f",
+      "c732c1cb-b9e0-411f-9289-033e8420378b",
+      "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
+      "eee05e8e-be0a-476a-abd1-830bc8e16ea5"
+     ]
+    },
+    "057c88bf-f8a3-4686-80f9-0f9f302a4fce": {
      "title": "Støjreduktion",
-     "id": "bbe6e1a4-352f-4eba-923b-c27775a2945e",
+     "id": "057c88bf-f8a3-4686-80f9-0f9f302a4fce",
      "references": [
       "da4db658-1d18-4f3d-b350-2aa9a49a7dc1",
       "e04d90ad-667d-42b1-b962-bf3c5e329818",
@@ -724,7 +758,7 @@
       "1da3517e-212b-4b15-a769-986efb3232c4",
       "f0c3aa2c-1594-40b9-8fa5-738d59f18971",
       "98cd2444-2bcf-46c3-a8dd-ccc62d80dfc3",
-      "b35536e5-dd9d-4ce9-93ac-6d33c59ca604"
+      "5f9e03c7-95f1-4ada-9318-4eb4682461fa"
      ]
     }
    },

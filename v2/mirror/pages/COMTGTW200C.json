@@ -98,7 +98,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 188,
+     "availableQuantity": 178,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -166,7 +166,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
+     "numberOfStoresExperience": 2,
      "availableQuantity": 50,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -235,7 +235,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 49,
+     "availableQuantity": 44,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -257,55 +257,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse skumpropper giver mange øretelefoner en varm og fyldig lydforbedring med en sikker, omsluttende forsegling og mærkbart kraftigere bas. Komfort og passiv støjisolering får ofte ros, fordi øretelefonerne sidder bedre end med de originale propper. Kort holdbarhed, vanskelig montering, uensartede størrelser og en høj pris trækker dog tilfredsheden ned.",
+   "summary": "COMTGTW200C-ørespidserne giver en varm, kraftfuld og omsluttende opgradering med et tættere fit, bedre forsegling og forbedret passiv støjisolering. Mange anmeldelser fremhæver den behagelige, sikre pasform samt kraftigere bas og mere detaljeret lyd end med de originale ørespidser. Den varierende pasform på tværs af øretelefonmodeller og størrelser, den høje pris og den skuffende holdbarhed trækker dog ned i det ellers meget positive indtryk.",
    "headlines": {
-    "secure, comfortable fit and strong sealing": {
-     "sentimentAnalysis": "Skumpropperne forbedrer ofte stabilitet, komfort og passiv isolering sammenlignet med de originale propper.",
-     "simpleTitle": "Sikker, behagelig pasform og god forsegling",
+    "secure, comfortable sealing": {
+     "sentimentAnalysis": "Skumpropperne roses bredt for sikker forsegling, bedre fastholdelse og komfort ved længere tids brug.",
+     "simpleTitle": "Sikker og behagelig forsegling",
      "bias": "positive",
-     "key": "fit-seal-comfort",
-     "groupId": "6ccbdfdc-2ee3-4ede-9c90-e986e93bdf1d"
+     "key": "fit",
+     "groupId": "a64aea24-8c62-4003-bba6-eca690426d63"
     },
-    "fit can be difficult or insecure for some ears and earbuds": {
-     "sentimentAnalysis": "Nogle brugere oplever, at propperne glider, er vanskelige at montere, har en ubehagelig størrelse eller ikke passer til bestemte øretelefoner.",
-     "simpleTitle": "Pasformen kan være vanskelig eller usikker for nogle ører og øretelefoner",
-     "bias": "negative",
-     "key": "fit-seal-comfort",
-     "groupId": "6ccbdfdc-2ee3-4ede-9c90-e986e93bdf1d"
-    },
-    "foam wears out quickly": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver klæbrighed, revner, snavs og skum, der løsner sig fra kernen efter kort tids brug.",
-     "simpleTitle": "Skummet slides hurtigt",
+    "short service life": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver skum, der bliver klistret, revner eller løsner sig fra kernen efter uger eller måneder, hvilket gør udskiftning dyr.",
+     "simpleTitle": "Kort levetid",
      "bias": "negative",
      "key": "durability",
-     "groupId": "c2d55089-dabb-42b6-8f56-53ef7186a7b9"
+     "groupId": "b7e1d2b3-e613-4d7f-bc4a-c2c87752a7e3"
     },
-    "high price reduces the value": {
-     "sentimentAnalysis": "Købet opfattes som dyrt, især når hyppige udskiftninger eller kompatibilitetsproblemer medfører ekstra omkostninger.",
-     "simpleTitle": "Den høje pris reducerer værdien",
+    "too expensive for the performance": {
+     "sentimentAnalysis": "Flere anmeldelser finder ørespidserne overprisede, især når pasform, ydelse eller holdbarhed skuffer.",
+     "simpleTitle": "For dyre i forhold til ydelsen",
      "bias": "negative",
-     "key": "price-value",
-     "groupId": "9b13f67b-5ce8-4f74-940c-aa4f3a92ba58"
+     "key": "value",
+     "groupId": "3740c1e1-6b6b-4bc5-96cf-6dbef69afb88"
     },
-    "fuller bass and more detailed sound": {
-     "sentimentAnalysis": "Den forbedrede forsegling forbindes med kraftigere bas og en fyldigere, mere detaljeret gengivelse.",
-     "simpleTitle": "Fyldigere bas og mere detaljeret lyd",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "d6724fc9-5b4a-4f8a-8e3c-19cccb37dade"
-    },
-    "sound can be worse than with the original tips": {
-     "sentimentAnalysis": "En mindre gruppe oplever dårligere lydkvalitet eller isolering end med de medfølgende propper.",
-     "simpleTitle": "Lyden kan være dårligere end med de originale propper",
+    "sound can be worse than the originals": {
+     "sentimentAnalysis": "Nogle brugere oplever svagere lyd eller dårligere isolering end med de medfølgende originale ørespidser.",
+     "simpleTitle": "Lyden kan være dårligere end med originalerne",
      "bias": "negative",
-     "key": "sound-quality",
-     "groupId": "d6724fc9-5b4a-4f8a-8e3c-19cccb37dade"
+     "key": "sound",
+     "groupId": "82b77272-a8d6-47fb-aaf8-c105d6ba186c"
     }
    },
    "grouping": {
-    "6ccbdfdc-2ee3-4ede-9c90-e986e93bdf1d": {
-     "title": "Pasform, forsegling og komfort",
-     "id": "6ccbdfdc-2ee3-4ede-9c90-e986e93bdf1d",
+    "a64aea24-8c62-4003-bba6-eca690426d63": {
+     "title": "Pasform og komfort",
+     "id": "a64aea24-8c62-4003-bba6-eca690426d63",
      "references": [
       "33240c4a-973b-435e-b2b3-0f078ff8f535",
       "73a182e4-5ae4-47c3-944d-f56bfae4cf80",
@@ -314,8 +300,6 @@
       "8c617377-19d0-47e1-aa43-10b75a35b0b9",
       "87be0ead-5e5e-4508-b748-713ba81eedc1",
       "716112d6-ff1d-4008-a363-a0179b1c8fc6",
-      "9a646aad-56af-41ed-8ddf-b5bd7fce3d8f",
-      "aea02440-c4f2-4b9e-8b26-314941fc54bf",
       "55e8ce77-5675-48a5-839c-533854ca5fbc",
       "89bb81ef-894d-441a-a443-79eb8f328168",
       "e7d8f6a9-8606-4eea-b66c-08bc4e0e880e",
@@ -325,19 +309,20 @@
       "992aea07-5b2b-4645-a75b-c2a5587892ad"
      ]
     },
-    "d6724fc9-5b4a-4f8a-8e3c-19cccb37dade": {
+    "82b77272-a8d6-47fb-aaf8-c105d6ba186c": {
      "title": "Lydkvalitet",
-     "id": "d6724fc9-5b4a-4f8a-8e3c-19cccb37dade",
+     "id": "82b77272-a8d6-47fb-aaf8-c105d6ba186c",
      "references": [
       "33240c4a-973b-435e-b2b3-0f078ff8f535",
-      "9a646aad-56af-41ed-8ddf-b5bd7fce3d8f",
+      "f0a59f1b-abc5-47ce-8dbe-484af3135ac3",
+      "9a646aad-56af-41ed-8ddf-b5bd7bfce3d8f",
       "89bb81ef-894d-441a-a443-79eb8f328168",
       "992aea07-5b2b-4645-a75b-c2a5587892ad"
      ]
     },
-    "c2d55089-dabb-42b6-8f56-53ef7186a7b9": {
+    "b7e1d2b3-e613-4d7f-bc4a-c2c87752a7e3": {
      "title": "Holdbarhed",
-     "id": "c2d55089-dabb-42b6-8f56-53ef7186a7b9",
+     "id": "b7e1d2b3-e613-4d7f-bc4a-c2c87752a7e3",
      "references": [
       "4396246a-9c31-4890-9c3e-57939217229f",
       "aea02440-c4f2-4b9e-8b26-314941fc54bf",
@@ -345,26 +330,26 @@
       "a0396a7a-04a0-4631-b71d-b0b655297aa0"
      ]
     },
-    "9b13f67b-5ce8-4f74-940c-aa4f3a92ba58": {
-     "title": "Pris og værdi",
-     "id": "9b13f67b-5ce8-4f74-940c-aa4f3a92ba58",
+    "3740c1e1-6b6b-4bc5-96cf-6dbef69afb88": {
+     "title": "Værdi for pengene",
+     "id": "3740c1e1-6b6b-4bc5-96cf-6dbef69afb88",
      "references": [
       "2fdb2dda-0c30-4781-ad2c-1ebd8558fee1",
       "ffa87c57-52ae-49f4-b31f-5459979f34fe",
       "8c617377-19d0-47e1-aa43-10b75a35b0b9",
-      "e7d8f6a9-8606-4eea-b66c-08bc4e0e880e"
+      "992aea07-5b2b-4645-a75b-c2a5587892ad"
      ]
     }
    },
-   "rating": 4.24,
-   "count": 50,
+   "rating": 4.25490196078431,
+   "count": 51,
    "reviewCount": 25,
    "distribution": {
     "1": 3,
     "2": 2,
     "3": 6,
     "4": 8,
-    "5": 31
+    "5": 32
    }
   },
   "brandName": "Comply",

@@ -138,8 +138,8 @@
         "productCode": "CANVAS65BRACKETBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 04. december",
-        "deliveryDate": "2026-12-04T00:00:00Z",
+        "description": "Forventes på lager tirsdag den 08. december",
+        "deliveryDate": "2026-12-08T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -169,10 +169,11 @@
         "productCode": "CANVAS65FRONTBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 04. december",
-        "deliveryDate": "2026-12-04T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.499,-",
        "priceRaw": 1499,
@@ -191,11 +192,10 @@
         "productCode": "CANVAS65FRONTDABL"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "3.799,-",
        "priceRaw": 3799,
@@ -237,10 +237,10 @@
         "productCode": "CANVAS65FRONTOAK"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager tirsdag den 08. december",
+        "deliveryDate": "2026-12-08T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "9.599,-",
        "priceRaw": 9599,
@@ -316,7 +316,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 11,
+        "availableQuantity": 8,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "23.499,-",
@@ -326,13 +326,14 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "CANVASUNIT"
+     "parentProductCode": "CANVASUNIT",
+     "reviews": {}
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager fredag den 04. december",
-    "deliveryDate": "2026-12-04T00:00:00Z",
+    "description": "Forventes på lager tirsdag den 08. december",
+    "deliveryDate": "2026-12-08T00:00:00Z",
     "canBuyOnline": true
    }
   },

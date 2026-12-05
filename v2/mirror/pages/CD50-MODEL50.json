@@ -250,7 +250,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 5,
+        "availableQuantity": 3,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.490,-",
@@ -279,8 +279,8 @@
         "productCode": "MARACD50NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 30. januar",
-        "deliveryDate": "2027-01-30T00:00:00Z",
+        "description": "Forventes på lager lørdag den 26. december",
+        "deliveryDate": "2026-12-26T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -301,11 +301,10 @@
         "productCode": "MARACD50NBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 3,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "13.500,-",
        "priceRaw": 13500,
@@ -316,59 +315,34 @@
      ],
      "parentProductCode": "MARACD50N",
      "reviews": {
-      "summary": "MARANTZ CD50N leverer en varm, rummelig, kraftfuld og meget musikalsk lyd med et detaljeret og balanceret stereoperspektiv. CD-afspilningen føles moden og engagerende, mens netværksfunktionerne giver nyttig alsidighed til streaming og internet-radio. Netværksopsætning, HEOS-betjening, menuer og det enkle display virker dog forældede, selv om helheden stadig er en begejstret anbefaling til lydorienterede lyttere.",
+      "summary": "MARACD50N leverer en varm, rummelig, kraftfuld og meget detaljeret lyd, som især gør CD-afspilning fornøjelig og fungerer godt i forskellige anlæg. Netværks- og streamingfunktionerne giver alsidighed, men HEOS-opsætning, app-betjening og visse tjenester kan føles langsomme, kryptiske eller ustabile. Den elegante afspiller er et fremragende valg for lydfokuserede lyttere, selv om det enkle display og de begrænsede komfortfunktioner virker gammeldags.",
       "headlines": {
-       "warm, spacious and musical sound": {
-        "sentimentAnalysis": "Anmeldelserne roser samstemmigt afspilleren for detaljeret, balanceret, rummelig og kraftfuld lyd med stor musikalitet.",
-        "simpleTitle": "Varm, rummelig og musikalsk lyd",
+       "warm, detailed and spacious sound": {
+        "sentimentAnalysis": "Lyden roses for at være varm, kraftfuld, balanceret, rummelig, detaljeret og musikalsk med tydelige stemmer og et åbent stereoperspektiv.",
+        "simpleTitle": "Varm, detaljeret og rummelig lyd",
         "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "cad7bc2e-4b3d-458a-b957-e4ae73b91244"
+        "key": "sound",
+        "groupId": "4da454e1-3879-4d4f-b488-0b1af02b8e41"
        },
-       "menus and display feel dated": {
-        "sentimentAnalysis": "Det lille, enkle display, kryptiske menuer, vanskelig betjening og en mangelfuld app får brugeroplevelsen til at virke mindre moderne end det eksklusive udtryk.",
-        "simpleTitle": "Menuer og display virker forældede",
+       "network and streaming features can be unreliable": {
+        "sentimentAnalysis": "Opsætning og betjening af HEOS kan være langsom eller vanskelig, mens Qobuz, Spotify Connect og internetradio kan gå i stå, svigte eller kræve flere forsøg.",
+        "simpleTitle": "Netværks- og streamingfunktioner kan være ustabile",
         "bias": "negative",
-        "key": "usability-display",
-        "groupId": "7d38f4ce-329c-4e7e-bb19-c4357a2f9d25"
+        "key": "network",
+        "groupId": "a2998dc7-70b2-4eff-bb9a-650bd91be44d"
        },
-       "cd playback is enjoyable and capable": {
-        "sentimentAnalysis": "CD-afspilning beskrives som god og fornøjelig, selv om en sammenligning kun finder begrænset forbedring i forhold til en ældre afspiller.",
-        "simpleTitle": "CD-afspilningen er god og kompetent",
+       "enjoyable CD playback": {
+        "sentimentAnalysis": "CD-afspilningen opleves som god og meget fornøjelig, samtidig med at afspilleren har moderne netværksfunktioner.",
+        "simpleTitle": "Behagelig CD-afspilning",
         "bias": "positive",
-        "key": "cd-playback",
-        "groupId": "0e2f5cdf-da5b-4cb3-8c3d-766091057930"
-       },
-       "network setup can be slow or difficult": {
-        "sentimentAnalysis": "Adgang til netværk og internet-radio kan tage lang tid at starte og kræve gentagne opsætningsforsøg.",
-        "simpleTitle": "Netværksopsætningen kan være langsom eller vanskelig",
-        "bias": "negative",
-        "key": "network-streaming",
-        "groupId": "9141c275-1812-427b-8b8c-558e325cb943"
-       },
-       "streaming services can be unreliable": {
-        "sentimentAnalysis": "Spotify Connect, Qobuz og den generelle app-oplevelse beskrives som præget af fastlåsninger, afbrydelser eller vanskelig betjening.",
-        "simpleTitle": "Streaming-tjenester kan være ustabile",
-        "bias": "negative",
-        "key": "network-streaming",
-        "groupId": "9141c275-1812-427b-8b8c-558e325cb943"
+        "key": "cd",
+        "groupId": "7114647b-fca2-45a5-a3c9-4e37c522accc"
        }
       },
       "grouping": {
-       "9141c275-1812-427b-8b8c-558e325cb943": {
-        "title": "Netværk og streaming",
-        "id": "9141c275-1812-427b-8b8c-558e325cb943",
-        "references": [
-         "38279a47-8590-4893-8c42-02e3afe147ec",
-         "965a1648-8170-49f3-b0ba-ec39e80744ea",
-         "d6af41df-5baa-4b71-9995-6947edd778f5",
-         "abfc22bf-428d-4d7a-9a00-67fb22a32ecc",
-         "1bdbbf69-f142-471b-90f4-2db041302843"
-        ]
-       },
-       "cad7bc2e-4b3d-458a-b957-e4ae73b91244": {
+       "4da454e1-3879-4d4f-b488-0b1af02b8e41": {
         "title": "Lydkvalitet",
-        "id": "cad7bc2e-4b3d-458a-b957-e4ae73b91244",
+        "id": "4da454e1-3879-4d4f-b488-0b1af02b8e41",
         "references": [
          "38279a47-8590-4893-8c42-02e3afe147ec",
          "2cec66c8-9b51-49a4-b90a-432580307700",
@@ -376,9 +350,9 @@
          "272a5238-01af-4bb0-89d6-f0ed95b37869"
         ]
        },
-       "7d38f4ce-329c-4e7e-bb19-c4357a2f9d25": {
-        "title": "Betjening og display",
-        "id": "7d38f4ce-329c-4e7e-bb19-c4357a2f9d25",
+       "a2998dc7-70b2-4eff-bb9a-650bd91be44d": {
+        "title": "Netværk og streaming",
+        "id": "a2998dc7-70b2-4eff-bb9a-650bd91be44d",
         "references": [
          "38279a47-8590-4893-8c42-02e3afe147ec",
          "965a1648-8170-49f3-b0ba-ec39e80744ea",
@@ -386,9 +360,9 @@
          "abfc22bf-428d-4d7a-9a00-67fb22a32ecc"
         ]
        },
-       "0e2f5cdf-da5b-4cb3-8c3d-766091057930": {
+       "7114647b-fca2-45a5-a3c9-4e37c522accc": {
         "title": "CD-afspilning",
-        "id": "0e2f5cdf-da5b-4cb3-8c3d-766091057930",
+        "id": "7114647b-fca2-45a5-a3c9-4e37c522accc",
         "references": [
          "1bdbbf69-f142-471b-90f4-2db041302843",
          "69633139-3796-49c9-9a80-5d3a3615e045"
@@ -410,8 +384,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 30. januar",
-    "deliveryDate": "2027-01-30T00:00:00Z",
+    "description": "Forventes på lager lørdag den 26. december",
+    "deliveryDate": "2026-12-26T00:00:00Z",
     "canBuyOnline": true
    }
   },
