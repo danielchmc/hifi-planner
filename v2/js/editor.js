@@ -44,6 +44,10 @@
   /* ================= product editor ================= */
   E.open = (startId) => {
     let cur = null, isNew = false, mode = 'all', showAcc = false;
+    /* Inputs and outputs per variant (2026-12-06): ioVar = the variant whose ports are shown ('' = the product's, which every variant
+       without its own uses). Its own ports are in cur.vio[<variant SKU>] = { in, out }; T() is what the port lists edit. */
+    let ioVar = '';
+    const T = () => (ioVar && cur.vio && cur.vio[ioVar]) || cur;
     const siteNew = () => { const have = new Set(cat.list.flatMap((p) => [p.sku, p.site]).filter(Boolean).map((s) => s.toUpperCase())); return (window.HP_DATA.siteNew || []).filter((s) => !have.has(s.sku.toUpperCase())); };
     const relevant = (s) => TYPE_CATS[s.type] || TYPE_CABLE[s.type];
     const modes = h('.ed-modes');
@@ -85,7 +89,7 @@
       if (cable) p.cable = cable.slice(); else p.cats = (TYPE_CATS[s.type] || []).slice();
       edit(p, true);
     }
-    function edit(p, asNew) { cur = JSON.parse(JSON.stringify(cat.clean(p))); isNew = !!asNew; if (asNew) cur.id = ''; drawList(); drawForm(); }
+    function edit(p, asNew) { cur = JSON.parse(JSON.stringify(cat.clean(p))); ioVar = ''; isNew = !!asNew; if (asNew) cur.id = ''; drawList(); drawForm(); }
     // the product page when the sync knows it, otherwise the website's search
     const siteLink = (p) => { const u = p._url || p.url; if (u) return /^https?:/.test(u) ? u : 'https://www.hifiklubben.dk' + u;
       return p.site || p.sku ? 'https://www.hifiklubben.dk/sog/?q=' + encodeURIComponent(p.site || p.sku) : ''; };
@@ -109,7 +113,7 @@
       const box = h('.ports');
       const draw = () => {
         box.textContent = '';
-        cur[side].forEach((p, i) => {
+        T()[side].forEach((p, i) => {
           const upd = () => {
             const np = P.makePort(sig.value, side, '', { label: label.value || P.SIG[sig.value].label, conn: conn.value });
             if (fresh.has(p)) fresh.add(np); else if (p.key) np.key = p.key; // an existing port keeps its key, so wires in saved drawings stay connected
@@ -118,7 +122,7 @@
             domSel.options[0].textContent = domAuto(np);
             plugSel.classList.toggle('na', !P.AUDIO.has(np.conn)); plugSel.options[0].textContent = autoTxt(np);
             if (autoSig.has(p)) autoSig.add(np); if (autoConn.has(p)) autoConn.add(np);
-            cur[side][i] = np; p = np; preview();
+            T()[side][i] = np; p = np; preview();
           };
           const label = h('input.plabel-in', { value: p.label || '', placeholder: t('as written on the product, e.g. AUX IN', 'som på produktet, fx AUX IN'), spellcheck: false,
             oninput: () => {
@@ -136,27 +140,44 @@
           const plugSel = h('select.plug', { title: t('Plug: 2× = stereo (an RCA pair, a TRS jack), 1× = mono; F = female (socket), M = male (plug). Auto = worked out from the signal and label.', 'Stik: 2× = stereo (et RCA-par, et TRS-jackstik), 1× = mono; F = hun (bøsning), M = han (stik). Auto = udledt af signal og navn.'), onchange: () => upd() },
             [['', autoTxt(p)], ['2f', '2× F stereo'], ['1f', '1× F mono'], ['2m', '2× M stereo'], ['1m', '1× M mono']].map(([v, l]) => h('option', { value: v, selected: v ? (p.g && p.ch && v === p.ch + p.g) : !(p.g && p.ch) }, l)));
           plugSel.classList.toggle('na', !P.AUDIO.has(P.conn(p.conn, p, side)));
-          const mv = (d) => () => { const j = i + d; if (j < 0 || j >= cur[side].length) return; [cur[side][i], cur[side][j]] = [cur[side][j], cur[side][i]]; draw(); preview(); };
+          const mv = (d) => () => { const j = i + d; if (j < 0 || j >= T()[side].length) return; [T()[side][i], T()[side][j]] = [T()[side][j], T()[side][i]]; draw(); preview(); };
           // digital or analogue: Auto (from what the port carries, js/ports.js) or set by hand, e.g. an RCA socket that is a coaxial input
           const domAuto = (q) => { const d = P.dom(Object.assign({}, q, { dom: null }), side); return (d ? t(P.DOM_LABEL[d].en, P.DOM_LABEL[d].da) : t('neither', 'ingen')) + ' auto'; };
           const domSel = h('select.dom', { title: t('Digital or analogue. Auto = from what the port carries (coaxial, optical, HDMI, USB… digital; line, phono, sub, speaker… analogue).', 'Digital eller analog. Auto = ud fra hvad porten fører (coaxial, optisk, HDMI, USB… digital; line, phono, sub, højttaler… analog).'), onchange: () => upd() },
             [['', domAuto(p)], ['d', t('Digital', 'Digital')], ['a', t('Analogue', 'Analog')]].map(([v, l]) => h('option', { value: v, selected: v ? p.dom === v : !(p.dom === 'd' || p.dom === 'a') }, l)));
           box.append(h('.portrow', null, label, sig, conn, plugSel, domSel, h('button.icon-btn', { onclick: mv(-1), title: t('Up', 'Op') }, icon('up', 13)), h('button.icon-btn', { onclick: mv(1), title: t('Down', 'Ned') }, icon('down', 13)),
-            h('button.icon-btn', { onclick: () => { cur[side].splice(i, 1); draw(); preview(); }, title: t('Remove', 'Fjern') }, icon('x', 13))));
+            h('button.icon-btn', { onclick: () => { T()[side].splice(i, 1); draw(); preview(); }, title: t('Remove', 'Fjern') }, icon('x', 13))));
         });
         box.append(h('button.btn.sm', { onclick: () => {
-          const last = cur[side][cur[side].length - 1], sig = last ? last.sig : side === 'in' ? 'line' : 'speaker';
+          const last = T()[side][T()[side].length - 1], sig = last ? last.sig : side === 'in' ? 'line' : 'speaker';
           const n = last && last.n ? String(last.n + 1) : ''; const np = P.makePort(sig, side, P.SIG[sig].custom ? '' : n, last ? { conn: last.conn } : {});
-          fresh.add(np); autoSig.add(np); autoConn.add(np); cur[side].push(np); draw(); preview(); } }, icon('plus', 13), side === 'in' ? t('Add input', 'Tilføj indgang') : t('Add output', 'Tilføj udgang')));
+          fresh.add(np); autoSig.add(np); autoConn.add(np); T()[side].push(np); draw(); preview(); } }, icon('plus', 13), side === 'in' ? t('Add input', 'Tilføj indgang') : t('Add output', 'Tilføj udgang')));
       };
       draw();
       return box;
     }
+    /* which ports the lists show: the product's (every variant without its own), or one variant's. "Own ports for this variant"
+       starts from a copy of the product's (same keys, so drawings keep their wires where the port is the same); "Use the product's"
+       removes them again. Only for a product with several variants. */
+    function ioVarBar() {
+      const vs = cur.vars || [];
+      if (vs.length < 2 && !Object.keys(cur.vio || {}).length) return '';
+      const own = (sku) => !!(cur.vio && cur.vio[sku]);
+      const sel = h('select.io-var', { onchange: () => { ioVar = sel.value; drawForm(); } },
+        h('option', { value: '', selected: !ioVar }, t('Product (all variants)', 'Produktet (alle varianter)')),
+        vs.map((v) => h('option', { value: v.sku, selected: ioVar === v.sku }, v.label + ' · ' + v.sku + (own(v.sku) ? t('  · own ports', '  · egne porte') : ''))),
+        Object.keys(cur.vio || {}).filter((k) => !vs.some((v) => v.sku === k)).map((k) => h('option', { value: k, selected: ioVar === k }, k + t(' · not on the website now', ' · ikke på hjemmesiden nu'))));
+      const btn = !ioVar ? null : own(ioVar)
+        ? h('button.btn.sm', { onclick: () => { delete cur.vio[ioVar]; if (!Object.keys(cur.vio).length) delete cur.vio; drawForm(); } }, icon('x', 13), t('Use the product\'s ports', 'Brug produktets porte'))
+        : h('button.btn.sm', { onclick: () => { cur.vio = cur.vio || {}; cur.vio[ioVar] = JSON.parse(JSON.stringify({ in: cur.in || [], out: cur.out || [] })); drawForm(); } }, icon('plus', 13), t('Own ports for this variant', 'Egne porte for denne variant'));
+      const n = Object.keys(cur.vio || {}).length;
+      return h('.io-varbar', null, h('span.lab', null, t('Ports for', 'Porte for')), sel, btn, n ? h('small.muted', null, n + t(n === 1 ? ' variant has its own ports' : ' variants have their own ports', n === 1 ? ' variant har egne porte' : ' varianter har egne porte')) : '');
+    }
     let prevBox;
     function preview() {
       if (!prevBox || cur.cable) return;
-      const p = Object.assign({}, cur, { img: cur.img.filter(Boolean), in: P.uniqueKeys(cur.in.map((x) => Object.assign({}, x, { key: P.slug(x.label) }))), out: P.uniqueKeys(cur.out.map((x) => Object.assign({}, x, { key: P.slug(x.label) }))) });
-      prevBox.textContent = ''; prevBox.append(HP.canvas.buildCard(p, { face: 0 }, false, 90));
+      const io = T(), p = Object.assign({}, cur, { img: cur.img.filter(Boolean), in: P.uniqueKeys(io.in.map((x) => Object.assign({}, x, { key: P.slug(x.label) }))), out: P.uniqueKeys(io.out.map((x) => Object.assign({}, x, { key: P.slug(x.label) }))) });
+      prevBox.textContent = ''; prevBox.append(HP.canvas.buildCard(p, ioVar ? { face: 0, v: ioVar } : { face: 0 }, false, 90));
     }
     function drawForm() {
       form.textContent = '';
@@ -219,6 +240,8 @@
             h('label.check', null, h('input', { type: 'checkbox', checked: !!cur.wifi, onchange(e) { cur.wifi = e.target.checked; cur.manualWireless = true; preview(); } }), icon('wifi', 14), 'WiFi'),
             cur.manualWireless ? h('small.muted', null, t('Set by hand: the sync will not change it.', 'Sat manuelt: synkroniseringen ændrer det ikke.')) : h('small.muted', null, t('The sync switches these on when the website lists Bluetooth/WiFi.', 'Synkroniseringen slår dem til, når hjemmesiden angiver Bluetooth/WiFi.'))),
           h('.lab', null, t('Inputs & outputs', 'Ind- og udgange'), cur.img[1] || cur.img[0] ? h('button.btn.sm.lab-btn', { onclick: () => peekCur(cur.img[1] ? 1 : 0) }, icon('search', 13), cur.img[1] ? t('Show rear panel', 'Vis bagpanel') : t('Show image', 'Vis billede')) : '', h('small', null, t('Pick a standard signal; the label is generated so names stay consistent across products.', 'Vælg et standardsignal; navnet genereres, så navne er ens på tværs af produkter.'))),
+          ioVarBar(),
+          ioVar && !(cur.vio && cur.vio[ioVar]) ? h('.io-same.muted.small', null, t('This variant uses the product\'s inputs and outputs (shown below).', 'Denne variant bruger produktets ind- og udgange (vist nedenfor).')) : '',
           h('.io2', null, h('div', null, h('.sublab', null, t('Inputs (left side)', 'Indgange (venstre side)')), portList('in')), h('div', null, h('.sublab', null, t('Outputs (right side)', 'Udgange (højre side)')), portList('out'))),
           h('.lab', null, t('Card preview', 'Forhåndsvisning')), (prevBox = h('.ed-preview')));
         preview();
@@ -247,8 +270,8 @@
       const specRows = Object.entries(d.spec || {}).map(([k, v]) => h('tr', null, h('th', null, k), h('td', null, v)));
       const apply = () => {
         const sug = HP.site.suggestPorts(d.spec, cur.lcats || cur.cats);
-        const go = () => { cur.in = sug.in; cur.out = sug.out; drawForm(); HP.toast(t('Suggested ports filled in. Check them against the rear panel, then Save.', 'Foreslåede porte er udfyldt. Tjek dem mod bagpanelet, og tryk Gem.')); };
-        if ((cur.in || []).length || (cur.out || []).length) HP.confirm(t('Replace the current inputs/outputs with the suggestion?', 'Erstat de nuværende ind-/udgange med forslaget?'), t('Replace', 'Erstat'), go); else go();
+        const go = () => { const io = T(); io.in = sug.in; io.out = sug.out; drawForm(); HP.toast(t('Suggested ports filled in. Check them against the rear panel, then Save.', 'Foreslåede porte er udfyldt. Tjek dem mod bagpanelet, og tryk Gem.')); };
+        if ((T().in || []).length || (T().out || []).length) HP.confirm(t('Replace the current inputs/outputs with the suggestion?', 'Erstat de nuværende ind-/udgange med forslaget?'), t('Replace', 'Erstat'), go); else go();
       };
       return h('.sitepanel', null,
         h('.sp-head', null, icon('cloud', 14), h('b', null, t('From hifiklubben.dk', 'Fra hifiklubben.dk')), h('span.muted', null, ' · ' + cur.site + ' · ' + t('read ', 'læst ') + d.t + (d.avail ? ' · ' + d.avail : ''))),
@@ -269,7 +292,7 @@
       delete out._url; delete out._type; delete out.review; // saved by an admin = checked
       if (!(+out.was > out.price)) delete out.was; else out.was = +out.was;
       if (HP.NEXT && !out.cable) { const deep = HP.catDeepest(out.cats); out.cats = deep ? HP.catChain(deep) : []; }
-      if (!out.cable) { ['in', 'out'].forEach((s) => { out[s] = P.uniqueKeys(out[s].map((x) => Object.assign({}, x, { key: x.key || P.slug(x.label) }))); }); if (!out.bt) delete out.bt; if (!out.wifi) delete out.wifi; } // keys are kept: saved drawings stay wired
+      if (!out.cable) { [out].concat(Object.values(out.vio || {})).forEach((o) => ['in', 'out'].forEach((s) => { o[s] = P.uniqueKeys((o[s] || []).map((x) => Object.assign({}, x, { key: x.key || P.slug(x.label) }))); })); if (!out.bt) delete out.bt; if (!out.wifi) delete out.wifi; } // keys are kept: saved drawings stay wired
       cat.putProduct(out); cat.rebuild(); isNew = false; cur = JSON.parse(JSON.stringify(out)); drawModes(); drawList(); drawForm(); // rebuild so the Tjek/Katalog counts and the list reflect the save at once
       if (!quiet) HP.toast(t('Saved as draft. Publish to send it to all shops.', 'Gemt som kladde. Udgiv for at sende det til alle butikker.'), { kind: 'ok' });
     }

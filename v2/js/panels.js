@@ -332,6 +332,7 @@
       return s + (p.gone ? 9 : 0) + (p.generic ? 5 : 0); // generic devices after the real products
     };
     const SYS = '@systems', sysHay = new WeakMap();
+    let nSysHits = 0; // systems after the products in a search (filter)
     const hayOf = (b) => { if (!sysHay.has(b)) sysHay.set(b, cat.sysHay(b)); return sysHay.get(b); };
     function filter() {
       hl = -1;
@@ -342,6 +343,7 @@
       const sysBase = sysAll.length ? sysAll.filter((b) => words.every((w) => hayOf(b).includes(w)) && (!bv || b.brand === bv || b.parts.some((x) => cat.get(x.id).brand === bv))) : null;
       if (group === SYS && !sysBase) group = '';
       drawChips(base, sysBase);
+      nSysHits = 0;
       if (group === SYS) {
         const so = sortSel.value, loc = (a, b) => a.localeCompare(b, 'da');
         hits = sysBase.filter((b) => (!sub || b.type === sub) && (!flags.sale || b.was > b.price)).map((b, i) => ({ sys: b, i, price: b.price,
@@ -368,6 +370,14 @@
       const so = sortSel.value, loc = (a, b) => a.localeCompare(b, 'da');
       hits.sort(so === 'pa' ? (a, b) => !!a.p.gone - !!b.p.gone || a.price - b.price : so === 'pd' ? (a, b) => !!a.p.gone - !!b.p.gone || b.price - a.price
         : so === 'name' ? (a, b) => loc(a.p.name, b.p.name) : so === 'brand' ? (a, b) => loc(a.p.brand, b.p.brand) || loc(a.p.name, b.p.name) : (a, b) => a.s - b.s || a.i - b.i);
+      // 2026-12-06: a search in all sections finds systems too, after the products (under a Systemer heading)
+      nSysHits = 0;
+      if (words.length && !group && sysBase && !flags.bt && !flags.wifi) {
+        const w = words.join(' '), sh = sysBase.filter((b) => !flags.sale || b.was > b.price)
+          .map((b, i) => ({ sys: b, i, price: b.price, s: b.sku.toLowerCase() === w ? 0 : cat.systemName(b).toLowerCase().includes(w) ? 1 : 2 }))
+          .sort(so === 'pa' ? (a, b) => a.price - b.price : so === 'pd' ? (a, b) => b.price - a.price : so === 'name' || so === 'brand' ? (a, b) => loc(cat.systemName(a.sys), cat.systemName(b.sys)) : (a, b) => a.s - b.s || a.i - b.i);
+        nSysHits = sh.length; hits = hits.concat(sh);
+      }
       shown = 0; rows = [];
       list.textContent = ''; list.scrollTop = 0;
       if (!hits.length) {
@@ -386,6 +396,7 @@
       const first = !shown;
       hits.slice(shown, shown + PER).forEach(({ p, v, sys, grp, opt }, i) => {
         const anim = (r) => { if (first && i < 12) { r.classList.add('in'); r.style.animationDelay = i * 12 + 'ms'; } };
+        if (sys && nSysHits && shown + i === hits.length - nSysHits) list.append(h('.list-sep', null, t('Systems', 'Systemer'), h('span', null, nSysHits))); // the first system after the products
         if (sys) {
           const r = systemRow(sys);
           r._add = () => C().addSystem(sys.sku); anim(r);
@@ -401,13 +412,14 @@
         const nm = grp && opt ? (C().stripLen(p.name) || p.name) + ' ' + opt.label : grp ? C().stripLen(p.name) || p.name : p.name;
         r._add = () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); HP.toast(p.brand + ' ' + nm + t(' added', ' tilføjet'), { kind: 'ok', ms: 1800 }); };
         r.addEventListener('contextmenu', (e) => rowMenu(e, p, r._add, v, vsku));
-        r.addEventListener('pointerdown', (e) => listDrag(e, nm, (x, y) => C().dropProduct(p.id, x, y, vsku), () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id), { pid: p.id, vsku }));
+        r.addEventListener('pointerdown', (e) => listDrag(e, nm, (x, y) => C().dropProduct(p.id, x, y, vsku), () => { if (onConn()) return C().setConnCable(store.selConn, p.id, vsku); C().addProductCenter(p.id, vsku); if (narrow()) Pn.drawer(false); }, (x, y) => C().dragHover(x, y, p.id, vsku), { pid: p.id, vsku }));
         list.append(r);
         rows.push({ p, r });
       });
       shown = Math.min(hits.length, shown + PER);
       const unit = group === SYS ? t('systems', 'systemer') : t('products', 'produkter');
-      count.textContent = (hits.length && shown < hits.length ? t('Showing ', 'Viser ') + shown + ' ' + t('of', 'af') + ' ' : '') + hits.length + ' ' + unit;
+      count.textContent = !nSysHits ? (hits.length && shown < hits.length ? t('Showing ', 'Viser ') + shown + ' ' + t('of', 'af') + ' ' : '') + hits.length + ' ' + unit
+        : (hits.length - nSysHits) + ' ' + unit + ' + ' + nSysHits + ' ' + t(nSysHits === 1 ? 'system' : 'systems', nSysHits === 1 ? 'system' : 'systemer'); // systems found by a search come after the products
       if (hl < 0 && search.value.trim() && hits.length) light(0);
       if (shown < hits.length) list.append(more);
       arm();
@@ -1119,7 +1131,7 @@
 
   /* ---------- replace picker ---------- */
   Pn.replacePicker = (itemId) => {
-    const it = store.item(itemId), old = cat.get(it.pid || it.k) || { cats: [], in: [], out: [], name: '?' };
+    const it = store.item(itemId), old = HP.ioOf(cat.get(it.pid || it.k), it) || { cats: [], in: [], out: [], name: '?' };
     const used = { in: [], out: [] };
     store.doc.conns.forEach((c) => { if (c.a.item === itemId) used.out.push(c.a.key); if (c.b.item === itemId) used.in.push(c.b.key); });
     const total = used.in.length + used.out.length;
@@ -1133,7 +1145,7 @@
       list.textContent = '';
       const sameAs = (p) => isCable ? plugs(p) === plugs(old) : (p.cats || []).some((x) => (old.cats || []).includes(x));
       let rows = (isCable ? cat.list.filter((p) => p.cable && !p.gone && !oldFam.includes(p)) : cat.products().filter((p) => cat.findable(p, words))).filter((p) => p.id !== old.id && words.every((w) => cat.matchWord(p, w)) && (!same.checked || sameAs(p))).map((p) => {
-        const kept = total ? used.out.filter((k) => P.mapPorts(old.out || [], p.out || [], used.out)[k]).length + used.in.filter((k) => P.mapPorts(old.in || [], p.in || [], used.in)[k]).length : 0;
+        const pv = C().pvOf(p), kept = total ? used.out.filter((k) => P.mapPorts(old.out || [], pv.out || [], used.out)[k]).length + used.in.filter((k) => P.mapPorts(old.in || [], pv.in || [], used.in)[k]).length : 0;
         return { p, kept };
       }).sort((x, y) => y.kept - x.kept);
       if (isCable) { // one row per cable, at the card's length when that cable has it

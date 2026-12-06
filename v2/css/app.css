@@ -2092,3 +2092,11 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .card-incl { display: flex; flex-direction: column; gap: 1px; padding: 7px 10px 9px; font-size: 10.5px; line-height: 1.3; }
 .card-incl .ci-h { font-size: 9px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
 .card-incl .ci-p { color: var(--fg); }
+
+/* v6.12 (2026-12-06): systems after the products in a sidebar search; the Editor's "Ports for" (inputs and outputs per variant) */
+.list-sep { display: flex; align-items: center; gap: 6px; padding: 12px 12px 5px; font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); }
+.list-sep span { font-weight: 500; letter-spacing: 0; }
+.io-varbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 2px 0 8px; }
+.io-varbar .lab { margin: 0; }
+.io-varbar select { max-width: 320px; }
+.io-same { margin: -2px 0 8px; }

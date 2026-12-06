@@ -16,18 +16,18 @@
     ['/surround/', 'Surround'], ['/tv/', 'TV'], ['@systems', 'Systemer'], ['/kabler/', 'Kabler'], ['/tilbehor/', 'Tilbehør']];
   // connections that can be filtered on, worked out from the ports
   const CONNS = [
-    ['phono', 'Phono-indgang', (p) => (p.in || []).some((x) => x.sig === 'phono')],
-    ['arc', 'HDMI ARC/eARC', (p) => (p.in || []).concat(p.out || []).some((x) => /hdmi-e?arc/.test(x.sig))],
-    ['hdmi', 'HDMI-indgang', (p) => (p.in || []).some((x) => x.sig === 'hdmi')],
-    ['opt', 'Optisk indgang', (p) => (p.in || []).some((x) => x.sig === 'optical')],
-    ['coax', 'Koaksial indgang', (p) => (p.in || []).some((x) => x.sig === 'coax')],
-    ['usb', 'USB-DAC', (p) => (p.in || []).some((x) => /^usb/.test(x.sig))],
-    ['line', 'Analog indgang', (p) => (p.in || []).some((x) => /^(line|aux|bal)$/.test(x.sig))],
-    ['xlr', 'XLR (balanceret)', (p) => (p.in || []).concat(p.out || []).some((x) => x.conn === 'xlr')],
-    ['sub', 'Sub-udgang', (p) => (p.out || []).some((x) => x.sig === 'sub')],
-    ['pre', 'Pre-out', (p) => (p.out || []).some((x) => x.sig === 'pre')],
-    ['spk', 'Højtalerudgang', (p) => (p.out || []).some((x) => x.sig === 'speaker')],
-    ['phones', 'Hovedtelefonudgang', (p) => (p.out || []).some((x) => x.sig === 'phones')]];
+    ['phono', 'Phono-indgang', (p) => HP.allPorts(p, 'in').some((x) => x.sig === 'phono')],
+    ['arc', 'HDMI ARC/eARC', (p) => HP.allPorts(p, 'in').concat(HP.allPorts(p, 'out')).some((x) => /hdmi-e?arc/.test(x.sig))],
+    ['hdmi', 'HDMI-indgang', (p) => HP.allPorts(p, 'in').some((x) => x.sig === 'hdmi')],
+    ['opt', 'Optisk indgang', (p) => HP.allPorts(p, 'in').some((x) => x.sig === 'optical')],
+    ['coax', 'Koaksial indgang', (p) => HP.allPorts(p, 'in').some((x) => x.sig === 'coax')],
+    ['usb', 'USB-DAC', (p) => HP.allPorts(p, 'in').some((x) => /^usb/.test(x.sig))],
+    ['line', 'Analog indgang', (p) => HP.allPorts(p, 'in').some((x) => /^(line|aux|bal)$/.test(x.sig))],
+    ['xlr', 'XLR (balanceret)', (p) => HP.allPorts(p, 'in').concat(HP.allPorts(p, 'out')).some((x) => x.conn === 'xlr')],
+    ['sub', 'Sub-udgang', (p) => HP.allPorts(p, 'out').some((x) => x.sig === 'sub')],
+    ['pre', 'Pre-out', (p) => HP.allPorts(p, 'out').some((x) => x.sig === 'pre')],
+    ['spk', 'Højtalerudgang', (p) => HP.allPorts(p, 'out').some((x) => x.sig === 'speaker')],
+    ['phones', 'Hovedtelefonudgang', (p) => HP.allPorts(p, 'out').some((x) => x.sig === 'phones')]];
   const CONNFN = Object.fromEntries(CONNS.map(([k, , f]) => [k, f]));
 
   // what stays between openings
@@ -322,7 +322,7 @@
   };
   // "No ports yet" is a to-do for admins: a website product that is drawn and wired (scope diagram) but has no ports yet; not
   // for accessories, cables or wireless headphones, which have none and need none
-  const needsPorts = (p) => HP.isAdmin() && p.web && p.scope === 'diagram' && !p.cable && !((p.in || []).length || (p.out || []).length) && !(/høretelefon|headset|in-ear/i.test(p.ty || '') && (p.bt || p.wifi));
+  const needsPorts = (p) => HP.isAdmin() && p.web && p.scope === 'diagram' && !p.cable && !(HP.allPorts(p, 'in').length || HP.allPorts(p, 'out').length) && !(/høretelefon|headset|in-ear/i.test(p.ty || '') && (p.bt || p.wifi));
   // a cable: one tile, its lengths as named buttons (the one searched for, else the one used last); by the metre: the price per metre
   function cableTile(p, G) {
     const k = key(p);

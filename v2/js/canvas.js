@@ -365,9 +365,9 @@
     if (it.kind === 'product') {
       const p = cat.get(it.pid);
       if (!p) return h('.card.missing', { style: { width: '210px' } }, h('.card-head', null, h('span.brand', null, t('Unknown product', 'Ukendt produkt')), h('span.name', null, it.pid)));
-      const card = buildCard(p, it);
+      const pv = HP.ioOf(p, it), card = buildCard(pv, it); // the inputs and outputs of the card's variant, if it has its own
       // the card's frame on the 20-unit grid at every card size (60–125 %), so cards line up with each other and the grid
-      { const s = cardScale(); card.style.width = Math.ceil(cardW(p) * s / GRID - 1e-6) * GRID / s + 'px'; card.style.setProperty('--pp', portStep(s) / s + 'px'); }
+      { const s = cardScale(); card.style.width = Math.ceil(cardW(pv) * s / GRID - 1e-6) * GRID / s + 'px'; card.style.setProperty('--pp', portStep(s) / s + 'px'); }
       /* Screen-only marks (2026-11-28) never change the card's size: System and Pris ændret are small flags on the top edge (not
          in the layout), and a card left out of the price list has a grey, dashed frame instead of a tag (Oversigt says why).
          None of it is printed or shown to the customer (C.sheets takes them off). */
@@ -611,7 +611,7 @@
     const [qx, qy] = liftPt(it, g.x && g.x[k] != null ? g.x[k] : side === 'in' ? 0 : g.w, y); // lifted: where the port has gone with the card
     return { x: it.x + qx, y: it.y + qy };
   }
-  const portDef = (itemId, side, key) => { const it = store.item(itemId), p = it && cat.get(it.pid); return p && (p[side] || []).find((x) => x.key === key); };
+  const portDef = (itemId, side, key) => { const it = store.item(itemId), p = it && HP.ioOf(cat.get(it.pid), it); return p && (p[side] || []).find((x) => x.key === key); };
   function connInfo(c) {
     const a = portDef(c.a.item, 'out', c.a.key), b = portDef(c.b.item, 'in', c.b.key);
     const cable = c.cable ? cat.get(c.cable) : null, ad = c.ad ? cat.get(c.ad) : null;
@@ -1364,7 +1364,7 @@
   C.autoConnect = () => {
     const d = store.doc, isP = (i) => i && i.kind === 'product' && !i.hid;
     const sel = [...store.sel].map(store.item).filter(isP), pool = sel.length >= 2 ? sel : d.items.filter(isP);
-    const devs = pool.map((i) => ({ uid: i.id, p: cat.get(i.pid) })).filter((x) => x.p && !x.p.cable && x.p.scope !== 'pricelist');
+    const devs = pool.map((i) => ({ uid: i.id, p: HP.ioOf(cat.get(i.pid), i) })).filter((x) => x.p && !x.p.cable && x.p.scope !== 'pricelist');
     if (devs.length < 2) return HP.toast(t('Put two or more products on the canvas, then they can be connected.', 'Sæt to eller flere produkter på lærredet, så kan de forbindes.'), { kind: 'warn' });
     const wires = P.autoWire(devs, d.conns.map((c) => ({ a: { uid: c.a.item, key: c.a.key }, b: { uid: c.b.item, key: c.b.key } })));
     if (!wires.length) return HP.toast(t('Nothing more to connect: no free ports fit together.', 'Intet mere at forbinde: ingen ledige porte passer sammen.'), { kind: 'warn' });
@@ -1464,6 +1464,9 @@
     return (want && vs.find((x) => x.sku === want)) || vs.find((x) => x.sku === p.sku) || vs[0];
   };
   C.variantFor = variantFor;
+  // a product as a new card of it would have it: the variant asked for (else the default one), with that variant's own ports if any
+  const pvOf = (p, vsku) => { const v = variantFor(p, vsku); return v ? HP.ioOf(p, { v: v.sku }) : p; };
+  C.pvOf = pvOf;
   // a new card's variant: a cable length without a card of its own (item.len), else the colour searched for or picked, else the
   // default variant; cable sold by the metre gets the metres last used, else 3
   function choose(it, p, vsku) {
@@ -1531,7 +1534,7 @@
   const cardSize = (p) => { const s = cardScale(); return { w: cardW(p) * s, h: (170 + Math.max((p.in || []).length, (p.out || []).length) * 17) * s }; };
   // place: exactly where asked (a drop: the seller put it there, even on top of something), or 'free': moved off anything it would cover
   C.addProduct = (pid, wx, wy, vsku, place) => {
-    const p = cat.get(pid), d = store.doc; if (!p) return null;
+    const p = pvOf(cat.get(pid), vsku), d = store.doc; if (!p) return null;
     const { w, h: hh } = cardSize(p);
     let x = wx - w / 2, y = wy - hh / 2;
     if (place === 'free') { const f = freeSpot(w, hh, x, y, { scale: cardScale() }); x = f.x; y = f.y; }
@@ -1543,7 +1546,7 @@
   // several products at once (from the Katalog): side by side, five to a row, one step for Undo; the block goes in the middle of
   // the view, or the nearest free place
   C.addProducts = (list) => {
-    const d = store.doc, s = cardScale(), ps = list.map((x) => ({ p: cat.get(x.id), v: x.v })).filter((x) => x.p);
+    const d = store.doc, s = cardScale(), ps = list.map((x) => ({ p: pvOf(cat.get(x.id), x.v), v: x.v })).filter((x) => x.p);
     if (!ps.length) return [];
     const W = (x) => cardW(x.p) * s, H = (x) => (170 + Math.max((x.p.in || []).length, (x.p.out || []).length) * 17) * s, G = 60 * s, rows = [];
     for (let i = 0; i < ps.length; i += 5) rows.push(ps.slice(i, i + 5));
@@ -1573,7 +1576,7 @@
   };
   C.addProductCenter = (pid, vsku) => {
     if (store.doc.ci) return C.startStamp(pid);
-    const p = cat.get(pid); if (!p) return null;
+    const p = pvOf(cat.get(pid), vsku); if (!p) return null;
     const { w, h: hh } = cardSize(p), s = cardScale(), sel = [...store.sel].map((id) => store.item(id)).filter((i) => i && i.kind === 'product' && !i.hid);
     let px, py, page = null, row;
     if (sel.length) {
@@ -1607,7 +1610,7 @@
     }
     return null;
   };
-  const portOf = (pe) => { const it = portItem(pe), p = it && cat.get(it.pid); return p && ((pe.dataset.side === 'out' ? p.out : p.in) || []).find((x) => x.key === pe.dataset.key); };
+  const portOf = (pe) => { const it = portItem(pe), p = it && HP.ioOf(cat.get(it.pid), it); return p && ((pe.dataset.side === 'out' ? p.out : p.in) || []).find((x) => x.key === pe.dataset.key); };
   let dropCtx = null, tipEl = null;
   function dropTip(pe, np, q) {
     if (!pe) { if (tipEl) tipEl.remove(); tipEl = null; return; }
@@ -1643,7 +1646,7 @@
   }
   // place product pid beside the card of port element pe and wire it to that port (when a port of it fits)
   C.addConnected = (pid, pe, vsku) => {
-    const p = cat.get(pid), T = portItem(pe), tp = portOf(pe); if (!p || !T || !tp) return null;
+    const p = pvOf(cat.get(pid), vsku), T = portItem(pe), tp = portOf(pe); if (!p || !T || !tp) return null;
     const side = pe.dataset.side, q = P.matchPort(tp, side, p), d = store.doc, s = cardScale(), gT = measure(T);
     const it = { id: HP.uid(), kind: 'product', pid, x: T.x, y: T.y, face: 0 };
     choose(it, p, vsku);
@@ -1686,8 +1689,8 @@
     for (const [dx, dy] of R) { const c = look(cx + dx, cy + dy); if (c) return c; }
     return null;
   };
-  C.dragHover = (cx, cy, pid) => {
-    const p = pid && cat.get(pid), conn = p && p.cable ? wireAt(cx, cy) : null;
+  C.dragHover = (cx, cy, pid, vsku) => {
+    const p = pid && pvOf(cat.get(pid), vsku), conn = p && p.cable ? wireAt(cx, cy) : null;
     const port = cx == null ? (clearPortDrop(), null) : portDrop(cx, cy, p); // over a port: place beside and wire, not replace
     hoverPort = port;
     const el = cx == null || store.doc.ci || conn || port ? null : cardAt(cx, cy);
@@ -1702,7 +1705,7 @@
      bubble. Not for cables (they go on a wire) or in CI mode (a mark is placed). C.dragGhostMove says whether the copy is shown. */
   let dragG = null, hoverPort = null;
   C.dragGhost = (pid, vsku) => {
-    const p = cat.get(pid);
+    const p = pvOf(cat.get(pid), vsku);
     C.dragGhostEnd(true);
     if (!p || p.cable || store.doc.ci) return null;
     const s = cardScale(), it = { id: '_ghost', kind: 'product', pid, x: 0, y: 0, face: 0 }; choose(it, p, vsku);
@@ -1774,7 +1777,7 @@
       { action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   };
   C.dropProduct = (pid, cx, cy, vsku) => {
-    const p = cat.get(pid) || {}, r = vp.getBoundingClientRect(), conn = p.cable ? wireAt(cx, cy) : null;
+    const p = pvOf(cat.get(pid), vsku) || {}, r = vp.getBoundingClientRect(), conn = p.cable ? wireAt(cx, cy) : null;
     const pe = conn || p.cable || store.doc.ci || !((p.in || []).length || (p.out || []).length) ? null : portAt(cx, cy), el = conn || pe ? null : cardAt(cx, cy);
     C.dragHover(null);
     if (conn) return C.setConnCable(conn.id, pid, vsku);
@@ -1795,7 +1798,7 @@
     const r = vp.getBoundingClientRect();
     if (cx != null && (cx < r.left || cx > r.right || cy < r.top || cy > r.bottom)) return null;
     const devs = [];
-    b.parts.forEach((x) => { const p = cat.get(x.id); if (p) for (let i = 0; i < x.qty; i++) devs.push({ uid: HP.uid(), p, v: x.v }); });
+    b.parts.forEach((x) => { const p = pvOf(cat.get(x.id), x.v); if (p) for (let i = 0; i < x.qty; i++) devs.push({ uid: HP.uid(), p, v: x.v }); });
     if (!devs.length) return null;
     const wires = HP.ports.autoWire(devs.filter((x) => x.p.scope !== 'pricelist'));
     // column = longest chain of wires leading into the card (sources 0, amplifier 1, speakers 2…)
@@ -1897,7 +1900,7 @@
   C.replaceItem = (id, pid) => {
     const d = store.doc, it = store.item(id);
     if (it.kind === 'mark') return C.replaceMarks(it.k, pid);
-    const oldP = cat.get(it.pid) || {}, newP = cat.get(pid);
+    const oldP = HP.ioOf(cat.get(it.pid), it) || {}, newP = pvOf(cat.get(pid));
     if (!newP || it.pid === pid) return;
     const used = { in: [], out: [] };
     d.conns.forEach((c) => { if (c.a.item === id) used.out.push(c.a.key); if (c.b.item === id) used.in.push(c.b.key); });
@@ -2115,7 +2118,28 @@
   };
   C.setCardScale = (s, commit) => { store.doc.cardScale = Math.round(clamp(s, 0.4, 1.6) * 100) / 100; geom.clear(); if (commit) store.commit(); else render(); };
   C.flip = (id) => { const it = store.item(id), p = it && cat.get(it.pid), n = HP.imagesOf(p, it).length; if (p && n > 1) { it.face = ((it.face || 0) + 1) % n; store.commit(); } };
-  C.setVariant = (id, sku) => { const it = store.item(id); if (!it) return; if (sku) it.v = sku; else delete it.v; it.face = 0; store.commit(); };
+  /* a card's variant: when the new variant has other inputs/outputs (2026-12-06), its wires move to the matching ports, as when a
+     product is replaced (P.mapPorts); a wire with no matching port is removed, and the message says so (Undo brings it back) */
+  C.setVariant = (id, sku) => {
+    const it = store.item(id), p = it && cat.get(it.pid); if (!it) return;
+    const before = HP.ioOf(p, it);
+    if (sku) it.v = sku; else delete it.v; it.face = 0;
+    const after = HP.ioOf(p, it);
+    let kept = 0, lost = 0;
+    if (p && before !== after) {
+      const d = store.doc, used = { in: [], out: [] };
+      d.conns.forEach((c) => { if (c.a.item === id) used.out.push(c.a.key); if (c.b.item === id) used.in.push(c.b.key); });
+      const mo = P.mapPorts(before.out || [], after.out || [], used.out), mi = P.mapPorts(before.in || [], after.in || [], used.in);
+      d.conns = d.conns.filter((c) => {
+        if (c.a.item === id) { if (!mo[c.a.key]) { lost++; return false; } c.a.key = mo[c.a.key]; kept++; }
+        if (c.b.item === id) { if (!mi[c.b.key]) { lost++; return false; } c.b.key = mi[c.b.key]; kept++; }
+        return true;
+      });
+    }
+    store.commit();
+    if (lost) HP.toast(t('This variant has other inputs/outputs: ', 'Denne variant har andre ind- og udgange: ') + t(kept + ' connection(s) kept, ' + lost + ' removed (no matching port).', kept + ' forbindelse(r) bevaret, ' + lost + ' fjernet (ingen matchende port).'),
+      { kind: 'warn', ms: 7000, action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
+  };
   // how a card shows its variants: 'dots' when every variant is its own colour; 'pill-colour' when they are colours but some look
   // alike (Ask and Valnød are both wood); 'pill' when they are not colours at all (TV sizes, amplifier models, cable lengths)
   C.varStyle = (p) => {

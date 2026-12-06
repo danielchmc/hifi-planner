@@ -100,6 +100,21 @@
   };
   // a colour (item.v) or, for a cable on a wire, a length (item.len): price, label ('3 m') and page of that variant
   HP.variantOf = (p, item) => (item && item.v && p && (p.vars || []).find((x) => x.sku === item.v)) || (item && item.len && p && (p.lens || []).find((x) => x.sku === item.len)) || null;
+  /* Inputs and outputs per variant (2026-12-06): a variant can have its own ports, p.vio = { <variant SKU>: { in: [...], out: [...] } }
+     (set in the Editor; HiFi Planner's own data, not the website's, so the hourly sync keeps it). HP.ioOf(p, item) is the product as
+     that card's variant has it: the same product, with that variant's inputs and outputs. Without own ports it is p itself. */
+  const ioViews = new WeakMap();
+  HP.ioOf = (p, item) => {
+    if (!p || !p.vio) return p;
+    const v = HP.variantOf(p, item), io = v && p.vio[v.sku];
+    if (!io) return p;
+    let m = ioViews.get(p); if (!m) ioViews.set(p, (m = new Map()));
+    let x = m.get(v.sku);
+    if (!x || x._io !== io) { x = Object.create(p); x.in = io.in || []; x.out = io.out || []; Object.defineProperty(x, '_io', { value: io }); m.set(v.sku, x); }
+    return x;
+  };
+  // every port the product has in any variant (for filters: "has a phono input" if one of its variants has)
+  HP.allPorts = (p, side) => ((p && p[side]) || []).concat(...Object.values((p && p.vio) || {}).map((io) => io[side] || []));
   HP.imagesOf = (p, item) => { const imgs = ((p && p.img) || []).slice(), v = HP.variantOf(p, item); if (v && v.img) imgs[0] = v.img; return imgs.filter(Boolean); };
   HP.priceOf = (p, item) => { const v = HP.variantOf(p, item); return v ? { price: v.price, was: v.was || 0, label: v.label } : { price: p.price || 0, was: p.was > p.price ? p.was : 0, label: '' }; };
   HP.esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -369,9 +384,9 @@
     cat.list.forEach((p) => {
       cat.byId[p.id] = p;
       // connectors from the strict list (old values such as 'coax', 'sub' or plain 'usb' are mapped; see js/ports.js)
-      if (HP.ports) ['in', 'out'].forEach((side) => (p[side] || []).forEach((x) => { x.conn = HP.ports.conn(x.conn, x, side); }));
+      if (HP.ports) ['in', 'out'].forEach((side) => [p].concat(Object.values(p.vio || {})).forEach((o) => (o[side] || []).forEach((x) => { x.conn = HP.ports.conn(x.conn, x, side); })));
       if (HP.ports && p.cable) { const e = HP.ports.cableEnds(p); if (e) p._ends = e; }
-      p._hay = [p.brand, p.name, p.sku, p.site || '', ...(p._ends || []).map((c) => (HP.ports.CONNECTORS[c] || c) + ' ' + c), ...(p.vars || []).map((v) => v.sku + ' ' + v.label + ' ' + (v.key || '')), ...(p.cats || []), ...(p.in || []).map((x) => x.label), ...(p.out || []).map((x) => x.label),
+      p._hay = [p.brand, p.name, p.sku, p.site || '', ...(p._ends || []).map((c) => (HP.ports.CONNECTORS[c] || c) + ' ' + c), ...(p.vars || []).map((v) => v.sku + ' ' + v.label + ' ' + (v.key || '')), ...(p.cats || []), ...HP.allPorts(p, 'in').map((x) => x.label), ...HP.allPorts(p, 'out').map((x) => x.label),
         p.bt ? 'bluetooth bt' : '', p.wifi ? 'wifi wi-fi' : '', p.ct || '', p.kw || '', (p.cats || []).join(' ').replace(/Receivers/g, 'Recievers')].join(' ').toLowerCase();
     });
     const tb = (DATA.templates || []).filter((t) => !d.delTemplates.includes(t.id)).map((t) => d.templates[t.id] || t);
@@ -561,7 +576,7 @@
      the hourly build. Products without a link keep them in "frozen". Same format as tools/own-split.js writes. */
   HP.toOwn = (p, prev) => {
     const o = {};
-    ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'cable', 'ends', 'eg', 'ech', 'dom', 'bt', 'wifi', 'manualWireless', 'review', 'auto'].forEach((k) => { if (p[k] !== undefined && p[k] !== null) o[k] = p[k]; });
+    ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'vio', 'cable', 'ends', 'eg', 'ech', 'dom', 'bt', 'wifi', 'manualWireless', 'review', 'auto'].forEach((k) => { if (p[k] !== undefined && p[k] !== null) o[k] = p[k]; });
     o.cats = (prev && prev.cats) || p.lcats || (DATA.categories ? [] : p.cats) || []; // today's (legacy) categories: the build's fallback
     const deep = DATA.categories ? HP.catDeepest(p.cats) : '';
     if (deep && deep !== p.wc) o.cat = deep; // a category chosen by hand (differs from the website's)

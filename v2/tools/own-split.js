@@ -28,7 +28,7 @@ const products = read(path.join(APP, 'data', 'products.js'), 'products') || [];
 const listing = fs.readFileSync(path.join(APP, 'mirror', 'listing.jsonl'), 'utf8').split(/\r?\n/).filter((l) => l.trim()).map((l) => JSON.parse(l));
 const match = matcher(sellable(listing));
 
-const OWN = ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'cable', 'cats', 'bt', 'wifi', 'manualWireless', 'review', 'auto'];
+const OWN = ['id', 'brand', 'name', 'sku', 'img', 'in', 'out', 'vio', 'cable', 'cats', 'bt', 'wifi', 'manualWireless', 'review', 'auto'];
 const WEB = ['price', 'was', 'vars', 'url', 'site', 'gone'];
 const R = { linked: 0, frozen: 0, how: {} };
 const own = products.map((p) => {

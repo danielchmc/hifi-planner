@@ -605,3 +605,16 @@ A website bundle with parts that are not in the app catalogue (sold only inside 
 - **Canvas**: adding the system places and wires the parts we have, the extra card goes in the row underneath, and the message says so.
 - **Price list, customer page, BC**: one line at the bundle price, marked System, with all the parts underneath. Delete a part and the cards are priced one by one; the extra card then shows "Ingen pris".
 - **It shrinks by itself**: when a part gets a product card (the website lists it, or we add it with ports), the next build draws and wires it, and it leaves the extra card.
+
+## Inputs and outputs per variant (2026-12-06)
+
+A variant can have its own inputs and outputs (a model with or without DAB, a version with an extra input). They are HiFi Planner's own data, so the hourly sync keeps them.
+
+- **Data**: `p.vio = { <variant SKU>: { in: [...], out: [...] } }`, beside the product's own `in`/`out`, which every variant without its own uses. Stored in `data/own.js` (Publish, `HP.toOwn`) and copied into the catalogue by `tools/catalog-build.js`.
+- **Editor**: for a product with several variants, *Porte for* chooses whose ports the lists show: the product's (all variants) or one variant's. *Egne porte for denne variant* starts from a copy of the product's (same port keys, so drawings keep their wires where the port is the same); *Brug produktets porte* removes them again. The preview shows that variant.
+- **Canvas**: `HP.ioOf(p, item)` is the product as the card's variant has it; the card, its ports, wires, dropping onto a port, Forbind automatisk, systems and Udskift all use it. Changing a card's variant moves its wires to the matching ports of the new variant (as Udskift does); a wire with no matching port is removed, and the message says how many, with Undo.
+- **Filters** (Katalog: Phono-indgang, Sub-udgang…) and search count a port that any variant has (`HP.allPorts`).
+
+## Systems in the product search (2026-12-06)
+
+A search in all sections (no section chosen, no Bluetooth/WiFi filter) also finds systems, after the products under a *Systemer* heading. The count reads "12 produkter + 3 systemer". Choosing the Systemer section still shows systems only.
