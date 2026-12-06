@@ -21,7 +21,7 @@
    "7c2287d9-90da-4abb-b7e3-767fb121654f",
    "d1053e1a-af8c-40e6-9c2f-8237c8cc5892"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 214406,
@@ -57,7 +57,6 @@
     "id": 214408,
     "displayName": "Sort",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
     "productCode": "ESSWMSB1BK",
     "ean": "5706957016174",
     "priceDetails": {
@@ -99,12 +98,11 @@
      "productCode": "ESSWMSB1BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -133,27 +131,20 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Beslaget giver en praktisk mulighed for at montere en soundbar på et tv-vægbeslag og har nyttig universel kompatibilitet samt god service. Konceptet er lovende og giver en ryddelig og immersiv opsætning. Sikker fastgørelse er dog stadig en bekymring, da nogle installationer sidder løst eller er for korte til et pålideligt hold.",
+   "summary": "ESSWMSB1 giver en praktisk mulighed for at montere en soundbar på et tv, og det alsidige design fungerer med visse vægbeslag. Monteringen sidder dog ikke altid sikkert, og flere anmeldelser nævner løs pasform, vaklen eller utilstrækkelig fastgørelse. Lydkvaliteten får kun lidt direkte ros, mens den markante forskel i lydstyrke mellem musik og tale er en tydelig ulempe.",
    "headlines": {
-    "loose or insufficient fastening": {
-     "sentimentAnalysis": "Flere installationer opleves som ustabile på grund af for kort fastgørelse, vaklen eller en soundbar, der sidder løst, når tv'et flyttes.",
-     "simpleTitle": "Løs eller utilstrækkelig fastgørelse",
+    "the attachment can feel loose and wobbly": {
+     "sentimentAnalysis": "Monteringsløsningen er alsidig, men fastgørelsen kan være for kort, løs eller ustabil, så soundbaren bevæger sig sammen med tv'et.",
+     "simpleTitle": "Beslaget kan føles løst og ustabilt",
      "bias": "negative",
-     "key": "wall_mounting",
-     "groupId": "ac183a0c-39db-4418-9226-ee2731266b3f"
-    },
-    "convenient soundbar mounting solution": {
-     "sentimentAnalysis": "Beslaget værdsættes for at gøre det muligt at montere en soundbar på et tv-vægbeslag og for dets universelle design.",
-     "simpleTitle": "Praktisk løsning til montering af soundbar",
-     "bias": "positive",
-     "key": "wall_mounting",
-     "groupId": "ac183a0c-39db-4418-9226-ee2731266b3f"
+     "key": "mounting_fit",
+     "groupId": "950c633c-cdb5-4641-ace2-d2618a786307"
     }
    },
    "grouping": {
-    "ac183a0c-39db-4418-9226-ee2731266b3f": {
-     "title": "Vægmontering",
-     "id": "ac183a0c-39db-4418-9226-ee2731266b3f",
+    "950c633c-cdb5-4641-ace2-d2618a786307": {
+     "title": "Montering og pasform",
+     "id": "950c633c-cdb5-4641-ace2-d2618a786307",
      "references": [
       "d9fca1c1-58e9-411b-b43f-a08564457d76",
       "fa398185-55aa-4bbe-bbff-05da7f65ed3b",

@@ -120,7 +120,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 305,
+     "availableQuantity": 284,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -150,45 +150,52 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette er et nyttigt og effektivt vinylplejesæt med børster og tilbehør, der generelt gør det, de skal. Rengøringsværktøjerne hjælper med at reducere støv og statisk elektricitet, mens sættet understøtter vedligeholdelse af plader, nål og pladespiller. Den sammenrullede slipmat kan være frustrerende langsom eller umulig at få flad, og flere anmeldelser synes, at sættet er dyrt i forhold til kvaliteten.",
+   "summary": "Dette er et omfattende vinylplejesæt, som generelt fungerer godt til rengøring af plader, reduktion af statisk elektricitet samt vedligeholdelse af nål og pladespiller. Børsterne er effektive, og sættet kan forbedre gengivelsen, mens den medfølgende måtte virker vellavet for nogle brugere. Flere købere stiller dog spørgsmålstegn ved værdien for pengene, og den sammenrullede måtte kan være længe om at blive flad eller forblive ubrugelig; en pladebørste kritiseres også for at være for hård.",
    "headlines": {
-    "a practical and effective maintenance kit": {
-     "sentimentAnalysis": "Sættet anses for komplet, effektivt og nyttigt til vedligeholdelse af plader og pladespillere.",
-     "simpleTitle": "Et praktisk og effektivt vedligeholdelsessæt",
+    "the kit covers essential vinyl-care tasks": {
+     "sentimentAnalysis": "Sættet opfattes som omfattende og velegnet til vedligeholdelse af plader, nål og pladespiller.",
+     "simpleTitle": "Sættet dækker de vigtigste vinylplejeopgaver",
      "bias": "positive",
-     "key": "maintenance",
-     "groupId": "26a6a5d5-8d09-4c25-80d3-89d9764c4b89"
+     "key": "kit_effectiveness",
+     "groupId": "163dcc3f-ea95-4692-9bbf-9b2666ceb4da"
     },
-    "the kit feels expensive for its quality": {
-     "sentimentAnalysis": "Flere anmeldelser opfatter købet som overpriset eller skuffende i forhold til forventninger og kvalitet.",
-     "simpleTitle": "Sættet virker dyrt i forhold til kvaliteten",
-     "bias": "negative",
-     "key": "value",
-     "groupId": "14f2c691-dc6b-4550-a815-2fc2faa5c200"
-    },
-    "brushes work effectively": {
-     "sentimentAnalysis": "Børsterne beskrives som nødvendige og effektive til de tilsigtede rengøringsopgaver.",
+    "the brushes work effectively": {
+     "sentimentAnalysis": "De medfølgende børster anses for nyttige og effektive til de tilsigtede rengøringsopgaver.",
      "simpleTitle": "Børsterne fungerer effektivt",
      "bias": "positive",
-     "key": "brushes",
-     "groupId": "3191ccea-a3cd-427a-8709-281bba95c98c"
+     "key": "kit_effectiveness",
+     "groupId": "163dcc3f-ea95-4692-9bbf-9b2666ceb4da"
     },
-    "the slipmat is difficult to flatten": {
-     "sentimentAnalysis": "To anmeldelser kritiserer, at den sammenrullede slipmat tager lang tid eller er umulig at få flad, hvilket påvirker pladens stabilitet.",
-     "simpleTitle": "Slipmatten er svær at få flad",
+    "the kit is expensive for its quality": {
+     "sentimentAnalysis": "Flere købere mener, at prisen er for høj i forhold til den oplevede kvalitet eller deres forventninger.",
+     "simpleTitle": "Sættet er dyrt i forhold til kvaliteten",
      "bias": "negative",
-     "key": "slipmat",
-     "groupId": "df723a2b-98f4-4bde-a251-486eee0ac80e"
+     "key": "value_price",
+     "groupId": "c438b689-537d-40ab-ae33-bb7ea9acd67a"
+    },
+    "the mat feels well made": {
+     "sentimentAnalysis": "Den medfølgende måtte beskrives som vellavet og solid.",
+     "simpleTitle": "Måtten virker vellavet",
+     "bias": "positive",
+     "key": "turntable_mat",
+     "groupId": "10411917-7e7c-46c4-a7fd-b08f7ddf7ae6"
+    },
+    "the mat is difficult to flatten": {
+     "sentimentAnalysis": "Den sammenrullede måtte kan være meget længe om at blive flad, så pladerne ikke ligger korrekt på pladespilleren.",
+     "simpleTitle": "Måtten er svær at gøre flad",
+     "bias": "negative",
+     "key": "turntable_mat",
+     "groupId": "10411917-7e7c-46c4-a7fd-b08f7ddf7ae6"
     }
    },
    "grouping": {
-    "26a6a5d5-8d09-4c25-80d3-89d9764c4b89": {
-     "title": "Vedligeholdelse af plader og pladespiller",
-     "id": "26a6a5d5-8d09-4c25-80d3-89d9764c4b89",
+    "163dcc3f-ea95-4692-9bbf-9b2666ceb4da": {
+     "title": "Sættets effektivitet",
+     "id": "163dcc3f-ea95-4692-9bbf-9b2666ceb4da",
      "references": [
       "7730a1f1-4294-4c80-8230-79c31f7aacb0",
       "6fc4a774-0528-4c57-94b5-5a0d57a71f9f",
-      "19007947-675f-45f9-bab8-fb99d9999609",
+      "19007947-675f-45f9-bab8-fb99d999960e",
       "d5cf1682-b204-427f-a204-9bf547ffad3d",
       "84a08460-d8be-41ca-b1e4-222cce2082ee",
       "afe1b7f1-6fdd-4004-aca2-f803af2d686c",
@@ -198,32 +205,24 @@
       "310ad9e9-fa98-4301-9a57-d7cee6df3eb6"
      ]
     },
-    "14f2c691-dc6b-4550-a815-2fc2faa5c200": {
+    "10411917-7e7c-46c4-a7fd-b08f7ddf7ae6": {
+     "title": "Pladespillermåtte",
+     "id": "10411917-7e7c-46c4-a7fd-b08f7ddf7ae6",
+     "references": [
+      "d5cf1682-b204-427f-a204-9bf547ffad3d",
+      "0a96d8bc-fabc-4c70-937e-bbf03f881a30",
+      "f6f748aa-4fbd-4ba7-a8f1-252381d2d70b",
+      "56bb30bd-57de-4d05-888c-fbe892436177"
+     ]
+    },
+    "c438b689-537d-40ab-ae33-bb7ea9acd67a": {
      "title": "Værdi for pengene",
-     "id": "14f2c691-dc6b-4550-a815-2fc2faa5c200",
+     "id": "c438b689-537d-40ab-ae33-bb7ea9acd67a",
      "references": [
       "17f0d1cf-4e41-44d8-a08b-425d0aa14256",
       "82707e28-53f9-48f3-a5c2-e41480352067",
       "9f35db50-3750-43ae-8658-14e1a7196f69",
       "78c21c1a-b71f-41bb-9ecd-92cfc07e8db6"
-     ]
-    },
-    "df723a2b-98f4-4bde-a251-486eee0ac80e": {
-     "title": "Slipmat",
-     "id": "df723a2b-98f4-4bde-a251-486eee0ac80e",
-     "references": [
-      "d5cf1682-b204-427f-a204-9bf547ffad3d",
-      "0a96d8bc-fabc-4c70-937e-bbf03f881a30",
-      "56bb30bd-57de-4d05-888c-fbe892436177"
-     ]
-    },
-    "3191ccea-a3cd-427a-8709-281bba95c98c": {
-     "title": "Rengøringsbørster",
-     "id": "3191ccea-a3cd-427a-8709-281bba95c98c",
-     "references": [
-      "6fc4a774-0528-4c57-94b5-5a0d57a71f9f",
-      "f6f748aa-4fbd-4ba7-a8f1-252381d2d70b",
-      "56bb30bd-57de-4d05-888c-fbe892436177"
      ]
     }
    },

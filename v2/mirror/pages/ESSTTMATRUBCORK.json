@@ -134,7 +134,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 334,
+     "availableQuantity": 233,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -183,43 +183,36 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTMATRUBCORK er en vellidt slipmat, der fungerer pålideligt med pladespillere og giver en solid fornemmelse af høj kvalitet. Korkmaterialet dæmper effektivt og kan reducere statisk støj, så lyden opleves varmere, tungere og mere omsluttende. Den statiske kontrol er dog ikke helt konsekvent, da nogle plader bliver særligt statiske ved første afspilning.",
+   "summary": "Denne slipmat fungerer godt som en opgradering til pladespilleren og giver effektiv dæmpning samt en mere solid og punchy lyd. Måtten kan reducere statisk støj og give en varmere, tungere gengivelse. Den antistatiske ydeevne er dog blandet, da nogle plader bliver mærkbart statiske ved første afspilning.",
    "headlines": {
-    "effective damping improves playback": {
-     "sentimentAnalysis": "Korkmåtten roses for mærkbart at reducere vibrationer og give effektiv dæmpning under afspilning.",
-     "simpleTitle": "Effektiv dæmpning forbedrer afspilningen",
+    "effective damping": {
+     "sentimentAnalysis": "Slipmatten roses for effektiv dæmpning af vibrationer og uønsket resonans.",
+     "simpleTitle": "Effektiv dæmpning",
      "bias": "positive",
      "key": "damping",
-     "groupId": "a7af3eb6-c4fc-48da-9689-a47f6471dfd2"
+     "groupId": "7fcabc1a-5b6d-4b15-8780-276482bc11e0"
     },
-    "static noise is reduced": {
-     "sentimentAnalysis": "Måtten kan reducere statisk støj, men den antistatiske effekt beskrives ikke som fuldstændig.",
-     "simpleTitle": "Statisk støj reduceres",
-     "bias": "positive",
-     "key": "static_reduction",
-     "groupId": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d"
-    },
-    "some records remain highly static": {
-     "sentimentAnalysis": "Den statiske kontrol har begrænsninger: Nogle plader bliver meget statiske ved første afspilning, og måtten er ikke fuldstændig antistatisk.",
-     "simpleTitle": "Nogle plader forbliver meget statiske",
+    "incomplete antistatic protection": {
+     "sentimentAnalysis": "Den antistatiske ydeevne kritiseres for at være ufuldstændig, da statisk elektricitet bliver tilbage eller opstår ved første afspilning.",
+     "simpleTitle": "Ufuldstændig antistatisk beskyttelse",
      "bias": "negative",
-     "key": "static_issue",
-     "groupId": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d"
+     "key": "antistatic",
+     "groupId": "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d"
     }
    },
    "grouping": {
-    "7ea2345b-1dff-4dd8-878b-7cd7dd20010d": {
-     "title": "Statisk kontrol",
-     "id": "7ea2345b-1dff-4dd8-878b-7cd7dd20010d",
+    "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d": {
+     "title": "Antistatisk ydeevne",
+     "id": "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d",
      "references": [
       "0eeec714-cdbf-49ea-9344-762695673a6e",
       "400e7e21-7537-4861-ac5a-96bd081a5012",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
     },
-    "a7af3eb6-c4fc-48da-9689-a47f6471dfd2": {
+    "7fcabc1a-5b6d-4b15-8780-276482bc11e0": {
      "title": "Dæmpning",
-     "id": "a7af3eb6-c4fc-48da-9689-a47f6471dfd2",
+     "id": "7fcabc1a-5b6d-4b15-8780-276482bc11e0",
      "references": [
       "c8b7f004-8281-4817-8b31-d5e30237526e",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"

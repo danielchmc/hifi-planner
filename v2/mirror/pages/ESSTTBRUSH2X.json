@@ -44,10 +44,10 @@
     "ESSTTBRUSHSTYLUS3X",
     "ESSTTBRUSHSTYLUS1X",
     "ESSTTMATLEATHERX",
+    "ESSTTMATCORKX",
     "ESSTTBRUSH3X",
     "AQASRECORDBRUSHX",
-    "ESSTTVINYLKIT200X",
-    "ESSTTMATCORKX"
+    "ESSTTVINYLKIT200X"
    ],
    "isOutlet": "false"
   },
@@ -120,7 +120,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 59,
+     "availableQuantity": 17,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -144,58 +144,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denne praktiske pladebørste roses bredt for at gøre sit arbejde effektivt, hurtigt fjerne støv fra vinyl og holde pladerne klar til afspilning. Børsten er generelt nem at bruge og giver god værdi for pengene, mens velholdte plader understøtter en varm, klar og medrivende lytteoplevelse. Enkelte anmeldelser kritiserer det uhåndterlige design, mens én anmeldelse fortæller, at børsterne kan ridse pladerne og lyde skarpt under brug.",
+   "summary": "ESSTTBRUSH2X er en praktisk og effektiv pladebørste, der hurtigt fjerner støv og hjælper med at holde vinyl ren før afspilning. De fine børster og fløjlsstriben virker skånsomme og passer også til ældre pladesamlinger, så en varm og knitre-fattig lytteoplevelse kan begynde. Enkelte detaljer i design og håndtering kan forbedres, men den samlede funktion og værdi er meget overbevisende.",
    "headlines": {
-    "effectively removes dust from records": {
-     "sentimentAnalysis": "Børsten roses for hurtigt at fjerne støv og holde vinylen ren før afspilning.",
-     "simpleTitle": "Fjerner effektivt støv fra plader",
+    "quickly removes dust from records": {
+     "sentimentAnalysis": "Børsten roses for at fjerne støv direkte og grundigt fra plader.",
+     "simpleTitle": "Fjerner hurtigt støv fra plader",
      "bias": "positive",
-     "key": "cleaning_effectiveness",
-     "groupId": "3fdf25ef-8c22-4766-a73c-42956e5f7921"
+     "key": "dust-removal",
+     "groupId": "fbe1df06-4cfe-4188-a686-11402680142a"
     },
-    "the design feels awkward to handle": {
-     "sentimentAnalysis": "Flere anmeldelser synes, at det fysiske design eller håndteringen er mindre praktisk, selv om børsten fungerer tilfredsstillende.",
-     "simpleTitle": "Designet er uhåndterligt",
-     "bias": "negative",
-     "key": "awkward_design",
-     "groupId": "94708eac-4bb7-4043-97ab-e113a388b029"
+    "gentle and suitable for vinyl care": {
+     "sentimentAnalysis": "Børsten anses for sikker til vinyl og nyttig til regelmæssig pladepleje.",
+     "simpleTitle": "Skånsom og velegnet til vinylpleje",
+     "bias": "positive",
+     "key": "vinyl-care",
+     "groupId": "fbe1df06-4cfe-4188-a686-11402680142a"
+    },
+    "two-row bristles and velvet strip work well": {
+     "sentimentAnalysis": "Børstens konstruktion vurderes som effektiv, fordi børsterne og fløjlen udfører deres rengøringsopgave.",
+     "simpleTitle": "To rækker børster og fløjlsstribe fungerer godt",
+     "bias": "positive",
+     "key": "brush-effectiveness",
+     "groupId": "5d99970b-ee35-4c0a-afce-381912883ec7"
     }
    },
    "grouping": {
-    "3fdf25ef-8c22-4766-a73c-42956e5f7921": {
-     "title": "Rengøringseffekt",
-     "id": "3fdf25ef-8c22-4766-a73c-42956e5f7921",
+    "fbe1df06-4cfe-4188-a686-11402680142a": {
+     "title": "Støvfjernelse og rengøring",
+     "id": "fbe1df06-4cfe-4188-a686-11402680142a",
      "references": [
+      "6a7f460a-5b49-47ce-9b6e-fce3ddefc874",
       "f7fd5359-cbac-44bc-bf36-978da594c3bd",
-      "07535321-69b3-420d-9f41-1df70556e77f",
+      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0",
       "3e6cb399-db00-4ff5-976e-7c7d005d438b",
       "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
-      "ee1619b7-3707-4432-be66-245bfba34346",
       "093f9726-d462-43da-8535-54172da5b42a",
-      "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
-      "eabec193-0600-41d5-9881-d1772cf28e62",
-      "a753d7c3-7979-4c1c-93cc-d5168f82ce87"
+      "eabec193-0600-41d5-9881-d1772cf28e62"
      ]
     },
-    "94708eac-4bb7-4043-97ab-e113a388b029": {
-     "title": "Design og håndtering",
-     "id": "94708eac-4bb7-4043-97ab-e113a388b029",
+    "5d99970b-ee35-4c0a-afce-381912883ec7": {
+     "title": "Børstedesign og konstruktion",
+     "id": "5d99970b-ee35-4c0a-afce-381912883ec7",
      "references": [
-      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
-      "61dbe3fc-fba9-410d-9761-2226d8067ee3",
-      "7ab86473-8560-4d3f-bee7-10a443e2b3e9"
+      "f7fd5359-cbac-44bc-bf36-978da594c3bd",
+      "6108745d-c44f-4f45-b3e4-01379ba7bc0c"
      ]
     }
    },
-   "rating": 4.45360824742268,
-   "count": 97,
-   "reviewCount": 35,
+   "rating": 4.44444444444444,
+   "count": 99,
+   "reviewCount": 36,
    "distribution": {
     "1": 2,
     "2": 0,
-    "3": 11,
+    "3": 12,
     "4": 23,
-    "5": 61
+    "5": 62
    }
   },
   "brandName": "Essentials",

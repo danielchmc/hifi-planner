@@ -109,7 +109,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
+     "numberOfStoresExperience": 7,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -137,93 +137,76 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette alsidige og attraktive sæt gør opsætning og vedligeholdelse af pladespilleren nemmere med nyttige værktøjer til præcis nåletryk, justering og pladepleje. Det varme trædesign, de solide materialer og de praktiske børster giver lytteområdet et eksklusivt præg. Samlet føles sættet som en fyldig og medrivende opgradering, selv om den høje pladestabilisator, upålidelige batterier og børster, der taber hår, kan dæmpe begejstringen.",
+   "summary": "Et flot og praktisk vinylplejesæt, der gør opsætning og vedligeholdelse af pladespilleren lettere, med varm træfinish og nyttige børster, vægte og justeringsværktøjer. Nåletryksmåleren og opsætningstilbehøret er generelt enkelt og effektivt, mens børsterne er praktiske, og sættet samlet set føles gennemført og eksklusivt. Den høje pladestabilisator er den største designfejl, fordi støvlåget ikke kan lukkes, og nogle batterier til vægten ankommer afladede eller lækkede.",
    "headlines": {
-    "useful, easy-to-use maintenance tools": {
-     "sentimentAnalysis": "Sættet anses for funktionelt, effektivt og nyttigt til opsætning og løbende pleje af pladespilleren.",
-     "simpleTitle": "Nyttige og brugervenlige vedligeholdelsesværktøjer",
+    "useful, effective setup and maintenance tools": {
+     "sentimentAnalysis": "Sættet opleves som nyttigt, funktionelt og let at bruge til opsætning og vedligeholdelse.",
+     "simpleTitle": "Nyttige og effektive værktøjer til opsætning og vedligeholdelse",
      "bias": "positive",
-     "key": "usability_maintenance",
-     "groupId": "e53fb6e0-008c-4a51-9230-155a85f86a7d"
+     "key": "usability",
+     "groupId": "c37c8f82-64d9-44c3-83aa-a1a11815cd67"
     },
-    "warm, attractive wood design": {
-     "sentimentAnalysis": "Træfinishen og den klassiske stil roses gentagne gange som attraktiv og behagelig.",
-     "simpleTitle": "Varmt og attraktivt trædesign",
+    "attractive wooden styling and quality feel": {
+     "sentimentAnalysis": "Trædesignet er flot, og materialer samt finish føles af høj kvalitet.",
+     "simpleTitle": "Flot trædesign og høj kvalitetsfølelse",
      "bias": "positive",
-     "key": "design_materials",
-     "groupId": "25faf346-eef8-47ab-aca9-8cba6e830421"
+     "key": "design",
+     "groupId": "f90c38d5-2588-44d4-96b9-edd139c531b7"
     },
-    "brushes feel good and are practical": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver børsterne som nyttige, nemme at håndtere eller særligt gode.",
-     "simpleTitle": "Børsterne føles gode og er praktiske",
+    "convenient and effective brushes": {
+     "sentimentAnalysis": "Børsterne opleves som nyttige, nemme at håndtere og velegnede til regelmæssig pladepleje.",
+     "simpleTitle": "Praktiske og effektive børster",
      "bias": "positive",
      "key": "brushes",
-     "groupId": "1479432b-bced-4d3f-bf69-898e776bd560"
+     "groupId": "7b5fd4a4-6189-4d40-815d-2bad5cd5f79d"
     },
-    "tracking-force scale is precise and easy to use": {
-     "sentimentAnalysis": "Vægten værdsættes for at gøre justering af nåletrykket nemmere og være enkel i daglig brug.",
-     "simpleTitle": "Nåletryksvægten er præcis og nem at bruge",
-     "bias": "positive",
-     "key": "scale_batteries",
-     "groupId": "100e43c6-11bb-4e14-9f07-82852366176f"
-    },
-    "battery and instructions issues affect the scale": {
-     "sentimentAnalysis": "Lækkede eller afladte batterier samt manglende instruktioner skaber unødvendige problemer ved første brug.",
-     "simpleTitle": "Batteri- og instruktionsproblemer påvirker vægten",
+    "the record weight prevents the dust cover from closing": {
+     "sentimentAnalysis": "Stabilisatoren er for høj til nogle pladespillere, så støvlåget ikke kan lukkes, og der tiltrækkes støv under afspilning.",
+     "simpleTitle": "Pladevægten forhindrer støvlåget i at lukke",
      "bias": "negative",
-     "key": "scale_batteries",
-     "groupId": "100e43c6-11bb-4e14-9f07-82852366176f"
+     "key": "record_weight",
+     "groupId": "142bf896-082c-4b10-bf06-b305c3162f92"
     },
-    "record stabilizer is too tall for some dust covers": {
-     "sentimentAnalysis": "Stabilisatoren kan ikke bruges med støvlåget lukket på visse pladespillere, hvilket skaber en tilbagevendende designmæssig ulempe.",
-     "simpleTitle": "Pladestabilisatoren er for høj til visse støvlåg",
+    "scale batteries can arrive drained or leaked": {
+     "sentimentAnalysis": "De medfølgende batterier til vægten beskrives som afladede eller lækkede ved levering.",
+     "simpleTitle": "Vægtens batterier kan være afladede eller lækkede ved levering",
      "bias": "negative",
-     "key": "record_stabilizer",
-     "groupId": "cdae72fa-471c-425b-9ed3-0ba91fb076fe"
-    },
-    "brushes can shed hairs and create static": {
-     "sentimentAnalysis": "Børsternes funktion kritiseres, fordi statisk elektricitet og hårtab svækker tilliden til rengøring af plader og nål.",
-     "simpleTitle": "Børsterne kan tabe hår og skabe statisk elektricitet",
-     "bias": "negative",
-     "key": "brushes",
-     "groupId": "1479432b-bced-4d3f-bf69-898e776bd560"
+     "key": "needle_scale",
+     "groupId": "474816b6-4624-4d4b-996b-d5076625a345"
     }
    },
    "grouping": {
-    "e53fb6e0-008c-4a51-9230-155a85f86a7d": {
-     "title": "Brug og vedligeholdelse",
-     "id": "e53fb6e0-008c-4a51-9230-155a85f86a7d",
+    "f90c38d5-2588-44d4-96b9-edd139c531b7": {
+     "title": "Design og materialer",
+     "id": "f90c38d5-2588-44d4-96b9-edd139c531b7",
+     "references": [
+      "e1f64f2c-e9a0-4041-a974-c03f78b17200",
+      "74993b03-1463-47fb-b65d-c68aaa45fa4b",
+      "4ec2b46b-725f-488f-a4ac-82c1c6d5800d",
+      "bc4d834b-af36-42a7-983b-97dacf86aad1",
+      "2dcd7d3b-6a9f-440f-b62e-7bf6512de25a",
+      "b0d52d15-1cab-4ac8-a3d1-254a71b77a91",
+      "d4f36492-a2f0-4946-b6dc-c5aa1729e578",
+      "60eba85b-f93a-43e9-922f-c88f5f10183d"
+     ]
+    },
+    "c37c8f82-64d9-44c3-83aa-a1a11815cd67": {
+     "title": "Brugervenlighed og funktionalitet",
+     "id": "c37c8f82-64d9-44c3-83aa-a1a11815cd67",
      "references": [
       "463ec118-dc68-4b6e-8657-481be1cf8216",
-      "bc4d834b-af36-42a7-983b-97dacf86aad1",
       "86a20387-6609-485e-8c27-ab2e4d4fbbcd",
       "f62cc1b1-884d-46b2-a471-eed0ef0662b6",
       "2dcd7d3b-6a9f-440f-b62e-7bf6512de25a",
       "b73bb17a-5ce1-4327-a44c-1e46b77b5da9",
       "b6f96893-cf72-4278-b792-df2cdc5e88ed",
       "23ffbbca-8953-4b59-be6d-eb3248e1274e",
-      "23cbaa0f-dbce-4071-9f4f-e97c067b2bf0",
-      "60eba85b-f93a-43e9-922f-c88f5f10183d"
+      "23cbaa0f-dbce-4071-9f4f-e97c067b2bf0"
      ]
     },
-    "25faf346-eef8-47ab-aca9-8cba6e830421": {
-     "title": "Design og materialer",
-     "id": "25faf346-eef8-47ab-aca9-8cba6e830421",
-     "references": [
-      "e1f64f2c-e9a0-4041-a974-c03f78b17200",
-      "74993b03-1463-47fb-b65d-c68aaa45fa4b",
-      "4ec2b46b-725f-488f-a4ac-82c1c6d5800d",
-      "38c77d64-a3d1-40b9-b978-298ccd5643e7",
-      "bc4d834b-af36-42a7-983b-97dacf86aad1",
-      "2dcd7d3b-6a9f-440f-b62e-7bf6512de25a",
-      "d4f36492-a2f0-4946-b6dc-c5aa1729e578",
-      "b0d52d15-1cab-4ac8-a3d1-254a71b77a91",
-      "60eba85b-f93a-43e9-922f-c88f5f10183d"
-     ]
-    },
-    "1479432b-bced-4d3f-bf69-898e776bd560": {
-     "title": "Børstekvalitet",
-     "id": "1479432b-bced-4d3f-bf69-898e776bd560",
+    "7b5fd4a4-6189-4d40-815d-2bad5cd5f79d": {
+     "title": "Børster",
+     "id": "7b5fd4a4-6189-4d40-815d-2bad5cd5f79d",
      "references": [
       "dce54d24-d7c8-465d-a280-6aeb4f7f3f24",
       "463ec118-dc68-4b6e-8657-481be1cf8216",
@@ -234,12 +217,11 @@
       "60eba85b-f93a-43e9-922f-c88f5f10183d"
      ]
     },
-    "100e43c6-11bb-4e14-9f07-82852366176f": {
+    "474816b6-4624-4d4b-996b-d5076625a345": {
      "title": "Nåletryksvægt",
-     "id": "100e43c6-11bb-4e14-9f07-82852366176f",
+     "id": "474816b6-4624-4d4b-996b-d5076625a345",
      "references": [
       "463ec118-dc68-4b6e-8657-481be1cf8216",
-      "c1e1aaf3-d820-4260-9d67-ac9f844a24bc",
       "86a20387-6609-485e-8c27-ab2e4d4fbbcd",
       "2dcd7d3b-6a9f-440f-b62e-7bf6512de25a",
       "f4cbbe09-fabe-471c-9ab3-01d19b20a2c1",
@@ -247,9 +229,9 @@
       "60eba85b-f93a-43e9-922f-c88f5f10183d"
      ]
     },
-    "cdae72fa-471c-425b-9ed3-0ba91fb076fe": {
-     "title": "Pladestabilisator",
-     "id": "cdae72fa-471c-425b-9ed3-0ba91fb076fe",
+    "142bf896-082c-4b10-bf06-b305c3162f92": {
+     "title": "Pladevægte og støvlåg",
+     "id": "142bf896-082c-4b10-bf06-b305c3162f92",
      "references": [
       "4ec2b46b-725f-488f-a4ac-82c1c6d5800d",
       "850130ff-8d6c-4139-b176-158e9ce1eb7b",

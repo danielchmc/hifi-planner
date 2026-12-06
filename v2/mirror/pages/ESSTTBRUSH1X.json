@@ -120,7 +120,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
+     "numberOfStoresExperience": 15,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -145,55 +145,39 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En enkel og praktisk pladebørste, der pålideligt fjerner støv og holder vinyl ren. Det kompakte og handy design bliver rost, mens produktet er enkelt og ikke tilbyder meget mere end den forventede børstefunktion. Regelmæssig brug understøtter en ren, varm, punchy og medrivende lytteoplevelse.",
+   "summary": "En praktisk og veldesignet børste, der gør vinylpleje enkel og effektiv. Støvfjernelsen er pålidelig og giver en varm fornemmelse af klassisk pladepleje, mens afspilningen forbliver ren og kontant. Det kompakte format og den enkle betjening gør børsten til et lille, medrivende must-have til velholdte plader.",
    "headlines": {
-    "reliable dust removal": {
-     "sentimentAnalysis": "Børsten udfører sin kerneopgave effektivt, fjerner støv fra plader og fungerer som forventet.",
-     "simpleTitle": "Pålidelig støvfjernelse",
+    "effective dust removal": {
+     "sentimentAnalysis": "Børsten beskrives konsekvent som god til kerneopgaven, nemlig at fjerne støv fra plader og understøtte vinylpleje.",
+     "simpleTitle": "Effektiv støvfjernelse",
      "bias": "positive",
-     "key": "dust-cleaning",
-     "groupId": "a8dea87c-12f4-44b9-97d9-a571372f94e8"
+     "key": "dust_cleaning",
+     "groupId": "6ceff143-6432-480a-b498-1b85f2ae4dde"
     },
     "compact and convenient handling": {
-     "sentimentAnalysis": "Det kompakte format og den enkle håndtering gør børsten nem at opbevare og bruge.",
+     "sentimentAnalysis": "Det lille, håndterbare format og det enkle design gør børsten praktisk at bruge.",
      "simpleTitle": "Kompakt og praktisk håndtering",
      "bias": "positive",
-     "key": "usability-design",
-     "groupId": "ec859d16-3da0-4f28-975d-b704cdb98b94"
-    },
-    "useful antistatic record care": {
-     "sentimentAnalysis": "Børsten værdsættes som en traditionel måde at fjerne støv og statisk elektricitet fra vinylplader på.",
-     "simpleTitle": "Nyttig antistatisk pladepleje",
-     "bias": "positive",
-     "key": "antistatic-vinyl-care",
-     "groupId": "58cac560-d4a1-41ba-ac00-bd7ccde46687"
+     "key": "ease_of_use",
+     "groupId": "8a47157c-7f39-486a-bae8-4ca097d29e0f"
     }
    },
    "grouping": {
-    "a8dea87c-12f4-44b9-97d9-a571372f94e8": {
+    "6ceff143-6432-480a-b498-1b85f2ae4dde": {
      "title": "Støvfjernelse",
-     "id": "a8dea87c-12f4-44b9-97d9-a571372f94e8",
+     "id": "6ceff143-6432-480a-b498-1b85f2ae4dde",
      "references": [
       "f3983641-2c63-4a0b-8ba4-1341da4cda27",
       "46b4ff88-0bb9-438b-96c0-0ac0915b9edd",
-      "7521af39-d3e5-4faf-9208-46ee0f5984f2",
-      "074ce040-62e7-46e1-a9a6-f34d2602065e",
-      "5e956c65-6b7a-4767-bbb3-7617e934cbfa",
-      "5500d8e3-f93f-4d85-893e-fa50d00aa2b9",
-      "83e6dfd6-1994-4bde-af21-23c5a9051f10",
-      "63edafa5-71c7-4abb-9d23-87c41e8214ce",
-      "711fa5bd-433a-4d1b-8251-5ef1ec6aa081",
+      "01008835-f63b-4e41-a789-b8e05cc3d009",
       "8305551b-aad0-4282-902e-bdd2d0d2f5f6",
       "010d5574-ae42-4c33-864b-0fd7b882256c",
-      "30258252-0886-448a-9890-8fa44f9a0087",
-      "c1393ff7-580f-4033-b765-b22445837347",
-      "217a6b22-e468-4619-b284-5a7f6c7f1254",
-      "6cb8cba7-adc8-487b-8e6f-31e462626bef"
+      "30258252-0886-448a-9890-8fa44f9a0087"
      ]
     },
-    "ec859d16-3da0-4f28-975d-b704cdb98b94": {
-     "title": "Brugervenlighed og design",
-     "id": "ec859d16-3da0-4f28-975d-b704cdb98b94",
+    "8a47157c-7f39-486a-bae8-4ca097d29e0f": {
+     "title": "Brugervenlighed",
+     "id": "8a47157c-7f39-486a-bae8-4ca097d29e0f",
      "references": [
       "1b454edb-ae55-4aa3-9382-f05c067bd69c",
       "7521af39-d3e5-4faf-9208-46ee0f5984f2",
@@ -201,25 +185,17 @@
       "217a6b22-e468-4619-b284-5a7f6c7f1254",
       "60cccc58-d733-4100-b819-2cea1235c07e"
      ]
-    },
-    "58cac560-d4a1-41ba-ac00-bd7ccde46687": {
-     "title": "Antistatisk vinylpleje",
-     "id": "58cac560-d4a1-41ba-ac00-bd7ccde46687",
-     "references": [
-      "01008835-f63b-4e41-a789-b8e05cc3d009",
-      "30258252-0886-448a-9890-8fa44f9a0087"
-     ]
     }
    },
-   "rating": 4.5631067961165,
-   "count": 103,
+   "rating": 4.57142857142857,
+   "count": 105,
    "reviewCount": 31,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 11,
     "4": 23,
-    "5": 69
+    "5": 71
    }
   },
   "brandName": "Essentials",
