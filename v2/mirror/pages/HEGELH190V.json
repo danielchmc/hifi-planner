@@ -267,7 +267,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
+     "numberOfStoresExperience": 6,
      "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -321,34 +321,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "HEGEL H190V leverer en særdeles klar, detaljeret og medrivende gengivelse med varm musikalitet, åben rummelighed og imponerende instrumentadskillelse. Stram, slagkraftig og præcis bas kombineres med masser af effekt til at drive krævende højttalere og fremhæve nye dimensioner i indspilninger. Det stærke forhold mellem pris og ydelse gør forstærkeren yderst anbefalelsesværdig trods den høje pris og lejlighedsvise problemer med systemintegration.",
+   "summary": "Hegel H190V roses bredt for sin klare, detaljerede og meget musikalske lyd, der kombinerer en neutral, åben gengivelse med en slagkraftig, kontrolleret bas og stærk forstærkereffekt. Instrumentadskillelse, vokaler og krævende højttalere håndteres sikkert, mens indspilninger gengives med imponerende præcision. Forstærkeren anses for at give fremragende værdi trods den høje pris, selv om bassen kan kræve lidt volumen, og én anmeldelse nævner en konflikt med den infrarøde styring.",
    "headlines": {
-    "clear, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den klare, detaljerede og neutral-musikalske gengivelse med et åbent, luftigt og bredt lydbillede samt tydelig adskillelse af instrumenter og stemmer.",
-     "simpleTitle": "Klar, detaljeret og rummelig lyd",
+    "open, neutral and immersive presentation": {
+     "sentimentAnalysis": "Gengivelsen beskrives som dimensionel, neutral, åben, luftig og bred.",
+     "simpleTitle": "Åben, neutral og medrivende gengivelse",
      "bias": "positive",
-     "key": "clear_detailed_spacious",
-     "groupId": "4b1ab59c-8bdb-4fdd-85b8-f1bd064e2968"
+     "key": "open-neutral-presentation",
+     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
     },
-    "powerful, tight and punchy bass": {
-     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som kraftfuld og slagkraftig med stram, præcis bas, der stadig imponerer ved lavere lydstyrke.",
-     "simpleTitle": "Kraftfuld, stram og slagkraftig bas",
+    "clear, detailed and well-separated sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den rene, detaljerede gengivelse, den gode instrumentadskillelse og de klare vokaler.",
+     "simpleTitle": "Klar, detaljeret lyd med god instrumentadskillelse",
      "bias": "positive",
-     "key": "powerful_punchy_bass",
-     "groupId": "4b1ab59c-8bdb-4fdd-85b8-f1bd064e2968"
+     "key": "clear-detailed-sound",
+     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
     },
-    "excellent value for performance": {
-     "sentimentAnalysis": "Trods den høje pris anses forstærkeren for pengene værd og muligvis som et af Hegels stærkeste tilbud målt på pris og ydelse.",
-     "simpleTitle": "Fremragende pris-ydeevne",
+    "punchy and controlled bass": {
+     "sentimentAnalysis": "Forstærkeren roses for sin fyldige, stramme og slagkraftige bas, også ved lavere lydstyrke.",
+     "simpleTitle": "Slagkraftig og kontrolleret bas",
      "bias": "positive",
-     "key": "excellent_value",
-     "groupId": "6b2761f4-8ec3-4386-a52a-cb58908b2d5f"
+     "key": "punchy-bass",
+     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
+    },
+    "excellent value despite the high price": {
+     "sentimentAnalysis": "Forstærkeren anses for pengene værd trods den relativt høje pris og særligt stærk på pris/ydelse.",
+     "simpleTitle": "Fremragende værdi trods den høje pris",
+     "bias": "positive",
+     "key": "excellent-value",
+     "groupId": "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a"
     }
    },
    "grouping": {
-    "4b1ab59c-8bdb-4fdd-85b8-f1bd064e2968": {
+    "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba": {
      "title": "Lydkvalitet",
-     "id": "4b1ab59c-8bdb-4fdd-85b8-f1bd064e2968",
+     "id": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba",
      "references": [
       "4dbc6f9d-cba3-4874-82b7-3b24e95f8894",
       "c64dd4d9-95e4-4a95-9a81-01eb5cd4101c",
@@ -356,13 +363,12 @@
       "7106affe-d767-4d6b-ab17-15504655d95f",
       "6506f82f-9b02-417d-b451-918a50bcfcda",
       "0764d389-726f-488d-bd93-98e5eb53a958",
-      "78d82cef-4d9e-4c90-8edd-929f9efdc92e",
-      "4b00b6b6-e370-435c-a52d-80f959aef3fd"
+      "78d82cef-4d9e-4c90-8edd-929f9efdc92e"
      ]
     },
-    "6b2761f4-8ec3-4386-a52a-cb58908b2d5f": {
-     "title": "Pris og værdi",
-     "id": "6b2761f4-8ec3-4386-a52a-cb58908b2d5f",
+    "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a": {
+     "title": "Værdi for pengene",
+     "id": "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a",
      "references": [
       "7106affe-d767-4d6b-ab17-15504655d95f",
       "0764d389-726f-488d-bd93-98e5eb53a958"

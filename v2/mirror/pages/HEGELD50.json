@@ -119,7 +119,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -200,15 +200,53 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
+   "summary": "Hegel D50 betragtes som en fremragende DAC, der giver en markant forbedring af både musik- og filmgengivelse. Lyden beskrives som varm, klar, detaljeret og omsluttende med dybere bas, mere naturlige vokaler, bedre instrumentadskillelse og et bredere lydbillede. Hegel D50 leverer også en tydeligt hørbar opgradering i forhold til HD30 og øger lytteglæden på tværs af mange musikgenrer.",
+   "headlines": {
+    "a wider, clearer and more detailed soundstage": {
+     "sentimentAnalysis": "D50 åbner gengivelsen og afslører flere detaljer med særligt klare vokaler og et fast forankret, meget detaljeret musikalsk lydbillede.",
+     "simpleTitle": "Et bredere, klarere og mere detaljeret lydbillede",
+     "bias": "positive",
+     "key": "soundstage-detail",
+     "groupId": "bac8c398-a7e6-44f3-81c6-3b98945a2165"
+    },
+    "a major improvement over the previous DAC": {
+     "sentimentAnalysis": "D50 opleves som en klar og gennemgribende opgradering i forhold til HD30 og giver en umiddelbart hørbar større lytteglæde.",
+     "simpleTitle": "En markant forbedring i forhold til den tidligere DAC",
+     "bias": "positive",
+     "key": "dac-upgrade",
+     "groupId": "32130e49-2c0b-4d2f-b865-0567701139c0"
+    }
+   },
+   "grouping": {
+    "bac8c398-a7e6-44f3-81c6-3b98945a2165": {
+     "title": "Lydkvalitet",
+     "id": "bac8c398-a7e6-44f3-81c6-3b98945a2165",
+     "references": [
+      "1298ac7b-f411-41f5-a9e1-db049a2f3c1c",
+      "01f52d82-785b-4b05-9de4-e35f553d9df2",
+      "0bc685ce-4d38-41e0-b08d-71a16bd1ae26",
+      "856b6341-0902-4cab-a5a4-93302f0967c7",
+      "a153ee66-7b07-4b33-bdd2-9447a6a2d966"
+     ]
+    },
+    "32130e49-2c0b-4d2f-b865-0567701139c0": {
+     "title": "Opgradering fra tidligere DAC",
+     "id": "32130e49-2c0b-4d2f-b865-0567701139c0",
+     "references": [
+      "0bc685ce-4d38-41e0-b08d-71a16bd1ae26",
+      "044ca662-024d-451c-8071-d4ed545d9a88"
+     ]
+    }
+   },
    "rating": 5,
-   "count": 6,
-   "reviewCount": 5,
+   "count": 8,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 6
+    "5": 8
    }
   },
   "brandName": "Hegel",
