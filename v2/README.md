@@ -623,3 +623,7 @@ A search in all sections (no section chosen, no Bluetooth/WiFi filter) also find
 
 - Centre and Auto-centre go by the cards that are shown: a card hidden in Oversigt does not count towards the system's size or place. It still moves along with the others, so when it is shown again it is where it was beside them.
 - A hidden card (display none) is never measured: nothing is kept for it, and it is measured again when it is shown. Before, a card measured while hidden kept a size of 0 and every port at its corner, so its wires hung from the wrong place once it was shown, most often after Auto-centre had moved it.
+
+## Cards left out of the price list, on the customer's page and the print (2026-12-06)
+
+The planner shows a card left out of the price list (Ikke i pris) with a grey, dashed frame, which used to be dropped on the customer's page and the print. Now `C.sheets` (used by both) gives such a card a dashed frame, a faded picture and a tag on the top edge, "Ikke med i tilbuddet" / "Not part of this proposal", in the proposal's language. The tag sits outside the card's layout, so the ports and wires stay where they are.

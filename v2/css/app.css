@@ -2100,3 +2100,9 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .io-varbar .lab { margin: 0; }
 .io-varbar select { max-width: 320px; }
 .io-same { margin: -2px 0 8px; }
+
+/* v6.13 (2026-12-06): a card left out of the price list, on the customer's page and the print: dashed frame, faded picture and a
+   "Ikke med i tilbuddet" tag on the top edge (absolutely placed: the card keeps its size, so the wires stay on the ports) */
+.card.np-out { border-style: dashed; border-color: #6a6e75; }
+.card.np-out .card-img img { opacity: .55; }
+.np-note { position: absolute; top: -9px; right: 14px; z-index: 2; height: 16px; line-height: 14px; padding: 0 6px; background: #fff; border: 1px dashed #6a6e75; color: #44474e; font: 600 8.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }

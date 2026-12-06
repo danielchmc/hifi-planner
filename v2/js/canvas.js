@@ -2394,7 +2394,10 @@
       // screen-only marks inside a card (SYSTEM, UDGÅET, AUTO, not priced) are hidden, not removed: the card keeps its exact size,
       // so its ports stay where the wires (drawn on screen) end. Everything else that is screen-only is removed.
       clone.querySelectorAll('.no-print').forEach((e) => { if (e.closest('.item.k-product, .item.k-mark')) e.style.visibility = 'hidden'; else e.remove(); });
-      clone.querySelectorAll('.card.np').forEach((e) => e.classList.remove('np')); // the grey frame of a card left out of the price list is the seller's only
+      // a card left out of the price list (2026-12-06): the seller's grey frame goes, and the customer's page and the print say it
+      // in words instead, so nobody takes every product in the drawing for part of the proposal (a dashed frame and a tag on the top
+      // edge, outside the card's layout, so the ports and wires stay where they are)
+      clone.querySelectorAll('.card.np').forEach((e) => { e.classList.remove('np'); e.classList.add('np-out'); e.append(h('span.np-note', null, t('Not part of this proposal', 'Ikke med i tilbuddet'))); });
       out.push(h('.sheet.' + (port ? 'port' : 'land'), { style: { width: mm[0] + 'mm', height: mm[1] + 'mm' } }, clone));
     }
     return { sheets: out, mm: [210, 297] }; // mm: the cover's size (always portrait)
