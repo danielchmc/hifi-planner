@@ -531,7 +531,7 @@
       el.style.left = it.x + 'px'; el.style.top = it.y + 'px';
       if (it.kind === 'product') { const s = cardScale(); el.style.transform = s !== 1 ? 'scale(' + s + ')' : ''; }
       el.classList.toggle('sel', store.sel.has(it.id));
-      el.classList.toggle('hid', !!it.hid); // hidden in Oversigt: not drawn, not printed, not priced
+      if (el.classList.contains('hid') !== !!it.hid) { el.classList.toggle('hid', !!it.hid); geom.delete(it.id); } // hidden in Oversigt: not drawn, not printed, not priced (measured again when shown)
     });
     for (const [id, el] of els) if (!seen.has(id)) { el.remove(); els.delete(id); geom.delete(id); }
     // cards that are new on the canvas fade in: a few at a time (added, pasted, a system), not a whole drawing being opened
@@ -543,6 +543,9 @@
   function measure(it) {
     let g = geom.get(it.id);
     const el = els.get(it.id);
+    // 2026-12-06: a card that is not laid out (hidden in Oversigt: display none) has no size or port places to measure. Nothing
+    // is kept for it, so it is measured properly once it is shown again (its wires used to hang from the card's corner).
+    if (!g && el && !el.offsetWidth && !el.offsetHeight) return { w: 0, h: 0, p: {}, x: {} };
     if (!g && el) {
       const lifted = el.style.scale || el.style.rotate || el.style.translate, keep = lifted && [el.style.translate, el.style.rotate, el.style.scale];
       if (lifted) { el.style.translate = el.style.rotate = el.style.scale = ''; } // measured flat, not while lifted
@@ -959,10 +962,12 @@
      null when there is nothing to centre or the system is bigger than a page (then centring means nothing). 2026-12-04: the dock's
      Centre button shows a dot when the system is off centre, and Auto-centre (HP.prefs autoCenter) centres it after every change. */
   C.centerOffset = () => {
-    const d = store.doc, movable = d.items.filter((i) => GUIDE_KIND[i.kind] && !(i.kind === 'plan' && i.lock));
-    if (!movable.length) return null;
+    // 2026-12-06: cards hidden in Oversigt do not count towards the system's size and place, but move along with it, so one shown
+    // again is where it was beside the others
+    const d = store.doc, movable = d.items.filter((i) => GUIDE_KIND[i.kind] && !(i.kind === 'plan' && i.lock)), shown = movable.filter((i) => !i.hid);
+    if (!shown.length) return null;
     let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity;
-    movable.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); });
+    shown.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); });
     const pg = Math.max(0, Math.min(d.pages - 1, pageAt((L + R) / 2))), pr = pageRect(pg);
     const w = R - L, hgt = B - T, fits = w <= pr.w && hgt <= pr.h;
     let dx = snapGrid(pr.x + (pr.w - w) / 2 - L), dy = snapGrid(pr.y + (pr.h - hgt) / 2 - T);

@@ -618,3 +618,8 @@ A variant can have its own inputs and outputs (a model with or without DAB, a ve
 ## Systems in the product search (2026-12-06)
 
 A search in all sections (no section chosen, no Bluetooth/WiFi filter) also finds systems, after the products under a *Systemer* heading. The count reads "12 produkter + 3 systemer". Choosing the Systemer section still shows systems only.
+
+## Hidden cards and centring (2026-12-06)
+
+- Centre and Auto-centre go by the cards that are shown: a card hidden in Oversigt does not count towards the system's size or place. It still moves along with the others, so when it is shown again it is where it was beside them.
+- A hidden card (display none) is never measured: nothing is kept for it, and it is measured again when it is shown. Before, a card measured while hidden kept a size of 0 and every port at its corner, so its wires hung from the wrong place once it was shown, most often after Auto-centre had moved it.
