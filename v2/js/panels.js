@@ -522,6 +522,9 @@
       { label: t('Language', 'Sprog'), icon: 'globe', note: (HP.LANGS.find((x) => x[0] === HP.lang()) || [])[1], fn: () => Pn.langMenu() },
       { label: dark ? t('Light theme', 'Lyst tema') : t('Dark theme', 'Mørkt tema'), icon: dark ? 'sun' : 'moon', key: 'F1', fn: Pn.toggleTheme },
       { label: t('Settings', 'Indstillinger'), icon: 'gear', fn: Pn.settings },
+      'sep',
+      // back to the start of the login screen (the shop number): the same as Skift butik, after Gem / Gem ikke for unsaved work
+      { label: t('Log out', 'Log ud'), icon: 'logout', fn: Pn.logout },
     ].filter(Boolean);
   };
   // the language list, opened from "Sprog" in the seller's menu (or ⋯ on tablets); each language in its own name. The page reloads
@@ -715,10 +718,12 @@
   }
 
   /* ---------- card size relative to the A4 page ---------- */
+  const STEPS = [0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.25, 1.4, 1.6];
+  // one step smaller (-1) or larger (1) on the card-size steps (the dock's − and +, the stepper)
+  Pn.scaleStep = (d) => { const cur = store.doc.cardScale || 1, i = STEPS.findIndex((s) => s >= cur - 0.001), j = HP.clamp((STEPS[i] > cur + 0.001 && d < 0 ? i : i + d), 0, STEPS.length - 1); HP.canvas.setCardScale(STEPS[j], true); };
+  Pn.scaleBounds = () => { const cur = store.doc.cardScale || 1; return { min: cur <= STEPS[0] + 0.001, max: cur >= STEPS[STEPS.length - 1] - 0.001 }; };
   Pn.scaleStepper = () => {
-    const STEPS = [0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.25, 1.4, 1.6];
-    const cur = () => store.doc.cardScale || 1;
-    const step = (d) => { const i = STEPS.findIndex((s) => s >= cur() - 0.001), j = HP.clamp((STEPS[i] > cur() + 0.001 && d < 0 ? i : i + d), 0, STEPS.length - 1); C().setCardScale(STEPS[j], true); };
+    const cur = () => store.doc.cardScale || 1, step = Pn.scaleStep;
     const val = h('button.sval', { title: t('Card size relative to the A4 page. Click to reset to 100%.', 'Kortstørrelse i forhold til A4-siden. Klik for at nulstille til 100%.'), onclick: () => C().setCardScale(1, true) });
     const el = h('.stepper', { title: t('Card size', 'Kortstørrelse') }, icon('scale', 15), h('span.slab', null, t('Card size', 'Kortstørrelse')),
       h('button', { title: t('Smaller cards', 'Mindre kort'), onclick: () => step(-1) }, icon('minus', 14)), val, h('button', { title: t('Larger cards', 'Større kort'), onclick: () => step(1) }, icon('plus', 14)));
@@ -752,8 +757,9 @@
     const menuUp = (btn, items) => { const r = btn.getBoundingClientRect(), dr = dock.getBoundingClientRect(); HP.menu(r.left, r.top, items, btn);
       const top = hint.hidden ? dr.top : hint.getBoundingClientRect().top; // above the hint line too, when it shows
       const m = document.getElementById('ctxmenu'); if (m) m.style.top = Math.max(6, top - m.offsetHeight - 8) + 'px'; };
+    // the card size's presets and Fit to window (right-click on the dock's percentage)
     const scaleMenu = (btn) => { const S = [0.6, 0.8, 1, 1.25];
-      menuUp(btn, [{ el: Pn.scaleStepper() }, 'sep',
+      menuUp(btn, [{ head: t('Card size', 'Kortstørrelse') },
         ...S.map((v) => ({ label: Math.round(v * 100) + '%', on: Math.abs((store.doc.cardScale || 1) - v) < 0.001, fn: () => C().setCardScale(v, true) })),
         'sep', { label: t('Fit to window', 'Tilpas til vindue'), icon: 'fit', key: 'Shift+1', fn: () => C().fit() }]); };
 
@@ -774,7 +780,13 @@
       mk({ id: 'td-undo', ic: 'undo', tip: t('Undo', 'Fortryd'), key: 'Ctrl+Z', fn: () => store.undo() }),
       mk({ id: 'td-redo', ic: 'redo', tip: t('Redo', 'Annuller fortryd'), key: 'Ctrl+Y', fn: () => store.redo() }),
       sep(),
-      mk({ id: 'td-scale', ic: 'scale', cls: '.td-wide', caret: true, extra: scaleTxt, tip: t('Card size', 'Kortstørrelse'), fn: (e) => scaleMenu(e.currentTarget) }),
+      // card size (2026-12-06): − 100 % + right in the dock, one click a step; a click on the percentage goes back to 100 %, a
+      // right-click (or a long press) on it shows the presets and Fit to window
+      h('.td-scale', { id: 'td-scale', title: t('Card size', 'Kortstørrelse') },
+        mk({ id: 'td-scale-dn', cls: '.td-step', ic: 'minus', sz: 14, tip: t('Smaller cards', 'Mindre kort'), fn: () => Pn.scaleStep(-1) }),
+        mk({ id: 'td-scale-val', cls: '.td-val', extra: scaleTxt, tip: t('Card size: click for 100 %, right-click for more sizes', 'Kortstørrelse: klik for 100 %, højreklik for flere størrelser'), fn: () => C().setCardScale(1, true),
+          data: null }),
+        mk({ id: 'td-scale-up', cls: '.td-step', ic: 'plus', sz: 14, tip: t('Larger cards', 'Større kort'), fn: () => Pn.scaleStep(1) })),
       mk({ id: 'td-panel', ic: 'panel-right', tip: t('Side panel (overview, prices, send)', 'Sidepanel (oversigt, priser, send)'), key: 'Alt+1', fn: () => Pn.rpanel() }),
       sep(),
       mk({ id: 'td-related', ic: 'puzzle', cls: '.td-related', badge: true, tip: t('Related products: cables and accessories', 'Relaterede produkter: kabler og tilbehør'), fn: () => HP.complete.open() }),
@@ -808,6 +820,7 @@
     const hint = h('.td-hint', { hidden: true, role: 'status' });
     const bg = h('.td-bg'); // the pill's background, its own layer so it can grow upward behind the lifting main row
     const dock = h('#tooldock', { role: 'toolbar', 'aria-label': t('Tools', 'Værktøjer') }, bg, hint, main, ciWrap);
+    { const v = dock.querySelector('#td-scale-val'); v.addEventListener('contextmenu', (e) => { e.preventDefault(); scaleMenu(v); }); }
 
     /* CI row in/out. The CI row lives underneath the main row: switching CI on, the main row lifts up (and the dock's background grows
        up with it), uncovering the CI row where the main row was; switching off, the main row comes back down over it. Same width both
@@ -852,6 +865,7 @@
       q('td-centre').classList.toggle('off-centre', off && !auto);
       q('td-centre').title = (off && !auto ? t('Not centred: click to centre the system on the page', 'Ikke centreret: klik for at centrere systemet på siden') : t('Centre the system on the page', 'Centrér systemet på siden')) + ' · Shift+2';
       scaleTxt.textContent = Math.round((d.cardScale || 1) * 100) + '%';
+      { const b = Pn.scaleBounds(), dn = dock.querySelector('#td-scale-dn'), up = dock.querySelector('#td-scale-up'); if (dn) dn.disabled = b.min; if (up) up.disabled = b.max; }
       const miss = (HP.complete && HP.complete.missing && HP.complete.missing()) || 0, bdg = q('td-related').querySelector('.td-badge');
       if (bdg) { bdg.textContent = miss || ''; bdg.hidden = !miss; }
       // CI row
@@ -1285,6 +1299,9 @@
   Pn.importFile = () => { if (!importIn.isConnected) document.body.append(importIn); importIn.click(); }; // opens in a new tab (Pn.openDoc): nothing to save first
   // another shop: asks to save first when the open project has changes, then the sign-in starts again (the drawing stays)
   Pn.switchShop = () => Pn.guard(() => { LS.del('shop'); LS.del('seller'); HP.leaving = true; location.reload(); });
+  // Log ud (2026-12-06, the seller's menu): back to the start of the login screen, the shop number. The shop's details and its
+  // sellers stay on this PC, so logging in again is the shop number and a click on your name.
+  Pn.logout = () => { HP.stat && HP.stat('Log ud'); Pn.switchShop(); };
   /* Closing the browser tab or window, or reloading, while a tab holds work not saved as a project: the browser's own "Leave site?"
      question (browsers show their own text, not ours). The tabs would normally come back, but not in a private window, after the
      browser's data is cleared, or on another computer, so it is asked as everywhere else. */

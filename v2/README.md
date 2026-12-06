@@ -631,3 +631,11 @@ The planner shows a card left out of the price list (Ikke i pris) with a grey, d
 ## Card size keeps the layout (2026-12-06)
 
 Changing the card size (Skala in the dock, 40–160 %) scales the drawing with the cards: product cards and text boxes are moved about the middle of what is shown by the same factor, so the gaps between them grow and shrink with the cards instead of cards overlapping (bigger) or drifting apart (smaller). Hidden cards move along; the floor plan, its marks, the price list and the legend stay. One Undo step; with Auto-centre on, the drawing is then centred on its page.
+
+## Card size in the dock: − 100 % + (2026-12-06)
+
+The dock's card size is now a stepper: − and + go one step smaller or larger (40, 50, 60, 70, 80, 90, 100, 110, 125, 140, 160 %; each is greyed out at its end), a click on the percentage goes back to 100 %, and a right-click (a long press on a touch screen) on it shows the presets and Tilpas til vindue. `Pn.scaleStep(±1)` is shared with the stepper elsewhere.
+
+## Log ud (2026-12-06)
+
+The seller's menu (and ⋯ on tablets) ends with **Log ud**: back to the start of the login screen, the shop number, as Skift butik does (`Pn.logout` → `Pn.switchShop`), after Gem / Gem ikke / Annuller when the drawing has unsaved work. The shop's details and its sellers stay on this PC, so logging in again is the shop number and a click on your name. New icon `logout` (Lucide log-out, ISC).
