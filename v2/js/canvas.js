@@ -178,7 +178,12 @@
           : h('button.vpill.no-print', { data: { vmenu: '1' }, title: t('Variant: ', 'Variant: ') + p.vars.map((x) => x.label).join(', ') },
             C.varStyle(p) === 'pill-colour' && v ? h('i.vsw', { style: { background: HP.site.swatch(v) } }) : null,
             h('span.vl', null, v ? v.label : t('Choose', 'Vælg')), h('span.vn', null, p.vars.length), icon('chevron-down', 10)))),
-      hasIO ? h('.card-io', null, h('.col.in', null, (p.in || []).map((x) => port(x, 'in'))), h('.col.out', null, (p.out || []).map((x) => port(x, 'out')))) : null);
+      hasIO ? h('.card-io', null, h('.col.in', null, (p.in || []).map((x) => port(x, 'in'))), h('.col.out', null, (p.out || []).map((x) => port(x, 'out')))) : null,
+      // a system's parts that are not sold on their own: listed in place of inputs and outputs (the whole system, if it has no other parts)
+      (p.rest || []).length ? h('.card-incl', { title: p.whole ? t('A system sold as one item. Its parts are not sold on their own, so it has no inputs or outputs here.', 'Et system, der sælges som én vare. Delene sælges ikke enkeltvis, så det har ingen ind- og udgange her.')
+          : t('Parts of this system that are not sold on their own. Priced with the system.', 'Dele af systemet, der ikke sælges enkeltvis. Prissat med systemet.') },
+        h('span.ci-h', null, p.whole ? t('System · includes', 'System · indeholder') : t('Only sold in this system', 'Sælges kun i systemet')),
+        p.rest.map((x) => h('span.ci-p', null, cat.restName(x, p.brand)))) : null);
   }
   C.buildCard = buildCard; C.cardW = cardW;
   const cardScale = () => store.doc.cardScale || 1;
@@ -285,7 +290,7 @@
       b.parts.forEach((x) => { const its = pool.filter((it) => it.pid === x.id && !used.has(it.id)).slice(0, x.qty * n); its.forEach((it) => { used.add(it.id); parts += HP.priceOf(cat.get(it.pid), it).price; }); sysHave[x.id] = (sysHave[x.id] || 0) + its.length; });
       const each = parts / n, was = Math.max(each, b.was || 0);
       rows.set('sys|' + sku, { key: 'sys|' + sku, name: cat.systemName(b), url: b.url ? 'https://www.hifiklubben.dk' + b.url : '', sku, price: b.price, was: was > b.price ? Math.round(was) : 0, qty: n, cable: false, sys: true,
-        parts: b.parts.map((x) => (x.qty > 1 ? x.qty + '× ' : '') + cat.get(x.id).name).join(' · ') });
+        parts: cat.sysPartsText(b) });
     });
     // items with np ("not priced") are left out, e.g. a diagram card that only explains the wiring
     d.items.forEach((it) => {
@@ -1825,8 +1830,11 @@
     wires.forEach((w) => d.conns.push({ id: HP.uid(), a: { item: ids.get(w.a.uid), key: w.a.key }, b: { item: ids.get(w.b.uid), key: w.b.key }, cable: null, shift: 0 }));
     store.sel = new Set(ids.values()); store.selConn = null; store.commit();
     const dia = devs.filter((x) => x.p.scope !== 'pricelist'), lone = dia.filter((x) => !wired.has(x.uid)).length;
+    const restCard = (b.rest || []).length; // parts only sold in the system: one card without ports (js/core.js)
+    if (restCard && devs.length === 1) { HP.toast(cat.systemName(b) + ': ' + t('one card for the whole system (its parts are not sold on their own, so no wiring).', 'ét kort for hele systemet (delene sælges ikke enkeltvis, så ingen ledninger).'), { kind: 'ok', ms: 6000 }); return ids; }
     HP.toast(cat.systemName(b) + ': ' + devs.length + ' ' + t('products', 'produkter') + ', ' + wires.length + ' ' + t(wires.length === 1 ? 'connection' : 'connections', wires.length === 1 ? 'forbindelse' : 'forbindelser')
       + (dia.length > 1 && lone ? ' · ' + (wires.length ? t(lone + ' not wired (wireless, or no matching port)', lone + ' uden ledning (trådløs eller ingen passende port)') : t('wireless or not wired', 'trådløst eller uden ledninger')) : '')
+      + (restCard ? ' · ' + t('parts only sold in the system on one card', 'dele, der kun sælges i systemet, på ét kort') : '')
       + '. ' + t('Pick cables on the wires.', 'Vælg kabler på forbindelserne.'), { kind: 'ok', ms: 6000 });
     return ids;
   };

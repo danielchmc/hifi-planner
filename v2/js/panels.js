@@ -51,7 +51,7 @@
     return h('.prow.sysrow', { data: { sku: b.sku } },
       h('.thumb', null, HP.imgEl(b.img || '', 'thumb', { loading: 'lazy' })),
       h('.pcol', null, rowInfo(cat.systemName(b), b.type, null, b.price, { was }),
-        h('.sysparts', null, b.parts.map((x) => (x.qty > 1 ? x.qty + '× ' : '') + cat.get(x.id).name).join(' · '))));
+        h('.sysparts', null, cat.sysPartsText(b))));
   }
   /* Drag a product from the sidebar onto the canvas.
      Mouse: drag, or click to add. Touch: the list scrolls normally, a tap adds, a long-press picks it up for dragging.
@@ -332,7 +332,7 @@
       return s + (p.gone ? 9 : 0) + (p.generic ? 5 : 0); // generic devices after the real products
     };
     const SYS = '@systems', sysHay = new WeakMap();
-    const hayOf = (b) => { if (!sysHay.has(b)) sysHay.set(b, [b.sku, b.brand, b.model, b.type, ...b.parts.map((x) => { const p = cat.get(x.id); return p.brand + ' ' + p.name + ' ' + (p.sku || ''); })].join(' ').toLowerCase()); return sysHay.get(b); };
+    const hayOf = (b) => { if (!sysHay.has(b)) sysHay.set(b, cat.sysHay(b)); return sysHay.get(b); };
     function filter() {
       hl = -1;
       const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean), bv = brandSel.value;

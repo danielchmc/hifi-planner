@@ -595,3 +595,13 @@ Where a horizontal run of one wire crosses a vertical run of another, the horizo
 `tools/taxonomy.js` maps the website's package types (Møbelsystem, Møbel med anlæg, TV/stereo sets…) to *bundle*: they become parts lists for Systems, not products. The website's own `isBundle` flag now wins over that: a product of a package type that the website sells as one item becomes a product of the type's `single` kind (furniture for *FurnitureSystem* and *HiFiFurniture*). Without a `single` kind it is left out and listed in `build/report.md` under *Package types sold as one item*.
 
 This brought in **HITH 231** (a "Møbelsystem" sold as one piece of furniture, which was being turned into an empty bundle), and with it the three HITH systems in Systems (231 + DALI Sonik 3 + BLS N331, 231 + Fenris A4, 231 + Forte A5 WiFi). Still reported: **Sony BRAVIA Theatre Trio** (a package type with no `single` kind yet).
+
+## Systems with parts not sold on their own (2026-12-06)
+
+A website bundle with parts that are not in the app catalogue (sold only inside the bundle: a TV bracket, a back box, a furniture module, the RUBICON C speakers, Steinway Lyngdorf's electronics) used to be left out of Systems. Now it is a partial system.
+
+- **Build** (`tools/catalog-build.js`): the parts we have are the system's parts as usual (drawn and wired). The ones we do not have go in `rest` (by brand and model; a part listed twice is counted once) and share one extra part, `sys:<bundle SKU>`. The report lists these systems under **Systems**, with what is only in the system.
+- **App** (`js/core.js`): the extra card is made from that entry: no inputs or outputs, the parts it stands for listed on it ("Sælges kun i systemet"). Its name is the one part's, if only one is missing ("RUBICON 2 C"), else the system's. It has no price of its own: the system line prices all the cards. With none of the system's parts in the catalogue (Steinway Lyngdorf Model B, D, O, S), it is the whole system: the system's picture, price and item number, "System · indeholder". It is not in `cat.list`, so it is only in Systems (not in the product lists, the Editor or a Publish); `cat.get` finds it, so the canvas, price list, links and QR codes do.
+- **Canvas**: adding the system places and wires the parts we have, the extra card goes in the row underneath, and the message says so.
+- **Price list, customer page, BC**: one line at the bundle price, marked System, with all the parts underneath. Delete a part and the cards are priced one by one; the extra card then shows "Ingen pris".
+- **It shrinks by itself**: when a part gets a product card (the website lists it, or we add it with ports), the next build draws and wires it, and it leaves the extra card.

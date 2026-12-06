@@ -56,6 +56,8 @@ for (const c of CATEGORIES) addCat(Object.assign({ website: false }, c));
 /* ---------- products ---------- */
 const R = { unknownTypes: {}, noPage: [], corrected: {}, products: 0, bundles: 0, outlet: 0, overrides: [], single: [] };
 const products = [], bundles = [];
+// a bundle part's name as a seller says it: brand and model ("Clic Vinylhole", not "Clic Clic Vinylhole Møbeltilbehør")
+const partLabel = (x) => { const b = String(x.brand || '').trim(), m = String(x.modelName || '').trim(); return !m ? String(x.name || '').trim() : !b || m.toLowerCase().startsWith(b.toLowerCase()) ? m : b + ' ' + m; };
 const flatSpecs = (groups) => { const o = {}; for (const g of groups || []) for (const c of g.content || []) { if (!c.term) continue; const v = String(c.value == null ? '' : c.value).trim(); if (v && !/^0([,.]0+)?$/.test(v) && !/^0 x 0 x 0/.test(v) && !(c.term in o)) o[c.term] = v; } return o; };
 for (const p of listing) {
   if (isOutlet(p)) { R.outlet++; continue; }
@@ -77,7 +79,7 @@ for (const p of listing) {
     R.bundles++;
     const b = pr.bundle || {};
     bundles.push(Object.assign(base, { price: (b.priceDetails || {}).price || 0, was: (b.priceDetails || {}).priceBefore || 0, img: uuid(((b.images || [])[0] || {}).url),
-      parts: (b.bundleProducts || []).map((x) => ({ sku: U(x.parentProductCode), name: x.name, qty: Math.max(1, ...(x.bundleVariants || []).map((v) => +v.quantity || 1)), variants: (x.bundleVariants || []).map((v) => U(v.productCode)) })) }));
+      parts: (b.bundleProducts || []).map((x) => ({ sku: U(x.parentProductCode), name: x.name, label: partLabel(x), qty: Math.max(1, ...(x.bundleVariants || []).map((v) => +v.quantity || 1)), variants: (x.bundleVariants || []).map((v) => U(v.productCode)) })) }));
     continue;
   }
   R.products++;
@@ -410,29 +412,38 @@ if (fs.existsSync(ownFile)) {
   try { fs.unlinkSync(path.join(OUT, 'next.js')); } catch (e) { /* gone already */ }
   // systems: the website's bundles whose parts are all in the app catalogue, as parts lists of app product ids. The sidebar's
   // Systems section drops them onto the canvas, wired by P.autoWire (js/ports.js); the price list shows the bundle price.
+  // 2026-12-06: a bundle with parts that are not in the app catalogue (sold only in the bundle: a TV bracket, a back box, the
+  // furniture's own modules) is not left out any more. The parts we have are its parts as usual (drawn and wired); the ones we
+  // do not have are listed by name in rest, and share one extra card, 'sys:<bundle SKU>', with no inputs or outputs (made by
+  // js/core.js). With none of its parts in the catalogue, that card is the whole system. A part that gets a product card later
+  // (listed on the website, or added by us) is drawn and wired by the next build, and leaves rest.
   {
     const appBy = new Map();
     next.forEach((p) => [p.site, p.sku, ...(p.vars || []).map((v) => v.sku), ...(p.lens || []).map((l) => l.sku)].filter(Boolean).forEach((k) => { const K = U(k), cur = appBy.get(K); if (!cur || (cur.web && !p.web)) appBy.set(K, p); }));
-    const sys = [], miss = [];
+    const sys = [], partial = [];
     for (const b of bundles) {
       if (!(b.price > 0) || !b.parts.length) continue;
-      const parts = [];
-      let ok = true;
+      const parts = [], rest = new Map(); // rest: name → quantity (a part the website lists twice, in two colours say, counted once)
       for (const x of b.parts) {
         const p = appBy.get(x.sku) || x.variants.map((v) => appBy.get(v)).find(Boolean);
-        if (!p) { ok = false; break; }
+        if (!p) { const k = x.label || x.name; rest.set(k, (rest.get(k) || 0) + x.qty); continue; }
         // one listed variant of a product sold in colours: the system comes in that colour
         const v = x.variants.length === 1 && (p.vars || []).some((y) => U(y.sku) === x.variants[0]) ? x.variants[0] : undefined;
         const same = parts.find((q) => q.id === p.id && q.v === v);
         if (same) same.qty += x.qty; else parts.push(Object.assign({ id: p.id, qty: x.qty }, v ? { v } : {}));
       }
-      if (!ok) { miss.push(b.brand + ' ' + b.model); continue; }
-      sys.push({ sku: b.sku, brand: b.brand, model: b.model, type: b.type.da, cat: b.cat, url: b.url, price: Math.round(b.price), was: b.was > b.price ? Math.round(b.was) : 0, img: b.img, parts });
+      const e = { sku: b.sku, brand: b.brand, model: b.model, type: b.type.da, cat: b.cat, url: b.url, price: Math.round(b.price), was: b.was > b.price ? Math.round(b.was) : 0, img: b.img, parts };
+      if (rest.size) {
+        e.rest = [...rest].map(([k, q]) => (q > 1 ? q + '× ' : '') + k);
+        parts.push({ id: 'sys:' + b.sku, qty: 1 });
+        partial.push(b.brand + ' ' + b.model + ' (' + (parts.length > 2 ? (parts.length - 1) + ' parts as cards, ' : parts.length > 1 ? '1 part as a card, ' : 'one card, ') + 'only in the system: ' + e.rest.join(', ') + ')');
+      }
+      sys.push(e);
     }
     sys.sort((a, b) => a.brand.localeCompare(b.brand, 'da') || a.model.localeCompare(b.model, 'da'));
-    fs.writeFileSync(path.join(OUT, 'bundles.js'), '/* Written by tools/catalog-build.js: hifiklubben.dk\'s bundles (systems) whose parts are all in the app catalogue. */\nwindow.HP_DATA = window.HP_DATA || {};\nwindow.HP_DATA.bundles = '
+    fs.writeFileSync(path.join(OUT, 'bundles.js'), '/* Written by tools/catalog-build.js: hifiklubben.dk\'s bundles (systems): parts lists of app product ids; parts sold only in the system share one card (rest). */\nwindow.HP_DATA = window.HP_DATA || {};\nwindow.HP_DATA.bundles = '
       + JSON.stringify(sys).split('},{"sku"').join('},\n{"sku"') + ';\n');
-    RT.systems = { n: sys.length, miss };
+    RT.systems = { n: sys.length, partial };
   }
   // what changed since the previous build (prices and products), for the report
   if (prevBuild) {
@@ -493,7 +504,7 @@ if (fs.existsSync(ownFile)) {
     P('**Plugs (male/female, mono/stereo)**: cables ' + (Object.entries(RT.plugs).map(([k, n]) => n + ' ' + (how[k] || k)).join(', ') || 'none') + '; ' + RT.plugsGuess.length + ' cables, ' + weak.length + ' device ports and ' + adapters.length + ' adapter ports to check, listed in `build/plugs.md`.', '');
   }
   if (RT.acc) P('**Accessories**: ' + RT.acc + ' products list accessories from the website (`acc`), offered by "Relaterede produkter".' + (RT.accRev ? ' From accessory pages\' recommended products: ' + RT.accRev[0] + ' links kept, ' + RT.accRev[1] + ' left out (the accessory does not belong to that kind of product, or both are accessories).' : ''), '');
-  if (RT.systems) P('**Systems**: ' + RT.systems.n + ' of the website\'s bundles are in the sidebar\'s Systems section (`build/bundles.js`)' + (RT.systems.miss.length ? '; ' + RT.systems.miss.length + ' are not, because a part is not in the catalogue: ' + RT.systems.miss.slice(0, 30).join(', ') + (RT.systems.miss.length > 30 ? ', …' : '') : '') + '.', '');
+  if (RT.systems) P('**Systems**: ' + RT.systems.n + ' of the website\'s bundles are in the sidebar\'s Systems section (`build/bundles.js`)' + (RT.systems.partial.length ? '; ' + RT.systems.partial.length + ' of them have parts that are not in the catalogue (sold only in the system), which share one card with no inputs or outputs: ' + RT.systems.partial.join('; ') : '') + '.', '');
   P('**Cable lengths**: ' + RT.lens + ' cables offer their website lengths in the cable picker.', '');
   if (RT.skuFilled.length) P('**SKU taken from the website** (' + RT.skuFilled.length + '): linked products without a SKU of their own get the website\'s. Save them in the Editor to keep it in data/own.js.', '', ...RT.skuFilled.map((x) => '- ' + x), '');
   if (RT.noSku.length) P('**No SKU: discontinued** (' + RT.noSku.length + '): every product needs a SKU (our stand-ins excepted). Give it one in the Editor, or leave it discontinued.', '', ...RT.noSku.map((x) => '- ' + x), '');

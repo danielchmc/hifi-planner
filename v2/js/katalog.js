@@ -41,7 +41,7 @@
   const catOf = (p) => (p.cats || [])[1] || '';
   const typeOf = (p) => p.ty || HP.catLabel(HP.catDeepest ? HP.catDeepest(p.cats) : (p.cats || []).slice(-1)[0] || '') || '';
   const sysHay = new WeakMap();
-  const sysText = (b) => { if (!sysHay.has(b)) sysHay.set(b, [b.sku, b.brand, b.model, b.type, ...b.parts.map((x) => { const p = cat.get(x.id); return p.brand + ' ' + p.name + ' ' + (p.sku || ''); })].join(' ').toLowerCase()); return sysHay.get(b); };
+  const sysText = (b) => { if (!sysHay.has(b)) sysHay.set(b, cat.sysHay(b)); return sysHay.get(b); };
   const sysParts = (b) => b.parts.reduce((a, x) => a + (HP.priceOf(cat.get(x.id), x.v ? { v: x.v } : null).price || 0) * x.qty, 0);
   const pct = (was, price) => Math.round((1 - price / was) * 100);
 
@@ -372,7 +372,7 @@
     const parts = sysParts(b), was = Math.max(parts, b.was || 0);
     const pic = h('.kat-pic', null, b.img ? HP.imgEl(b.img, 'card', { loading: 'lazy' }) : h('span.noimg', null, icon('page', 28)), was > b.price ? h('span.kat-save', null, t('Save ', 'Spar ') + HP.money(was - b.price)) : null);
     return tileShell(key(b), [pic, h('.kat-brand', null, b.brand), h('.kat-name', null, cat.systemName(b).replace(new RegExp('^' + b.brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+', 'i'), '')), h('.kat-type', null, b.type), priceBlock(b.price, was > b.price ? was : 0),
-      h('.kat-parts', null, b.parts.map((x) => (x.qty > 1 ? x.qty + '× ' : '') + cat.get(x.id).name).join(' · '))],
+      h('.kat-parts', null, cat.sysPartsText(b))],
     () => C().addSystem(b.sku));
   }
 

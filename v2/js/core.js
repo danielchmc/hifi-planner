@@ -378,6 +378,7 @@
     Object.values(d.templates).forEach((t) => { if (!tb.some((x) => x.id === t.id)) tb.push(t); });
     cat.templates = tb;
     guardPrices();
+    restCards();
     cat.version++;
   };
   // products merged into another one (old id → the product it became), so older drawings, links and Shortcuts still find them
@@ -390,7 +391,7 @@
   const shorts = () => { if (shortVer !== cat.version) { shortMap = new Map(); cat.list.forEach((p) => { const k = fnv(p.id); shortMap.set(k, shortMap.has(k) ? null : p.id); }); shortVer = cat.version; } return shortMap; };
   cat.shortId = (id) => { if (!id || typeof id !== 'string') return id; const k = fnv(id); return shorts().get(k) === id ? '~' + k : id; };
   cat.fromShort = (s) => shorts().get(s.slice(1)) || null;
-  cat.get = (id) => cat.byId[id] || (MOVED[id] && cat.byId[MOVED[id]]) || undefined;
+  cat.get = (id) => cat.byId[id] || REST.get(id) || (MOVED[id] && cat.byId[MOVED[id]]) || undefined;
   cat.products = () => cat.list.filter((p) => !p.cable);
   cat.cables = () => cat.list.filter((p) => p.cable);
   /* A cable's lengths are separate cards in the catalogue (Black Lab - Sub 2m, 3m … 20m). cat.family(p) gives all lengths of p's
@@ -489,6 +490,28 @@
   // systems: hifiklubben.dk's bundles (build/bundles.js), as parts lists of catalogue product ids. A card placed as part of a
   // system carries sy: <bundle SKU>; the price list prices every complete set of such cards at the bundle price.
   const sysBy = new Map();
+  /* 2026-12-06: a system's parts that are not sold on their own (build/bundles.js lists them in rest) share one card: id
+     'sys:<SKU>', the system's name and brand, no inputs or outputs, those parts listed by name. With none of the system's parts
+     in the catalogue it is the whole system (its picture and price); otherwise it sits with the system's other cards and has no
+     price of its own (the system line prices them all). Kept out of cat.list, so it is only in Systems (not in the product
+     lists, the Editor or a Publish); cat.get finds it, so the canvas, price list, links and QR codes do. */
+  const REST = new Map();
+  function restCards() {
+    REST.clear();
+    (DATA.bundles || []).forEach((b) => {
+      if (!(b.rest || []).length) return;
+      // its name: the system's, or the one part's when only one part is not sold on its own ("RUBICON 2 C")
+      const id = 'sys:' + b.sku, whole = b.parts.length === 1, one = !whole && b.rest.length === 1 ? cat.restName(b.rest[0], b.brand).replace(/^\d+× /, '') : '';
+      const name = one || (b.model.toLowerCase().startsWith(b.brand.toLowerCase() + ' ') ? b.model.slice(b.brand.length + 1) : b.model);
+      REST.set(id, Object.assign({ id, brand: b.brand, name, sku: whole ? b.sku : '', price: whole ? b.price : 0 }, whole && b.was > b.price ? { was: b.was } : {},
+        { url: b.url, img: whole && b.img ? [b.img] : [], cats: b.cat ? [b.cat] : [], kind: 'system', scope: 'pricelist', ty: b.type, rest: b.rest, whole: whole ? 1 : 0, sysOf: b.sku }));
+    });
+  }
+  // a part only sold in the system, without the system's brand ("2× CANVAS HiFi Front 55”" → "2× Front 55”"), like the card names
+  cat.restName = (x, brand) => String(x).replace(new RegExp('^((?:\\d+× )?)' + String(brand || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+', 'i'), '$1');
+  // a system's parts as one line: "2× Sonik 3 · N331 · TV Bracket 55”" (the parts that are cards, then the ones only in the system)
+  cat.sysPartsText = (b) => b.parts.filter((x) => !REST.has(x.id)).map((x) => (x.qty > 1 ? x.qty + '× ' : '') + cat.get(x.id).name).concat((b.rest || []).map((x) => cat.restName(x, b.brand))).join(' · ');
+  cat.sysHay = (b) => [b.sku, b.brand, b.model, b.type, ...(b.rest || []), ...b.parts.filter((x) => !REST.has(x.id)).map((x) => { const p = cat.get(x.id); return p.brand + ' ' + p.name + ' ' + (p.sku || ''); })].join(' ').toLowerCase();
   cat.systems = () => (DATA.bundles || []).filter((b) => b.parts.every((x) => cat.get(x.id)));
   cat.system = (sku) => { if (!sysBy.size) (DATA.bundles || []).forEach((b) => sysBy.set(b.sku, b)); return sysBy.get(sku) || null; };
   cat.systemName = (b) => (b.model.toLowerCase().startsWith(b.brand.toLowerCase()) ? b.model : b.brand + ' ' + b.model);
