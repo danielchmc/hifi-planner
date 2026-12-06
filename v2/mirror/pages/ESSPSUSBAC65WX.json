@@ -66,14 +66,30 @@
     "productCode": "ESSPSUSBAC65WWH",
     "ean": "5706957019540",
     "priceDetails": {
-     "priceValueId": 973991,
-     "price": 249,
-     "priceFormatted": "249,-",
+     "priceValueId": 1212237,
+     "price": 199,
+     "priceFormatted": "199,-",
+     "priceBefore": 249,
+     "priceBeforeFormatted": "249,-",
+     "priceSavingsFormatted": "50,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 249
+     "offerExpiryDate": "2026-12-24T22:59:00Z",
+     "unitPrice": 199,
+     "unitPriceBefore": 249
     },
+    "ribbons": [
+     {
+      "text": "Spar 20%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -112,7 +128,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 827,
+     "availableQuantity": 784,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -129,12 +145,17 @@
      {
       "sku": "ESSCL1USBCC200",
       "priceDetails": {
-       "price": 199,
-       "priceFormatted": "199,-",
+       "price": 149,
+       "priceFormatted": "149,-",
+       "priceBefore": 199,
+       "priceBeforeFormatted": "199,-",
+       "priceSavingsFormatted": "50,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 199
+       "offerExpiryDate": "2026-12-24T22:59:00Z",
+       "unitPrice": 149,
+       "unitPriceBefore": 199
       },
       "url": "/essentials-usb-cc-usb-kabel/esscl1usbcc200/",
       "imageUrl": "https://images.hifiklubben.com/image/6346f0da-503e-4728-9f49-ad19974d990f",
@@ -149,30 +170,41 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "En kompakt og prisvenlig oplader leverer hurtig og stabil strøm til telefoner, laptops, Soundboks-batterier og meget mere. Driftssikker hverdagsbrug og et praktisk design gør opladning enkel, mens én anmeldelse nævner problemer med opladning af et Soundboks-batteri, og en anden bemærker, at opladeren kan blive varm. Samlet set gør den kraftfulde opladning og brede kompatibilitet dette tilbehør særdeles praktisk og attraktivt.",
+   "summary": "En kompakt og praktisk oplader, der leverer hurtig og stabil ydeevne til telefoner, laptops og Soundboks-enheder til en attraktiv pris. Opladningen fungerer generelt pålideligt og problemfrit, selv om én anmeldelse nævner problemer med opladning af et Soundboks-batteri, og en anden bemærker, at enheden kan blive varm. Samlet set giver produktet energisk og slagkraftig bekvemmelighed frem for varm, omsluttende lyd.",
    "headlines": {
+    "reliable everyday operation": {
+     "sentimentAnalysis": "Produktet opleves som pålideligt, enkelt og stabilt ved almindelig opladning.",
+     "simpleTitle": "Pålidelig drift i hverdagen",
+     "bias": "positive",
+     "key": "reliable_operation",
+     "groupId": "b6bae875-597f-4322-8163-69be91975c3b"
+    },
     "fast charging": {
-     "sentimentAnalysis": "Opladeren roses gentagne gange for sin meget hurtige opladning.",
+     "sentimentAnalysis": "Opladeren roses gentagne gange for meget hurtig opladning.",
      "simpleTitle": "Hurtig opladning",
      "bias": "positive",
-     "key": "fast-charging",
-     "groupId": "e453e8e3-9fbf-44b1-a202-753e8c0708dc"
+     "key": "fast_charging",
+     "groupId": "b6bae875-597f-4322-8163-69be91975c3b"
     },
-    "reliable everyday operation": {
-     "sentimentAnalysis": "Anmeldelserne beskriver driftssikker funktion og stabil opladning i hverdagen.",
-     "simpleTitle": "Driftssikker hverdagsbrug",
+    "works with multiple devices": {
+     "sentimentAnalysis": "Opladeren værdsættes for at kunne bruges med forskellige enheder, herunder laptops, telefoner og Soundboks-udstyr.",
+     "simpleTitle": "Fungerer med flere enheder",
      "bias": "positive",
-     "key": "reliable-operation",
-     "groupId": "87fefed2-99dc-45b7-b860-e9bf0ef96929"
+     "key": "multi_device",
+     "groupId": "b6bae875-597f-4322-8163-69be91975c3b"
     }
    },
    "grouping": {
-    "e453e8e3-9fbf-44b1-a202-753e8c0708dc": {
-     "title": "Ladeevne",
-     "id": "e453e8e3-9fbf-44b1-a202-753e8c0708dc",
+    "b6bae875-597f-4322-8163-69be91975c3b": {
+     "title": "Opladningsydelse",
+     "id": "b6bae875-597f-4322-8163-69be91975c3b",
      "references": [
       "4bcd8722-bf48-4324-9e0b-baf5b995fbec",
+      "4edeef1f-11c5-4b21-94a3-8737a4326a31",
+      "cfbc41e4-e644-445b-964a-f2bbcb3f63d0",
+      "b4ba56fe-ddb6-4014-8786-ebe26ed81251",
       "0d67d705-578b-4f42-92b1-d8abc74a97ba",
+      "45cb1ffd-8166-4993-8510-5f688c55f1bd",
       "054beb11-ec51-4890-ad6b-3ac4fb1d21fb",
       "e460c506-f903-42e1-878e-ca7de119e6a6",
       "afce59f5-894b-4d2d-8177-a7e2a2d12368",
@@ -180,27 +212,17 @@
       "6f4abdf4-09b7-4ea3-8976-27f97a2bee29",
       "b55709da-5768-40bb-a007-eea92c182657"
      ]
-    },
-    "87fefed2-99dc-45b7-b860-e9bf0ef96929": {
-     "title": "Brugervenlighed",
-     "id": "87fefed2-99dc-45b7-b860-e9bf0ef96929",
-     "references": [
-      "cfbc41e4-e644-445b-964a-f2bbcb3f63d0",
-      "b4ba56fe-ddb6-4014-8786-ebe26ed81251",
-      "45cb1ffd-8166-4993-8510-5f688c55f1bd",
-      "4edeef1f-11c5-4b21-94a3-8737a4326a31"
-     ]
     }
    },
-   "rating": 4.77272727272727,
-   "count": 44,
+   "rating": 4.77777777777778,
+   "count": 45,
    "reviewCount": 15,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 3,
     "4": 4,
-    "5": 37
+    "5": 38
    }
   },
   "brandName": "Essentials",

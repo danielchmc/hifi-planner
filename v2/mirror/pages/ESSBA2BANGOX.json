@@ -22,7 +22,7 @@
    "d2b01c42-8f39-4a68-99a7-ec7cae804dc7",
    "5658e854-2399-43ef-8434-2390c8cb4bb3"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 288918,
@@ -139,12 +139,11 @@
      "productCode": "ESSBA2BANGO"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager onsdag den 30. december",
+     "deliveryDate": "2026-12-30T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
-     "availableQuantity": 173,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 25,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -192,59 +191,72 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "ESSBA2BANGOX-bananstik får stor ros for nem montering, sikre forbindelser og solid overordnet kvalitet. Det kompakte og robuste design giver et ryddeligt højttalerkabel-setup og understøtter stabile, klare og kraftfulde lydforbindelser. Enkelte kommentarer bemærker, at det stive kabel kan stikke ud, og at plastafdækninger eller gevind kunne føles mere eksklusive.",
+   "summary": "ESSBA2BANGOX-bananstik betragtes generelt som praktiske stik med god pasform, der gør installation af højttalerkabler hurtigere og mere overskuelig. Den sikre kontakt, solide konstruktion og enkle tilslutning roses, især i forhold til prisen. Enkelte forbehold gælder plastikhætterne, det korte gevind på ét stik og den ekstra længde ved brug af stive kabler.",
    "headlines": {
     "easy to install and connect": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent montering og tilslutning som nem, enkel og bekvem.",
+     "sentimentAnalysis": "Flere anmeldelser beskriver bananstikkene som nemme og praktiske at montere og tilslutte, hvilket gør installationen af højttalerkabler mere overskuelig.",
      "simpleTitle": "Nem montering og tilslutning",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "196b7589-2005-4c9f-a95a-b2aa98a3ec66"
+     "key": "easy_installation",
+     "groupId": "9dc31cbf-af91-4010-8c8f-41e1743cadf6"
     },
-    "solid, robust construction": {
-     "sentimentAnalysis": "Flere anmeldelser roser stikkene som af høj kvalitet, stabile, robuste og vellavede, med solide skruer og god pasform.",
-     "simpleTitle": "Solid og robust konstruktion",
+    "secure contact and good fit": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den faste pasform og den pålidelige elektriske kontakt i højttalere og forstærkere.",
+     "simpleTitle": "Sikker kontakt og god pasform",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "4cd5b4ff-3dae-4759-9657-83e4b6131928"
+     "key": "secure_contact",
+     "groupId": "a137c560-75b5-4f15-b453-2990a819b7b2"
+    },
+    "solid quality for the price": {
+     "sentimentAnalysis": "Produktet vurderes som funktionelt og robust, og den samlede kvalitet anses som god eller acceptabel i forhold til prisen.",
+     "simpleTitle": "Solid kvalitet til prisen",
+     "bias": "positive",
+     "key": "value_quality",
+     "groupId": "a137c560-75b5-4f15-b453-2990a819b7b2"
     }
    },
    "grouping": {
-    "196b7589-2005-4c9f-a95a-b2aa98a3ec66": {
-     "title": "Montering og tilslutning",
-     "id": "196b7589-2005-4c9f-a95a-b2aa98a3ec66",
+    "a137c560-75b5-4f15-b453-2990a819b7b2": {
+     "title": "Kontakt og byggekvalitet",
+     "id": "a137c560-75b5-4f15-b453-2990a819b7b2",
      "references": [
+      "ac1a727e-767d-45f7-afbe-7a8fa13c6fcd",
+      "a66d8b2a-c92d-490c-96ec-2bf565f23585",
+      "b938216d-6420-405f-af0c-2f08c0d75e53",
+      "d41f5398-d966-4cf1-ba49-758f9d0b33e1",
+      "5a0f488f-cd68-4095-ae18-32172a056bea",
+      "dc4deb88-5220-45a6-84fe-853e19bdb625",
+      "9fdad95e-aa0b-41a1-93d5-be48a47f38bd",
+      "6710e0f3-5c2b-4fcb-939c-20726cb1ee19",
+      "c4233638-4468-467a-80be-68ab9222ad48",
+      "42c55bc5-2d98-4a1e-9e72-2c062ebca04b",
+      "06fba2bf-4473-4967-b7df-c4c6b125e225"
+     ]
+    },
+    "9dc31cbf-af91-4010-8c8f-41e1743cadf6": {
+     "title": "Montering og tilslutning",
+     "id": "9dc31cbf-af91-4010-8c8f-41e1743cadf6",
+     "references": [
+      "4622560a-735b-4f2d-b8b4-2052766307fc",
       "a66d8b2a-c92d-490c-96ec-2bf565f23585",
       "4aa7ec21-301b-45c7-b80b-8306d0bdf1b1",
-      "d41f5398-d966-4cf1-ba49-758f9d0b33e1",
       "5a0f488f-cd68-4095-ae18-32172a056bea",
       "0d3571f0-187f-4f37-ab2b-52629e15bdf9",
       "a5219a12-a2d7-4f70-9878-cededd71a5ef",
-      "1d3d2b8f-d7a3-44f9-8f13-28e10e35410f"
-     ]
-    },
-    "4cd5b4ff-3dae-4759-9657-83e4b6131928": {
-     "title": "Byggekvalitet",
-     "id": "4cd5b4ff-3dae-4759-9657-83e4b6131928",
-     "references": [
-      "a66d8b2a-c92d-490c-96ec-2bf565f23585",
-      "42c55bc5-2d98-4a1e-9e72-2c062ebca04b",
-      "b229c9b7-a157-4300-b691-e337434c8019",
-      "b938216d-6420-405f-af0c-2f08c0d75e53",
-      "06fba2bf-4473-4967-b7df-c4c6b125e225",
-      "c4233638-4468-467a-80be-68ab9222ad48"
+      "1d3d2b8f-d7a3-44f9-8f13-28e10e35410f",
+      "7670428b-fb82-4bdb-ae83-32a76e79b55a"
      ]
     }
    },
-   "rating": 4.80327868852459,
-   "count": 61,
-   "reviewCount": 21,
+   "rating": 4.79710144927536,
+   "count": 69,
+   "reviewCount": 25,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 2,
+    "3": 3,
     "4": 8,
-    "5": 51
+    "5": 58
    }
   },
   "brandName": "Essentials",

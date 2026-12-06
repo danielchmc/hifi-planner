@@ -128,7 +128,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
+     "numberOfStoresExperience": 4,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -205,7 +205,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
+     "numberOfStoresExperience": 4,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -285,7 +285,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 102,
+     "availableQuantity": 93,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -364,7 +364,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 112,
+     "availableQuantity": 107,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -442,8 +442,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 7,
-     "availableQuantity": 305,
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 287,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,64 +465,85 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1MJX er et alsidigt kabel i god kvalitet, som giver pålidelige forbindelser til trigger, hovedtelefoner og line-level-lyd. Kablet leverer en klar og behagelig lyd, solide forgyldte stik og ekstra rækkevidde til afslappet lytning væk fra tv'et eller lydanlægget. Triggerfunktionen fungerer fremragende i flere opsætninger, men kompatibiliteten kan variere med bestemte apparater.",
+   "summary": "ESSCL1MJX leverer varm, klar og fyldig lydforbindelse i et robust kabel med god finish. Triggerfunktionen og brugen som hovedtelefonforlænger roses for driftssikker og praktisk ydelse, mens kompatibiliteten med visse Denon-enheder betvivles. Forgyldte stik, sikker kontakt og en attraktiv pris giver god værdi i almindelige hi-fi-opsætninger.",
    "headlines": {
-    "convenient extra reach for headphones": {
-     "sentimentAnalysis": "Kablet fungerer godt som hovedtelefonforlænger og gør det muligt at lytte afslappet på afstand af tv'et eller lydkilden.",
-     "simpleTitle": "Praktisk ekstra rækkevidde til hovedtelefoner",
+    "convenient headphone extension": {
+     "sentimentAnalysis": "Kablet giver en praktisk og behagelig måde at tilslutte hovedtelefoner på afstand.",
+     "simpleTitle": "Praktisk hovedtelefonforlænger",
      "bias": "positive",
-     "key": "headphone-reach",
-     "groupId": "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4"
+     "key": "headphone-convenience",
+     "groupId": "04665dec-8b21-490b-b908-ea284dde9e7d"
     },
-    "reliable trigger switching": {
-     "sentimentAnalysis": "Kablet styrer tilsluttet udstyr pålideligt, herunder forstærker, effektforstærker og aktiv subwoofer.",
-     "simpleTitle": "Pålidelig triggerstyring",
+    "reliable trigger operation": {
+     "sentimentAnalysis": "Kablet aktiverer tilsluttede forstærkere og subwoofere pålideligt som tilsigtet.",
+     "simpleTitle": "Pålidelig triggerfunktion",
      "bias": "positive",
-     "key": "reliable-trigger-switching",
-     "groupId": "1838ebe3-bfd3-4db8-a2ab-dea2137792a2"
+     "key": "trigger-reliable",
+     "groupId": "9863a2b2-b596-471a-ae7a-7df8af6570f4"
     },
-    "clearer sound than basic cables": {
-     "sentimentAnalysis": "Kablet forbindes med klar og behagelig lyd samt en forbedring i forhold til et medfølgende budgetkabel.",
-     "simpleTitle": "Klarere lyd end med standardkabler",
+    "clearer, more refined sound": {
+     "sentimentAnalysis": "Kablet forbindes med en mærkbart klarere og forbedret lydgengivelse.",
+     "simpleTitle": "Klarere og mere raffineret lyd",
      "bias": "positive",
-     "key": "clear-sound",
-     "groupId": "0cd0eeec-4381-4854-8cec-39b467b87850"
+     "key": "sound-clear",
+     "groupId": "610d3afc-eee0-460d-966f-b2901d76bf62"
     },
-    "sturdy connectors and secure contact": {
-     "sentimentAnalysis": "Kablet roses for solide forgyldte stik og pålidelig elektrisk kontakt.",
-     "simpleTitle": "Solide stik og sikker kontakt",
+    "solid construction and secure contact": {
+     "sentimentAnalysis": "Den solide konstruktion, de forgyldte stik og den pålidelige kontakt værdsættes.",
+     "simpleTitle": "Solid konstruktion og sikker kontakt",
      "bias": "positive",
-     "key": "secure-connectors",
-     "groupId": "0cd0eeec-4381-4854-8cec-39b467b87850"
+     "key": "build-solid",
+     "groupId": "83ab315c-7865-435a-a12e-bde523723d8b"
+    },
+    "good value for money": {
+     "sentimentAnalysis": "Kablet anses for prisvenligt og leverer samtidig tilfredsstillende ydelse.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "value-good",
+     "groupId": "26daf8ec-731e-446c-b289-ebdc1a6269ef"
     }
    },
    "grouping": {
-    "1838ebe3-bfd3-4db8-a2ab-dea2137792a2": {
+    "9863a2b2-b596-471a-ae7a-7df8af6570f4": {
      "title": "Triggerfunktion",
-     "id": "1838ebe3-bfd3-4db8-a2ab-dea2137792a2",
+     "id": "9863a2b2-b596-471a-ae7a-7df8af6570f4",
      "references": [
-      "13b89225-e469-40f1-8071-ecffd49d9579",
       "82807d53-1dff-476b-9a60-2d1cc440cb7b",
-      "a7368e07-71ac-4be4-b9b4-dc79b9c1075b",
+      "13b89225-e469-40f1-8071-ecffd49d9579",
       "54a35c32-7d97-426a-9435-58cb51228057"
      ]
     },
-    "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4": {
-     "title": "Hovedtelefonbrug",
-     "id": "0eb4d1bc-6f55-4bd9-8e87-99c3df3053f4",
+    "04665dec-8b21-490b-b908-ea284dde9e7d": {
+     "title": "Hovedtelefontilslutning",
+     "id": "04665dec-8b21-490b-b908-ea284dde9e7d",
      "references": [
       "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
       "2d51c547-d871-4b05-b6f0-fe2d926e9c41",
       "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
      ]
     },
-    "0cd0eeec-4381-4854-8cec-39b467b87850": {
-     "title": "Kabelkvalitet",
-     "id": "0cd0eeec-4381-4854-8cec-39b467b87850",
+    "610d3afc-eee0-460d-966f-b2901d76bf62": {
+     "title": "Lydkvalitet",
+     "id": "610d3afc-eee0-460d-966f-b2901d76bf62",
+     "references": [
+      "26ae7a73-a782-495e-b5a3-1709267a509e",
+      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4"
+     ]
+    },
+    "83ab315c-7865-435a-a12e-bde523723d8b": {
+     "title": "Konstruktion og forbindelser",
+     "id": "83ab315c-7865-435a-a12e-bde523723d8b",
      "references": [
       "b5226068-2bfb-40ef-9406-c807122d1023",
-      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
-      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4"
+      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b"
+     ]
+    },
+    "26daf8ec-731e-446c-b289-ebdc1a6269ef": {
+     "title": "Værdi for pengene",
+     "id": "26daf8ec-731e-446c-b289-ebdc1a6269ef",
+     "references": [
+      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4",
+      "a7bb9af6-5473-48fd-9c17-7e6c4a887b86"
      ]
     }
    },
