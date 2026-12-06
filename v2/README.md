@@ -639,3 +639,7 @@ The dock's card size is now a stepper: − and + go one step smaller or larger (
 ## Log ud (2026-12-06)
 
 The seller's menu (and ⋯ on tablets) ends with **Log ud**: back to the start of the login screen, the shop number, as Skift butik does (`Pn.logout` → `Pn.switchShop`), after Gem / Gem ikke / Annuller when the drawing has unsaved work. The shop's details and its sellers stay on this PC, so logging in again is the shop number and a click on your name. New icon `logout` (Lucide log-out, ISC).
+
+## Nulstil HiFi Planner (2026-12-06)
+
+Admin › **Nulstil HiFi Planner…**: a fresh start in this browser, as if HiFi Planner had never been opened here. Every key HiFi Planner keeps in the browser (`hp2.*`, local and session storage) is deleted: projects and versions, open tabs, shops and sellers on this PC, every seller's settings, unpublished Editor drafts, the GitHub token and admin mode. Other pages on the same address keep theirs, and the published catalogue and GitHub are not touched. The window lists what goes, with the numbers (unpublished drafts in red), and the Nulstil button only works after ticking "Jeg forstår, at det ikke kan fortrydes". Then the page starts again at the login screen.

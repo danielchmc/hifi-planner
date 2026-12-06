@@ -2106,3 +2106,14 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .card.np-out { border-style: dashed; border-color: #6a6e75; }
 .card.np-out .card-img img { opacity: .55; }
 .np-note { position: absolute; bottom: -9px; left: 22px; /* on the bottom edge: the top edge has the Bluetooth/WiFi badges (right) and a floor-plan letter (the corner), and a narrow card has no room beside them */ z-index: 2; height: 16px; line-height: 14px; padding: 0 6px; background: #fff; border: 1px dashed #6a6e75; color: #44474e; font: 600 8.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+
+/* v6.14 (2026-12-06): card size in the dock as − 100 % + (one click a step; the percentage resets to 100 %, right-click for presets) */
+.td-scale { display: inline-flex; align-items: center; flex: none; }
+.td-i.td-step { min-width: 28px; padding: 0 5px; }
+.td-i.td-val { min-width: 0; padding: 0 3px; }
+.td-val .td-pct { min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
+@media (pointer: coarse) { .td-i.td-step { min-width: 34px; } }
+
+/* v6.15 (2026-12-06): Nulstil HiFi Planner (Admin menu) */
+.reset-list { margin: 6px 0 12px; padding-left: 18px; display: grid; gap: 3px; }
+.reset-list li.warn { color: var(--err); }

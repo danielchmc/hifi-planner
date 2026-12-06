@@ -512,6 +512,8 @@
       { label: t('BC quote (test)', 'BC-tilbud (test)'), icon: 'send', note: 'Business Central', fn: () => HP.bc.open() }, // js/bc.js (2026-12-02)
       n ? 'sep' : null,
       n ? { label: t('Publish', 'Udgiv') + ' (' + n + ')', icon: 'cloud', accent: true, note: t('to all shops', 'til alle butikker'), fn: () => HP.editor.publish() } : null,
+      'sep',
+      { label: t('Reset HiFi Planner…', 'Nulstil HiFi Planner…'), icon: 'trash', danger: true, fn: () => Pn.resetApp() },
     ].filter(Boolean);
   };
   const userItems = () => {
@@ -1299,6 +1301,35 @@
   Pn.importFile = () => { if (!importIn.isConnected) document.body.append(importIn); importIn.click(); }; // opens in a new tab (Pn.openDoc): nothing to save first
   // another shop: asks to save first when the open project has changes, then the sign-in starts again (the drawing stays)
   Pn.switchShop = () => Pn.guard(() => { LS.del('shop'); LS.del('seller'); HP.leaving = true; location.reload(); });
+  /* Nulstil HiFi Planner (2026-12-06, the Admin menu): a fresh start in this browser, as if HiFi Planner had never been opened here.
+     Everything HiFi Planner keeps in the browser goes: projects and their versions, open tabs, shops and sellers on this PC,
+     settings, Editor drafts not published, the GitHub token. Only HiFi Planner's own keys (hp2.*): other pages on the same
+     address keep theirs. The published catalogue and everything on GitHub is not touched. The window says what will go, with the
+     numbers, and needs a tick before the button works; then the page starts again at the login screen. */
+  Pn.resetApp = () => {
+    const keys = () => { const k = []; try { for (let i = 0; i < localStorage.length; i++) { const x = localStorage.key(i); if (x && x.indexOf('hp2.') === 0) k.push(x); } } catch (e) { /* no storage */ } return k; };
+    const nProj = projAll().length, nDraft = cat.dirtyCount(), nSell = Object.keys(LS.get('sellers', {})).length, nShop = Object.keys(LS.get('shops', {})).length;
+    const li = (txt, n) => h('li', null, txt, n != null ? h('b', null, ' (' + n + ')') : null);
+    const ok = h('input', { type: 'checkbox', onchange: () => { go.disabled = !ok.checked; } });
+    const go = h('button.btn.danger', { disabled: true, onclick: () => {
+      if (HP.stat) HP.stat('HiFi Planner nulstillet');
+      keys().forEach((k) => { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } });
+      try { Object.keys(sessionStorage).filter((k) => k.indexOf('hp2.') === 0).forEach((k) => sessionStorage.removeItem(k)); } catch (e) { /* ignore */ }
+      HP.leaving = true; location.replace(location.pathname + location.search); // without the #: nothing is opened from a link
+    } }, icon('trash', 14), t('Reset', 'Nulstil'));
+    const close = HP.modal({ title: t('Reset HiFi Planner', 'Nulstil HiFi Planner'), size: 'sm',
+      body: h('div', null,
+        h('p', null, t('A fresh start in this browser, as if HiFi Planner had never been opened here. Deleted from this browser:', 'En frisk start i denne browser, som om HiFi Planner aldrig var åbnet her. Slettes fra denne browser:')),
+        h('ul.reset-list', null,
+          li(t('Projects and their versions, and the open tabs', 'Projekter og deres versioner, og de åbne faner'), nProj),
+          li(t('Shops and sellers on this PC', 'Butikker og sælgere på denne PC'), nShop + ' / ' + nSell),
+          li(t('Settings for every seller (language, theme, behaviour)', 'Indstillinger for alle sælgere (sprog, tema, adfærd)')),
+          nDraft ? h('li.warn', null, t('Editor drafts that are not published', 'Kladder i Editoren, der ikke er udgivet'), h('b', null, ' (' + nDraft + ')')) : null,
+          li(t('The GitHub token and admin mode', 'GitHub-token og admin-tilstand'))),
+        h('p.muted', null, t('The published catalogue and everything on GitHub stay as they are. This cannot be undone: export a proposal first (Filer › Eksportér fil) if you need it.', 'Det udgivne katalog og alt på GitHub forbliver som det er. Det kan ikke fortrydes: eksportér et tilbud først (Filer › Eksportér fil), hvis du skal bruge det.')),
+        h('label.check', null, ok, t('I understand that this cannot be undone', 'Jeg forstår, at det ikke kan fortrydes'))),
+      foot: [h('button.btn', { onclick: () => close() }, t('Cancel', 'Annuller')), go] });
+  };
   // Log ud (2026-12-06, the seller's menu): back to the start of the login screen, the shop number. The shop's details and its
   // sellers stay on this PC, so logging in again is the shop number and a click on your name.
   Pn.logout = () => { HP.stat && HP.stat('Log ud'); Pn.switchShop(); };
