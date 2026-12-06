@@ -20,7 +20,7 @@
    "212a9e87-48c4-4e9d-8dff-24d28a8c4a4a",
    "8fbacef7-99b0-4e57-a6e3-05625db04f03"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 26,
@@ -183,12 +183,11 @@
      "productCode": "DP29F"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 30. januar",
+     "deliveryDate": "2027-01-30T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 53,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 6,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -257,63 +256,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DP29FX betragtes generelt som en meget velfungerende og brugervenlig pladespiller med god værdi for pengene, ren og behagelig lyd samt enkel betjening. Det enkle design og den praktiske ydelse passer godt til daglig vinyllytning, og flere brugere roser finish, driftssikkerhed og kompatibilitet med almindelige anlæg. Enkelte anmeldelser kritiserer den lette konstruktion, lidt spinkle mekaniske knapper og den begrænsede justering af pickup-løfteren, mens enkelte kommentarer finder det samlede resultat skuffende.",
+   "summary": "DP29FX er en varm, ren og punchy pladespiller, der leverer imponerende værdi til en fornuftig pris. Enkel betjening, nem installation og solid hverdagsydelse gør vinylafspilning indbydende og ukompliceret. Konstruktionen føles dog lidt spinkel, og enkelte mekaniske eller justeringsmæssige begrænsninger holder den fra ægte high-end-niveau.",
    "headlines": {
-    "excellent value at a reasonable price": {
-     "sentimentAnalysis": "Produktet vurderes gentagne gange som et godt eller fremragende køb til prisen, især til almindelig lytning uden high-end-krav.",
-     "simpleTitle": "Fremragende værdi til en rimelig pris",
+    "excellent value for everyday vinyl listening": {
+     "sentimentAnalysis": "Pladespilleren roses gentagne gange som et fornuftigt og overkommeligt køb med stor værdi i hverdagen.",
+     "simpleTitle": "Fremragende værdi til daglig vinylafspilning",
      "bias": "positive",
-     "key": "value",
-     "groupId": "2091329f-a1b9-47fd-be1c-f49fe0743aa5"
+     "key": "price-value",
+     "groupId": "f14fa0e1-2430-4678-8ea7-71ed5d1675e7"
     },
     "simple and convenient operation": {
-     "sentimentAnalysis": "Den enkle betjening, installation og opsætning roses gentagne gange for at gøre vinyllytning nemt.",
+     "sentimentAnalysis": "Nem håndtering, opsætning og betjening fremhæves gentagne gange som en styrke uden behov for kompliceret kalibrering.",
      "simpleTitle": "Enkel og bekvem betjening",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "ce1dcc85-0016-4144-a935-eebdfd6dd446"
+     "key": "ease-of-use",
+     "groupId": "c41dc472-cedd-4d3d-af9f-c36fbe5d9a78"
     },
     "clean, enjoyable sound": {
-     "sentimentAnalysis": "Pladespilleren roses for ren lyd af god kvalitet, som fungerer godt til almindelig hjemmelytning og forskellige anlæg.",
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som ren, god eller fremragende med tilfredsstillende vinylgengivelse i hjemmet.",
      "simpleTitle": "Ren og behagelig lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "ca15aa01-0367-4e73-b62a-0ff12c9fee90"
+     "key": "sound-quality",
+     "groupId": "873257ef-d9f9-4ee7-a79a-70d19c0536ce"
     },
-    "lightweight construction and awkward pickup lift": {
-     "sentimentAnalysis": "Nogle brugere finder kabinettet og de mekaniske betjeninger for spinkle, mens en anden oplever, at pickup-løfteren er for kort.",
-     "simpleTitle": "Let konstruktion og upraktisk pickup-løfter",
+    "lightweight construction and limited adjustment": {
+     "sentimentAnalysis": "Nogle anmeldelser oplever konstruktionen som spinkel og bemærker mangler ved pickup-liften eller placeringsmulighederne.",
+     "simpleTitle": "Spinkel konstruktion og begrænsede justeringsmuligheder",
      "bias": "negative",
-     "key": "build",
-     "groupId": "6e457a74-03b4-40f2-b916-cfc7b2609efe"
-    },
-    "disappointing sound performance": {
-     "sentimentAnalysis": "To anmeldelser beskriver afspilningsresultatet som meget dårligt eller knap tilstrækkeligt trods den overvejende positive feedback om lyden.",
-     "simpleTitle": "Skuffende lydgengivelse",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "ca15aa01-0367-4e73-b62a-0ff12c9fee90"
+     "key": "build-quality",
+     "groupId": "c8f8071e-4a64-46de-b39a-f6478b1c13e0"
     }
    },
    "grouping": {
-    "ca15aa01-0367-4e73-b62a-0ff12c9fee90": {
-     "title": "Lydkvalitet",
-     "id": "ca15aa01-0367-4e73-b62a-0ff12c9fee90",
-     "references": [
-      "d81a8c9b-48f0-4e46-84f6-36073609ae09",
-      "1ab28e91-84cb-43d5-aff3-ec767cc40d28",
-      "581b9301-3765-4415-ac57-ffe75246c188",
-      "407a947a-cd77-477c-80cf-a205adeb8c0a",
-      "caee8b85-b9c0-41b5-a6d0-2d532d2589cd",
-      "f9fb9287-10cc-4904-afe9-da9243ec044e",
-      "fe89f577-cfa8-493b-82d5-2409fb598f6b",
-      "f5c22abf-5a7a-4497-9683-9b550303122f",
-      "79c719da-af06-4918-b69a-47e74a672f23"
-     ]
-    },
-    "2091329f-a1b9-47fd-be1c-f49fe0743aa5": {
-     "title": "Værdi for pengene",
-     "id": "2091329f-a1b9-47fd-be1c-f49fe0743aa5",
+    "f14fa0e1-2430-4678-8ea7-71ed5d1675e7": {
+     "title": "Pris og værdi",
+     "id": "f14fa0e1-2430-4678-8ea7-71ed5d1675e7",
      "references": [
       "14652331-f45e-4e3f-839a-8eb866a8867a",
       "21b32535-595f-4085-ba87-b28d8b56ae4c",
@@ -326,9 +303,9 @@
       "1512f0b5-3467-4a34-90aa-56613760e19c"
      ]
     },
-    "ce1dcc85-0016-4144-a935-eebdfd6dd446": {
+    "c41dc472-cedd-4d3d-af9f-c36fbe5d9a78": {
      "title": "Brugervenlighed",
-     "id": "ce1dcc85-0016-4144-a935-eebdfd6dd446",
+     "id": "c41dc472-cedd-4d3d-af9f-c36fbe5d9a78",
      "references": [
       "0a0630cd-0cc0-412a-a377-578ee2a4a45c",
       "caee8b85-b9c0-41b5-a6d0-2d532d2589cd",
@@ -336,17 +313,29 @@
       "f9fb9287-10cc-4904-afe9-da9243ec044e",
       "0c7b29af-72d3-4512-b22a-adf397ac9482",
       "79c719da-af06-4918-b69a-47e74a672f23",
-      "0caed874-e081-4b66-9224-47179c1cd71a",
-      "cd3e5a10-64f6-4e9d-9786-4e5597a1ca4e"
+      "0caed874-e081-4b66-9224-47179c1cd71a"
      ]
     },
-    "6e457a74-03b4-40f2-b916-cfc7b2609efe": {
+    "873257ef-d9f9-4ee7-a79a-70d19c0536ce": {
+     "title": "Lydkvalitet",
+     "id": "873257ef-d9f9-4ee7-a79a-70d19c0536ce",
+     "references": [
+      "d81a8c9b-48f0-4e46-84f6-36073609ae09",
+      "1ab28e91-84cb-43d5-aff3-ec767cc40d28",
+      "581b9301-3765-4415-ac57-ffe75246c188",
+      "caee8b85-b9c0-41b5-a6d0-2d532d2589cd",
+      "f9fb9287-10cc-4904-afe9-da9243ec044e",
+      "79c719da-af06-4918-b69a-47e74a672f23"
+     ]
+    },
+    "c8f8071e-4a64-46de-b39a-f6478b1c13e0": {
      "title": "Byggekvalitet",
-     "id": "6e457a74-03b4-40f2-b916-cfc7b2609efe",
+     "id": "c8f8071e-4a64-46de-b39a-f6478b1c13e0",
      "references": [
       "e765bb32-1571-487b-b005-b8ac7031c7f3",
       "e00014a6-291b-4cd4-ac27-2707bfa1bb78",
-      "95279b17-47bf-4dd1-8136-81fdb79ec6f8"
+      "95279b17-47bf-4dd1-8136-81fdb79ec6f8",
+      "0c7b29af-72d3-4512-b22a-adf397ac9482"
      ]
     }
    },

@@ -20,7 +20,7 @@
    "59791f9d-b568-43bd-b774-e2d0a9346d06",
    "21f56800-5f33-43fd-991a-d603ab2c2200"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 95714,
@@ -134,7 +134,7 @@
   "stockItemAlternative": {
    "save": "1.500,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=DENDP400",
-   "availableQuantity": 2,
+   "availableQuantity": 1,
    "lowestPrice": "3.099,-"
   },
   "variants": [
@@ -192,8 +192,8 @@
      "productCode": "DENDP400WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
      "inventoryStatusType": "notInStockAtpDate"
@@ -331,12 +331,11 @@
      "productCode": "DENDP400BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 6,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -396,55 +395,82 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon DP400 betragtes generelt som en stilfuld og velbygget pladespiller med varm, detaljeret og behagelig lyd, især til prisen. Opsætning og daglig betjening er som regel nem, mens den automatiske afbrydelse er en værdsat bekvemmelighed, og den indbyggede forforstærker fungerer godt med mange anlæg. Det usædvanlige aftagelige støvlåg er flot, men efterlader dele af pladespilleren ubeskyttede, og flere ejere synes, at løftearmen er for lille eller sidder for tæt på tonearmen.",
+   "summary": "Denon DP400 roses bredt for sit stilfulde og velbyggede design, varme, fyldige og medrivende lyd, nemme opsætning og intuitive betjening. Den automatiske afbrydelse, det markante støvlågsdesign og muligheden for at skifte pickup giver ekstra praktisk og visuel værdi. Den gennemgående kritik er det løse og ufuldstændige støvlåg, mens nogle også synes, at standard-pickuppen og den indbyggede RIAA-forstærker kan opgraderes.",
    "headlines": {
-    "warm, detailed and enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den fyldige, varme og meget behagelige lyd, og nogle mener, at den overgår forventningerne eller giver deres pladesamlinger nyt liv.",
-     "simpleTitle": "Varm, detaljeret og behagelig lyd",
+    "dust cover leaves parts of the turntable exposed": {
+     "sentimentAnalysis": "Ejerne kan lide lågets udseende, men bemærker gentagne gange, at det er løst, ikke fastgjort til pladespilleren og lader områder være udsat for støv, så nogle bruger et ekstra klæde eller cover.",
+     "simpleTitle": "Støvlåget beskytter ikke hele pladespilleren",
+     "bias": "negative",
+     "key": "design_cover",
+     "groupId": "8df70f44-a1d0-41ca-924e-163f3055f59f"
+    },
+    "easy assembly and intuitive operation": {
+     "sentimentAnalysis": "De fleste beskriver opsætningen som hurtig og enkel, godt understøttet af tydelige instruktioner, mens betjeningen opleves som intuitiv.",
+     "simpleTitle": "Nem montering og intuitiv betjening",
+     "bias": "positive",
+     "key": "setup_use",
+     "groupId": "366baf1f-70f7-4543-8b21-b21c40a6f0fd"
+    },
+    "strong value for the price": {
+     "sentimentAnalysis": "DP400 anses generelt for at være godt prissat i forhold til byggekvalitet, lyd og funktioner, især i mellemklassen.",
+     "simpleTitle": "Stærk værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "76ab413f-989e-4e68-b275-4315f38124ac"
+    },
+    "warm, rich and highly detailed sound": {
+     "sentimentAnalysis": "Lytterne beskriver gennemgående lyden som smuk, fyldig, varm, kraftfuld og medrivende, og nogle oplever, at gamle pladesamlinger får nyt liv.",
+     "simpleTitle": "Varm, fyldig og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "eb340620-f347-4a7c-b6aa-55333a2cf8f4"
+     "groupId": "be73bd1e-f3ac-4d1d-8208-57380abe72ac"
     },
-    "a striking, premium-looking design": {
-     "sentimentAnalysis": "Pladespilleren beskrives gentagne gange som flot, stilfuld og veludført, og det karakteristiske låg gør den til et blikfang i hjemmet.",
-     "simpleTitle": "Markant design med eksklusivt udtryk",
+    "striking, stylish design": {
+     "sentimentAnalysis": "DP400 roses gentagne gange som smuk, moderne og iøjnefaldende, og det særlige låg passer ind i boligen og kan vise et pladeomslag.",
+     "simpleTitle": "Markant og stilfuldt design",
      "bias": "positive",
-     "key": "design",
-     "groupId": "7fba3fd2-23b0-4d98-a385-759aa9a3f01a"
-    },
-    "simple installation and operation": {
-     "sentimentAnalysis": "Ejere fortæller ofte, at montering, justering af pickup og daglig betjening er ligetil, og at tydelige instruktioner hjælper med opsætningen.",
-     "simpleTitle": "Nem opsætning og betjening",
-     "bias": "positive",
-     "key": "setup",
-     "groupId": "dabe8f23-e90b-494c-8646-4119d4c36fa5"
-    },
-    "the removable cover does not keep out enough dust": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer det løse eller delvise støvlåg, fordi støv kan nå pladetallerkenen og andre ubeskyttede områder, så ekstra rengøring eller et separat låg kan blive nødvendigt.",
-     "simpleTitle": "Det aftagelige låg beskytter ikke godt nok mod støv",
-     "bias": "negative",
-     "key": "dustcover",
-     "groupId": "3046615f-db41-4017-9901-83343c7a32ec"
+     "key": "design_cover",
+     "groupId": "8df70f44-a1d0-41ca-924e-163f3055f59f"
     },
     "automatic stop is a welcome convenience": {
-     "sentimentAnalysis": "Den automatiske stopfunktion roses gentagne gange som nyttig, især af ejere der ønskede bekvemmelighed uden en fuldautomatisk pladespiller.",
-     "simpleTitle": "Automatisk stop er en praktisk funktion",
+     "sentimentAnalysis": "Den automatiske afbrydelse fremhæves gentagne gange som en nyttig fordel og praktisk beskyttelse, når pladen er færdig.",
+     "simpleTitle": "Automatisk afbrydelse er praktisk",
      "bias": "positive",
-     "key": "autostop",
-     "groupId": "6faabfb8-0cc4-4052-b780-4f67f53171bd"
+     "key": "auto_stop",
+     "groupId": "e0849d70-4b77-49e8-89a8-1cecda6d8f51"
+    },
+    "cartridge upgrades can improve the sound further": {
+     "sentimentAnalysis": "Flere ejere bruger eller anbefaler opgraderede pickupper fra Ortofon, Audio-Technica eller Sumiko for en endnu varmere og mere raffineret gengivelse.",
+     "simpleTitle": "Pickup-opgraderinger kan forbedre lyden yderligere",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "be73bd1e-f3ac-4d1d-8208-57380abe72ac"
+    },
+    "tonearm lever is positioned too close": {
+     "sentimentAnalysis": "Flere brugere synes, at tonearmsløftet er for lille eller sidder for tæt på armen, så man let kan komme til at røre den ved et uheld.",
+     "simpleTitle": "Tonearmsløftet sidder for tæt på",
+     "bias": "negative",
+     "key": "setup_use",
+     "groupId": "366baf1f-70f7-4543-8b21-b21c40a6f0fd"
     }
    },
    "grouping": {
-    "eb340620-f347-4a7c-b6aa-55333a2cf8f4": {
+    "be73bd1e-f3ac-4d1d-8208-57380abe72ac": {
      "title": "Lydkvalitet",
-     "id": "eb340620-f347-4a7c-b6aa-55333a2cf8f4",
+     "id": "be73bd1e-f3ac-4d1d-8208-57380abe72ac",
      "references": [
       "5b0d92d6-ad0d-40c6-9965-2fe5fbe7d54e",
       "f717ae9e-9e54-461d-8043-7edf55878b71",
       "e725f01e-95ba-4550-9b8e-27bb62c375b1",
       "0f0cc6ba-41f2-4187-9275-02b458251a13",
       "58f10bbe-5be6-41ca-a4b7-e1b84e570282",
+      "a2e2fde8-bc59-4ed8-aa77-ed503c58be89",
+      "3e17e043-e1b2-4a42-a514-0dbf003ec16d",
+      "dcf1ffd6-5518-4e72-baa3-efab1111ccef",
+      "b970054e-354c-46e8-8acc-d44971436b24",
       "b7948c96-e42f-4626-82d4-66ce74bddf04",
+      "0ed7a1e6-a96d-4577-923e-207f3b944a28",
+      "f52670b2-93fe-45d3-8975-4fe1c9600f31",
       "652c76a6-d2b0-49ea-a1ae-258be9d7e8f6",
       "1f2759c8-da60-4775-9c54-324f9ebbd8fe",
       "c146c9d4-df01-49a7-868a-2d16e36a172a",
@@ -452,21 +478,20 @@
       "c48f6876-5f14-47e1-a03a-587580678c97",
       "948b11e8-2d71-4c65-a8f8-b11ba1e46bc9",
       "4efd5458-6c2a-4753-912f-b458045dc36f",
-      "d303ea5b-0e8e-42f5-a991-de9a28e20599",
       "968a54c8-041d-4ad2-8ceb-3cfe4376b6a0",
       "9c20f08f-fa48-4f6c-bcda-ca754d176eec",
       "a91a8127-d7e7-4a3e-a703-fe0a8a8b9c3b",
       "42f5e6b8-ba46-4a2a-911f-765b920ff537",
       "82c9e55b-f451-4b4f-a832-2705f7b80a20",
+      "ec5f6cf6-7ea4-4a56-9f7c-3c73d69986e8",
       "e87b0e0f-628f-4e67-9a5b-3e94f8124006",
       "28ca8c3d-e325-4363-b4bb-d29838a0ec6a"
      ]
     },
-    "7fba3fd2-23b0-4d98-a385-759aa9a3f01a": {
-     "title": "Design og byggekvalitet",
-     "id": "7fba3fd2-23b0-4d98-a385-759aa9a3f01a",
+    "8df70f44-a1d0-41ca-924e-163f3055f59f": {
+     "title": "Design og støvlåg",
+     "id": "8df70f44-a1d0-41ca-924e-163f3055f59f",
      "references": [
-      "5b0d92d6-ad0d-40c6-9965-2fe5fbe7d54e",
       "e69ecc0f-d96a-496b-a09d-f05bd6896d3d",
       "6c68de4a-e791-4142-9833-28be2e10c5b0",
       "330888a6-4f97-4327-ace5-072f94a02f1d",
@@ -474,25 +499,31 @@
       "0f0cc6ba-41f2-4187-9275-02b458251a13",
       "72fa941a-3fc2-4e1a-ae5a-0092f9b8e87c",
       "58f10bbe-5be6-41ca-a4b7-e1b84e570282",
-      "3bab4a1b-e24a-4043-a3fd-2a3ed060d8f2",
-      "0ed7a1e6-a96d-4577-923e-207f3b944a28",
-      "dc222b04-a628-480c-bfb8-d36ba0335ad7",
+      "e20f2747-0e91-4433-9abf-5136b71bddc0",
+      "dcf1ffd6-5518-4e72-baa3-efab1111ccef",
+      "9aa44c25-8d10-4675-bac7-9b7a9eb9e70a",
       "c146c9d4-df01-49a7-868a-2d16e36a172a",
       "93a65ba5-3c4a-472e-b13d-23ae83afbfd0",
+      "c48f6876-5f14-47e1-a03a-587580678c97",
+      "65e889da-d8b0-483a-9b10-5bbbc59475b1",
       "e6f4b7ad-d272-4fe7-ae66-d8e8d0e15480",
-      "9aa44c25-8d10-4675-bac7-9b7a9eb9e70a",
       "d303ea5b-0e8e-42f5-a991-de9a28e20599",
+      "0a0d1582-9c33-4721-9fff-930d21de8248",
+      "2a6d8f7d-1632-45b9-868a-b540372f2e3b",
       "86af71ef-ac1a-4e4e-92f5-70ce75b7d3c7",
-      "42f5e6b8-ba46-4a2a-911f-765b920ff537",
       "3f35f03c-52ee-437a-811f-399eb53f84b7",
       "a7a89505-6f5d-4b20-82b1-194821830e00",
-      "28ca8c3d-e325-4363-b4bb-d29838a0ec6a"
+      "cf17e550-1dde-4bd1-a0d0-67744ef0c09c",
+      "28ca8c3d-e325-4363-b4bb-d29838a0ec6a",
+      "42f5e6b8-ba46-4a2a-911f-765b920ff537",
+      "e87b0e0f-628f-4e67-9a5b-3e94f8124006"
      ]
     },
-    "dabe8f23-e90b-494c-8646-4119d4c36fa5": {
+    "366baf1f-70f7-4543-8b21-b21c40a6f0fd": {
      "title": "Opsætning og brugervenlighed",
-     "id": "dabe8f23-e90b-494c-8646-4119d4c36fa5",
+     "id": "366baf1f-70f7-4543-8b21-b21c40a6f0fd",
      "references": [
+      "a8d2cd43-79b5-4741-8f39-b929026f9ddb",
       "6c68de4a-e791-4142-9833-28be2e10c5b0",
       "330888a6-4f97-4327-ace5-072f94a02f1d",
       "44064ed0-07fc-4980-916c-31fe5a0562e0",
@@ -502,58 +533,61 @@
       "a2e2fde8-bc59-4ed8-aa77-ed503c58be89",
       "3e17e043-e1b2-4a42-a514-0dbf003ec16d",
       "d4f9605d-89b2-4816-9169-83bfe3453b2f",
+      "f52670b2-93fe-45d3-8975-4fe1c9600f31",
+      "c146c9d4-df01-49a7-868a-2d16e36a172a",
       "88784fa6-42e5-468d-805c-4c1088ab0340",
       "93a65ba5-3c4a-472e-b13d-23ae83afbfd0",
       "948b11e8-2d71-4c65-a8f8-b11ba1e46bc9",
-      "04914397-fe82-4ad5-b1a9-93943ea95fef",
       "86af71ef-ac1a-4e4e-92f5-70ce75b7d3c7",
       "483481f0-fd00-4f7f-bb91-1274c1bdea1a",
-      "5a622260-7910-471c-ad5a-faa6746a61cc",
-      "28ca8c3d-e325-4363-b4bb-d29838a0ec6a"
-     ]
-    },
-    "3046615f-db41-4017-9901-83343c7a32ec": {
-     "title": "Støvlåg",
-     "id": "3046615f-db41-4017-9901-83343c7a32ec",
-     "references": [
-      "e69ecc0f-d96a-496b-a09d-f05bd6896d3d",
-      "e20f2747-0e91-4433-9abf-5136b71bddc0",
-      "3e17e043-e1b2-4a42-a514-0dbf003ec16d",
-      "dcf1ffd6-5518-4e72-baa3-efab1111ccef",
-      "72fa941a-3fc2-4e1a-ae5a-0092f9b8e87c",
-      "dc222b04-a628-480c-bfb8-d36ba0335ad7",
-      "65e889da-d8b0-483a-9b10-5bbbc59475b1",
-      "5a622260-7910-471c-ad5a-faa6746a61cc",
+      "05d95f8c-9539-4367-bf93-00007f6dfed0",
+      "e6f4b7ad-d272-4fe7-ae66-d8e8d0e15480",
       "42f5e6b8-ba46-4a2a-911f-765b920ff537",
-      "483481f0-fd00-4f7f-bb91-1274c1bdea1a",
-      "cf17e550-1dde-4bd1-a0d0-67744ef0c09c",
-      "e68b88b0-11a7-4147-89de-1a20a265a6a9",
       "e87b0e0f-628f-4e67-9a5b-3e94f8124006"
      ]
     },
-    "6faabfb8-0cc4-4052-b780-4f67f53171bd": {
-     "title": "Automatisk stop",
-     "id": "6faabfb8-0cc4-4052-b780-4f67f53171bd",
+    "76ab413f-989e-4e68-b275-4315f38124ac": {
+     "title": "Pris og kvalitet",
+     "id": "76ab413f-989e-4e68-b275-4315f38124ac",
+     "references": [
+      "e69ecc0f-d96a-496b-a09d-f05bd6896d3d",
+      "3bab4a1b-e24a-4043-a3fd-2a3ed060d8f2",
+      "5d17037e-341f-425e-b0d0-7518808f0098",
+      "f52670b2-93fe-45d3-8975-4fe1c9600f31",
+      "652c76a6-d2b0-49ea-a1ae-258be9d7e8f6",
+      "0e326809-3109-4ef7-92ab-ceb9f0e26256",
+      "250a059f-6e46-4c17-97ef-8499dc4d748f",
+      "a982a68f-a488-41ae-b6a6-8b5d5c1ac8f5",
+      "4c61c09a-7245-4c86-94da-0ea0a3c1b4d7",
+      "16e246b8-8c32-4e6d-916a-5e26c574f911",
+      "ec5f6cf6-7ea4-4a56-9f7c-3c73d69986e8",
+      "0f239be8-05c8-43ea-afa9-9be9d81c44c9"
+     ]
+    },
+    "e0849d70-4b77-49e8-89a8-1cecda6d8f51": {
+     "title": "Automatisk afbrydelse",
+     "id": "e0849d70-4b77-49e8-89a8-1cecda6d8f51",
      "references": [
       "3c4517f9-5a64-4b5f-9103-4a2c0b671454",
-      "01182376-20fe-4a3b-bdca-2b9e7946af96",
       "e725f01e-95ba-4550-9b8e-27bb62c375b1",
+      "01182376-20fe-4a3b-bdca-2b9e7946af96",
       "75e2480e-2f68-4c61-910f-96f9e52044f4",
       "86af71ef-ac1a-4e4e-92f5-70ce75b7d3c7",
       "ec5f6cf6-7ea4-4a56-9f7c-3c73d69986e8",
+      "e68b88b0-11a7-4147-89de-1a20a265a6a9",
       "e87b0e0f-628f-4e67-9a5b-3e94f8124006",
       "5a622260-7910-471c-ad5a-faa6746a61cc"
      ]
     }
    },
-   "rating": 4.78294573643411,
-   "count": 129,
+   "rating": 4.77692307692308,
+   "count": 130,
    "reviewCount": 76,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
-    "4": 22,
+    "4": 23,
     "5": 105
    }
   },

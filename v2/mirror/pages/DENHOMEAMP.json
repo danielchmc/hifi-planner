@@ -280,7 +280,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 31,
+     "availableQuantity": 29,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -333,17 +333,13 @@
      {
       "sku": "DIRACSTEREOFULL",
       "priceDetails": {
-       "price": 1359,
-       "priceFormatted": "1.359,-",
-       "priceBefore": 1699,
-       "priceBeforeFormatted": "1.699,-",
-       "priceSavingsFormatted": "340,-",
+       "price": 1699,
+       "priceFormatted": "1.699,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-11-30T22:59:00Z",
-       "unitPrice": 1359,
-       "unitPriceBefore": 1699
+       "unitPrice": 1699,
+       "unitPriceBefore": 1359
       },
       "url": "/dirac-live-license-opgradering/diracstereofull/",
       "imageUrl": "https://images.hifiklubben.com/image/a35c9aa7-6636-4634-89fd-500b36dbbf7b",
@@ -464,47 +460,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOMEAMP leverer en varm, ren og slagkraftig lyd med imponerende effekt og forvandler tv, streamingsystemer og passive højttalere til en medrivende lytteoplevelse. Det kompakte design, den enkle opsætning og den stabile HEOS-streaming gør forstærkeren særligt attraktiv til enkel lyd i høj kvalitet. Skift mellem indgange, eARC-kompatibilitet og en til tider ulogisk app kan dog lejlighedsvis forstyrre den ellers meget tilfredsstillende oplevelse.",
+   "summary": "DENHOMEAMP leverer varm, ren og slagkraftig lyd med rigelig effekt, så både TV-lyd og streamet musik bliver mere medrivende. Opsætningen er generelt nem, HEOS-streaming fungerer godt og stabilt, og det kompakte design passer flot til mindre anlæg. Inputskift og eARC kan være ustabile i nogle opsætninger, mens den begrænsede equalizer i appen og den manglende fjernbetjening reducerer fleksibiliteten.",
    "headlines": {
-    "rich, clean sound with ample power": {
-     "sentimentAnalysis": "Forstærkeren roses gentagne gange for kraftfuld, ren, detaljeret og meget behagelig lyd med forskellige højttalere og musikgenrer.",
-     "simpleTitle": "Fyldig, ren lyd med rigelig effekt",
+    "rich, powerful and versatile sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den rene, detaljerede og kraftfulde lyd med rigeligt overskud til krævende højttalere og forskellig musik.",
+     "simpleTitle": "Fyldig, kraftfuld og alsidig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "077c5af6-aa38-4732-8cd2-fd466a2b32fe"
+     "groupId": "25ce33cc-5d40-4d6a-8840-0aa4f8ced30a"
     },
-    "simple installation and friendly control": {
-     "sentimentAnalysis": "Opsætning og daglig betjening beskrives som enkel, intuitiv og stabil, især via HEOS.",
-     "simpleTitle": "Enkel opsætning og brugervenlig betjening",
+    "heos streaming is easy and stable": {
+     "sentimentAnalysis": "HEOS beskrives gentagne gange som overskuelig, brugervenlig og pålidelig til streaming og multiroom-styring.",
+     "simpleTitle": "HEOS-streaming er nem og stabil",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "13590264-eff0-468a-aaf1-3f3bdccd5076"
-    },
-    "heos app navigation can feel confusing": {
-     "sentimentAnalysis": "Trods generelt velfungerende HEOS-brug nævnes app-navigationen og equalizerens begrænsninger som svagheder i betjeningen.",
-     "simpleTitle": "Navigationen i HEOS-appen kan virke forvirrende",
-     "bias": "negative",
      "key": "app",
-     "groupId": "022d6e1e-40f8-4e34-b5d5-2f8446b93000"
+     "groupId": "60acc912-b5af-4392-bbcd-114cc737c39d"
     },
-    "input switching and eARC can be unreliable": {
-     "sentimentAnalysis": "Nogle tv- og indgangskombinationer kræver genstart eller opretter ikke eARC stabilt, hvilket er frustrerende trods velfungerende line-in, optisk og HDMI andre steder.",
-     "simpleTitle": "Skift mellem indgange og eARC kan være ustabilt",
+    "sound improves after break-in": {
+     "sentimentAnalysis": "Forstærkeren kan lyde tynd i begyndelsen, men udvikler efter længere tids brug en mere nuanceret og tilfredsstillende gengivelse.",
+     "simpleTitle": "Lyden forbedres efter tilspilning",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "25ce33cc-5d40-4d6a-8840-0aa4f8ced30a"
+    },
+    "input switching and eARC can be troublesome": {
+     "sentimentAnalysis": "Nogle opsætninger har svært ved at registrere alternative kilder eller opretholde stabile eARC-forbindelser.",
+     "simpleTitle": "Inputskift og eARC kan give problemer",
      "bias": "negative",
-     "key": "inputs",
-     "groupId": "0322a400-3a07-42d6-88a0-c57b39a91717"
+     "key": "tv",
+     "groupId": "dd2959d4-f43a-4937-84f7-b4442b58121c"
+    },
+    "compact form fits neatly into smaller systems": {
+     "sentimentAnalysis": "Det lille format værdsættes som en praktisk fordel uden at gå på kompromis med forstærkerens ydelse.",
+     "simpleTitle": "Det kompakte format passer godt i mindre anlæg",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "e0a95228-6b81-455e-aed9-187a96da3594"
     }
    },
    "grouping": {
-    "077c5af6-aa38-4732-8cd2-fd466a2b32fe": {
+    "25ce33cc-5d40-4d6a-8840-0aa4f8ced30a": {
      "title": "Lydkvalitet",
-     "id": "077c5af6-aa38-4732-8cd2-fd466a2b32fe",
+     "id": "25ce33cc-5d40-4d6a-8840-0aa4f8ced30a",
      "references": [
-      "b08ba1a4-f5db-4396-ab57-17b637da3cf6",
       "88a55184-97ab-4610-9525-fbfeb170d066",
       "5481ac3e-af53-47ca-8b34-32feeb3dca59",
       "af20c080-1f81-4cbd-ae03-b8afd4b0dfe9",
+      "b08ba1a4-f5db-4396-ab57-17b637da3cf6",
       "4a9fbb9f-79c1-4d65-a9c3-8bf84827b116",
+      "02d9e867-2423-4dfe-abe9-ad11be0dfe72",
       "d8ca29f4-7215-4138-b80c-a588b4d8372d",
       "49e1a421-b744-46cd-9211-4eaf46c4ec53",
       "ade25295-86a7-49be-b7fa-68d26a4289c0",
@@ -516,9 +520,9 @@
       "c372ef11-a8b8-42dc-8396-ff9b0333f372"
      ]
     },
-    "022d6e1e-40f8-4e34-b5d5-2f8446b93000": {
+    "60acc912-b5af-4392-bbcd-114cc737c39d": {
      "title": "App og streaming",
-     "id": "022d6e1e-40f8-4e34-b5d5-2f8446b93000",
+     "id": "60acc912-b5af-4392-bbcd-114cc737c39d",
      "references": [
       "b08ba1a4-f5db-4396-ab57-17b637da3cf6",
       "5481ac3e-af53-47ca-8b34-32feeb3dca59",
@@ -526,26 +530,28 @@
       "d0e77821-58bf-4a82-95f4-e7d6a370b01d",
       "af8a8446-68e2-4421-86aa-df5ca93feb7c",
       "9bf03aac-b7ab-4a18-baba-4f2d8ab19c1d",
-      "d776eff0-0aa8-4cbf-8e83-961fd2d45aa6"
-     ]
-    },
-    "13590264-eff0-468a-aaf1-3f3bdccd5076": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "13590264-eff0-468a-aaf1-3f3bdccd5076",
-     "references": [
-      "5481ac3e-af53-47ca-8b34-32feeb3dca59",
-      "d8ca29f4-7215-4138-b80c-a588b4d8372d",
       "d776eff0-0aa8-4cbf-8e83-961fd2d45aa6",
-      "f3ce34c5-4bf5-40f4-9abd-e8f24a407d4a"
+      "acdd5110-214e-4751-8622-ba9d1168e28c"
      ]
     },
-    "0322a400-3a07-42d6-88a0-c57b39a91717": {
-     "title": "Indgange og tv-forbindelse",
-     "id": "0322a400-3a07-42d6-88a0-c57b39a91717",
+    "dd2959d4-f43a-4937-84f7-b4442b58121c": {
+     "title": "TV- og inputforbindelser",
+     "id": "dd2959d4-f43a-4937-84f7-b4442b58121c",
      "references": [
       "4a9fbb9f-79c1-4d65-a9c3-8bf84827b116",
       "d0e77821-58bf-4a82-95f4-e7d6a370b01d",
-      "9bf03aac-b7ab-4a18-baba-4f2d8ab19c1d"
+      "5aa6aee6-b151-4c90-bc1e-5b342bb0d6f3",
+      "9bf03aac-b7ab-4a18-baba-4f2d8ab19c1d",
+      "d776eff0-0aa8-4cbf-8e83-961fd2d45aa6"
+     ]
+    },
+    "e0a95228-6b81-455e-aed9-187a96da3594": {
+     "title": "Størrelse og design",
+     "id": "e0a95228-6b81-455e-aed9-187a96da3594",
+     "references": [
+      "5481ac3e-af53-47ca-8b34-32feeb3dca59",
+      "d0e77821-58bf-4a82-95f4-e7d6a370b01d",
+      "af8a8446-68e2-4421-86aa-df5ca93feb7c"
      ]
     }
    },

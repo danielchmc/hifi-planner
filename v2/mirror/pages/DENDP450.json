@@ -175,8 +175,8 @@
      "productCode": "DENDP450WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
      "inventoryStatusType": "notInStockAtpDate"
@@ -341,48 +341,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENDP450 er en solidt bygget, stilfuld og brugervenlig pladespiller med varm, klar og medrivende lyd. Automatisk løft og stop, USB-optagelse og nem opsætning giver stor komfort i hverdagen. Den delvise støvlågsløsning, den lidt uhensigtsmæssige betjening af tonearmen, det lave USB-optageniveau samt enkelte problemer med vejledning og software er de største ulemper.",
+   "summary": "DENDP450 leverer varm, kraftfuld og omsluttende vinyllyd med solid forarbejdning og et attraktivt design. Nem opsætning, automatisk løft og stop samt praktisk USB-optagelse gør pladespilleren meget anvendelig. Enkelte brugsmæssige kompromiser består, især den korte eller uhensigtsmæssigt placerede armløfter, det ufuldstændige støvlåg og uklare eller manglende softwarevejledninger.",
    "headlines": {
-    "warm, clear and enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmigt gengivelsen som god, fantastisk eller behagelig, og ældre plader forbliver lyttevenlige.",
-     "simpleTitle": "Varm, klar og behagelig lyd",
+    "warm, clear and enjoyable vinyl sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmigt gengivelsen som god, fantastisk eller ren og fremhæver den behagelige vinyllyd.",
+     "simpleTitle": "Varm, klar og behagelig vinyllyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a0da0245-9fe5-4b3c-94be-d1a3cbd50872"
+     "key": "sound",
+     "groupId": "502b9131-d3d3-447d-b5a3-fe4500faf6f9"
     },
-    "convenient vinyl-to-USB recording": {
-     "sentimentAnalysis": "USB-optagelse roses som enkel og meget nyttig til at overføre plader til en USB-stick.",
-     "simpleTitle": "Praktisk optagelse fra vinyl til USB",
+    "usb recording makes digitisation convenient": {
+     "sentimentAnalysis": "USB-porten og direkte optagelse på en USB-stick roses som praktiske måder at digitalisere plader på.",
+     "simpleTitle": "USB-optagelse gør digitalisering nem",
      "bias": "positive",
-     "key": "usb-recording",
-     "groupId": "f9ec1392-ac35-402c-9547-75b52511ba15"
+     "key": "usb",
+     "groupId": "d53e83e4-e83c-4383-9166-df725673e36c"
     },
-    "automatic lift and stop are useful": {
-     "sentimentAnalysis": "Automatisk stop og løft opfattes som pålideligt og som en klar fordel i forhold til andre pladespillere.",
-     "simpleTitle": "Automatisk løft og stop er praktisk",
-     "bias": "positive",
-     "key": "automatic-lift-stop",
-     "groupId": "06160549-9942-4908-8c07-2db2291dae74"
-    },
-    "dust cover leaves parts exposed": {
-     "sentimentAnalysis": "Designet kritiseres for ikke at beskytte pladespilleren helt mod støv og for at gøre det frarådeligt at lade en plade ligge på.",
+    "dust cover leaves parts of the turntable exposed": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer det utraditionelle låg for ikke at beskytte tilstrækkeligt mod støv.",
      "simpleTitle": "Støvlåget afdækker ikke hele pladespilleren",
      "bias": "negative",
-     "key": "dust-cover-limitation",
-     "groupId": "32a21825-4979-4bc3-8c90-20430046a7f1"
+     "key": "dustcover",
+     "groupId": "84a05eef-0807-47e6-8f66-0c2d5eaed28b"
     },
-    "tonearm controls are awkward": {
-     "sentimentAnalysis": "Tonearmsløfteren vurderes som for kort eller placeret for tæt på lejet, hvilket gør betjeningen besværlig og kan flytte armen.",
-     "simpleTitle": "Tonearmsbetjeningen er uhensigtsmæssig",
+    "tonearm lift placement and return need improvement": {
+     "sentimentAnalysis": "Anmeldelserne peger på en for kort eller uhensigtsmæssigt placeret løftearm samt manglende korrekt retur af tonearmen.",
+     "simpleTitle": "Tonearmens løftearm og retur kræver forbedring",
      "bias": "negative",
-     "key": "tonearm-control-issue",
-     "groupId": "0be7506f-9157-4cb5-b80a-bb7b2b25f9ec"
+     "key": "tonearm",
+     "groupId": "8fd7e913-a58b-4ec3-a8f9-9ff26a14ec3d"
+    },
+    "automatic lift and stop add convenience": {
+     "sentimentAnalysis": "Automatisk stop og løft værdsættes som funktioner, der gør den daglige pladeafspilning lettere.",
+     "simpleTitle": "Automatisk løft og stop øger komforten",
+     "bias": "positive",
+     "key": "tonearm",
+     "groupId": "8fd7e913-a58b-4ec3-a8f9-9ff26a14ec3d"
     }
    },
    "grouping": {
-    "a0da0245-9fe5-4b3c-94be-d1a3cbd50872": {
+    "502b9131-d3d3-447d-b5a3-fe4500faf6f9": {
      "title": "Lydkvalitet",
-     "id": "a0da0245-9fe5-4b3c-94be-d1a3cbd50872",
+     "id": "502b9131-d3d3-447d-b5a3-fe4500faf6f9",
      "references": [
       "1945124d-470d-4075-aa0c-b8369d340235",
       "35acfecc-9a30-49a5-909d-1279911f7306",
@@ -395,42 +395,33 @@
       "234ab080-500a-4d1d-b917-0c567902b654"
      ]
     },
-    "32a21825-4979-4bc3-8c90-20430046a7f1": {
-     "title": "Støvlåg",
-     "id": "32a21825-4979-4bc3-8c90-20430046a7f1",
-     "references": [
-      "1945124d-470d-4075-aa0c-b8369d340235",
-      "11a01604-e4dc-4340-aa05-dd34c5a0ad1f",
-      "aa2eedad-22fb-4d8c-81e3-8d230e454b58",
-      "b9de9475-ef2a-4991-b76e-9f224ccf135f",
-      "7c1cbbeb-1149-4b80-91f8-56bdb9528eca"
-     ]
-    },
-    "f9ec1392-ac35-402c-9547-75b52511ba15": {
-     "title": "USB-digitalisering",
-     "id": "f9ec1392-ac35-402c-9547-75b52511ba15",
+    "d53e83e4-e83c-4383-9166-df725673e36c": {
+     "title": "USB-optagelse",
+     "id": "d53e83e4-e83c-4383-9166-df725673e36c",
      "references": [
       "32587394-f128-4469-bf88-73d5bdd3c3db",
-      "626efafb-491f-44e4-a8c9-706150fba751",
       "16e4888b-494e-4dd0-b31a-74fbdc9434d7",
       "b9de9475-ef2a-4991-b76e-9f224ccf135f",
       "f288853e-0e8c-4e43-95d6-5ef3b4b70dab"
      ]
     },
-    "0be7506f-9157-4cb5-b80a-bb7b2b25f9ec": {
+    "84a05eef-0807-47e6-8f66-0c2d5eaed28b": {
+     "title": "Støvlåg",
+     "id": "84a05eef-0807-47e6-8f66-0c2d5eaed28b",
+     "references": [
+      "1945124d-470d-4075-aa0c-b8369d340235",
+      "11a01604-e4dc-4340-aa05-dd34c5a0ad1f",
+      "aa2eedad-22fb-4d8c-81e3-8d230e454b58",
+      "b9de9475-ef2a-4991-b76e-9f224ccf135f"
+     ]
+    },
+    "8fd7e913-a58b-4ec3-a8f9-9ff26a14ec3d": {
      "title": "Betjening af tonearm",
-     "id": "0be7506f-9157-4cb5-b80a-bb7b2b25f9ec",
+     "id": "8fd7e913-a58b-4ec3-a8f9-9ff26a14ec3d",
      "references": [
       "1945124d-470d-4075-aa0c-b8369d340235",
       "35acfecc-9a30-49a5-909d-1279911f7306",
-      "6359c766-f250-4a54-b722-6545bdfe3999"
-     ]
-    },
-    "06160549-9942-4908-8c07-2db2291dae74": {
-     "title": "Automatiske funktioner",
-     "id": "06160549-9942-4908-8c07-2db2291dae74",
-     "references": [
-      "1945124d-470d-4075-aa0c-b8369d340235",
+      "6359c766-f250-4a54-b722-6545bdfe3999",
       "11a01604-e4dc-4340-aa05-dd34c5a0ad1f"
      ]
     }

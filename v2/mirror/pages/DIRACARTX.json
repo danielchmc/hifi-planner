@@ -18,7 +18,7 @@
   "gallery": [
    "9afdff0a-8a02-41b1-87b2-9bc1d6c66c18"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 269266,
@@ -81,30 +81,14 @@
     "productCode": "DIRACART",
     "ean": "7350182130020",
     "priceDetails": {
-     "priceValueId": 1221951,
-     "price": 1599,
-     "priceFormatted": "1.599,-",
-     "priceBefore": 1999,
-     "priceBeforeFormatted": "1.999,-",
-     "priceSavingsFormatted": "400,-",
+     "priceValueId": 1045732,
+     "price": 1999,
+     "priceFormatted": "1.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-11-30T22:59:00Z",
-     "unitPrice": 1599,
-     "unitPriceBefore": 1999
+     "unitPrice": 1999
     },
-    "ribbons": [
-     {
-      "text": "Spar 20%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -139,11 +123,12 @@
      "productCode": "DIRACART"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 39,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

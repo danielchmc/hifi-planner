@@ -28,7 +28,7 @@
    "f0691982-122a-42fb-843d-da1e29f5cedb",
    "da3ac584-3b2e-4103-9954-a4502b37ed0a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 277898,
@@ -263,8 +263,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "availableQuantity": 47,
+     "numberOfStoresExperience": 24,
+     "availableQuantity": 37,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -359,12 +359,11 @@
      "productCode": "DENHOME600SI"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 6,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -541,41 +540,48 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOME600 leverer en varm, kraftfuld og omsluttende lyd med imponerende dybde, bred stereogengivelse og stærk bas, så musikoplevelsen fungerer godt både ved koncentreret lytning og som baggrundsmusik. Streaming og betjening direkte på enheden giver stor bekvemmelighed, mens det stilfulde design styrker helhedsindtrykket. Appens brugervenlighed, softwarestabilitet og trådløse forbindelser kan være ustabile, men lydkvaliteten er fortsat fremragende, og den samlede oplevelse er meget tilfredsstillende.",
+   "summary": "DENHOME600 leverer en varm, kraftfuld og omsluttende lyd med imponerende dybde og et bredt lydbillede, selv som enkeltstående højttaler. Streaming er praktisk, og det elegante design understøtter den stærke lydoplevelse. Problemer med app og forbindelser påvirker dog lejlighedsvis oplevelsen, mens vurderingerne af bassen varierer fra tilfredsstillende fyldig til lidt tilbageholdende.",
    "headlines": {
-    "excellent, powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående den klare, kraftfulde og meget behagelige lyd, og nogle fremhæver især den stærke bas.",
-     "simpleTitle": "Fremragende, kraftfuld lyd",
+    "excellent, immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den fremragende, fyldige og omsluttende lyd med god dybde og bred rumlig gengivelse.",
+     "simpleTitle": "Fremragende, omsluttende lyd",
      "bias": "positive",
-     "key": "excellent-sound",
-     "groupId": "a128b957-a359-4daf-a630-39881f8994f4"
+     "key": "sound",
+     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
     },
-    "broad, immersive soundstage": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den brede stereogengivelse, den gode dybde og den mere omsluttende oplevelse, især med et par højttalere.",
-     "simpleTitle": "Bredt, omsluttende lydbillede",
+    "wide soundstage and strong stereo pairing": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den brede lydscene fra én højttaler, en mere rummelig og mindre trættende stereogengivelse med to højttalere samt forbedret dybde.",
+     "simpleTitle": "Bredt lydbillede og stærk stereoparring",
      "bias": "positive",
-     "key": "broad-soundstage",
-     "groupId": "a128b957-a359-4daf-a630-39881f8994f4"
+     "key": "sound",
+     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
     },
-    "app and connection problems": {
-     "sentimentAnalysis": "Flere anmeldelser nævner en mindre intuitiv app, upålidelig enhedssøgning eller forbindelsesudfald samt en equalizer, der muligvis ikke fungerer korrekt.",
-     "simpleTitle": "Problemer med app og forbindelse",
+    "app and connections are not always reliable": {
+     "sentimentAnalysis": "Anmeldelserne beskriver besværlig appkontakt, en equalizer der ikke virker, forbindelsesafbrydelser, ustabil Bluetooth og en mindre intuitiv brugerflade.",
+     "simpleTitle": "App og forbindelser er ikke altid pålidelige",
      "bias": "negative",
-     "key": "app-connection-issues",
-     "groupId": "f25b9915-e95e-4902-8175-5dee1c699209"
+     "key": "app",
+     "groupId": "64d7b829-bc03-4741-a8d4-8e598aa47d3b"
     },
-    "stylish design": {
-     "sentimentAnalysis": "Højttalerens udseende roses som attraktivt og veldesignet.",
-     "simpleTitle": "Stilfuldt design",
+    "bass can feel limited": {
+     "sentimentAnalysis": "Nogle anmeldelser bemærker, at bassen kan mangle kraft i visse musiknumre, eller at ikke alle numre lyder lige behageligt.",
+     "simpleTitle": "Bassen kan virke begrænset",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
+    },
+    "elegant design": {
+     "sentimentAnalysis": "Anmeldelserne beskriver højttalerens udseende som attraktivt og veldesignet.",
+     "simpleTitle": "Elegant design",
      "bias": "positive",
-     "key": "stylish-design",
-     "groupId": "76a086b9-4075-46cf-9c6b-041278ae0dc6"
+     "key": "design",
+     "groupId": "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b"
     }
    },
    "grouping": {
-    "a128b957-a359-4daf-a630-39881f8994f4": {
+    "b555634d-4250-41bf-ae88-8c6c754516fc": {
      "title": "Lydkvalitet",
-     "id": "a128b957-a359-4daf-a630-39881f8994f4",
+     "id": "b555634d-4250-41bf-ae88-8c6c754516fc",
      "references": [
       "6ad3b4aa-c947-480e-9b34-8ea6d9238dde",
       "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
@@ -589,20 +595,19 @@
       "44fe5ce7-b39c-486f-a647-74025e3e1a52"
      ]
     },
-    "f25b9915-e95e-4902-8175-5dee1c699209": {
+    "64d7b829-bc03-4741-a8d4-8e598aa47d3b": {
      "title": "App og forbindelse",
-     "id": "f25b9915-e95e-4902-8175-5dee1c699209",
+     "id": "64d7b829-bc03-4741-a8d4-8e598aa47d3b",
      "references": [
-      "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
       "d73e2396-e208-4034-bc79-d584f0f0565c"
      ]
     },
-    "76a086b9-4075-46cf-9c6b-041278ae0dc6": {
+    "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b": {
      "title": "Design",
-     "id": "76a086b9-4075-46cf-9c6b-041278ae0dc6",
+     "id": "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b",
      "references": [
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61"
