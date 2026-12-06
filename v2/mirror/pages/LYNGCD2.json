@@ -24,7 +24,7 @@
    "905ee1bf-74eb-48de-a88c-a0d9924d89d4",
    "ee1c278c-41f8-4447-afd9-fc121c202d81"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 1268,
@@ -62,13 +62,13 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "HEGELVIKING",
     "NADC589",
     "DENDCD3000NE",
     "MARASACD10",
     "DENDCD1700NE",
     "MARACD50N",
-    "MARASACD30N"
+    "MARASACD30N",
+    "HEGELVIKING"
    ],
    "isOutlet": "false"
   },
@@ -183,11 +183,12 @@
      "productCode": "LYNGCD2BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -232,48 +233,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGCD2 leverer en fremragende, klar og meget detaljeret lyd med kraftig bas, stor dynamik og en omsluttende dybde, der får velkendte cd’er til at føles som nye. Afspilleren passer særligt godt sammen med Lyngdorf-forstærkere og kombinerer førsteklasses byggekvalitet med enkel, gennemtænkt betjening. Den eneste nævneværdige indvending er, at cd-afspiller og forstærker ikke kan styres med samme fjernbetjening, men den samlede vurdering er særdeles begejstret.",
+   "summary": "LYNGCD2 leverer en usædvanligt klar, detaljeret og dynamisk gengivelse med punchy bas og overbevisende instrumentseparation på tværs af mange musikgenrer. Afspilleren kan få velkendte cd’er til at lyde nye og afslører indspilningernes kvalitet med imponerende ærlighed. Elegant konstruktion og intuitiv betjening fuldender oplevelsen, mens den problemfri kombination med Lyngdorf-forstærkere er en stor styrke; manglen på én fælles fjernbetjening er en mindre gene.",
    "headlines": {
-    "clear, detailed and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den transparente, dynamiske og meget opløste gengivelse med kraftig bas og fremragende detaljegengivelse.",
-     "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
+    "clear, detailed and highly revealing sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt klare, detaljerede og opløste gengivelse samt den tydelige instrumentseparation og evnen til at afsløre indspilningernes kvalitet.",
+     "simpleTitle": "Klar, detaljeret og meget afslørende lyd",
      "bias": "positive",
      "key": "clear-detailed-sound",
-     "groupId": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc"
+     "groupId": "7f12eec1-80be-40a6-b1b4-b90dba4e8eff"
     },
-    "excellent match with Lyngdorf amplifiers": {
-     "sentimentAnalysis": "Cd-afspilleren beskrives gentagne gange som en særdeles stærk lydmæssig og æstetisk partner til Lyngdorf-forstærkere.",
-     "simpleTitle": "Fremragende kombination med Lyngdorf-forstærkere",
+    "excellent match with Lyngdorf amplification": {
+     "sentimentAnalysis": "Afspilleren roses gentagne gange som en fremragende lydmæssig og visuel partner til Lyngdorf-forstærkere, især TDAI-3400 og TDAI-2210.",
+     "simpleTitle": "Fremragende match med Lyngdorf-forstærkere",
      "bias": "positive",
-     "key": "lyngdorf-pairing",
-     "groupId": "96b3ee29-3989-4960-9b01-944e8594d30f"
+     "key": "lyngdorf-matching",
+     "groupId": "3874afeb-1ec2-4610-97fc-c1e9dc4dff17"
     },
-    "familiar CDs sound newly discovered": {
-     "sentimentAnalysis": "Den afslørende og omsluttende gengivelse indbyder til gentagen lytning og giver velkendte indspilninger en frisk karakter.",
-     "simpleTitle": "Velkendte cd’er lyder som nye",
+    "punchy bass and powerful dynamics": {
+     "sentimentAnalysis": "Lyden beskrives med tilfredsstillende tyngde i bunden og fremragende dynamik, hvilket giver en engagerende og energisk gengivelse.",
+     "simpleTitle": "Punchy bas og kraftfuld dynamik",
      "bias": "positive",
-     "key": "new-listening-experience",
-     "groupId": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc"
-    },
-    "simple, well-considered operation": {
-     "sentimentAnalysis": "Betjeningen opfattes som intuitiv, selvforklarende og gennemtænkt.",
-     "simpleTitle": "Enkel og gennemtænkt betjening",
-     "bias": "positive",
-     "key": "easy-operation",
-     "groupId": "c7e3df51-b0af-4667-b0e4-4c9432c841c3"
-    },
-    "separate remotes are inconvenient": {
-     "sentimentAnalysis": "Den manglende mulighed for at styre begge komponenter med én fjernbetjening er den eneste tilbagevendende kritik af betjeningen.",
-     "simpleTitle": "Separate fjernbetjeninger er upraktiske",
-     "bias": "negative",
-     "key": "separate-remotes",
-     "groupId": "c7e3df51-b0af-4667-b0e4-4c9432c841c3"
+     "key": "bass-and-dynamics",
+     "groupId": "7f12eec1-80be-40a6-b1b4-b90dba4e8eff"
     }
    },
    "grouping": {
-    "dedfde4e-5e00-4c14-9331-f44acd8aa2fc": {
+    "7f12eec1-80be-40a6-b1b4-b90dba4e8eff": {
      "title": "Lydkvalitet",
-     "id": "dedfde4e-5e00-4c14-9331-f44acd8aa2fc",
+     "id": "7f12eec1-80be-40a6-b1b4-b90dba4e8eff",
      "references": [
       "7c84483a-17b7-4ac8-9e2e-40d9596f6dcf",
       "92ae3bc9-b4c8-4d5e-aa8e-1872b5c48fce",
@@ -284,21 +271,13 @@
       "9b56913d-2ab0-4a44-9d46-c2a143edff34"
      ]
     },
-    "96b3ee29-3989-4960-9b01-944e8594d30f": {
+    "3874afeb-1ec2-4610-97fc-c1e9dc4dff17": {
      "title": "Systemintegration",
-     "id": "96b3ee29-3989-4960-9b01-944e8594d30f",
+     "id": "3874afeb-1ec2-4610-97fc-c1e9dc4dff17",
      "references": [
       "7c84483a-17b7-4ac8-9e2e-40d9596f6dcf",
       "92ae3bc9-b4c8-4d5e-aa8e-1872b5c48fce",
       "e019e948-e1b0-4d18-9796-d515ea2ad724",
-      "68fb9835-a71b-4d75-89db-9a9bac4e32db"
-     ]
-    },
-    "c7e3df51-b0af-4667-b0e4-4c9432c841c3": {
-     "title": "Design og betjening",
-     "id": "c7e3df51-b0af-4667-b0e4-4c9432c841c3",
-     "references": [
-      "48eb63ff-f967-46b7-9ec8-8ec0c27a2312",
       "68fb9835-a71b-4d75-89db-9a9bac4e32db"
      ]
     }

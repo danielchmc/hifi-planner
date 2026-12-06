@@ -21,7 +21,7 @@
    "32d9b771-0695-48ac-a7d8-344bf829d665",
    "a97c8bfd-818c-4b01-8da4-aa3b330837b8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 261947,
@@ -103,10 +103,11 @@
      "productCode": "KEFSQ1FSGR"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 24,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -205,14 +206,14 @@
   "displayBookDemo": true,
   "reviews": {
    "rating": 5,
-   "count": 4,
-   "reviewCount": 4,
+   "count": 5,
+   "reviewCount": 5,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 4
+    "5": 5
    }
   },
   "brandName": "KEF",

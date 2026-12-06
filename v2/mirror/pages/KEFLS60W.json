@@ -372,7 +372,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -573,55 +573,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF LS60 Wireless får bred ros for en varm, afbalanceret og meget detaljeret lyd med stor stereoseparation, dyb bas og en medrivende, dynamisk gengivelse. Det slanke, elegante design samt praktisk streaming, god tilslutning og enkel betjening gør dem endnu mere attraktive. Enkelte oplever en tynd bas ved lav lydstyrke eller en mindre overbevisende lyd fra start, mens begrænset equalizer og lejlighedsvise problemer med opsætning eller Wi-Fi er tilbagevendende forbehold.",
+   "summary": "KEF LS60 Wireless får stor ros for varm, balanceret og meget detaljeret lyd med imponerende stereoseparation, dybde, dynamik og bas. Det slanke, elegante design og den praktiske streamingtilslutning gør højttalerne særligt attraktive i moderne hjem. Enkelte anmeldelser nævner dog begrænsede EQ- og rumkorrektionsmuligheder, lejlighedsvise problemer med opsætningen eller en bas, der kan virke lidt tynd ved lav lydstyrke, men den samlede tilfredshed er usædvanligt høj.",
    "headlines": {
-    "wide, detailed and immersive stereo sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den fremragende stereoseparation, klarhed, detaljegrad, dybde og dynamik.",
-     "simpleTitle": "Bred, detaljeret og medrivende stereolyd",
+    "warm, balanced and highly detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en varm, balanceret, ren og kraftfuld gengivelse med tilfredsstillende bas.",
+     "simpleTitle": "Varm, balanceret og meget detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "783900c4-58d9-405a-a9a1-d25d4a9e8983"
+     "groupId": "3c1dbdef-c92b-43f4-9c05-4b1ad8470868"
     },
-    "slim, elegant design fits discreetly into the room": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter højttalernes slanke, attraktive udseende og diskrete tilstedeværelse i stuen.",
-     "simpleTitle": "Slankt, elegant design passer diskret ind i rummet",
+    "slim, elegant design fits the room": {
+     "sentimentAnalysis": "Den slanke profil og det attraktive design får gennemgående ros, herunder den blå finish.",
+     "simpleTitle": "Slankt, elegant design passer ind i rummet",
      "bias": "positive",
      "key": "design",
-     "groupId": "aeedf986-175d-4071-a6c7-132e4da60d6d"
+     "groupId": "07bcf6ae-28ab-4833-80f1-c931346b3d23"
     },
-    "warm, balanced and powerful bass response": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som varm, afbalanceret, dyb og tilfredsstillende i de lave frekvenser.",
-     "simpleTitle": "Varm, afbalanceret og kraftfuld bas",
+    "exceptional stereo separation and spacious detail": {
+     "sentimentAnalysis": "Lydscenen roses gentagne gange for at være bred, dyb, dynamisk, omsluttende og præcist separeret.",
+     "simpleTitle": "Exceptionel stereoseparation og rummelig detaljegrad",
      "bias": "positive",
      "key": "sound",
-     "groupId": "783900c4-58d9-405a-a9a1-d25d4a9e8983"
+     "groupId": "3c1dbdef-c92b-43f4-9c05-4b1ad8470868"
     },
-    "app is convenient, but sound-tuning options are limited": {
-     "sentimentAnalysis": "Appen opfattes som brugervenlig og alsidig, men flere anmeldelser kritiserer den begrænsede equalizer og de få korrektionsmuligheder.",
-     "simpleTitle": "Appen er praktisk, men lydjusteringen er begrænset",
-     "bias": "meh",
+    "convenient app and streaming connectivity": {
+     "sentimentAnalysis": "Anmeldelserne roser den brugervenlige app, den brede tjenesteunderstøttelse og den gode tilslutning, mens én bruger foretrækker Roon til musikvalg fra en NAS.",
+     "simpleTitle": "Praktisk app og streamingtilslutning",
+     "bias": "positive",
      "key": "app",
-     "groupId": "b4b96270-c319-4fe9-b336-d68004cc521b"
+     "groupId": "c9c18d61-050c-4e0d-ad69-dd8d5b435462"
     },
-    "setup can be easy, but Wi-Fi stability may require work": {
-     "sentimentAnalysis": "Oplevelserne spænder fra nem installation til vanskelig opsætning med udfald og gentagne justeringer.",
-     "simpleTitle": "Opsætningen kan være nem, men Wi-Fi-stabiliteten kan kræve arbejde",
-     "bias": "meh",
-     "key": "setup",
-     "groupId": "d250d010-82bd-4855-ade3-2f64cfc84271"
+    "eq and room correction options are limited": {
+     "sentimentAnalysis": "Flere anmeldelser ønsker mere præcis lydjustering og bemærker, at avanceret rummåling eller rumkorrektion mangler.",
+     "simpleTitle": "EQ- og rumkorrektionsmulighederne er begrænsede",
+     "bias": "negative",
+     "key": "app",
+     "groupId": "c9c18d61-050c-4e0d-ad69-dd8d5b435462"
     },
-    "bass can sound thin at low volume": {
-     "sentimentAnalysis": "To anmeldelser efterlyser mere energi i bunden og foreslår en subwoofer for mere basfylde.",
-     "simpleTitle": "Bassen kan virke tynd ved lav lydstyrke",
+    "bass can feel lean at low volume": {
+     "sentimentAnalysis": "To anmeldelser efterlyser mere energi i bassen og foreslår en subwoofer som en mulig løsning.",
+     "simpleTitle": "Bassen kan virke lidt tynd ved lav lydstyrke",
      "bias": "negative",
      "key": "sound",
-     "groupId": "783900c4-58d9-405a-a9a1-d25d4a9e8983"
+     "groupId": "3c1dbdef-c92b-43f4-9c05-4b1ad8470868"
+    },
+    "setup is usually easy, but wireless installation can be troublesome": {
+     "sentimentAnalysis": "Én anmeldelse beskriver en problemfri opsætning, mens en anden måtte placere netværksudstyret tættere på og bruge en kablet højttalerforbindelse for at løse udfald.",
+     "simpleTitle": "Opsætningen er normalt nem, men trådløs installation kan være besværlig",
+     "bias": "meh",
+     "key": "setup",
+     "groupId": "eae243ef-bef9-4ed8-9733-c6e2e2067cdc"
     }
    },
    "grouping": {
-    "783900c4-58d9-405a-a9a1-d25d4a9e8983": {
+    "3c1dbdef-c92b-43f4-9c05-4b1ad8470868": {
      "title": "Lydkvalitet",
-     "id": "783900c4-58d9-405a-a9a1-d25d4a9e8983",
+     "id": "3c1dbdef-c92b-43f4-9c05-4b1ad8470868",
      "references": [
       "1a86fd63-499f-4bd8-9bcb-4e0ed6937d8b",
       "87234972-0cb1-48be-966c-9bde8edaf743",
@@ -639,20 +646,9 @@
       "9b2e6a9b-aa01-4a21-912f-633f588d1d6f"
      ]
     },
-    "b4b96270-c319-4fe9-b336-d68004cc521b": {
-     "title": "App og tilslutning",
-     "id": "b4b96270-c319-4fe9-b336-d68004cc521b",
-     "references": [
-      "1a86fd63-499f-4bd8-9bcb-4e0ed6937d8b",
-      "89e0b4a6-069f-4e11-b6f4-5e326528a19a",
-      "3006f3ab-c886-42c5-a310-1119ee8baf79",
-      "a03896f3-6fc7-4b93-a316-c6e88609c755",
-      "9a8cb19b-aca8-4adb-9b79-8be443206ccb"
-     ]
-    },
-    "aeedf986-175d-4071-a6c7-132e4da60d6d": {
+    "07bcf6ae-28ab-4833-80f1-c931346b3d23": {
      "title": "Design",
-     "id": "aeedf986-175d-4071-a6c7-132e4da60d6d",
+     "id": "07bcf6ae-28ab-4833-80f1-c931346b3d23",
      "references": [
       "1a86fd63-499f-4bd8-9bcb-4e0ed6937d8b",
       "3006f3ab-c886-42c5-a310-1119ee8baf79",
@@ -661,25 +657,36 @@
       "9b2e6a9b-aa01-4a21-912f-633f588d1d6f"
      ]
     },
-    "d250d010-82bd-4855-ade3-2f64cfc84271": {
-     "title": "Installation og opsætning",
-     "id": "d250d010-82bd-4855-ade3-2f64cfc84271",
+    "c9c18d61-050c-4e0d-ad69-dd8d5b435462": {
+     "title": "App og streaming",
+     "id": "c9c18d61-050c-4e0d-ad69-dd8d5b435462",
+     "references": [
+      "1a86fd63-499f-4bd8-9bcb-4e0ed6937d8b",
+      "89e0b4a6-069f-4e11-b6f4-5e326528a19a",
+      "a03896f3-6fc7-4b93-a316-c6e88609c755",
+      "3006f3ab-c886-42c5-a310-1119ee8baf79"
+     ]
+    },
+    "eae243ef-bef9-4ed8-9733-c6e2e2067cdc": {
+     "title": "Opsætning og tilslutning",
+     "id": "eae243ef-bef9-4ed8-9733-c6e2e2067cdc",
      "references": [
       "1a86fd63-499f-4bd8-9bcb-4e0ed6937d8b",
       "87234972-0cb1-48be-966c-9bde8edaf743",
-      "ce6d5772-6d35-4e53-8bda-fd5384873f37"
+      "89e0b4a6-069f-4e11-b6f4-5e326528a19a",
+      "9a8cb19b-aca8-4adb-9b79-8be443206ccb"
      ]
     }
    },
-   "rating": 4.85185185185185,
-   "count": 27,
-   "reviewCount": 19,
+   "rating": 4.85714285714286,
+   "count": 28,
+   "reviewCount": 20,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 1,
-    "5": 25
+    "5": 26
    }
   },
   "brandName": "KEF",

@@ -35,7 +35,7 @@
    "12f4ae71-8f82-4171-a1ce-ec9627827f24",
    "b8764151-9030-4361-8768-2f797a4f71e9"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 222100,
@@ -288,12 +288,11 @@
      "productCode": "KEFLSX2CARBONBLACK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 5-6 hverdage",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 7,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -339,12 +338,13 @@
      {
       "sku": "KEFP1DESKPADBK",
       "priceDetails": {
-       "price": 1290,
-       "priceFormatted": "1.290,-",
+       "price": 1295,
+       "priceFormatted": "1.295,-",
        "salesUnit": "sæt",
        "rawSalesUnit": "set",
        "salesQuantity": 2,
-       "unitPrice": 645
+       "unitPrice": 647.5,
+       "unitPriceBefore": 580
       },
       "url": "/kef-p1-desk-pad-bordstander/kefp1deskpadbk/",
       "imageUrl": "https://images.hifiklubben.com/image/1459e992-f4d6-4fb6-9f66-326cc44fb54f",
@@ -421,12 +421,11 @@
      "productCode": "KEFLSX2SOUNDWAVE"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 5-6 hverdage",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 7,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -551,10 +550,10 @@
     },
     "inventoryStatus": {
      "inStock": true,
-     "description": "På lager. Leveringstid 5-6 hverdage",
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 8,
+     "numberOfStoresExperience": 7,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -601,12 +600,13 @@
      {
       "sku": "KEFP1DESKPADBK",
       "priceDetails": {
-       "price": 1290,
-       "priceFormatted": "1.290,-",
+       "price": 1295,
+       "priceFormatted": "1.295,-",
        "salesUnit": "sæt",
        "rawSalesUnit": "set",
        "salesQuantity": 2,
-       "unitPrice": 645
+       "unitPrice": 647.5,
+       "unitPriceBefore": 580
       },
       "url": "/kef-p1-desk-pad-bordstander/kefp1deskpadbk/",
       "imageUrl": "https://images.hifiklubben.com/image/1459e992-f4d6-4fb6-9f66-326cc44fb54f",
@@ -682,12 +682,11 @@
      "productCode": "KEFLSX2COTTONWHITE"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 5-6 hverdage",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 14,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 7,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -808,35 +807,6 @@
    {
     "modelType": "Pladespiller system",
     "price": {
-     "price": 13667,
-     "priceFormatted": "13.667,-",
-     "priceBefore": 17218,
-     "priceBeforeFormatted": "17.218,-",
-     "priceSavingsFormatted": "3.551,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 13667,
-     "unitPriceBefore": 17218
-    },
-    "image": "https://images.hifiklubben.com/image/8f8020e3-8ead-46b5-96a0-37e510f0eca2",
-    "ribbons": [
-     {
-      "text": "Spar 21%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "Argon Audio TT4 MK2 + KEF LSX II",
-    "url": "/argtt4mk2-keflsx2/"
-   },
-   {
-    "modelType": "Pladespiller system",
-    "price": {
      "price": 10467,
      "priceFormatted": "10.467,-",
      "priceBefore": 12218,
@@ -862,59 +832,81 @@
     ],
     "title": "ARGTTMK2 + KEFLSX2",
     "url": "/argttmk2-keflsx2/"
+   },
+   {
+    "modelType": "Pladespiller system",
+    "price": {
+     "price": 14867,
+     "priceFormatted": "14.867,-",
+     "priceBefore": 17218,
+     "priceBeforeFormatted": "17.218,-",
+     "priceSavingsFormatted": "2.351,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 14867,
+     "unitPriceBefore": 17218
+    },
+    "image": "https://images.hifiklubben.com/image/8f8020e3-8ead-46b5-96a0-37e510f0eca2",
+    "ribbons": [
+     {
+      "text": "Spar 14%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
+    "title": "Argon Audio TT4 MK2 + KEF LSX II",
+    "url": "/argtt4mk2-keflsx2/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF LSX II leverer en varm, sprød og meget detaljeret lyd med et imponerende bredt og omsluttende lydbillede fra et kompakt kabinet. Stemmer, instrumenter og musik virker levende og raffinerede, mens bassen generelt er fyldig og tilfredsstillende, men kan mangle den dybeste udstrækning i større rum eller ved fuldt frekvensområde. Elegant design, mange tilslutningsmuligheder og nem trådløs streaming gør systemet særligt attraktivt til skrivebord, TV og mindre boliger, selv om app-baseret opsætning og lejlighedsvise forbindelsesproblemer frustrerer nogle ejere.",
+   "summary": "KEF LSX II leverer en imponerende klar, detaljeret og omsluttende lyd fra et kompakt og stilfuldt design, med kraftig bas størrelsen taget i betragtning og mange tilslutningsmuligheder. Stemmer, instrumenter, film og musik får en rummelig, naturlig og slagkraftig gengivelse, og højttalerne fungerer særligt godt på skrivebordet, kontoret og i stuen. De største forbehold er begrænset dybbas uden subwoofer, lejlighedsvise app- eller forbindelsesproblemer samt en opsætning eller registrering, der kan føles unødigt besværlig.",
    "headlines": {
-    "detailed, natural and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den sprøde, klare, naturlige og meget detaljerede gengivelse med en bred og levende præsentation, der overgår forventningerne til størrelsen.",
-     "simpleTitle": "Detaljeret, naturlig og omsluttende lyd",
+    "clear, detailed and natural sound": {
+     "sentimentAnalysis": "Højttalerne roses for klar, naturlig, detaljeret og musikalsk gengivelse, især af stemmer og instrumenter.",
+     "simpleTitle": "Klar, detaljeret og naturlig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "8db39925-40c3-406a-bb89-7a132999a8e9"
+     "groupId": "defe8c4e-b4ec-462a-9024-446af1df6f2b"
     },
-    "app setup and occasional connections can be frustrating": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer om lejlighedsvise problemer med Wi-Fi, app eller HDMI-genkendelse, mens nogle ejere finder registrering og lydjustering via appen kompliceret.",
-     "simpleTitle": "App-opsætning og lejlighedsvise forbindelsesproblemer kan frustrere",
-     "bias": "negative",
-     "key": "setup",
-     "groupId": "87f65bbc-55f5-445a-8423-6ab6c371a7b1"
-    },
-    "punchy bass works well without a subwoofer": {
-     "sentimentAnalysis": "Flere anmeldelser oplever bassen som dyb, kontrolleret og tilstrækkelig uden subwoofer, med en ren forbedring i forhold til sammenlignelige kompakte højttalere.",
-     "simpleTitle": "Fyldig bas fungerer godt uden subwoofer",
+    "surprisingly big sound from a compact design": {
+     "sentimentAnalysis": "De kompakte størrelse beskrives gentagne gange som overraskende bred, kraftfuld og rumfyldende.",
+     "simpleTitle": "Overraskende stor lyd i et kompakt design",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "102dfd97-c718-4341-a98a-6be8134c1d0e"
+     "key": "sound",
+     "groupId": "defe8c4e-b4ec-462a-9024-446af1df6f2b"
     },
-    "deepest bass benefits from a subwoofer": {
-     "sentimentAnalysis": "Andre anmeldelser bemærker begrænset dybbas og anbefaler en subwoofer for fuldt frekvensområde, især i større rum eller krævende opsætninger.",
-     "simpleTitle": "Den dybeste bas får hjælp af en subwoofer",
+    "deep bass benefits from a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser finder bassen imponerende i forhold til størrelsen, men anbefaler en subwoofer for ægte dybbas eller fuldt frekvensområde.",
+     "simpleTitle": "Dybbassen får hjælp af en subwoofer",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "102dfd97-c718-4341-a98a-6be8134c1d0e"
+     "key": "sound",
+     "groupId": "defe8c4e-b4ec-462a-9024-446af1df6f2b"
     },
-    "compact design produces surprisingly large sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den flotte finish og det kompakte format, mens lyden gentagne gange beskrives som langt større end højttalerne ser ud til at være.",
-     "simpleTitle": "Kompakt design med overraskende stor lyd",
+    "elegant, compact and versatile design": {
+     "sentimentAnalysis": "Højttalerne værdsættes for flot finish, kompakte mål og fleksibel placering på kontoret, skrivebordet eller i stuen.",
+     "simpleTitle": "Elegant, kompakt og alsidigt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "ec8dc610-55ca-4988-87e4-96826e95c41f"
+     "groupId": "e3ac466e-b514-44be-ba0f-ddb05c968d96"
     },
-    "wireless streaming and broad connections are convenient": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter den trådløse arkitektur, AirPlay- og Spotify-integrationen samt de mange tilslutningsmuligheder til fleksibel musik- og TV-brug.",
-     "simpleTitle": "Trådløs streaming og mange tilslutninger er praktiske",
-     "bias": "positive",
+    "setup and app controls can be troublesome": {
+     "sentimentAnalysis": "Selv om nogle opsætninger er nemme efter vejledning, skaber appgenkendelse, komplekse indstillinger og obligatorisk registrering problemer for flere brugere.",
+     "simpleTitle": "Opsætning og appstyring kan være besværlig",
+     "bias": "negative",
      "key": "setup",
-     "groupId": "87f65bbc-55f5-445a-8423-6ab6c371a7b1"
+     "groupId": "b748b73f-7de7-4e87-86d9-69a21e2992cd"
     }
    },
    "grouping": {
-    "8db39925-40c3-406a-bb89-7a132999a8e9": {
+    "defe8c4e-b4ec-462a-9024-446af1df6f2b": {
      "title": "Lydkvalitet",
-     "id": "8db39925-40c3-406a-bb89-7a132999a8e9",
+     "id": "defe8c4e-b4ec-462a-9024-446af1df6f2b",
      "references": [
       "ac11290a-8d0a-41a3-b004-c09798a04ff9",
       "eba3d557-8b73-43e2-ab00-0525a48853e9",
@@ -925,14 +917,14 @@
       "999a0871-94bd-4d97-8341-96d874e7fcbb",
       "56210cfe-38ac-46e3-9f2c-4dc6515db8e0",
       "711f1848-9d43-416f-86bb-1af4e853fa41",
-      "231f3ab0-5e2f-49fb-90d2-4f6fa86a590d",
-      "cc00fec7-f541-411c-8f76-d97e26dec08a",
       "f61e1d23-c749-4485-9f70-ffe98cacf450",
       "6efc243c-47c6-4d38-bd25-748c4bb18eec",
       "849aff62-c39f-48c0-93bf-d30d72d284c4",
       "4ed86bcf-3bcd-47d7-a165-a85765ff42c4",
       "5fcb6d56-7d0c-400b-a762-19f557351a09",
       "a10c6b59-ab8d-4513-a4cc-8a3b32df0bca",
+      "2164e2bd-3f12-42b3-baa9-383966d66738",
+      "63c4e815-259e-46ba-acfa-f1b2916489d5",
       "4df0dfb1-8c1a-42ce-a3e5-077ec503a23a",
       "f631e238-1d2c-4999-99cf-cea3b9046cde",
       "16356489-0387-4f9a-a221-dbc07b55ffe2",
@@ -945,55 +937,33 @@
       "cef8f693-8fd5-4ea3-a59c-495a1fb8cee7"
      ]
     },
-    "87f65bbc-55f5-445a-8423-6ab6c371a7b1": {
-     "title": "Opsætning og tilslutning",
-     "id": "87f65bbc-55f5-445a-8423-6ab6c371a7b1",
+    "b748b73f-7de7-4e87-86d9-69a21e2992cd": {
+     "title": "Opsætning og app",
+     "id": "b748b73f-7de7-4e87-86d9-69a21e2992cd",
      "references": [
-      "c435d524-5670-4937-81f7-da844dbb5b46",
+      "db5f53c5-646f-4f3f-a908-6a41217ac5af",
       "6865539d-d744-4b7b-bd82-ad9b9b6a4d3e",
       "b04fa3e4-651a-4847-b775-2167b1c90ad6",
-      "575ea12c-09f2-49db-9149-c73079bd30ef",
-      "71f3facb-30db-4e67-bb75-dca1f77b173f",
       "f61e1d23-c749-4485-9f70-ffe98cacf450",
       "849aff62-c39f-48c0-93bf-d30d72d284c4",
       "5fcb6d56-7d0c-400b-a762-19f557351a09",
-      "6c1897f0-aaab-4d8c-93b7-b1f2c481273d",
       "2164e2bd-3f12-42b3-baa9-383966d66738",
-      "4df0dfb1-8c1a-42ce-a3e5-077ec503a23a",
-      "cad6a5b4-9949-414c-9ad2-664c0a1d4cfb",
       "2b0a660d-3328-4448-b38f-415221c7521d",
-      "4990c5c2-ae73-4ee8-9866-3f197c11477f"
+      "cad6a5b4-9949-414c-9ad2-664c0a1d4cfb",
+      "71f3facb-30db-4e67-bb75-dca1f77b173f"
      ]
     },
-    "102dfd97-c718-4341-a98a-6be8134c1d0e": {
-     "title": "Basgengivelse",
-     "id": "102dfd97-c718-4341-a98a-6be8134c1d0e",
-     "references": [
-      "6865539d-d744-4b7b-bd82-ad9b9b6a4d3e",
-      "5085b7a9-44f0-4eb1-932c-520b39bbad35",
-      "231f3ab0-5e2f-49fb-90d2-4f6fa86a590d",
-      "849aff62-c39f-48c0-93bf-d30d72d284c4",
-      "5fcb6d56-7d0c-400b-a762-19f557351a09",
-      "a10c6b59-ab8d-4513-a4cc-8a3b32df0bca",
-      "2164e2bd-3f12-42b3-baa9-383966d66738",
-      "63c4e815-259e-46ba-acfa-f1b2916489d5",
-      "87219871-689f-4286-9b72-4a5c06a0a067",
-      "75744aab-6fd5-4a63-85f4-17ba68884f44",
-      "c6a15d86-851d-48bf-95b4-27c81d35635e",
-      "2b0a660d-3328-4448-b38f-415221c7521d"
-     ]
-    },
-    "ec8dc610-55ca-4988-87e4-96826e95c41f": {
+    "e3ac466e-b514-44be-ba0f-ddb05c968d96": {
      "title": "Design og størrelse",
-     "id": "ec8dc610-55ca-4988-87e4-96826e95c41f",
+     "id": "e3ac466e-b514-44be-ba0f-ddb05c968d96",
      "references": [
       "db5f53c5-646f-4f3f-a908-6a41217ac5af",
       "863a3d7b-e3f2-487f-bd49-30bd52398dec",
       "999a0871-94bd-4d97-8341-96d874e7fcbb",
-      "711f1848-9d43-416f-86bb-1af4e853fa41",
       "849aff62-c39f-48c0-93bf-d30d72d284c4",
       "5fcb6d56-7d0c-400b-a762-19f557351a09",
       "c6a15d86-851d-48bf-95b4-27c81d35635e",
+      "575ea12c-09f2-49db-9149-c73079bd30ef",
       "cef8f693-8fd5-4ea3-a59c-495a1fb8cee7"
      ]
     }

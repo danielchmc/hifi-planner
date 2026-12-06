@@ -21,7 +21,7 @@
    "7d78b34b-83fc-4f9e-b294-864e1b3c0aed",
    "786c3ed9-f86c-4fbe-8639-21a8bf2e6786"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 143616,
@@ -205,11 +205,12 @@
      "productCode": "LYNGCS1BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 9,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -337,34 +338,41 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGCS1 leverer en klar, detaljeret og rummelig lyd med en medrivende gengivelse, der fungerer særligt godt til både musik og tv. De vinklede diskanter og den brede spredning skaber en behagelig lytteoplevelse i hele rummet, mens det kompakte kabinet passer nemt ind i møbler. Bassen er generelt tilfredsstillende og velkontrolleret, men den dybeste bas kan føles lidt begrænset for lyttere, der ønsker mere fylde.",
+   "summary": "LYNGCS1 leverer en klar, detaljeret og rummelig lyd med en medrivende gengivelse, der fungerer fremragende til både musik og tv. Den frontvendte basport og det kompakte kabinet gør placering i møbler særligt praktisk, mens basgengivelsen generelt er tilfredsstillende, selv om nogle lyttere kan ønske mere dybde i det laveste område. Rumkorrektion og vinklede diskanter forbedrer desuden perspektivet og gør højttaleren til en varm, slagkraftig og særdeles fornøjelig løsning til alsidige stueanlæg.",
    "headlines": {
-    "spacious, immersive presentation": {
-     "sentimentAnalysis": "Vinklede diskanter og bred spredning forbindes med et stort lydbillede og behagelig lytning fra flere siddepladser.",
-     "simpleTitle": "Rummelig og medrivende gengivelse",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Klar, nuanceret og rummelig gengivelse skaber en behagelig lytteoplevelse i forskellige rum og ved forskellige lydstyrker.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
-     "key": "spacious-immersive-sound",
-     "groupId": "53527d72-71a9-4e6c-90f3-dcc2422782a5"
+     "key": "clear_detailed_sound",
+     "groupId": "f8d52258-6d48-4607-bfb9-5ff13186be10"
     },
-    "clear, detailed sound": {
-     "sentimentAnalysis": "Højttalerne roses for en ren og klar gengivelse med mange nuancer over hele frekvensområdet.",
-     "simpleTitle": "Klar og detaljeret lyd",
+    "immersive soundstage and wide dispersion": {
+     "sentimentAnalysis": "Vinklede diskanter og god spredning skaber en medrivende gengivelse, der fungerer godt i hele lytteområdet.",
+     "simpleTitle": "Medrivende lydbillede og bred spredning",
      "bias": "positive",
-     "key": "clear-detailed-sound",
-     "groupId": "53527d72-71a9-4e6c-90f3-dcc2422782a5"
+     "key": "immersive_soundstage",
+     "groupId": "f8d52258-6d48-4607-bfb9-5ff13186be10"
     },
-    "fits neatly into furniture": {
-     "sentimentAnalysis": "Det kompakte design, der også egner sig til vandret placering, samt den fremadvendte basport gør placering i tv- eller mediemøbler nem.",
-     "simpleTitle": "Passer nemt ind i møbler",
+    "convenient furniture-friendly placement": {
+     "sentimentAnalysis": "Kabinetformatet og den frontvendte basport gør højttalerne nemme at integrere i tv-møbler og stueindretning.",
+     "simpleTitle": "Praktisk placering i møbler",
      "bias": "positive",
-     "key": "furniture-friendly-design",
-     "groupId": "360f21f3-8add-431c-8eae-f247275f51bb"
+     "key": "furniture_friendly_placement",
+     "groupId": "82b58427-3122-4e1a-9e91-e3194be36f3c"
+    },
+    "bass is more than sufficient": {
+     "sentimentAnalysis": "Basgengivelsen beskrives som rigelig, og fuldspektret gengivelse forbliver behagelig ved både høj og lav lydstyrke.",
+     "simpleTitle": "Mere end tilstrækkelig bas",
+     "bias": "positive",
+     "key": "sufficient_bass",
+     "groupId": "88f45562-8e58-4f52-83fd-512fcc78730d"
     }
    },
    "grouping": {
-    "53527d72-71a9-4e6c-90f3-dcc2422782a5": {
+    "f8d52258-6d48-4607-bfb9-5ff13186be10": {
      "title": "Lydkvalitet",
-     "id": "53527d72-71a9-4e6c-90f3-dcc2422782a5",
+     "id": "f8d52258-6d48-4607-bfb9-5ff13186be10",
      "references": [
       "629922bd-17df-40e4-8bef-eb6f59ac6152",
       "c9f61afc-d3f2-4971-b316-ce49eac4c336",
@@ -374,12 +382,23 @@
       "c9454762-a455-4b4f-94d5-01b4f817894d"
      ]
     },
-    "360f21f3-8add-431c-8eae-f247275f51bb": {
+    "82b58427-3122-4e1a-9e91-e3194be36f3c": {
      "title": "Placering og design",
-     "id": "360f21f3-8add-431c-8eae-f247275f51bb",
+     "id": "82b58427-3122-4e1a-9e91-e3194be36f3c",
+     "references": [
+      "49fec0b1-d504-4114-a341-7dab4f56d43d",
+      "c9f61afc-d3f2-4971-b316-ce49eac4c336",
+      "4fa40494-e236-415f-818a-cd9a9a0666a9",
+      "42bb72a5-7930-4b33-b4d0-673ec06b80c7",
+      "c9454762-a455-4b4f-94d5-01b4f817894d"
+     ]
+    },
+    "88f45562-8e58-4f52-83fd-512fcc78730d": {
+     "title": "Basgengivelse",
+     "id": "88f45562-8e58-4f52-83fd-512fcc78730d",
      "references": [
       "4fa40494-e236-415f-818a-cd9a9a0666a9",
-      "c9454762-a455-4b4f-94d5-01b4f817894d"
+      "42bb72a5-7930-4b33-b4d0-673ec06b80c7"
      ]
     }
    },

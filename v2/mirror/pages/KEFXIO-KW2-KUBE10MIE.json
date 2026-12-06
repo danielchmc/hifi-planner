@@ -23,7 +23,7 @@
    "ce46372f-576f-486a-8aba-29186ce90de9",
    "f2013ea2-5429-43ea-8b11-ff5fff77016c"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 283900,
@@ -195,11 +195,10 @@
         "productCode": "KEFKUBE10MIEHGBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager fredag den 18. december",
+        "deliveryDate": "2026-12-18T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "4.495,-",
        "priceRaw": 4495,
@@ -210,30 +209,39 @@
      ],
      "parentProductCode": "KEFKUBE10MIE",
      "reviews": {
-      "summary": "KEF Kube 10 MIE er en varm, slagkraftig og omsluttende subwoofer, der tilfører dyb og kontrolleret bas til både musik og film. Den problemfri integration med KEF-højttalere, de fleksible tilslutningsmuligheder og den effektive rumtilpasning gør subwooferen til en stærk opgradering af mange anlæg. Den førsteklasses konstruktion og trådløse bekvemmelighed er attraktive, mens det relativt store kabinet kræver omhyggelig placering.",
+      "summary": "KEF Kube 10 MIE leverer varm, dyb og kraftfuld bas, som giver både musik og film en medrivende effekt uden at blive buldrende. Den problemfri integration med KEF-højttalere, den solide byggekvalitet og de fleksible indstillingsmuligheder gør subwooferen til en meget tilfredsstillende opgradering. Der kræves plads til placering, men den samlede ydelse og værdi er fremragende.",
       "headlines": {
-       "deep, clean and powerful bass": {
-        "sentimentAnalysis": "Subwooferen leverer et kraftfuldt og fyldigt bastryk uden at lyde buldrende eller dominerende.",
-        "simpleTitle": "Dyb, ren og kraftfuld bas",
+       "deep, powerful and controlled bass": {
+        "sentimentAnalysis": "Subwooferen roses for dyb, kraftfuld og ren bas, der giver mere gennemslagskraft uden at lyde buldrende eller dominerende.",
+        "simpleTitle": "Dyb, kraftfuld og kontrolleret bas",
         "bias": "positive",
-        "key": "deep-clean-powerful-bass",
-        "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
+        "key": "deep-powerful-bass",
+        "groupId": "34618f27-0990-4f15-86b0-1a194942fbbe"
        },
-       "a strong match for KEF systems": {
-        "sentimentAnalysis": "Bassen integreres naturligt med KEF-højttalere og fuldender helhedsoplevelsen til film og musik.",
-        "simpleTitle": "Stærkt match til KEF-anlæg",
+       "complements KEF speakers exceptionally well": {
+        "sentimentAnalysis": "Kube integreres naturligt med KEF-systemer og fuldender lyden fra KEF-højttalere til musik, film og gaming.",
+        "simpleTitle": "Komplementerer KEF-højttalere fremragende",
         "bias": "positive",
-        "key": "kef-system-integration",
-        "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
+        "key": "kef-integration",
+        "groupId": "84b08583-66a1-46d1-99fd-71e9484e0121"
        }
       },
       "grouping": {
-       "cdb349ff-3846-4af1-9005-6c33943d1412": {
-        "title": "Lydkvalitet",
-        "id": "cdb349ff-3846-4af1-9005-6c33943d1412",
+       "34618f27-0990-4f15-86b0-1a194942fbbe": {
+        "title": "Bas og lydkvalitet",
+        "id": "34618f27-0990-4f15-86b0-1a194942fbbe",
         "references": [
          "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
          "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",
+         "0d73cfde-697d-4c48-a307-447b0a72618f",
+         "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
+        ]
+       },
+       "84b08583-66a1-46d1-99fd-71e9484e0121": {
+        "title": "Systemintegration",
+        "id": "84b08583-66a1-46d1-99fd-71e9484e0121",
+        "references": [
+         "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
          "0d73cfde-697d-4c48-a307-447b0a72618f",
          "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
         ]
@@ -271,7 +279,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 37,
+        "availableQuantity": 30,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.490,-",
@@ -294,7 +302,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 6,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.490,-",
@@ -304,64 +312,7 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "KEFXIO",
-     "reviews": {
-      "summary": "KEFXIO leverer en imponerende, varm og fyldig lyd med kraftfuld bas og en medrivende gengivelse, selv uden en subwoofer. Den høje byggekvalitet og det elegante vægmonterede design understøtter premiumindtrykket, mens Dolby Atmos og stereogengivelse får ros. Softwaren og eARC-/CEC-automatiseringen kræver dog stadig forbedringer, og mellemtoner samt diskant overgår muligvis ikke tydeligt billigere soundbars.",
-      "headlines": {
-       "rich, full sound without a subwoofer": {
-        "sentimentAnalysis": "Lyden roses som usædvanligt fyldig, flot og tilfredsstillende uden behov for en separat subwoofer.",
-        "simpleTitle": "Fyldig lyd uden subwoofer",
-        "bias": "positive",
-        "key": "sound_quality",
-        "groupId": "fed665e3-42eb-47ca-8dfd-955bec9508a0"
-       },
-       "mid-high detail is less distinctive": {
-        "sentimentAnalysis": "Basgengivelsen er stærk, men mellemtoner og diskant opleves som sammenlignelige med billigere soundbars.",
-        "simpleTitle": "Mellemtoner og diskant skiller sig mindre ud",
-        "bias": "negative",
-        "key": "sound_quality",
-        "groupId": "fed665e3-42eb-47ca-8dfd-955bec9508a0"
-       },
-       "premium-looking finish and wall design": {
-        "sentimentAnalysis": "Finishen vurderes som af høj kvalitet, mens det slanke udseende egner sig særligt godt til vægmontering under et fjernsyn.",
-        "simpleTitle": "Eksklusiv finish og vægdesign",
-        "bias": "positive",
-        "key": "design_build",
-        "groupId": "c09202fd-704a-497d-a54b-95ae36d361d5"
-       }
-      },
-      "grouping": {
-       "fed665e3-42eb-47ca-8dfd-955bec9508a0": {
-        "title": "Lydkvalitet",
-        "id": "fed665e3-42eb-47ca-8dfd-955bec9508a0",
-        "references": [
-         "0f900196-da80-4d31-9101-a778127c788e",
-         "6db58646-4ca7-4412-a3cd-3a76895a4048",
-         "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
-         "fe660a99-bf75-4815-a265-444b1adee1c5",
-         "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
-        ]
-       },
-       "c09202fd-704a-497d-a54b-95ae36d361d5": {
-        "title": "Design og byggekvalitet",
-        "id": "c09202fd-704a-497d-a54b-95ae36d361d5",
-        "references": [
-         "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
-         "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
-        ]
-       }
-      },
-      "rating": 4.11111111111111,
-      "count": 18,
-      "reviewCount": 6,
-      "distribution": {
-       "1": 2,
-       "2": 1,
-       "3": 2,
-       "4": 1,
-       "5": 12
-      }
-     }
+     "parentProductCode": "KEFXIO"
     },
     {
      "brand": "KEF",
@@ -381,9 +332,9 @@
        },
        "inventoryStatus": {
         "inStock": true,
-        "description": "På lager. Leveringstid 5-6 hverdage",
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 10,
+        "availableQuantity": 7,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.395,-",
@@ -393,16 +344,15 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "KEFKW2RXBOX",
-     "reviews": {}
+     "parentProductCode": "KEFKW2RXBOX"
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager fredag den 18. december",
+    "deliveryDate": "2026-12-18T00:00:00Z",
     "canBuyOnline": true,
-    "numberOfStoresExperiencePartly": 8
+    "numberOfStoresExperiencePartly": 7
    }
   },
   "variantNavigationType": "dropDown",

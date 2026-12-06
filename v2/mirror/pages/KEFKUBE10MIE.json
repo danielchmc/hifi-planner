@@ -21,7 +21,7 @@
    "c2ce72b5-88da-45fc-a133-8720d695c077",
    "182080ae-9408-4b8b-b701-be19fc149a05"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 225140,
@@ -195,12 +195,11 @@
      "productCode": "KEFKUBE10MIEHGBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 2,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -248,30 +247,39 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF Kube 10 MIE er en varm, slagkraftig og omsluttende subwoofer, der tilfører dyb og kontrolleret bas til både musik og film. Den problemfri integration med KEF-højttalere, de fleksible tilslutningsmuligheder og den effektive rumtilpasning gør subwooferen til en stærk opgradering af mange anlæg. Den førsteklasses konstruktion og trådløse bekvemmelighed er attraktive, mens det relativt store kabinet kræver omhyggelig placering.",
+   "summary": "KEF Kube 10 MIE leverer varm, dyb og kraftfuld bas, som giver både musik og film en medrivende effekt uden at blive buldrende. Den problemfri integration med KEF-højttalere, den solide byggekvalitet og de fleksible indstillingsmuligheder gør subwooferen til en meget tilfredsstillende opgradering. Der kræves plads til placering, men den samlede ydelse og værdi er fremragende.",
    "headlines": {
-    "deep, clean and powerful bass": {
-     "sentimentAnalysis": "Subwooferen leverer et kraftfuldt og fyldigt bastryk uden at lyde buldrende eller dominerende.",
-     "simpleTitle": "Dyb, ren og kraftfuld bas",
+    "deep, powerful and controlled bass": {
+     "sentimentAnalysis": "Subwooferen roses for dyb, kraftfuld og ren bas, der giver mere gennemslagskraft uden at lyde buldrende eller dominerende.",
+     "simpleTitle": "Dyb, kraftfuld og kontrolleret bas",
      "bias": "positive",
-     "key": "deep-clean-powerful-bass",
-     "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
+     "key": "deep-powerful-bass",
+     "groupId": "34618f27-0990-4f15-86b0-1a194942fbbe"
     },
-    "a strong match for KEF systems": {
-     "sentimentAnalysis": "Bassen integreres naturligt med KEF-højttalere og fuldender helhedsoplevelsen til film og musik.",
-     "simpleTitle": "Stærkt match til KEF-anlæg",
+    "complements KEF speakers exceptionally well": {
+     "sentimentAnalysis": "Kube integreres naturligt med KEF-systemer og fuldender lyden fra KEF-højttalere til musik, film og gaming.",
+     "simpleTitle": "Komplementerer KEF-højttalere fremragende",
      "bias": "positive",
-     "key": "kef-system-integration",
-     "groupId": "cdb349ff-3846-4af1-9005-6c33943d1412"
+     "key": "kef-integration",
+     "groupId": "84b08583-66a1-46d1-99fd-71e9484e0121"
     }
    },
    "grouping": {
-    "cdb349ff-3846-4af1-9005-6c33943d1412": {
-     "title": "Lydkvalitet",
-     "id": "cdb349ff-3846-4af1-9005-6c33943d1412",
+    "34618f27-0990-4f15-86b0-1a194942fbbe": {
+     "title": "Bas og lydkvalitet",
+     "id": "34618f27-0990-4f15-86b0-1a194942fbbe",
      "references": [
       "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
       "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",
+      "0d73cfde-697d-4c48-a307-447b0a72618f",
+      "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
+     ]
+    },
+    "84b08583-66a1-46d1-99fd-71e9484e0121": {
+     "title": "Systemintegration",
+     "id": "84b08583-66a1-46d1-99fd-71e9484e0121",
+     "references": [
+      "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
       "0d73cfde-697d-4c48-a307-447b0a72618f",
       "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
      ]

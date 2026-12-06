@@ -21,7 +21,7 @@
    "012209f3-5a4a-4e36-9813-82321847c6cc",
    "8757ac43-c6d3-4180-bbe9-a9dcb2604e4e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 214274,
@@ -196,12 +196,11 @@
      "productCode": "LYNGCS2BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -271,27 +270,34 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGCS2 leverer en varm, klar og omsluttende lyd med et solidt og attraktivt design. Højttalerne passer fremragende ind i komplette lydsystemer og fungerer godt sammen med anerkendte komponenter. Basdybden kan virke en smule begrænset for lyttere, der ønsker en mere slagkraftig bas, men den samlede tilfredshed er meget høj.",
+   "summary": "LYNGCS2 leverer varm, klar og omsluttende lyd med en solid og attraktiv konstruktion. Højttalerne passer fremragende sammen med kompetente lydsystemer og kan ved omhyggelig installation placeres diskret i møbler. Basgengivelsen kan føles lidt tilbageholdende for lyttere, der søger en ekstra kraftfuld bund.",
    "headlines": {
-    "clear, impressive sound": {
-     "sentimentAnalysis": "Højttalerne roses for en smuk, fremragende og meget tilfredsstillende lyd.",
-     "simpleTitle": "Klar og imponerende lyd",
+    "clear, attractive sound": {
+     "sentimentAnalysis": "Lyden roses generelt som smuk, behagelig og velegnet til komplette lydsystemer.",
+     "simpleTitle": "Klar og attraktiv lyd",
      "bias": "positive",
-     "key": "clear-impressive-sound",
-     "groupId": "b514038d-5c7a-4a54-81b9-18608da43195"
+     "key": "sound-quality",
+     "groupId": "8974cdec-3f99-48ff-b332-a75b48657479"
     },
-    "works well with complete audio systems": {
-     "sentimentAnalysis": "Højttalerne integreres med succes i større lydsystemer og sammen med tilhørende udstyr.",
-     "simpleTitle": "Fungerer godt i komplette lydsystemer",
+    "strong system pairing": {
+     "sentimentAnalysis": "Højttalerne anses for at være særdeles kompatible med NAD og andre nævnte lydkomponenter.",
+     "simpleTitle": "God kombination med lydsystemer",
      "bias": "positive",
-     "key": "complete-system-integration",
-     "groupId": "9a4ac3b5-ed94-4bef-ba9e-c3857bbfea04"
+     "key": "compatibility",
+     "groupId": "8dff0bee-ae94-4935-9858-56ffa0833c36"
+    },
+    "flexible discreet placement": {
+     "sentimentAnalysis": "Både professionel opsætning og tilpasset placering i møbler giver tilfredsstillende resultater og fremhæver installationsfleksibiliteten.",
+     "simpleTitle": "Fleksibel og diskret placering",
+     "bias": "positive",
+     "key": "installation-placement",
+     "groupId": "64d4f384-bc72-416a-918f-347f42ac8423"
     }
    },
    "grouping": {
-    "b514038d-5c7a-4a54-81b9-18608da43195": {
+    "8974cdec-3f99-48ff-b332-a75b48657479": {
      "title": "Lydkvalitet",
-     "id": "b514038d-5c7a-4a54-81b9-18608da43195",
+     "id": "8974cdec-3f99-48ff-b332-a75b48657479",
      "references": [
       "ebe48188-7cfd-434b-9f2f-33a28fc36a78",
       "e4621a4f-a6ec-4659-acfe-80ec565f3c08",
@@ -300,11 +306,19 @@
       "be28fa76-7bab-4039-a767-7582d6a6d874"
      ]
     },
-    "9a4ac3b5-ed94-4bef-ba9e-c3857bbfea04": {
+    "8dff0bee-ae94-4935-9858-56ffa0833c36": {
      "title": "Systemkompatibilitet",
-     "id": "9a4ac3b5-ed94-4bef-ba9e-c3857bbfea04",
+     "id": "8dff0bee-ae94-4935-9858-56ffa0833c36",
      "references": [
       "eacd7828-2dd4-4fa4-9c18-c7ba49300d4c",
+      "be28fa76-7bab-4039-a767-7582d6a6d874"
+     ]
+    },
+    "64d4f384-bc72-416a-918f-347f42ac8423": {
+     "title": "Installation og placering",
+     "id": "64d4f384-bc72-416a-918f-347f42ac8423",
+     "references": [
+      "e4621a4f-a6ec-4659-acfe-80ec565f3c08",
       "be28fa76-7bab-4039-a767-7582d6a6d874"
      ]
     }
