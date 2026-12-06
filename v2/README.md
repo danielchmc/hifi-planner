@@ -627,3 +627,7 @@ A search in all sections (no section chosen, no Bluetooth/WiFi filter) also find
 ## Cards left out of the price list, on the customer's page and the print (2026-12-06)
 
 The planner shows a card left out of the price list (Ikke i pris) with a grey, dashed frame, which used to be dropped on the customer's page and the print. Now `C.sheets` (used by both) gives such a card a dashed frame, a faded picture and a tag on the top edge, "Ikke med i tilbuddet" / "Not part of this proposal", in the proposal's language. The tag sits outside the card's layout, so the ports and wires stay where they are.
+
+## Card size keeps the layout (2026-12-06)
+
+Changing the card size (Skala in the dock, 40–160 %) scales the drawing with the cards: product cards and text boxes are moved about the middle of what is shown by the same factor, so the gaps between them grow and shrink with the cards instead of cards overlapping (bigger) or drifting apart (smaller). Hidden cards move along; the floor plan, its marks, the price list and the legend stay. One Undo step; with Auto-centre on, the drawing is then centred on its page.

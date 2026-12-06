@@ -2121,7 +2121,21 @@
     store.doc.items = store.doc.items.filter((i) => i.kind !== 'plan'); store.sel.clear(); store.commit();
     HP.toast(t('Floor plan removed.', 'Plantegningen er fjernet.'), { action: { label: t('Undo', 'Fortryd'), fn: store.undo } });
   };
-  C.setCardScale = (s, commit) => { store.doc.cardScale = Math.round(clamp(s, 0.4, 1.6) * 100) / 100; geom.clear(); if (commit) store.commit(); else render(); };
+  /* card size (2026-12-06): the drawing grows and shrinks with the cards. Product cards and text boxes keep their places relative to
+     each other: their positions are scaled about the middle of what is shown by the same factor as the cards, so the gaps between
+     them grow and shrink with the cards (no overlaps when they grow, no spreading out when they shrink). Hidden cards move along.
+     The floor plan, its marks, the price list and the legend stay where they are. One Undo step; Auto-centre centres it after. */
+  C.setCardScale = (s, commit) => {
+    const d = store.doc, s0 = d.cardScale || 1, s1 = Math.round(clamp(s, 0.4, 1.6) * 100) / 100, k = s1 / s0;
+    const its = d.items.filter((i) => i.kind === 'product' || i.kind === 'text'), shown = its.filter((i) => !i.hid);
+    if (k !== 1 && shown.length) {
+      let L = Infinity, R = -Infinity, T = Infinity, B = -Infinity;
+      shown.forEach((i) => { const g = measure(i); L = Math.min(L, i.x); R = Math.max(R, i.x + g.w); T = Math.min(T, i.y); B = Math.max(B, i.y + g.h); });
+      const ax = (L + R) / 2, ay = (T + B) / 2;
+      its.forEach((i) => { i.x = snap(ax + (i.x - ax) * k); i.y = snap(ay + (i.y - ay) * k); });
+    }
+    d.cardScale = s1; geom.clear(); if (commit) store.commit(); else render();
+  };
   C.flip = (id) => { const it = store.item(id), p = it && cat.get(it.pid), n = HP.imagesOf(p, it).length; if (p && n > 1) { it.face = ((it.face || 0) + 1) % n; store.commit(); } };
   /* a card's variant: when the new variant has other inputs/outputs (2026-12-06), its wires move to the matching ports, as when a
      product is replaced (P.mapPorts); a wire with no matching port is removed, and the message says so (Undo brings it back) */
