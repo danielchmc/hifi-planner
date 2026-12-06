@@ -37,7 +37,7 @@
    "20dc6542-ec18-472b-ab83-e06b6e041732",
    "c06d881b-ea85-44b3-8ec7-54c6709ee1b1"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 171351,
@@ -288,7 +288,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 23,
+     "availableQuantity": 17,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -392,12 +392,11 @@
      "productCode": "MARAMODEL40NSI"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 22. december",
+     "deliveryDate": "2026-12-22T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -528,62 +527,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARAMODEL40NX roses bredt som en førsteklasses og fleksibel netværksforstærker med varm, klar, detaljeret og slagkraftig lyd. Streaming, tilslutningsmuligheder og forstærkereffekt er stærke sider, mens HEOS-appen er nem at bruge efter lidt tilvænning, men stadig er det største kritikpunkt. Den elegante konstruktion, de nyttige tilslutninger samt den gode DAC og phono-forforstærker gør forstærkeren særligt attraktiv til en medrivende alt-i-én-oplevelse.",
+   "summary": "MARAMODEL40NX leverer en varm, detaljeret og kraftfuld lyd med et rummeligt lydbillede og kontant bas. Streaming, tilslutningsmuligheder og den omfattende udstyrspakke gør forstærkeren meget alsidig, mens den førsteklasses konstruktion og det kompakte alt-i-én-design er yderligere styrker. HEOS-betjeningen fungerer generelt godt efter lidt tilvænning, men enkelte anmeldelser kritiserer appen og oplever lyden som for farvet til en helt neutral smag.",
    "headlines": {
-    "warm, clear and detailed sound": {
-     "sentimentAnalysis": "Forstærkeren roses gentagne gange for en varm, klar, naturlig og detaljeret gengivelse.",
-     "simpleTitle": "Varm, klar og detaljeret lyd",
+    "warm, detailed and powerful sound": {
+     "sentimentAnalysis": "Forstærkeren roses gentagne gange for varm, klar, detaljeret og kraftfuld gengivelse.",
+     "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "348c2ead-0fd2-4d71-aaf0-639ca6c77048"
+     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
     },
-    "powerful bass and immersive presentation": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver en kontant bas, stærk ydeevne ved lav lydstyrke, et godt lydbillede og rigelig kraft til krævende højttalere.",
-     "simpleTitle": "Kraftfuld bas og medrivende gengivelse",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "348c2ead-0fd2-4d71-aaf0-639ca6c77048"
-    },
-    "streaming works well across sources": {
-     "sentimentAnalysis": "AirPlay, Spotify Connect, Tidal, USB, Bluetooth og andre kilder beskrives som alsidige og generelt pålidelige.",
-     "simpleTitle": "Streaming fungerer godt med mange kilder",
+    "streaming and connections work very well": {
+     "sentimentAnalysis": "Streamingtjenester, AirPlay og tv-tilslutning beskrives som pålidelige og af høj kvalitet.",
+     "simpleTitle": "Streaming og tilslutninger fungerer rigtig godt",
      "bias": "positive",
      "key": "streaming",
-     "groupId": "4afcad7b-9141-450b-82b4-2c0fde7dd0ad"
+     "groupId": "ba69e0ea-aa15-4f88-826f-a73151970b00"
     },
-    "rich connections and useful features": {
-     "sentimentAnalysis": "Optiske indgange, HDMI ARC, USB, phono-, hovedtelefon- og netværksfunktioner giver stor systemfleksibilitet.",
-     "simpleTitle": "Mange tilslutninger og nyttige funktioner",
+    "heos takes some getting used to": {
+     "sentimentAnalysis": "HEOS er funktionel, men brugerfladen og integrationen af tredjepartsapps opleves som mindre intuitiv end konkurrerende løsninger.",
+     "simpleTitle": "HEOS kræver lidt tilvænning",
+     "bias": "negative",
+     "key": "heos",
+     "groupId": "1ca92e60-0486-4d0d-9459-97555309d445"
+    },
+    "premium, versatile all-in-one design": {
+     "sentimentAnalysis": "Den integrerede DAC, phono-trin, hovedtelefonudgang, tilslutningsmuligheder og kompakte format opleves som meget kompetente og praktiske.",
+     "simpleTitle": "Førsteklasses og alsidigt alt-i-én-design",
      "bias": "positive",
      "key": "features",
-     "groupId": "7413b99e-65b3-4ad1-bc78-fb6bc56f2cea"
+     "groupId": "0bdca201-7b7a-4f2e-8a9a-3e55f197bada"
     },
-    "sound can be too coloured": {
-     "sentimentAnalysis": "En mindretalsopfattelse finder Marantz-lyden tydeligt farvet og mindre neutral eller naturlig end ønsket.",
-     "simpleTitle": "Lyden kan være for farvet",
+    "clear soundstage and punchy bass": {
+     "sentimentAnalysis": "Anmeldelser fremhæver en rummelig og klar gengivelse, fast bas og god definition.",
+     "simpleTitle": "Klar lydbillede og kontant bas",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
+    },
+    "sound may be too coloured for neutral listening": {
+     "sentimentAnalysis": "En anmeldelse kritiserer den kraftige klangfarvning, mens en anden betragter den varme karakter som et spørgsmål om smag.",
+     "simpleTitle": "Lyden kan være for farvet til neutral gengivelse",
      "bias": "negative",
      "key": "sound",
-     "groupId": "348c2ead-0fd2-4d71-aaf0-639ca6c77048"
-    },
-    "heos is easy after learning but limited": {
-     "sentimentAnalysis": "Appen bliver brugbar med erfaring, men integrationen af andre musiktjenester og den samlede finish kritiseres sammenlignet med konkurrerende platforme.",
-     "simpleTitle": "HEOS er nem efter tilvænning, men begrænset",
-     "bias": "negative",
-     "key": "streaming",
-     "groupId": "4afcad7b-9141-450b-82b4-2c0fde7dd0ad"
-    },
-    "premium, elegant construction": {
-     "sentimentAnalysis": "Forstærkeren forbindes med førsteklasses materialer, elegant design og solid udførelse.",
-     "simpleTitle": "Førsteklasses, elegant konstruktion",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "5b93434a-6b7b-4d06-a912-183ce03e252d"
+     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
     }
    },
    "grouping": {
-    "348c2ead-0fd2-4d71-aaf0-639ca6c77048": {
+    "b3bbaab2-2f7a-4469-9c63-52a786d2247e": {
      "title": "Lydkvalitet",
-     "id": "348c2ead-0fd2-4d71-aaf0-639ca6c77048",
+     "id": "b3bbaab2-2f7a-4469-9c63-52a786d2247e",
      "references": [
       "b4080bb2-6e4b-4e62-952c-6d12dbd57044",
       "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
@@ -595,9 +587,9 @@
       "ce4342a0-0897-43bb-a248-bb83334edc96",
       "33f34887-d837-40ea-87fa-b11a9bdec99d",
       "6de83ec4-7269-4004-9518-eddccfe676fa",
+      "cfd60456-be5f-472e-8d87-f7a590383ab3",
       "ed3b1b9b-723c-412f-a523-e3e321f0c2aa",
       "e8d0a4af-9c5e-4f64-802e-fec4e2e9a086",
-      "aed8983d-3be4-4157-916a-6269b2a0c24b",
       "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
       "bc797b0e-a200-4aa3-805e-c39618f3e44b",
       "4ff1b6ea-93f2-4909-bb33-c8bacb2659c5",
@@ -609,40 +601,41 @@
       "cb5fca5e-a3cd-4639-9089-ee5b51017918"
      ]
     },
-    "4afcad7b-9141-450b-82b4-2c0fde7dd0ad": {
-     "title": "Streaming og app",
-     "id": "4afcad7b-9141-450b-82b4-2c0fde7dd0ad",
+    "1ca92e60-0486-4d0d-9459-97555309d445": {
+     "title": "HEOS-app og betjening",
+     "id": "1ca92e60-0486-4d0d-9459-97555309d445",
      "references": [
-      "7f74c9d6-57bc-498b-abae-5a6cfd26324f",
-      "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
+      "b4080bb2-6e4b-4e62-952c-6d12dbd57044",
       "92fde8fc-ee40-4e4f-94a4-2a9e48cec840",
       "0a100ce8-dff7-4891-896d-4b0169f843b7",
       "cfd60456-be5f-472e-8d87-f7a590383ab3",
       "aed8983d-3be4-4157-916a-6269b2a0c24b",
       "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
-      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
-      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
-      "92fde8fc-ee40-4e4f-94a4-2a9e48cec840"
+      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2"
      ]
     },
-    "7413b99e-65b3-4ad1-bc78-fb6bc56f2cea": {
-     "title": "Funktioner og tilslutninger",
-     "id": "7413b99e-65b3-4ad1-bc78-fb6bc56f2cea",
+    "ba69e0ea-aa15-4f88-826f-a73151970b00": {
+     "title": "Streaming og tilslutning",
+     "id": "ba69e0ea-aa15-4f88-826f-a73151970b00",
      "references": [
+      "7f74c9d6-57bc-498b-abae-5a6cfd26324f",
+      "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
       "92fde8fc-ee40-4e4f-94a4-2a9e48cec840",
+      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
+      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
+      "9e9d0382-c299-47a7-8d0c-23d84c8d3d20"
+     ]
+    },
+    "0bdca201-7b7a-4f2e-8a9a-3e55f197bada": {
+     "title": "Funktioner og fleksibilitet",
+     "id": "0bdca201-7b7a-4f2e-8a9a-3e55f197bada",
+     "references": [
+      "7f74c9d6-57bc-498b-abae-5a6cfd26324f",
       "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
       "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
+      "3e0ffdb3-d22c-45ea-b8c8-2ae85151b4cd",
       "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
       "cb5fca5e-a3cd-4639-9089-ee5b51017918"
-     ]
-    },
-    "5b93434a-6b7b-4d06-a912-183ce03e252d": {
-     "title": "Design og konstruktion",
-     "id": "5b93434a-6b7b-4d06-a912-183ce03e252d",
-     "references": [
-      "30a5eabe-8fb9-45cd-9123-5063a1352e6e",
-      "0a231b29-e003-4c3e-8a4a-2d0b86e7c190",
-      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2"
      ]
     }
    },

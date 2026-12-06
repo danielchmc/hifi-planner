@@ -30,7 +30,7 @@
    "11931397-330e-424f-bddd-0e707a532aca",
    "2468bdd7-b315-4c29-b3c4-f1be39a662fe"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 34661,
@@ -235,10 +235,11 @@
      "productCode": "LYNGSDA2400BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -266,53 +267,59 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGSDA2400 roses bredt som en kraftfuld, ren og musikalsk forstærker med kontrolleret bas, stærk dynamik og en engagerende, rummelig gengivelse. Det slanke design i høj kvalitet og den fleksible systemintegration gør den endnu mere attraktiv og føles som en markant opgradering for pengene. Støj fra et triggerkabel og den bagmonterede tænd/sluk-knap er praktiske ulemper, men den samlede vurdering er meget begejstret.",
+   "summary": "LYNGDORF-forstærkeren roses bredt for sin rene, neutrale og velkontrollerede lyd med kraftig bas, flere detaljer, imponerende dynamik og masser af punch. Den raffinerede og kraftfulde gengivelse gør den til en overbevisende opgradering og et særligt godt match til Lyngdorf TDAI-komponenter. Det slanke og attraktive design samt de mange funktioner øger appellen, selv om en tænd/sluk-knap på bagsiden og mulig brummen via triggerkablet kan mindske brugervenligheden.",
    "headlines": {
-    "powerful, clear and musical sound": {
-     "sentimentAnalysis": "Forstærkeren roses for en ren, neutral og kraftfuld gengivelse med overbevisende musikalsk realisme og kontrollerede lave frekvenser.",
-     "simpleTitle": "Kraftfuld, ren og musikalsk lyd",
+    "detailed, dynamic and punchy sound": {
+     "sentimentAnalysis": "Forstærkeren fremhæver fine detaljer, dynamiske kontraster og energisk punch, samtidig med at gengivelsen forbliver rolig.",
+     "simpleTitle": "Detaljeret, dynamisk lyd med masser af punch",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385"
+     "key": "sound",
+     "groupId": "07d9d1fc-6991-4d58-a83c-c51b58fb9f3f"
+    },
+    "powerful and controlled bass": {
+     "sentimentAnalysis": "Forstærkeren kombinerer masser af kræfter med en stram og velkontrolleret bas.",
+     "simpleTitle": "Kraftig og kontrolleret bas",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "07d9d1fc-6991-4d58-a83c-c51b58fb9f3f"
     },
     "slim, high-quality design": {
-     "sentimentAnalysis": "Den fysiske konstruktion og især det slanke format vurderes positivt.",
+     "sentimentAnalysis": "Forstærkeren opleves som både velbygget og visuelt attraktiv med et særligt slankt format.",
      "simpleTitle": "Slankt design i høj kvalitet",
      "bias": "positive",
      "key": "design",
-     "groupId": "390b625d-89eb-42cf-a2de-4efd751a7208"
+     "groupId": "654b96e4-f2b1-4cc2-b03c-60415bdd454e"
     },
-    "works well in Lyngdorf systems": {
-     "sentimentAnalysis": "Kombinationen med Lyngdorf-elektronik beskrives som særdeles vellykket og som en mærkbar opgradering.",
-     "simpleTitle": "Fungerer godt i Lyngdorf-systemer",
+    "strong match with Lyngdorf TDAI systems": {
+     "sentimentAnalysis": "Forstærkeren integrerer sig særligt godt med Lyngdorf TDAI-udstyr og kan give systemet et markant løft.",
+     "simpleTitle": "Stærkt match med Lyngdorf TDAI-systemer",
      "bias": "positive",
-     "key": "system-integration",
-     "groupId": "6067ca7f-5de6-4500-a36a-d34d459bd98e"
+     "key": "compatibility",
+     "groupId": "5093aea5-809e-439d-9414-330953101fc0"
     }
    },
    "grouping": {
-    "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385": {
+    "07d9d1fc-6991-4d58-a83c-c51b58fb9f3f": {
      "title": "Lydkvalitet",
-     "id": "87b0f1e6-e39f-4e0b-af0e-4f896dd0e385",
+     "id": "07d9d1fc-6991-4d58-a83c-c51b58fb9f3f",
      "references": [
       "b4760988-9484-47fe-a10c-102927b4e467",
       "85220474-c3d4-40b1-aeea-b5a6b4b3ea2b",
-      "1880d955-06ce-4184-8adf-d05ad13efad5",
       "925f609e-6e38-4868-81bd-a2bff086f552",
       "ff0ac66e-a92d-426f-a2a9-5655578cea8d"
      ]
     },
-    "390b625d-89eb-42cf-a2de-4efd751a7208": {
+    "654b96e4-f2b1-4cc2-b03c-60415bdd454e": {
      "title": "Design",
-     "id": "390b625d-89eb-42cf-a2de-4efd751a7208",
+     "id": "654b96e4-f2b1-4cc2-b03c-60415bdd454e",
      "references": [
       "1880d955-06ce-4184-8adf-d05ad13efad5",
       "ff0ac66e-a92d-426f-a2a9-5655578cea8d"
      ]
     },
-    "6067ca7f-5de6-4500-a36a-d34d459bd98e": {
-     "title": "Systemintegration",
-     "id": "6067ca7f-5de6-4500-a36a-d34d459bd98e",
+    "5093aea5-809e-439d-9414-330953101fc0": {
+     "title": "Systemkompatibilitet",
+     "id": "5093aea5-809e-439d-9414-330953101fc0",
      "references": [
       "b4760988-9484-47fe-a10c-102927b4e467",
       "a9160db4-6011-4987-8af8-beed76543e4b"

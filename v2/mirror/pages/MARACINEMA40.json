@@ -360,8 +360,8 @@
      "productCode": "MARACINEMA40BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "description": "Forventes på lager onsdag den 23. december",
+     "deliveryDate": "2026-12-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
      "inventoryStatusType": "notInStockAtpDate"
@@ -475,12 +475,11 @@
      "productCode": "MARACINEMA40SI"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 5,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -586,63 +585,57 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACINEMA40 leverer et kraftfuldt, detaljeret og omsluttende lydbillede til både stereomusik og hjemmebiograf, med varm, slagkraftig og velkontrolleret lyd selv med krævende højttalere. Den gedigne byggekvalitet, de mange tilslutninger og det stærke opgraderingspotentiale gør receiveren til et ægte high-end centrum, mens Dirac og Audyssey giver ekstra muligheder for finjustering. Opsætning og menuer er ofte enkle, men avancerede indstillinger, kildeskift og visse softwarefunktioner kan være komplekse; samlet set er ydelse og værdi overbevisende.",
+   "summary": "MARACINEMA40 leverer varm, slagkraftig og meget detaljeret lyd i både stereo og et medrivende hjemmebiografsetup samt rigeligt med effekt til krævende højttalere. Musikken opleves rummelig og engagerende, mens film får masser af dynamik, skala og overbevisende surroundeffekt. Opsætningen kan være enkel med hjælpefunktionerne, selv om menuer, avanceret konfiguration og visse HEOS-funktioner føles mindre intuitive end den fremragende lyd fortjener.",
    "headlines": {
-    "powerful, detailed sound for music and films": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den kraftfulde, klare og omsluttende lyd i både stereo og surround.",
-     "simpleTitle": "Kraftfuld, detaljeret lyd til musik og film",
+    "powerful, immersive home cinema": {
+     "sentimentAnalysis": "Film og surroundformater beskrives som kraftfulde, rummelige og biografagtige med god kontrol over højttalerne og imponerende overskud.",
+     "simpleTitle": "Kraftfuld og medrivende hjemmebiograf",
      "bias": "positive",
      "key": "sound",
-     "groupId": "381a94f0-8e78-4552-b62b-552e47122a49"
+     "groupId": "f28510af-80c6-4fdd-ac28-6af99bb37c6d"
     },
-    "fuller, warmer and more musical presentation": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver mere fylde, blødere diskant, større musikalitet og hørbare forbedringer i forhold til tidligere receivere.",
-     "simpleTitle": "Fyldigere, varmere og mere musikalsk gengivelse",
+    "warm, detailed stereo sound": {
+     "sentimentAnalysis": "Stereogengivelsen roses gentagne gange for varme, fylde, musikalitet, detaljer og bedre ydelse end tidligere forstærkere eller receivere.",
+     "simpleTitle": "Varm og detaljeret stereolyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "381a94f0-8e78-4552-b62b-552e47122a49"
+     "groupId": "f28510af-80c6-4fdd-ac28-6af99bb37c6d"
     },
-    "easy basic setup, but advanced controls can be complex": {
-     "sentimentAnalysis": "Grundopsætningen beskrives ofte som nem og velguidet, mens avanceret kalibrering og konfiguration vurderes blandet.",
-     "simpleTitle": "Nem grundopsætning, men avancerede funktioner kan være komplekse",
-     "bias": "meh",
+    "easy assisted setup": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver opsætningen som nem eller godt dokumenteret, især med hjælp fra opsætningsassistenten.",
+     "simpleTitle": "Nem opsætning med assistent",
+     "bias": "positive",
      "key": "setup",
-     "groupId": "c87174c9-ebed-4ee0-8a5b-becade248341"
+     "groupId": "3d6aa38e-9e44-448e-97fd-b51880f6526d"
     },
-    "strong performance justifies the premium price": {
-     "sentimentAnalysis": "Anmeldelserne beskriver receiveren som pengene værd, især sammenlignet med tidligere modeller eller ved køb til en god pris.",
-     "simpleTitle": "Den stærke ydelse retfærdiggør premiumprisen",
+    "strong value for the performance": {
+     "sentimentAnalysis": "Anmeldelserne beskriver receiveren som pengene værd med en konkurrencedygtig pris og et godt forhold mellem ydelse og funktioner.",
+     "simpleTitle": "Stærk værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "72021c5d-fc21-43d0-b81d-3a3372474f7e"
+     "groupId": "4ac268f0-ad6d-4f95-82b4-3bf5db42821d"
     },
-    "navigation and source control can be unintuitive": {
-     "sentimentAnalysis": "Nogle anmeldelser kritiserer menustrukturen, navigationen i lydformater og kildeskift som svære at gennemskue.",
-     "simpleTitle": "Navigation og kildestyring kan være uintuitiv",
+    "menus and advanced controls can be complex": {
+     "sentimentAnalysis": "Nogle ejere oplever navigation, valg af lydformat, skift af indgang og Dirac-kalibrering som mere kompliceret end forventet.",
+     "simpleTitle": "Menuer og avancerede funktioner kan være komplekse",
      "bias": "negative",
      "key": "setup",
-     "groupId": "c87174c9-ebed-4ee0-8a5b-becade248341"
+     "groupId": "3d6aa38e-9e44-448e-97fd-b51880f6526d"
     },
-    "premium design and solid construction": {
-     "sentimentAnalysis": "Receiveren roses gentagne gange for attraktivt design, kvalitetsmaterialer, imponerende fremtoning og fremragende byggekvalitet.",
-     "simpleTitle": "Eksklusivt design og solid konstruktion",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "f46f58b3-b9c3-40f3-a49a-db198e08fb20"
-    },
-    "streaming is strong, with some multiroom limitations": {
-     "sentimentAnalysis": "Streamingkvaliteten roses, mens multiroom ikke understøtter synkroniseret film- eller tv-lyd og kan give problemer med Bluetooth.",
-     "simpleTitle": "Stærk streaming med visse begrænsninger i multiroom",
+    "high-quality streaming with HEOS limitations": {
+     "sentimentAnalysis": "Streamingkvaliteten roses, men HEOS-appens driftssikkerhed og begrænsninger ved kombination af zoner, filmlyd eller Bluetooth reducerer bekvemmeligheden.",
+     "simpleTitle": "Streaming i høj kvalitet med HEOS-begrænsninger",
      "bias": "meh",
      "key": "streaming",
-     "groupId": "6050146c-4013-4bb0-a908-6afca0d2e83f"
+     "groupId": "07170b52-e643-4217-9756-0f4b335e3f94"
     }
    },
    "grouping": {
-    "381a94f0-8e78-4552-b62b-552e47122a49": {
+    "f28510af-80c6-4fdd-ac28-6af99bb37c6d": {
      "title": "Lydkvalitet",
-     "id": "381a94f0-8e78-4552-b62b-552e47122a49",
+     "id": "f28510af-80c6-4fdd-ac28-6af99bb37c6d",
      "references": [
+      "1f5974c2-55f8-4cb7-a7af-f8625a46bb50",
       "c8a31b16-50c3-408c-84e4-362e337408a2",
       "5019e6b9-168a-4e25-98ad-7840906ce9db",
       "e2233825-80da-46ac-af5d-69d1e28cefed",
@@ -669,10 +662,12 @@
       "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
      ]
     },
-    "c87174c9-ebed-4ee0-8a5b-becade248341": {
+    "3d6aa38e-9e44-448e-97fd-b51880f6526d": {
      "title": "Opsætning og betjening",
-     "id": "c87174c9-ebed-4ee0-8a5b-becade248341",
+     "id": "3d6aa38e-9e44-448e-97fd-b51880f6526d",
      "references": [
+      "1f5974c2-55f8-4cb7-a7af-f8625a46bb50",
+      "c8a31b16-50c3-408c-84e4-362e337408a2",
       "93100269-247e-428d-9700-0cce1bb4cbfb",
       "88ebe8fb-b693-4479-a4ef-1c79da3920f5",
       "2dd905b1-7f33-4828-a4b7-19f921b7c051",
@@ -682,53 +677,41 @@
       "2295de48-bfb7-4d03-99cc-4f9a2a0efbb2",
       "65d8f1ba-555e-4789-b5a2-09e56579f378",
       "45895124-1eb9-4c83-8d59-9716c88e1e5e",
-      "5bb8346d-eaef-4aed-9183-724c96a2056f",
       "ca348462-5e4f-4746-aeab-df7648f454e9",
       "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
      ]
     },
-    "f46f58b3-b9c3-40f3-a49a-db198e08fb20": {
-     "title": "Design og byggekvalitet",
-     "id": "f46f58b3-b9c3-40f3-a49a-db198e08fb20",
-     "references": [
-      "5019e6b9-168a-4e25-98ad-7840906ce9db",
-      "dd9acb9d-bac9-4707-a388-ef9fef8cda70",
-      "1f7c8643-5c9f-468e-af20-5336785d29f4",
-      "644e0c7a-f50b-49e0-b18a-997f59463158",
-      "6ab821f5-e23c-4617-b724-441839a286d4",
-      "05b9964a-57e2-48a1-a13e-b2f48166730b",
-      "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
-     ]
-    },
-    "72021c5d-fc21-43d0-b81d-3a3372474f7e": {
+    "4ac268f0-ad6d-4f95-82b4-3bf5db42821d": {
      "title": "Værdi for pengene",
-     "id": "72021c5d-fc21-43d0-b81d-3a3372474f7e",
+     "id": "4ac268f0-ad6d-4f95-82b4-3bf5db42821d",
      "references": [
       "e2233825-80da-46ac-af5d-69d1e28cefed",
       "644e0c7a-f50b-49e0-b18a-997f59463158",
       "f8b65cec-6c01-4787-842c-c47376b0aa2f",
-      "2295de48-bfb7-4d03-99cc-4f9a2a0efbb2",
+      "5bb8346d-eaef-4aed-9183-724c96a2056f",
       "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
      ]
     },
-    "6050146c-4013-4bb0-a908-6afca0d2e83f": {
+    "07170b52-e643-4217-9756-0f4b335e3f94": {
      "title": "Streaming og tilslutning",
-     "id": "6050146c-4013-4bb0-a908-6afca0d2e83f",
+     "id": "07170b52-e643-4217-9756-0f4b335e3f94",
      "references": [
+      "c8a31b16-50c3-408c-84e4-362e337408a2",
       "ac3836d5-7855-4ca2-bff3-d40837beb7a6",
-      "8bb8b035-c038-4c65-8bc0-6d1471d18cad"
+      "8bb8b035-c038-4c65-8bc0-6d1471d18cad",
+      "2295de48-bfb7-4d03-99cc-4f9a2a0efbb2"
      ]
     }
    },
-   "rating": 4.80701754385965,
-   "count": 57,
-   "reviewCount": 33,
+   "rating": 4.81034482758621,
+   "count": 58,
+   "reviewCount": 34,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 7,
-    "5": 48
+    "5": 49
    }
   },
   "brandName": "Marantz",

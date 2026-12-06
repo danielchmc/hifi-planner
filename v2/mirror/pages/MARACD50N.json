@@ -30,7 +30,7 @@
    "28e71684-da10-4d21-bebf-01ee751142de",
    "95a68594-3ff6-4cb1-8d43-0a2d95b14bcf"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 229898,
@@ -240,11 +240,10 @@
      "productCode": "MARACD50NBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -480,44 +479,45 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACD50N leverer en varm, rummelig, kraftfuld og meget detaljeret lyd, som især gør CD-afspilning fornøjelig og fungerer godt i forskellige anlæg. Netværks- og streamingfunktionerne giver alsidighed, men HEOS-opsætning, app-betjening og visse tjenester kan føles langsomme, kryptiske eller ustabile. Den elegante afspiller er et fremragende valg for lydfokuserede lyttere, selv om det enkle display og de begrænsede komfortfunktioner virker gammeldags.",
+   "summary": "MARACD50N leverer en varm, rummelig, punchy og meget musikalsk lyd med detaljeret stereoperspektiv og overbevisende cd-afspilning. Netværksstreaming og internetradio giver ekstra alsidighed, mens cd-afspilleren fungerer stabilt og passer godt ind i forskellige anlæg. HEOS-appen, menuerne, netværksopsætningen og displayet virker dog forældede eller ustabile, så den største styrke ligger i den fremragende lyd frem for moderne betjening.",
    "headlines": {
-    "warm, detailed and spacious sound": {
-     "sentimentAnalysis": "Lyden roses for at være varm, kraftfuld, balanceret, rummelig, detaljeret og musikalsk med tydelige stemmer og et åbent stereoperspektiv.",
-     "simpleTitle": "Varm, detaljeret og rummelig lyd",
+    "menus, app and network features are frustrating": {
+     "sentimentAnalysis": "Netværkslogin, HEOS-betjening, menuer, streamingtjenester og opsætning af internetradio beskrives gentagne gange som langsomme, forvirrende eller ustabile.",
+     "simpleTitle": "Menuer, app og netværksfunktioner er frustrerende",
+     "bias": "negative",
+     "key": "usability",
+     "groupId": "38db8f38-e65b-48ff-9ec7-8232cab206df"
+    },
+    "warm, spacious and detailed sound": {
+     "sentimentAnalysis": "Lyden roses for at være varm, kraftfuld, rummelig, afbalanceret, detaljeret og musikalsk.",
+     "simpleTitle": "Varm, rummelig og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "4da454e1-3879-4d4f-b488-0b1af02b8e41"
+     "groupId": "dd001cc6-c327-4cf4-b33c-29bd16bb693a"
     },
-    "network and streaming features can be unreliable": {
-     "sentimentAnalysis": "Opsætning og betjening af HEOS kan være langsom eller vanskelig, mens Qobuz, Spotify Connect og internetradio kan gå i stå, svigte eller kræve flere forsøg.",
-     "simpleTitle": "Netværks- og streamingfunktioner kan være ustabile",
-     "bias": "negative",
-     "key": "network",
-     "groupId": "a2998dc7-70b2-4eff-bb9a-650bd91be44d"
-    },
-    "enjoyable CD playback": {
-     "sentimentAnalysis": "CD-afspilningen opleves som god og meget fornøjelig, samtidig med at afspilleren har moderne netværksfunktioner.",
-     "simpleTitle": "Behagelig CD-afspilning",
+    "reliable and enjoyable CD playback": {
+     "sentimentAnalysis": "Cd-afspilningen vurderes som god, fornøjelig og pålidelig og fungerer problemfrit i komplette anlæg.",
+     "simpleTitle": "Stabil og fornøjelig cd-afspilning",
      "bias": "positive",
      "key": "cd",
-     "groupId": "7114647b-fca2-45a5-a3c9-4e37c522accc"
+     "groupId": "01734116-e5bf-4e7b-8bce-4f5657f2ac51"
     }
    },
    "grouping": {
-    "4da454e1-3879-4d4f-b488-0b1af02b8e41": {
+    "dd001cc6-c327-4cf4-b33c-29bd16bb693a": {
      "title": "Lydkvalitet",
-     "id": "4da454e1-3879-4d4f-b488-0b1af02b8e41",
+     "id": "dd001cc6-c327-4cf4-b33c-29bd16bb693a",
      "references": [
       "38279a47-8590-4893-8c42-02e3afe147ec",
       "2cec66c8-9b51-49a4-b90a-432580307700",
+      "1bdbbf69-f142-471b-90f4-2db041302843",
       "69633139-3796-49c9-9a80-5d3a3615e045",
       "272a5238-01af-4bb0-89d6-f0ed95b37869"
      ]
     },
-    "a2998dc7-70b2-4eff-bb9a-650bd91be44d": {
-     "title": "Netværk og streaming",
-     "id": "a2998dc7-70b2-4eff-bb9a-650bd91be44d",
+    "38db8f38-e65b-48ff-9ec7-8232cab206df": {
+     "title": "Betjening og kontrol",
+     "id": "38db8f38-e65b-48ff-9ec7-8232cab206df",
      "references": [
       "38279a47-8590-4893-8c42-02e3afe147ec",
       "965a1648-8170-49f3-b0ba-ec39e80744ea",
@@ -525,12 +525,13 @@
       "abfc22bf-428d-4d7a-9a00-67fb22a32ecc"
      ]
     },
-    "7114647b-fca2-45a5-a3c9-4e37c522accc": {
-     "title": "CD-afspilning",
-     "id": "7114647b-fca2-45a5-a3c9-4e37c522accc",
+    "01734116-e5bf-4e7b-8bce-4f5657f2ac51": {
+     "title": "Cd-afspilning",
+     "id": "01734116-e5bf-4e7b-8bce-4f5657f2ac51",
      "references": [
       "1bdbbf69-f142-471b-90f4-2db041302843",
-      "69633139-3796-49c9-9a80-5d3a3615e045"
+      "69633139-3796-49c9-9a80-5d3a3615e045",
+      "272a5238-01af-4bb0-89d6-f0ed95b37869"
      ]
     }
    },

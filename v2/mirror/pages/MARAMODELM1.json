@@ -275,7 +275,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 33,
+     "availableQuantity": 26,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -498,62 +498,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "M1 er en bemærkelsesværdigt kompakt kraftforstærker med varm, åben, detaljeret og meget transparent lyd, slagkraftig dynamik og rigelig kontrol over krævende højttalere. Streaming, TV-lyd og vinylintegration roses generelt, mens funktioner som Dirac-rumkorrektion, dialogforbedring og subwooferjustering giver ekstra fleksibilitet. De største svagheder er en svingende HEOS-oplevelse, afhængigheden af mobilstyring uden en medfølgende fjernbetjening samt lejlighedsvise problemer med Wi-Fi, HDMI-ARC eller støj ved lav lydstyrke.",
+   "summary": "MARAMODELM1 roses bredt for varm, klar og detaljeret lyd, stor effekt og et imponerende kompakt format. Streaming, tv-integration, subwoofer-understøttelse og rumkorrektion gør forstærkeren meget alsidig, mens HEOS får blandede vurderinger fra nem og effektiv til ustabil og omstændelig. Manglende fysiske betjeningsmuligheder, lejlighedsvis netværksfølsomhed samt enkelte tv- eller støjproblemer ved lav lydstyrke er de væsentligste forbehold, men helhedsindtrykket er en kraftfuld, musikalsk og særdeles alsidig streamingforstærker.",
    "headlines": {
-    "warm, detailed and powerful sound": {
-     "sentimentAnalysis": "Anmelderne roser konsekvent M1 for varm, åben, klar, detaljeret og kraftfuld gengivelse.",
-     "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
+    "heos works well for some but feels inconsistent": {
+     "sentimentAnalysis": "Flere ejere finder HEOS funktionel og nem, mens andre anmeldelser nævner fejl, dårlig brugervenlighed, manglende computerstyring og den besværlige afhængighed af en telefon.",
+     "simpleTitle": "HEOS fungerer godt for nogle, men virker ustabil",
+     "bias": "meh",
+     "key": "app",
+     "groupId": "a8b0c68d-4f0e-428c-b35e-3aa1ca68133c"
+    },
+    "warm, clear and detailed sound": {
+     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som varm, åben, klar, detaljeret og musikalsk og fungerer fremragende med flere forskellige højttalerpar.",
+     "simpleTitle": "Varm, klar og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "ba01da27-50d9-40ee-afb6-4114f2cf214a"
+     "groupId": "f4fdd316-8bfc-48d9-a318-0249c6872431"
     },
-    "heos app quality is inconsistent": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver HEOS som middelmådig, besværlig eller lejlighedsvis fejlbehæftet, mens andre finder appen effektiv eller let at lære.",
-     "simpleTitle": "HEOS-appen fungerer ujævnt",
-     "bias": "negative",
-     "key": "app_control",
-     "groupId": "57383d25-1968-4afa-85b5-89ab67cb2680"
-    },
-    "strong power from a compact format": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver ubesværet højttalerstyring, højt lydniveau og overraskende effekt fra det lille kabinet.",
-     "simpleTitle": "Stor effekt i kompakt format",
+    "ample power in a compact chassis": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver ubesværet kontrol over højttalerne, høje lydstyrker og den overraskende effekt fra det lille kabinet.",
+     "simpleTitle": "Stor effekt i et kompakt kabinet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "ba01da27-50d9-40ee-afb6-4114f2cf214a"
+     "key": "power",
+     "groupId": "46a2c6f8-0638-431a-94a6-e82b3ec7b036"
     },
-    "tv integration is flexible and engaging": {
-     "sentimentAnalysis": "Anmeldelserne roser den stærke TV-lyd, den automatiske standby-funktion samt nyttige dialog-, nattilstands- og virtual-sound-indstillinger.",
-     "simpleTitle": "TV-integrationen er fleksibel og engagerende",
+    "flexible TV, streaming and room-correction features": {
+     "sentimentAnalysis": "Anmeldelserne roser de mange funktioner, herunder HDMI-tv-lyd, vinyl- og optiske indgange, Tidal og Spotify Connect, subwoofer-integration, stemmeforbedring og Dirac-rumkorrektion.",
+     "simpleTitle": "Fleksible tv-, streaming- og rumkorrektionsfunktioner",
      "bias": "positive",
-     "key": "tv",
-     "groupId": "a2835078-e0db-4d71-8536-41f571986509"
+     "key": "connectivity",
+     "groupId": "c163ee04-9755-4719-85b4-28ad8ca0e7bd"
     },
-    "a physical remote would improve control": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer specifikt den manglende fjernbetjening og behovet for en telefon til grundlæggende justeringer.",
-     "simpleTitle": "En fysisk fjernbetjening ville forbedre betjeningen",
+    "missing physical controls and remote": {
+     "sentimentAnalysis": "Flere anmeldelser savner specifikt en enkel fjernbetjening og direkte betjening på apparatet, så daglig justering af lydstyrke og indgang bliver mere afhængig af appen.",
+     "simpleTitle": "Manglende fysiske betjeningsmuligheder og fjernbetjening",
      "bias": "negative",
-     "key": "app_control",
-     "groupId": "57383d25-1968-4afa-85b5-89ab67cb2680"
+     "key": "app",
+     "groupId": "a8b0c68d-4f0e-428c-b35e-3aa1ca68133c"
     },
-    "dirac improves bass and room balance": {
-     "sentimentAnalysis": "Dirac roses for bedre rumtilpasning, kraftigere bas og mere avanceret equalizing end de almindelige HEOS-kontroller.",
-     "simpleTitle": "Dirac forbedrer bas og rumtilpasning",
-     "bias": "positive",
-     "key": "room_correction",
-     "groupId": "f89fe674-125d-46c2-8d29-5969a838486b"
-    },
-    "some TV connections behave unreliably": {
-     "sentimentAnalysis": "Lydstyrken via HDMI-ARC og automatisk valg af indgang beskrives som upålideligt i flere anmeldelser.",
-     "simpleTitle": "Nogle TV-forbindelser fungerer ustabilt",
+    "network and TV connection issues occur": {
+     "sentimentAnalysis": "Nogle ejere rapporterer Wi-Fi-forstyrrelser, generelt dårlig forbindelse eller upålidelig ARC-lydstyring, selv om en kablet netværksforbindelse kan løse det trådløse problem.",
+     "simpleTitle": "Der opstår problemer med netværk og tv-forbindelse",
      "bias": "negative",
-     "key": "tv",
-     "groupId": "a2835078-e0db-4d71-8536-41f571986509"
+     "key": "connectivity",
+     "groupId": "c163ee04-9755-4719-85b4-28ad8ca0e7bd"
     }
    },
    "grouping": {
-    "ba01da27-50d9-40ee-afb6-4114f2cf214a": {
+    "f4fdd316-8bfc-48d9-a318-0249c6872431": {
      "title": "Lydkvalitet",
-     "id": "ba01da27-50d9-40ee-afb6-4114f2cf214a",
+     "id": "f4fdd316-8bfc-48d9-a318-0249c6872431",
      "references": [
       "48b45ea8-b0f4-4de5-b11d-4d8ea6ac398a",
       "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
@@ -562,13 +555,14 @@
       "ad74c544-88a3-4067-b082-4397d3580254",
       "d86fb055-4904-4afb-843d-faedf5930624",
       "27fbd572-d7ba-49b3-b813-c5eb8808d556",
+      "30d0efc7-6178-4ec1-9b1b-bbd8ddf1eb1d",
       "624fa1af-6ff4-41b4-a39d-82b636cb5266",
       "c04b80b6-70f5-4287-8d95-674a93c86d92",
+      "92f7d025-c7cd-440b-8aa6-053c6031aae1",
       "708664a6-bbaf-4a8f-ba43-d4873d69fb01",
       "f542ac12-c75d-4c64-8f56-4c7994a4f55f",
       "52062e7f-e51d-4f78-bc4c-3dd8fa91d0e8",
       "6ef12cb4-770f-456c-8a48-19cf555ab6fb",
-      "0ef22825-99c1-4172-af70-1b33312e693d",
       "19622d97-027c-4ef9-97c9-3052d6a0c901",
       "e0373d09-dba6-4271-8ca0-ecc880ea091f",
       "a48f468b-b284-432b-8684-1cae3a0c5c4f",
@@ -578,9 +572,9 @@
       "e164a8f2-15f4-4689-a5b4-14f9be1b488e"
      ]
     },
-    "57383d25-1968-4afa-85b5-89ab67cb2680": {
+    "a8b0c68d-4f0e-428c-b35e-3aa1ca68133c": {
      "title": "App og betjening",
-     "id": "57383d25-1968-4afa-85b5-89ab67cb2680",
+     "id": "a8b0c68d-4f0e-428c-b35e-3aa1ca68133c",
      "references": [
       "4d39979b-a326-4c62-9c78-15090c91aafe",
       "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
@@ -597,36 +591,47 @@
       "03d40b72-ae16-451f-a89e-8db0ef29086b"
      ]
     },
-    "a2835078-e0db-4d71-8536-41f571986509": {
-     "title": "TV-funktioner",
-     "id": "a2835078-e0db-4d71-8536-41f571986509",
+    "46a2c6f8-0638-431a-94a6-e82b3ec7b036": {
+     "title": "Effekt og højttalerdrivkraft",
+     "id": "46a2c6f8-0638-431a-94a6-e82b3ec7b036",
      "references": [
-      "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
+      "48b45ea8-b0f4-4de5-b11d-4d8ea6ac398a",
+      "b089b3f8-8fb4-46b1-821f-263dd7719401",
       "4d8cc9ed-cedd-4830-8161-d5e5aa6363b1",
-      "30d0efc7-6178-4ec1-9b1b-bbd8ddf1eb1d",
+      "624fa1af-6ff4-41b4-a39d-82b636cb5266",
       "c04b80b6-70f5-4287-8d95-674a93c86d92",
+      "6ef12cb4-770f-456c-8a48-19cf555ab6fb",
+      "a48f468b-b284-432b-8684-1cae3a0c5c4f",
       "c3c5cf34-0883-4783-9e99-1d6151431cf9",
-      "03d40b72-ae16-451f-a89e-8db0ef29086b"
+      "5ac8527a-3a6b-435f-9a3d-fff2fe1e1ccf",
+      "e164a8f2-15f4-4689-a5b4-14f9be1b488e"
      ]
     },
-    "f89fe674-125d-46c2-8d29-5969a838486b": {
-     "title": "Rumkorrektion og bas",
-     "id": "f89fe674-125d-46c2-8d29-5969a838486b",
+    "c163ee04-9755-4719-85b4-28ad8ca0e7bd": {
+     "title": "Tilslutning og tv-funktioner",
+     "id": "c163ee04-9755-4719-85b4-28ad8ca0e7bd",
      "references": [
+      "4d39979b-a326-4c62-9c78-15090c91aafe",
+      "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
+      "9d30853b-34ef-4aab-aa3f-06fafe20544e",
+      "30d0efc7-6178-4ec1-9b1b-bbd8ddf1eb1d",
+      "c04b80b6-70f5-4287-8d95-674a93c86d92",
       "4d8cc9ed-cedd-4830-8161-d5e5aa6363b1",
-      "27fbd572-d7ba-49b3-b813-c5eb8808d556",
-      "03d40b72-ae16-451f-a89e-8db0ef29086b"
+      "a48f468b-b284-432b-8684-1cae3a0c5c4f",
+      "c3c5cf34-0883-4783-9e99-1d6151431cf9",
+      "03d40b72-ae16-451f-a89e-8db0ef29086b",
+      "e164a8f2-15f4-4689-a5b4-14f9be1b488e"
      ]
     }
    },
-   "rating": 4.53968253968254,
-   "count": 63,
+   "rating": 4.53125,
+   "count": 64,
    "reviewCount": 35,
    "distribution": {
     "1": 0,
     "2": 2,
     "3": 3,
-    "4": 17,
+    "4": 18,
     "5": 41
    }
   },
