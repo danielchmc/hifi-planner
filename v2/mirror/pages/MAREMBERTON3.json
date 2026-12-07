@@ -229,8 +229,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 38,
+     "numberOfStoresExperience": 16,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -369,11 +369,12 @@
      "productCode": "MAREMBERTON3SAGE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 97,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -492,7 +493,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 73,
+     "availableQuantity": 72,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -651,48 +652,62 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MAREMBERTON3 leverer varm, fyldig og overraskende omsluttende lyd fra en kompakt og stilfuld højttaler med klare mellemtoner, tilfredsstillende bas og masser af volumen. Batteritiden er fremragende, opladningen går hurtigt, og det transportable design passer til rejser, kontor, have og udendørs brug. Enkelte anmeldelser nævner en lysere eller mindre raffineret lyd end forventet, begrænset equalizer i appen og en pris, der kan føles høj, men den samlede værdi og brugervenlighed roses kraftigt.",
+   "summary": "MAREMBERTON3 leverer varm, fyldig og overraskende omsluttende lyd fra en kompakt og stilfuld højttaler med klare mellemtoner, tilfredsstillende bas og tilstrækkelig lydstyrke til større rum. Batteritiden er fremragende, opladningen går hurtigt, og det transportable, robuste design egner sig til rejser, kontorer, haver og udendørs brug. Enkelte anmeldelser nævner mindre ren eller tyndere lyd, begrænsede equalizer-muligheder i appen, en støvfølsom overflade og en pris, der kan føles høj, men den samlede værdi og hverdagsoplevelse roses klart.",
    "headlines": {
-    "surprisingly rich, clear and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, afbalancerede og for størrelsen overraskende fyldige lyd med stærke mellemtoner, bas og volumen.",
-     "simpleTitle": "Overraskende fyldig, klar og kraftfuld lyd",
+    "surprisingly rich, balanced sound": {
+     "sentimentAnalysis": "Den kompakte højttaler roses for klar, balanceret og overraskende fyldig lyd med overbevisende bas og gode detaljer.",
+     "simpleTitle": "Overraskende fyldig og balanceret lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "42bcc325-adce-4419-a6af-8341f9fbd769"
+     "key": "rich_sound",
+     "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
     },
-    "long battery life and quick charging": {
-     "sentimentAnalysis": "Batteriet holder i mange timer, og især hurtig opladning og meget lang driftstid fremhæves positivt.",
+    "long battery life and fast charging": {
+     "sentimentAnalysis": "Den lange afspilningstid, herunder en nævnt batteritid på 30 timer, og den hurtige opladning roses gentagne gange.",
      "simpleTitle": "Lang batteritid og hurtig opladning",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "f464d43d-ebc9-44cf-9ded-b094c07e82dd"
+     "key": "battery_performance",
+     "groupId": "e80bd40a-d63b-4bf1-9574-eef624fef9a6"
     },
-    "compact and stylish for travel": {
-     "sentimentAnalysis": "Det kompakte, lette og stilfulde design gør højttaleren nem at tage med og velegnet til kontor, weekender og udendørs brug.",
-     "simpleTitle": "Kompakt og stilfuld til rejser",
+    "compact, stylish and easy to carry": {
+     "sentimentAnalysis": "Det lille, attraktive format anses for praktisk på kontoret, i tasker, i weekenden og på rejser.",
+     "simpleTitle": "Kompakt, stilfuld og nem at tage med",
      "bias": "positive",
-     "key": "portability",
-     "groupId": "9e70336b-b8cf-4434-86cc-dd612ba1b74f"
+     "key": "portable_design",
+     "groupId": "c73f2204-e2e6-4a7e-aa76-f6133375601a"
     },
-    "sound can be less refined or bass-light": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever lyden som mindre ren eller dyb end håbet, med en lysere klang eller for lidt bas.",
-     "simpleTitle": "Lyden kan være mindre raffineret eller basfattig",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "42bcc325-adce-4419-a6af-8341f9fbd769"
+    "powerful volume from a small enclosure": {
+     "sentimentAnalysis": "Højttaleren leverer imponerende tryk, høj lydstyrke og rumfyldende lyd trods den lille størrelse.",
+     "simpleTitle": "Kraftig lyd fra et lille kabinet",
+     "bias": "positive",
+     "key": "powerful_volume",
+     "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
     },
-    "app lacks full equaliser control": {
-     "sentimentAnalysis": "Appen kritiseres for begrænset lydtilpasning og ustabil funktion.",
-     "simpleTitle": "Appen mangler fuld equalizer",
+    "sound can be less clean or bass-light": {
+     "sentimentAnalysis": "Nogle lyttere oplever lyden som mindre ren, skarpere eller mindre basfyldig end forventet eller sammenlignet med konkurrerende og større anlæg.",
+     "simpleTitle": "Lyden kan være mindre ren eller basfattig",
      "bias": "negative",
-     "key": "app",
-     "groupId": "bdb99060-1731-4f67-aee9-1d775e1916e5"
+     "key": "sound_limitations",
+     "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
+    },
+    "app and controls have limitations": {
+     "sentimentAnalysis": "Appen kritiseres for ustabil funktion eller begrænsede lydjusteringer, mens de fysiske knapper kan aktiveres ved et uheld eller være svære at se i mørke.",
+     "simpleTitle": "App og betjening har begrænsninger",
+     "bias": "negative",
+     "key": "controls_app_limits",
+     "groupId": "ee244e89-412a-4225-b6fe-59133e87b837"
+    },
+    "resists dust and water outdoors": {
+     "sentimentAnalysis": "Udendørs brug understøttes af modstandsdygtighed over for barske forhold, støv og vand.",
+     "simpleTitle": "Modstår støv og vand udendørs",
+     "bias": "positive",
+     "key": "outdoor_resistance",
+     "groupId": "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f"
     }
    },
    "grouping": {
-    "42bcc325-adce-4419-a6af-8341f9fbd769": {
+    "40c39862-0b78-44b7-8f49-a75703f6d3c5": {
      "title": "Lydkvalitet",
-     "id": "42bcc325-adce-4419-a6af-8341f9fbd769",
+     "id": "40c39862-0b78-44b7-8f49-a75703f6d3c5",
      "references": [
       "d063760e-03b8-480d-bacf-9cdc260f9b97",
       "a120d126-361f-44d3-b739-56545423cde1",
@@ -725,11 +740,12 @@
       "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
      ]
     },
-    "f464d43d-ebc9-44cf-9ded-b094c07e82dd": {
+    "e80bd40a-d63b-4bf1-9574-eef624fef9a6": {
      "title": "Batteritid",
-     "id": "f464d43d-ebc9-44cf-9ded-b094c07e82dd",
+     "id": "e80bd40a-d63b-4bf1-9574-eef624fef9a6",
      "references": [
       "edeb5857-2274-49d7-a0c5-4c9003e54a8f",
+      "12b6cf3e-8b73-4914-84d3-341b851d37cc",
       "4487df02-7fa8-473a-a1fd-34544ef97d6c",
       "9725f08b-eafd-4209-884d-c108fd02b342",
       "3375bcf4-af08-4faf-8abc-608ef83eea09",
@@ -740,28 +756,37 @@
       "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
      ]
     },
-    "9e70336b-b8cf-4434-86cc-dd612ba1b74f": {
-     "title": "Bærbarhed og design",
-     "id": "9e70336b-b8cf-4434-86cc-dd612ba1b74f",
+    "c73f2204-e2e6-4a7e-aa76-f6133375601a": {
+     "title": "Design og bærbarhed",
+     "id": "c73f2204-e2e6-4a7e-aa76-f6133375601a",
      "references": [
       "8d70d499-e3a1-4b01-8798-7520bd311dd2",
       "a41f05cb-46c7-4d45-90be-9381bebe7e8a",
       "4487df02-7fa8-473a-a1fd-34544ef97d6c",
       "3375bcf4-af08-4faf-8abc-608ef83eea09",
       "b2e34eac-bcc0-43e7-9b16-45557367c9b6",
-      "dd592873-dea6-46ed-a29d-273ef3a2146d",
       "e25e8f4d-d3ad-4e12-806d-d9f1aee06f88",
       "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
      ]
     },
-    "bdb99060-1731-4f67-aee9-1d775e1916e5": {
-     "title": "App og betjening",
-     "id": "bdb99060-1731-4f67-aee9-1d775e1916e5",
+    "ee244e89-412a-4225-b6fe-59133e87b837": {
+     "title": "Betjening og app",
+     "id": "ee244e89-412a-4225-b6fe-59133e87b837",
      "references": [
+      "4487df02-7fa8-473a-a1fd-34544ef97d6c",
       "b2e34eac-bcc0-43e7-9b16-45557367c9b6",
       "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
       "accb0f28-b766-40d0-9acd-0f991bbd2267",
       "407ebfc7-df2c-4ec7-bc16-c3c74c3c90ef"
+     ]
+    },
+    "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f": {
+     "title": "Robusthed og udendørs brug",
+     "id": "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f",
+     "references": [
+      "3689df7d-3d1d-4332-b753-5316f068a344",
+      "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
+      "dd592873-dea6-46ed-a29d-273ef3a2146d"
      ]
     }
    },

@@ -163,8 +163,8 @@
         "productCode": "MARMINOR4BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 11. december",
-        "deliveryDate": "2026-12-11T00:00:00Z",
+        "description": "Forventes på lager søndag den 13. december",
+        "deliveryDate": "2026-12-13T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -200,62 +200,55 @@
      ],
      "parentProductCode": "MARMINOR4",
      "reviews": {
-      "summary": "MARMINOR4 får bred ros for varm, kraftfuld lyd, attraktivt design, solid konstruktion og god værdi for pengene samt nyttige app-funktioner og lang batteritid. Pasformen er den største svaghed: De store, åbne øretelefoner falder ud eller bliver ukomfortable for mange, især under bevægelse. Samlet leverer MARMINOR4 en energisk og medrivende lytteoplevelse, men tilfredsheden afhænger meget af øreform og pasform.",
+      "summary": "MARMINOR4 leverer for det meste varm, fyldig og behagelig lyd samt et attraktivt design, god batteritid og nyttige betjeningselementer. Komfort og pasform er de største svagheder: Flere anmeldelser roser pasformen, mens mange andre oplever, at øretelefonerne er for store, ukomfortable eller let falder ud. Den samlede kvalitet virker god til prisen, selv om lyd og værdi ikke overbeviser alle.",
       "headlines": {
-       "comfortable fit for some ears": {
-        "sentimentAnalysis": "Flere anmeldelser fortæller, at øretelefonerne sidder sikkert og behageligt, hvilket viser, at designet fungerer godt til nogle øreformer.",
-        "simpleTitle": "Komfortabel pasform til nogle ører",
-        "bias": "positive",
-        "key": "fit",
-        "groupId": "ac4f1aba-e597-4f97-8c43-640675e9786a"
-       },
-       "earbuds fall out or become uncomfortable": {
-        "sentimentAnalysis": "Flere anmeldelser peger på den dårlige eller for store pasform som den største ulempe, fordi øretelefonerne falder ud ved almindelig brug eller giver ubehag.",
-        "simpleTitle": "Øretelefonerne falder ud eller bliver ukomfortable",
+       "earbuds often fall out": {
+        "sentimentAnalysis": "Flere anmeldelser beskriver dårlig stabilitet, ubehag eller øretelefoner, der falder ud under normal brug.",
+        "simpleTitle": "Øretelefonerne falder ofte ud",
         "bias": "negative",
         "key": "fit",
-        "groupId": "ac4f1aba-e597-4f97-8c43-640675e9786a"
+        "groupId": "5240ec65-479c-483a-9658-f8bb3dd4ddbc"
        },
-       "rich, powerful sound": {
-        "sentimentAnalysis": "Lyden beskrives gentagne gange som fremragende, kraftfuld og behagelig med en bred og engagerende gengivelse.",
-        "simpleTitle": "Fyldig, kraftfuld lyd",
+       "warm, powerful sound": {
+        "sentimentAnalysis": "Lyden roses bredt som klar, behagelig og kraftfuld.",
+        "simpleTitle": "Varm og kraftfuld lyd",
         "bias": "positive",
         "key": "sound",
-        "groupId": "5caee185-3ff7-4a67-89b6-e0efa10344fe"
+        "groupId": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48"
        },
-       "stylish, well-built design": {
-        "sentimentAnalysis": "Produktet opfattes ofte som attraktivt, eksklusivt og solidt fremstillet, især med et etui der får meget ros.",
-        "simpleTitle": "Stilfuldt design i høj kvalitet",
+       "useful controls and app adjustments": {
+        "sentimentAnalysis": "Betjeningen anses generelt for nem, og app-tilpasningen giver ekstra værdi.",
+        "simpleTitle": "Nyttig betjening og app-justeringer",
         "bias": "positive",
-        "key": "design",
-        "groupId": "b8ff769b-6eb2-4dae-b97f-0766afa43e18"
+        "key": "controls",
+        "groupId": "13f61bc2-be9c-4f28-b9dd-a6359afc4693"
+       },
+       "secure fit for some ears": {
+        "sentimentAnalysis": "Flere ejere oplever, at øretelefonerne er komfortable og sidder stabilt.",
+        "simpleTitle": "God pasform til nogle ører",
+        "bias": "positive",
+        "key": "fit",
+        "groupId": "5240ec65-479c-483a-9658-f8bb3dd4ddbc"
        },
        "sound quality is inconsistent": {
-        "sentimentAnalysis": "Et mindretal finder lyden middelmådig eller dårlig og kritiserer blandt andet samtalekvaliteten og den manglende bas.",
+        "sentimentAnalysis": "Et mindretal rapporterer om meget dårlig lyd, herunder skuffende samtalekvalitet.",
         "simpleTitle": "Uensartet lydkvalitet",
         "bias": "negative",
         "key": "sound",
-        "groupId": "5caee185-3ff7-4a67-89b6-e0efa10344fe"
-       },
-       "useful controls and app adjustment": {
-        "sentimentAnalysis": "App-tilpasning, touch-betjening og enkel håndtering giver nyttig fleksibilitet i lytteoplevelsen.",
-        "simpleTitle": "Nyttig betjening og app-justering",
-        "bias": "positive",
-        "key": "controls",
-        "groupId": "85d17a7c-15be-4920-a311-f3bb7fbbeaec"
+        "groupId": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48"
        },
        "long-lasting battery": {
-        "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk og praktisk funktion.",
+        "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk egenskab.",
         "simpleTitle": "Lang batteritid",
         "bias": "positive",
         "key": "battery",
-        "groupId": "93bc3b32-5b04-4412-80e8-a5f12ba9d257"
+        "groupId": "85c827b9-ae53-45af-ba25-fdddb59783b0"
        }
       },
       "grouping": {
-       "5caee185-3ff7-4a67-89b6-e0efa10344fe": {
+       "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48": {
         "title": "Lydkvalitet",
-        "id": "5caee185-3ff7-4a67-89b6-e0efa10344fe",
+        "id": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48",
         "references": [
          "27361363-113e-4cfc-b738-dc860111c4f7",
          "7cf9b986-304d-479e-bd97-ca845068f47b",
@@ -284,9 +277,9 @@
          "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
         ]
        },
-       "ac4f1aba-e597-4f97-8c43-640675e9786a": {
-        "title": "Pasform og komfort",
-        "id": "ac4f1aba-e597-4f97-8c43-640675e9786a",
+       "5240ec65-479c-483a-9658-f8bb3dd4ddbc": {
+        "title": "Komfort og pasform",
+        "id": "5240ec65-479c-483a-9658-f8bb3dd4ddbc",
         "references": [
          "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
          "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
@@ -306,38 +299,23 @@
          "de8ba144-c957-4f08-9c09-c49db33aba6e"
         ]
        },
-       "b8ff769b-6eb2-4dae-b97f-0766afa43e18": {
-        "title": "Design og konstruktion",
-        "id": "b8ff769b-6eb2-4dae-b97f-0766afa43e18",
-        "references": [
-         "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
-         "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
-         "4df3fce0-bc8c-47d2-84be-fa8bd2239066",
-         "eafb17c6-0066-43fc-b484-7a0d6dfa96b9",
-         "0530104a-925e-4e10-af4d-f5a9519bb8b4",
-         "23809b15-3124-4969-89f6-7362922c3ef4",
-         "d2a76d7c-9828-477d-90ac-9ee113d9a829",
-         "339a0f83-19f1-4635-9c93-13183705ae70",
-         "2bc9544e-3854-487f-a79b-077cec7ed19b",
-         "2783a289-c004-4aa1-add7-2f70d4a81568",
-         "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
-        ]
-       },
-       "85d17a7c-15be-4920-a311-f3bb7fbbeaec": {
+       "13f61bc2-be9c-4f28-b9dd-a6359afc4693": {
         "title": "Betjening og app",
-        "id": "85d17a7c-15be-4920-a311-f3bb7fbbeaec",
+        "id": "13f61bc2-be9c-4f28-b9dd-a6359afc4693",
         "references": [
          "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
          "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
          "34410a8f-52e7-478c-b014-7dc2f9375955",
          "f480b4b0-c713-412d-9f02-6cccfb96fe41",
+         "d2a76d7c-9828-477d-90ac-9ee113d9a829",
          "a634baad-2d0d-4674-bad9-eafe35d30008",
-         "c1c5ebc8-d02d-41bf-893a-a7a320ef2420"
+         "c1c5ebc8-d02d-41bf-893a-a7a320ef2420",
+         "840ba9f3-6d82-4bb6-a9c5-5156120c1ce3"
         ]
        },
-       "93bc3b32-5b04-4412-80e8-a5f12ba9d257": {
+       "85c827b9-ae53-45af-ba25-fdddb59783b0": {
         "title": "Batteritid",
-        "id": "93bc3b32-5b04-4412-80e8-a5f12ba9d257",
+        "id": "85c827b9-ae53-45af-ba25-fdddb59783b0",
         "references": [
          "f480b4b0-c713-412d-9f02-6cccfb96fe41",
          "de8ba144-c957-4f08-9c09-c49db33aba6e",
@@ -374,10 +352,11 @@
         "productCode": "MARMONITOR3ANCBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 05. december",
-        "deliveryDate": "2026-12-05T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 122,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.490,-",
        "priceRaw": 2490,
@@ -396,10 +375,10 @@
         "productCode": "MARMONITOR3ANCCREAM"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager søndag den 13. december",
+        "deliveryDate": "2026-12-13T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "2.499,-",
        "priceRaw": 2499,
@@ -408,29 +387,188 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MARMONITOR3ANC"
+     "parentProductCode": "MARMONITOR3ANC",
+     "reviews": {
+      "summary": "MARMONITOR3ANC leverer en varm, klar og omsluttende Marshall-lyd med stærk hverdagsydelse, behagelige ørepuder og fremragende batteritid. Støjreduktionen er generelt effektiv og til tider imponerende kraftig, selv om Bose og Sony stadig kan være lidt bedre, og ydelsen kan variere ved bevægelse eller brug af briller. Det flotte design, den kompakte foldning og den pålidelige forbindelse giver stor værdi, mens enkelte bekymringer gælder løs pasform, knirken og materialernes holdbarhed.",
+      "headlines": {
+       "clear, balanced and immersive sound": {
+        "sentimentAnalysis": "Anmeldelserne roser den klare, afbalancerede, naturlige og brede gengivelse, især til rock og metal.",
+        "simpleTitle": "Klar, balanceret og omsluttende lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "935226b0-d477-48b1-b06a-e8e6709470c2"
+       },
+       "comfortable cushions and fit": {
+        "sentimentAnalysis": "Bløde ørepuder, lav vægt og behagelig pasform ved lang tids brug fremhæves gentagne gange.",
+        "simpleTitle": "Behagelige puder og god pasform",
+        "bias": "positive",
+        "key": "comfort",
+        "groupId": "e46082e1-50e5-48af-8f86-447b2266efb7"
+       },
+       "compact folding and distinctive design": {
+        "sentimentAnalysis": "Det klassiske Marshall-design, det lille etui og den nemme foldning værdsættes ofte.",
+        "simpleTitle": "Kompakt foldning og karakteristisk design",
+        "bias": "positive",
+        "key": "design",
+        "groupId": "df44108b-4211-4934-8850-ca822c8c8331"
+       },
+       "long-lasting battery": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver den fremragende eller lange batteritid som en stor praktisk fordel.",
+        "simpleTitle": "Lang batteritid",
+        "bias": "positive",
+        "key": "battery",
+        "groupId": "89c83166-4603-493e-9395-9311d0029c12"
+       },
+       "noise cancellation is effective but not class-leading": {
+        "sentimentAnalysis": "ANC beskrives som solid og nyttig, men nogle sammenligninger finder Bose eller Sony bedre, og baggrundsstøj kan stadig høres.",
+        "simpleTitle": "Støjreduktionen er effektiv, men ikke bedst i klassen",
+        "bias": "negative",
+        "key": "anc",
+        "groupId": "f22e672f-adfe-4c71-a916-dc825156d3e7"
+       },
+       "fit can feel loose": {
+        "sentimentAnalysis": "Nogle anmeldelser nævner en løs pasform eller mindre spændstighed i hovedbøjlen.",
+        "simpleTitle": "Pasformen kan føles løs",
+        "bias": "negative",
+        "key": "comfort",
+        "groupId": "e46082e1-50e5-48af-8f86-447b2266efb7"
+       }
+      },
+      "grouping": {
+       "935226b0-d477-48b1-b06a-e8e6709470c2": {
+        "title": "Lydkvalitet",
+        "id": "935226b0-d477-48b1-b06a-e8e6709470c2",
+        "references": [
+         "5f2977f0-10cf-4ca9-ad8d-7e9e955d0efb",
+         "03891034-f86d-44d4-b37b-b00374e4c2af",
+         "62b2e58f-9eaa-4c3a-9667-d2cb83dbca7f",
+         "2cd14133-324f-4e79-9033-9e6a977a2c3a",
+         "7490a8e0-fbf6-4410-9671-c4ac6d221608",
+         "684b9071-3205-4f85-8461-8c9792f85170",
+         "501b1b3a-5854-4ee9-a2e1-a8b552d9a5aa",
+         "6be86363-3241-473d-b44d-27985040b330",
+         "53482903-2622-4bfe-9957-f33efa03a6cd",
+         "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
+         "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
+         "c2536fc7-37d2-437b-ba76-ca442903c038",
+         "939b983f-4eb8-4a2d-a66c-e867868b62a7",
+         "c893cfca-00d9-4762-b293-4970d8f6bf9d",
+         "3ef2a259-a149-4240-a228-759a7144f889",
+         "b342e86f-01f2-499a-8686-f7735f009d7a",
+         "d3289ff2-b11f-44be-8118-a9582cfa444a",
+         "7222c6b8-d967-4817-abd8-84aa2241c76a",
+         "390bac93-d365-440f-b934-a2e60271288f",
+         "30a40560-0287-428a-ad73-755aed121fe7",
+         "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
+         "78d9ae26-517f-425f-8bad-7f7481aed5e8",
+         "d2f00278-91a6-47f0-b23e-79c585f08cd1",
+         "f83ddf6c-41f2-42a3-b965-2faf9cb23f06",
+         "626ac89d-6bc8-42ef-b53f-a5d5fc25242e",
+         "04167f12-4046-40e7-863e-b35efd24e8fb"
+        ]
+       },
+       "f22e672f-adfe-4c71-a916-dc825156d3e7": {
+        "title": "Støjreduktion",
+        "id": "f22e672f-adfe-4c71-a916-dc825156d3e7",
+        "references": [
+         "5f2977f0-10cf-4ca9-ad8d-7e9e955d0efb",
+         "2cd14133-324f-4e79-9033-9e6a977a2c3a",
+         "7490a8e0-fbf6-4410-9671-c4ac6d221608",
+         "6be86363-3241-473d-b44d-27985040b330",
+         "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
+         "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
+         "c2536fc7-37d2-437b-ba76-ca442903c038",
+         "b342e86f-01f2-499a-8686-f7735f009d7a",
+         "d3289ff2-b11f-44be-8118-a9582cfa444a",
+         "5ddd081b-fc76-427f-8642-02aefa721bc5",
+         "30a40560-0287-428a-ad73-755aed121fe7",
+         "ebd31434-10f8-4141-8f8c-e67c11b0ac73",
+         "47f5a3fa-0ad6-4284-817d-fdfa359e98aa",
+         "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
+         "dfe3f606-2879-4f18-87c2-431a17cf477f",
+         "1f3a27a6-3268-4859-8fcd-8b961b6d376a",
+         "782ac2d2-4eac-462a-a304-6eb34ed9756e"
+        ]
+       },
+       "e46082e1-50e5-48af-8f86-447b2266efb7": {
+        "title": "Komfort og pasform",
+        "id": "e46082e1-50e5-48af-8f86-447b2266efb7",
+        "references": [
+         "684b9071-3205-4f85-8461-8c9792f85170",
+         "69280f1d-c004-4cf3-9b02-306af923cbb9",
+         "501b1b3a-5854-4ee9-a2e1-a8b552d9a5aa",
+         "6be86363-3241-473d-b44d-27985040b330",
+         "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
+         "939b983f-4eb8-4a2d-a66c-e867868b62a7",
+         "c893cfca-00d9-4762-b293-4970d8f6bf9d",
+         "d3289ff2-b11f-44be-8118-a9582cfa444a",
+         "7222c6b8-d967-4817-abd8-84aa2241c76a",
+         "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
+         "626ac89d-6bc8-42ef-b53f-a5d5fc25242e",
+         "72b390cb-335e-4148-86cc-7b44576f7d47"
+        ]
+       },
+       "df44108b-4211-4934-8850-ca822c8c8331": {
+        "title": "Design og brugervenlighed",
+        "id": "df44108b-4211-4934-8850-ca822c8c8331",
+        "references": [
+         "6be86363-3241-473d-b44d-27985040b330",
+         "ab870350-d63d-42a3-99b0-601d70d2c2cc",
+         "4a927f16-3b9c-4cf9-aa69-6474e47b6c86",
+         "c2536fc7-37d2-437b-ba76-ca442903c038",
+         "7222c6b8-d967-4817-abd8-84aa2241c76a",
+         "390bac93-d365-440f-b934-a2e60271288f",
+         "5ddd081b-fc76-427f-8642-02aefa721bc5",
+         "30a40560-0287-428a-ad73-755aed121fe7",
+         "dfe3f606-2879-4f18-87c2-431a17cf477f"
+        ]
+       },
+       "89c83166-4603-493e-9395-9311d0029c12": {
+        "title": "Batteritid",
+        "id": "89c83166-4603-493e-9395-9311d0029c12",
+        "references": [
+         "2cd14133-324f-4e79-9033-9e6a977a2c3a",
+         "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
+         "fb68f193-7625-438c-b4a7-52bc094c94a6",
+         "7222c6b8-d967-4817-abd8-84aa2241c76a",
+         "30a40560-0287-428a-ad73-755aed121fe7",
+         "6be86363-3241-473d-b44d-27985040b330"
+        ]
+       }
+      },
+      "rating": 4.83333333333333,
+      "count": 96,
+      "reviewCount": 50,
+      "distribution": {
+       "1": 0,
+       "2": 1,
+       "3": 3,
+       "4": 7,
+       "5": 85
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager fredag den 11. december",
-    "deliveryDate": "2026-12-11T00:00:00Z",
+    "description": "Forventes på lager søndag den 13. december",
+    "deliveryDate": "2026-12-13T00:00:00Z",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 2
+    "numberOfStoresExperience": 1
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.55737704918033,
-   "count": 183,
-   "reviewCount": 93,
+   "rating": 4.55978260869565,
+   "count": 184,
+   "reviewCount": 94,
    "distribution": {
     "1": 7,
     "2": 6,
     "3": 8,
     "4": 19,
-    "5": 143
+    "5": 144
    }
   },
   "boxContent": [],

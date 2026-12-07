@@ -28,7 +28,7 @@
    "6e17e624-fc1c-4f4d-af44-bea2425d2111",
    "a82d95e6-5372-4c33-9e65-cb30c97a6e95"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 259195,
@@ -234,11 +234,12 @@
      "productCode": "MARMIDDLETON2BRASS"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 05. december",
-     "deliveryDate": "2026-12-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 13,
+     "availableQuantity": 9,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -396,48 +397,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marshall Middleton II leverer varm, fyldig og imponerende klar lyd med særligt kraftig bas og en rummelig 360-graders gengivelse. Høj kvalitet i konstruktionen, det karakteristiske retrodesign, enkel betjening og god mobilitet gør højttaleren særdeles velegnet til hverdagslytning og socialt samvær. Batteritiden er generelt god, men kan ved højere lydstyrke være kortere end de oplyste 30 timer, mens udendørs rækkevidde og dyb bas afhænger af placering og forventninger.",
+   "summary": "Marshall Middleton II leverer en varm, kraftfuld og imponerende klar lyd med særligt tilfredsstillende bas og god lydstyrke. Den førsteklasses konstruktion, det attraktive retrodesign, den enkle betjening samt Bluetooth-, EQ- og kabeltilslutning øger appellen. Batteritiden er generelt god, og hurtig opladning er praktisk, men den reelle spilletid kan være kortere end angivet, og højttaleren egner sig mindre til meget store udendørs arrangementer eller meget bred stereolyd.",
    "headlines": {
-    "rich, clear sound with powerful bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den varme, kraftige, klare og detaljerede lyd, især bassen.",
-     "simpleTitle": "Fyldig, klar lyd med kraftig bas",
+    "warm, clear and powerful sound": {
+     "sentimentAnalysis": "Højttaleren roses bredt for sin klare, fyldige og kraftfulde lyd.",
+     "simpleTitle": "Varm, klar og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5"
+     "groupId": "d49b291f-118f-43d1-bd0a-527692df873f"
     },
-    "bass and soundstage depend on placement and expectations": {
-     "sentimentAnalysis": "Nogle anmeldelser nævner en tilbageholdende dybbas eller et smallere lydbillede end forventet, mens korrekt placering giver mere fylde.",
-     "simpleTitle": "Bas og lydbillede afhænger af placering og forventninger",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5"
-    },
-    "long-lasting battery for everyday listening": {
-     "sentimentAnalysis": "Anmeldelserne beskriver batteriet som tilstrækkeligt til mange timer eller endda en hel uge, mens hurtig opladning øger komforten.",
-     "simpleTitle": "Lang batteritid til hverdagsbrug",
+    "punchy and deep bass": {
+     "sentimentAnalysis": "Bassen beskrives gentagne gange som fyldig, dyb og behagelig, især indendørs og ved højere lydstyrke.",
+     "simpleTitle": "Kraftfuld og dyb bas",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0"
+     "key": "sound",
+     "groupId": "d49b291f-118f-43d1-bd0a-527692df873f"
     },
-    "retro design and solid construction": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den høje byggekvalitet, det attraktive retrodesign og egnetheden til både hjemmet og mobil brug.",
-     "simpleTitle": "Retrodesign og solid konstruktion",
+    "premium retro design and construction": {
+     "sentimentAnalysis": "Udseende og byggekvalitet værdsættes gentagne gange, og retrodesignet giver en stærk visuel appel.",
+     "simpleTitle": "Førsteklasses retrodesign og konstruktion",
      "bias": "positive",
      "key": "design",
-     "groupId": "284ac88a-76f7-4013-bb72-c14f56426130"
+     "groupId": "5dde7e7b-cebf-429b-a5fa-a4ba74075ae2"
     },
-    "useful controls and flexible connectivity": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter Bluetooth, kabeltilslutning, direkte justering af bas og diskant samt enkel betjening.",
-     "simpleTitle": "Praktiske betjeningsmuligheder og fleksibel tilslutning",
+    "useful Bluetooth, EQ and wired controls": {
+     "sentimentAnalysis": "Bluetooth, direkte tonekontroller og kabeltilslutning opfattes som nyttige og nemme at betjene.",
+     "simpleTitle": "Praktisk Bluetooth, EQ og kabeltilslutning",
      "bias": "positive",
-     "key": "features",
-     "groupId": "2aacee51-6238-4701-94ab-d48cdb5128ae"
+     "key": "connectivity",
+     "groupId": "89633f6c-4932-4a0e-a132-0297454952a7"
+    },
+    "limited soundstage for some listeners": {
+     "sentimentAnalysis": "Nogle lyttere finder lydbilledets dybde eller bredde mindre overbevisende end klangbalancen.",
+     "simpleTitle": "Begrænset lydbillede for nogle lyttere",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "d49b291f-118f-43d1-bd0a-527692df873f"
+    },
+    "long-lasting battery and fast charging": {
+     "sentimentAnalysis": "Batteritiden roses som tilstrækkelig til langvarig brug, hos én anmelder endda til en hel uge.",
+     "simpleTitle": "Lang batteritid og hurtig opladning",
+     "bias": "positive",
+     "key": "battery",
+     "groupId": "534346e0-1de1-48d4-a9d9-affb6adff537"
     }
    },
    "grouping": {
-    "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5": {
+    "d49b291f-118f-43d1-bd0a-527692df873f": {
      "title": "Lydkvalitet",
-     "id": "3278dcc8-5d56-4645-b2c4-bb1c7a3b6eb5",
+     "id": "d49b291f-118f-43d1-bd0a-527692df873f",
      "references": [
       "66be59b3-242e-40ea-b93c-368693a82428",
       "12d7d672-6d15-4c0c-980a-199a26ad63a3",
@@ -453,9 +461,9 @@
       "1720b15a-7b36-43e0-9ab6-27e637d744be"
      ]
     },
-    "284ac88a-76f7-4013-bb72-c14f56426130": {
+    "5dde7e7b-cebf-429b-a5fa-a4ba74075ae2": {
      "title": "Design og byggekvalitet",
-     "id": "284ac88a-76f7-4013-bb72-c14f56426130",
+     "id": "5dde7e7b-cebf-429b-a5fa-a4ba74075ae2",
      "references": [
       "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
       "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
@@ -463,18 +471,18 @@
       "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72"
      ]
     },
-    "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0": {
+    "534346e0-1de1-48d4-a9d9-affb6adff537": {
      "title": "Batteritid",
-     "id": "c7edbc9f-cc5b-4011-8f32-43af2b7d13c0",
+     "id": "534346e0-1de1-48d4-a9d9-affb6adff537",
      "references": [
       "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
       "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
       "1720b15a-7b36-43e0-9ab6-27e637d744be"
      ]
     },
-    "2aacee51-6238-4701-94ab-d48cdb5128ae": {
-     "title": "Funktioner og tilslutning",
-     "id": "2aacee51-6238-4701-94ab-d48cdb5128ae",
+    "89633f6c-4932-4a0e-a132-0297454952a7": {
+     "title": "Tilslutning og betjening",
+     "id": "89633f6c-4932-4a0e-a132-0297454952a7",
      "references": [
       "5819f025-a403-44b2-97e6-0c7683fa937f",
       "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",

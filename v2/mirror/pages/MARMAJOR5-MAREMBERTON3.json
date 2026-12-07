@@ -165,8 +165,8 @@
         "productCode": "MARMAJOR5BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 11. december",
-        "deliveryDate": "2026-12-11T00:00:00Z",
+        "description": "Forventes på lager søndag den 13. december",
+        "deliveryDate": "2026-12-13T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -187,8 +187,8 @@
         "productCode": "MARMAJOR5BROWN"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 11. december",
-        "deliveryDate": "2026-12-11T00:00:00Z",
+        "description": "Forventes på lager søndag den 13. december",
+        "deliveryDate": "2026-12-13T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -209,8 +209,8 @@
         "productCode": "MARMAJOR5CREAM"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 11. december",
-        "deliveryDate": "2026-12-11T00:00:00Z",
+        "description": "Forventes på lager søndag den 13. december",
+        "deliveryDate": "2026-12-13T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -231,10 +231,11 @@
         "productCode": "MARMAJOR5BLUE"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 05. december",
-        "deliveryDate": "2026-12-05T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 52,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.090,-",
        "priceRaw": 1090,
@@ -243,7 +244,134 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MARMAJOR5"
+     "parentProductCode": "MARMAJOR5",
+     "reviews": {
+      "summary": "MARMAJOR5 leverer en varm, fyldig og klar lyd med tilfredsstillende bas, som giver en medrivende oplevelse på tværs af mange musikgenrer. Den lange batteritid, behagelige pasform og stilfulde retrodesign gør hovedtelefonerne meget praktiske til hverdagsbrug, rejser og sport. Samlet set får man rigtig meget for pengene, selv om den løse pasform for nogle, manglen på ANC og den manglende vandtæthed er værd at bemærke.",
+      "headlines": {
+       "warm, clear and powerful sound": {
+        "sentimentAnalysis": "Lyden roses bredt som fyldig, klar, kraftfuld og basrig, især med stærk appel til rock og metal.",
+        "simpleTitle": "Varm, klar og kraftfuld lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
+       },
+       "comfortable and easy to wear": {
+        "sentimentAnalysis": "Komforten roses ofte for bløde ørepuder, lav vægt og god pasform ved længere tids brug.",
+        "simpleTitle": "Behagelige og lette at have på",
+        "bias": "positive",
+        "key": "comfort",
+        "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
+       },
+       "stylish retro design": {
+        "sentimentAnalysis": "Marshall-designet roses konsekvent for sit attraktive, seje og karakteristiske retrolook.",
+        "simpleTitle": "Stilfuldt retrodesign",
+        "bias": "positive",
+        "key": "design",
+        "groupId": "95869265-72bb-4b3b-bf79-005c62536001"
+       },
+       "extremely long battery life": {
+        "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende med omkring 100 timer eller lang brug mellem opladninger.",
+        "simpleTitle": "Ekstremt lang batteritid",
+        "bias": "positive",
+        "key": "battery",
+        "groupId": "c76f72c1-ac22-4ec9-9878-e8a525bf700c"
+       },
+       "bass can be modest for some tastes": {
+        "sentimentAnalysis": "De fleste indtryk er positive, men nogle sammenligninger beskriver lyden som mere afbalanceret eller mindre kraftfuld end ønsket.",
+        "simpleTitle": "Bassen kan være for afdæmpet for nogle",
+        "bias": "negative",
+        "key": "sound",
+        "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
+       },
+       "fit can feel too loose": {
+        "sentimentAnalysis": "Nogle brugere ville foretrække en strammere pasform, især når de læner sig frem eller bevæger sig.",
+        "simpleTitle": "Pasformen kan føles for løs",
+        "bias": "negative",
+        "key": "comfort",
+        "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
+       }
+      },
+      "grouping": {
+       "d9b3a919-9273-4ba8-b2d5-06077d53c0ed": {
+        "title": "Lydkvalitet",
+        "id": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed",
+        "references": [
+         "3958b069-0698-41e7-a63c-aac6575a2dad",
+         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
+         "fe3013d6-9137-4c55-81c6-332f8a374aef",
+         "69453459-9e66-46f0-8b51-50575decdbe0",
+         "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
+         "b03e742f-b881-4c06-9b49-9cbdd86047c0",
+         "f24f64f9-0e24-437f-82a7-7dfc7341adeb",
+         "7e736043-f78c-4395-bdf2-7041fc4b240e",
+         "e3fb2ccd-f986-4358-b3a3-fe1046185ee3",
+         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
+         "8a5a2dca-cde0-4de0-a4bd-a4d83f7d1b81",
+         "3c97bd73-05aa-41a0-ad97-d51b4ac5c2f9",
+         "8f14d782-6ecf-418c-98e1-d34c5ca45e75",
+         "76c6eceb-5cdd-4fbd-a983-bebf60607a14",
+         "ba9dfd69-bcdc-4b7c-82a6-b3e5945603de",
+         "440306b2-681f-4530-a77a-7622723f9252",
+         "056515c3-9139-4757-acef-337d68a57ec6",
+         "c2655de5-7324-491e-9577-efe44ddcb78e",
+         "98719a69-27ce-4284-94bd-bb2ed8b9b107",
+         "587724bf-a773-4689-ab53-0d4679add696",
+         "76fb1b48-2bc1-401e-9243-335381ea6364"
+        ]
+       },
+       "0c44d57c-60ba-4f39-8bc3-922a7a0ce728": {
+        "title": "Komfort og pasform",
+        "id": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728",
+        "references": [
+         "3958b069-0698-41e7-a63c-aac6575a2dad",
+         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
+         "276106b0-97e5-4e74-9768-46bf44936803",
+         "e3fb2ccd-f986-4358-b3a3-fe1046185ee3",
+         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
+         "8a5a2dca-cde0-4de0-a4bd-a4d83f7d1b81",
+         "440306b2-681f-4530-a77a-7622723f9252",
+         "c2655de5-7324-491e-9577-efe44ddcb78e",
+         "76fb1b48-2bc1-401e-9243-335381ea6364"
+        ]
+       },
+       "c76f72c1-ac22-4ec9-9878-e8a525bf700c": {
+        "title": "Batteritid",
+        "id": "c76f72c1-ac22-4ec9-9878-e8a525bf700c",
+        "references": [
+         "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
+         "f24f64f9-0e24-437f-82a7-7dfc7341adeb",
+         "7e736043-f78c-4395-bdf2-7041fc4b240e",
+         "61c9f4df-5280-4dbb-9e7c-caaa2f7d0fed",
+         "8f14d782-6ecf-418c-98e1-d34c5ca45e75",
+         "056515c3-9139-4757-acef-337d68a57ec6",
+         "c2655de5-7324-491e-9577-efe44ddcb78e",
+         "76fb1b48-2bc1-401e-9243-335381ea6364"
+        ]
+       },
+       "95869265-72bb-4b3b-bf79-005c62536001": {
+        "title": "Design",
+        "id": "95869265-72bb-4b3b-bf79-005c62536001",
+        "references": [
+         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
+         "69453459-9e66-46f0-8b51-50575decdbe0",
+         "7e736043-f78c-4395-bdf2-7041fc4b240e",
+         "eaf6621a-d74c-4e1b-8564-3683acc46401",
+         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
+         "98719a69-27ce-4284-94bd-bb2ed8b9b107"
+        ]
+       }
+      },
+      "rating": 4.80582524271845,
+      "count": 103,
+      "reviewCount": 37,
+      "distribution": {
+       "1": 0,
+       "2": 1,
+       "3": 2,
+       "4": 13,
+       "5": 87
+      }
+     }
     },
     {
      "brand": "Marshall",
@@ -265,7 +393,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 37,
+        "availableQuantity": 24,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.390,-",
@@ -286,10 +414,11 @@
         "productCode": "MAREMBERTON3SAGE"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 05. december",
-        "deliveryDate": "2026-12-05T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 100,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.390,-",
        "priceRaw": 1390,
@@ -311,7 +440,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 73,
+        "availableQuantity": 72,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.390,-",
@@ -321,15 +450,165 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MAREMBERTON3"
+     "parentProductCode": "MAREMBERTON3",
+     "reviews": {
+      "summary": "MAREMBERTON3 leverer varm, fyldig og overraskende omsluttende lyd fra en kompakt og stilfuld højttaler med klare mellemtoner, tilfredsstillende bas og tilstrækkelig lydstyrke til større rum. Batteritiden er fremragende, opladningen går hurtigt, og det transportable, robuste design egner sig til rejser, kontorer, haver og udendørs brug. Enkelte anmeldelser nævner mindre ren eller tyndere lyd, begrænsede equalizer-muligheder i appen, en støvfølsom overflade og en pris, der kan føles høj, men den samlede værdi og hverdagsoplevelse roses klart.",
+      "headlines": {
+       "surprisingly rich, balanced sound": {
+        "sentimentAnalysis": "Den kompakte højttaler roses for klar, balanceret og overraskende fyldig lyd med overbevisende bas og gode detaljer.",
+        "simpleTitle": "Overraskende fyldig og balanceret lyd",
+        "bias": "positive",
+        "key": "rich_sound",
+        "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
+       },
+       "long battery life and fast charging": {
+        "sentimentAnalysis": "Den lange afspilningstid, herunder en nævnt batteritid på 30 timer, og den hurtige opladning roses gentagne gange.",
+        "simpleTitle": "Lang batteritid og hurtig opladning",
+        "bias": "positive",
+        "key": "battery_performance",
+        "groupId": "e80bd40a-d63b-4bf1-9574-eef624fef9a6"
+       },
+       "compact, stylish and easy to carry": {
+        "sentimentAnalysis": "Det lille, attraktive format anses for praktisk på kontoret, i tasker, i weekenden og på rejser.",
+        "simpleTitle": "Kompakt, stilfuld og nem at tage med",
+        "bias": "positive",
+        "key": "portable_design",
+        "groupId": "c73f2204-e2e6-4a7e-aa76-f6133375601a"
+       },
+       "powerful volume from a small enclosure": {
+        "sentimentAnalysis": "Højttaleren leverer imponerende tryk, høj lydstyrke og rumfyldende lyd trods den lille størrelse.",
+        "simpleTitle": "Kraftig lyd fra et lille kabinet",
+        "bias": "positive",
+        "key": "powerful_volume",
+        "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
+       },
+       "sound can be less clean or bass-light": {
+        "sentimentAnalysis": "Nogle lyttere oplever lyden som mindre ren, skarpere eller mindre basfyldig end forventet eller sammenlignet med konkurrerende og større anlæg.",
+        "simpleTitle": "Lyden kan være mindre ren eller basfattig",
+        "bias": "negative",
+        "key": "sound_limitations",
+        "groupId": "40c39862-0b78-44b7-8f49-a75703f6d3c5"
+       },
+       "app and controls have limitations": {
+        "sentimentAnalysis": "Appen kritiseres for ustabil funktion eller begrænsede lydjusteringer, mens de fysiske knapper kan aktiveres ved et uheld eller være svære at se i mørke.",
+        "simpleTitle": "App og betjening har begrænsninger",
+        "bias": "negative",
+        "key": "controls_app_limits",
+        "groupId": "ee244e89-412a-4225-b6fe-59133e87b837"
+       },
+       "resists dust and water outdoors": {
+        "sentimentAnalysis": "Udendørs brug understøttes af modstandsdygtighed over for barske forhold, støv og vand.",
+        "simpleTitle": "Modstår støv og vand udendørs",
+        "bias": "positive",
+        "key": "outdoor_resistance",
+        "groupId": "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f"
+       }
+      },
+      "grouping": {
+       "40c39862-0b78-44b7-8f49-a75703f6d3c5": {
+        "title": "Lydkvalitet",
+        "id": "40c39862-0b78-44b7-8f49-a75703f6d3c5",
+        "references": [
+         "d063760e-03b8-480d-bacf-9cdc260f9b97",
+         "a120d126-361f-44d3-b739-56545423cde1",
+         "8d70d499-e3a1-4b01-8798-7520bd311dd2",
+         "edeb5857-2274-49d7-a0c5-4c9003e54a8f",
+         "b9392ec0-de46-499d-9972-724c0c2834d1",
+         "3689df7d-3d1d-4332-b753-5316f068a344",
+         "755d615f-0579-4d13-a35c-c5aadd93ec0b",
+         "c570048c-7b9d-4f58-aca8-463ab7d03c39",
+         "a41f05cb-46c7-4d45-90be-9381bebe7e8a",
+         "12b6cf3e-8b73-4914-84d3-341b851d37cc",
+         "d0adf869-e8e5-4b46-87a4-41b39ed281df",
+         "ec2cb1ae-ed0c-42f0-a350-e365db20b1fb",
+         "4487df02-7fa8-473a-a1fd-34544ef97d6c",
+         "9725f08b-eafd-4209-884d-c108fd02b342",
+         "8ba19765-37fd-4754-aa0d-20a587cced55",
+         "3375bcf4-af08-4faf-8abc-608ef83eea09",
+         "b2e34eac-bcc0-43e7-9b16-45557367c9b6",
+         "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
+         "5bed6137-4b26-4728-a3c2-a7bd572adc1b",
+         "153e8024-6aa3-4288-a21c-ab0bc6b67b8a",
+         "fecde744-2d46-4f98-a430-839f71159a27",
+         "23ddf733-41f1-4980-af27-3132d44e8857",
+         "509fca64-a08e-498e-9681-85aa5e0d45b0",
+         "a782063f-b86e-412d-b042-b1b80ad91347",
+         "407ebfc7-df2c-4ec7-bc16-c3c74c3c90ef",
+         "ba75d785-474d-42f2-9b35-6af1bb996ebb",
+         "dd592873-dea6-46ed-a29d-273ef3a2146d",
+         "e25e8f4d-d3ad-4e12-806d-d9f1aee06f88",
+         "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
+        ]
+       },
+       "e80bd40a-d63b-4bf1-9574-eef624fef9a6": {
+        "title": "Batteritid",
+        "id": "e80bd40a-d63b-4bf1-9574-eef624fef9a6",
+        "references": [
+         "edeb5857-2274-49d7-a0c5-4c9003e54a8f",
+         "12b6cf3e-8b73-4914-84d3-341b851d37cc",
+         "4487df02-7fa8-473a-a1fd-34544ef97d6c",
+         "9725f08b-eafd-4209-884d-c108fd02b342",
+         "3375bcf4-af08-4faf-8abc-608ef83eea09",
+         "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
+         "5bed6137-4b26-4728-a3c2-a7bd572adc1b",
+         "509fca64-a08e-498e-9681-85aa5e0d45b0",
+         "ba75d785-474d-42f2-9b35-6af1bb996ebb",
+         "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
+        ]
+       },
+       "c73f2204-e2e6-4a7e-aa76-f6133375601a": {
+        "title": "Design og bærbarhed",
+        "id": "c73f2204-e2e6-4a7e-aa76-f6133375601a",
+        "references": [
+         "8d70d499-e3a1-4b01-8798-7520bd311dd2",
+         "a41f05cb-46c7-4d45-90be-9381bebe7e8a",
+         "4487df02-7fa8-473a-a1fd-34544ef97d6c",
+         "3375bcf4-af08-4faf-8abc-608ef83eea09",
+         "b2e34eac-bcc0-43e7-9b16-45557367c9b6",
+         "e25e8f4d-d3ad-4e12-806d-d9f1aee06f88",
+         "8ed8a39f-19d5-4fa4-824b-7e739e0b414b"
+        ]
+       },
+       "ee244e89-412a-4225-b6fe-59133e87b837": {
+        "title": "Betjening og app",
+        "id": "ee244e89-412a-4225-b6fe-59133e87b837",
+        "references": [
+         "4487df02-7fa8-473a-a1fd-34544ef97d6c",
+         "b2e34eac-bcc0-43e7-9b16-45557367c9b6",
+         "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
+         "accb0f28-b766-40d0-9acd-0f991bbd2267",
+         "407ebfc7-df2c-4ec7-bc16-c3c74c3c90ef"
+        ]
+       },
+       "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f": {
+        "title": "Robusthed og udendørs brug",
+        "id": "e69afd1b-0e61-41b8-96ec-8c9e40f2e07f",
+        "references": [
+         "3689df7d-3d1d-4332-b753-5316f068a344",
+         "66d89ba3-cd9f-4aad-994e-ffac7f53f883",
+         "dd592873-dea6-46ed-a29d-273ef3a2146d"
+        ]
+       }
+      },
+      "rating": 4.73611111111111,
+      "count": 72,
+      "reviewCount": 36,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 4,
+       "4": 11,
+       "5": 57
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager fredag den 11. december",
-    "deliveryDate": "2026-12-11T00:00:00Z",
+    "description": "Forventes på lager søndag den 13. december",
+    "deliveryDate": "2026-12-13T00:00:00Z",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 1
+    "numberOfStoresExperience": 3
    }
   },
   "variantNavigationType": "dropDown",

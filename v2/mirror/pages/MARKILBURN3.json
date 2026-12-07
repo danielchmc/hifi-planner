@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 20,
-     "availableQuantity": 199,
+     "availableQuantity": 187,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -355,7 +355,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 16,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -504,69 +504,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARKILBURN3 leverer varm, kraftfuld og medrivende lyd med overraskende dyb bas for en transportabel højttaler og fungerer imponerende til både musik og film. Lang batteritid, hurtig Bluetooth-parring, intuitiv betjening og et elegant Marshall-design gør højttaleren praktisk både inde og ude. Enkelte lyttere ønskede mere detalje eller oplevede mellemtoner og diskant som lidt indelukkede, men equalizer-justering hjælper, og den samlede tilfredshed er usædvanligt høj.",
+   "summary": "MARKILBURN3 får bred ros for sin varme, kraftfulde og medrivende lyd, som er særligt imponerende for en transportabel højttaler i denne størrelse. Den lange batteritid, enkle betjening, nemme Bluetooth-parring og karakteristiske klassiske design gør den velegnet til både indendørs og udendørs lytning. Nogle kommentarer nævner, at lyden kan forbedres med equalizerjustering, mens en sammenligning finder en konkurrerende model mere detaljeret, og en anden anmeldelse synes, at lyden kunne være bedre til prisen.",
    "headlines": {
     "very long battery life": {
-     "sentimentAnalysis": "Batteritiden er en stor styrke med gentagen ros for meget lang afspilning, herunder en konkret angivelse på op til 50 timer pr. opladning.",
+     "sentimentAnalysis": "Batteritiden beskrives gentagne gange som lang, fremragende eller næsten uendelig; én anmeldelse angiver op til 50 timer.",
      "simpleTitle": "Meget lang batteritid",
      "bias": "positive",
-     "key": "very-long-battery-life",
-     "groupId": "782b5c3f-74b5-4b21-be16-4f4de87efb36"
+     "key": "battery_life",
+     "groupId": "49a6fbf8-570b-4986-83ca-05e92f929dd3"
     },
-    "distinctive, premium design and construction": {
-     "sentimentAnalysis": "Det klassiske Marshall-design, det attraktive udseende, de taktile knapper og den solide konstruktion giver et tydeligt førsteklasses indtryk.",
-     "simpleTitle": "Markant design og førsteklasses konstruktion",
+    "distinctive and well-built design": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent det attraktive Marshall-design, det eksklusive udtryk, de taktile knapper og den oplevede byggekvalitet.",
+     "simpleTitle": "Karakteristisk design i høj kvalitet",
      "bias": "positive",
-     "key": "premium-design-and-build",
-     "groupId": "0a12b83a-16fb-4c35-96c5-61e81e860b25"
+     "key": "design",
+     "groupId": "bd24eb3e-8d58-4b2d-9184-9d8bed05a30f"
     },
-    "warm, full and powerful sound": {
-     "sentimentAnalysis": "Anmelderne roser konsekvent den varme og fyldige gengivelse, det kraftfulde tryk og den dybe bas, også ved lav lydstyrke og filmgengivelse.",
-     "simpleTitle": "Varm, fyldig og kraftfuld lyd",
+    "warm, powerful sound with deep bass": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en varm, fyldig og slagkraftig gengivelse med bemærkelsesværdig dyb bas og stor musikglæde.",
+     "simpleTitle": "Varm, kraftfuld lyd med dyb bas",
      "bias": "positive",
-     "key": "warm-full-and-powerful-sound",
-     "groupId": "52fd57f1-9eeb-4691-a988-aac5d37e0810"
+     "key": "sound_quality",
+     "groupId": "9dc73ef8-294d-4e8e-95bd-67618646ddfe"
     },
-    "excellent sound for a compact portable speaker": {
-     "sentimentAnalysis": "Højttaleren overgår gentagne gange forventningerne til størrelsen, og flere sammenligninger beskriver lyden som fremragende eller førende blandt trådløse højttalere.",
-     "simpleTitle": "Fremragende lyd for en kompakt transportabel højttaler",
+    "excellent sound for a portable speaker": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer lydkvaliteten som enestående for det kompakte, transportable format og sammenligner den positivt med andre trådløse højttalere.",
+     "simpleTitle": "Fremragende lyd for en transportabel højttaler",
      "bias": "positive",
-     "key": "excellent-compact-speaker-sound",
-     "groupId": "52fd57f1-9eeb-4691-a988-aac5d37e0810"
+     "key": "sound_quality",
+     "groupId": "9dc73ef8-294d-4e8e-95bd-67618646ddfe"
     },
-    "equalizer improves tonal balance": {
-     "sentimentAnalysis": "Separate bas- og diskantkontroller værdsættes, og equalizer-justering kan åbne en lidt tilbageholdt mellem- og diskantgengivelse.",
-     "simpleTitle": "Equalizeren forbedrer klangbalancen",
+    "easy pairing and intuitive controls": {
+     "sentimentAnalysis": "Bluetooth-forbindelsen beskrives som hurtig og stabil, mens fysiske knapper og enkel betjening gør hverdagsbrugen ligetil.",
+     "simpleTitle": "Nem parring og intuitiv betjening",
      "bias": "positive",
-     "key": "equalizer-improves-balance",
-     "groupId": "52fd57f1-9eeb-4691-a988-aac5d37e0810"
+     "key": "usability_connectivity",
+     "groupId": "5daffb6e-ad8b-4cd9-907f-005c9b4e5b61"
     },
-    "quick, simple connections and controls": {
-     "sentimentAnalysis": "Bluetooth-parring beskrives som øjeblikkelig eller nem, mens fysiske knapper og justerbar bas og diskant gør den daglige betjening enkel.",
-     "simpleTitle": "Hurtig og enkel forbindelse og betjening",
+    "equalizer controls refine the sound": {
+     "sentimentAnalysis": "Justering af bas og diskant via knapper eller app værdsættes som en praktisk måde at tilpasse lyden og åbne mellemtoner og diskant.",
+     "simpleTitle": "Equalizer-indstillinger finjusterer lyden",
      "bias": "positive",
-     "key": "quick-simple-connectivity",
-     "groupId": "a3ed6b1e-6dbb-4bbe-9e28-7fc7f84b6cf4"
+     "key": "sound_quality",
+     "groupId": "9dc73ef8-294d-4e8e-95bd-67618646ddfe"
     },
-    "friendly, competent store service": {
-     "sentimentAnalysis": "Hjælpen i butikken og kundeservicen får konsekvent stor ros for at være hjælpsom, venlig og kompetent.",
-     "simpleTitle": "Venlig og kompetent butiksservice",
-     "bias": "positive",
-     "key": "friendly-competent-service",
-     "groupId": "474059bb-e8e4-4cec-b2fa-80f9d23a8bfd"
-    },
-    "some tonal detail is missing": {
-     "sentimentAnalysis": "En mindre del af kommentarerne oplever lyden som mindre detaljeret end på en konkurrerende model eller forventet, og en lytter beskriver mellemtoner og diskant som lidt indelukkede.",
-     "simpleTitle": "Der mangler lidt klanglig detaljering",
+    "sound falls short for some listeners": {
+     "sentimentAnalysis": "Et mindretal af anmeldelserne efterlyser flere klanglige detaljer eller en stærkere samlet lyd, især sammenlignet med en anden model eller set i forhold til prisen.",
+     "simpleTitle": "Lyden lever ikke op til forventningerne hos alle",
      "bias": "negative",
-     "key": "limited-tonal-detail",
-     "groupId": "52fd57f1-9eeb-4691-a988-aac5d37e0810"
+     "key": "sound_quality",
+     "groupId": "9dc73ef8-294d-4e8e-95bd-67618646ddfe"
     }
    },
    "grouping": {
-    "52fd57f1-9eeb-4691-a988-aac5d37e0810": {
+    "9dc73ef8-294d-4e8e-95bd-67618646ddfe": {
      "title": "Lydkvalitet",
-     "id": "52fd57f1-9eeb-4691-a988-aac5d37e0810",
+     "id": "9dc73ef8-294d-4e8e-95bd-67618646ddfe",
      "references": [
       "4a88b97c-891a-4cab-99dd-bedf1018c6cc",
       "b7c8aaae-1b6c-4dc8-b905-cf06b7f85bb7",
@@ -589,13 +582,14 @@
       "008b4668-0d36-4ef4-87b4-c1c9673d9f9f",
       "27138067-4032-4280-b25a-fe8503af1de6",
       "7140fe38-ef80-47db-a02f-69beeae29c5a",
-      "b7fa4bf6-429d-4b29-b6ab-4624462dc3e9",
+      "be48114f-77ca-4a07-b69f-5e37f120ba7b",
       "6bee1f00-3c06-4b50-a734-1d3d0fda15ae",
       "b88a5d09-1f67-4638-855e-333dae598c87",
       "44590922-b329-4fe9-b6d7-c5e161cd6aa5",
       "0a78127c-ecec-41b3-ae54-b9ef29162d81",
       "b1a46659-9cf3-446d-8f60-3bcfdfbd0db5",
       "f30472b2-45f1-41f0-bbea-dcee68317bd3",
+      "38d79709-7724-4761-820c-a63787ccb1ed",
       "3ce766ec-e222-4c38-af0b-e89c677c1db0",
       "ec24b752-33f0-4b6f-a4de-2b3bc36f9b6c",
       "61a5831f-8f47-49ee-8f65-8a9bee77f644",
@@ -606,28 +600,9 @@
       "525ee9f8-be04-458a-a2b0-eb436942e321"
      ]
     },
-    "0a12b83a-16fb-4c35-96c5-61e81e860b25": {
-     "title": "Design og konstruktion",
-     "id": "0a12b83a-16fb-4c35-96c5-61e81e860b25",
-     "references": [
-      "9a8f8903-ac1c-432d-ac42-4da3900e8351",
-      "361d1857-0436-4f57-b878-55c82d98a42e",
-      "97a3e0d9-6d0d-4615-bbb4-31a4f158c929",
-      "4b7f6c16-1c23-41c9-983b-a2b10b871e79",
-      "7140fe38-ef80-47db-a02f-69beeae29c5a",
-      "6bee1f00-3c06-4b50-a734-1d3d0fda15ae",
-      "b88a5d09-1f67-4638-855e-333dae598c87",
-      "44590922-b329-4fe9-b6d7-c5e161cd6aa5",
-      "b1a46659-9cf3-446d-8f60-3bcfdfbd0db5",
-      "f30472b2-45f1-41f0-bbea-dcee68317bd3",
-      "3ce766ec-e222-4c38-af0b-e89c677c1db0",
-      "46e847ec-00e8-47aa-b5ea-734f8eed55e8",
-      "e377f770-f05a-4e44-855c-e5a08e331922"
-     ]
-    },
-    "782b5c3f-74b5-4b21-be16-4f4de87efb36": {
+    "49a6fbf8-570b-4986-83ca-05e92f929dd3": {
      "title": "Batteritid",
-     "id": "782b5c3f-74b5-4b21-be16-4f4de87efb36",
+     "id": "49a6fbf8-570b-4986-83ca-05e92f929dd3",
      "references": [
       "6052c0df-7682-4f76-a5b8-4ab72cc47a7a",
       "9750c111-7859-4fec-b6c9-4b4f3227aedb",
@@ -642,27 +617,32 @@
       "6bee1f00-3c06-4b50-a734-1d3d0fda15ae"
      ]
     },
-    "a3ed6b1e-6dbb-4bbe-9e28-7fc7f84b6cf4": {
-     "title": "Brugervenlighed og forbindelse",
-     "id": "a3ed6b1e-6dbb-4bbe-9e28-7fc7f84b6cf4",
+    "bd24eb3e-8d58-4b2d-9184-9d8bed05a30f": {
+     "title": "Design og konstruktion",
+     "id": "bd24eb3e-8d58-4b2d-9184-9d8bed05a30f",
+     "references": [
+      "9a8f8903-ac1c-432d-ac42-4da3900e8351",
+      "361d1857-0436-4f57-b878-55c82d98a42e",
+      "97a3e0d9-6d0d-4615-bbb4-31a4f158c929",
+      "4b7f6c16-1c23-41c9-983b-a2b10b871e79",
+      "7140fe38-ef80-47db-a02f-69beeae29c5a",
+      "6bee1f00-3c06-4b50-a734-1d3d0fda15ae",
+      "b88a5d09-1f67-4638-855e-333dae598c87",
+      "b1a46659-9cf3-446d-8f60-3bcfdfbd0db5",
+      "f30472b2-45f1-41f0-bbea-dcee68317bd3",
+      "46e847ec-00e8-47aa-b5ea-734f8eed55e8"
+     ]
+    },
+    "5daffb6e-ad8b-4cd9-907f-005c9b4e5b61": {
+     "title": "Brugervenlighed og tilslutning",
+     "id": "5daffb6e-ad8b-4cd9-907f-005c9b4e5b61",
      "references": [
       "9a8f8903-ac1c-432d-ac42-4da3900e8351",
       "97a3e0d9-6d0d-4615-bbb4-31a4f158c929",
-      "ac56f137-678e-45d2-9369-6c9734885a2e",
       "008b4668-0d36-4ef4-87b4-c1c9673d9f9f",
+      "ac56f137-678e-45d2-9369-6c9734885a2e",
       "38d79709-7724-4761-820c-a63787ccb1ed",
-      "525ee9f8-be04-458a-a2b0-eb436942e321",
-      "ec24b752-33f0-4b6f-a4de-2b3bc36f9b6c"
-     ]
-    },
-    "474059bb-e8e4-4cec-b2fa-80f9d23a8bfd": {
-     "title": "Kundeservice",
-     "id": "474059bb-e8e4-4cec-b2fa-80f9d23a8bfd",
-     "references": [
-      "4a88b97c-891a-4cab-99dd-bedf1018c6cc",
-      "b7c8aaae-1b6c-4dc8-b905-cf06b7f85bb7",
-      "6bee1f00-3c06-4b50-a734-1d3d0fda15ae",
-      "aff1b4a5-aeee-4ace-8662-190b0289e813"
+      "525ee9f8-be04-458a-a2b0-eb436942e321"
      ]
     }
    },
