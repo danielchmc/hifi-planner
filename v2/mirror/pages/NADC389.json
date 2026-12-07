@@ -280,7 +280,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 16,
+     "availableQuantity": 13,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -405,143 +405,157 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD C389 bliver i vid udstrækning rost som en kraftfuld og alsidig forstærker med varm, klar, detaljeret og rummelig lyd, fremragende kontrol over krævende højttalere og god værdi for pengene. Den enkle betjening, det rene design samt muligheden for BluOS- og Dirac-opgradering er store styrker, selv om det valgfrie modul ofte anses som nødvendigt til streaming og app-betjening. Enkelte anmeldelser nævner dog en tyndere eller mere digital lyd med bestemte højttalere, få klassiske tilslutninger, besværlig opsætning eller problemer med at forbinde visse Bluetooth-hovedtelefoner.",
+   "summary": "NAD C389 bliver generelt rost som en kraftfuld, velafstemt og alsidig forstærker. Lyden beskrives typisk som klar, detaljeret, varm, rummelig og velkontrolleret, med fremragende kontrol over mange højttalertyper ved både lav og høj lydstyrke. BluOS- og Dirac-moduler giver overbevisende streaming og rumkorrektion, mens enkelte brugere kritiserer betjeningen, de begrænsede ældre tilslutninger eller en tyndere og mere digital lyd med bestemte højttalere.",
    "headlines": {
-    "warm, clear and detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en varm, luftig, klar og meget detaljeret gengivelse med kontrolleret bas og en medrivende rumfornemmelse.",
-     "simpleTitle": "Varm, klar og detaljeret lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "78da49f7-2cfb-4d45-a68a-7c3015751ccc"
-    },
-    "powerful control across demanding speakers": {
-     "sentimentAnalysis": "Forstærkeren roses gentagne gange for høj effekt, fast baskontrol og ren gengivelse ved både lav og høj lydstyrke.",
-     "simpleTitle": "Kraftfuld kontrol over krævende højttalere",
-     "bias": "positive",
-     "key": "power",
-     "groupId": "e70bd830-3d84-4b6e-bfbb-de45e3cd49c8"
-    },
-    "bluOS and Dirac add major flexibility": {
-     "sentimentAnalysis": "Det valgfrie BluOS-modul værdsættes for app-baseret streaming, adgang til mange tjenester og Dirac-rumkorrektion, som kan forbedre den rumlige præcision yderligere.",
-     "simpleTitle": "BluOS og Dirac giver stor fleksibilitet",
-     "bias": "positive",
-     "key": "streaming",
-     "groupId": "0e632cf3-9f26-4d45-82a9-218bcd19c138"
-    },
-    "simple operation and clean design": {
-     "sentimentAnalysis": "Det enkle frontpanel, den intuitive betjening og den velfungerende fjernbetjening gør den daglige brug ligetil.",
+    "simple controls and clean design": {
+     "sentimentAnalysis": "Mange anmeldelser værdsætter den intuitive betjening, den praktiske fjernbetjening og det overskuelige frontpanel, selv om håndteringen ikke er selvforklarende for alle.",
      "simpleTitle": "Enkel betjening og rent design",
      "bias": "positive",
      "key": "usability",
-     "groupId": "f9abb355-5101-4b5b-89f9-7063fa6c3d1e"
+     "groupId": "f30e9438-e7f9-4771-bc89-41df615da88e"
     },
-    "some setups reveal compatibility limitations": {
-     "sentimentAnalysis": "Et mindretal af anmeldelserne nævner få klassiske eller optiske udgange, problemer med at finde Bluetooth-hovedtelefoner og en tynd, for digital lyd med én højttalerkombination.",
-     "simpleTitle": "Nogle anlæg afslører kompatibilitetsbegrænsninger",
+    "clear, warm and detailed sound": {
+     "sentimentAnalysis": "Lyden roses gentagne gange som klar, varm, rummelig, detaljeret og velkontrolleret med bedre separation, dybde og basgengivelse.",
+     "simpleTitle": "Klar, varm og detaljeret lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "98b3cc2d-129c-4e1f-a5c4-5ed0057c3af0"
+    },
+    "powerful control across speaker types": {
+     "sentimentAnalysis": "Anmeldelserne beskriver masser af effekt, kraftfuld bas og stabil kontrol, også med krævende højttalere og energisk rockmusik.",
+     "simpleTitle": "Kraftfuld kontrol over mange højttalere",
+     "bias": "positive",
+     "key": "power",
+     "groupId": "4f72c8e1-4091-4440-bce3-080b84dc5ffe"
+    },
+    "bluOS and Dirac enhance streaming": {
+     "sentimentAnalysis": "Det valgfrie BluOS-modul værdsættes for app-baseret streaming, Bluetooth og bekvem betjening, mens Dirac-rumkorrektion ifølge anmeldelserne giver en mere rummelig og præcis lyd.",
+     "simpleTitle": "BluOS og Dirac forbedrer streaming",
+     "bias": "positive",
+     "key": "streaming",
+     "groupId": "a406858d-6a13-4208-8630-e027d0cfe508"
+    },
+    "some compatibility and connection limitations": {
+     "sentimentAnalysis": "En mindre gruppe nævner afhængighed af BluOS-modulet til mobil betjening, begrænsede ældre eller optiske udgange, besværlig opsætning og problemer med at finde Bluetooth-hovedtelefoner.",
+     "simpleTitle": "Visse begrænsninger ved kompatibilitet og tilslutninger",
      "bias": "negative",
-     "key": "connectivity",
-     "groupId": "f4ebc4d8-b99a-4a22-8831-44dbe6180619"
+     "key": "usability",
+     "groupId": "f30e9438-e7f9-4771-bc89-41df615da88e"
+    },
+    "sound can depend strongly on speaker pairing": {
+     "sentimentAnalysis": "De fleste kombinationer roses begejstret, men en anmeldelse beskriver lyden som tynd og digital, mens en anden savner mere bas ved lav lydstyrke. Den rette systemkombination er derfor vigtig.",
+     "simpleTitle": "Lyden afhænger i høj grad af højttalerkombinationen",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "98b3cc2d-129c-4e1f-a5c4-5ed0057c3af0"
     }
    },
    "grouping": {
-    "78da49f7-2cfb-4d45-a68a-7c3015751ccc": {
+    "98b3cc2d-129c-4e1f-a5c4-5ed0057c3af0": {
      "title": "Lydkvalitet",
-     "id": "78da49f7-2cfb-4d45-a68a-7c3015751ccc",
+     "id": "98b3cc2d-129c-4e1f-a5c4-5ed0057c3af0",
      "references": [
       "dfcfa09f-67bc-4b21-a94c-4726c51429ac",
       "ee7111b1-3b8c-438a-93ee-6a66926584aa",
       "7c60d7d7-51f4-407d-8d5a-246eb1b0a30f",
       "7352ba5b-9a28-4d63-8665-70ae0dd78e59",
       "0c762e50-86a3-4055-8c51-1097d5a5fc83",
-      "2a25060b-76c0-4b6b-8833-09645bc15ebc",
       "ed8ea59a-1df2-4313-b498-cf0a9a143e1a",
       "6b359ca3-f3d3-4a8a-a98d-d2318d38815f",
+      "2c37aee5-4c7e-4e85-940a-3172c30932b6",
       "d7277318-9fcf-43c2-90e8-64b5aecc0dba",
       "20810c8a-5d84-4eb9-865c-0f72d9bf8e01",
       "0f1f4480-34c9-48dc-8aa0-4606705a1fca",
-      "02177577-efe3-42e1-a157-4e950f1b3e26",
-      "a8fd2ed9-1440-41ea-a80c-a4a848b768a7",
-      "291f4cda-61a7-4ec3-8539-65ec4430714c",
-      "8f04ab77-b9c4-465d-8331-ec331d2be2ea",
-      "0bf880fb-a241-4d68-8250-da40398c9f06",
+      "97518860-6c2a-49f8-a83b-f7a47c100792",
+      "1b2574ae-4849-43e2-ac07-448119d591b5",
+      "394cdf9a-9e4e-4fc0-b54f-bd8edbe72893",
       "89859688-b3df-4ccd-8ecf-27f9a7dfbbd6",
       "169ecb4b-2af8-4587-bc1a-a50418bbe98c",
       "e3677369-ba3b-46a9-970e-38ef3bbb6991",
       "3dc2f607-825d-4c59-8ef3-e0cd4a5deb7c",
+      "02177577-efe3-42e1-a157-4e950f1b3e26",
+      "35df52fa-ba70-4500-8201-69b503f0b6df",
+      "a8fd2ed9-1440-41ea-a80c-a4a848b768a7",
+      "291f4cda-61a7-4ec3-8539-65ec4430714c",
+      "8f04ab77-b9c4-465d-8331-ec331d2be2ea",
+      "0bf880fb-a241-4d68-8250-da40398c9f06",
+      "e23675dc-f65f-4d55-aea0-e5a67c137716",
+      "a7e5cb0e-dcd4-417b-85c5-9882b9cf5047",
+      "39a70bcd-0cf6-4ca2-9cc4-61a1c3c081ee",
       "412819b5-6704-4d40-b54e-8a4c9c72c6a9",
       "1bb96547-4650-4adf-bcfb-b016868472db",
       "81520fe3-c171-43f4-b463-71299e102d83",
       "3ebb4447-1c8e-4e22-93ab-9e68e288058e",
       "a590f681-4a5a-4f18-a6b8-76c0f1609906",
-      "e23675dc-f65f-4d55-aea0-e5a67c137716",
-      "01d5cba4-069d-4253-a6db-80cf051b54bb",
-      "35df52fa-ba70-4500-8201-69b503f0b6df"
-     ]
-    },
-    "e70bd830-3d84-4b6e-bfbb-de45e3cd49c8": {
-     "title": "Effekt og højttalerkontrol",
-     "id": "e70bd830-3d84-4b6e-bfbb-de45e3cd49c8",
-     "references": [
-      "e2fe1a08-19cd-4195-bb0f-d09edb8dbde1",
-      "d1aa1d97-6ba2-4105-b768-d38f07bc6232",
-      "8916ffd3-309a-4b41-8f18-631721bb3da9",
-      "55796879-28db-4a69-bc2f-242100aeaacc",
-      "6b84a768-7d95-4db1-b633-6453c297a52d",
-      "97518860-6c2a-49f8-a83b-f7a47c100792",
-      "a3c627cb-d5e7-4435-9f0e-b91998d9fafc",
-      "cd25b1a7-f7c7-4644-8fd8-7711b9fc865c",
-      "394cdf9a-9e4e-4fc0-b54f-bd8edbe72893",
-      "b1832fa8-903e-48c7-a0a5-1533761f02d7",
-      "89a81d7c-57b9-4a81-9285-bef173fbb223",
-      "cacd63e7-255c-41fb-9ce7-888faa0a9966",
       "ea0593ff-0388-4e81-ab55-588c6781e605"
      ]
     },
-    "0e632cf3-9f26-4d45-82a9-218bcd19c138": {
-     "title": "Streaming og opgraderingsmuligheder",
-     "id": "0e632cf3-9f26-4d45-82a9-218bcd19c138",
+    "4f72c8e1-4091-4440-bce3-080b84dc5ffe": {
+     "title": "Effekt og højttalerkontrol",
+     "id": "4f72c8e1-4091-4440-bce3-080b84dc5ffe",
      "references": [
+      "e2fe1a08-19cd-4195-bb0f-d09edb8dbde1",
+      "d1aa1d97-6ba2-4105-b768-d38f07bc6232",
+      "fc982a37-ccee-4722-bf25-4f90644162df",
+      "8916ffd3-309a-4b41-8f18-631721bb3da9",
+      "55796879-28db-4a69-bc2f-242100aeaacc",
+      "6b359ca3-f3d3-4a8a-a98d-d2318d38815f",
+      "97518860-6c2a-49f8-a83b-f7a47c100792",
+      "cd25b1a7-f7c7-4644-8fd8-7711b9fc865c",
+      "eb53820a-ed22-4dcc-96dd-3b8e2f174cc5",
+      "e457fba5-3959-4350-891d-50d37cb81ecf",
+      "e3677369-ba3b-46a9-970e-38ef3bbb6991",
+      "35df52fa-ba70-4500-8201-69b503f0b6df",
+      "3bc2b652-ec0e-49e5-b89e-cf9a22849be8",
+      "cacd63e7-255c-41fb-9ce7-888faa0a9966",
+      "1bb96547-4650-4adf-bcfb-b016868472db",
+      "81520fe3-c171-43f4-b463-71299e102d83",
+      "3ebb4447-1c8e-4e22-93ab-9e68e288058e",
+      "ea0593ff-0388-4e81-ab55-588c6781e605"
+     ]
+    },
+    "f30e9438-e7f9-4771-bc89-41df615da88e": {
+     "title": "Brugervenlighed",
+     "id": "f30e9438-e7f9-4771-bc89-41df615da88e",
+     "references": [
+      "fc982a37-ccee-4722-bf25-4f90644162df",
+      "8916ffd3-309a-4b41-8f18-631721bb3da9",
+      "55796879-28db-4a69-bc2f-242100aeaacc",
+      "0c762e50-86a3-4055-8c51-1097d5a5fc83",
+      "2a25060b-76c0-4b6b-8833-09645bc15ebc",
+      "591cf5d6-0ba4-425d-a158-f1761a5ae9a6",
+      "97518860-6c2a-49f8-a83b-f7a47c100792",
+      "1b2574ae-4849-43e2-ac07-448119d591b5",
+      "a3c627cb-d5e7-4435-9f0e-b91998d9fafc",
+      "d7277318-9fcf-43c2-90e8-64b5aecc0dba",
+      "0f1f4480-34c9-48dc-8aa0-4606705a1fca",
+      "fd01dd93-1a4c-4344-991e-1500f4b1fc4b",
+      "2f47cb83-618c-420f-800b-f79cb01b0248",
+      "35df52fa-ba70-4500-8201-69b503f0b6df",
+      "291f4cda-61a7-4ec3-8539-65ec4430714c",
+      "d6ba604a-800d-4766-bdcc-3efd053413cd",
+      "5b80bc5a-5930-43fa-9460-222c89780a0f",
+      "42dd6759-4a27-4e7a-b097-4156dd15b46d"
+     ]
+    },
+    "a406858d-6a13-4208-8630-e027d0cfe508": {
+     "title": "Streaming og moduler",
+     "id": "a406858d-6a13-4208-8630-e027d0cfe508",
+     "references": [
+      "e2fe1a08-19cd-4195-bb0f-d09edb8dbde1",
       "fc982a37-ccee-4722-bf25-4f90644162df",
       "7c60d7d7-51f4-407d-8d5a-246eb1b0a30f",
       "7352ba5b-9a28-4d63-8665-70ae0dd78e59",
       "dd423e92-22f6-4b35-85ff-0e910d533727",
       "591cf5d6-0ba4-425d-a158-f1761a5ae9a6",
       "d7277318-9fcf-43c2-90e8-64b5aecc0dba",
-      "fd01dd93-1a4c-4344-991e-150f4b1fc4b",
+      "fd01dd93-1a4c-4344-991e-1500f4b1fc4b",
+      "66e3eed6-9fa9-4799-9b94-62e86aa79c5f",
       "f2b7a617-5784-4287-a3ac-e6792d637242",
+      "01d5cba4-069d-4253-a6db-80cf051b54bb",
       "4464cdb9-1b7d-47b2-bed6-48a3e6b239c2",
       "a8fd2ed9-1440-41ea-a80c-a4a848b768a7",
-      "d6ba604a-800d-4766-bdcc-3efd053413cd",
       "cacd63e7-255c-41fb-9ce7-888faa0a9966",
-      "ea0593ff-0388-4e81-ab55-588c6781e605"
-     ]
-    },
-    "f9abb355-5101-4b5b-89f9-7063fa6c3d1e": {
-     "title": "Brugervenlighed",
-     "id": "f9abb355-5101-4b5b-89f9-7063fa6c3d1e",
-     "references": [
-      "8916ffd3-309a-4b41-8f18-631721bb3da9",
-      "55796879-28db-4a69-bc2f-242100aeaacc",
-      "0c762e50-86a3-4055-8c51-1097d5a5fc83",
-      "591cf5d6-0ba4-425d-a158-f1761a5ae9a6",
-      "1b2574ae-4849-43e2-ac07-448119d591b5",
-      "a3c627cb-d5e7-4435-9f0e-b91998d9fafc",
-      "2f47cb83-618c-420f-800b-f79cb01b0248",
-      "d6ba604a-800d-4766-bdcc-3efd053413cd",
-      "291f4cda-61a7-4ec3-8539-65ec4430714c",
-      "3dc2f607-825d-4c59-8ef3-e0cd4a5deb7c",
-      "5b80bc5a-5930-43fa-9460-222c89780a0f"
-     ]
-    },
-    "f4ebc4d8-b99a-4a22-8831-44dbe6180619": {
-     "title": "Tilslutninger og kompatibilitet",
-     "id": "f4ebc4d8-b99a-4a22-8831-44dbe6180619",
-     "references": [
-      "2a25060b-76c0-4b6b-8833-09645bc15ebc",
-      "0f1f4480-34c9-48dc-8aa0-4606705a1fca",
-      "f8a40d86-5b92-4514-804d-6a077ac58a95",
-      "6825d53f-89b0-44e1-922c-f7e99d5380bf",
-      "2c37aee5-4c7e-4e85-940a-3172c30932b6",
       "d6ba604a-800d-4766-bdcc-3efd053413cd",
       "ea0593ff-0388-4e81-ab55-588c6781e605"
      ]

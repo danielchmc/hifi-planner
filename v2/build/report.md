@@ -325,31 +325,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 21 price changes, 0 products added, 0 removed.
-
-**Price changes**
-
-- Denon RCD-M41: 2999 → 1999
-- KEF LS50 WIRELESS II: 14159 → 18990
-- KEF LSX II LT: 6333 → 7690
-- KEF LSX II: 8639 → 10990
-- Sennheiser Ambeo Soundbar Plus: 6999 → 7590
-- Sennheiser Ambeo Sub: 4490 → 5490
-- Denon Home 200: 2299 → 2799
-- Denon Home 400: 3499 → 3999
-- Denon Home 600: 4999 → 5499
-- KEF Muo: 1499 → 1990
-- Bowers & Wilkins Px8 S2: 5499 → 4299
-- Sennheiser HD 560S: 1024 → 899
-- Sennheiser HD 660S2: 2990 → 4690
-- Sennheiser HD 800 S: 13399 → 10999
-- Sennheiser HD 820: 14999 → 11999
-- Sennheiser HDB 630: 2999 → 3999
-- Sennheiser IE 200: 1199 → 790
-- Sennheiser IE 600: 5599 → 3790
-- Sennheiser IE 900: 11199 → 7490
-- Sennheiser RS 275: 1490 → 1990
-- Wavell 5 Signature: 1299 → 999
+Since the previous build: 0 price changes, 0 products added, 0 removed.
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 

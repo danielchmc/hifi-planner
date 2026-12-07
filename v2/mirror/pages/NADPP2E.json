@@ -191,7 +191,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 37,
+     "availableQuantity": 31,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -231,48 +231,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD PP2E roses bredt som en brugervenlig phono-forforstærker, der leverer varm, klar, dynamisk og medrivende vinyllyd. Lydkvaliteten opleves som en tydelig forbedring i forhold til indbyggede eller ældre RIAA-trin, med gode resultater fra både MM- og MC-systemer. Automatisk standby og lejlighedsvis baggrundsstøj er de vigtigste kritikpunkter, men NAD PP2E er fortsat et stærkt anbefalelsesværdigt og musikalsk engagerende valg.",
+   "summary": "NAD PP2e leverer varm, klar og dynamisk vinylgengivelse med overbevisende detaljer og enkel plug-and-play-opsætning. MM- og MC-kompatibiliteten gør riaa-trinnet alsidigt til mange pladespillere og anlæg. Automatisk standby og lejlighedsvis baggrundsstøj er tydelige svagheder, men lyden er fortsat medrivende, musikalsk og meget tilfredsstillende.",
    "headlines": {
-    "clear, warm and dynamic vinyl sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gengivelsen som åben, klar, varm, detaljeret og dynamisk med en tydelig forbedring i forhold til tidligere eller indbyggede RIAA-trin.",
-     "simpleTitle": "Klar, varm og dynamisk vinyllyd",
+    "clear, warm and musical vinyl sound": {
+     "sentimentAnalysis": "Anmeldelserne roser riaa-trinnet for en klar, varm, åben, detaljeret og dynamisk lyd, der forbedrer vinylgengivelsen.",
+     "simpleTitle": "Klar, varm og musikalsk vinyllyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "abb04725-5a98-41c0-948f-3c94cf2d7911"
+     "key": "sound-quality",
+     "groupId": "7df72a0c-aa1f-42cd-a4bf-68c519462be1"
     },
-    "automatic standby cannot be disabled": {
-     "sentimentAnalysis": "Anmeldelserne kritiserer den obligatoriske automatiske standby på grund af langsom opvågning og efterlyser en fysisk afbryder eller kontinuerlig drift.",
-     "simpleTitle": "Automatisk standby kan ikke deaktiveres",
+    "automatic standby is inconvenient": {
+     "sentimentAnalysis": "Anmeldelserne kritiserer den obligatoriske automatiske standby, den langsomme opvågning og manglen på en manuel tænd/sluk-mulighed.",
+     "simpleTitle": "Automatisk standby er upraktisk",
      "bias": "negative",
-     "key": "standby",
-     "groupId": "10f7ea00-869e-4f46-86e5-41b33ab66948"
+     "key": "standby-power",
+     "groupId": "53432fe4-7bf0-43d2-ad0c-c49ab9a11f26"
     },
-    "supports both MM and MC pickups": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den valgbare MM/MC-drift og kompatibiliteten med både almindelige MM- og mere avancerede MC-pickupper.",
+    "supports both MM and MC cartridges": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter muligheden for at skifte mellem MM- og MC-pickupper, hvilket øger kompatibiliteten.",
      "simpleTitle": "Understøtter både MM- og MC-pickupper",
      "bias": "positive",
-     "key": "compatibility",
-     "groupId": "83724f61-30d2-4fea-82cb-3c972550f5c4"
+     "key": "mm-mc-compatibility",
+     "groupId": "420bc649-45d2-4e43-8ec5-a4e0eab69e6e"
     },
-    "some background noise at higher volume": {
-     "sentimentAnalysis": "To anmeldelser nævner lidt eller mærkbar baggrundsstøj, især ved højere lydstyrke eller når der ikke afspilles musik.",
-     "simpleTitle": "Lidt baggrundsstøj ved højere lydstyrke",
+    "background noise can be audible": {
+     "sentimentAnalysis": "Nogle anmeldelser bemærker lav baggrundsstøj, især ved højere lydstyrke eller under stilhed.",
+     "simpleTitle": "Baggrundsstøj kan høres",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "abb04725-5a98-41c0-948f-3c94cf2d7911"
-    },
-    "simple plug-and-play setup": {
-     "sentimentAnalysis": "Produktet beskrives som nemt at installere, da kun kabler og strøm skal tilsluttes før brug.",
-     "simpleTitle": "Enkel plug-and-play-opsætning",
-     "bias": "positive",
-     "key": "setup",
-     "groupId": "f1d4ac87-e426-487a-9c79-8c77f03bbe32"
+     "key": "sound-quality",
+     "groupId": "7df72a0c-aa1f-42cd-a4bf-68c519462be1"
     }
    },
    "grouping": {
-    "abb04725-5a98-41c0-948f-3c94cf2d7911": {
+    "7df72a0c-aa1f-42cd-a4bf-68c519462be1": {
      "title": "Lydkvalitet",
-     "id": "abb04725-5a98-41c0-948f-3c94cf2d7911",
+     "id": "7df72a0c-aa1f-42cd-a4bf-68c519462be1",
      "references": [
       "2ea1c23d-a611-46d6-af23-4d67f8c87cdf",
       "4cb2cf05-1b98-462a-a443-769484436e8b",
@@ -294,9 +287,9 @@
       "35193bd0-c513-4e69-88b7-1878738d9007"
      ]
     },
-    "10f7ea00-869e-4f46-86e5-41b33ab66948": {
-     "title": "Strøm og standby",
-     "id": "10f7ea00-869e-4f46-86e5-41b33ab66948",
+    "53432fe4-7bf0-43d2-ad0c-c49ab9a11f26": {
+     "title": "Standby og strøm",
+     "id": "53432fe4-7bf0-43d2-ad0c-c49ab9a11f26",
      "references": [
       "c9604bcb-c154-45ae-85bc-e2a2d2597029",
       "d8ee99d0-36ef-41fe-bd71-fec646012ad1",
@@ -304,21 +297,13 @@
       "01704ffc-5bbc-45cb-a9fb-56d2df7b5e90"
      ]
     },
-    "83724f61-30d2-4fea-82cb-3c972550f5c4": {
-     "title": "Kompatibilitet med pickup",
-     "id": "83724f61-30d2-4fea-82cb-3c972550f5c4",
+    "420bc649-45d2-4e43-8ec5-a4e0eab69e6e": {
+     "title": "MM/MC-kompatibilitet",
+     "id": "420bc649-45d2-4e43-8ec5-a4e0eab69e6e",
      "references": [
       "721fc112-53c9-4cd6-a307-b8b62d30a7de",
       "511fbf6b-ebd8-495a-b8bd-98cd99870b8d",
       "5ec5c8aa-71f8-4ff6-9533-86b43b4d8524"
-     ]
-    },
-    "f1d4ac87-e426-487a-9c79-8c77f03bbe32": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "f1d4ac87-e426-487a-9c79-8c77f03bbe32",
-     "references": [
-      "546a8973-866c-4497-817a-f609d2c77d5a",
-      "35193bd0-c513-4e69-88b7-1878738d9007"
      ]
     }
    },

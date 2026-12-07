@@ -83,7 +83,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 29,
+     "availableQuantity": 27,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -103,34 +103,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NADHTR10 er en alsidig fjernbetjening med varm og slagkraftig funktionalitet, især til NAD-forstærkere og styring af flere enheder. Den nemme programmering og pålidelige betjening af forstærkere får ros, mens begrænset DAC-/CD-funktionalitet, hårde knapper og tilbagevendende kontaktproblemer dæmper begejstringen. NADHTR10 er stadig en engagerende løsning til at reducere fjernbetjeningsrod, og værdien matcher overordnet prisen.",
+   "summary": "En alsidig NAD-fjernbetjening med varm, praktisk appel, bred enhedskompatibilitet og smarte funktioner med én knap. Programmeringen kan være nem, men opsætningen kan føles besværlig, og kompatibiliteten med bestemte NAD-komponenter er ujævn. Den immersive bekvemmelighed svækkes af hårde, langsomt reagerende knapper, manglende dokumentation og alvorlige problemer med langtidsstabiliteten.",
    "headlines": {
-    "works well with NAD amplifiers": {
-     "sentimentAnalysis": "Fjernbetjeningen fungerer ifølge anmeldelserne godt med NAD-forstærkere, herunder C 668, og den grundlæggende forstærkerbetjening bekræftes.",
-     "simpleTitle": "Fungerer godt med NAD-forstærkere",
+    "works across many devices": {
+     "sentimentAnalysis": "Fjernbetjeningen virker med mindst én NAD-komponent og kan styre mange andre enheder, herunder tændingssekvenser for flere enheder.",
+     "simpleTitle": "Virker med mange enheder",
      "bias": "positive",
-     "key": "nad_amplifier_support",
-     "groupId": "65771fd5-ee20-4272-88ce-6fb0c9e04365"
+     "key": "compatibility",
+     "groupId": "504cc00f-e86a-48d2-83af-6be57cb85161"
     },
-    "limited DAC and CD compatibility": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver fjernbetjeningen som uegnet eller begrænset til DAC- og CD-udstyr, og i ét tilfælde er forstærkerstyringen primært begrænset til lydstyrken.",
-     "simpleTitle": "Begrænset DAC- og CD-kompatibilitet",
+    "limited control with some NAD components": {
+     "sentimentAnalysis": "Kompatibiliteten er ujævn: En anmeldelse rapporterer kun volumenkontrol på forstærkeren, mens en anden ikke kunne få den til at styre en CD-afspiller.",
+     "simpleTitle": "Begrænset styring af visse NAD-komponenter",
      "bias": "negative",
-     "key": "limited_source_support",
-     "groupId": "65771fd5-ee20-4272-88ce-6fb0c9e04365"
+     "key": "compatibility",
+     "groupId": "504cc00f-e86a-48d2-83af-6be57cb85161"
     },
-    "buttons require firm pressure": {
-     "sentimentAnalysis": "Betjeningen kritiseres for at kræve usædvanligt hårde eller lange tryk, og én anmeldelse rapporterer også tilbagevendende kontaktproblemer med knapperne.",
-     "simpleTitle": "Knapperne kræver et fast tryk",
+    "buttons require firm, prolonged presses": {
+     "sentimentAnalysis": "Knapdesignet kritiseres for at kræve mere kraft og længere tryk, og der rapporteres gentagne kontaktproblemer over tid.",
+     "simpleTitle": "Knapper kræver hårde, lange tryk",
      "bias": "negative",
-     "key": "firm_buttons",
-     "groupId": "6baee651-9ff9-4b18-b6ff-31b3adf67ea9"
+     "key": "buttons",
+     "groupId": "fd96522f-19a1-43f6-8fae-1f16265d4019"
     }
    },
    "grouping": {
-    "65771fd5-ee20-4272-88ce-6fb0c9e04365": {
+    "504cc00f-e86a-48d2-83af-6be57cb85161": {
      "title": "Enhedskompatibilitet",
-     "id": "65771fd5-ee20-4272-88ce-6fb0c9e04365",
+     "id": "504cc00f-e86a-48d2-83af-6be57cb85161",
      "references": [
       "8ce8ed47-90a6-4233-b2a1-a559b5c50aa4",
       "807e2167-fad5-470a-ae2d-baa860a9ed78",
@@ -138,9 +138,9 @@
       "34ee516b-3394-4aea-a712-0e507550fb8a"
      ]
     },
-    "6baee651-9ff9-4b18-b6ff-31b3adf67ea9": {
-     "title": "Knapper og betjening",
-     "id": "6baee651-9ff9-4b18-b6ff-31b3adf67ea9",
+    "fd96522f-19a1-43f6-8fae-1f16265d4019": {
+     "title": "Knapper",
+     "id": "fd96522f-19a1-43f6-8fae-1f16265d4019",
      "references": [
       "c1a68c19-e362-41d8-9418-5b35cdb0b002",
       "d2c5e459-9b8a-47dd-80b1-fcd512098b95"

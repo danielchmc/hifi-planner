@@ -193,8 +193,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 3272,
+     "numberOfStoresExperience": 23,
+     "availableQuantity": 3255,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -235,48 +235,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONEPC800X leverer varm og klar lyd til samtaler, en god mikrofon og enkel bekvemmelighed uden Bluetooth til en attraktiv pris. Lydkvaliteten varierer fra behagelig og fyldig til tynd, indelukket og basfattig, mens pasform og kabelhåndtering kan skuffe. Samlet set giver høretelefonerne god værdi i hverdagen, når samtalekvalitet og Bluetooth-fri lytning vægtes højere end raffineret musikgengivelse.",
+   "summary": "NOONEPC800X leverer varm og klar lyd ved samtaler samt en imponerende mikrofon til en beskeden pris med enkel betjening via kabel. Musikgengivelsen er mere blandet: Flere anmeldelser roser lyden, men mange oplever bassen som tynd, lydbilledet som lukket eller dåseagtigt og detaljerne som svagere end hos dyrere konkurrenter. Holdbarhed og pasform er uensartet, men produktet er stadig et praktisk og energisk valg til opkald, podcasts og enkel lytning.",
    "headlines": {
-    "weak bass and thin, tinny sound": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer den begrænsede bas og beskriver lyden som tynd, skarp eller indelukket.",
-     "simpleTitle": "Svag bas og tynd, indelukket lyd",
-     "bias": "negative",
-     "key": "weak_bass",
-     "groupId": "e960ca6b-e429-4cfd-a4d1-406ca9e3fbec"
-    },
-    "pleasant sound and good value": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som god, behagelig eller acceptabel til prisen.",
-     "simpleTitle": "Behagelig lyd og god værdi",
+    "clear, enjoyable sound at the price": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som god, behagelig eller overraskende stærk til prisen.",
+     "simpleTitle": "Klar og behagelig lyd til prisen",
      "bias": "positive",
-     "key": "sound_value",
-     "groupId": "e960ca6b-e429-4cfd-a4d1-406ca9e3fbec"
+     "key": "sound_positive",
+     "groupId": "0325deee-1547-45e2-a8db-ca6dd299a165"
     },
-    "clear calls and capable microphone": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmende tydelig tale under opkald og mikrofonens ydeevne.",
-     "simpleTitle": "Klar tale og god mikrofon",
+    "thin, weak and boxy bass": {
+     "sentimentAnalysis": "Kritikken fokuserer konsekvent på for lidt bas og en tynd, skarp, lukket eller dåseagtig gengivelse.",
+     "simpleTitle": "Tynd, svag og dåseagtig bas",
+     "bias": "negative",
+     "key": "sound_negative",
+     "groupId": "0325deee-1547-45e2-a8db-ca6dd299a165"
+    },
+    "excellent call clarity and microphone": {
+     "sentimentAnalysis": "Tydelig tale og mikrofonkvalitet roses gentagne gange, især den klare stemmegengivelse.",
+     "simpleTitle": "Fremragende samtalekvalitet og mikrofon",
      "bias": "positive",
-     "key": "call_quality",
-     "groupId": "03d16456-aecd-474d-a19f-f92ad0ced897"
+     "key": "calls_positive",
+     "groupId": "aabe1bdf-8c64-47dd-98fc-ece6080491c1"
     },
-    "early failures affect reliability": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer, at den ene øretelefon fejlede efter dage eller uger, selv om et erstatningssæt senere virkede.",
-     "simpleTitle": "Tidlige fejl svækker driftssikkerheden",
+    "premature one-sided failures": {
+     "sentimentAnalysis": "Flere anmeldelser fortæller, at den ene side stoppede med at virke efter kort tid, hvilket giver anledning til bekymring om pålideligheden.",
+     "simpleTitle": "For tidlige fejl i den ene øretelefon",
      "bias": "negative",
-     "key": "early_failure",
-     "groupId": "d6f32d4a-e032-4a0d-a90b-5a45188e363c"
+     "key": "durability_negative",
+     "groupId": "c1283726-2397-4add-9481-8e902924e810"
     },
-    "fit and cable noise can be troublesome": {
-     "sentimentAnalysis": "Begge anmeldelser peger på dårlig pasform, og den ene nævner også tydelig kabelstøj ved bevægelse.",
-     "simpleTitle": "Pasform og kabelstøj kan være generende",
+    "unreliable fit and cable noise": {
+     "sentimentAnalysis": "Pasformen kritiseres som usikker, mens kabelbevægelser kan overføre uønsket støj til ørerne.",
+     "simpleTitle": "Usikker pasform og kabelstøj",
      "bias": "negative",
-     "key": "fit_cable",
-     "groupId": "9b5b5093-5575-4fe6-b05b-7aa6834b261c"
+     "key": "fit_negative",
+     "groupId": "cc8cd6fe-292a-4126-8446-5f2cfeb69d5a"
     }
    },
    "grouping": {
-    "e960ca6b-e429-4cfd-a4d1-406ca9e3fbec": {
+    "0325deee-1547-45e2-a8db-ca6dd299a165": {
      "title": "Lydkvalitet",
-     "id": "e960ca6b-e429-4cfd-a4d1-406ca9e3fbec",
+     "id": "0325deee-1547-45e2-a8db-ca6dd299a165",
      "references": [
       "007a8f83-ec1c-41e1-8250-a27dcc232f25",
       "2b3a4ec1-df0a-4e96-9b96-98230d543079",
@@ -293,14 +293,12 @@
       "1ff06507-8ff7-4481-9f68-c8c352108e47",
       "cd8367fc-9682-44c2-9439-20a828d1e13d",
       "0552855d-38b2-4ba5-8395-b00b8d076e3a",
-      "e85b1591-0f45-491c-971b-77555bd020d1",
-      "1b2f74ea-dd9f-415f-945d-075ebe1ed8e2",
       "de0d58fa-51ed-45e1-89a0-196e713a710e"
      ]
     },
-    "d6f32d4a-e032-4a0d-a90b-5a45188e363c": {
+    "c1283726-2397-4add-9481-8e902924e810": {
      "title": "Holdbarhed",
-     "id": "d6f32d4a-e032-4a0d-a90b-5a45188e363c",
+     "id": "c1283726-2397-4add-9481-8e902924e810",
      "references": [
       "747a09f3-2d69-4c84-bd63-497e70b720e3",
       "d683f7e7-7bba-4947-8659-706725d585ed",
@@ -309,9 +307,9 @@
       "56c1160d-1765-483a-be48-41970185390f"
      ]
     },
-    "03d16456-aecd-474d-a19f-f92ad0ced897": {
-     "title": "Opkald og mikrofon",
-     "id": "03d16456-aecd-474d-a19f-f92ad0ced897",
+    "aabe1bdf-8c64-47dd-98fc-ece6080491c1": {
+     "title": "Samtalekvalitet og mikrofon",
+     "id": "aabe1bdf-8c64-47dd-98fc-ece6080491c1",
      "references": [
       "e97e34bc-047c-42d7-aeec-5983c7f670ca",
       "2deded41-c718-454a-a48b-0bed252280f2",
@@ -319,9 +317,9 @@
       "6ee8abf4-c614-4233-bed6-99adca9dfe47"
      ]
     },
-    "9b5b5093-5575-4fe6-b05b-7aa6834b261c": {
-     "title": "Komfort og pasform",
-     "id": "9b5b5093-5575-4fe6-b05b-7aa6834b261c",
+    "cc8cd6fe-292a-4126-8446-5f2cfeb69d5a": {
+     "title": "Pasform og komfort",
+     "id": "cc8cd6fe-292a-4126-8446-5f2cfeb69d5a",
      "references": [
       "f1e7f980-ddbf-4acb-a73d-2c361f7717f7",
       "e85b1591-0f45-491c-971b-77555bd020d1"
