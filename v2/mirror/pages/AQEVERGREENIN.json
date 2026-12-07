@@ -149,7 +149,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 78,
+     "availableQuantity": 77,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 13,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -303,11 +303,12 @@
      "productCode": "AQEVERGREENIN2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -381,11 +382,12 @@
      "productCode": "AQEVERGREENIN3"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -458,8 +460,8 @@
      "productCode": "AQEVERGREENIN5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
      "inventoryStatusType": "notInStockAtpDate"
@@ -790,55 +792,46 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQEVERGREENIN roses bredt som et velbygget kabel med god værdi for pengene samt ren, afbalanceret og engagerende lyd. Gengivelsen beskrives som ren, varm, rummelig og detaljeret, mens den solide konstruktion og det sikre greb giver tillid. De vigtigste forbehold gælder misvisende billeder af stik og et rapporteret brumproblem ved tilslutning af en pladespiller.",
+   "summary": "AQ Evergreen-kablerne roses bredt for varm, ren og rummelig lyd samt solid konstruktion og pålidelig ydeevne i hverdagen. Kablerne giver god værdi for pengene og en overbevisende lytteoplevelse med balancerede detaljer og en medrivende gengivelse. Enkelte kritikpunkter handler om misvisende stikfarver, en kort Y-splitter og brum i et pladespiller-setup.",
    "headlines": {
-    "neutral and clear sound": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som neutral, god, klar eller som en tydelig forbedring i forhold til standardkabler.",
-     "simpleTitle": "Neutral og klar lyd",
+    "warm, clean and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klar, neutral, varm og rummelig gengivelse med en behageligt naturlig præsentation.",
+     "simpleTitle": "Varm, ren og rummelig lyd",
      "bias": "positive",
-     "key": "neutral-clear-sound",
-     "groupId": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9"
+     "key": "sound_quality",
+     "groupId": "7b687d05-f380-4a9f-93ec-7fb645bf2adf"
     },
-    "solid, neatly finished construction": {
-     "sentimentAnalysis": "Kablet opfattes som solidt, pænt udført og sikkert siddende med et stærkt kvalitetsindtryk.",
+    "solid, well-finished construction": {
+     "sentimentAnalysis": "Kablet opleves som solidt, pænt udført og sikkert i brug.",
      "simpleTitle": "Solid og pænt udført konstruktion",
      "bias": "positive",
-     "key": "solid-neat-construction",
-     "groupId": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d"
+     "key": "build_quality",
+     "groupId": "050a7572-8a0c-4a38-bb98-b2cc41e1788c"
     },
-    "strong value for the price": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som prisvenligt og pengene værd, selv om en anmeldelse mener, at det burde følge med det tilhørende Bluesound-produkt.",
+    "good value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer prisen som attraktiv i forhold til den leverede kvalitet og lydoplevelse.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "strong-value",
-     "groupId": "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8"
+     "key": "value_for_money",
+     "groupId": "b3850d46-72cb-43c7-a1d1-900ea1b59476"
     },
-    "warm, spacious and detailed sound": {
-     "sentimentAnalysis": "Kablet roses for ren, varm, rummelig og afbalanceret gengivelse med tydeligere diskant og en fordybende rumfornemmelse.",
-     "simpleTitle": "Varm, rummelig og detaljeret lyd",
-     "bias": "positive",
-     "key": "warm-spacious-detailed-sound",
-     "groupId": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9"
-    },
-    "plug appearance disappoints": {
-     "sentimentAnalysis": "De faktiske mørke plastikhætter kritiseres, fordi website og emballage viser attraktive lysegrønne metalstik.",
-     "simpleTitle": "Stikkenes udseende skuffer",
+    "plug colour does not match the presentation": {
+     "sentimentAnalysis": "De viste lysegrønne metalstik kritiseres, fordi de leverede stik i stedet er mørke plastikstik.",
+     "simpleTitle": "Stikfarven matcher ikke præsentationen",
      "bias": "negative",
-     "key": "plug-appearance-disappoints",
-     "groupId": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d"
+     "key": "plug_appearance",
+     "groupId": "050a7572-8a0c-4a38-bb98-b2cc41e1788c"
     }
    },
    "grouping": {
-    "f840e919-5dac-42c2-8d86-d4e8fba1b5d9": {
+    "7b687d05-f380-4a9f-93ec-7fb645bf2adf": {
      "title": "Lydkvalitet",
-     "id": "f840e919-5dac-42c2-8d86-d4e8fba1b5d9",
+     "id": "7b687d05-f380-4a9f-93ec-7fb645bf2adf",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
-      "d46aee7f-1dc7-4cbd-a4c5-8e568ae4bb68",
       "6a7f2690-5e61-491f-ad35-8e2f9f9bad34",
-      "5fa29e30-ba07-428b-a79b-05053376eec5",
       "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
       "e95be396-9ce8-4439-bfac-4fff280ba1d7",
       "f12075ee-8207-471d-8cb3-8fcf8f8743c0",
@@ -846,46 +839,37 @@
       "861dd9a8-241c-4937-9aa7-1d6a35170d23"
      ]
     },
-    "ffdba593-a367-40d8-a9dc-3b2a4e74a53d": {
-     "title": "Konstruktion og design",
-     "id": "ffdba593-a367-40d8-a9dc-3b2a4e74a53d",
+    "050a7572-8a0c-4a38-bb98-b2cc41e1788c": {
+     "title": "Konstruktion og udseende",
+     "id": "050a7572-8a0c-4a38-bb98-b2cc41e1788c",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
-      "17ac1969-338b-4021-ba0e-16fe147aa15f",
-      "d4426b3c-8a8d-47b3-aa72-a17a64bc39a2",
-      "1ddb52e1-1662-4a13-ab60-b082974a0e26",
       "69bc3c73-6f68-42b9-ad4d-709ae424e418",
       "cda1577c-4698-4625-8729-7ee1b45499ae",
       "44f8e460-5208-4100-9585-b54177985171",
-      "30e85871-9ee0-4c1f-99a3-1108ee5a1b54",
-      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
-      "e95be396-9ce8-4439-bfac-4fff280ba1d7",
-      "f12075ee-8207-471d-8cb3-8fcf8f8743c0"
+      "76eea446-8c62-4db1-a39d-0b3f17ba3cde"
      ]
     },
-    "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8": {
+    "b3850d46-72cb-43c7-a1d1-900ea1b59476": {
      "title": "Værdi for pengene",
-     "id": "d39c2f15-6b0a-43ad-8a5e-6b2720fcd3f8",
+     "id": "b3850d46-72cb-43c7-a1d1-900ea1b59476",
      "references": [
-      "7eb882ed-c157-4ad7-ae6e-2d5336cc649e",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
       "23c1f521-5dfc-4f66-9689-771bfde147b5",
-      "69bc3c73-6f68-42b9-ad4d-709ae424e418",
-      "cda1577c-4698-4625-8729-7ee1b45499ae",
       "e95be396-9ce8-4439-bfac-4fff280ba1d7"
      ]
     }
    },
-   "rating": 4.82432432432432,
-   "count": 74,
-   "reviewCount": 32,
+   "rating": 4.82666666666667,
+   "count": 75,
+   "reviewCount": 33,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 9,
-    "5": 63
+    "5": 64
    }
   },
   "brandName": "AudioQuest",

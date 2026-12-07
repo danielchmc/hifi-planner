@@ -137,8 +137,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
-     "availableQuantity": 22,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 18,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -217,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 13,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -448,11 +448,12 @@
      "productCode": "AQGREYHOUNDSUB12,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -603,11 +604,11 @@
      "productCode": "AQGREYHOUNDSUB20,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -627,59 +628,58 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGREYHOUNDSUB er et slankt og diskret subwooferkabel, der forbinder pålideligt og leverer ren, defineret og punchy bas som et stærkt supplement til mange anlæg. Den nemme installation og fleksible føring gør kablet særligt praktisk at skjule langs vægge eller i paneler. Den samlede ydelse er meget tilfredsstillende til prisen, selv om lange kabeltræk lejlighedsvis kan give brum.",
+   "summary": "AQGREYHOUNDSUB er et særdeles effektivt subwooferkabel, der leverer ren, veldefineret og punchy bas og fungerer problemfrit med flere forskellige højttaler- og forstærkersystemer. Den slanke konstruktion gør installationen diskret og nem, også gennem rum og paneler. Samlet set er ydelsen fremragende til prisen, selv om lange kabeltræk i nogle opsætninger kan give brum.",
    "headlines": {
-    "clean, defined and powerful bass": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en transparent, defineret og punchy basgengivelse, der forbedrer samspillet i anlægget.",
-     "simpleTitle": "Ren, defineret og kraftfuld bas",
+    "clean, defined and punchy bass": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som transparent, veldefineret, meget god og særligt effektiv til at formidle bas.",
+     "simpleTitle": "Ren, veldefineret og punchy bas",
      "bias": "positive",
      "key": "sound",
-     "groupId": "9c9afcb7-1790-44bc-8751-c3d3cef40028"
+     "groupId": "1896f9f7-929f-4c57-81ff-359b9a52ec9a"
     },
-    "reliable connection for subwoofer systems": {
-     "sentimentAnalysis": "Kablet roses for at passe til og forbinde subwoofere korrekt i flere forskellige anlæg.",
-     "simpleTitle": "Pålidelig forbindelse til subwoofersystemer",
+    "works well across different systems": {
+     "sentimentAnalysis": "Kablet passer ifølge anmeldelserne til bestemte subwoofere og fungerer med flere kombinationer af højttalere og forstærkere.",
+     "simpleTitle": "Fungerer godt med forskellige systemer",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "33522cf3-cdc0-42a1-8561-efd04e0183df"
+     "groupId": "e9ed88bb-39fd-4a19-92b7-8a50c16c7d01"
     },
     "slim and easy to hide": {
-     "sentimentAnalysis": "Den tynde konstruktion værdsættes gentagne gange for diskret føring langs rummet og i paneler eller kabelkanaler.",
-     "simpleTitle": "Slankt og nemt at skjule",
+     "sentimentAnalysis": "Det tynde kabel er nemt at føre diskret rundt i rummet og gennem paneler eller kabelkanaler.",
+     "simpleTitle": "Tyndt kabel, der er nemt at skjule",
      "bias": "positive",
-     "key": "design",
-     "groupId": "b53a664c-b24a-4887-babe-096797077c8a"
+     "key": "installation",
+     "groupId": "53f50fda-c6ea-4044-ba5a-034261caa0d0"
     }
    },
    "grouping": {
-    "33522cf3-cdc0-42a1-8561-efd04e0183df": {
+    "1896f9f7-929f-4c57-81ff-359b9a52ec9a": {
+     "title": "Lydkvalitet",
+     "id": "1896f9f7-929f-4c57-81ff-359b9a52ec9a",
+     "references": [
+      "16be0f54-54c8-408f-928f-cb8b63bb9229",
+      "a18d1fa9-7d6c-401b-9e78-e907a4bfbf5a",
+      "cc1d2bbb-4272-4f0d-9749-799fe9df71c9",
+      "da7b85a8-bde1-4bb0-89fc-fdeefa5ca485",
+      "c0f26709-87c7-4b46-849d-3a3c78ad4d9c",
+      "ad903bf9-66d7-4345-924e-2343a4baae5e"
+     ]
+    },
+    "e9ed88bb-39fd-4a19-92b7-8a50c16c7d01": {
      "title": "Kompatibilitet og tilslutning",
-     "id": "33522cf3-cdc0-42a1-8561-efd04e0183df",
+     "id": "e9ed88bb-39fd-4a19-92b7-8a50c16c7d01",
      "references": [
       "c07664c0-3f15-4b3d-b8fd-fa95d4b72f41",
       "16be0f54-54c8-408f-928f-cb8b63bb9229",
       "da7b85a8-bde1-4bb0-89fc-fdeefa5ca485",
-      "5479466d-7232-4344-bc61-0f39a850d47a",
       "009a7a3b-f457-4ba3-8bde-604689744419",
       "d257f536-160c-42ec-bd7a-4a04baaa38d5"
      ]
     },
-    "9c9afcb7-1790-44bc-8751-c3d3cef40028": {
-     "title": "Lydkvalitet og bas",
-     "id": "9c9afcb7-1790-44bc-8751-c3d3cef40028",
+    "53f50fda-c6ea-4044-ba5a-034261caa0d0": {
+     "title": "Installation og fleksibilitet",
+     "id": "53f50fda-c6ea-4044-ba5a-034261caa0d0",
      "references": [
-      "16be0f54-54c8-408f-928f-cb8b63bb9229",
-      "a18d1fa9-7d6c-401b-9e78-e907a4bfbf5a",
-      "da7b85a8-bde1-4bb0-89fc-fdeefa5ca485",
-      "cc1d2bbb-4272-4f0d-9749-799fe9df71c9",
-      "c0f26709-87c7-4b46-849d-3a3c78ad4d9c"
-     ]
-    },
-    "b53a664c-b24a-4887-babe-096797077c8a": {
-     "title": "Kabeldesign og installation",
-     "id": "b53a664c-b24a-4887-babe-096797077c8a",
-     "references": [
-      "c0f26709-87c7-4b46-849d-3a3c78ad4d9c",
       "7b01bd4a-0ef1-4f26-b505-ee2d7309f97a",
       "ad903bf9-66d7-4345-924e-2343a4baae5e",
       "787cc78c-9395-47a1-b9f0-f89b9b8e88f3"

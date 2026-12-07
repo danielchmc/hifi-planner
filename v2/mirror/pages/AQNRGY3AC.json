@@ -189,7 +189,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 7,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -287,41 +287,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQNRGY3AC roses bredt for at give et renere, mere detaljeret, mere dynamisk og mere rummeligt lydbillede med strammere bas og en roligere baggrund. Byggekvalitet, afskærmning og egnethed til avanceret udstyr er også klare styrker, mens flere anmeldelser nævner, at kablet er ret stift. Et mindretal hører kun lille eller ingen forskel, men den samlede vurdering er meget begejstret: varm, slagkraftig og omsluttende lyd med stort potentiale som opgradering af anlægget.",
+   "summary": "AQ NRG-Y3 giver en varm, ren og slagkraftig gengivelse med tydeligere detaljer, bedre dynamik og et mere rummeligt, medrivende lydbillede. Bassen opleves ofte strammere og mere kontrolleret, mens diskanten bliver blødere og mindre skarp. Den solide konstruktion og gode afskærmning virker betryggende, selv om kablet kan være stift, og nogle anlæg næsten ikke afslører nogen hørbar forbedring.",
    "headlines": {
-    "strong construction and shielding": {
-     "sentimentAnalysis": "Anmeldelserne roser gentagne gange kvaliteten, den solide konstruktion, afskærmningen og det veludformede stik.",
-     "simpleTitle": "Robust konstruktion og god afskærmning",
-     "bias": "positive",
-     "key": "build_quality",
-     "groupId": "319fdc56-f48e-4ccd-b732-417e25e96232"
-    },
     "cleaner, more detailed and more dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klarere, renere, mere detaljeret og mere dynamisk gengivelse end med almindelige eller ældre strømkabler.",
+     "sentimentAnalysis": "Kablet roses bredt for renere, klarere, mere detaljeret og mere dynamisk lyd end standardkabler.",
      "simpleTitle": "Renere, mere detaljeret og mere dynamisk lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "e778f6fe-cc7b-47b6-bb0d-da0fb9999a60"
+     "key": "sound",
+     "groupId": "c447fed3-c213-4005-9e0f-58cfb114ecb0"
     },
-    "wider, deeper and more spacious soundstage": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver større bredde, dybde, rummelighed og en lyd, der fylder rummet.",
-     "simpleTitle": "Bredere, dybere og mere rummelig lydbillede",
+    "sturdy, well-made construction": {
+     "sentimentAnalysis": "Byggekvaliteten beskrives gentagne gange som solid, pålidelig og egnet til highend-udstyr.",
+     "simpleTitle": "Solid og veludført konstruktion",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "e778f6fe-cc7b-47b6-bb0d-da0fb9999a60"
+     "key": "build",
+     "groupId": "f36706a9-16db-49ef-9ada-38a38c468d27"
+    },
+    "more spacious presentation with tighter bass and smoother treble": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en bredere, dybere og mere rummelig scene samt bedre baskontrol og blødere diskant.",
+     "simpleTitle": "Mere rummelig gengivelse med strammere bas og blødere diskant",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "c447fed3-c213-4005-9e0f-58cfb114ecb0"
     },
     "audible improvement is not consistent": {
-     "sentimentAnalysis": "Nogle anmeldelser udtrykker usikkerhed eller rapporterer ingen tydeligt hørbar forbedring sammenlignet med et eksisterende kabel.",
+     "sentimentAnalysis": "Nogle anmeldelser nævner usikkerhed eller ingen umiddelbart hørbar forbedring sammenlignet med eksisterende strømkabler.",
      "simpleTitle": "Den hørbare forbedring er ikke konsekvent",
      "bias": "negative",
-     "key": "sound_quality",
-     "groupId": "e778f6fe-cc7b-47b6-bb0d-da0fb9999a60"
+     "key": "sound",
+     "groupId": "c447fed3-c213-4005-9e0f-58cfb114ecb0"
+    },
+    "good value for money": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som rimeligt prissat og pengene værd.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "ca024c7a-4947-402c-ad6c-993c545d0fc0"
     }
    },
    "grouping": {
-    "e778f6fe-cc7b-47b6-bb0d-da0fb9999a60": {
+    "c447fed3-c213-4005-9e0f-58cfb114ecb0": {
      "title": "Lydkvalitet",
-     "id": "e778f6fe-cc7b-47b6-bb0d-da0fb9999a60",
+     "id": "c447fed3-c213-4005-9e0f-58cfb114ecb0",
      "references": [
       "9c77ae41-942f-4ce7-83af-cd9930a7e351",
       "bc8bf896-6f6e-4c4d-8d83-eeb26d2d45c9",
@@ -334,7 +341,6 @@
       "836872fb-a580-4bfc-b87d-25a6f41e7508",
       "f4176a47-98f0-4e66-8adf-ca46c6764516",
       "26963e5e-caa4-41c9-89b1-2797173c9e9f",
-      "20139e10-3ae9-4524-a213-1e293a5d8b37",
       "7b91e5d7-36cb-4d80-a63c-d80cf428938d",
       "5837ef02-4033-4123-b1df-c180cfbdc2fa",
       "3144e44c-b28b-4841-91d1-be9d911b9ec9",
@@ -343,26 +349,31 @@
       "8b0215ce-1aeb-4857-97c0-a79f81e72d9b",
       "6a6d84ec-55db-42ca-9c81-d01aafb0bb07",
       "bd30582e-9d3b-496f-8fe3-ea3a0fa5042c",
-      "4eed19a4-d7ed-464a-af2c-06ab03dea14c",
-      "0dcf554e-fb53-497a-8f73-8197778b7075"
+      "0dcf554e-fb53-497a-8f73-8197778b7075",
+      "4eed19a4-d7ed-464a-af2c-06ab03dea14c"
      ]
     },
-    "319fdc56-f48e-4ccd-b732-417e25e96232": {
+    "f36706a9-16db-49ef-9ada-38a38c468d27": {
      "title": "Byggekvalitet",
-     "id": "319fdc56-f48e-4ccd-b732-417e25e96232",
+     "id": "f36706a9-16db-49ef-9ada-38a38c468d27",
      "references": [
       "cd165a64-ae39-4394-9a1f-f85529620c11",
       "9d20e42c-e960-4f74-89c7-0749dae7c2e0",
-      "e6311e68-bac2-4443-8aad-a081f25d2624",
-      "20139e10-3ae9-4524-a213-1e293a5d8b37",
       "ee2291e1-28a5-4fba-9354-a3137428029e",
       "52854fc2-f277-4f2f-aa7b-264c1950d003",
       "b053c151-b5f8-451d-9e58-8990307918e3",
-      "babb6c70-7cb7-44b0-bfb2-d1a612e12c26",
       "33b8f546-0899-4fc1-9d91-b7447bd1bf32",
       "989ed06b-f42e-47bf-9ef4-1a40d66000f4",
-      "718f2a91-f712-4538-a79d-27492c0a618d",
-      "0dcf554e-fb53-497a-8f73-8197778b7075"
+      "718f2a91-f712-4538-a79d-27492c0a618d"
+     ]
+    },
+    "ca024c7a-4947-402c-ad6c-993c545d0fc0": {
+     "title": "Værdi for pengene",
+     "id": "ca024c7a-4947-402c-ad6c-993c545d0fc0",
+     "references": [
+      "eb2d9228-dc62-491f-a956-a2a389836732",
+      "7b91e5d7-36cb-4d80-a63c-d80cf428938d",
+      "ee2291e1-28a5-4fba-9354-a3137428029e"
      ]
     }
    },

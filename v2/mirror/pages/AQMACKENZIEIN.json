@@ -140,11 +140,11 @@
      "productCode": "AQMACKENZIEIN0,5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -217,11 +217,11 @@
      "productCode": "AQMACKENZIEIN0,75"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -691,37 +691,38 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEIN bliver bredt rost som et førsteklasses RCA-kabel med ren, præcis og medrivende lyd. Kablet giver en tydelig hørbar forbedring, bedre definition og en mere overbevisende rumfornemmelse, med fyldige stemmer og instrumenter samt en varm og slagkraftig dybbas. Elegant forarbejdning og et eksklusivt udtryk fuldender en stærkt anbefalelsesværdig løsning.",
+   "summary": "AQMACKENZIEIN roses bredt som et RCA-kabel i høj kvalitet, der giver en tydeligt hørbar forbedring af et hi-fi-anlæg. Gengivelsen er varm, fyldig og medrivende, med dybere bas, større præcision, mere fyldige stemmer og instrumenter samt et mere tredimensionelt lydbillede. Den førsteklasses konstruktion og ydelse får prisen til at føles rimelig, trods et indledende mørkere og lavere indtryk i ét system.",
    "headlines": {
-    "clear, precise and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående lyden som fremragende, imponerende og rummelig.",
-     "simpleTitle": "Klar, præcis og medrivende lyd",
+    "high-quality, satisfying sound": {
+     "sentimentAnalysis": "Lyden beskrives konsekvent som fremragende, meget god eller blandt det bedste, man kan få fra et RCA-kabel.",
+     "simpleTitle": "Lyd i høj kvalitet",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "c1f92c30-9ca1-41ba-8da8-841ea23accfb"
+     "groupId": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905"
     },
-    "audible improvement and greater definition": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer en tydeligt hørbar opgradering med større præcision og en mere stabil, tredimensionel gengivelse.",
-     "simpleTitle": "Hørbar forbedring og større definition",
+    "clearly audible improvement": {
+     "sentimentAnalysis": "Kablet opleves som en markant og tydeligt hørbar forbedring i forhold til standard- eller tidligere RCA-kabler.",
+     "simpleTitle": "Tydeligt hørbar forbedring",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "c1f92c30-9ca1-41ba-8da8-841ea23accfb"
+     "groupId": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905"
     },
-    "premium cable construction": {
-     "sentimentAnalysis": "Kablet roses for et attraktivt udseende og solid forarbejdning.",
-     "simpleTitle": "Førsteklasses kabelforarbejdning",
+    "well-made cable": {
+     "sentimentAnalysis": "Kablet får positive kommentarer for sit flotte udseende og sin fremragende forarbejdning.",
+     "simpleTitle": "Velkonstrueret kabel",
      "bias": "positive",
      "key": "build-quality",
-     "groupId": "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0"
+     "groupId": "e3e5a9bb-ce8f-4792-9d82-3da976e2514c"
     }
    },
    "grouping": {
-    "c1f92c30-9ca1-41ba-8da8-841ea23accfb": {
+    "cec0d24a-3d8a-43de-bb0f-9684fb1c5905": {
      "title": "Lydkvalitet",
-     "id": "c1f92c30-9ca1-41ba-8da8-841ea23accfb",
+     "id": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905",
      "references": [
       "3a6ced73-7431-49fa-a2df-4cd306f07f2f",
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
+      "999c718b-4f40-49ec-86fd-4dfa91df106e",
       "032f2b16-162e-4a50-ac3f-29e436478956",
       "75f07582-a85f-4a08-bf68-51cdd6533fd2",
       "0425b082-08ed-4a94-80bb-b8babf10b968",
@@ -729,9 +730,9 @@
       "e227fd76-7521-414a-9c74-a28df3216811"
      ]
     },
-    "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0": {
+    "e3e5a9bb-ce8f-4792-9d82-3da976e2514c": {
      "title": "Byggekvalitet",
-     "id": "74ee1543-3d6b-491d-8fd4-d2d7720c6bb0",
+     "id": "e3e5a9bb-ce8f-4792-9d82-3da976e2514c",
      "references": [
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "43a1ae99-12bf-470b-8d81-9d101c825250"

@@ -142,34 +142,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AudioQuest PowerQuest 3 bliver generelt opfattet som et solidt og velbygget netfilter, der giver renere, roligere og mere kontrolleret lyd med større detaljegrad, dybde og åbenhed. Mange anmeldelser beskriver en tydelig forbedring af musikgengivelsen og i nogle opsætninger også et skarpere og mere tredimensionelt tv-billede. Overspændings- og lynbeskyttelsen giver ekstra tryghed, selv om én anmeldelse ikke oplevede nogen forbedring i forhold til en almindelig stikdåse og fandt placeringen af udtagene begrænset.",
+   "summary": "PowerQuest 3 roses bredt som et solidt og tryghedsskabende netfilter, der får mange anlæg til at lyde renere, roligere, mere detaljeret og mere rummeligt. Flere anmeldelser nævner også forbedret billedkvalitet og værdsætter beskyttelsen mod overspænding og lynnedslag. Et mindretal hører kun ringe eller ingen lydforbedring og finder antallet og placeringen af stik mindre overbevisende, men det samlede indtryk er stadig meget positivt.",
    "headlines": {
-    "cleaner, quieter and more controlled sound": {
-     "sentimentAnalysis": "Filteret roses gentagne gange for at reducere hårdhed og støj samt gøre gengivelsen roligere, renere og mere præcis.",
-     "simpleTitle": "Renere, roligere og mere kontrolleret lyd",
+    "cleaner, quieter and more detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klarere, roligere, mere kontrolleret og detaljeret gengivelse med mindre hårdhed og en roligere baggrund.",
+     "simpleTitle": "Renere, roligere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "cleaner-sound",
-     "groupId": "b764d29b-7058-4226-a9f9-eb6106961651"
+     "key": "sound-quality",
+     "groupId": "1d26279d-32c4-42ed-b49b-1659cb065988"
     },
-    "reassuring surge and lightning protection": {
-     "sentimentAnalysis": "Beskyttelsen mod overspænding og lyn værdsættes, fordi den får udstyret til at føles mere sikkert og giver tryghed.",
-     "simpleTitle": "Tryg overspændings- og lynbeskyttelse",
+    "solid construction and dependable operation": {
+     "sentimentAnalysis": "Produktet opfattes generelt som velbygget, solidt og pålideligt og leverer den forventede filtrering.",
+     "simpleTitle": "Solid konstruktion og pålidelig drift",
      "bias": "positive",
-     "key": "surge-safety",
-     "groupId": "ef6ea2a5-2c6a-4e26-8a5a-b91b1f38b45f"
+     "key": "build-quality",
+     "groupId": "1fe40f4c-b60c-4a33-b980-b5e712a65062"
     },
-    "more detail, openness and three-dimensional space": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver en mere åben og rummelig gengivelse med tydeligere mikrodeta ljer, større dybde og et bredere lydbillede.",
-     "simpleTitle": "Flere detaljer, åbenhed og tredimensionelt rum",
+    "more open and spacious presentation": {
+     "sentimentAnalysis": "Flere anmeldelser nævner et mere åbent lydbillede, tydeligere mikrodetaljer og en stærkere fornemmelse af dybde og musikalsk flow.",
+     "simpleTitle": "Mere åben og rummelig gengivelse",
      "bias": "positive",
-     "key": "detail-and-space",
-     "groupId": "b764d29b-7058-4226-a9f9-eb6106961651"
+     "key": "sound-quality",
+     "groupId": "1d26279d-32c4-42ed-b49b-1659cb065988"
+    },
+    "protection brings reassurance": {
+     "sentimentAnalysis": "Beskyttelse mod overspænding og lynnedslag giver gentagne gange tryghed og sikkerhed for det tilsluttede udstyr.",
+     "simpleTitle": "Beskyttelse giver tryghed",
+     "bias": "positive",
+     "key": "surge-protection",
+     "groupId": "665c1eed-4a5a-4e40-84ef-752beaaced74"
     }
    },
    "grouping": {
-    "b764d29b-7058-4226-a9f9-eb6106961651": {
+    "1d26279d-32c4-42ed-b49b-1659cb065988": {
      "title": "Lydkvalitet",
-     "id": "b764d29b-7058-4226-a9f9-eb6106961651",
+     "id": "1d26279d-32c4-42ed-b49b-1659cb065988",
      "references": [
       "47aafa77-916d-48d2-a587-b9e51c62ca3f",
       "510e78fc-f908-470b-be16-760e54045efb",
@@ -183,15 +190,25 @@
       "bc23fb14-587c-47d7-be40-989602650968",
       "365df42f-2a48-467f-8320-1a3c88292124",
       "109a902b-0d59-4a07-a471-f4b3a50edcb1",
-      "c5e2d916-af90-4501-b9f1-96110106cf57",
       "026632eb-4884-4e6f-91f7-2c4ae7c4f245",
       "abde2b2d-52df-4e59-b7b6-25720bd2e7d7",
       "dd77afab-6fca-4882-b8fd-733c37372b3d"
      ]
     },
-    "ef6ea2a5-2c6a-4e26-8a5a-b91b1f38b45f": {
+    "1fe40f4c-b60c-4a33-b980-b5e712a65062": {
+     "title": "Byggekvalitet",
+     "id": "1fe40f4c-b60c-4a33-b980-b5e712a65062",
+     "references": [
+      "97b2f3a0-0424-41e5-84f0-24c5a5c9516d",
+      "8dd65931-f1bb-4781-9b70-0bb179ea91e3",
+      "f4011706-03c6-4d97-9de5-7071b1faf575",
+      "64de48eb-a2fc-4c2d-9817-fbb9b82bc66b",
+      "ba89ccd2-ec3d-4e66-868d-d4a03d73426b"
+     ]
+    },
+    "665c1eed-4a5a-4e40-84ef-752beaaced74": {
      "title": "Overspændingsbeskyttelse",
-     "id": "ef6ea2a5-2c6a-4e26-8a5a-b91b1f38b45f",
+     "id": "665c1eed-4a5a-4e40-84ef-752beaaced74",
      "references": [
       "c8ef429e-0816-45ae-bce5-5f202e16089d",
       "97b2f3a0-0424-41e5-84f0-24c5a5c9516d",

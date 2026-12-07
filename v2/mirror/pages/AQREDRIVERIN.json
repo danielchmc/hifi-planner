@@ -74,10 +74,10 @@
    "id": 69913
   },
   "stockItemAlternative": {
-   "save": "600,-",
+   "save": "400,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=AQREDRIVERIN",
-   "availableQuantity": 2,
-   "lowestPrice": "1.499,-"
+   "availableQuantity": 1,
+   "lowestPrice": "1.799,-"
   },
   "variants": [
    {
@@ -144,7 +144,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 17,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -218,12 +218,11 @@
      "productCode": "AQREDRIVERIN1,5"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -296,8 +295,8 @@
      "productCode": "AQREDRIVERIN2,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
      "inventoryStatusType": "notInStockAtpDate"
@@ -602,48 +601,34 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQREDRIVERIN roses som et kabel af høj kvalitet, der leverer en klar, ren og meget detaljeret lyd og ofte giver en varm, punchy og medrivende forbedring i forhold til billigere eller ældre kabler. Den transparente signaloverførsel og de hørbare forbedringer gør produktet til en entusiastisk anbefaling til mange anlæg. Sammenligninger på tværs af prisklasser er begrænsede, og den høje pris er stadig en overvejelse, men den samlede tilfredshed er særdeles høj.",
+   "summary": "AQ Red River leverer en markant ren, klar og omsluttende lydmæssig opgradering i forhold til billigere eller ældre signalkabler. Musikken får mere punch, detaljer og transparens, så flere lyttere hører nuancer, der tidligere gik ubemærket hen. Kablet anses generelt for at være af høj kvalitet og værd at anbefale, selv om den høje pris og få direkte sammenligninger dæmper den absolutte sikkerhed.",
    "headlines": {
-    "clear, detailed sound with more audible information": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, ren, detaljeret og meget afslørende.",
-     "simpleTitle": "Klar og detaljeret lyd med flere hørbare informationer",
-     "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "9982af43-5c8b-4edf-86dd-ccfe4092e49a"
-    },
-    "major upgrade over cheaper or older cables": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en markant forbedring i forhold til tidligere, billigere eller ringere kabler.",
-     "simpleTitle": "Stor opgradering i forhold til billigere eller ældre kabler",
+    "a major upgrade over cheaper or older cables": {
+     "sentimentAnalysis": "Anmelderne beskriver en tydeligt hørbar forbedring i forhold til ringere, billigere eller ældre signalkabler; de stærkeste sammenligninger kalder forskellen ekstrem eller enorm.",
+     "simpleTitle": "En markant opgradering i forhold til billigere eller ældre kabler",
      "bias": "positive",
      "key": "sound-upgrade",
-     "groupId": "9982af43-5c8b-4edf-86dd-ccfe4092e49a"
+     "groupId": "6c04b047-a507-4f4d-a6d3-49f203f00cf0"
+    },
+    "clean, clear and highly revealing sound": {
+     "sentimentAnalysis": "Flere anmeldelser roser den klare, rene og meget gode lyd samt flere detaljer og tidligere uhørte musikalske informationer.",
+     "simpleTitle": "Ren, klar og meget detaljeret lyd",
+     "bias": "positive",
+     "key": "clear-detailed-sound",
+     "groupId": "6c04b047-a507-4f4d-a6d3-49f203f00cf0"
     },
     "high-quality construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende kablet som velbygget og af høj kvalitet.",
-     "simpleTitle": "Konstruktion i høj kvalitet",
+     "sentimentAnalysis": "Både korte og detaljerede anmeldelser beskriver kablet som værende af høj kvalitet, og én sammenligning fremhæver den særligt førsteklasses udførelse.",
+     "simpleTitle": "Høj kvalitet",
      "bias": "positive",
-     "key": "premium-build",
-     "groupId": "8d001342-b9a5-40f0-8cf9-67bacd724962"
-    },
-    "limited comparative evidence and premium pricing": {
-     "sentimentAnalysis": "Nogle anmeldelser bemærker, at kablet ikke blev sammenlignet med alternativer i samme prisklasse, samtidig med at den høje pris anerkendes.",
-     "simpleTitle": "Begrænsede sammenligninger og høj pris",
-     "bias": "meh",
-     "key": "limited-comparison",
-     "groupId": "26a2eda0-8fe7-4c53-8d8a-b6888fb98dd8"
-    },
-    "neutral, transparent signal transfer": {
-     "sentimentAnalysis": "Kablet værdsættes for at overføre signalet rent uden selv at gøre opmærksom på sig selv.",
-     "simpleTitle": "Neutral og transparent signaloverførsel",
-     "bias": "positive",
-     "key": "transparent-transfer",
-     "groupId": "9982af43-5c8b-4edf-86dd-ccfe4092e49a"
+     "key": "high-quality-product",
+     "groupId": "cf3f62b1-1e36-4f3d-895d-75bf77f5ee07"
     }
    },
    "grouping": {
-    "9982af43-5c8b-4edf-86dd-ccfe4092e49a": {
+    "6c04b047-a507-4f4d-a6d3-49f203f00cf0": {
      "title": "Lydkvalitet",
-     "id": "9982af43-5c8b-4edf-86dd-ccfe4092e49a",
+     "id": "6c04b047-a507-4f4d-a6d3-49f203f00cf0",
      "references": [
       "e338d8b7-307d-4498-b500-b48afb7ac344",
       "bc13e595-5759-4004-b6a2-c5556665d873",
@@ -657,21 +642,13 @@
       "c459de9d-1a7f-435b-8552-a31573e675b2"
      ]
     },
-    "8d001342-b9a5-40f0-8cf9-67bacd724962": {
-     "title": "Byggekvalitet",
-     "id": "8d001342-b9a5-40f0-8cf9-67bacd724962",
+    "cf3f62b1-1e36-4f3d-895d-75bf77f5ee07": {
+     "title": "Produktkvalitet",
+     "id": "cf3f62b1-1e36-4f3d-895d-75bf77f5ee07",
      "references": [
       "7820b831-1774-43ac-b780-dff49fd1795c",
+      "c23f7262-292b-483b-981c-881ae6a00daa",
       "93abc861-0dad-4e88-937d-e2cf9610e892",
-      "a656bd42-c11d-44c4-ad51-73fd7e520866"
-     ]
-    },
-    "26a2eda0-8fe7-4c53-8d8a-b6888fb98dd8": {
-     "title": "Sammenligninger og værdi",
-     "id": "26a2eda0-8fe7-4c53-8d8a-b6888fb98dd8",
-     "references": [
-      "5edfe9a4-8c0f-4ee0-ba3b-e40f62a0587e",
-      "29976484-3c99-4aa0-9e3d-43bf613a050a",
       "a656bd42-c11d-44c4-ad51-73fd7e520866"
      ]
     }

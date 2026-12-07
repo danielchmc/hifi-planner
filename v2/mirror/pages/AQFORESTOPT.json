@@ -149,7 +149,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 53,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 85,
+     "availableQuantity": 81,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -307,7 +307,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 4,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -638,76 +638,86 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQFORESTOPT betragtes generelt som et pålideligt optisk kabel i god kvalitet, der leverer klare, detaljerede og støjfri forbindelser. Kablet er nemt at bruge, fungerer stabilt med tv og lydudstyr og giver god værdi, selv om nogle synes, at prisen er høj. Lydgengivelsen roses overvejende for at være klar og imponerende, selv om den hørbare forbedring sammenlignet med billigere kabler ikke altid opleves som markant.",
+   "summary": "AQFORESTOPT betragtes generelt som et pålideligt optisk kabel i god kvalitet, der leverer stabile, fejlfri forbindelser og klar, detaljeret lyd. Kablet giver god værdi for pengene, selv om nogle synes, at prisen er høj, og flere lyttere ikke kan høre nogen væsentlig forskel fra billigere kabler. Den samlede ydeevne roses som varm, ren og kraftfuld, med enkelte problemer på grund af et defekt første eksemplar og forsinket levering.",
    "headlines": {
-    "reliable, interference-free connections": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gentagne gange kablet som driftssikkert, nemt at tilslutte og fri for forbindelsesproblemer eller forstyrrelser.",
-     "simpleTitle": "Pålidelige, støjfri forbindelser",
-     "bias": "positive",
-     "key": "connection",
-     "groupId": "73d1ea8a-538f-44cd-9432-0ec791862afe"
-    },
-    "strong value for money": {
-     "sentimentAnalysis": "Flere anmeldelser roser kablet som billigt og rimeligt prissat samt som et alternativ, der den samme opgave som langt dyrere kabler løser.",
+    "good value for money": {
+     "sentimentAnalysis": "Flere anmeldelser roser kablet som prisvenligt og fair prissat samt som et godt alternativ til dyre premiumkabler.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "6d7c72f9-1041-4587-874c-315c61843300"
+     "key": "quality-value",
+     "groupId": "9215fafb-ee67-456a-a9b3-ce2f1efddfd3"
     },
-    "clear and detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne forbinder kablet med krystalklar, detaljeret lyd i god kvalitet.",
-     "simpleTitle": "Klar og detaljeret lyd",
+    "stable, fault-free connections": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende et kabel, der er nemt at tilslutte og fungerer pålideligt uden udfald eller forbindelsesfejl.",
+     "simpleTitle": "Stabile, fejlfri forbindelser",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "2b3e0353-c954-46ce-87f1-1ec79b59b263"
+     "key": "connection",
+     "groupId": "4b5a3f38-4110-44b6-821f-24c8fac4fc61"
+    },
+    "clear, detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne forbinder kablet med krystalklar, detaljeret og en smule forbedret lydgengivelse.",
+     "simpleTitle": "Klar, detaljeret lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "3ede1210-91dc-4e1d-9a89-e4a0238566a9"
+    },
+    "no audible difference from cheaper cables": {
+     "sentimentAnalysis": "Nogle anmeldelser er ikke overbeviste om, at kablet giver en tydeligt hørbar forbedring i forhold til billigere alternativer.",
+     "simpleTitle": "Ingen hørbar forskel fra billigere kabler",
+     "bias": "negative",
+     "key": "sound-quality",
+     "groupId": "3ede1210-91dc-4e1d-9a89-e4a0238566a9"
     }
    },
    "grouping": {
-    "73d1ea8a-538f-44cd-9432-0ec791862afe": {
-     "title": "Forbindelsesikkerhed",
-     "id": "73d1ea8a-538f-44cd-9432-0ec791862afe",
+    "4b5a3f38-4110-44b6-821f-24c8fac4fc61": {
+     "title": "Forbindelse og pålidelighed",
+     "id": "4b5a3f38-4110-44b6-821f-24c8fac4fc61",
      "references": [
-      "90b12c33-16ff-47d5-a9d7-3a34a723fda4",
-      "cbbb0f1d-00c0-4b34-817b-0b22d603c2f4",
-      "5a86c42a-6f39-41c3-858d-dccef740be56",
+      "88192639-43d8-4656-a4f1-15d1740b4bc7",
       "b2a1d616-52da-41c7-a02d-cc471e06b40e",
       "ce4910a3-f15c-43bd-ba46-8e72d94a0d03",
       "326daff6-f0ae-4899-ba73-83ba088fb2ac",
       "a4ae83bc-e3d3-4f11-bb80-21014fc5126f",
       "54f5a78e-ceaa-40dd-9b15-f28a0eb44c47",
-      "94bd4395-54ce-4c0a-89ac-26a988884f80",
       "16f8d763-a189-40dc-a033-0b70aae72f65",
       "ec81d90e-4ba1-43ae-ba32-596895ab4a5a",
       "f71acdc2-6ea6-4d64-b347-e914ef72e297",
       "996beba9-05b3-4225-b8af-18381d26b12b",
-      "a05f75c8-abcc-497c-93e4-b31b2771ab27",
-      "cae9db9b-2ecc-4267-86ac-001796f80820",
+      "514a6c50-2b62-43ee-8ab9-5f0170ff82b5",
+      "2a5d04f3-00b2-4a8c-85c2-d52d54c83c47",
       "f079188f-4a7f-4a52-9618-1ad425ff8cd0"
      ]
     },
-    "6d7c72f9-1041-4587-874c-315c61843300": {
-     "title": "Pris og værdi",
-     "id": "6d7c72f9-1041-4587-874c-315c61843300",
+    "9215fafb-ee67-456a-a9b3-ce2f1efddfd3": {
+     "title": "Byggekvalitet og værdi",
+     "id": "9215fafb-ee67-456a-a9b3-ce2f1efddfd3",
      "references": [
       "938ad1b0-009d-4f0a-bcd6-a9d4cc24142c",
       "834f4dc3-3b5c-4627-b7f2-20c3c532c275",
       "cae2998a-61e8-4e62-859d-4b9ea24f8aeb",
+      "9ef109b4-02ca-4455-a221-ce159ffb93d7",
+      "542b2443-7472-4f7f-b716-306e33244625",
       "08c0cc8c-a243-484d-9b0e-53f0074ca1ea",
+      "5f55528a-1065-4692-addb-1d8ec170fc58",
+      "0e2a94b6-e615-4a3d-a9f7-64696f44ebf8",
       "f686813d-4963-4cf8-8280-2e790f1c17ad",
       "a05f75c8-abcc-497c-93e4-b31b2771ab27",
-      "2e4c100d-2c06-41b0-9c23-f492c325fe11"
+      "5cd1c352-4df3-4977-85ff-7d4c318e6504",
+      "2e4c100d-2c06-41b0-9c23-f492c325fe11",
+      "9696f701-c561-4ef1-82d0-f8961c1d95d5"
      ]
     },
-    "2b3e0353-c954-46ce-87f1-1ec79b59b263": {
+    "3ede1210-91dc-4e1d-9a89-e4a0238566a9": {
      "title": "Lydkvalitet",
-     "id": "2b3e0353-c954-46ce-87f1-1ec79b59b263",
+     "id": "3ede1210-91dc-4e1d-9a89-e4a0238566a9",
      "references": [
       "8a22422b-26fb-443c-8dc6-0c87a5019cfd",
       "c9acff4c-4372-498e-beda-6f03ab8b8980",
       "5f55528a-1065-4692-addb-1d8ec170fc58",
-      "2a5d04f3-00b2-4a8c-85c2-d52d54c83c47",
+      "f686813d-4963-4cf8-8280-2e790f1c17ad",
       "854013b0-bcfa-439f-9c7c-6749aa674970",
-      "f686813d-4963-4cf8-8280-2e790f1c17ad"
+      "88fc7419-f765-4590-a473-92ebba0488eb"
      ]
     }
    },

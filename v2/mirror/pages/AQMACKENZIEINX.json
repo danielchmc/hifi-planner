@@ -20,7 +20,7 @@
   "gallery": [
    "eec4ee25-1c87-402c-860d-b9bbb68ba815"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 129353,
@@ -133,11 +133,12 @@
      "productCode": "AQMACKENZIEIN0,75X"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -466,47 +467,47 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEINX-kabler roses for solid konstruktion, flot finish og behagelig lyd. Gengivelsen beskrives som klar, punchy og mere engagerende end RCA, mens balancerede forbindelser giver en strammere bas og et bredere, mere immersivt lydbillede. En gennemført opgradering med en let varm klang til et seriøst hi-fi-anlæg.",
+   "summary": "AQMACKENZIEINX er et smukt udført og solidt bygget kabel med varm, detaljeret og punchy lyd. Kablet giver et tydeligt løft i forhold til RCA-forbindelser, mens balanceret drift tilfører strammere bas, et bredere lydbillede og ekstra niveau. Den gennemførte konstruktion og medrivende gengivelse gør kablet til en overbevisende opgradering af et seriøst musikanlæg.",
    "headlines": {
-    "solid, polished construction": {
-     "sentimentAnalysis": "Konstruktion og finish vurderes entydigt positivt, og kablerne fremstår robuste, flotte og gennemførte.",
-     "simpleTitle": "Solid og gennemført konstruktion",
+    "premium construction and finish": {
+     "sentimentAnalysis": "Kablet roses gentagne gange for at være solidt, smukt udført og pænt færdiggjort.",
+     "simpleTitle": "Førsteklasses konstruktion og finish",
      "bias": "positive",
      "key": "build-quality",
-     "groupId": "90918dd2-37a3-44dc-844d-aba2fb3bc9dc"
+     "groupId": "d539b97f-bc43-4218-9bfe-8aa8ef34ad49"
     },
-    "clear, punchy sound": {
-     "sentimentAnalysis": "Kablerne beskrives konsekvent som vellydende, levende og af høj kvalitet.",
-     "simpleTitle": "Klar og punchy lyd",
+    "warm, punchy and engaging sound": {
+     "sentimentAnalysis": "Lyden beskrives konsekvent som fremragende, mens balanceret drift tilfører strammere bas og et bredere lydbillede.",
+     "simpleTitle": "Varm, punchy og engagerende lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "bb56d6a1-f400-4b10-ab8d-88e4e3ba374f"
+     "groupId": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd"
     },
-    "more engaging than RCA": {
-     "sentimentAnalysis": "Det balancerede kabel forbindes med en tydeligt hørbar forbedring i forhold til RCA, herunder mere slagkraft og en større rumfornemmelse.",
-     "simpleTitle": "Mere engagerende end RCA",
+    "clear improvement over RCA": {
+     "sentimentAnalysis": "Den balancerede forbindelse beskrives som en tydeligt hørbar opgradering i forhold til RCA med ekstra niveau og forbedret gengivelse.",
+     "simpleTitle": "Tydelig forbedring i forhold til RCA",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "bb56d6a1-f400-4b10-ab8d-88e4e3ba374f"
+     "groupId": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd"
     }
    },
    "grouping": {
-    "bb56d6a1-f400-4b10-ab8d-88e4e3ba374f": {
-     "title": "Lydkvalitet",
-     "id": "bb56d6a1-f400-4b10-ab8d-88e4e3ba374f",
+    "d539b97f-bc43-4218-9bfe-8aa8ef34ad49": {
+     "title": "Byggekvalitet",
+     "id": "d539b97f-bc43-4218-9bfe-8aa8ef34ad49",
      "references": [
-      "d7626d95-b101-467f-9841-0836f64aae2a",
-      "9791e812-9cdf-4f41-a363-d60e9497a0de",
+      "962c5b68-d9f1-4c83-962c-ec0d5c521c3d",
+      "9d92615e-fa7b-4854-b9cc-705728d2590d",
       "6ad7d3e8-8129-413d-8aea-0e05d6e8f21a",
       "40abcfef-5a5d-4aeb-8181-286ef29cc0f1"
      ]
     },
-    "90918dd2-37a3-44dc-844d-aba2fb3bc9dc": {
-     "title": "Byggekvalitet",
-     "id": "90918dd2-37a3-44dc-844d-aba2fb3bc9dc",
+    "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd": {
+     "title": "Lydkvalitet",
+     "id": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd",
      "references": [
-      "962c5b68-d9f1-4c83-962c-ec0d5c521c3d",
-      "9d92615e-fa7b-4854-b9cc-705728d2590d",
+      "d7626d95-b101-467f-9841-0836f64aae2a",
+      "9791e812-9cdf-4f41-a363-d60e9497a0de",
       "6ad7d3e8-8129-413d-8aea-0e05d6e8f21a",
       "40abcfef-5a5d-4aeb-8181-286ef29cc0f1"
      ]

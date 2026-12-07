@@ -113,8 +113,8 @@
      "productCode": "AQEVERGREENMJ0,6"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 25. april",
-     "deliveryDate": "2027-04-25T00:00:00Z",
+     "description": "Forventes på lager lørdag den 13. februar",
+     "deliveryDate": "2027-02-13T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
      "inventoryStatusType": "notInStockAtpDate"
@@ -191,11 +191,12 @@
      "productCode": "AQEVERGREENMJ3,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -269,11 +270,12 @@
      "productCode": "AQEVERGREENMJ5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -346,10 +348,10 @@
      "productCode": "AQEVERGREENMJ8,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

@@ -34,17 +34,17 @@
     "DALIIO12",
     "BWPX7S2E",
     "BWPX8",
-    "AUDLCD2CLASSICCB",
-    "AUDMAXWELLPS",
-    "AUDMAXWELLX",
-    "SENMOMENTUM4",
     "SENHD560S",
     "SENHD660S2",
     "SENHD800S",
     "SENHD820S",
-    "AIATMA2MOWL",
     "BOHX",
-    "BOH100"
+    "BOH100",
+    "AUDLCD2CLASSICCB",
+    "AUDMAXWELLPS",
+    "AUDMAXWELLX",
+    "SENMOMENTUM4",
+    "AIATMA2MOWL"
    ],
    "isOutlet": "false"
   },
@@ -116,8 +116,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 49,
+     "numberOfStoresExperience": 7,
+     "availableQuantity": 34,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -147,64 +147,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQ Perch er et solidt, tungt og vellavet hovedtelefonstativ med et rent, moderne udtryk, der passer smukt til mange hovedtelefoner. Stabilitet og praktisk anvendelse roses bredt, mens pasformen er fremragende til nogle modeller, men ikke helt overbevisende til andre, især B&W PX8. Samlet set giver stativet et varmt indtryk af kvalitet, pålidelig støtte og elegant præsentation, selv om overfladen kan virke enkel, og prisen er forholdsvis høj.",
+   "summary": "AQ Perch 1 er et solidt, tungt og vellavet hovedtelefonstativ, som opbevarer hovedtelefoner sikkert og præsenterer dem elegant. Det rene, moderne design passer særligt godt til mange hovedtelefoner, selv om æstetikken er subjektiv, og pasformen ikke er universel, da nogle hovedbøjler ikke ligger helt perfekt. Samlet giver stativet et varmt, eksklusivt og diskret førsteklasses indtryk med kraftig stabilitet og en medrivende præsentation.",
    "headlines": {
-    "heavy, stable construction": {
-     "sentimentAnalysis": "Vægten og den solide konstruktion giver sikker og pålidelig opbevaring af hovedtelefoner.",
-     "simpleTitle": "Tung og stabil konstruktion",
+    "heavy and highly stable construction": {
+     "sentimentAnalysis": "Stativet roses gentagne gange for at være tungt, solidt, stabilt og holdbart.",
+     "simpleTitle": "Tung og meget stabil konstruktion",
      "bias": "positive",
-     "key": "stability_build",
-     "groupId": "29396265-ab89-4589-b479-1f7d8b2c613e"
+     "key": "stability-build",
+     "groupId": "153c1764-43db-4dae-b8de-1fafd1c77995"
     },
-    "elegant, modern design": {
-     "sentimentAnalysis": "Det rene og stilfulde udseende passer godt til hovedtelefoner og moderne omgivelser.",
-     "simpleTitle": "Elegant, moderne design",
+    "clean, modern design complements headphones": {
+     "sentimentAnalysis": "Det diskrete, stilfulde og moderne udseende ses som et godt supplement til hovedtelefonerne.",
+     "simpleTitle": "Rent, moderne design fremhæver hovedtelefonerne",
      "bias": "positive",
-     "key": "design_appearance",
-     "groupId": "e5c7df2d-1580-4e3e-ae7c-1c18e066433c"
+     "key": "design-appearance",
+     "groupId": "d89fd1d9-194a-4a2a-80d9-81f469ba655d"
     },
-    "plain or less fashionable finish": {
-     "sentimentAnalysis": "Nogle beskrivelser finder overfladen praktisk, men visuelt enkel frem for moderigtig.",
-     "simpleTitle": "Enkel eller mindre moderigtig finish",
+    "appearance can feel plain or unfashionable": {
+     "sentimentAnalysis": "En minoritet finder overfladen kedelig og designet ikke særligt moderne.",
+     "simpleTitle": "Udseendet kan virke enkelt eller umoderne",
      "bias": "negative",
-     "key": "design_appearance",
-     "groupId": "e5c7df2d-1580-4e3e-ae7c-1c18e066433c"
+     "key": "design-appearance",
+     "groupId": "d89fd1d9-194a-4a2a-80d9-81f469ba655d"
     },
-    "excellent fit for some headphones": {
-     "sentimentAnalysis": "Stativet passer meget godt til udvalgte hovedtelefonmodeller og præsenterer dem flot.",
+    "fit is excellent for some headphones": {
+     "sentimentAnalysis": "Flere hovedtelefoner siges at sidde særligt godt og se godt ud på stativet.",
      "simpleTitle": "Fremragende pasform til nogle hovedtelefoner",
      "bias": "positive",
-     "key": "fit_compatibility",
-     "groupId": "1ec565b6-f27b-44b6-a17e-b5eef2eaefc1"
+     "key": "headphone-fit",
+     "groupId": "be1d1e61-6472-4e4b-ba02-c25a5db9088f"
     },
-    "fit is not universal": {
-     "sentimentAnalysis": "Stativet passer ikke lige godt til alle hovedtelefonformer, og B&W PX8 passer ikke perfekt.",
-     "simpleTitle": "Pasformen er ikke universel",
+    "headband fit is not universal": {
+     "sentimentAnalysis": "Nogle hovedbøjler, især B&W PX8-eksemplerne, følger ikke stativets kurve perfekt.",
+     "simpleTitle": "Pasformen til hovedbøjler er ikke universel",
      "bias": "negative",
-     "key": "fit_compatibility",
-     "groupId": "1ec565b6-f27b-44b6-a17e-b5eef2eaefc1"
+     "key": "headphone-fit",
+     "groupId": "be1d1e61-6472-4e4b-ba02-c25a5db9088f"
     }
    },
    "grouping": {
-    "e5c7df2d-1580-4e3e-ae7c-1c18e066433c": {
-     "title": "Design og udseende",
-     "id": "e5c7df2d-1580-4e3e-ae7c-1c18e066433c",
-     "references": [
-      "33151bf8-b343-43d8-9dee-d279e7a60682",
-      "d28a9c65-438c-4c50-9cd4-7351016696eb",
-      "35e41fb1-12ab-428f-868b-0699a230eda9",
-      "da412bb7-0544-4948-9e31-b34b8062a615",
-      "dac76764-a12a-4177-bf00-0f378c7970c8",
-      "6c2fe5e8-3f76-4111-9f82-f448afaa2bb9",
-      "63a3cba8-cc7f-4fd9-b4e1-3d992a8bff17",
-      "db49055d-db8f-47a7-883f-4eb5831eb76f",
-      "d6797da7-e49a-477a-9637-451091ce6c0a",
-      "3459f713-157f-4c38-9ff8-5675ddad55d5"
-     ]
-    },
-    "29396265-ab89-4589-b479-1f7d8b2c613e": {
+    "153c1764-43db-4dae-b8de-1fafd1c77995": {
      "title": "Stabilitet og byggekvalitet",
-     "id": "29396265-ab89-4589-b479-1f7d8b2c613e",
+     "id": "153c1764-43db-4dae-b8de-1fafd1c77995",
      "references": [
       "33151bf8-b343-43d8-9dee-d279e7a60682",
       "b3774321-3acd-4599-9c06-16907b22a52a",
@@ -217,9 +201,24 @@
       "6611cfd0-5080-418a-8186-8c906d529309"
      ]
     },
-    "1ec565b6-f27b-44b6-a17e-b5eef2eaefc1": {
+    "d89fd1d9-194a-4a2a-80d9-81f469ba655d": {
+     "title": "Design og udseende",
+     "id": "d89fd1d9-194a-4a2a-80d9-81f469ba655d",
+     "references": [
+      "33151bf8-b343-43d8-9dee-d279e7a60682",
+      "d28a9c65-438c-4c50-9cd4-7351016696eb",
+      "da412bb7-0544-4948-9e31-b34b8062a615",
+      "dac76764-a12a-4177-bf00-0f378c7970c8",
+      "6c2fe5e8-3f76-4111-9f82-f448afaa2bb9",
+      "63a3cba8-cc7f-4fd9-b4e1-3d992a8bff17",
+      "db49055d-db8f-47a7-883f-4eb5831eb76f",
+      "d6797da7-e49a-477a-9637-451091ce6c0a",
+      "3459f713-157f-4c38-9ff8-5675ddad55d5"
+     ]
+    },
+    "be1d1e61-6472-4e4b-ba02-c25a5db9088f": {
      "title": "Pasform og kompatibilitet",
-     "id": "1ec565b6-f27b-44b6-a17e-b5eef2eaefc1",
+     "id": "be1d1e61-6472-4e4b-ba02-c25a5db9088f",
      "references": [
       "913840c4-a9de-4611-99b5-ae96cc0d5920",
       "bad17e4f-7845-4323-ada7-954288602bf3",

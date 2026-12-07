@@ -204,7 +204,7 @@
     },
     "inventoryStatus": {
      "inStock": true,
-     "description": "På lager. Leveringstid 4-5 hverdage",
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
      "availableQuantity": 50,
@@ -225,46 +225,61 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET22SC leverer en varm, kraftfuld og mere omsluttende gengivelse i mange anlæg med forbedret bas, flere detaljer samt større bredde og dybde. Byggekvaliteten og den generelle kabelkvalitet får overvejende ros, mens bi-wire-designet værdsættes i kompatible opsætninger. Den høje pris er dog omdiskuteret, da nogle lyttere oplever en imponerende lydforbedring, mens andre ikke måler nogen væsentlig forskel fra billigere kabel.",
+   "summary": "AQROCKET22SC roses bredt for en varm, slagkraftig og mere omsluttende lyd med forbedret bas, flere detaljer samt større bredde og dybde i flere anlæg. Kabelkvaliteten vurderes også positivt, mens den høje pris går igen som en kritik. Nogle lyttere oplever en tydelig lydforbedring, mens andre finder prisen uberettiget og forskellen uhørlig eller meget lille.",
    "headlines": {
-    "clearer, richer and more immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig forbedring med mere fylde, kraftigere bas, flere detaljer samt et bredere og dybere lydbillede.",
+    "clearer, fuller and more immersive sound": {
+     "sentimentAnalysis": "Kablet forbindes gentagne gange med en tydelig forbedring af klarhed, fylde og den samlede musikalske oplevelse.",
      "simpleTitle": "Klarere, fyldigere og mere omsluttende lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "fb85f871-5502-415d-ac9d-ac6f07423ceb"
+     "key": "sound-quality",
+     "groupId": "48cd3926-3361-4205-9d22-8dbacd2cec4b"
     },
-    "premium pricing divides opinion": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som dyrt, og værdien betvivles trods ros af lyden.",
-     "simpleTitle": "Premiumprisen deler vandene",
+    "premium pricing feels hard to justify": {
+     "sentimentAnalysis": "Kablet vurderes gentagne gange som dyrt, især når den hørbare gevinst er usikker.",
+     "simpleTitle": "Den høje pris er svær at retfærdiggøre",
      "bias": "negative",
-     "key": "price_value",
-     "groupId": "d4685ee3-3caf-4bc2-b458-1f64ba2f3098"
+     "key": "price",
+     "groupId": "15071971-fe47-4369-b184-2d488836fa1a"
     },
-    "good-quality cable construction": {
-     "sentimentAnalysis": "Korte anmeldelser roser konsekvent kabel og tilbehør som værende af god eller meget god kvalitet.",
-     "simpleTitle": "Kabelkonstruktion i god kvalitet",
+    "solid overall cable quality": {
+     "sentimentAnalysis": "Kort, men ensartet ros beskriver kablerne som kvalitetsrige, fremragende og tilfredsstillende.",
+     "simpleTitle": "Solid overordnet kabelkvalitet",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "9b51fc90-2e8d-49d0-b6ec-38021890668e"
+     "key": "build-quality",
+     "groupId": "0db0c8fc-76e5-4911-9b1d-40757d8cbd38"
     },
-    "sound improvement is not consistently convincing": {
-     "sentimentAnalysis": "Nogle anmeldelser vurderer den påståede forbedring som overdrevet og rapporterer ingen målbar forskel fra billigere kabel.",
-     "simpleTitle": "Lydforbedringen overbeviser ikke konsekvent",
+    "stronger bass and more musical detail": {
+     "sentimentAnalysis": "Den konkrete ros fokuserer på forbedret basgengivelse og flere musikalske detaljer.",
+     "simpleTitle": "Kraftigere bas og flere musikalske detaljer",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "48cd3926-3361-4205-9d22-8dbacd2cec4b"
+    },
+    "greater width and depth": {
+     "sentimentAnalysis": "Kablet tilskrives en større lydbredde og en mere omsluttende rumlig oplevelse.",
+     "simpleTitle": "Større bredde og dybde",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "48cd3926-3361-4205-9d22-8dbacd2cec4b"
+    },
+    "audible improvement is not guaranteed": {
+     "sentimentAnalysis": "Nogle målinger og lytteindtryk vurderer lydforbedringen som overdrevet eller ikke adskillelig fra et billigere kabel.",
+     "simpleTitle": "En hørbar forbedring er ikke garanteret",
      "bias": "negative",
-     "key": "sound_quality",
-     "groupId": "fb85f871-5502-415d-ac9d-ac6f07423ceb"
+     "key": "sound-quality",
+     "groupId": "48cd3926-3361-4205-9d22-8dbacd2cec4b"
     }
    },
    "grouping": {
-    "fb85f871-5502-415d-ac9d-ac6f07423ceb": {
+    "48cd3926-3361-4205-9d22-8dbacd2cec4b": {
      "title": "Lydkvalitet",
-     "id": "fb85f871-5502-415d-ac9d-ac6f07423ceb",
+     "id": "48cd3926-3361-4205-9d22-8dbacd2cec4b",
      "references": [
       "f4f4a098-45de-4e6e-8ff8-58bacbabd9f5",
       "d5636723-8bb2-4a14-9dfa-05c3988e4908",
       "e9f361bf-15bb-4108-abc4-fdebff4f3e59",
       "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
+      "a8957cf0-a509-4f79-9f72-e512f6ec7b7d",
       "45fd0fad-68e1-4a3e-a7c9-8457520b9877",
       "404732b7-8286-4ae3-a545-210b45e0ab1b",
       "b067e7ad-ebee-4ab3-825b-98c7f91aee7e",
@@ -272,23 +287,23 @@
       "ccad2266-d253-4286-8e28-8f2de90e485d"
      ]
     },
-    "d4685ee3-3caf-4bc2-b458-1f64ba2f3098": {
-     "title": "Pris og værdi",
-     "id": "d4685ee3-3caf-4bc2-b458-1f64ba2f3098",
+    "15071971-fe47-4369-b184-2d488836fa1a": {
+     "title": "Pris",
+     "id": "15071971-fe47-4369-b184-2d488836fa1a",
      "references": [
       "7a5552cf-9528-4787-82a5-84956e00590a",
-      "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
+      "0c48b931-3a73-446c-951f-c3fabb723185",
       "a8957cf0-a509-4f79-9f72-e512f6ec7b7d",
-      "0c48b931-3a73-446c-951f-c3fabb723185"
+      "fd3b8728-25a9-4b53-9bf3-3e6379c27679"
      ]
     },
-    "9b51fc90-2e8d-49d0-b6ec-38021890668e": {
+    "0db0c8fc-76e5-4911-9b1d-40757d8cbd38": {
      "title": "Byggekvalitet",
-     "id": "9b51fc90-2e8d-49d0-b6ec-38021890668e",
+     "id": "0db0c8fc-76e5-4911-9b1d-40757d8cbd38",
      "references": [
       "1833495f-03c3-41bf-88dd-2f7d5f66d147",
       "a2904af8-ebe2-434e-8606-c3f3f4a2ad21",
-      "4b98f020-edaa-4955-a4ed-bdfad04374a9"
+      "b067e7ad-ebee-4ab3-825b-98c7f91aee7e"
      ]
     }
    },

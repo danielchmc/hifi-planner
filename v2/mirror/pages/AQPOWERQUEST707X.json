@@ -122,10 +122,10 @@
     },
     "inventoryStatus": {
      "inStock": true,
-     "description": "På lager. Leveringstid 4-5 hverdage",
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -154,38 +154,37 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQPOWERQUEST707X leverer en markant renere, roligere og mere detaljeret gengivelse med bedre kontrol, stærkere dynamik og et mere medrivende lydbillede. Musikken får større klarhed, åbenhed og præcision i bassen, mens billedet også kan fremstå renere i hjemmebiografsystemer. Samlet set føles filteret som en betydelig opgradering til seriøse hi-fi-anlæg og giver god værdi trods den høje pris.",
+   "summary": "AQPOWERQUEST707X roses bredt for at gøre lyden renere, roligere, mere detaljeret, dynamisk og kraftfuld, med forbedringer der kan føles som en stor opgradering af anlægget. Filtret forbedrer også billedkvaliteten i hjemmebio og giver overbevisende værdi trods den høje pris. Resultatet kan afhænge af sammensætningen af anlægget; i ét setup gik noget åbenhed i diskanten tabt, mens basforvrængning i et andet setup blev forbedret, men ikke helt fjernet.",
    "headlines": {
     "cleaner, calmer and more detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende en roligere og renere gengivelse med flere hørbare detaljer og større klarhed.",
+     "sentimentAnalysis": "Filtret giver gennemgående mere ro, renhed, klarhed og detalje i lydbilledet.",
      "simpleTitle": "Renere, roligere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a34ae3b1-d9ee-4b1f-955f-bb9335d2de42"
+     "key": "cleaner-calmer-detailed",
+     "groupId": "f5cd86c8-7fb9-4daa-81a2-0efa305c089a"
     },
-    "stronger dynamics and tighter bass": {
-     "sentimentAnalysis": "Filteret forbindes med mere dynamisk kraft, bedre baskontrol og større præcision i de dybe frekvenser.",
-     "simpleTitle": "Stærkere dynamik og strammere bas",
+    "more dynamic, powerful and precise bass": {
+     "sentimentAnalysis": "Anlægget får mere dynamik og basstyrke med bedre præcision og mindre forvrængning, selv om basforvrængningen ikke forsvinder helt i ét setup.",
+     "simpleTitle": "Mere dynamik samt kraftigere og mere præcis bas",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a34ae3b1-d9ee-4b1f-955f-bb9335d2de42"
+     "key": "dynamics-bass",
+     "groupId": "f5cd86c8-7fb9-4daa-81a2-0efa305c089a"
     },
-    "more open and immersive presentation": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en mere åben, behagelig og større gengivelse til både musik og hjemmebio.",
-     "simpleTitle": "Mere åben og medrivende gengivelse",
+    "worth the investment": {
+     "sentimentAnalysis": "Trods den høje pris får de oplevede forbedringer produktet til at føles som god værdi for pengene.",
+     "simpleTitle": "Pengene værd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a34ae3b1-d9ee-4b1f-955f-bb9335d2de42"
+     "key": "worth-the-money",
+     "groupId": "d0f801cc-83c0-4a23-b4b2-3c747bccc697"
     }
    },
    "grouping": {
-    "a34ae3b1-d9ee-4b1f-955f-bb9335d2de42": {
+    "f5cd86c8-7fb9-4daa-81a2-0efa305c089a": {
      "title": "Lydkvalitet",
-     "id": "a34ae3b1-d9ee-4b1f-955f-bb9335d2de42",
+     "id": "f5cd86c8-7fb9-4daa-81a2-0efa305c089a",
      "references": [
       "aecb8808-4e9b-4e37-8b23-22f076db8f9c",
       "669e912c-0b8c-40b3-8cfd-edecb4f1813f",
-      "22bf9fab-6bc1-47e7-885c-cc77019160b5",
       "af525e8d-8a92-4352-99e3-0bdede8f6a14",
       "d4cafc0f-e486-4d30-a47c-377a88204129",
       "d97792a0-42b5-4d02-bcc5-8d3eaa5aaecc",
@@ -194,6 +193,14 @@
       "36d6b575-76eb-41ef-86a0-d15b51d6f805",
       "04846b57-83f3-439b-90e5-8e0467e8fbb9",
       "8c99f2e9-6590-4d2c-91b4-b594f4cdc30b",
+      "97ce844f-61e2-49c1-ac5f-52c03eca451b"
+     ]
+    },
+    "d0f801cc-83c0-4a23-b4b2-3c747bccc697": {
+     "title": "Værdi for pengene",
+     "id": "d0f801cc-83c0-4a23-b4b2-3c747bccc697",
+     "references": [
+      "d4cafc0f-e486-4d30-a47c-377a88204129",
       "97ce844f-61e2-49c1-ac5f-52c03eca451b"
      ]
     }

@@ -137,8 +137,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
-     "availableQuantity": 22,
+     "numberOfStoresExperience": 7,
+     "availableQuantity": 18,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -217,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 42,
+     "availableQuantity": 41,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -292,11 +292,12 @@
      "productCode": "AQIRISHREDSUB5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 14,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -369,11 +370,10 @@
      "productCode": "AQIRISHREDSUB8,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -621,54 +621,47 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQIRISHREDSUB får stor ros for fyldigere, klarere, mere kontant og mere omsluttende subwooferlyd, og flere anmeldelser beskriver en tydelig forbedring i forhold til tidligere kabler. Den fleksible konstruktion og enkle installation gør kablet nemt at bruge, mens stabil funktion og solid kvalitet skaber ekstra tryghed. Kablet leverer overbevisende ydelse og god værdi i mange anlæg, selv om AudioQuest-tillægget virker dyrt for nogle.",
+   "summary": "AQIRISHREDSUB betragtes generelt som et kabel af høj kvalitet til subwooferen, der leverer ren, klar, fyldigere og mere kraftfuld lyd. Flere anmeldelser beskriver en tydelig forbedring i forhold til tidligere kabler, blandt andet kraftigere bas og højere subwooferniveau. Kablet roses også for at være fleksibelt og nemt at installere, selv om AudioQuest-prisen får det til at føles dyrt for nogle købere.",
    "headlines": {
-    "clearer and more immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende renere, fyldigere og tydeligt forbedret lyd sammenlignet med almindelige eller tidligere kabler.",
-     "simpleTitle": "Klarere og mere omsluttende lyd",
+    "noticeably fuller and more powerful sound": {
+     "sentimentAnalysis": "Kablet forbindes gentagne gange med en fyldigere, klarere og mere tilfredsstillende subwooferlyd.",
+     "simpleTitle": "Mærkbart fyldigere og kraftigere lyd",
      "bias": "positive",
-     "key": "clear_sound",
-     "groupId": "4e87f10e-ff96-43c0-9836-5d89ca3063f8"
+     "key": "sound-fuller",
+     "groupId": "564323c2-b074-4290-a597-661fa5f8c26a"
     },
-    "fuller and more powerful subwoofer sound": {
-     "sentimentAnalysis": "Kablet tilskrives mere fylde, tryk og niveau i subwooferens gengivelse.",
-     "simpleTitle": "Fyldigere og kraftigere subwooferlyd",
+    "clearer sound and stronger bass output": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver ren og klar lyd, kraftigere bas og en tydelig forskel i forhold til tidligere kabler.",
+     "simpleTitle": "Klarere lyd og kraftigere bas",
      "bias": "positive",
-     "key": "fuller_sound",
-     "groupId": "4e87f10e-ff96-43c0-9836-5d89ca3063f8"
-    },
-    "flexible and easy to install": {
-     "sentimentAnalysis": "Kablet værdsættes for passende dimensioner, fleksibilitet og nem placering.",
-     "simpleTitle": "Fleksibelt og nemt at installere",
-     "bias": "positive",
-     "key": "easy_installation",
-     "groupId": "d7958986-ef46-4888-b2b8-e66f4d8fffb5"
+     "key": "sound-clarity-bass",
+     "groupId": "564323c2-b074-4290-a597-661fa5f8c26a"
     },
     "good value for the performance": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som et godt køb i forhold til den leverede ydelse.",
+     "sentimentAnalysis": "Kablet vurderes som pengene værd på grund af resultaterne og som en tydelig forbedring i forhold til et langt billigere alternativ.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "good_value",
-     "groupId": "656a515f-04b5-4c10-a2c8-81bc55b4cade"
+     "key": "good-value",
+     "groupId": "2e279fc7-14ed-494f-a411-f2adf86b3589"
     },
-    "audioQuest premium feels expensive": {
-     "sentimentAnalysis": "Trods den oplevede lydforbedring anses kablet for dyrt sammenlignet med billigere alternativer.",
-     "simpleTitle": "AudioQuest-tillægget virker dyrt",
-     "bias": "negative",
-     "key": "expensive_premium",
-     "groupId": "656a515f-04b5-4c10-a2c8-81bc55b4cade"
+    "flexible and easy to install": {
+     "sentimentAnalysis": "Kablet opleves som nemt at føre og bruge med praktisk fleksibilitet på trang plads.",
+     "simpleTitle": "Fleksibel og nem at installere",
+     "bias": "positive",
+     "key": "easy-installation",
+     "groupId": "82e3fc65-2042-4484-932a-61b81d0f3c6f"
     }
    },
    "grouping": {
-    "4e87f10e-ff96-43c0-9836-5d89ca3063f8": {
+    "564323c2-b074-4290-a597-661fa5f8c26a": {
      "title": "Lydkvalitet",
-     "id": "4e87f10e-ff96-43c0-9836-5d89ca3063f8",
+     "id": "564323c2-b074-4290-a597-661fa5f8c26a",
      "references": [
       "cda8b0d9-9eb7-4b17-93d3-28fdc9f8ae9b",
-      "10767cdb-832a-491f-989f-9e0b1477d436",
       "d4c3f037-2332-4808-9c28-e0f381de136e",
       "c5941845-fed7-47aa-9380-2a4ac1208ad6",
       "534e7610-b3a0-4183-a178-1b17d1ddb50d",
+      "10767cdb-832a-491f-989f-9e0b1477d436",
       "9a50f7b4-8466-420c-9d1c-b9237a8e997a",
       "2d8844e1-0d9f-46ec-a129-836506ddfdc1",
       "ef8af8a6-72e6-4d63-ad9b-da741518f0ef",
@@ -676,24 +669,22 @@
       "9ae241fd-328e-4292-a707-29acd9c704d3"
      ]
     },
-    "d7958986-ef46-4888-b2b8-e66f4d8fffb5": {
-     "title": "Brugervenlighed",
-     "id": "d7958986-ef46-4888-b2b8-e66f4d8fffb5",
-     "references": [
-      "bb7d13e4-b8c9-4655-b9cd-0fc12f1cb6a8",
-      "10767cdb-832a-491f-989f-9e0b1477d436",
-      "88935582-9d09-48ed-9ffb-fec1449c53ad",
-      "b96e29f4-27f5-4b31-ae25-e0e2454f9253"
-     ]
-    },
-    "656a515f-04b5-4c10-a2c8-81bc55b4cade": {
+    "2e279fc7-14ed-494f-a411-f2adf86b3589": {
      "title": "Pris og værdi",
-     "id": "656a515f-04b5-4c10-a2c8-81bc55b4cade",
+     "id": "2e279fc7-14ed-494f-a411-f2adf86b3589",
      "references": [
       "c5941845-fed7-47aa-9380-2a4ac1208ad6",
       "3ea7532c-0ed5-4a93-8927-a504b0496f46",
       "07b99692-9830-4b83-8b91-3534b411d257",
       "9ae241fd-328e-4292-a707-29acd9c704d3"
+     ]
+    },
+    "82e3fc65-2042-4484-932a-61b81d0f3c6f": {
+     "title": "Installation og fleksibilitet",
+     "id": "82e3fc65-2042-4484-932a-61b81d0f3c6f",
+     "references": [
+      "bb7d13e4-b8c9-4655-b9cd-0fc12f1cb6a8",
+      "10767cdb-832a-491f-989f-9e0b1477d436"
      ]
     }
    },

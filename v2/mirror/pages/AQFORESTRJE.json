@@ -139,7 +139,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 2,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -214,11 +214,12 @@
      "productCode": "AQFORESTRJE1,5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 7,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -547,34 +548,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQFORESTRJE leverer en stabil forbindelse med solid konstruktion, sikre stik og nem håndtering. Klangindtrykket er generelt varmt, raffineret og omsluttende med roligere baggrunde og flere fine detaljer i diskanten, selv om én sammenligning fandt kablet mindre musikalsk end et billigere alternativ. Den stærke byggekvalitet og den overbevisende værdi gør kablet særligt attraktivt til komplette systeminstallationer.",
+   "summary": "AQFOREST leverer en stabil netværksforbindelse med solid kvalitet, sikre stik og nem kabelføring. Lydgengivelsen roses for en roligere baggrund, finere diskant og en mere medrivende streamingoplevelse, selv om én sammenligning beskriver lyden som svagere end med et billigere kabel. Den robuste konstruktion og den generelt gode værdi gør AQFOREST til en overbevisende opgradering til kvalitetsbevidste lydsystemer.",
    "headlines": {
-    "stable connection and sturdy construction": {
-     "sentimentAnalysis": "Anmeldelserne roser den pålidelige forbindelse, den solide konstruktion og den nemme installation i komplette systemer.",
-     "simpleTitle": "Stabil forbindelse og solid konstruktion",
+    "solid construction and secure connection": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den pålidelige forbindelse, den gode konstruktion og de stramt siddende stik.",
+     "simpleTitle": "Solid konstruktion og sikker forbindelse",
      "bias": "positive",
-     "key": "durability",
-     "groupId": "a3589ced-ac7f-4350-8435-5a4c4c37063f"
+     "key": "build-quality",
+     "groupId": "b7ef0fa6-df74-4e30-b497-679fd9e742b7"
     },
-    "more detail and quieter backgrounds": {
-     "sentimentAnalysis": "Kablet forbindes med en klarere og mere raffineret gengivelse, en hørbar streamingforbedring og bedre gengivelse af stille passager.",
-     "simpleTitle": "Flere detaljer og roligere baggrunde",
+    "good value for a premium cable": {
+     "sentimentAnalysis": "Produktet vurderes generelt som rimeligt prissat i forhold til kvaliteten, især når der er brug for flere kabler.",
+     "simpleTitle": "God værdi for et premiumkabel",
      "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "aa8194a7-6a12-4071-9e1b-9cbe3db11b48"
+     "key": "value",
+     "groupId": "405e5273-493d-4192-bd30-9be63a477178"
     },
-    "strong value for complete installations": {
-     "sentimentAnalysis": "Prisen vurderes som attraktiv, især når der kræves flere kabler til et komplet system.",
-     "simpleTitle": "God værdi til komplette installationer",
+    "quieter background and finer treble": {
+     "sentimentAnalysis": "Kablet forbindes med tydeligere fine detaljer, mindre støj og en hørbar forbedring af streaming.",
+     "simpleTitle": "Roligere baggrund og finere diskant",
      "bias": "positive",
-     "key": "installation-value",
-     "groupId": "77c2602e-266d-4d79-b0b0-ff90249e28ab"
+     "key": "sound-quality",
+     "groupId": "110739c7-21a4-4e45-a015-68b3e8c70022"
+    },
+    "weaker sound than a cheaper cable": {
+     "sentimentAnalysis": "Lydsammenligningerne er blandede: Én rapport beskriver dårligere gengivelse end med et billigere kabel, mens en anden finder en mindre forbedring i forhold til et andet premiumkabel.",
+     "simpleTitle": "Svagere lyd end med et billigere kabel",
+     "bias": "negative",
+     "key": "sound-quality",
+     "groupId": "110739c7-21a4-4e45-a015-68b3e8c70022"
+    },
+    "easy to route through a full system": {
+     "sentimentAnalysis": "Flere installationer beskriver kablet som nemt at føre gennem komplette lydsystemer.",
+     "simpleTitle": "Nem at føre gennem et komplet system",
+     "bias": "positive",
+     "key": "build-quality",
+     "groupId": "b7ef0fa6-df74-4e30-b497-679fd9e742b7"
     }
    },
    "grouping": {
-    "a3589ced-ac7f-4350-8435-5a4c4c37063f": {
+    "b7ef0fa6-df74-4e30-b497-679fd9e742b7": {
      "title": "Byggekvalitet og håndtering",
-     "id": "a3589ced-ac7f-4350-8435-5a4c4c37063f",
+     "id": "b7ef0fa6-df74-4e30-b497-679fd9e742b7",
      "references": [
       "1088f5a6-92db-4857-b1db-b7d2a72c4d92",
       "d2837705-52f9-404a-8857-40e02611be3a",
@@ -582,9 +597,9 @@
       "d8bfb5db-ce93-48e1-80de-19f66a2dffa1"
      ]
     },
-    "77c2602e-266d-4d79-b0b0-ff90249e28ab": {
+    "405e5273-493d-4192-bd30-9be63a477178": {
      "title": "Værdi for pengene",
-     "id": "77c2602e-266d-4d79-b0b0-ff90249e28ab",
+     "id": "405e5273-493d-4192-bd30-9be63a477178",
      "references": [
       "cc711e6d-0a4e-4830-8f41-c296b72711bb",
       "d2837705-52f9-404a-8857-40e02611be3a",
@@ -592,9 +607,9 @@
       "d8bfb5db-ce93-48e1-80de-19f66a2dffa1"
      ]
     },
-    "aa8194a7-6a12-4071-9e1b-9cbe3db11b48": {
+    "110739c7-21a4-4e45-a015-68b3e8c70022": {
      "title": "Lydkvalitet",
-     "id": "aa8194a7-6a12-4071-9e1b-9cbe3db11b48",
+     "id": "110739c7-21a4-4e45-a015-68b3e8c70022",
      "references": [
       "d3d03f06-b00c-4ab8-a4e7-f4dbe38ec1b1",
       "d2837705-52f9-404a-8857-40e02611be3a",

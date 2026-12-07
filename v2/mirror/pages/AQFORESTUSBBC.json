@@ -117,10 +117,10 @@
      "productCode": "AQFORESTUSBBC0,75"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -208,7 +208,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 7,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -230,54 +230,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQFORESTUSBBC leverer varm, ren og dynamisk lyd med imponerende klarhed for et USB-kabel. Den solide konstruktion og pålidelige funktion gør kablet velegnet til hyppig brug og gentagne tilslutninger. Stærk lydkvalitet, praktisk anvendelighed og god værdi giver et begejstret helhedsindtryk.",
+   "summary": "AQFORESTUSBBC leverer ren, punchy og imponerende detaljeret lyd og er i nogle anlæg en klar opgradering i forhold til standard-USB-kabler. Den solide konstruktion og pålidelige funktion gør kablet betryggende ved hyppige skift mellem kilder og modtagere. Det fremragende pris-kvalitetsforhold kombinerer en varm, kontrolleret gengivelse med praktisk holdbarhed.",
    "headlines": {
-    "clean, high-quality sound": {
-     "sentimentAnalysis": "Kablet roses for at levere klar, ren og mærkbart forbedret lyd i forskellige opsætninger.",
-     "simpleTitle": "Ren lyd i høj kvalitet",
+    "clean, detailed sound": {
+     "sentimentAnalysis": "Kablet roses for fremragende, ren lyd og for at overgå et medfølgende standard-USB-kabel i et lydsystem.",
+     "simpleTitle": "Ren, detaljeret lyd",
      "bias": "positive",
-     "key": "sound-clean-quality",
-     "groupId": "fb45195f-beab-40e6-aad3-070a23cda22d"
+     "key": "sound_quality",
+     "groupId": "8e5c248b-7308-4e4c-a75b-6e56fd1f07f5"
     },
-    "sturdy construction for frequent use": {
-     "sentimentAnalysis": "Konstruktionen føles førsteklasses og holdbar og skaber tryghed ved hyppige kabelskift.",
-     "simpleTitle": "Robust konstruktion til hyppig brug",
+    "reliable everyday operation": {
+     "sentimentAnalysis": "Kablet udfører pålideligt sin tilsigtede funktion og forbliver driftssikkert i daglig brug.",
+     "simpleTitle": "Pålidelig funktion i hverdagen",
      "bias": "positive",
-     "key": "durable-construction",
-     "groupId": "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2"
+     "key": "reliability",
+     "groupId": "e71bba02-a6fd-4594-96cb-62ba7a54c9ee"
     },
-    "reliable plug-and-play operation": {
-     "sentimentAnalysis": "Kablet udfører pålideligt sin tilsigtede forbindelsesfunktion uden rapporterede problemer.",
-     "simpleTitle": "Pålidelig plug-and-play-funktion",
+    "sturdy construction": {
+     "sentimentAnalysis": "Konstruktionen føles førsteklasses og holdbar og giver tryghed ved hyppig tilslutning og frakobling.",
+     "simpleTitle": "Robust konstruktion",
      "bias": "positive",
-     "key": "reliable-operation",
-     "groupId": "6ae23e9e-ae72-4042-adbc-e1dce3433d20"
+     "key": "build_quality",
+     "groupId": "41e2e4e0-e080-48f9-9de2-6317c164afe0"
     }
    },
    "grouping": {
-    "fb45195f-beab-40e6-aad3-070a23cda22d": {
+    "8e5c248b-7308-4e4c-a75b-6e56fd1f07f5": {
      "title": "Lydkvalitet",
-     "id": "fb45195f-beab-40e6-aad3-070a23cda22d",
+     "id": "8e5c248b-7308-4e4c-a75b-6e56fd1f07f5",
      "references": [
       "8538d5f8-30eb-4e3e-9b61-d0c04d1e247c",
       "e078a949-74b8-48a7-8bee-edf5c814a605",
       "e023ee40-4960-40ea-b894-2fb8702b40cc"
      ]
     },
-    "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2": {
-     "title": "Byggekvalitet",
-     "id": "cdb6b89d-83b0-4b0f-941c-9e6b03d906f2",
+    "e71bba02-a6fd-4594-96cb-62ba7a54c9ee": {
+     "title": "Pålidelighed",
+     "id": "e71bba02-a6fd-4594-96cb-62ba7a54c9ee",
      "references": [
-      "e023ee40-4960-40ea-b894-2fb8702b40cc",
+      "ad938814-ac88-4277-9337-5d565c03b231",
+      "01bb35bf-15b1-4752-916c-430041a67cd4",
       "77660b1d-2a56-4200-ad63-2dfa352d89b6"
      ]
     },
-    "6ae23e9e-ae72-4042-adbc-e1dce3433d20": {
-     "title": "Funktionalitet",
-     "id": "6ae23e9e-ae72-4042-adbc-e1dce3433d20",
+    "41e2e4e0-e080-48f9-9de2-6317c164afe0": {
+     "title": "Byggekvalitet",
+     "id": "41e2e4e0-e080-48f9-9de2-6317c164afe0",
      "references": [
-      "ad938814-ac88-4277-9337-5d565c03b231",
-      "01bb35bf-15b1-4752-916c-430041a67cd4"
+      "e023ee40-4960-40ea-b894-2fb8702b40cc",
+      "77660b1d-2a56-4200-ad63-2dfa352d89b6"
      ]
     }
    },

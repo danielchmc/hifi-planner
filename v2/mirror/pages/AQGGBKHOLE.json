@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 13,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -236,7 +236,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -330,11 +330,11 @@
      "productCode": "AQGGBKHOLE225"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -427,11 +427,11 @@
      "productCode": "AQGGBKHOLE300"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -524,10 +524,10 @@
      "productCode": "AQGGBKHOLE500"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -567,43 +567,37 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGGBKHOLE får stor ros som et vellavet og effektivt afskærmet jordkabel, der understøtter en rolig og ren lydgengivelse. Kablet beskrives som særligt velegnet til stjernekoblede pladespiller- og phono-opsætninger og bidrager til en varm, detaljeret og omsluttende lyd. Kundeservice og installation i hjemmet får også begejstret ros, mens den forholdsvis høje pris er det eneste forbehold.",
+   "summary": "AQGGBKHOLE får stor ros som et førsteklasses, godt afskærmet jordkabel, der bidrager til en rolig og ren lydbaggrund. Den solide konstruktion og pålidelige ydelse gør kablet til en værdifuld opgradering til pladespiller- og phono-opsætninger med varm, omsluttende lyd uden uønsket brum. Professionel betjening og tilslutning i hjemmet styrker den samlede købsoplevelse yderligere.",
    "headlines": {
-    "high-quality, well-shielded construction": {
-     "sentimentAnalysis": "Kablet roses konsekvent som et kvalitetsprodukt, hvor afskærmningen fremhæves som en klar fordel i forhold til almindelige uskærmede kabler.",
-     "simpleTitle": "Høj kvalitet og god afskærmning",
+    "premium shielding and solid quality": {
+     "sentimentAnalysis": "Kablet roses for førsteklasses konstruktion, effektiv afskærmning og ren, støjsvag ydelse i jordforbindelser.",
+     "simpleTitle": "Førsteklasses afskærmning og solid kvalitet",
      "bias": "positive",
-     "key": "grounding-cable-quality",
-     "groupId": "407bed67-3b4f-4262-b200-94ab5700d679"
+     "key": "grounding",
+     "groupId": "6c3ea183-ad31-4461-9359-c7ad6cc7a36c"
     },
-    "helps maintain a quiet, clean signal": {
-     "sentimentAnalysis": "Anmeldelserne forbinder kablets afskærmning og korrekte jording med mindre støj i pladespiller- og phono-systemer.",
-     "simpleTitle": "Bidrager til et roligt og rent signal",
+    "excellent customer service and connection support": {
+     "sentimentAnalysis": "Anmeldelserne beskriver venlig og effektiv hjælp fra butiksoplevelsen til tilslutning af udstyret i hjemmet.",
+     "simpleTitle": "Fremragende kundeservice og tilslutningshjælp",
      "bias": "positive",
-     "key": "grounding-cable-noise",
-     "groupId": "407bed67-3b4f-4262-b200-94ab5700d679"
-    },
-    "excellent customer service and installation": {
-     "sentimentAnalysis": "Kundeservicen får gennemgående begejstret feedback, herunder hjælp i salgsområdet og tilslutning af udstyret i hjemmet.",
-     "simpleTitle": "Fremragende kundeservice og installation",
-     "bias": "positive",
-     "key": "service-installation-positive",
-     "groupId": "af80e0cd-4b6d-4e49-a28c-2ce644b6fc15"
+     "key": "service",
+     "groupId": "ec14b12e-e495-41c3-bf7b-18fd19a9dc58"
     }
    },
    "grouping": {
-    "407bed67-3b4f-4262-b200-94ab5700d679": {
-     "title": "Jordkablets kvalitet",
-     "id": "407bed67-3b4f-4262-b200-94ab5700d679",
+    "6c3ea183-ad31-4461-9359-c7ad6cc7a36c": {
+     "title": "Jordkabel",
+     "id": "6c3ea183-ad31-4461-9359-c7ad6cc7a36c",
      "references": [
       "b4d91df6-ca41-4e92-97c5-e2b930795f9c",
       "562789f7-be80-4d98-85c2-c36d14ed3e82",
-      "e82f77b5-37f0-4c97-bdd5-24832561ecf2"
+      "e82f77b5-37f0-4c97-bdd5-24832561ecf2",
+      "0db74255-cf02-4f7c-80d0-d690dcff29b5"
      ]
     },
-    "af80e0cd-4b6d-4e49-a28c-2ce644b6fc15": {
+    "ec14b12e-e495-41c3-bf7b-18fd19a9dc58": {
      "title": "Service og installation",
-     "id": "af80e0cd-4b6d-4e49-a28c-2ce644b6fc15",
+     "id": "ec14b12e-e495-41c3-bf7b-18fd19a9dc58",
      "references": [
       "9228d439-352b-4ca1-910c-d57bead6a6b6",
       "b61ade23-8265-4171-b00d-44b476c4ab64"

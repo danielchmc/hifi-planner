@@ -254,7 +254,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 25,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -333,7 +333,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 74,
+     "availableQuantity": 69,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -412,7 +412,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 42,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -490,7 +490,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 3,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -588,60 +588,53 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQFOREST48HDMI roses bredt som et solidt og pålideligt plug-and-play-kabel, der leverer stabil billed- og lydoverførsel. Flere anmeldelser beskriver et skarpere billede, fyldigere lyd og færre udfald end med standardkabler. HDMI ARC/eARC og forbindelser med høj båndbredde fungerer godt til tv, receivere, spillekonsoller og Blu-ray-afspillere. Kablet føles eksklusivt og fremtidssikret, men den høje pris og stivheden kritiseres, og nogle anmeldere oplever ingen forbedring sammenlignet med billigere HDMI-kabler. Varm, slagkraftig lyd og et klart, medrivende billede gør kablet til en imponerende opgradering, når kompatibilitet og forventninger stemmer overens.",
+   "summary": "AQFOREST48HDMI roses bredt som et pålideligt kabel med solid byggekvalitet og stabil 4K/8K-billed- og lydoverførsel. Mange brugere oplever skarpere billeder, bedre lyd og færre udfald end med standardkabler. Plug-and-play-kompatibilitet, pålidelig ARC/eARC og høj transmissionskvalitet gør kablet attraktivt, men den høje pris og stivheden kritiseres, og enkelte brugere oplever ingen mærkbar fordel frem for billigere HDMI-kabler.",
    "headlines": {
     "sharper picture and richer sound": {
-     "sentimentAnalysis": "Anmelderne beskriver mærkbart skarpere og renere billeder samt mere detaljeret og kraftfuld lyd end med almindelige HDMI-kabler.",
-     "simpleTitle": "Skarpere billede og fyldigere lyd",
+     "sentimentAnalysis": "Flere brugere oplever et synligt skarpere billede og mere detaljeret, fremtrædende eller forbedret lyd sammenlignet med almindelige HDMI-kabler.",
+     "simpleTitle": "Skarpere billede og bedre lyd",
      "bias": "positive",
      "key": "picture_sound",
-     "groupId": "bd621cf2-80f3-441f-9c57-2370cd1b764e"
+     "groupId": "d3f2a3ef-80ee-4b91-9def-dfa94e3fbae2"
     },
-    "stable high-bandwidth connections": {
-     "sentimentAnalysis": "Kablet forbinder ifølge anmeldelser tv, receivere, konsoller og lydsystemer problemfrit med pålidelig ARC- og 4K/8K-ydeevne.",
-     "simpleTitle": "Stabile forbindelser med høj båndbredde",
+    "stable, high-quality signal transmission": {
+     "sentimentAnalysis": "Kablet beskrives som nemt at installere og pålideligt med TV, receivere, konsoller og Blu-ray-udstyr samt i stand til at levere stabil, støjfri overførsel.",
+     "simpleTitle": "Stabil signaloverførsel i høj kvalitet",
      "bias": "positive",
-     "key": "compatibility_installation",
-     "groupId": "f33c4a62-c086-40b3-a23a-01d4f0d3b8fe"
+     "key": "connectivity",
+     "groupId": "fd9f1680-dd75-41fe-8837-8b753120618f"
     },
-    "premium construction and finish": {
-     "sentimentAnalysis": "Kablet vurderes gennemgående som flot, robust, godt afskærmet og fremstillet af kvalitetsmaterialer.",
-     "simpleTitle": "Eksklusiv konstruktion og finish",
+    "premium construction and attractive finish": {
+     "sentimentAnalysis": "Brugerne værdsætter kablets robuste materialer, flotte udseende og professionelle finish.",
+     "simpleTitle": "Førsteklasses konstruktion og flot finish",
      "bias": "positive",
-     "key": "build_handling",
-     "groupId": "fda39c46-e284-4d32-a16e-055b9e623ae9"
+     "key": "build_quality",
+     "groupId": "40415c16-6d7b-42a3-8040-ae3bd972cfea"
     },
-    "high price and stiff cable": {
-     "sentimentAnalysis": "Flere anmeldere synes, at kablet er dyrt, mens den kraftige konstruktion kan gøre føring og installation vanskelig.",
-     "simpleTitle": "Høj pris og stift kabel",
+    "expensive for a limited or unnoticeable improvement": {
+     "sentimentAnalysis": "Nogle brugere mener, at kablet er for dyrt, og oplever ingen mærkbar forbedring af billede eller lyd i forhold til billigere alternativer.",
+     "simpleTitle": "Dyr i forhold til en begrænset eller umærkbar forbedring",
      "bias": "negative",
-     "key": "build_handling",
-     "groupId": "fda39c46-e284-4d32-a16e-055b9e623ae9"
+     "key": "price_value",
+     "groupId": "d9583f16-360f-4232-a3fe-7d08786fae84"
     },
-    "no audible or visible improvement over cheaper cables": {
-     "sentimentAnalysis": "Nogle anmeldere oplever ingen væsentlig forskel i billede eller lyd fra billigere HDMI-kabler og mener, at båndbredde er vigtigere end en høj pris.",
-     "simpleTitle": "Ingen hørbar eller synlig forbedring sammenlignet med billigere kabler",
+    "too stiff for easy cable management": {
+     "sentimentAnalysis": "Den kraftige konstruktion kritiseres for at være meget stiv og vanskelig at føre eller skjule.",
+     "simpleTitle": "For stift til nem kabelføring",
      "bias": "negative",
-     "key": "picture_sound",
-     "groupId": "bd621cf2-80f3-441f-9c57-2370cd1b764e"
+     "key": "build_quality",
+     "groupId": "40415c16-6d7b-42a3-8040-ae3bd972cfea"
     }
    },
    "grouping": {
-    "bd621cf2-80f3-441f-9c57-2370cd1b764e": {
+    "d3f2a3ef-80ee-4b91-9def-dfa94e3fbae2": {
      "title": "Billed- og lydkvalitet",
-     "id": "bd621cf2-80f3-441f-9c57-2370cd1b764e",
+     "id": "d3f2a3ef-80ee-4b91-9def-dfa94e3fbae2",
      "references": [
       "aadd90ca-1b29-47a2-8842-34410593acef",
       "43494857-6203-4c15-a5ac-227864f97a40",
       "6af6ea56-db80-4057-b201-7c47f54d8eef",
-      "7b448be4-aaeb-4117-a066-1518fd547849",
-      "976bbd87-f0e5-4543-81fd-d18d932620da",
-      "d7d20b22-7cb5-4852-9fab-437a6627f1db",
-      "8b9fbf8a-054e-49bf-8fe2-1c732a8abac0",
-      "fa59892e-ff18-4f7d-908b-cff652b5e264",
       "a2c6239e-ee1a-435c-a89b-aad41a7f166d",
-      "e9015d94-779f-4333-8653-1368a79c310e",
-      "d09da4c2-4846-4e61-96dd-7da4a829f808",
       "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
       "2326a1d0-f135-4e77-b8e5-0fdb2729f16d",
       "f59e7033-5da9-4220-9417-e4e76d3e8e77",
@@ -649,38 +642,52 @@
       "12b5aadd-991e-4fe5-84e4-a2cfda2fc760",
       "4543bd1b-c86e-49e3-8dd7-b63cb0bbaf60",
       "af57255e-c8fd-4564-a67a-e86f7d07fbb3",
-      "ac1a5dfd-33db-42e9-bbc1-a82117375389",
-      "c0cd553f-5352-47a1-bb23-69f01a86a248",
       "41a2044c-f1d5-4fcd-8a79-788d972022c1",
-      "39276a35-410e-4656-826d-37fde9071874",
       "3d7f7e7f-bfda-4454-8ecd-50b1ac17fa04",
-      "8f996e59-f43a-4567-a080-1b361ca61e7c",
       "1cd0d56b-403e-47ae-b402-a8396173d83d",
       "61165af8-fd61-4157-9851-d54372da3294",
+      "986c7378-83f6-4217-99b3-98b48a2320e8"
+     ]
+    },
+    "fd9f1680-dd75-41fe-8837-8b753120618f": {
+     "title": "Forbindelse og driftssikkerhed",
+     "id": "fd9f1680-dd75-41fe-8837-8b753120618f",
+     "references": [
+      "0aeba77b-ce42-4933-9f00-58387476782a",
+      "eddd4d88-f8c7-4d01-9811-a5c45b1749d2",
+      "d7d20b22-7cb5-4852-9fab-437a6627f1db",
+      "8b9fbf8a-054e-49bf-8fe2-1c732a8abac0",
+      "7d64792c-f2e6-4b34-8a74-3c8604ced059",
+      "73fe60bc-471d-4bb4-aae5-0aba63d22d73",
+      "e9015d94-779f-4333-8653-1368a79c310e",
+      "d09da4c2-4846-4e61-96dd-7da4a829f808",
+      "b04dcadd-501e-481c-ae0c-4aa14f0a0206",
+      "12b5aadd-991e-4fe5-84e4-a2cfda2fc760",
+      "8f996e59-f43a-4567-a080-1b361ca61e7c",
+      "ce3273dd-b485-4053-9fde-8b53f15b4254",
+      "ab4a9972-4386-47ca-b96d-1233eaf71e9f",
+      "1b9b09dc-de73-4c93-b35a-44f416bb8ef8",
+      "a5f94034-f10f-4aec-895d-da4d48cce539"
+     ]
+    },
+    "d9583f16-360f-4232-a3fe-7d08786fae84": {
+     "title": "Pris og værdi",
+     "id": "d9583f16-360f-4232-a3fe-7d08786fae84",
+     "references": [
+      "7b448be4-aaeb-4117-a066-1518fd547849",
+      "976bbd87-f0e5-4543-81fd-d18d932620da",
+      "2bc33a52-9e3e-4a53-9064-53dbeea12eb4",
+      "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
+      "35b7560d-b040-4e1d-a9cb-53e4ca1006c5",
+      "ac1a5dfd-33db-42e9-bbc1-a82117375389",
+      "fde3c0ad-2da0-4881-b577-f1b78e6b908a",
       "986c7378-83f6-4217-99b3-98b48a2320e8",
       "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
      ]
     },
-    "f33c4a62-c086-40b3-a23a-01d4f0d3b8fe": {
-     "title": "Kompatibilitet og installation",
-     "id": "f33c4a62-c086-40b3-a23a-01d4f0d3b8fe",
-     "references": [
-      "eddd4d88-f8c7-4d01-9811-a5c45b1749d2",
-      "8b9fbf8a-054e-49bf-8fe2-1c732a8abac0",
-      "d09da4c2-4846-4e61-96dd-7da4a829f808",
-      "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
-      "12b5aadd-991e-4fe5-84e4-a2cfda2fc760",
-      "ce3273dd-b485-4053-9fde-8b53f15b4254",
-      "ab4a9972-4386-47ca-b96d-1233eaf71e9f",
-      "c0cd553f-5352-47a1-bb23-69f01a86a248",
-      "39276a35-410e-4656-826d-37fde9071874",
-      "8f996e59-f43a-4567-a080-1b361ca61e7c",
-      "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
-     ]
-    },
-    "fda39c46-e284-4d32-a16e-055b9e623ae9": {
-     "title": "Byggekvalitet og håndtering",
-     "id": "fda39c46-e284-4d32-a16e-055b9e623ae9",
+    "40415c16-6d7b-42a3-8040-ae3bd972cfea": {
+     "title": "Byggekvalitet og design",
+     "id": "40415c16-6d7b-42a3-8040-ae3bd972cfea",
      "references": [
       "aadd90ca-1b29-47a2-8842-34410593acef",
       "70ab3002-6719-4eb1-b375-6abb8f60d5cf",
@@ -689,9 +696,7 @@
       "b04dcadd-501e-481c-ae0c-4aa14f0a0206",
       "b44906d8-fa99-4f30-9ad8-72d9635ad045",
       "44bceeab-6736-4c69-81c3-b62fcee5a034",
-      "ac1a5dfd-33db-42e9-bbc1-a82117375389",
-      "bf22747c-5c91-4e90-8a6b-bba2da40f516",
-      "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
+      "bf22747c-5c91-4e90-8a6b-bba2da40f516"
      ]
     }
    },
