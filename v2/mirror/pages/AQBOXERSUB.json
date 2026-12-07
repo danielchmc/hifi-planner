@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 2,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -290,8 +290,8 @@
      "productCode": "AQBOXERSUB5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
      "inventoryStatusType": "notInStockAtpDate"
@@ -367,11 +367,11 @@
      "productCode": "AQBOXERSUB8,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -622,39 +622,33 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQBOXERSUB roses bredt for ren signaloverførsel i høj kvalitet med en fyldig, kraftfuld og detaljeret bas. Kablet kan give en tydeligt hørbar forbedring i forhold til simple alternativer, herunder dybere og højere subwoofergengivelse. AQBOXERSUB føles som en god investering til krævende anlæg, selv om den høje pris bliver bemærket.",
+   "summary": "AQBOXERSUB leverer en klar, punchy og dynamisk forbindelse mellem forstærker og subwoofer, og flere anmeldelser bemærker en hørbar forbedring i forhold til standardkabler. Signaloverførslen beskrives som høj kvalitet med dybere bas, flere detaljer og en mere omsluttende gengivelse. Kablet roses for stabil ydelse og mærkbare lydmæssige forbedringer, selv om én anmeldelse nævner den høje pris.",
    "headlines": {
-    "deeper, louder and more powerful bass": {
-     "sentimentAnalysis": "Kablet forbindes med renere, dybere, højere og mere dynamisk subwooferbas.",
-     "simpleTitle": "Dybere, højere og kraftigere bas",
+    "audible improvement over standard cables": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som en tydelig hørbar forbedring i forhold til simple standard- eller introalternativer.",
+     "simpleTitle": "Hørbar forbedring i forhold til standardkabler",
      "bias": "positive",
-     "key": "deeper-bass",
-     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
+     "key": "sound-transmission",
+     "groupId": "95c1814b-498a-4819-b0b6-9fcf124d77f8"
     },
-    "clearer detail and dynamic signal transfer": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en meget god overførsel samt detaljer i høj kvalitet og kraftfuld dynamik.",
-     "simpleTitle": "Klarere detaljer og dynamisk signaloverførsel",
+    "high-quality signal with strong dynamics": {
+     "sentimentAnalysis": "Anmeldelserne roser den rene signaloverførsel i høj kvalitet samt den resulterende detaljering og punchy dynamik fra subwooferen.",
+     "simpleTitle": "Signal i høj kvalitet med stærk dynamik",
      "bias": "positive",
-     "key": "signal-quality",
-     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
-    },
-    "clearly audible improvement over basic cables": {
-     "sentimentAnalysis": "Kablet siges at gøre en mærkbar forskel sammenlignet med et introduktionskabel eller andre simple alternativer.",
-     "simpleTitle": "Tydeligt hørbar forbedring i forhold til simple kabler",
-     "bias": "positive",
-     "key": "audible-improvement",
-     "groupId": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9"
+     "key": "sound-transmission",
+     "groupId": "95c1814b-498a-4819-b0b6-9fcf124d77f8"
     }
    },
    "grouping": {
-    "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9": {
-     "title": "Lydkvalitet",
-     "id": "2b81e5ab-9154-4a3c-a7cd-1120dc6894f9",
+    "95c1814b-498a-4819-b0b6-9fcf124d77f8": {
+     "title": "Signaloverførsel",
+     "id": "95c1814b-498a-4819-b0b6-9fcf124d77f8",
      "references": [
       "43680c1d-b06c-4182-b7f8-14735eff895e",
       "222bd407-f725-46cc-803f-467eff4d9f6b",
       "53e8fc6b-9ccd-4c8e-902c-f3ab76c8eda0",
       "272fd993-dab6-4ec9-baa5-013f84d1a1cb",
+      "539c807a-1273-4884-bc3c-b61055b3d000",
       "ca984c2a-29b2-4f0b-b1da-27b37fafe1ca",
       "7ce067a4-63af-46c4-ba4b-f0af2806bd00"
      ]

@@ -245,11 +245,12 @@
      "productCode": "AQCARBON48HDMI1,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 10,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -326,7 +327,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 5,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -502,54 +503,55 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AudioQuest Carbon 48 roses bredt for at give et klart, varmt og omsluttende løft i både lyd og billede, især i avancerede systemer. Kablet bevarer detaljerne rent og hjælper førsteklasses komponenter med at yde deres bedste, og flere anmeldelser beskriver en levende og punchy forbedring i forhold til ældre eller billigere HDMI-kabler. Den førsteklasses konstruktion og ydelse har dog en høj pris, mens det stive design kan gøre installationen mindre bekvem.",
+   "summary": "AudioQuest Carbon 48 roses bredt for at give en klar, detaljeret og medrivende forbedring af både lyd og billede, især i avancerede anlæg. Den førsteklasses konstruktion og signaloverførsel gør kablet til en overbevisende opgradering, når det tilsluttede udstyr kan afsløre forskellen. De største ulemper er den høje pris, den stive konstruktion og lejlighedsvise problemer med forbindelsens sikkerhed.",
    "headlines": {
-    "clear, immersive improvement in sound and picture": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig og levende forbedring af både lyd og billede, især med avanceret udstyr.",
-     "simpleTitle": "Klart, omsluttende løft i lyd og billede",
+    "clear improvement in sound and picture": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en tydeligt hørbar og synlig forbedring, især i avancerede anlæg og med Blu-ray- eller 4K-kilder.",
+     "simpleTitle": "Tydelig forbedring af lyd og billede",
      "bias": "positive",
-     "key": "av-quality",
-     "groupId": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d"
+     "key": "av-performance",
+     "groupId": "aa7c4814-5c2b-4e45-8ba1-5ba5446ba196"
     },
-    "good quality at a premium price": {
-     "sentimentAnalysis": "Produktet anses for effektivt og vellavet, men den høje pris gør værdien mindre entydig.",
-     "simpleTitle": "God kvalitet til en høj pris",
+    "performance depends on the rest of the system": {
+     "sentimentAnalysis": "Forbedringen vurderes som værdifuld, men bliver først tydelig med kapabelt kilde- og gengivelsesudstyr.",
+     "simpleTitle": "Ydelsen afhænger af resten af systemet",
      "bias": "meh",
-     "key": "value",
-     "groupId": "a012b911-2e47-42b2-a7ff-3f3778f26cda"
+     "key": "av-performance",
+     "groupId": "aa7c4814-5c2b-4e45-8ba1-5ba5446ba196"
     },
-    "clean signal transmission reveals fine detail": {
-     "sentimentAnalysis": "Kablet roses for transparent overførsel, der afslører fine forskelle med nyere og mere kapable kilder.",
-     "simpleTitle": "Ren signaloverførsel viser fine detaljer",
+    "good value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer resultaterne som gode nok til at retfærdiggøre købsprisen.",
+     "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "av-quality",
-     "groupId": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d"
+     "key": "value",
+     "groupId": "0293a63c-d7d2-408a-a830-c209a079405a"
     },
-    "premium construction is stiff and inconvenient": {
-     "sentimentAnalysis": "Den solide kabelkonstruktion kritiseres for begrænset fleksibilitet og et stik, der kan miste grebet ved små bevægelser.",
-     "simpleTitle": "Den førsteklasses konstruktion er stiv og upraktisk",
-     "bias": "negative",
-     "key": "build",
-     "groupId": "abcb5e12-aea0-4736-9510-c9b7966dcd71"
+    "premium construction and finish": {
+     "sentimentAnalysis": "Kablet opfattes som førsteklasses med flot finish og en solid konstruktion i premium-klassen.",
+     "simpleTitle": "Førsteklasses konstruktion og finish",
+     "bias": "positive",
+     "key": "build-quality",
+     "groupId": "a4f37d52-7eba-4b94-9fb4-66d351986460"
     }
    },
    "grouping": {
-    "0c02988d-2f93-4b5f-babf-1202ebbd0f8d": {
+    "aa7c4814-5c2b-4e45-8ba1-5ba5446ba196": {
      "title": "Lyd- og billedkvalitet",
-     "id": "0c02988d-2f93-4b5f-babf-1202ebbd0f8d",
+     "id": "aa7c4814-5c2b-4e45-8ba1-5ba5446ba196",
      "references": [
       "baaed9e8-1b37-439a-a620-b0284d77074a",
       "e862afcc-662e-4175-bff3-ff1720fb110a",
+      "cd57a536-8793-4044-a28b-36e90cba290a",
+      "3c8bfa44-19eb-4872-8e0e-95321317da98",
       "7bd5cec7-0943-4796-acc9-b37da3e1c478",
       "42635ea8-d920-452f-afea-e6f224d736de",
-      "9628574b-4564-4530-a71e-b20bfe0fbe7c",
       "65aaf2be-17ea-463f-8bf1-585be0783d13",
       "8cdad242-854d-4794-987f-0352dd46f726"
      ]
     },
-    "a012b911-2e47-42b2-a7ff-3f3778f26cda": {
+    "0293a63c-d7d2-408a-a830-c209a079405a": {
      "title": "Pris og værdi",
-     "id": "a012b911-2e47-42b2-a7ff-3f3778f26cda",
+     "id": "0293a63c-d7d2-408a-a830-c209a079405a",
      "references": [
       "c3a6b3c6-fc49-4100-9111-74486e62da50",
       "cd57a536-8793-4044-a28b-36e90cba290a",
@@ -557,12 +559,11 @@
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     },
-    "abcb5e12-aea0-4736-9510-c9b7966dcd71": {
-     "title": "Byggekvalitet og fleksibilitet",
-     "id": "abcb5e12-aea0-4736-9510-c9b7966dcd71",
+    "a4f37d52-7eba-4b94-9fb4-66d351986460": {
+     "title": "Byggekvalitet",
+     "id": "a4f37d52-7eba-4b94-9fb4-66d351986460",
      "references": [
       "7e95c6a3-afd8-4261-82bc-4e2f1150db64",
-      "a99b9edb-cdc9-41d2-8ae8-c0e245abd0e9",
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     }

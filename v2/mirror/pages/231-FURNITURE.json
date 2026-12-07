@@ -404,55 +404,49 @@
      ],
      "parentProductCode": "UNNU231V2",
      "reviews": {
-      "summary": "UNNU231V2 bliver rost som et stilfuldt TV-møbel i høj kvalitet med varm valnøddefinish, gennemtænkt kabelstyring og enkel montering. Det elegante design og den solide kvalitet skaber et eksklusivt og immersivt midtpunkt, mens den høje pris samt bekymringer om overfladens holdbarhed og justering af lågen dæmper begejstringen lidt. Samlet set fremstår produktet eksklusivt, raffineret og markant både visuelt og funktionelt.",
+      "summary": "UNNU231V2 kombinerer elegant valnøddeudseende med solid kvalitet og et gennemtænkt, praktisk design. Den rapporterede lyd er rigtig god med en varm og punchy gengivelse, der passer til et stilfuldt underholdningssystem. Premiumprisen virker berettiget ud fra finishen, selv om overfladens holdbarhed og justeringen af lågerne dæmper det ellers meget begejstrede indtryk.",
       "headlines": {
-       "high-quality construction": {
-        "sentimentAnalysis": "Anmeldelserne beskriver møblet som vellavet, af høj kvalitet og gennemtænkt.",
-        "simpleTitle": "Høj kvalitet i konstruktionen",
+       "solid overall quality": {
+        "sentimentAnalysis": "Flere anmeldelser beskriver produktet som af høj kvalitet, gennemtænkt og veludført.",
+        "simpleTitle": "Solid overordnet kvalitet",
         "bias": "positive",
-        "key": "quality",
-        "groupId": "cc406757-4611-4ab8-87ca-cde17218ffba"
+        "key": "design_quality",
+        "groupId": "1d1b4e14-c716-4c96-bd2d-66158ead9d53"
        },
-       "elegant walnut design": {
-        "sentimentAnalysis": "Udseendet opfattes som attraktivt og stilfuldt, fremhævet af den dybe brune valnøddefinish.",
-        "simpleTitle": "Elegant valnøddesign",
-        "bias": "positive",
-        "key": "design",
-        "groupId": "9489d92d-f3d0-4af1-8af6-40d3c7ec19c2"
-       },
-       "premium price": {
-        "sentimentAnalysis": "Produktet opleves som dyrt, selv om prisen delvist retfærdiggøres af den oplevede kvalitet.",
-        "simpleTitle": "Høj premiumpris",
+       "premium pricing": {
+        "sentimentAnalysis": "Prisen opleves gentagne gange som høj, selv om kvaliteten for nogle anmeldere delvist retfærdiggør den.",
+        "simpleTitle": "Premiumpris",
         "bias": "negative",
         "key": "price",
-        "groupId": "3a7514d6-adb5-499a-9654-f4f9845e7637"
+        "groupId": "cae10aae-00e2-4d90-90bc-4e3cbb662dbc"
+       },
+       "elegant walnut appearance": {
+        "sentimentAnalysis": "Møblet roses for sit attraktive udseende og den elegante dybe valnøddefinish.",
+        "simpleTitle": "Elegant valnøddeudseende",
+        "bias": "positive",
+        "key": "design_quality",
+        "groupId": "1d1b4e14-c716-4c96-bd2d-66158ead9d53"
        }
       },
       "grouping": {
-       "cc406757-4611-4ab8-87ca-cde17218ffba": {
-        "title": "Byggekvalitet",
-        "id": "cc406757-4611-4ab8-87ca-cde17218ffba",
+       "1d1b4e14-c716-4c96-bd2d-66158ead9d53": {
+        "title": "Design og byggekvalitet",
+        "id": "1d1b4e14-c716-4c96-bd2d-66158ead9d53",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
          "64212b35-ad13-45b2-a045-692e8b232d2a",
+         "3150b19a-7a4d-42d2-8176-00c2d7c13187",
+         "3b65c311-26cd-4cf0-9d35-55009c22e9fd",
          "55b8cb19-7c7b-4a1f-8d78-95f647290ec8",
          "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
        },
-       "9489d92d-f3d0-4af1-8af6-40d3c7ec19c2": {
-        "title": "Design og udseende",
-        "id": "9489d92d-f3d0-4af1-8af6-40d3c7ec19c2",
-        "references": [
-         "64212b35-ad13-45b2-a045-692e8b232d2a",
-         "3150b19a-7a4d-42d2-8176-00c2d7c13187",
-         "3b65c311-26cd-4cf0-9d35-55009c22e9fd"
-        ]
-       },
-       "3a7514d6-adb5-499a-9654-f4f9845e7637": {
+       "cae10aae-00e2-4d90-90bc-4e3cbb662dbc": {
         "title": "Pris",
-        "id": "3a7514d6-adb5-499a-9654-f4f9845e7637",
+        "id": "cae10aae-00e2-4d90-90bc-4e3cbb662dbc",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
+         "64212b35-ad13-45b2-a045-692e8b232d2a",
          "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
        }

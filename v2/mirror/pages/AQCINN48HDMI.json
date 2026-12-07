@@ -175,7 +175,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 6,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -253,7 +253,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 25,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -331,7 +331,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 37,
+     "availableQuantity": 35,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -409,7 +409,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 14,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -561,11 +561,11 @@
      "productCode": "AQCINN48HDMI5,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -584,44 +584,38 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQCINN48HDMI leverer et levende, skarpt billede samt varm, renere og mere dynamisk lyd, hvilket gør opgraderingen fra standard- eller billigere kabler mærkbar med det samme. HDMI 2.1-kompatibilitet og stabil signaloverførsel giver tryghed i moderne hjemmebiograf- og gamingopsætninger. Den solide kvalitet og ydelse imponerer, mens det usædvanligt stive kabel og den høje pris er de største ulemper.",
+   "summary": "AQCINN48HDMI giver en markant forbedring med skarp, levende billedkvalitet og varm, ren og dynamisk lyd med dybere bas. Kablet føles robust, pålideligt og teknisk kompetent med stærk HDMI 2.1- og eARC-understøttelse. De største ulemper er den meget stive konstruktion og den høje pris, selv om mange vurderer, at ydelsen er pengene værd.",
    "headlines": {
-    "cleaner, deeper and more dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver renere lyd, kraftigere bas, bedre dynamik og en tydeligt hørbar forbedring i forhold til billigere eller tidligere kabler.",
-     "simpleTitle": "Renere, dybere og mere dynamisk lyd",
+    "sharper picture and cleaner, more dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig forbedring af både billede og lyd med skarpere billeder, renere lyd, dybere bas og større dynamik.",
+     "simpleTitle": "Skarpere billede og renere, mere dynamisk lyd",
      "bias": "positive",
      "key": "picture_sound",
-     "groupId": "33ca94c1-f78b-4b24-a9f9-1b1bc889c3b7"
+     "groupId": "f089a25d-c83b-4979-85ce-3c018e4eeb6b"
     },
-    "sharper, richer picture": {
-     "sentimentAnalysis": "Anmeldelserne beskriver et synligt skarpere billede, dybere farver og en renere gengivelse end med tidligere kabler eller standardkabler.",
-     "simpleTitle": "Skarpere og mere levende billede",
-     "bias": "positive",
-     "key": "picture_sound",
-     "groupId": "33ca94c1-f78b-4b24-a9f9-1b1bc889c3b7"
-    },
-    "unusually stiff and difficult to route": {
-     "sentimentAnalysis": "Flere anmeldelser oplever kablet som for stift, hvilket gør bøjninger, installation og kabelføring vanskeligere.",
-     "simpleTitle": "Usædvanligt stift og svært at føre",
+    "very stiff and difficult to route": {
+     "sentimentAnalysis": "Kablet bliver gentagne gange rost for sin funktion, men kritiseret for at være usædvanligt stift og svært at bøje og installere.",
+     "simpleTitle": "Meget stift og svært at føre",
      "bias": "negative",
      "key": "cable_flexibility",
-     "groupId": "3a43e4d2-f85a-4356-9cea-f5f0b58afe54"
+     "groupId": "982d3263-18cf-42ff-8559-381b4138697a"
     },
-    "high price, though performance can justify it": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som dyrt, men flere anmeldelser mener, at ydelsen eller kvaliteten opvejer prisen.",
-     "simpleTitle": "Høj pris, men ydelsen kan retfærdiggøre den",
+    "premium price, often considered worthwhile": {
+     "sentimentAnalysis": "Kablet opfattes generelt som dyrt, men flere anmeldelser mener, at den forbedrede ydelse eller kvalitet retfærdiggør prisen.",
+     "simpleTitle": "Høj pris, men ofte pengene værd",
      "bias": "meh",
      "key": "price_value",
-     "groupId": "42ef7023-88b1-4714-9393-8afee340baf1"
+     "groupId": "0372e325-6379-4f22-962e-84010b2adf80"
     }
    },
    "grouping": {
-    "33ca94c1-f78b-4b24-a9f9-1b1bc889c3b7": {
+    "f089a25d-c83b-4979-85ce-3c018e4eeb6b": {
      "title": "Billed- og lydkvalitet",
-     "id": "33ca94c1-f78b-4b24-a9f9-1b1bc889c3b7",
+     "id": "f089a25d-c83b-4979-85ce-3c018e4eeb6b",
      "references": [
       "f5926654-0230-4a8d-9b9b-bf2c937403f6",
       "69b50f09-5db8-4f8a-a387-1bf952d127a6",
+      "eb01d27a-acfc-4145-9ac7-6426abbcd838",
       "a62739b0-d9b2-4feb-9f44-c1d2ddc31574",
       "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
       "ad4251d7-7249-4dd6-905d-4c48dadc9f5f",
@@ -637,9 +631,9 @@
       "b7d01aac-89d1-4363-8d81-306b81aadfeb"
      ]
     },
-    "3a43e4d2-f85a-4356-9cea-f5f0b58afe54": {
+    "982d3263-18cf-42ff-8559-381b4138697a": {
      "title": "Kablets fleksibilitet",
-     "id": "3a43e4d2-f85a-4356-9cea-f5f0b58afe54",
+     "id": "982d3263-18cf-42ff-8559-381b4138697a",
      "references": [
       "75c3f26d-b4e0-4ebf-a0f5-b3c596b102a8",
       "83bceff0-ec2b-4e99-acca-4ed2c3697b9b",
@@ -650,12 +644,12 @@
       "1c39a0e8-7363-43c0-98ef-8ee72faba6b2"
      ]
     },
-    "42ef7023-88b1-4714-9393-8afee340baf1": {
+    "0372e325-6379-4f22-962e-84010b2adf80": {
      "title": "Pris og værdi",
-     "id": "42ef7023-88b1-4714-9393-8afee340baf1",
+     "id": "0372e325-6379-4f22-962e-84010b2adf80",
      "references": [
       "702bcf20-d502-48a6-94ae-b59367687be7",
-      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
+      "32eb8392-c671-4404-83ca-985b2d756f0b",
       "1c39a0e8-7363-43c0-98ef-8ee72faba6b2",
       "9da9d38c-542a-4025-97e0-efdd9744e6b0",
       "b7d01aac-89d1-4363-8d81-306b81aadfeb",

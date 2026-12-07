@@ -177,7 +177,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 34,
+        "availableQuantity": 55,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "14.999,-",
@@ -206,10 +206,11 @@
         "productCode": "LYNGCS1BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 06. december",
-        "deliveryDate": "2026-12-06T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 9,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "10.998,-",
        "priceRaw": 5499,
@@ -783,24 +784,23 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager søndag den 06. december",
-    "deliveryDate": "2026-12-06T00:00:00Z",
+    "description": "Forventet leveringstid 3-8 uger",
     "canBuyOnline": true,
-    "numberOfStoresExperiencePartly": 14
+    "numberOfStoresExperiencePartly": 15
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.86642599277978,
-   "count": 277,
-   "reviewCount": 131,
+   "rating": 4.8673835125448,
+   "count": 279,
+   "reviewCount": 133,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 5,
     "4": 27,
-    "5": 245
+    "5": 247
    }
   },
   "boxContent": [],

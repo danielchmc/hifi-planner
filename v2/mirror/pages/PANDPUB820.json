@@ -59,15 +59,6 @@
   },
   "techSpecs": [
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Indbygget netværksfunktion (wi-fi, 802.11 a/b/g/n/ac) / Ethernet \nHDR10+ / Dolby vision / HLG / HDR Optimiser / 60 fps\nHCX Processor (Hollywood Cinema Experience)\n4K Direct Chroma Up-scaling\nBD-Live 15\nScreen Mirroring \n2 x USB-A ind (front 2.0 / bag 3.0)\nEnergiforbrug i standby: 0,3 watt / 1 watt (netværk standby)\n* Nogle audio- og videoformater understøttes ikke altid fra visse medier (diske/ USB/netværk). Se producentens hjemmeside eller spørg i HiFi Klubben, hvis du er i tvivl. \n** Se producentens hjemmeside for komplet liste over understøttede disk- og filformater."
-     }
-    ]
-   },
-   {
     "index": 9,
     "title": "Tilslutninger",
     "content": [
@@ -94,6 +85,15 @@
      {
       "term": "Indgang (andet)",
       "value": "Ethernet, USB A"
+     }
+    ]
+   },
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Indbygget netværksfunktion (wi-fi, 802.11 a/b/g/n/ac) / Ethernet \nHDR10+ / Dolby vision / HLG / HDR Optimiser / 60 fps\nHCX Processor (Hollywood Cinema Experience)\n4K Direct Chroma Up-scaling\nBD-Live 15\nScreen Mirroring \n2 x USB-A ind (front 2.0 / bag 3.0)\nEnergiforbrug i standby: 0,3 watt / 1 watt (netværk standby)\n* Nogle audio- og videoformater understøttes ikke altid fra visse medier (diske/ USB/netværk). Se producentens hjemmeside eller spørg i HiFi Klubben, hvis du er i tvivl. \n** Se producentens hjemmeside for komplet liste over understøttede disk- og filformater."
      }
     ]
    },
@@ -220,11 +220,11 @@
      "productCode": "PANDPUB820ABK"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager fredag den 11. december",
+     "deliveryDate": "2026-12-11T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -281,41 +281,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PANDPUB820 leverer et varmt, kraftfuldt og medrivende billede og lyd med særligt stærk 4K-ydeevne og imponerende Blu-ray-opskalering. Nem installation, enkel betjening og stille afspilning gør afspilleren til et vellykket hjemmebiografvalg. Den fremragende værdi og klare fordel frem for streaming opvejes kun af enkelte bekymringer om MKV-understøttelse, CD-afspilning, fjernbetjeningen og langsommere internetfunktioner.",
+   "summary": "PANDPUB820 leverer en fremragende 4K Blu-ray-oplevelse med skarpe, detaljerede billeder og varm, kraftfuld og omsluttende lyd. Effektiv opskalering, HDR-understøttelse, støjsvag drift og nem opsætning gør filmoplevelsen særligt imponerende. Enkelte kritikpunkter vedrører formatkompatibilitet, internetydelse og fjernbetjeningens udformning, men den samlede vurdering er stadig meget begejstret.",
    "headlines": {
-    "detailed, powerful picture and sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den detaljerede, kraftfulde og meget underholdende billed- og lydgengivelse, inklusive den stærke 4K-ydeevne.",
-     "simpleTitle": "Detaljeret, kraftfuldt billede og lyd",
+    "sharp, detailed picture and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den fremragende billed- og lydkvalitet med detaljerede billeder, stærk lyd og en særligt god 4K-gengivelse.",
+     "simpleTitle": "Skarpt, detaljeret billede og kraftfuld lyd",
      "bias": "positive",
      "key": "picture_sound",
-     "groupId": "d5875afe-02c1-4fca-863c-5babe5735382"
+     "groupId": "dc4334b1-a142-4ab8-b539-4f04fa39e491"
     },
     "easy to install and operate": {
-     "sentimentAnalysis": "Installation og daglig betjening beskrives konsekvent som nem og enkel.",
-     "simpleTitle": "Nem at installere og betjene",
+     "sentimentAnalysis": "Opsætningen beskrives som ukompliceret med enkle tilslutninger og praktisk betjening i hverdagen.",
+     "simpleTitle": "Nem at opsætte og betjene",
      "bias": "positive",
-     "key": "setup_usability",
-     "groupId": "4139d032-b3d8-4276-a821-1ba12e918895"
+     "key": "setup_operation",
+     "groupId": "9eaa8c5b-07c3-4b51-bce7-48532bbb4d03"
     },
-    "a clear improvement over streaming": {
-     "sentimentAnalysis": "Fysisk Blu-ray- og 4K-afspilning beskrives som markant bedre end streaming, især hvad angår lyden.",
-     "simpleTitle": "En klar forbedring i forhold til streaming",
+    "upscaling and HDR make older films look better": {
+     "sentimentAnalysis": "Den avancerede billedbehandling roses for at forbedre ældre Blu-ray-film, mens HDR og opskalering bidrager til den førsteklasses gengivelse.",
+     "simpleTitle": "Opskalering og HDR forbedrer ældre film",
      "bias": "positive",
-     "key": "picture_sound",
-     "groupId": "d5875afe-02c1-4fca-863c-5babe5735382"
+     "key": "upscaling_hdr",
+     "groupId": "a10531f9-f9e7-4580-a578-c356a5a7eebc"
+    },
+    "clearly better than streaming": {
+     "sentimentAnalysis": "Afspilning fra Blu-ray og 4K-diske opleves som en markant forbedring i forhold til streaming, især hvad angår lydkvalitet og den samlede billed- og lydoplevelse.",
+     "simpleTitle": "Markant bedre end streaming",
+     "bias": "positive",
+     "key": "streaming_comparison",
+     "groupId": "7ead5c18-cd0d-4fbf-82bd-77c98fca4ef9"
     },
     "quiet during playback": {
-     "sentimentAnalysis": "Afspilleren roses for at være stille og diskret under film.",
-     "simpleTitle": "Stille under afspilning",
+     "sentimentAnalysis": "Den støjsvage drift værdsættes, fordi afspilleren næsten forsvinder i baggrunden, når afspilningen er startet.",
+     "simpleTitle": "Støjsvag under afspilning",
      "bias": "positive",
-     "key": "noise",
-     "groupId": "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f"
+     "key": "noise_level",
+     "groupId": "3a0c5063-5956-4009-874a-b88c28b7d75e"
     }
    },
    "grouping": {
-    "d5875afe-02c1-4fca-863c-5babe5735382": {
+    "dc4334b1-a142-4ab8-b539-4f04fa39e491": {
      "title": "Billed- og lydkvalitet",
-     "id": "d5875afe-02c1-4fca-863c-5babe5735382",
+     "id": "dc4334b1-a142-4ab8-b539-4f04fa39e491",
      "references": [
       "0784caf1-976f-4108-b5fe-a75528281104",
       "3ac00205-0de3-4f7a-89b7-f07400974419",
@@ -335,18 +342,34 @@
       "8e54500a-6d58-4d0a-943d-3da9ac1e6cbb"
      ]
     },
-    "4139d032-b3d8-4276-a821-1ba12e918895": {
-     "title": "Installation og brugervenlighed",
-     "id": "4139d032-b3d8-4276-a821-1ba12e918895",
+    "9eaa8c5b-07c3-4b51-bce7-48532bbb4d03": {
+     "title": "Opsætning og betjening",
+     "id": "9eaa8c5b-07c3-4b51-bce7-48532bbb4d03",
      "references": [
       "0784caf1-976f-4108-b5fe-a75528281104",
       "654b4fa0-af88-4b93-b1f7-42945014dc8f",
       "e8aefb5e-3cdc-42ec-a360-708b4f79d78b"
      ]
     },
-    "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f": {
+    "a10531f9-f9e7-4580-a578-c356a5a7eebc": {
+     "title": "Opskalering og HDR",
+     "id": "a10531f9-f9e7-4580-a578-c356a5a7eebc",
+     "references": [
+      "3ac00205-0de3-4f7a-89b7-f07400974419",
+      "4d7d1649-2a47-4f9c-9969-f504570e189f"
+     ]
+    },
+    "7ead5c18-cd0d-4fbf-82bd-77c98fca4ef9": {
+     "title": "Sammenligning med streaming",
+     "id": "7ead5c18-cd0d-4fbf-82bd-77c98fca4ef9",
+     "references": [
+      "b143869b-1b2a-4721-9928-e27c3a0cfd8b",
+      "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c"
+     ]
+    },
+    "3a0c5063-5956-4009-874a-b88c28b7d75e": {
      "title": "Støjniveau",
-     "id": "a52f6a46-6c3e-44aa-a47a-cb901f6fb50f",
+     "id": "3a0c5063-5956-4009-874a-b88c28b7d75e",
      "references": [
       "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
       "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a"

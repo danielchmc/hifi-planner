@@ -120,8 +120,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
-     "availableQuantity": 39,
+     "numberOfStoresExperience": 18,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -151,93 +151,98 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQASRECORDBRUSHX er en meget effektiv pladebørste, der hurtigt fjerner støv og holder vinylplader rene. Kulfiberbørsterne reducerer statisk elektricitet og giver en skånsom, pålidelig rengøring i et kompakt og praktisk design. Et løst eller besværligt håndtag er den eneste tilbagevendende ulempe, men helhedsindtrykket er fortsat meget positivt og klart anbefalelsesværdigt.",
+   "summary": "AQASRECORDBRUSHX er en meget effektiv pladebørste, der hurtigt fjerner støv og snavs og efterlader vinylen ren og mærkbart mindre statisk. Det ergonomiske og kompakte design ligger godt i hånden og passer diskret ved siden af tonearmen, mens de solide børstehår overgår billigere alternativer. Den største ulempe er et løst låg eller lille håndtag, der let kan falde af, men selve børsten roses bredt for pålidelig ydeevne og god værdi for pengene.",
    "headlines": {
-    "effectively removes dust from records": {
-     "sentimentAnalysis": "Børsten roses konsekvent for at gøre pladerengøring enkel og for at opsamle løst støv og snavs.",
-     "simpleTitle": "Fjerner effektivt støv fra plader",
+    "effective dust removal": {
+     "sentimentAnalysis": "Børsten rengør plader effektivt og opfanger løst støv og snavs.",
+     "simpleTitle": "Effektiv støvfjernelse",
      "bias": "positive",
-     "key": "dust-cleaning",
-     "groupId": "bb59a886-5624-4b62-9650-6819fd3caad9"
+     "key": "cleaning",
+     "groupId": "4423cedf-b74b-46a6-8a20-db83112e4f2b"
     },
-    "reduces static electricity": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver en tydelig antistatisk effekt, som i nogle tilfælde er bedre end hos sammenlignelige kulfiberbørster.",
-     "simpleTitle": "Reducerer statisk elektricitet",
-     "bias": "positive",
-     "key": "anti-static",
-     "groupId": "64b20193-e031-44af-9b16-3958829b5051"
-    },
-    "comfortable, compact design": {
-     "sentimentAnalysis": "Designet opleves som ergonomisk, behageligt at holde på, attraktivt og nemt at placere ved siden af tonearmen.",
-     "simpleTitle": "Komfortabelt, kompakt design",
-     "bias": "positive",
-     "key": "design-handling",
-     "groupId": "588ef877-b7fe-45d2-a1ac-4f98ec46aa97"
-    },
-    "handle can come loose or be awkward to close": {
-     "sentimentAnalysis": "Flere anmeldelser peger på det lille håndtag som et svagt punkt, fordi det let falder af eller gør lukning vanskelig uden at røre børsterne.",
-     "simpleTitle": "Håndtaget kan falde af eller være besværligt at lukke",
+    "loose handle or cover": {
+     "sentimentAnalysis": "Flere anmeldelser fortæller, at håndtaget eller låget let falder af, og at låget kan være svært at lukke uden at røre børstehårene.",
+     "simpleTitle": "Løst håndtag eller låg",
      "bias": "negative",
-     "key": "handle",
-     "groupId": "0d0f1c24-49eb-4dfb-89b8-9a4178a6a54d"
+     "key": "handle-cover",
+     "groupId": "5b08e6b8-31d8-4c76-960b-703d08a912d1"
+    },
+    "reduced static electricity": {
+     "sentimentAnalysis": "Børsten fjerner eller reducerer statisk elektricitet og vurderes i en sammenligning bedre end flere konkurrerende kulfiberbørster.",
+     "simpleTitle": "Mindre statisk elektricitet",
+     "bias": "positive",
+     "key": "static",
+     "groupId": "178cdaf0-e510-4c7e-aac0-6f47f47db00d"
+    },
+    "ergonomic, compact design": {
+     "sentimentAnalysis": "Designet opfattes som gennemtænkt, behageligt at holde, kompakt og let at placere ved siden af tonearmen.",
+     "simpleTitle": "Ergonomisk, kompakt design",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "4db2118e-7ce1-4a0f-a996-8c0ebcb0c4e3"
     }
    },
    "grouping": {
-    "bb59a886-5624-4b62-9650-6819fd3caad9": {
-     "title": "Støvfjernelse",
-     "id": "bb59a886-5624-4b62-9650-6819fd3caad9",
+    "4423cedf-b74b-46a6-8a20-db83112e4f2b": {
+     "title": "Pladerengøring",
+     "id": "4423cedf-b74b-46a6-8a20-db83112e4f2b",
      "references": [
-      "81430713-2fdb-4053-951c-5327d4b0b8cd",
+      "e3a88b35-f365-4230-9a8e-ee74eb45b0cc",
       "d61ad9d6-98d2-4eee-ba81-c01d44a9090e",
       "20317351-7805-4c26-a3de-888f7a703810",
       "994be67f-87f4-406e-9756-031d8d2904fd",
       "73a91b48-dc55-45aa-8b18-510fad16b2bd",
+      "92a99b46-88c4-42d9-82a9-676c57eacd9d",
       "e5f95e37-cd72-43a4-9338-63bfedcdfe98",
+      "0c3e2a47-3cb1-44e2-be0c-75fc0d247767",
       "d9bc9db2-ceb4-4f63-9dee-00838c744779",
       "bfd84f69-58ce-4e06-8ec5-fb274ac578dd",
       "ebe4af9e-0e0c-4602-b9cd-152ce4a09b2a",
+      "1edb9aa2-dde4-4551-836a-5536d6dad840",
+      "4eb65c86-5c17-45d1-ae7a-f76d29d65877",
+      "40e97695-50bc-488d-b61b-d79435219492",
       "4061e66c-1723-4740-a2ae-a5e6f0db5ad7",
       "1efe9a8a-1eba-4a62-bc30-78bd3a91940b"
      ]
     },
-    "588ef877-b7fe-45d2-a1ac-4f98ec46aa97": {
-     "title": "Design og håndtering",
-     "id": "588ef877-b7fe-45d2-a1ac-4f98ec46aa97",
+    "4db2118e-7ce1-4a0f-a996-8c0ebcb0c4e3": {
+     "title": "Ergonomi og design",
+     "id": "4db2118e-7ce1-4a0f-a996-8c0ebcb0c4e3",
      "references": [
-      "d5acee00-7f21-4666-9d7d-8e07ea91b415",
       "6478f41b-478f-49f8-be48-48582e423d0b",
       "0c3e2a47-3cb1-44e2-be0c-75fc0d247767",
       "1edb9aa2-dde4-4551-836a-5536d6dad840",
+      "4eb65c86-5c17-45d1-ae7a-f76d29d65877"
+     ]
+    },
+    "5b08e6b8-31d8-4c76-960b-703d08a912d1": {
+     "title": "Håndtag og låg",
+     "id": "5b08e6b8-31d8-4c76-960b-703d08a912d1",
+     "references": [
+      "e3a88b35-f365-4230-9a8e-ee74eb45b0cc",
+      "d5acee00-7f21-4666-9d7d-8e07ea91b415",
+      "d9bc9db2-ceb4-4f63-9dee-00838c744779",
       "f9dd1a50-c891-4e77-bd9e-85100aca8080"
      ]
     },
-    "64b20193-e031-44af-9b16-3958829b5051": {
-     "title": "Antistatisk effekt",
-     "id": "64b20193-e031-44af-9b16-3958829b5051",
+    "178cdaf0-e510-4c7e-aac0-6f47f47db00d": {
+     "title": "Statisk reduktion",
+     "id": "178cdaf0-e510-4c7e-aac0-6f47f47db00d",
      "references": [
       "20317351-7805-4c26-a3de-888f7a703810",
       "994be67f-87f4-406e-9756-031d8d2904fd",
       "a8677939-2071-4d48-b3b1-1ec3a376b8a6"
      ]
-    },
-    "0d0f1c24-49eb-4dfb-89b8-9a4178a6a54d": {
-     "title": "Håndtag",
-     "id": "0d0f1c24-49eb-4dfb-89b8-9a4178a6a54d",
-     "references": [
-      "d5acee00-7f21-4666-9d7d-8e07ea91b415",
-      "d9bc9db2-ceb4-4f63-9dee-00838c744779",
-      "f9dd1a50-c891-4e77-bd9e-85100aca8080"
-     ]
     }
    },
-   "rating": 4.8,
-   "count": 85,
-   "reviewCount": 29,
+   "rating": 4.76136363636364,
+   "count": 88,
+   "reviewCount": 31,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
-    "4": 17,
+    "3": 1,
+    "4": 19,
     "5": 68
    }
   },
