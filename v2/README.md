@@ -661,3 +661,8 @@ The catalogue build attaches the website's EANs (per variant on hifiklubben.dk) 
 In the app (`HP.eansOf(p)`), every EAN is in the search text, counts as an exact SKU in the sidebar's ranking, picks its colour variant (`HP.matchVariant`) and its cable length (`cat.pickOpt`), and finds a discontinued product too (`cat.skuWord`). So a typed or scanned EAN (a barcode scanner types the number and Enter) adds that exact product and variant.
 
 **In the Editor** (2026-12-07): an **EAN** field beside the SKU shows the product's own EAN (read-only: it comes from hifiklubben.dk by SKU and is not edited here). A product with colour variants or cable lengths lists each one's EAN under *EAN pr. variant* (name, SKU, EAN), with the website's other variants (`eans`) too. A click on an EAN copies it.
+
+## Ctrl+Z in text fields, and the Editor without sideways scrolling (2026-12-07)
+
+- **Ctrl+Z in a text field** (the sidebar search, a text box on the canvas, a price field…) undoes the typing in that field, as text fields do, but only while there is typing to undo: once the field holds what it held when it was clicked into, Ctrl+Z (Ctrl+Shift+Z) is the drawing's Undo (Redo) again. A text box on the canvas is left first. A dropdown always passes Ctrl+Z on. Inside a window (the Editor) Ctrl+Z stays the field's own (`js/main.js`).
+- **The Editor** no longer scrolls sideways: a port row needs about 540 px, so Inputs and Outputs sit side by side only when the form has room for both, otherwise Outputs go under Inputs. On a screen wider than 1024 px the Editor (and Statistik) is up to 1560 px wide, so on a 1920 px screen they sit side by side again.

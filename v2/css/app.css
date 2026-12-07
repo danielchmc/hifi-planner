@@ -2127,3 +2127,11 @@ html[data-theme="dark"] .item.k-product.lifting { box-shadow: 0 2px 4px rgba(0, 
 .ean-copy { display: inline-flex; align-items: center; gap: 5px; padding: 1px 4px; border: 0; background: none; color: inherit; font: 12px var(--mono); cursor: copy; border-radius: 4px; }
 .ean-copy:hover { background: var(--hover, rgba(0,0,0,.06)); }
 .ean-copy svg { opacity: .5; }
+
+/* v6.17 (2026-12-07): the Editor without sideways scrolling. A port row needs about 530 px (name, signal, connector, plug, domain,
+   ↑ ↓ ×), so Inputs and Outputs sit side by side only when the form has room for two rows; otherwise Outputs go under Inputs */
+.io2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); }
+.io2 > div { min-width: 0; }
+.ed-form { overflow-x: hidden; }
+/* … and the Editor (and Statistik) use a wide screen: on 1920 px the form has room for Inputs and Outputs side by side */
+@media (min-width: 1025px) { .modal.xl { width: min(1560px, calc(100vw - 48px)); } }

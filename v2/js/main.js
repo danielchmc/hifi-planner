@@ -4,12 +4,26 @@
   document.documentElement.dataset.theme = LS.get('theme', 'light');
   document.documentElement.lang = HP.lang();
 
+  // what each text field held when it was clicked into (Ctrl+Z, below)
+  const focusVal = new WeakMap(), valOf = (el) => (el.isContentEditable ? el.innerText : el.value);
+  document.addEventListener('focusin', (e) => { const el = e.target; if (/INPUT|TEXTAREA/.test(el.tagName) || el.isContentEditable) focusVal.set(el, valOf(el)); }, true);
   function keys(e) {
     const tag = e.target.tagName, typing = /INPUT|TEXTAREA|SELECT/.test(tag) || e.target.isContentEditable;
     const C = HP.canvas, mod = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
     if (mod && k === 's') e.preventDefault(); // never the browser's own "Save page as", also with a window open (the project window handles Ctrl+S itself)
     if (document.querySelector('.modal-back:not(.closing), .tour, #login, .viewer, #ctxmenu') || (HP.katalog && HP.katalog.isOpen())) return;
     if (mod && k === 'z' && !typing) { e.preventDefault(); return e.shiftKey ? store.redo() : store.undo(); }
+    /* Ctrl+Z in a text field (2026-12-07): it undoes the typing in that field, as text fields do, but only as long as there is
+       typing to undo. A field that holds what it held when it was clicked into (nothing typed, or all of it undone) passes
+       Ctrl+Z (Ctrl+Shift+Z) on to the drawing's own Undo (Redo). A text box on the canvas is left first, as the drawing is
+       drawn again. A dropdown (SELECT) has no typing, so it always passes it on. */
+    if (mod && k === 'z' && typing) {
+      const el = e.target, same = tag === 'SELECT' || (focusVal.has(el) && valOf(el) === focusVal.get(el));
+      if (!same) return; // the field's own undo
+      e.preventDefault();
+      if (el.closest && el.closest('#viewport')) el.blur();
+      return e.shiftKey ? store.redo() : store.undo();
+    }
     if (mod && k === 'y' && !typing) { e.preventDefault(); return store.redo(); }
     if (e.key === 'F1') { e.preventDefault(); return HP.panels.toggleTheme(); } // same hotkeys as the old planner
     if (e.key === 'F3') { e.preventDefault(); return C.togglePrices(); }
