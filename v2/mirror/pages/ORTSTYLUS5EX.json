@@ -21,7 +21,7 @@
   "gallery": [
    "e988203d-6a3e-4e1d-adff-ca432e40b8b7"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 94,
@@ -160,12 +160,11 @@
      "productCode": "ORTSTYLUS5E"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 14. december",
+     "deliveryDate": "2026-12-14T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 7,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 6,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -207,34 +206,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS5EX leverer en varm, klar og kraftfuld lydforbedring til en attraktiv pris. Nålen passer godt som erstatning og genskaber en klar og omsluttende lytteoplevelse. God service og praktisk emballage skaber ekstra tryghed og gør produktet til et fremragende valg til daglig vinylafspilning.",
+   "summary": "ORTSTYLUS5EX leverer en varm, klar og slagkraftig lyd med en mærkbar forbedring i forhold til slidte nåle, mens montering og udskiftning er dejligt enkelt. Servicen roses som fremragende, og pickuppen præsterer især godt til prisen. Den lette konstruktion virker lidt skrøbelig, levering kan tage lang tid, og lyden er for nogle lyttere solid snarere end virkelig enestående.",
    "headlines": {
-    "clear, impressive sound": {
-     "sentimentAnalysis": "Nålen roses for sin klare, behagelige og især til prisen overraskende stærke lyd.",
-     "simpleTitle": "Klar og imponerende lyd",
+    "clear, improved sound": {
+     "sentimentAnalysis": "Nålen genskaber eller forbedrer afspilningen markant med klar, behagelig og kraftfuld lyd.",
+     "simpleTitle": "Klar og forbedret lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "39a03b02-4c31-4f76-8ba0-32e5879ae3b0"
+     "key": "sound-improvement",
+     "groupId": "db02e453-1f8e-47a9-a781-bce1a19e120a"
     },
-    "easy replacement with a precise fit": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den perfekte pasform som erstatning, den nemme installation og den gode emballage.",
-     "simpleTitle": "Nem udskiftning med præcis pasform",
+    "easy replacement and secure packaging": {
+     "sentimentAnalysis": "Kompatibilitet og udskiftning er enkelt, og emballagen får også ros.",
+     "simpleTitle": "Nem udskiftning og sikker emballage",
      "bias": "positive",
-     "key": "replacement-installation",
-     "groupId": "b8efce2a-dfd0-4917-95e3-b041e537a83e"
+     "key": "easy-replacement",
+     "groupId": "92c71586-8fb6-4bd1-8ff8-9919984da396"
     },
-    "excellent customer service": {
-     "sentimentAnalysis": "Kundeservicen får begejstret ros og giver meget tilfredse kunder.",
-     "simpleTitle": "Fremragende kundeservice",
+    "excellent service": {
+     "sentimentAnalysis": "Kundeservicen beskrives som meget tilfredsstillende og fremragende.",
+     "simpleTitle": "Fremragende service",
      "bias": "positive",
-     "key": "service",
-     "groupId": "0c36c0f6-a0b8-4f2a-8012-d20e52a658df"
+     "key": "excellent-service",
+     "groupId": "22a134f7-f64c-4baa-a40c-ed4c2f01a721"
     }
    },
    "grouping": {
-    "39a03b02-4c31-4f76-8ba0-32e5879ae3b0": {
+    "db02e453-1f8e-47a9-a781-bce1a19e120a": {
      "title": "Lydkvalitet",
-     "id": "39a03b02-4c31-4f76-8ba0-32e5879ae3b0",
+     "id": "db02e453-1f8e-47a9-a781-bce1a19e120a",
      "references": [
       "3a4cf03f-d881-4bf9-a549-ab3e90b82fc8",
       "76603d40-cf1b-42cd-b65c-c7873bbf019f",
@@ -242,17 +241,17 @@
       "6c726cca-a80c-4fb3-b23f-f4d189fcb10d"
      ]
     },
-    "b8efce2a-dfd0-4917-95e3-b041e537a83e": {
-     "title": "Udskiftning og installation",
-     "id": "b8efce2a-dfd0-4917-95e3-b041e537a83e",
+    "92c71586-8fb6-4bd1-8ff8-9919984da396": {
+     "title": "Montering og udskiftning",
+     "id": "92c71586-8fb6-4bd1-8ff8-9919984da396",
      "references": [
       "2ac7ce16-0dd6-4dd1-af2b-ce573510d09e",
       "ffce40c3-0af7-4431-8dfe-93a51658ac92"
      ]
     },
-    "0c36c0f6-a0b8-4f2a-8012-d20e52a658df": {
-     "title": "Service",
-     "id": "0c36c0f6-a0b8-4f2a-8012-d20e52a658df",
+    "22a134f7-f64c-4baa-a40c-ed4c2f01a721": {
+     "title": "Kundeservice",
+     "id": "22a134f7-f64c-4baa-a40c-ed4c2f01a721",
      "references": [
       "c163bbb9-a554-447f-a792-406ae743b261",
       "f2383fef-b52e-44bf-b35c-e1f03a236408"

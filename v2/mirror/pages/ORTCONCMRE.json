@@ -27,7 +27,7 @@
    "5bebb7e4-d343-4e04-9edc-f05822a01b65",
    "5e123740-cfcd-4db5-b0ad-6c5582f0d2df"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 230963,
@@ -53,9 +53,9 @@
   "recommendedAlternatives": {
    "productCodes": [
     "ORTCONCMBLU",
+    "ORTCONCOM5EX",
     "ORTCONCMBRONZ",
-    "ORTCONCMBLAC",
-    "ORTCONCOM5EX"
+    "ORTCONCMBLAC"
    ],
    "isOutlet": "false"
   },
@@ -166,12 +166,11 @@
      "productCode": "ORTCONCMRED"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 3,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -249,46 +248,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTCONCMRE roses bredt som en kvalitetsrig og pålidelig pickup eller nål, der leverer fremragende ydeevne til prisen. Lyden beskrives som detaljeret, mens produktet udgør en markant opgradering til musikelskere og DJ-systemer. Den overkommelige pris, de pålidelige resultater og de positive købsoplevelser gør produktet til en varm anbefaling.",
+   "summary": "ORTCONCMRE leverer en varm, detaljeret og kraftfuld lyd med en tydelig forbedring i forhold til ældre DJ-systemer. Den fremragende værdi for pengene, den stærke ydeevne og den velbyggede pickup gør produktet særligt attraktivt for musikelskere. Pålidelig nåleføring og tilfredsstillende musikalske resultater skaber et begejstret helhedsindtryk.",
    "headlines": {
-    "reliable, high-performing cartridge": {
-     "sentimentAnalysis": "Pickuppen opfattes konsekvent som meget god, pålidelig og i stand til at levere fremragende ydeevne.",
-     "simpleTitle": "Pålidelig pickup med høj ydeevne",
+    "excellent value at the price": {
+     "sentimentAnalysis": "Pickuppen roses gentagne gange for at være prisvenlig og give fremragende værdi for pengene.",
+     "simpleTitle": "Fremragende værdi til prisen",
      "bias": "positive",
-     "key": "cartridge-quality",
-     "groupId": "5d3921f4-3f19-46ad-971d-3a41df587e58"
+     "key": "value",
+     "groupId": "62a79afe-3b64-47bb-b68b-661afc411fc8"
     },
-    "excellent value for money": {
-     "sentimentAnalysis": "Produktet roses for at være overkommeligt og samtidig levere meget stærk ydeevne.",
-     "simpleTitle": "Fremragende værdi for pengene",
+    "good-quality pickup and stylus": {
+     "sentimentAnalysis": "Pickup og udskiftningsnål roses konsekvent for kvalitet og pålidelig funktion.",
+     "simpleTitle": "Pickup og nål i god kvalitet",
      "bias": "positive",
-     "key": "cartridge-quality",
-     "groupId": "5d3921f4-3f19-46ad-971d-3a41df587e58"
+     "key": "pickup",
+     "groupId": "703fe98b-93a3-4b1a-90db-c8c4f052ccde"
+    },
+    "detailed, high-performing sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den meget detaljerede lyd og den generelt meget gode ydeevne.",
+     "simpleTitle": "Detaljeret lyd med stærk ydeevne",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "b19f6621-eeec-4e8e-bc1d-db0f44aff875"
     }
    },
    "grouping": {
-    "5d3921f4-3f19-46ad-971d-3a41df587e58": {
-     "title": "Pickupkvalitet",
-     "id": "5d3921f4-3f19-46ad-971d-3a41df587e58",
+    "62a79afe-3b64-47bb-b68b-661afc411fc8": {
+     "title": "Værdi for pengene",
+     "id": "62a79afe-3b64-47bb-b68b-661afc411fc8",
+     "references": [
+      "a58fa9d5-6c1d-4394-96c4-5ce66c3d74d4",
+      "bb3cd688-cfc2-4ad8-bc8e-216abfa16502",
+      "dde65a19-3861-45b6-97a5-c19cf2a5bc7d"
+     ]
+    },
+    "703fe98b-93a3-4b1a-90db-c8c4f052ccde": {
+     "title": "Kvalitet af pickup og nål",
+     "id": "703fe98b-93a3-4b1a-90db-c8c4f052ccde",
      "references": [
       "6e0af9b4-fb29-4afd-89d6-a829b7dce8c3",
       "c882a35a-b5e5-49c2-ac3b-04edef434a1f",
-      "8e29d5eb-88e0-4803-a9b1-db315bfd013c",
-      "3149173e-e690-46de-b507-616f64b5d57f",
+      "3149173e-e690-46de-b507-616f64b5d57f"
+     ]
+    },
+    "b19f6621-eeec-4e8e-bc1d-db0f44aff875": {
+     "title": "Lydkvalitet",
+     "id": "b19f6621-eeec-4e8e-bc1d-db0f44aff875",
+     "references": [
       "bb3cd688-cfc2-4ad8-bc8e-216abfa16502",
       "dde65a19-3861-45b6-97a5-c19cf2a5bc7d"
      ]
     }
    },
-   "rating": 4.90909090909091,
-   "count": 11,
-   "reviewCount": 8,
+   "rating": 4.91666666666667,
+   "count": 12,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 10
+    "5": 11
    }
   },
   "brandName": "Ortofon",

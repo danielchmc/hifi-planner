@@ -27,7 +27,7 @@
    "c96f660c-3500-4fa4-8836-c23c773df917",
    "0cd75fc7-be7c-419c-b2a0-ae6135da555e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 258070,
@@ -54,11 +54,11 @@
   "recommendedAlternatives": {
    "productCodes": [
     "ORTCONCMRE",
+    "ORTCONCOM5SX",
     "ORTCONCMBLU",
     "ORTCONCMBRONZ",
     "ORTCONCMBLAC",
-    "ORTCONCMBLACKLVB",
-    "ORTCONCOM5SX"
+    "ORTCONCMBLACKLVB"
    ],
    "isOutlet": "false"
   },
@@ -165,12 +165,11 @@
      "productCode": "ORTCONCOM5E"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 12. december",
+     "deliveryDate": "2026-12-12T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {

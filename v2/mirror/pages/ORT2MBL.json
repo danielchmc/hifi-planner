@@ -172,8 +172,8 @@
      "productCode": "ORT2MBLUE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 02. december",
-     "deliveryDate": "2026-12-02T00:00:00Z",
+     "description": "Forventes på lager mandag den 21. december",
+     "deliveryDate": "2026-12-21T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
      "inventoryStatusType": "notInStockAtpDate"
@@ -194,6 +194,7 @@
     "energySpecifications": {},
     "url": "/ortofon-2m-blue-mm-pickup/ort2mblue/",
     "canonicalUrl": "/ortofon-2m-blue-mm-pickup/ort2mblue/",
+    "lowestShippingPriceRaw": 299,
     "addOns": [
      {
       "sku": "ESSTTVINYLKIT100",
@@ -224,86 +225,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MBL er en fremragende, varm og detaljeret opgradering, der giver vinyl en mere åben, dynamisk og medrivende lyd. Rene højder, fyldigere bas, større dynamik og nye detaljer roses på mange pladespillere, og værdien for pengene vurderes som meget stærk. Kompetent rådgivning, montering og justering gør oplevelsen endnu bedre, selv om installation og kompatibilitet bør kontrolleres omhyggeligt.",
+   "summary": "ORT2MBL roses bredt som en fremragende opgradering med stærk værdi for pengene, der bringer vinyl til live med varm, klar, detaljeret og dynamisk lyd. Pickupen leverer en bred, åben og medrivende gengivelse med mere kontant bas, raffineret diskant og mærkbart flere musikalske nuancer end mange standard- eller Red-pickupper. Professionel rådgivning, montering og justering værdsættes også ofte, selv om enkelte systemer kræver omhyggelig kalibrering eller et andet headshell.",
    "headlines": {
-    "helpful professional installation": {
-     "sentimentAnalysis": "Hjælpsomt personale, kompetent rådgivning og omhyggelig montering fremhæves gentagne gange som værdifulde dele af købet.",
-     "simpleTitle": "Kompetent hjælp til montering",
+    "clearer, more detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en ren, klar og meget detaljeret gengivelse, der afslører hidtil uhørte musikalske detaljer og nuancer.",
+     "simpleTitle": "Klarere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "installation-service",
-     "groupId": "d05613f2-d9dc-40b5-a0b4-15347c7da586"
+     "key": "sound_detail",
+     "groupId": "c2b8a36f-3278-424f-919b-fa37164d165a"
     },
-    "a major audible upgrade": {
-     "sentimentAnalysis": "ORT2MBL forvandler konsekvent ældre eller enklere anlæg og giver en markant forbedring i forhold til tidligere pickupper.",
-     "simpleTitle": "En markant hørbar opgradering",
+    "fuller, more dynamic and spacious presentation": {
+     "sentimentAnalysis": "Pickupen roses for bred stereogengivelse, større dynamik, dybere og strammere bas samt en mere medrivende samlet lyd.",
+     "simpleTitle": "Fyldigere, mere dynamisk og rummelig gengivelse",
      "bias": "positive",
-     "key": "upgrade",
-     "groupId": "4f0307ad-3951-48ae-ab82-4b3bb6b30750"
+     "key": "sound_dynamics",
+     "groupId": "c2b8a36f-3278-424f-919b-fa37164d165a"
     },
-    "clear, detailed and spacious sound": {
-     "sentimentAnalysis": "Pickuppen roses gentagne gange for ren, åben og meget detaljeret gengivelse med bredt stereoperspektiv og fremragende kanalseparation.",
-     "simpleTitle": "Klar, detaljeret og rummelig lyd",
+    "a major improvement over standard and Red cartridges": {
+     "sentimentAnalysis": "Flere sammenligninger beskriver Blue som et markant og tydeligt hørbart løft i forhold til Red og andre forudinstallerede pickupper.",
+     "simpleTitle": "En markant forbedring i forhold til standard- og Red-pickupper",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "0d4e7716-f714-453d-9a99-e42335349cec"
+     "key": "upgrade_impact",
+     "groupId": "d250d06d-5e76-42b3-afc4-901257d75621"
     },
-    "excellent value for the money": {
-     "sentimentAnalysis": "Produktet betragtes bredt som et stærkt køb til prisen og kombinerer lyd i høj kvalitet med en overkommelig pris.",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende pickupen som en god investering med usædvanligt stærk ydelse til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "price-value",
-     "groupId": "aa860385-76d0-476a-a834-ef5f34cb3f4a"
+     "key": "value_price",
+     "groupId": "956b405c-0266-4e97-a676-6228d8d1d11b"
     },
-    "richer bass and stronger dynamics": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en fyldigere, dybere og mere kraftfuld gengivelse, især sammenlignet med standard- eller Red-pickupper.",
-     "simpleTitle": "Fyldigere bas og større dynamik",
+    "helpful professional installation and advice": {
+     "sentimentAnalysis": "Professionel montering, justering, produktrådgivning og venlig service fremhæves gentagne gange som værdifulde dele af købsoplevelsen.",
+     "simpleTitle": "Hjælpsom professionel montering og rådgivning",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "0d4e7716-f714-453d-9a99-e42335349cec"
+     "key": "service_help",
+     "groupId": "d035f89f-9346-4be3-8b0d-c10f9a687bca"
     },
-    "installation requires care and compatibility checks": {
-     "sentimentAnalysis": "Enkelte erfaringer peger på monteringsrisici, følsomhed, begrænset kalibrering eller inkompatibel montering, så opsætningen kræver opmærksomhed.",
-     "simpleTitle": "Omhyggelig montering og kompatibilitetskontrol er nødvendig",
+    "bass can be less full in some systems": {
+     "sentimentAnalysis": "En mindre del af sammenligningerne beskriver kun lille basforbedring i forhold til Red eller mindre fylde end et alternativ i samme prisklasse.",
+     "simpleTitle": "Bassen kan virke mindre fyldig i nogle systemer",
      "bias": "negative",
-     "key": "installation-service",
-     "groupId": "d05613f2-d9dc-40b5-a0b4-15347c7da586"
+     "key": "sound_bass_limit",
+     "groupId": "c2b8a36f-3278-424f-919b-fa37164d165a"
     }
    },
    "grouping": {
-    "4f0307ad-3951-48ae-ab82-4b3bb6b30750": {
-     "title": "Opgraderingsydelse",
-     "id": "4f0307ad-3951-48ae-ab82-4b3bb6b30750",
-     "references": [
-      "a414352f-6a12-482d-b707-30408fc3a8e9",
-      "2ea2bd36-03f3-4241-a65a-213da3664a66",
-      "d7c20e0c-f94d-43ea-840a-f8c98c45fbb0",
-      "d803523c-3e46-41ab-9831-25e88bdfc796",
-      "54eb99c7-36b0-43b9-8521-f345ff066f03",
-      "08a3da91-4a7d-4dbb-9513-e05bfa471e51",
-      "7d45f709-d788-4bce-9193-6dcc9d587272",
-      "69efb2f8-b39b-40d8-a22a-70104a2fe695",
-      "671fae62-5bb7-41f9-9165-def821f2dc46",
-      "1f436a1a-2f0f-4b4e-a301-a739ffc8b303",
-      "00ed3f40-2552-485a-a30b-e4683a8993f5",
-      "fc117fe2-c43c-4a31-8458-4aacbbce0a5b",
-      "163ccfc7-933f-4d7c-b94b-c44d443d90d9",
-      "76798d52-7ecf-4619-a777-9ff9f87208e2",
-      "ce7d329a-69aa-471a-bae4-2acc958cca12",
-      "68233ab9-f708-44ad-b0cc-1bd80cb40454",
-      "c82cb152-74f7-42ed-9d43-854516a8eb42",
-      "076bfc1b-046f-4443-bc4f-58702668faf9",
-      "2addfd1c-8f0f-4d7a-835a-3ba55f7c5cb7",
-      "71842da8-b4d3-4c11-a8f4-52e8aa9db1cc",
-      "d5aa7996-c707-4803-b656-5448f151c222",
-      "5b0ddce0-78ea-48a2-9191-5260c49cd710",
-      "30d29add-cb48-4620-b52a-5d95c103bcf2",
-      "f05d67b1-0fe7-44b6-87f1-12106dee20b3",
-      "77341e70-3126-4ec0-bedb-61621249bfe7"
-     ]
-    },
-    "0d4e7716-f714-453d-9a99-e42335349cec": {
+    "c2b8a36f-3278-424f-919b-fa37164d165a": {
      "title": "Lydkvalitet",
-     "id": "0d4e7716-f714-453d-9a99-e42335349cec",
+     "id": "c2b8a36f-3278-424f-919b-fa37164d165a",
      "references": [
       "45db695d-9962-4fee-b6f8-84823de82840",
       "4e4c2dec-e131-4d2a-8063-8417d7437ab9",
@@ -322,20 +292,63 @@
       "1b6e7761-d691-4fad-be8b-a36c516b3d88",
       "2addfd1c-8f0f-4d7a-835a-3ba55f7c5cb7",
       "74f85b9c-f141-449a-a87e-69e4a0874b31",
+      "71842da8-b4d3-4c11-a8f4-52e8aa9db1cc",
       "3a8d75f3-fcb6-410a-b7ec-d4395784fcb6",
       "d5aa7996-c707-4803-b656-5448f151c222",
       "3b5741b8-c265-40bd-9ecd-ec4673f12c62",
+      "f05d67b1-0fe7-44b6-87f1-12106dee20b3",
       "22e4ada4-b386-4da1-bd73-b7c2d15e6f57",
       "988553ab-59d9-47ec-bd0b-8c9070711de7",
       "a4c00cc5-6940-4026-a7a4-22fb076348ba",
       "f67279e6-4f52-41f8-bafc-57b7e837d6bd"
      ]
     },
-    "d05613f2-d9dc-40b5-a0b4-15347c7da586": {
-     "title": "Montering og service",
-     "id": "d05613f2-d9dc-40b5-a0b4-15347c7da586",
+    "d250d06d-5e76-42b3-afc4-901257d75621": {
+     "title": "Opgraderingsydelse",
+     "id": "d250d06d-5e76-42b3-afc4-901257d75621",
      "references": [
-      "281138a2-4519-4f50-b202-d813dfa5a449",
+      "a414352f-6a12-482d-b707-30408fc3a8e9",
+      "d7c20e0c-f94d-43ea-840a-f8c98c45fbb0",
+      "d803523c-3e46-41ab-9831-25e88bdfc796",
+      "54eb99c7-36b0-43b9-8521-f345ff066f03",
+      "08a3da91-4a7d-4dbb-9513-e05bfa471e51",
+      "7d45f709-d788-4bce-9193-6dcc9d587272",
+      "69efb2f8-b39b-40d8-a22a-70104a2fe695",
+      "671fae62-5bb7-41f9-9165-def821f2dc46",
+      "fc117fe2-c43c-4a31-8458-4aacbbce0a5b",
+      "ce7d329a-69aa-471a-bae4-2acc958cca12",
+      "68233ab9-f708-44ad-b0cc-1bd80cb40454",
+      "c82cb152-74f7-42ed-9d43-854516a8eb42",
+      "076bfc1b-046f-4443-bc4f-58702668faf9",
+      "2addfd1c-8f0f-4d7a-835a-3ba55f7c5cb7",
+      "71842da8-b4d3-4c11-a8f4-52e8aa9db1cc",
+      "3a8d75f3-fcb6-410a-b7ec-d4395784fcb6",
+      "d5aa7996-c707-4803-b656-5448f151c222",
+      "30d29add-cb48-4620-b52a-5d95c103bcf2",
+      "f05d67b1-0fe7-44b6-87f1-12106dee20b3"
+     ]
+    },
+    "956b405c-0266-4e97-a676-6228d8d1d11b": {
+     "title": "Pris og kvalitet",
+     "id": "956b405c-0266-4e97-a676-6228d8d1d11b",
+     "references": [
+      "a414352f-6a12-482d-b707-30408fc3a8e9",
+      "cddcfe52-5eb6-4ff3-99ba-2e294693049d",
+      "8f3541ed-a77c-4660-a29d-12bd4db2579a",
+      "bc0ca6d5-94c4-4781-b98c-bcac09eff344",
+      "4083a692-97da-431d-b7eb-8215dacdc605",
+      "7ddb6af8-dafe-4015-8d42-01f9f5ea5649",
+      "c10c8d9b-0c5c-4f6f-9b8d-ca85c5d39c43",
+      "d5aa7996-c707-4803-b656-5448f151c222",
+      "65b2f02c-2c8c-4ee6-b2ae-6a019233a0f2",
+      "ce7d329a-69aa-471a-bae4-2acc958cca12",
+      "297393c8-f3ef-4a82-a783-d46e0d14c5b4"
+     ]
+    },
+    "d035f89f-9346-4be3-8b0d-c10f9a687bca": {
+     "title": "Montering og service",
+     "id": "d035f89f-9346-4be3-8b0d-c10f9a687bca",
+     "references": [
       "4e4c2dec-e131-4d2a-8063-8417d7437ab9",
       "d803523c-3e46-41ab-9831-25e88bdfc796",
       "08a3da91-4a7d-4dbb-9513-e05bfa471e51",
@@ -345,23 +358,8 @@
       "69efb2f8-b39b-40d8-a22a-70104a2fe695",
       "1d797185-9e47-4ec1-aab1-7ca6156fb937",
       "dd7ed70b-f3a5-45de-a812-a85e1a85f397",
-      "3625cd68-1138-44c6-9c2b-76dabacedbb1",
       "c82cb152-74f7-42ed-9d43-854516a8eb42",
-      "5b0ddce0-78ea-48a2-9191-5260c49cd710"
-     ]
-    },
-    "aa860385-76d0-476a-a834-ef5f34cb3f4a": {
-     "title": "Pris og værdi",
-     "id": "aa860385-76d0-476a-a834-ef5f34cb3f4a",
-     "references": [
-      "a414352f-6a12-482d-b707-30408fc3a8e9",
-      "cddcfe52-5eb6-4ff3-99ba-2e294693049d",
-      "8f3541ed-a77c-4660-a29d-12bd4db2579a",
-      "bc0ca6d5-94c4-4781-b98c-bcac09eff344",
-      "4083a692-97da-431d-b7eb-8215dacdc605",
-      "7ddb6af8-dafe-4015-8d42-01f9f5ea5649",
-      "c10c8d9b-0c5c-4f6f-9b8d-ca85c5d39c43",
-      "d5aa7996-c707-4803-b656-5448f151c222"
+      "3625cd68-1138-44c6-9c2b-76dabacedbb1"
      ]
     }
    },
