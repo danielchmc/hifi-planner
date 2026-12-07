@@ -87,10 +87,12 @@
   };
   // the one colour a search points at: a word that is in this variant's SKU, colour name or colour key but not in every variant's
   // ("raclarity66b", "66bk", "sort", "black" → Clarity 66 Sort). null when the search fits all colours alike.
+  // every EAN of a product (2026-12-07): its own, its colour variants', its cable lengths' and the website's other variants' (eans)
+  HP.eansOf = (p) => (p ? [p.ean, ...(p.vars || []).map((v) => v.ean), ...(p.lens || []).map((l) => l.ean), ...(p.eans || [])].filter(Boolean).map(String) : []);
   HP.matchVariant = (p, words) => {
     const vs = (p && p.vars) || [];
     if (vs.length < 2 || !words || !words.length) return null;
-    const hay = vs.map((v) => (v.sku + ' ' + v.label + ' ' + (v.key || '')).toLowerCase());
+    const hay = vs.map((v) => (v.sku + ' ' + v.label + ' ' + (v.key || '') + ' ' + (v.ean || '')).toLowerCase());
     let best = null, bs = 0;
     vs.forEach((v, i) => {
       const sc = words.filter((w) => hay[i].includes(w) && !hay.every((x) => x.includes(w))).length;
@@ -387,7 +389,7 @@
       // connectors from the strict list (old values such as 'coax', 'sub' or plain 'usb' are mapped; see js/ports.js)
       if (HP.ports) ['in', 'out'].forEach((side) => [p].concat(Object.values(p.vio || {})).forEach((o) => (o[side] || []).forEach((x) => { x.conn = HP.ports.conn(x.conn, x, side); })));
       if (HP.ports && p.cable) { const e = HP.ports.cableEnds(p); if (e) p._ends = e; }
-      p._hay = [p.brand, p.name, p.sku, p.site || '', ...(p._ends || []).map((c) => (HP.ports.CONNECTORS[c] || c) + ' ' + c), ...(p.vars || []).map((v) => v.sku + ' ' + v.label + ' ' + (v.key || '')), ...(p.cats || []), ...HP.allPorts(p, 'in').map((x) => x.label), ...HP.allPorts(p, 'out').map((x) => x.label),
+      p._hay = [p.brand, p.name, p.sku, p.site || '', ...HP.eansOf(p), ...(p._ends || []).map((c) => (HP.ports.CONNECTORS[c] || c) + ' ' + c), ...(p.vars || []).map((v) => v.sku + ' ' + v.label + ' ' + (v.key || '')), ...(p.cats || []), ...HP.allPorts(p, 'in').map((x) => x.label), ...HP.allPorts(p, 'out').map((x) => x.label),
         p.bt ? 'bluetooth bt' : '', p.wifi ? 'wifi wi-fi' : '', p.ct || '', p.kw || '', (p.cats || []).join(' ').replace(/Receivers/g, 'Recievers')].join(' ').toLowerCase();
     });
     const tb = (DATA.templates || []).filter((t) => !d.delTemplates.includes(t.id)).map((t) => d.templates[t.id] || t);
@@ -474,7 +476,7 @@
   };
   // a product that is no longer sold (gone: left the website, or only an outlet unit is left) is only found by its exact SKU
   // (product, colour or length SKU), so older drawings and a seller looking for that one item still find it
-  cat.skuWord = (p, w) => { const W = String(w).toUpperCase(); return [p.sku, p.site].concat((p.vars || []).map((v) => v.sku), (p.lens || []).map((l) => l.sku)).some((x) => x && String(x).toUpperCase() === W); };
+  cat.skuWord = (p, w) => { const W = String(w).toUpperCase(); return [p.sku, p.site].concat((p.vars || []).map((v) => v.sku), (p.lens || []).map((l) => l.sku), HP.eansOf(p)).some((x) => x && String(x).toUpperCase() === W); };
   cat.findable = (p, words) => !p.gone || (words || []).some((w) => cat.skuWord(p, w));
   // a search word: in the product's text, or a length the cable is sold in ("cl1 hdmi 5m" finds CL1 HDMI 8K, sold in 1–10 m)
   cat.matchWord = (p, w) => {
@@ -491,7 +493,10 @@
   cat.pickOpt = (G, words) => {
     const want = (words || []).map((w) => /^(\d+(?:[.,]\d+)?)m?$/.exec(w)).filter(Boolean).map((m) => parseFloat(m[1].replace(',', '.')));
     const last = +HP.LS.get('cableLen', 0);
-    return (want.length && G.opts.find((o) => want.includes(o.m))) || (last && G.opts.find((o) => o.m >= last)) || G.opts.find((o) => o.m >= 1) || G.opts[0];
+    // a scanned or typed EAN picks its own length (2026-12-07)
+    const eanOfOpt = (o) => { const p = cat.get(o.id); if (!p) return ''; const l = o.lv && (p.lens || []).find((x) => x.sku === o.lv); return String((l ? l.ean : p.ean) || ''); };
+    const byEan = (words || []).length && G.opts.find((o) => { const e = eanOfOpt(o); return e && words.includes(e); });
+    return byEan || (want.length && G.opts.find((o) => want.includes(o.m))) || (last && G.opts.find((o) => o.m >= last)) || G.opts.find((o) => o.m >= 1) || G.opts[0];
   };
   cat.familyPick = (f) => { const last = +HP.LS.get('cableLen', 0); return (last && f.find((x) => cat.lenOf(x) >= last)) || f.find((x) => cat.lenOf(x) >= 1) || f[0]; };
   cat.dirtyCount = () => { const d = cat.draft; return Object.keys(d.products).length + d.delProducts.length + Object.keys(d.templates).length + d.delTemplates.length + (d.ignore || []).length; };

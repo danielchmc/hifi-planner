@@ -326,7 +326,7 @@
     // relevance: SKU or name starting with the search, then name/brand containing it, discontinued last
     const score = (p, words, v) => {
       if (!words.length) return p.gone ? 9 : 0;
-      const w = words.join(' '), name = (p.brand + ' ' + p.name).toLowerCase(), skus = [p.sku, ...(p.vars || []).map((x) => x.sku)].map((x) => String(x || '').toLowerCase());
+      const w = words.join(' '), name = (p.brand + ' ' + p.name).toLowerCase(), skus = [p.sku, ...(p.vars || []).map((x) => x.sku), ...HP.eansOf(p)].map((x) => String(x || '').toLowerCase()); // an EAN counts as a SKU
       let s = skus.some((x) => x === w) ? 0 : skus.some((x) => x.startsWith(w)) ? 1 : p.name.toLowerCase().startsWith(w) || name.startsWith(w) ? 2 : name.includes(w) ? 3 : 4;
       if (v) s -= 0.5;
       return s + (p.gone ? 9 : 0) + (p.generic ? 5 : 0); // generic devices after the real products

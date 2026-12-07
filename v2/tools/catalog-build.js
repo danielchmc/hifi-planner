@@ -317,20 +317,6 @@ if (fs.existsSync(ownFile)) {
     return p;
   };
   const next = generated.map((g, i) => enrich(Object.assign({}, g), g.site ? webBySku.get(U(g.site)) : null, learnt(own[i]), own[i]));
-  /* EAN alongside the SKU (2026-12-01): the website carries EAN per variant (parsed above into products[].variants[].ean). Attach it
-     to each app product and each of its colour variants, keyed by SKU, so it is ready for POS / Business Central and the official
-     API without another scrape. The till SKU (p.sku) is a variant SKU for a single-item product, so its EAN lands on p.ean. */
-  const eanBySku = new Map();
-  products.forEach((w) => (w.variants || []).forEach((v) => { if (v.ean && v.sku) eanBySku.set(U(v.sku), v.ean); }));
-  const eanOf = (sku) => sku && eanBySku.get(U(sku));
-  RT.ean = 0;
-  next.forEach((p) => {
-    let any = false;
-    if (p.vars) p.vars.forEach((v) => { const e = eanOf(v.sku); if (e) { v.ean = e; any = true; } });
-    const e = eanOf(p.sku) || (p.vars && p.vars.length === 1 && eanOf(p.vars[0].sku)) || (!p.vars && eanOf(p.site));
-    if (e) p.ean = e;
-    if (e || any) RT.ean++;
-  });
   const ignored = new Set((() => { try { global.window.HP_DATA = {}; new Function('window', fs.readFileSync(path.join(APP, 'data', 'site-ignore.js'), 'utf8'))(global.window); return global.window.HP_DATA.siteIgnore || []; } catch (e) { return []; } })().map(U));
   const linked = new Set(next.map((p) => p.site && U(p.site)).filter(Boolean));
   let added = 0;
@@ -347,6 +333,30 @@ if (fs.existsSync(ownFile)) {
     if (w.facets.bt) p.bt = true; if (w.facets.wifi) p.wifi = true;
     next.push(enrich(p, w)); added++;
   }
+  /* EAN alongside the SKU (2026-12-01): the website carries EAN per variant (parsed above into products[].variants[].ean). Attach it
+     to each app product and each of its colour variants, keyed by SKU, so it is ready for POS / Business Central and the official
+     API without another scrape. The till SKU (p.sku) is a variant SKU for a single-item product, so its EAN lands on p.ean. */
+  // (after the website products added just above, so they get their EANs too)
+  const eanBySku = new Map();
+  products.forEach((w) => (w.variants || []).forEach((v) => { if (v.ean && v.sku) eanBySku.set(U(v.sku), v.ean); }));
+  const eanOf = (sku) => sku && eanBySku.get(U(sku));
+  RT.ean = 0;
+  // 2026-12-07: also the lengths of a cable (lens) and, for a product without colour variants here whose website product has
+  // several (DALI Menuet SE in two finishes), every EAN of those in eans, so a scanned or typed EAN finds the product
+  const eansOfSite = new Map();
+  products.forEach((w) => { const es = (w.variants || []).map((v) => v.ean).filter(Boolean); if (es.length) eansOfSite.set(U(w.sku), es); });
+  RT.eanNone = [];
+  next.forEach((p) => {
+    let any = false;
+    if (p.vars) p.vars.forEach((v) => { const e = eanOf(v.sku); if (e) { v.ean = e; any = true; } });
+    if (p.lens) p.lens.forEach((l) => { const e = eanOf(l.sku); if (e) { l.ean = e; any = true; } });
+    const site = p.site ? eansOfSite.get(U(p.site)) || [] : [];
+    const e = eanOf(p.sku) || (p.vars && p.vars.length === 1 && eanOf(p.vars[0].sku)) || (!p.vars && site.length === 1 && site[0]) || (!p.vars && eanOf(p.site));
+    if (e) p.ean = e;
+    const have = new Set([p.ean, ...(p.vars || []).map((v) => v.ean), ...(p.lens || []).map((l) => l.ean)].filter(Boolean)), more = site.filter((x) => !have.has(x));
+    if (more.length) p.eans = more; else delete p.eans;
+    if (e || any || more.length) RT.ean++; else if (p.site && !p.gone) RT.eanNone.push(p.brand + ' ' + p.name + ' [' + p.sku + ']');
+  });
   // cable lengths: a cable the website sells in fixed lengths gets them all (lens), so the cable picker can offer one row with a
   // length button per length. A length that has its own card in HiFi Planner (a per-length card, link.v) points at that card (id).
   const lenOf = (v) => { const t = (v.specs || {})['Kabellængde (m)'] || ((/([\d.,]+)\s*(m\b|meter)/i.exec(v.label || '') || [])[1]); const n = parseFloat(String(t || '').replace(',', '.')); return n > 0 ? n : 0; };
@@ -483,7 +493,7 @@ if (fs.existsSync(ownFile)) {
     '- Prices held by the plausibility check (as the sync does): ' + RT.held.length,
     RT.lost.length ? '- Link no longer on the website: ' + RT.lost.join(', ') : '- Every link points at a product the website lists', '');
   P('', '**App catalogue** (`build/app-products.js`' + (SWITCHED ? ', used by the app' : ', not used by the app yet') + '): ' + RT.next.products + ' products (' + RT.next.added + ' from the website that HiFi Planner does not have yet, without ports), ' + (RT.next.uncategorised.length ? RT.next.uncategorised.length + ' without a category: ' + RT.next.uncategorised.slice(0, 20).join(', ') : 'every product has a category') + '.', '');
-  P('**EAN**: ' + RT.ean + ' products carry an EAN from the website (on the product and its colour variants; ready for POS / the official API).');
+  P('**EAN**: ' + RT.ean + ' products carry an EAN from the website (on the product, its colour variants and cable lengths, and in eans for the website\'s other variants; searchable in the app, ready for POS / the official API).' + (RT.eanNone.length ? ' ' + RT.eanNone.length + ' products sold on the website have none there: ' + RT.eanNone.slice(0, 60).join(', ') + (RT.eanNone.length > 60 ? ', …' : '') + '.' : ''));
   P('**Cable ends**: ' + Object.entries(RT.ends).map(([k, n]) => n + ' ' + ({ hand: 'set by hand', name: 'from the name', 'name+spec': 'from the name and the website\'s connector list', spec: 'from the website\'s connector list', type: 'from the cable type', set: 'from the old connector list', guess: 'guessed' }[k] || k)).join(', ') + '.', '');
   if (RT.endsGuess.length) { P('Guessed cable ends (check in the Editor: open the cable and set End A / End B):', ''); RT.endsGuess.slice(0, 60).forEach((x) => P('- ' + x)); if (RT.endsGuess.length > 60) P('- … ' + (RT.endsGuess.length - 60) + ' more'); P(''); }
   // male/female and mono/stereo: cables decided by name or type, guesses listed; device ports by rules (js/ports.js), the
