@@ -286,11 +286,22 @@
       const pool = bySy[sku];
       const n = Math.min(...b.parts.map((x) => Math.floor(pool.filter((it) => it.pid === x.id).length / x.qty)));
       if (!(n >= 1)) return;
-      let parts = 0;
-      b.parts.forEach((x) => { const its = pool.filter((it) => it.pid === x.id && !used.has(it.id)).slice(0, x.qty * n); its.forEach((it) => { used.add(it.id); parts += HP.priceOf(cat.get(it.pid), it).price; }); sysHave[x.id] = (sysHave[x.id] || 0) + its.length; });
-      const each = parts / n, was = Math.max(each, b.was || 0);
-      rows.set('sys|' + sku, { key: 'sys|' + sku, name: cat.systemName(b), url: b.url ? 'https://www.hifiklubben.dk' + b.url : '', sku, price: b.price, was: was > b.price ? Math.round(was) : 0, qty: n, cable: false, sys: true,
-        parts: cat.sysPartsText(b) });
+      // each of the n systems priced as its cards are (cat.sysPrice: only the website's default combination has a price for now);
+      // systems in the same variants share a line, others get one each, named with their variants ("… · 65\"")
+      const take = {};
+      b.parts.forEach((x) => { take[x.id] = pool.filter((it) => it.pid === x.id && !used.has(it.id)).slice(0, x.qty * n); take[x.id].forEach((it) => used.add(it.id)); sysHave[x.id] = (sysHave[x.id] || 0) + take[x.id].length; });
+      for (let k = 0; k < n; k++) {
+        const its = []; b.parts.forEach((x) => its.push(...take[x.id].slice(k * x.qty, (k + 1) * x.qty)));
+        // the bundle's own combination keeps the line key 'sys|<SKU>' (price adjustments made before stay on it); another gets its variants
+        const sp = cat.sysPrice(b, its), key = 'sys|' + sku + (sp.other ? '|' + sp.picks.join('|') : ''), row = rows.get(key);
+        if (row) { row.qty++; row.ids.push(...its.map((it) => it.id)); continue; }
+        const r = { key, name: cat.systemName(b) + (sp.picks.length ? ' · ' + sp.picks.join(', ') : ''), url: b.url ? 'https://www.hifiklubben.dk' + b.url : '', sku, price: sp.price, was: sp.was, qty: 1, cable: false, sys: true,
+          parts: cat.sysPartsText(b) };
+        // another variant than the website's default combination: no price on purpose (cat.sysPrice), never calculated
+        if (sp.other) { r.noPrice = true; r.varNoPrice = true; }
+        Object.defineProperty(r, 'ids', { value: its.map((it) => it.id) }); // the line's cards (C.rowKeyOf), not part of the line's data
+        rows.set(key, r);
+      }
     });
     // items with np ("not priced") are left out, e.g. a diagram card that only explains the wiring
     d.items.forEach((it) => {
@@ -354,7 +365,7 @@
   // the price-list line a card is counted on (its key in d.pr.l)
   C.rowKeyOf = (it) => {
     const p = it && cat.get(it.pid); if (!p) return '';
-    if (it.sy && C.priceRows().list.some((r) => r.key === 'sys|' + it.sy)) return 'sys|' + it.sy;
+    if (it.sy) { const r = C.priceRows().list.find((x) => x.sys && x.ids && x.ids.includes(it.id)); if (r) return r.key; }
     if (it.m && cat.isPerMetre(p)) return p.id + '|';
     return p.id + '|' + (HP.priceOf(p, it).label || '');
   };
@@ -428,6 +439,8 @@
         // on screen only: the prices are too old to trust a campaign price (HP.STALE_HOURS)
         HP.pricesGuarded() ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, t('Prices are {} old: campaign prices are not shown. Check the till.', 'Priserne er {} gamle: kampagnepriser vises ikke. Tjek kassen.').replace('{}', HP.pricesAgeText()))) : null,
         noPrice ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, noPrice + t(' item(s) without a price are not in the total. Check the till.', ' vare(r) uden pris er ikke med i totalen. Tjek kassen.'))) : null,
+        // a system in another variant than its default combination (cat.sysPrice): no price on purpose, for now
+        list.some((r) => r.varNoPrice) ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, t('HiFi Planner cannot price a system in other variants than its default yet: each combination has its own price on hifiklubben.dk. Look it up there and set it in Price adjustments.', 'HiFi Planner kan endnu ikke prissætte et system i andre varianter end standard: hver kombination har sin egen pris på hifiklubben.dk. Slå den op der, og sæt den i Prisjusteringer.'))) : null,
         // on screen only: connections still without a cable, and the way to complete the proposal
         nMissing() ? h('button.pl-nudge.no-print', { onpointerdown: (e) => e.stopPropagation(), onclick: () => HP.complete.open() }, icon('cable', 13),
           nMissing() + ' ' + t(nMissing() === 1 ? 'connection without a cable' : 'connections without a cable', nMissing() === 1 ? 'forbindelse uden kabel' : 'forbindelser uden kabel'), h('b', null, t('Related products →', 'Relaterede produkter →'))) : null);
@@ -490,7 +503,7 @@
   const cardPr = (it) => {
     if (it.kind !== 'product' || it.np || it.hid || !prCustom.size) return null;
     const p = cat.get(it.pid); if (!p) return null;
-    if (it.sy && prCustom.has('sys|' + it.sy)) return prCustom.get('sys|' + it.sy);
+    if (it.sy) { const k = [...prCustom.keys()].find((x) => x === 'sys|' + it.sy || x.startsWith('sys|' + it.sy + '|')); if (k && C.rowKeyOf(it) === k) return prCustom.get(k); }
     return prCustom.get(it.m && cat.isPerMetre(p) ? p.id + '|' : p.id + '|' + (HP.priceOf(p, it).label || '')) || null;
   };
   // a card's height on the 20-unit grid (at its card size): the frame grows a little at the bottom, so no mark, name on two lines or

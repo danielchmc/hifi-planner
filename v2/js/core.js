@@ -523,6 +523,32 @@
         { url: b.url, img: whole && b.img ? [b.img] : [], cats: b.cat ? [b.cat] : [], kind: 'system', scope: 'pricelist', ty: b.type, rest: b.rest, whole: whole ? 1 : 0, sysOf: b.sku }));
     });
   }
+  /* one system's price as its cards are (2026-12-07). KNOWN LIMITATION, on purpose: the website has its own price for every
+     combination of a bundle's variants, with no rule between them (R85H + HW-Q995F: 55" 12.999, 65" 13.999, 75" 16.999, 100"
+     101.498), and only the default combination's price is in the catalogue. Until HQ gives us the real price source, a system
+     is priced only in its default combination: each part in its first listed variant (x.v, the website's default). A system
+     with a card in another variant gets no price ("Ingen pris": not in the total, "Pris oplyses i butikken" for the customer, a
+     BC warning); the seller can set the price by hand in Prisjusteringer. Never calculated. its: the system's cards (a part's qty
+     of each). Returns { price (0 when unknown), was, picks (the chosen variants of parts with a choice, for the line's name),
+     other (a card is not in the default variant) }. See README "Known limitations". */
+  cat.sysPrice = (b, its) => {
+    let normal = 0, other = false;
+    const picks = [];
+    b.parts.forEach((x) => {
+      const p = cat.get(x.id); if (!p) return;
+      const mine = (its || []).filter((it) => it.pid === x.id).slice(0, x.qty), dv = x.v || ((p.vars || [])[0] || {}).sku;
+      let moved = false;
+      mine.forEach((it) => {
+        const pp = HP.priceOf(p, it);
+        normal += pp.was > pp.price ? pp.was : pp.price || 0;
+        if (dv && it.v && it.v !== dv) other = moved = true;
+      });
+      if ((x.vs || moved) && mine[0]) { const v = HP.variantOf(p, mine[0]); if (v) picks.push(v.label); }
+    });
+    if (other) return { price: 0, was: 0, picks, other };
+    const before = Math.max(normal, b.was || 0);
+    return { price: b.price, was: before > b.price ? Math.round(before) : 0, picks, other };
+  };
   // a part only sold in the system, without the system's brand ("2× CANVAS HiFi Front 55”" → "2× Front 55”"), like the card names
   cat.restName = (x, brand) => String(x).replace(new RegExp('^((?:\\d+× )?)' + String(brand || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+', 'i'), '$1');
   // a system's parts as one line: "2× Sonik 3 · N331 · TV Bracket 55”" (the parts that are cards, then the ones only in the system)

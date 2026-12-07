@@ -428,9 +428,15 @@ if (fs.existsSync(ownFile)) {
         const p = appBy.get(x.sku) || x.variants.map((v) => appBy.get(v)).find(Boolean);
         if (!p) { const k = x.label || x.name; rest.set(k, (rest.get(k) || 0) + x.qty); continue; }
         // one listed variant of a product sold in colours: the system comes in that colour
-        const v = x.variants.length === 1 && (p.vars || []).some((y) => U(y.sku) === x.variants[0]) ? x.variants[0] : undefined;
+        // 2026-12-07: the website has its own price for every combination of a bundle's variants, and only the default
+        // combination's price (each part in its first listed variant) is in the catalogue. So a part with a choice of variants
+        // starts in its first listed one (v, the website's default) and is marked vs (it has a choice): the app prices the system
+        // only in that combination, and gives it no price in any other (known limitation until HQ's price source; README).
+        const mine = x.variants.filter((s) => (p.vars || []).some((y) => U(y.sku) === s));
+        const vs = mine.length > 1;
+        const v = vs ? mine[0] : x.variants.length === 1 && (p.vars || []).some((y) => U(y.sku) === x.variants[0]) ? x.variants[0] : undefined;
         const same = parts.find((q) => q.id === p.id && q.v === v);
-        if (same) same.qty += x.qty; else parts.push(Object.assign({ id: p.id, qty: x.qty }, v ? { v } : {}));
+        if (same) same.qty += x.qty; else parts.push(Object.assign({ id: p.id, qty: x.qty }, v ? { v } : {}, vs ? { vs: 1 } : {}));
       }
       const e = { sku: b.sku, brand: b.brand, model: b.model, type: b.type.da, cat: b.cat, url: b.url, price: Math.round(b.price), was: b.was > b.price ? Math.round(b.was) : 0, img: b.img, parts };
       if (rest.size) {
