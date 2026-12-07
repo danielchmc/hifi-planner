@@ -173,6 +173,26 @@
       const n = Object.keys(cur.vio || {}).length;
       return h('.io-varbar', null, h('span.lab', null, t('Ports for', 'Porte for')), sel, btn, n ? h('small.muted', null, n + t(n === 1 ? ' variant has its own ports' : ' variants have their own ports', n === 1 ? ' variant har egne porte' : ' varianter har egne porte')) : '');
     }
+    /* EAN (2026-12-07): read-only, from hifiklubben.dk (the catalogue build attaches it by SKU; not edited here, and a Publish keeps
+       the newest). The field shows the product's own; a product with colour variants or lengths lists each one's below, and the
+       website's other variants (eans) too. A click on an EAN copies it. */
+    const copyEan = (e) => HP.copyText(e, t('EAN copied', 'EAN kopieret'));
+    function eanField() {
+      const own = cur.ean || (!(cur.vars || []).some((v) => v.ean) && (cur.eans || []).length === 1 ? cur.eans[0] : '');
+      const more = (cur.vars || []).some((v) => v.ean) || (cur.lens || []).some((l) => l.ean) || (cur.eans || []).length > 1;
+      const box = h('input.ed-ean', { value: own || '', readOnly: true, placeholder: more ? t('Per variant, below', 'Pr. variant, nedenfor') : t('None on hifiklubben.dk', 'Ingen på hifiklubben.dk'),
+        title: own ? t('From hifiklubben.dk. Click to copy.', 'Fra hifiklubben.dk. Klik for at kopiere.') : '', onclick: () => { if (own) copyEan(own); } });
+      return h('label.field', null, h('span', null, 'EAN'), box);
+    }
+    function eanList() {
+      const rows = [...(cur.vars || []).filter((v) => v.ean).map((v) => [v.label || v.sku, v.sku, v.ean]),
+        ...(cur.lens || []).filter((l) => l.ean).map((l) => [l.label || (l.m + ' m'), l.sku, l.ean]),
+        ...((cur.vars || []).some((v) => v.ean) || (cur.eans || []).length > 1 ? (cur.eans || []).map((e) => [t('Website variant', 'Variant på hjemmesiden'), '', e]) : [])];
+      if (!rows.length) return '';
+      return h('.ed-eans', null, h('.lab', null, t('EAN per variant', 'EAN pr. variant')),
+        h('table', null, h('tbody', null, rows.map(([lab, sku, e]) => h('tr', null, h('td', null, lab), h('td.muted', null, sku),
+          h('td', null, h('button.ean-copy', { type: 'button', title: t('Copy EAN', 'Kopiér EAN'), onclick: () => copyEan(e) }, e, icon('copy', 12))))))));
+    }
     let prevBox;
     function preview() {
       if (!prevBox || cur.cable) return;
@@ -205,7 +225,8 @@
         h('.ed-head', null, h('h3', null, isNew ? (cur.cable ? t('New cable', 'Nyt kabel') : t('New product', 'Nyt produkt')) : cur.brand + ' ' + cur.name),
           siteLink(cur) && h('a.link', { href: siteLink(cur), target: '_blank', rel: 'noopener' }, t('Open on hifiklubben.dk ↗', 'Åbn på hifiklubben.dk ↗')), !isNew && h('code', null, cur.id)),
         h('.grid2', null, f('Brand', inp('brand', { list: 'ed-brands' })), f(t('Model name', 'Modelnavn'), inp('name')), f('SKU', inp('sku')), f(t('Price (DKK)', 'Pris (DKK)'), inp('price', Object.assign({ type: 'number', min: 0, step: 1 }, ro))),
-          h('span'), f(t('Price before discount (empty if none)', 'Førpris ved rabat (tom hvis ingen)'), inp('was', Object.assign({ type: 'number', min: 0, step: 1 }, ro)))),
+          eanField(), f(t('Price before discount (empty if none)', 'Førpris ved rabat (tom hvis ingen)'), inp('was', Object.assign({ type: 'number', min: 0, step: 1 }, ro)))),
+          eanList(),
         h('small.muted', null, fromSite ? t('Price, discount and colours come from hifiklubben.dk (' + cur.site + ') and are updated every hour.', 'Pris, rabat og farver kommer fra hifiklubben.dk (' + cur.site + ') og opdateres hver time.')
           : t('Price, discount and colours are updated every hour from hifiklubben.dk when the SKU matches.', 'Pris, rabat og farver opdateres hver time fra hifiklubben.dk, når SKU’en matcher.')),
         h('datalist#ed-brands', null, [...new Set(cat.list.map((p) => p.brand))].sort().map((b) => h('option', { value: b }))),
