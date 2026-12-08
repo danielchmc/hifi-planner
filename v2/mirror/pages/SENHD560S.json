@@ -134,14 +134,30 @@
     "productCode": "SENHD560SBK",
     "ean": "4044155257267",
     "priceDetails": {
-     "priceValueId": 1217696,
-     "price": 1024,
-     "priceFormatted": "1.024,-",
+     "priceValueId": 1202249,
+     "price": 899,
+     "priceFormatted": "899,-",
+     "priceBefore": 1024,
+     "priceBeforeFormatted": "1.024,-",
+     "priceSavingsFormatted": "125,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1024
+     "offerExpiryDate": "2026-12-27T22:59:00Z",
+     "unitPrice": 899,
+     "unitPriceBefore": 1024
     },
+    "ribbons": [
+     {
+      "text": "Spar 12%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -176,7 +192,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 139,
+     "availableQuantity": 260,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -210,6 +226,7 @@
     "energySpecifications": {},
     "url": "/sennheiser-hd-560s-head-fi-hoeretelefoner/senhd560sbk/",
     "canonicalUrl": "/sennheiser-hd-560s-head-fi-hoeretelefoner/senhd560sbk/",
+    "lowestShippingPriceRaw": 29,
     "addOns": [
      {
       "sku": "TTTI3SI",
@@ -263,48 +280,76 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENHD560S leverer varm, klar, detaljeret og rummelig lyd med en neutral og velafbalanceret signatur, som gør musik, gaming og studiebrug både præcist og medrivende. Den lave vægt og åbne konstruktion giver god komfort ved lange sessioner, mens det fremragende pris-ydelsesforhold gør hovedtelefonerne særligt attraktive til hjemmebrug. De vigtigste kompromiser er lydlækage, lejlighedsvis tryk fra bøjlen, et til tider for kort kabel og muligheden for bedre lydstyrke og dynamik med en separat forstærker.",
+   "summary": "SENHD560S leverer varm, klar og meget detaljeret lyd med en rummelig og naturlig gengivelse, som gør musik, gaming og studiearbejde særligt medrivende. Den lette konstruktion, de bløde ørepuder og det åbne design giver høj komfort ved lang tids brug og en luftig lytteoplevelse. Det fremragende forhold mellem pris og ydelse roses bredt, mens det korte kabel, lydlækage og et lejlighedsvist behov for forstærkning er de største begrænsninger.",
    "headlines": {
-    "clear, detailed and balanced sound": {
-     "sentimentAnalysis": "Anmelderne roser den præcise, neutrale, detaljerede og velafbalancerede gengivelse med ren bas og et rummeligt lydbillede.",
-     "simpleTitle": "Klar, detaljeret og afbalanceret lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "862b76c2-4ecb-4b7d-bca5-94fd23246535"
-    },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Den lette konstruktion, bløde puder og rummelige ørekopper beskrives gentagne gange som komfortable i lange sessioner.",
-     "simpleTitle": "Komfortable ved lang tids brug",
-     "bias": "positive",
-     "key": "comfort",
-     "groupId": "ce99c76b-ccc5-4072-a5cf-805054f677cc"
-    },
-    "excellent value for money": {
-     "sentimentAnalysis": "Kombinationen af hi-fi-ydelse, alsidig brug og en relativt lav pris vurderes bredt som fremragende.",
-     "simpleTitle": "Fremragende pris-ydelse-forhold",
+    "exceptional value for the price": {
+     "sentimentAnalysis": "Kombinationen af hi-fi-lyd, komfort og lav pris beskrives gentagne gange som svær at slå.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "5af9b099-6909-4473-818f-0229ca983aa8"
+     "groupId": "1db26191-da59-43ab-8d18-d249cade9c69"
     },
-    "cable length can be limiting": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer det medfølgende kabel som for kort, mens andre finder længden tilstrækkelig eller værdsætter adapteren og den udskiftelige forbindelse.",
-     "simpleTitle": "Kabellængden kan være begrænsende",
+    "very comfortable for long listening": {
+     "sentimentAnalysis": "Lav vægt, bløde puder og rummelige ørekopper giver komfort i timevis.",
+     "simpleTitle": "Meget behagelige ved lang tids brug",
+     "bias": "positive",
+     "key": "comfort",
+     "groupId": "ee3b9021-d067-49fb-ab09-af7cd3562aca"
+    },
+    "clear, detailed and natural sound": {
+     "sentimentAnalysis": "Lyden roses bredt for klarhed, detaljer, neutralitet og balance.",
+     "simpleTitle": "Klar, detaljeret og naturlig lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "9659e4dd-32a4-44db-970e-c7be07f68488"
+    },
+    "excellent gaming and studio detail": {
+     "sentimentAnalysis": "Præcis rumlighed, placering og fine detaljer gør høretelefonerne særligt stærke til gaming, mixing og tracking.",
+     "simpleTitle": "Fremragende detaljer til gaming og studie",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "9659e4dd-32a4-44db-970e-c7be07f68488"
+    },
+    "clamping can feel tight for some users": {
+     "sentimentAnalysis": "Flere anmeldelser nævner et indledende eller længerevarende tryk på hoved, ører eller briller, selv om tilpasning kan hjælpe.",
+     "simpleTitle": "Bøjlen kan føles stram for nogle",
      "bias": "negative",
-     "key": "cable",
-     "groupId": "8d13d92d-2cca-420a-9007-a0033b4ab2c6"
+     "key": "comfort",
+     "groupId": "ee3b9021-d067-49fb-ab09-af7cd3562aca"
     },
-    "open design leaks outside noise": {
-     "sentimentAnalysis": "Den åbne konstruktion giver en luftig gengivelse, men isolerer ikke fra omgivelsernes lyd og lader også lyd slippe ud.",
-     "simpleTitle": "Åbent design lukker omgivelseslyd ind",
+    "amplification can unlock fuller performance": {
+     "sentimentAnalysis": "Nogle kilder driver høretelefonerne fint, mens en DAC eller hovedtelefonforstærker giver mere fylde og lydstyrke med andre kilder.",
+     "simpleTitle": "Forstærkning kan frigive den fulde ydelse",
+     "bias": "meh",
+     "key": "amplification",
+     "groupId": "2bbc6f79-5c81-4f27-aef3-20c5b741335b"
+    },
+    "open design lets outside sound in": {
+     "sentimentAnalysis": "Det åbne design giver en luftig lyd, men isolerer kun lidt og egner sig derfor dårligt til støjende eller offentlige omgivelser.",
+     "simpleTitle": "Det åbne design lukker lyd udefra ind",
      "bias": "negative",
      "key": "open",
-     "groupId": "7c702130-c01d-4d6c-8120-144a784a905d"
+     "groupId": "fa66097c-a561-4550-9bdc-91fbcb5e4992"
+    },
+    "the cable is too short for some setups": {
+     "sentimentAnalysis": "Klager over det korte kabel går igen, især til gaming, studiebrug og stationær lytning derhjemme.",
+     "simpleTitle": "Kablet er for kort til nogle opsætninger",
+     "bias": "negative",
+     "key": "cable",
+     "groupId": "0b7c642f-ccc9-4759-9717-d263dcc022f7"
+    },
+    "some listeners find the treble bright or the bass restrained": {
+     "sentimentAnalysis": "En mindre del af kommentarerne beskriver klangen som lidt flad, lys i diskanten eller mindre fyldig i den dybeste bas.",
+     "simpleTitle": "Nogle oplever diskanten som lys eller bassen som afdæmpet",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "9659e4dd-32a4-44db-970e-c7be07f68488"
     }
    },
    "grouping": {
-    "862b76c2-4ecb-4b7d-bca5-94fd23246535": {
+    "9659e4dd-32a4-44db-970e-c7be07f68488": {
      "title": "Lydkvalitet",
-     "id": "862b76c2-4ecb-4b7d-bca5-94fd23246535",
+     "id": "9659e4dd-32a4-44db-970e-c7be07f68488",
      "references": [
       "abbad33c-d463-445f-8256-7fc9c17a5570",
       "612d7dc5-e517-49a5-9b67-f68a81b0e924",
@@ -349,6 +394,7 @@
       "e878183f-e124-4425-a2f2-a423e987d440",
       "b870b8db-5665-45e9-92cf-eb594ed5d338",
       "27b33fe5-9c98-4c6e-ac81-1d7832e49271",
+      "f9c39c90-9a55-4beb-a8ea-f2ce2fc1bc77",
       "42b1f74f-e2e0-46f6-b471-0a4a899bd2f7",
       "9ad17a6c-0d6a-4d5a-bde0-1d13d43ba6d5",
       "c3dcabd0-fb83-4dc2-9ead-60c4dbc1321e",
@@ -359,12 +405,14 @@
       "40369366-1bce-4ef5-a61e-6a31aebb7373",
       "63e31dc7-c1f3-4cb9-9cd6-7a5be54d094b",
       "5cb49af7-2497-4bc5-a419-d891e0988147",
+      "a3217ae6-a8af-428e-90fa-5c8e767253ff",
+      "ff30f039-5b7d-4d89-a421-1abe00c1aa3a",
       "0659e005-7a88-4cd4-88e7-61a9ae00b1d4",
       "0dd00d23-b218-4b00-b683-2b90ffb17947",
       "46e99bf3-3f7b-483c-9f77-5a76e0a4ff19",
       "c5036c43-18e3-4592-b692-9e6e39aff31e",
       "b8772703-bd67-419f-85c1-0d1d95551f5f",
-      "e71f7ff1-e7ca-4f29-bb84-fdde7bbc7293",
+      "e71f7ff1-e7ca-4f29-bb15-640e7bbc7293",
       "4666d35a-e400-458c-8a38-6f26b71ffd8d",
       "82058764-b000-4859-8ee9-2111395392fc",
       "84feec76-ecd2-425b-8868-194928cf426b",
@@ -379,16 +427,15 @@
       "e356cbc8-2e1b-4046-936a-49e4783b7ee9",
       "ebe6cab5-b9b3-48f5-9b68-6f3949462cc1",
       "cd1ba03d-6591-4df6-8c4e-c079c30618b9",
-      "5cb13365-b240-4be4-b577-7155c10d018a",
       "77d2f9b6-7565-479f-a47c-ca983200fe88",
       "1ab5da45-e539-44a7-ad12-78e298f92771",
       "7ad1ae26-904f-452c-ad9e-0d5582642d9f",
       "a1bba550-8324-4f7d-92f5-9478b8041358"
      ]
     },
-    "ce99c76b-ccc5-4072-a5cf-805054f677cc": {
+    "ee3b9021-d067-49fb-ab09-af7cd3562aca": {
      "title": "Komfort",
-     "id": "ce99c76b-ccc5-4072-a5cf-805054f677cc",
+     "id": "ee3b9021-d067-49fb-ab09-af7cd3562aca",
      "references": [
       "624c5e7b-471f-4159-8243-eb5fc780f61d",
       "e572bddb-69ca-477e-9b72-e914f5dcfb26",
@@ -410,19 +457,19 @@
       "e878183f-e124-4425-a2f2-a423e987d440",
       "27b33fe5-9c98-4c6e-ac81-1d7832e49271",
       "9ad17a6c-0d6a-4d5a-bde0-1d13d43ba6d5",
+      "c3dcabd0-fb83-4dc2-9ead-60c4dbc1321e",
       "a3217ae6-a8af-428e-90fa-5c8e767253ff",
       "b49fcf9d-2aa7-44c6-9c23-c5b5d69ff9b6",
-      "e71f7ff1-e7ca-4f29-bb84-fdde7bbc7293",
       "4666d35a-e400-458c-8a38-6f26b71ffd8d",
       "82058764-b000-4859-8ee9-2111395392fc",
       "84feec76-ecd2-425b-8868-194928cf426b",
       "adf977d3-dbae-489c-ae40-225a22f252bb",
+      "e71f7ff1-e7ca-4f29-bb15-640e7bbc7293",
       "d3f9e9b7-ac28-4af1-be6c-d482daba2049",
       "202ffd14-fe7c-4aee-bd3d-857ede8c1108",
       "f980677b-a28a-4c88-9f2a-2c09d0fe2e47",
       "ab196f5f-8ce6-4bd8-bcf4-957e27266b60",
       "cd1ba03d-6591-4df6-8c4e-c079c30618b9",
-      "5cb13365-b240-4be4-b577-7155c10d018a",
       "7b97cada-5cb6-4c82-a160-265b972fe7ce",
       "cf3d097f-0805-4a6d-9d2b-557f0c97da7e",
       "79344264-59f5-4820-82c4-5620849981f6",
@@ -431,9 +478,9 @@
       "a1bba550-8324-4f7d-92f5-9478b8041358"
      ]
     },
-    "5af9b099-6909-4473-818f-0229ca983aa8": {
-     "title": "Pris-ydelse",
-     "id": "5af9b099-6909-4473-818f-0229ca983aa8",
+    "1db26191-da59-43ab-8d18-d249cade9c69": {
+     "title": "Pris og kvalitet",
+     "id": "1db26191-da59-43ab-8d18-d249cade9c69",
      "references": [
       "abbad33c-d463-445f-8256-7fc9c17a5570",
       "5342d990-27a8-4d7d-b385-a6a3f31e5b68",
@@ -445,10 +492,8 @@
       "81c91b1a-7b71-4358-a56f-2ed6e4cec2af",
       "8e9947cc-dca5-4e09-8316-89175a247650",
       "93c724a7-860b-4bf6-ba02-e133b85fdfe6",
-      "fd29b405-5976-4ae0-a456-2ba1917e2313",
       "b4878807-98b7-4e65-823f-5050f9786893",
       "4609ba7a-e301-4611-b084-f0693aff5a23",
-      "be998992-a7a1-4c81-b646-e1202b8e73d3",
       "a2f6f99a-a070-4d89-b29e-958ad4b892f9",
       "02223f8f-f883-46be-9fed-6506c14e8848",
       "d65e6c53-172b-40ce-b997-db64269c2e2b",
@@ -459,26 +504,28 @@
       "0a5d0167-2008-436e-a19c-1c23861ccd6a",
       "46e99bf3-3f7b-483c-9f77-5a76e0a4ff19",
       "b8772703-bd67-419f-85c1-0d1d95551f5f",
-      "e71f7ff1-e7ca-4f29-bb84-fdde7bbc7293",
+      "e71f7ff1-e7ca-4f29-bb15-640e7bbc7293",
       "0f1fc7ad-3319-41a6-8b94-9c49ec5bd29a",
+      "82058764-b000-4859-8ee9-2111395392fc",
       "84feec76-ecd2-425b-8868-194928cf426b",
+      "38a2cc15-cc9d-462d-9fb8-e26191ee02bb",
+      "c650c459-fd4b-482e-aaca-33acff72d200",
       "d3f9e9b7-ac28-4af1-be6c-d482daba2049",
       "31869b3d-0931-42d2-8bbb-0a4e2e31d85b",
       "202ffd14-fe7c-4aee-bd3d-857ede8c1108",
+      "f980677b-a28a-4c88-9f2a-2c09d0fe2e47",
       "6c52c11b-4e3d-4c68-9e28-765cf31fc331",
       "da85479f-4aea-473a-9ad8-ce1ed71b3ff8",
       "0990103c-b3b4-40ba-85ee-0b6c1febd5de",
       "d01d477f-98df-4cc6-b70c-bdd8b095eb0f",
-      "f50257b7-2084-4c29-9ac1-72ac207a0905",
-      "77d2f9b6-7565-479f-a47c-ca983200fe88",
-      "cd1ba03d-6591-4df6-8c4e-c079c30618b9",
       "ebe6cab5-b9b3-48f5-9b68-6f3949462cc1",
-      "a1bba550-8324-4f7d-92f5-9478b8041358"
+      "a84dcdda-d861-4320-bb15-300e94031843",
+      "f50257b7-2084-4c29-9ac1-72ac207a0905"
      ]
     },
-    "7c702130-c01d-4d6c-8120-144a784a905d": {
+    "fa66097c-a561-4550-9bdc-91fbcb5e4992": {
      "title": "Åbent design",
-     "id": "7c702130-c01d-4d6c-8120-144a784a905d",
+     "id": "fa66097c-a561-4550-9bdc-91fbcb5e4992",
      "references": [
       "624c5e7b-471f-4159-8243-eb5fc780f61d",
       "e572bddb-69ca-477e-9b72-e914f5dcfb26",
@@ -487,26 +534,40 @@
       "ae29f874-e215-4edf-bc48-c4124919a849",
       "f44ed53b-98f3-40c8-897c-f6a7a50056af",
       "697e804e-3bad-403a-b15b-e73937912b51",
-      "c3dcabd0-fb83-4dc2-9ead-60c4dbc1321e",
       "44cf79a0-a535-4e63-bf7d-e1950cfcaa50",
-      "4666d35a-e400-458c-8a38-6f26b71ffd8d",
+      "c3dcabd0-fb83-4dc2-9ead-60c4dbc1321e",
       "ebe6cab5-b9b3-48f5-9b68-6f3949462cc1",
+      "4666d35a-e400-458c-8a38-6f26b71ffd8d",
       "7ad1ae26-904f-452c-ad9e-0d5582642d9f"
      ]
     },
-    "8d13d92d-2cca-420a-9007-a0033b4ab2c6": {
+    "0b7c642f-ccc9-4759-9717-d263dcc022f7": {
      "title": "Kabel",
-     "id": "8d13d92d-2cca-420a-9007-a0033b4ab2c6",
+     "id": "0b7c642f-ccc9-4759-9717-d263dcc022f7",
      "references": [
       "0ca9a5a1-6c75-4fd6-87ea-f07b66fe095e",
       "6890460b-bcfc-4da5-ad4d-d43aa29f53d0",
       "9576fb79-6000-447c-9ec3-c04c43930f0e",
-      "e98b2b69-1ce5-498f-a8b0-e4175c3dc372",
-      "06c22c66-c1d2-441e-a197-973f45c0b316",
-      "4666d35a-e400-458c-8a38-6f26b71ffd8d",
       "c650c459-fd4b-482e-aaca-33acff72d200",
+      "06c22c66-c1d2-441e-a197-973f45c0b316",
       "5cb13365-b240-4be4-b577-7155c10d018a",
-      "7ad1ae26-904f-452c-ad9e-0d5582642d9f"
+      "7ad1ae26-904f-452c-ad9e-0d5582642d9f",
+      "e98b2b69-1ce5-498f-a8b0-e4175c3dc372",
+      "4666d35a-e400-458c-8a38-6f26b71ffd8d"
+     ]
+    },
+    "2bbc6f79-5c81-4f27-aef3-20c5b741335b": {
+     "title": "Forstærkning",
+     "id": "2bbc6f79-5c81-4f27-aef3-20c5b741335b",
+     "references": [
+      "9697ac4c-50d4-4bba-a860-3250b1094400",
+      "293feb23-8bf7-4b15-ae06-8e8c0eb73f35",
+      "8e9947cc-dca5-4e09-8316-89175a247650",
+      "46e99bf3-3f7b-483c-9f77-5a76e0a4ff19",
+      "b8772703-bd67-419f-85c1-0d1d95551f5f",
+      "e356cbc8-2e1b-4046-936a-49e4783b7ee9",
+      "0990103c-b3b4-40ba-85ee-0b6c1febd5de",
+      "1ab5da45-e539-44a7-ad12-78e298f92771"
      ]
     }
    },

@@ -194,30 +194,14 @@
     "productCode": "SENHDB630BK",
     "ean": "4260752333450",
     "priceDetails": {
-     "priceValueId": 1206705,
-     "price": 2999,
-     "priceFormatted": "2.999,-",
-     "priceBefore": 3990,
-     "priceBeforeFormatted": "3.990,-",
-     "priceSavingsFormatted": "991,-",
+     "priceValueId": 1206978,
+     "price": 3999,
+     "priceFormatted": "3.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-06T22:59:00Z",
-     "unitPrice": 2999,
-     "unitPriceBefore": 3990
+     "unitPrice": 3999
     },
-    "ribbons": [
-     {
-      "text": "Spar 25%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -255,8 +239,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 465,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 398,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -352,23 +336,18 @@
     "productCode": "SENHDB630SI",
     "ean": "4260752336130",
     "priceDetails": {
-     "priceValueId": 1206701,
-     "price": 2999,
-     "priceFormatted": "2.999,-",
-     "priceBefore": 3999,
-     "priceBeforeFormatted": "3.999,-",
-     "priceSavingsFormatted": "1.000,-",
+     "priceValueId": 1206983,
+     "price": 3999,
+     "priceFormatted": "3.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-06T22:59:00Z",
-     "unitPrice": 2999,
-     "unitPriceBefore": 3999
+     "unitPrice": 3999
     },
     "ribbons": [
      {
-      "text": "Spar 25%",
-      "ribbonType": "discount",
+      "text": "Nyhed",
+      "ribbonType": "new",
       "link": {
        "title": "",
        "target": "_blank",
@@ -410,7 +389,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 275,
+     "availableQuantity": 253,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -622,48 +601,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sennheiser HDB 630 leverer enestående klar, afbalanceret og detaljeret lyd med en varm, rummelig og audiofil karakter, især via den medfølgende USB-dongle eller med kabel. Omfattende EQ-muligheder, stærke tilslutningsmuligheder og lang batteritid gør hovedtelefonerne meget alsidige til musik, pendling, gaming og arbejde. Komfort og ANC er generelt gode, men mindre ørekopper, ustabil touchbetjening, softwareproblemer og ANC under de bedste Sony- og Bose-modeller er tilbagevendende kritikpunkter.",
+   "summary": "SENHDB630 er en fremragende trådløs audiophil hovedtelefon med varm, velafbalanceret og detaljeret lyd, fremragende klarhed, kraftfuld men kontrolleret bas og et omsluttende lydbillede. Appen, den parametriske EQ, USB-C-donglen og den lange batteritid gør pakken særdeles alsidig, mens komforten generelt er god, men kan begrænses af små ørepuder, varme eller tryk på hovedet. ANC er solid til pendling og indendørs brug, men ustabil mod vind og pludselige lyde, og touch-betjening, firmware og forbindelser giver gentagen kritik.",
    "headlines": {
-    "neutral, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser en afbalanceret, transparent og meget opløst gengivelse med stærk præcision, rumfornemmelse og instrumentadskillelse.",
-     "simpleTitle": "Neutral, detaljeret og rummelig lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "91bc083d-1401-48c6-bd95-a73ad421f106"
-    },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Mange anmeldelser beskriver en komfortabel og sikker pasform til lang tids lytning, trods enkelte meldinger om varme, tryk og små ørekopper.",
-     "simpleTitle": "Komfortable ved lang tids lytning",
-     "bias": "positive",
-     "key": "comfort",
-     "groupId": "b8338005-d9b6-49ad-8b99-9c5dfb0d2879"
-    },
-    "powerful EQ and USB audio options": {
-     "sentimentAnalysis": "Appens parametriske EQ og den medfølgende dongle beskrives gentagne gange som værdifulde værktøjer til lydtilpasning og trådløs lyd eller USB-lyd i høj kvalitet.",
-     "simpleTitle": "Kraftfuld EQ og USB-lyd",
-     "bias": "positive",
-     "key": "eq_app",
-     "groupId": "17443a79-e417-4b1e-bcf9-48f2e482728c"
-    },
     "anc is solid but not class-leading": {
-     "sentimentAnalysis": "ANC vurderes generelt som tilstrækkelig til god ved pendling og konstant baggrundsstøj, men er svagere end de førende løsninger fra Sony og Bose og mindre pålidelig ved uregelmæssig lyd eller vind.",
-     "simpleTitle": "ANC er solid, men ikke klasseledende",
-     "bias": "negative",
-     "key": "anc",
-     "groupId": "a3cedf5d-ee6c-4575-a2a3-7f97d978ee02"
-    },
-    "bass is controlled rather than boosted": {
-     "sentimentAnalysis": "Flere anmeldelser værdsætter den ærlige, ikke-buldrende tuning, mens andre synes, at bassen er for afdæmpet sammenlignet med basstærke alternativer.",
-     "simpleTitle": "Bassen er kontrolleret frem for fremhævet",
+     "sentimentAnalysis": "ANC vurderes som effektiv mod konstant støj indendørs og under pendling, men svagere end førende Sony- og Bose-modeller og mindre pålidelig mod vind eller pludselige lyde.",
+     "simpleTitle": "ANC er solid, men ikke klassens bedste",
      "bias": "meh",
+     "key": "anc",
+     "groupId": "cceeeef1-c573-48af-90ea-4aeb0dd65746"
+    },
+    "warm, balanced and highly detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den neutrale til varme tuning, klarhed, detaljering, placering og realistiske lydbillede.",
+     "simpleTitle": "Varm, velafbalanceret og meget detaljeret lyd",
+     "bias": "positive",
      "key": "sound",
-     "groupId": "91bc083d-1401-48c6-bd95-a73ad421f106"
+     "groupId": "166bcea2-3329-4104-89da-ba8cb56063ad"
+    },
+    "parametric EQ offers exceptional tuning flexibility": {
+     "sentimentAnalysis": "Appen og den parametriske EQ værdsættes gentagne gange for præcis personlig tilpasning, kalibrering og basjustering.",
+     "simpleTitle": "Parametrisk EQ giver fremragende tilpasningsmuligheder",
+     "bias": "positive",
+     "key": "app_eq",
+     "groupId": "bd13a76d-7694-474d-b9bb-8e348e976643"
+    },
+    "comfort is good but earcups can be small and warm": {
+     "sentimentAnalysis": "Komforten roses generelt ved lange sessioner, men flere anmeldelser nævner varme, smalle puder eller tryk ved større hoveder og ører.",
+     "simpleTitle": "God komfort, men ørekopperne kan være små og varme",
+     "bias": "meh",
+     "key": "comfort",
+     "groupId": "0b59bb23-2df3-4ccd-a8df-9f2c21e1081b"
+    },
+    "long battery life and versatile USB-C connectivity": {
+     "sentimentAnalysis": "Den cirka 60 timer lange batteritid og de mange muligheder via kabel, Bluetooth og dongle er blandt de største styrker.",
+     "simpleTitle": "Lang batteritid og alsidig USB-C-forbindelse",
+     "bias": "positive",
+     "key": "battery",
+     "groupId": "5220cfef-1c48-49d1-8338-1312472b0c44"
+    },
+    "bass can feel too restrained": {
+     "sentimentAnalysis": "Nogle lyttere savner mere bastryk og oplever standardlyden som flad eller mindre energisk end basstærke alternativer.",
+     "simpleTitle": "Bassen kan virke for afdæmpet",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "166bcea2-3329-4104-89da-ba8cb56063ad"
     }
    },
    "grouping": {
-    "91bc083d-1401-48c6-bd95-a73ad421f106": {
+    "166bcea2-3329-4104-89da-ba8cb56063ad": {
      "title": "Lydkvalitet",
-     "id": "91bc083d-1401-48c6-bd95-a73ad421f106",
+     "id": "166bcea2-3329-4104-89da-ba8cb56063ad",
      "references": [
       "1991288a-c774-46e4-9a3b-e5763ee53ea7",
       "d1706f43-c97f-41b2-9d0c-2fdfa2d02906",
@@ -691,7 +677,6 @@
       "39e8c785-7ba1-418c-b680-eb44e1865139",
       "f4d5b7d0-195a-4065-99fb-e66b65474cc4",
       "9eeaa616-0e5d-42eb-8f60-914a47f19f11",
-      "e1201fd2-84d1-430a-9153-4969e3b68c4c",
       "f5ba417d-0eb7-4d0b-bcf5-b5aed40551ff",
       "d6dcf1fe-3a2d-4291-9a47-e9efd95f667f",
       "da990a0f-02fe-401e-bc76-f457f77d53f3",
@@ -702,7 +687,6 @@
       "642a5fb2-4543-43d1-b5d5-f33c2fcd63f0",
       "eb88293f-172d-4ecf-bc58-b502b2f9b2a7",
       "9656c160-89f9-4d56-b7d5-d8cc5d5f4c7b",
-      "4a7e3e85-61ec-47bd-9cfc-754b729f14e3",
       "e77fce83-58ee-4013-9d67-2d79e4008cdc",
       "f15db1a8-ecff-405c-a1a6-ee992f6179e0",
       "0f320e8e-9cd9-41d5-b09b-27c0d4f8312e",
@@ -712,35 +696,9 @@
       "b3e5fa5e-78da-4ce1-b29a-c7118f40dde5"
      ]
     },
-    "17443a79-e417-4b1e-bcf9-48f2e482728c": {
-     "title": "App og equalizer",
-     "id": "17443a79-e417-4b1e-bcf9-48f2e482728c",
-     "references": [
-      "d1706f43-c97f-41b2-9d0c-2fdfa2d02906",
-      "746f7b9d-9fb8-49b4-adb3-4144107a9899",
-      "90ff6bce-6be1-4fee-806b-a69b68e5a933",
-      "3960e3bc-a8f1-4387-aea3-7316dbdf324b",
-      "98510b8e-a756-4d1f-b2fc-3bded7b4869b",
-      "c3c7ca7f-33fa-41bf-9dd4-249550f400d9",
-      "8bd2590c-f230-4b17-8315-1ec23aa0cd56",
-      "4d10b873-0dbc-4b72-9104-f93da73bc951",
-      "39e8c785-7ba1-418c-b680-eb44e1865139",
-      "e005e847-d278-4822-8d70-626de512cae5",
-      "d6dcf1fe-3a2d-4291-9a47-e9efd95f667f",
-      "da990a0f-02fe-401e-bc76-f457f77d53f3",
-      "5a901319-060d-4ef5-bccd-4fa5606aa601",
-      "99158ca0-69a5-4fdd-9a10-ba80183bb7af",
-      "eb88293f-172d-4ecf-bc58-b502b2f9b2a7",
-      "4a7e3e85-61ec-47bd-9cfc-754b729f14e3",
-      "e77fce83-58ee-4013-9d67-2d79e4008cdc",
-      "f15db1a8-ecff-405c-a1a6-ee992f6179e0",
-      "4ade6e0c-b546-42cc-9553-659201cb05d0",
-      "b3e5fa5e-78da-4ce1-b29a-c7118f40dde5"
-     ]
-    },
-    "b8338005-d9b6-49ad-8b99-9c5dfb0d2879": {
+    "0b59bb23-2df3-4ccd-a8df-9f2c21e1081b": {
      "title": "Komfort",
-     "id": "b8338005-d9b6-49ad-8b99-9c5dfb0d2879",
+     "id": "0b59bb23-2df3-4ccd-a8df-9f2c21e1081b",
      "references": [
       "d1706f43-c97f-41b2-9d0c-2fdfa2d02906",
       "faaa6bb3-1d0b-4435-aa9d-48d574e4357d",
@@ -753,46 +711,89 @@
       "cbfc1c7f-ddeb-4d7e-9f22-fe1062b3f3d0",
       "8bd2590c-f230-4b17-8315-1ec23aa0cd56",
       "f7514c0b-8c0d-4e5f-859c-9f6964d00430",
+      "4d10b873-0dbc-4b72-9104-f93da73bc951",
+      "f4d5b7d0-195a-4065-99fb-e66b65474cc4",
       "da990a0f-02fe-401e-bc76-f457f77d53f3",
       "adad84cb-d628-4906-ae10-ec5c49e35cf6",
       "32518426-1d57-438b-9083-617cacbd4142",
       "15074787-01b9-44c9-a4aa-a3db95aa09f3",
       "abe795cc-b02f-41b0-b663-3126505835f7",
-      "f15db1a8-ecff-405c-a1a6-ee992f6179e0"
+      "4ade6e0c-b546-42cc-9553-659201cb05d0"
      ]
     },
-    "a3cedf5d-ee6c-4575-a2a3-7f97d978ee02": {
+    "bd13a76d-7694-474d-b9bb-8e348e976643": {
+     "title": "App og equalizer",
+     "id": "bd13a76d-7694-474d-b9bb-8e348e976643",
+     "references": [
+      "d1706f43-c97f-41b2-9d0c-2fdfa2d02906",
+      "746f7b9d-9fb8-49b4-adb3-4144107a9899",
+      "90ff6bce-6be1-4fee-806b-a69b68e5a933",
+      "3960e3bc-a8f1-4387-aea3-7316dbdf324b",
+      "98510b8e-a756-4d1f-b2fc-3bded7b4869b",
+      "c3c7ca7f-33fa-41bf-9dd4-249550f400d9",
+      "9244549a-eacd-486e-8679-df4cd554ddc9",
+      "8bd2590c-f230-4b17-8315-1ec23aa0cd56",
+      "db14cdda-725c-40f1-bc8e-e183dfdee73b",
+      "39e8c785-7ba1-418c-b680-eb44e1865139",
+      "f5ba417d-0eb7-4d0b-bcf5-b5aed40551ff",
+      "5a901319-060d-4ef5-bccd-4fa5606aa601",
+      "99158ca0-69a5-4fdd-9a10-ba80183bb7af",
+      "eb88293f-172d-4ecf-bc58-b502b2f9b2a7",
+      "4a7e3e85-61ec-47bd-9cfc-754b729f14e3",
+      "e77fce83-58ee-4013-9d67-2d79e4008cdc",
+      "f15db1a8-ecff-405c-a1a6-ee992f6179e0",
+      "4ade6e0c-b546-42cc-9553-659201cb05d0",
+      "b3e5fa5e-78da-4ce1-b29a-c7118f40dde5"
+     ]
+    },
+    "cceeeef1-c573-48af-90ea-4aeb0dd65746": {
      "title": "Støjreduktion",
-     "id": "a3cedf5d-ee6c-4575-a2a3-7f97d978ee02",
+     "id": "cceeeef1-c573-48af-90ea-4aeb0dd65746",
      "references": [
       "d1706f43-c97f-41b2-9d0c-2fdfa2d02906",
       "faaa6bb3-1d0b-4435-aa9d-48d574e4357d",
       "f7333644-46da-4d0c-80d6-3c64c20c1088",
       "326f7f05-372f-400b-8054-993f9cb6aaf2",
-      "a2910eee-969d-4ee3-b1ce-f0c53bc10677",
       "2599b662-b451-4638-a7f8-ac031e7a20d0",
       "c3c7ca7f-33fa-41bf-9dd4-249550f400d9",
       "c90ca32e-0ac8-4ec6-b8f0-911460869875",
       "93555ee5-950d-438d-905a-4d790c11d7cc",
       "cbfc1c7f-ddeb-4d7e-9f22-fe1062b3f3d0",
       "8bd2590c-f230-4b17-8315-1ec23aa0cd56",
-      "e1201fd2-84d1-430a-9153-4969e3b68c4c",
       "e005e847-d278-4822-8d70-626de512cae5",
+      "e1201fd2-84d1-430a-9153-4969e3b68c4c",
       "eb88293f-172d-4ecf-bc58-b502b2f9b2a7",
+      "f15db1a8-ecff-405c-a1a6-ee992f6179e0",
       "4ade6e0c-b546-42cc-9553-659201cb05d0",
       "da990a0f-02fe-401e-bc76-f457f77d53f3"
      ]
+    },
+    "5220cfef-1c48-49d1-8338-1312472b0c44": {
+     "title": "Batteritid",
+     "id": "5220cfef-1c48-49d1-8338-1312472b0c44",
+     "references": [
+      "c90ca32e-0ac8-4ec6-b8f0-911460869875",
+      "9244549a-eacd-486e-8679-df4cd554ddc9",
+      "4d10b873-0dbc-4b72-9104-f93da73bc951",
+      "e1201fd2-84d1-430a-9153-4969e3b68c4c",
+      "e005e847-d278-4822-8d70-626de512cae5",
+      "f15db1a8-ecff-405c-a1a6-ee992f6179e0",
+      "da990a0f-02fe-401e-bc76-f457f77d53f3",
+      "5a901319-060d-4ef5-bccd-4fa5606aa601",
+      "eb88293f-172d-4ecf-bc58-b502b2f9b2a7",
+      "b3e5fa5e-78da-4ce1-b29a-c7118f40dde5"
+     ]
     }
    },
-   "rating": 4.7,
-   "count": 110,
-   "reviewCount": 65,
+   "rating": 4.7027027027027,
+   "count": 111,
+   "reviewCount": 66,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 9,
     "4": 11,
-    "5": 89
+    "5": 90
    }
   },
   "boxContent": [

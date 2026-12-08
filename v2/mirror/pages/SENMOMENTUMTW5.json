@@ -177,12 +177,6 @@
    "url": "/horetelefoner/in-ear/",
    "id": 69687
   },
-  "stockItemAlternative": {
-   "save": "191,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SENMOMENTUMTW5",
-   "availableQuantity": 1,
-   "lowestPrice": "2.099,-"
-  },
   "variants": [
    {
     "id": 291631,
@@ -234,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 314,
+     "availableQuantity": 296,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -350,7 +344,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 59,
+     "availableQuantity": 57,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -473,7 +467,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 152,
+     "availableQuantity": 314,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -593,7 +587,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 137,
+     "availableQuantity": 235,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -672,49 +666,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENMOMENTUMTW5 leverer en varm, fyldig og medrivende lyd med imponerende klarhed, kraftfuld bas og fremragende musikalitet. Den komfortable konstruktion, effektive ANC, udskiftelige batterier og gennemtænkte app gør ørepropperne meget praktiske i hverdagen og til træning. Enkelte kritikpunkter handler om pasformen, lejlighedsvis støj eller knas samt begrænset sprogunderstøttelse i appen, men det samlede indtryk er overvældende positivt.",
+   "summary": "SENMOMENTUMTW5 leverer en imponerende lydoplevelse med varm, kraftfuld og meget detaljeret lyd, understøttet af en velfungerende app og effektiv støjreduktion. Komfort, byggekvalitet, udskiftelige batterier og det samlede design bliver rost og giver en følelse af et eksklusivt og bæredygtigt produkt. Pasformen er den største svaghed, da nogle ører kræver lejlighedsvis justering, mens enkelte anmeldelser nævner svag brummen, susen eller knirken.",
    "headlines": {
-    "clear, powerful and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en enestående, ren og meget behagelig lyd med en rummelig gengivelse og stor musikalsk gennemslagskraft.",
-     "simpleTitle": "Klar, kraftfuld og medrivende lyd",
+    "warm, powerful and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som enestående ren, kraftfuld, fyldig og meget fornøjelig.",
+     "simpleTitle": "Varm, kraftfuld og omsluttende lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "d654db44-25eb-4ee6-9462-48d25e6cd371"
+     "key": "sound_warm_powerful",
+     "groupId": "dae27b6f-d3a9-4e74-9cdf-c3aab5a48bdd"
     },
-    "rich bass with plenty of punch": {
-     "sentimentAnalysis": "Bassen roses for at tilføre fylde, energi og kraft til gengivelsen.",
-     "simpleTitle": "Fyldig bas med masser af kraft",
+    "replaceable batteries support long-term use": {
+     "sentimentAnalysis": "Udskiftelige batterier ses som en stor fordel for bæredygtighed og lang levetid.",
+     "simpleTitle": "Udskiftelige batterier understøtter lang tids brug",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "d654db44-25eb-4ee6-9462-48d25e6cd371"
+     "key": "battery_replaceable",
+     "groupId": "c9e855bb-ac73-4d38-be34-799864ad9697"
     },
-    "effective noise cancellation and ambient sound": {
-     "sentimentAnalysis": "Aktiv støjreduktion og omgivelseslyd betragtes som stærke funktioner.",
-     "simpleTitle": "Effektiv støjreduktion og omgivelseslyd",
+    "a clear and well-designed app": {
+     "sentimentAnalysis": "Appen roses gentagne gange for at være overskuelig, brugervenlig og gennemtænkt.",
+     "simpleTitle": "En overskuelig og gennemtænkt app",
      "bias": "positive",
-     "key": "noise-control",
-     "groupId": "32e04da4-aef4-4897-914b-f09889afde9d"
+     "key": "app_clear",
+     "groupId": "bdab3f95-f7d1-4721-bf64-dd67563e7e28"
     },
-    "comfortable but not always perfectly secure": {
-     "sentimentAnalysis": "Komforten er generelt god, men nogle brugere oplever, at ørepropperne ikke sidder helt sikkert eller er mindre stabile end en tidligere model.",
-     "simpleTitle": "Komfortable, men ikke altid helt sikre",
+    "secure fit is not consistent for every ear": {
+     "sentimentAnalysis": "Flere anmeldelser nævner et mindre sikkert hold, lejlighedsvis justering eller dårligere pasform end den tidligere model.",
+     "simpleTitle": "Sikkert fit fungerer ikke for alle ører",
      "bias": "negative",
-     "key": "comfort-fit",
-     "groupId": "bbf11bf9-89fc-4937-80d5-6752a0c6b32e"
+     "key": "fit_inconsistent",
+     "groupId": "b496d5f5-f516-4960-bb8d-cadd7c0e642a"
     },
-    "thoughtful, easy-to-use app": {
-     "sentimentAnalysis": "Appen roses for at være overskuelig, veldesignet og nem at bruge.",
-     "simpleTitle": "Gennemtænkt og brugervenlig app",
+    "effective noise cancellation": {
+     "sentimentAnalysis": "Støjreduktionen roses direkte som stærk og effektiv.",
+     "simpleTitle": "Effektiv støjreduktion",
      "bias": "positive",
-     "key": "app",
-     "groupId": "8105b3d3-2b48-4545-a86d-300c8faf319f"
+     "key": "anc_effective",
+     "groupId": "7639478a-cf9f-41d9-be35-7a470810bd96"
+    },
+    "occasional hum, hiss or crackling": {
+     "sentimentAnalysis": "To anmeldelser rapporterer uønsket baggrundsstøj, fra svag brummen til mere generende susen og knirken.",
+     "simpleTitle": "Lejlighedsvis brummen, susen eller knirken",
+     "bias": "negative",
+     "key": "anc_noise_issues",
+     "groupId": "7639478a-cf9f-41d9-be35-7a470810bd96"
     }
    },
    "grouping": {
-    "d654db44-25eb-4ee6-9462-48d25e6cd371": {
+    "dae27b6f-d3a9-4e74-9cdf-c3aab5a48bdd": {
      "title": "Lydkvalitet",
-     "id": "d654db44-25eb-4ee6-9462-48d25e6cd371",
+     "id": "dae27b6f-d3a9-4e74-9cdf-c3aab5a48bdd",
      "references": [
+      "6267055a-041d-4842-aa29-4b4226b5b902",
+      "6482df51-c192-4edf-9f5a-6a0f3d903a88",
+      "133d1845-0465-4884-b968-4eb26f0769fe",
+      "fe35021e-6e9e-43f5-bbe8-8ed41092883e",
       "f5f60a98-5be9-42fa-93a4-87eda920d4e1",
       "fa336a90-0ab7-4d55-8170-7bfe61c3445d",
       "9a2f5a8c-bf4f-4f67-9ce6-910a8d50fb76",
@@ -722,51 +727,64 @@
       "972aa6c2-ef66-4b06-9f15-3fbe438d4dee",
       "4359ee24-895c-4b01-b9d5-7800908f480a",
       "b13ce4e6-227b-45a0-b108-4df67e1564d7",
+      "769721c2-c194-4fad-aa4d-c8ade5cfc77c",
       "02e70223-e959-4bae-8fa1-52435e61a106",
-      "42760ddd-5820-46ba-8217-d1fdf47bfa7f",
+      "42760ddd-5820-46ba-8217-d1fdf47fba7f",
       "7feefa37-c59d-4050-b383-008e7ce8bce7",
       "5cc5f2f9-7724-4d6c-b073-906647555ca5"
      ]
     },
-    "bbf11bf9-89fc-4937-80d5-6752a0c6b32e": {
-     "title": "Komfort og pasform",
-     "id": "bbf11bf9-89fc-4937-80d5-6752a0c6b32e",
+    "b496d5f5-f516-4960-bb8d-cadd7c0e642a": {
+     "title": "Pasform og komfort",
+     "id": "b496d5f5-f516-4960-bb8d-cadd7c0e642a",
      "references": [
+      "6267055a-041d-4842-aa29-4b4226b5b902",
       "d2af8c2e-b313-4bbc-8bd9-ebc00b2f862b",
       "972aa6c2-ef66-4b06-9f15-3fbe438d4dee",
       "02e70223-e959-4bae-8fa1-52435e61a106",
       "5cc5f2f9-7724-4d6c-b073-906647555ca5"
      ]
     },
-    "32e04da4-aef4-4897-914b-f09889afde9d": {
-     "title": "Støjreduktion og støj",
-     "id": "32e04da4-aef4-4897-914b-f09889afde9d",
-     "references": [
-      "f5f60a98-5be9-42fa-93a4-87eda920d4e1",
-      "972aa6c2-ef66-4b06-9f15-3fbe438d4dee",
-      "5cc5f2f9-7724-4d6c-b073-906647555ca5",
-      "29361a78-2acd-44cc-bf84-820f3515b7f3"
-     ]
-    },
-    "8105b3d3-2b48-4545-a86d-300c8faf319f": {
+    "bdab3f95-f7d1-4721-bf64-dd67563e7e28": {
      "title": "App",
-     "id": "8105b3d3-2b48-4545-a86d-300c8faf319f",
+     "id": "bdab3f95-f7d1-4721-bf64-dd67563e7e28",
      "references": [
+      "6267055a-041d-4842-aa29-4b4226b5b902",
       "9a2f5a8c-bf4f-4f67-9ce6-910a8d50fb76",
       "7feefa37-c59d-4050-b383-008e7ce8bce7",
       "50371078-018e-41df-88c5-f5e21205e3ce"
      ]
+    },
+    "c9e855bb-ac73-4d38-be34-799864ad9697": {
+     "title": "Batteri",
+     "id": "c9e855bb-ac73-4d38-be34-799864ad9697",
+     "references": [
+      "6482df51-c192-4edf-9f5a-6a0f3d903a88",
+      "9a2f5a8c-bf4f-4f67-9ce6-910a8d50fb76",
+      "972aa6c2-ef66-4b06-9f15-3fbe438d4dee",
+      "42760ddd-5820-46ba-8217-d1fdf47fba7f"
+     ]
+    },
+    "7639478a-cf9f-41d9-be35-7a470810bd96": {
+     "title": "Støjreduktion",
+     "id": "7639478a-cf9f-41d9-be35-7a470810bd96",
+     "references": [
+      "f5f60a98-5be9-42fa-93a4-87eda920d4e1",
+      "972aa6c2-ef66-4b06-9f15-3fbe438d4dee",
+      "29361a78-2acd-44cc-bf84-820f3515b7f3",
+      "5cc5f2f9-7724-4d6c-b073-906647555ca5"
+     ]
     }
    },
-   "rating": 4.74193548387097,
-   "count": 31,
-   "reviewCount": 20,
+   "rating": 4.70588235294118,
+   "count": 34,
+   "reviewCount": 22,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 2,
+    "3": 3,
     "4": 4,
-    "5": 25
+    "5": 27
    }
   },
   "boxContent": [

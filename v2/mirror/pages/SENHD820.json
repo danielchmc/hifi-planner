@@ -54,12 +54,12 @@
     "AUDMM500",
     "AUDLCDXC",
     "AUDLCD3X",
+    "AUDMM520",
     "SENHD660S2",
     "AUDLCD5",
     "AUDLCD2CLASSIC",
     "BEYT1V3",
-    "BEYT5V3",
-    "AUDMM520"
+    "BEYT5V3"
    ],
    "isOutlet": "false"
   },
@@ -156,14 +156,30 @@
     "productCode": "SENHD820BK",
     "ean": "4044155223194",
     "priceDetails": {
-     "priceValueId": 1155266,
-     "price": 14999,
-     "priceFormatted": "14.999,-",
+     "priceValueId": 1202255,
+     "price": 11999,
+     "priceFormatted": "11.999,-",
+     "priceBefore": 14999,
+     "priceBeforeFormatted": "14.999,-",
+     "priceSavingsFormatted": "3.000,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 14999
+     "offerExpiryDate": "2026-12-27T22:59:00Z",
+     "unitPrice": 11999,
+     "unitPriceBefore": 14999
     },
+    "ribbons": [
+     {
+      "text": "Spar 20%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -201,8 +217,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
-     "availableQuantity": 4,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -271,83 +287,104 @@
    {
     "modelType": "Head-fi høretelefoner",
     "price": {
-     "price": 34498,
-     "priceFormatted": "34.498,-",
+     "price": 31498,
+     "priceFormatted": "31.498,-",
+     "priceBefore": 34498,
+     "priceBeforeFormatted": "34.498,-",
+     "priceSavingsFormatted": "3.000,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 34498,
+     "unitPrice": 31498,
      "unitPriceBefore": 34498
     },
+    "ribbons": [
+     {
+      "text": "Spar 9%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "title": "HD 820 + HDV820",
     "url": "/sennheiser-hdv820-hd820/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENHD820 leverer en kraftfuld, medrivende og meget detaljeret gengivelse med varm, punchy bas, klare vokaler og et stort lydbillede. Komforten er fremragende for nogle lyttere og egner sig til brug hele dagen, mens pasformen kan være problematisk for mindre hoveder eller med briller. Den høje pris og varierende isolation gør hovedtelefonerne mere overbevisende for dedikerede lyttere med en god forstærker end for alle købere.",
+   "summary": "SENHD820 leverer en fyldig, kraftfuld og medrivende gengivelse med dyb, punchy bas, klare vokaler og et stort lydbillede. Komforten er fremragende for nogle lyttere, mens pasformen kan være problematisk for mindre hoveder og med briller. Den lukkede konstruktion, den førsteklasses byggekvalitet og den avancerede lyd er overbevisende, selv om prisen og enkelte kritikpunkter om lyd og isolation dæmper begejstringen.",
    "headlines": {
-    "powerful, detailed and expansive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som kraftfuld, fantastisk, stor og meget analytisk med imponerende detaljer og indlevelse.",
-     "simpleTitle": "Kraftfuld, detaljeret og stor lyd",
+    "deep, powerful bass and an expansive, immersive soundstage": {
+     "sentimentAnalysis": "Anmeldelserne roser den dybe, kraftfulde bas, det store lydbillede og den medrivende gengivelse.",
+     "simpleTitle": "Dyb, kraftfuld bas og en stor, medrivende lydbillede",
      "bias": "positive",
      "key": "sound",
-     "groupId": "e78f350a-5851-4eb1-8f7e-748e17c1b421"
+     "groupId": "170b7898-7824-469d-9ccc-3106f28b83d9"
     },
-    "deep, punchy bass and clear vocals": {
-     "sentimentAnalysis": "Anmeldelserne roser den dybe, kraftfulde bas sammen med klare, åbne mellemtoner og naturtro vokaler.",
-     "simpleTitle": "Dyb, punchy bas og klare vokaler",
+    "clear, open and highly detailed presentation": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en åben, klar og detaljeret lyd med overbevisende vokaler og diskant.",
+     "simpleTitle": "Klar, åben og meget detaljeret gengivelse",
      "bias": "positive",
      "key": "sound",
-     "groupId": "e78f350a-5851-4eb1-8f7e-748e17c1b421"
+     "groupId": "170b7898-7824-469d-9ccc-3106f28b83d9"
     },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver fremragende komfort, også ved brug hele dagen.",
-     "simpleTitle": "Komfortable ved lang tids lytning",
+    "premium price is justified for some but too high for others": {
+     "sentimentAnalysis": "Vurderingen af værdien er delt: Nogle mener, hovedtelefonerne er pengene værd, mens andre synes, de er for dyre eller er frustrerede over prisændringer.",
+     "simpleTitle": "Premiumprisen er rimelig for nogle, men for høj for andre",
+     "bias": "meh",
+     "key": "value",
+     "groupId": "7d7c48dc-b19d-497a-909f-eceba4c6a242"
+    },
+    "sound can feel uneven or underwhelming for the price": {
+     "sentimentAnalysis": "Nogle anmeldelser finder gengivelsen blot tilfredsstillende eller for bastung i forhold til den høje pris.",
+     "simpleTitle": "Lyden kan virke ujævn eller skuffende til prisen",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "170b7898-7824-469d-9ccc-3106f28b83d9"
+    },
+    "comfortable for long listening when the fit is right": {
+     "sentimentAnalysis": "Flere anmeldelser roser komforten ved lang tids lytning og brug hele dagen.",
+     "simpleTitle": "Komfortable ved lang tids brug, når pasformen er rigtig",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "7ec1a88b-4dab-4744-88c7-e94085842c5c"
+     "groupId": "12ff60f5-cf78-4387-b88b-5eb7a8f97460"
     },
-    "fit can be difficult for smaller heads": {
-     "sentimentAnalysis": "Pasform og tætning beskrives som mindre komfortable for nogle brugere, især ved mindre hoveder og brug af briller.",
-     "simpleTitle": "Pasformen kan være vanskelig for mindre hoveder",
+    "fit and glasses can compromise comfort and sealing": {
+     "sentimentAnalysis": "Nogle brugere oplever, at hovedstørrelse og briller påvirker komfort, pasform og tætning.",
+     "simpleTitle": "Pasform og briller kan forringe komfort og tætning",
      "bias": "negative",
      "key": "comfort",
-     "groupId": "7ec1a88b-4dab-4744-88c7-e94085842c5c"
+     "groupId": "12ff60f5-cf78-4387-b88b-5eb7a8f97460"
     },
-    "premium price feels justified": {
-     "sentimentAnalysis": "Tilfredse ejere mener, at hovedtelefonerne er pengene værd trods den høje købspris.",
-     "simpleTitle": "Den høje pris føles berettiget",
-     "bias": "positive",
-     "key": "price",
-     "groupId": "3c9f8b5f-8dca-49c0-bead-48bca2c394e7"
-    },
-    "price feels too high": {
-     "sentimentAnalysis": "Nogle købere er skuffede over den høje pris eller et betydeligt prisfald kort efter købet.",
-     "simpleTitle": "Prisen føles for høj",
-     "bias": "negative",
-     "key": "price",
-     "groupId": "3c9f8b5f-8dca-49c0-bead-48bca2c394e7"
-    },
-    "effective isolation during playback": {
-     "sentimentAnalysis": "En anmeldelse roser det lukkede design for at dæmpe baggrundsstøj, mens emnet også rummer en modsat oplevelse af lydlækage.",
-     "simpleTitle": "Effektiv isolation under afspilning",
+    "closed design effectively reduces outside noise": {
+     "sentimentAnalysis": "De lukkede ørekopper kan blokere forstyrrende baggrundsstøj under musikafspilning.",
+     "simpleTitle": "Den lukkede konstruktion reducerer effektivt udefrakommende støj",
      "bias": "positive",
      "key": "isolation",
-     "groupId": "a4ea65fb-3ae1-405b-a551-92cf0572ba49"
+     "groupId": "40dec5c8-91ac-4e06-a8a6-b957e3ac1ae5"
     },
-    "noticeable sound leakage": {
-     "sentimentAnalysis": "Den fælles diskussion om isolation omfatter bekymring for, at andre kan høre musikken trods det lukkede design.",
-     "simpleTitle": "Mærkbar lydlækage",
+    "sound leakage remains noticeable to others": {
+     "sentimentAnalysis": "Anmeldelserne kritiserer isolationsevnen, fordi andre kan høre afspilningen.",
+     "simpleTitle": "Lydlækage er stadig tydelig for andre",
      "bias": "negative",
      "key": "isolation",
-     "groupId": "a4ea65fb-3ae1-405b-a551-92cf0572ba49"
+     "groupId": "40dec5c8-91ac-4e06-a8a6-b957e3ac1ae5"
+    },
+    "a capable headphone amplifier brings out the best sound": {
+     "sentimentAnalysis": "Anmeldelserne anbefaler en ordentlig forstærker for at få det fulde udbytte af hovedtelefonerne.",
+     "simpleTitle": "En god hovedtelefonforstærker får den bedste lyd frem",
+     "bias": "positive",
+     "key": "amplification",
+     "groupId": "2efb8b60-1ec9-4d98-a911-6428206e124a"
     }
    },
    "grouping": {
-    "e78f350a-5851-4eb1-8f7e-748e17c1b421": {
+    "170b7898-7824-469d-9ccc-3106f28b83d9": {
      "title": "Lydkvalitet",
-     "id": "e78f350a-5851-4eb1-8f7e-748e17c1b421",
+     "id": "170b7898-7824-469d-9ccc-3106f28b83d9",
      "references": [
       "583bfd92-b16e-4018-a927-bc0dec56f431",
       "0357c77a-536b-4520-b2dd-ff3c0c58ce9f",
@@ -363,9 +400,9 @@
       "2a11b05c-2ab4-412e-b2d6-9fbbcf2cdd31"
      ]
     },
-    "7ec1a88b-4dab-4744-88c7-e94085842c5c": {
-     "title": "Komfort",
-     "id": "7ec1a88b-4dab-4744-88c7-e94085842c5c",
+    "12ff60f5-cf78-4387-b88b-5eb7a8f97460": {
+     "title": "Komfort og pasform",
+     "id": "12ff60f5-cf78-4387-b88b-5eb7a8f97460",
      "references": [
       "af6f1a6f-80e5-4d36-8281-d0b9fdafddea",
       "b181c6ea-017f-48da-ae57-cbb9168f7a62",
@@ -373,21 +410,30 @@
       "1a6069d7-3def-4198-bbc7-87f87c92c6e5"
      ]
     },
-    "3c9f8b5f-8dca-49c0-bead-48bca2c394e7": {
+    "7d7c48dc-b19d-497a-909f-eceba4c6a242": {
      "title": "Pris og værdi",
-     "id": "3c9f8b5f-8dca-49c0-bead-48bca2c394e7",
+     "id": "7d7c48dc-b19d-497a-909f-eceba4c6a242",
      "references": [
       "af6f1a6f-80e5-4d36-8281-d0b9fdafddea",
+      "9912e9f6-9396-47ac-b2d3-9c415979f9f1",
       "4a787d79-7f36-4b16-a6fb-4db5911b20ac",
       "20a47d88-7e44-4813-a435-5234be227330"
      ]
     },
-    "a4ea65fb-3ae1-405b-a551-92cf0572ba49": {
-     "title": "Lydisolering",
-     "id": "a4ea65fb-3ae1-405b-a551-92cf0572ba49",
+    "40dec5c8-91ac-4e06-a8a6-b957e3ac1ae5": {
+     "title": "Isolation og lydlækage",
+     "id": "40dec5c8-91ac-4e06-a8a6-b957e3ac1ae5",
      "references": [
       "af6f1a6f-80e5-4d36-8281-d0b9fdafddea",
       "9912e9f6-9396-47ac-b2d3-9c415979f9f1"
+     ]
+    },
+    "2efb8b60-1ec9-4d98-a911-6428206e124a": {
+     "title": "Forstærkning",
+     "id": "2efb8b60-1ec9-4d98-a911-6428206e124a",
+     "references": [
+      "583bfd92-b16e-4018-a927-bc0dec56f431",
+      "69b1e387-fe90-4a47-8d97-6c532ecef290"
      ]
     }
    },

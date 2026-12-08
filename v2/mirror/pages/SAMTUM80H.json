@@ -30,7 +30,7 @@
    "e4c72515-3234-4fe9-851f-8a54152b30fb",
    "7b1a9e66-d239-4010-b803-a8087dcfda58"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285214,
@@ -102,8 +102,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 7499,
-     "unitPriceBefore": 3999
+     "unitPrice": 7499
     },
     "techSpecs": [
      {
@@ -315,10 +314,12 @@
      "productCode": "SAMTU55M80H"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
+     "inStock": true,
+     "description": "På lager. Levering om 5–6 hverdage",
+     "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "availableQuantity": 3,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {
@@ -909,7 +910,7 @@
      "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
+     "availableQuantity": 29,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -943,6 +944,7 @@
     },
     "url": "/samsung-m80h-mini-led-tv/samtu75m80h/",
     "canonicalUrl": "/samsung-m80h-mini-led-tv/samtu75m80h/",
+    "dropshippingBrand": "Samsung",
     "recommendedAccessories": {
      "productCodes": [
       "ESSTVBMICROGAP09X",
@@ -1202,7 +1204,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 21,
+     "availableQuantity": 18,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [

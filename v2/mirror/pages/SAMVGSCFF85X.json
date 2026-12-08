@@ -21,7 +21,7 @@
    "4ed462d7-e28b-47cf-9d8f-dc1a9306fcff",
    "5aeaa4f6-69a5-4c2f-927b-2f3febc029e8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 256978,
@@ -103,9 +103,11 @@
      "productCode": "SAMVGSCFF85TKB"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inStock": true,
+     "description": "På lager. Levering om 2–5 hverdage",
+     "canBuyOnline": true,
+     "availableQuantity": 2,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {
@@ -269,9 +271,11 @@
      "productCode": "SAMVGSCFF85BWB"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inStock": true,
+     "description": "På lager. Levering om 2–5 hverdage",
+     "canBuyOnline": true,
+     "availableQuantity": 6,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {

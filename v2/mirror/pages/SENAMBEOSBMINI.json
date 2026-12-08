@@ -29,7 +29,7 @@
    "a0e6346c-0bc0-4ea7-a2ac-dc60cabed2f8",
    "ff569513-5698-430c-b1a6-70ff7a00116d"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 212171,
@@ -148,11 +148,12 @@
      "productCode": "SENAMBEOSBMINIBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 24,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -243,91 +244,91 @@
    {
     "modelType": "Soundbar system/pakke",
     "price": {
-     "price": 9489,
-     "priceFormatted": "9.489,-",
-     "priceBefore": 10489,
-     "priceBeforeFormatted": "10.489,-",
-     "priceSavingsFormatted": "1.000,-",
+     "price": 10489,
+     "priceFormatted": "10.489,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 9489,
+     "unitPrice": 10489,
      "unitPriceBefore": 10489
     },
     "image": "https://images.hifiklubben.com/image/5d2157fd-2592-4090-98d4-38e13bb041e4",
-    "ribbons": [
-     {
-      "text": "Spar 10%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "AMBEO SB MINI + AMBEO SUB",
     "url": "/senambeosbmini-senambeosub/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENAMBEOSBMINI leverer en bemærkelsesværdig klar, varm og slagkraftig lyd fra en kompakt og diskret soundbar, især til tv, musik og surroundindhold. Opsætningen er ofte imponerende enkel, og det kompakte design passer godt i mindre rum og sammen med moderne tv. Basdybde, Atmos og rumfyldende lyd kan være begrænset uden den valgfri subwoofer eller omhyggelig kalibrering, mens tilslutningsmuligheder, pris og lejlighedsvise driftsproblemer giver forbehold.",
+   "summary": "SENAMBEOSBMIN leverer varm, klar og punchy lyd fra et imponerende kompakt kabinet og gør tv, musik og streaming mere medrivende. Opsætningen er som regel hurtig og intuitiv, med nyttig Wi-Fi-, Bluetooth- og app-understøttelse, mens det diskrete design passer godt i mindre rum. Basdybde, Atmos-ydeevne, tilslutninger og pris kan være begrænsninger uden omhyggelig kalibrering eller en subwoofer, men den samlede værdi og lydkvalitet er stadig meget overbevisende.",
    "headlines": {
-    "clear, powerful sound from a compact bar": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver ofte den klare, imponerende og kraftfulde lyd, som forbedrer tv- og musikoplevelsen markant.",
-     "simpleTitle": "Klar og kraftfuld lyd fra en kompakt soundbar",
+    "impressive, clear sound from a compact bar": {
+     "sentimentAnalysis": "Anmeldelserne roser lyden som klar, detaljeret, kraftfuld og usædvanligt rummelig for så kompakt en soundbar.",
+     "simpleTitle": "Imponerende, klar lyd fra en kompakt soundbar",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "c78d5fc0-d909-4a10-b2e0-9cffff1a4b94"
+     "key": "compact-sound",
+     "groupId": "ec7a8be2-af0e-42e0-9128-69d0a9d5bbd6"
     },
-    "easy initial setup and everyday control": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver opsætning og første tilslutning som usædvanligt nem og problemfri.",
-     "simpleTitle": "Nem opsætning og betjening i hverdagen",
+    "installation is usually quick and easy": {
+     "sentimentAnalysis": "De fleste opsætninger beskrives som intuitive, afslappede og ligetil.",
+     "simpleTitle": "Opsætningen er som regel hurtig og nem",
      "bias": "positive",
-     "key": "setup_connectivity",
-     "groupId": "19a6fcfc-f318-40ff-919c-224a9d5df2b1"
+     "key": "easy-setup",
+     "groupId": "4ec328b2-c67a-4a13-a9c4-8d9b9f6592f8"
     },
-    "compact design fits neatly in smaller spaces": {
-     "sentimentAnalysis": "Den lille, diskrete form bliver gentagne gange rost som attraktiv og velegnet til kompakte opsætninger.",
-     "simpleTitle": "Kompakt design passer godt i mindre rum",
+    "strong value when discounted": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer soundbaren som et fremragende eller meget godt køb, især på tilbud.",
+     "simpleTitle": "God værdi på tilbud",
      "bias": "positive",
-     "key": "design_size",
-     "groupId": "9ec3b167-cda2-4804-b166-5a530eff1a2c"
+     "key": "good-value",
+     "groupId": "54362121-d61e-4349-9ad9-f533289e9ea3"
     },
-    "sound can lack warmth, depth or Atmos immersion": {
-     "sentimentAnalysis": "I nogle lyttesituationer bliver gengivelsen ren eller stereo uden den forventede varme eller overbevisende rumfornemmelse.",
-     "simpleTitle": "Lyden kan mangle varme, dybde eller Atmos-rumfornemmelse",
+    "compact, understated design fits small spaces": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter det kompakte format, det diskrete udtryk og den gode placering sammen med tv'et.",
+     "simpleTitle": "Kompakt, diskret design passer i små rum",
+     "bias": "positive",
+     "key": "compact-design",
+     "groupId": "1e671d2d-037d-43df-9315-5833fbb8d9c0"
+    },
+    "bass and warmth can be limited without a subwoofer": {
+     "sentimentAnalysis": "Nogle anmeldelser oplever tv-lyden som tynd, stereolyden som for digital eller den samlede lydstyrke og bas som utilstrækkelig uden ekstra støtte.",
+     "simpleTitle": "Bas og varme kan være begrænset uden subwoofer",
      "bias": "negative",
-     "key": "sound_quality",
-     "groupId": "c78d5fc0-d909-4a10-b2e0-9cffff1a4b94"
+     "key": "sound-limitations",
+     "groupId": "ec7a8be2-af0e-42e0-9128-69d0a9d5bbd6"
     },
-    "tv connections can be limited or troublesome": {
-     "sentimentAnalysis": "Nogle ejere rapporterer om begrænsede tv-tilslutninger, vanskelig integration eller lejlighedsvise afbrydelser.",
-     "simpleTitle": "Tv-tilslutninger kan være begrænsede eller besværlige",
+    "some TV connections and settings take effort": {
+     "sentimentAnalysis": "En mindre del rapporterer om vanskelig tv-integration, begrænsede tv-tilslutninger eller lidt afprøvning af lydindstillinger.",
+     "simpleTitle": "Nogle tv-tilslutninger og indstillinger kræver arbejde",
      "bias": "negative",
-     "key": "setup_connectivity",
-     "groupId": "19a6fcfc-f318-40ff-919c-224a9d5df2b1"
+     "key": "setup-challenges",
+     "groupId": "4ec328b2-c67a-4a13-a9c4-8d9b9f6592f8"
     },
-    "optional subwoofer adds essential bass depth": {
-     "sentimentAnalysis": "Den ekstra subwoofer beskrives som en markant opgradering til musik, bastryk og fyldigere lyd.",
-     "simpleTitle": "Valgfri subwoofer tilføjer vigtig basdybde",
+    "full price can feel high": {
+     "sentimentAnalysis": "Nogle købere synes standardprisen er høj sammenlignet med konkurrenterne og anbefaler at vente på et tilbud.",
+     "simpleTitle": "Fuld pris kan føles høj",
+     "bias": "negative",
+     "key": "price-concern",
+     "groupId": "54362121-d61e-4349-9ad9-f533289e9ea3"
+    },
+    "subwoofer adds deeper bass": {
+     "sentimentAnalysis": "Ambeo Subwooferen forbedrer den musikalske gennemslagskraft mærkbart og afhjælper begrænset basdybde ved krævende lytning.",
+     "simpleTitle": "Subwoofer giver dybere bas",
      "bias": "positive",
-     "key": "subwoofer_bass",
-     "groupId": "0c995b22-5246-45dc-ba25-cffdd11a05e2"
+     "key": "bass",
+     "groupId": "ec7a8be2-af0e-42e0-9128-69d0a9d5bbd6"
     },
-    "bass can feel shallow without the subwoofer": {
-     "sentimentAnalysis": "Nogle anmeldelser finder den dybe bas utilstrækkelig til tv eller større lytteoplevelser uden en separat subwoofer.",
-     "simpleTitle": "Bassen kan virke tynd uden subwoofer",
+    "indicator and remote may stop working": {
+     "sentimentAnalysis": "To anmeldelser fortæller, at frontindikatoren og/eller den medfølgende fjernbetjening stoppede efter nogle uger; i ét tilfælde hjalp en strømreset.",
+     "simpleTitle": "Indikator og fjernbetjening kan svigte",
      "bias": "negative",
-     "key": "subwoofer_bass",
-     "groupId": "0c995b22-5246-45dc-ba25-cffdd11a05e2"
+     "key": "hardware-issues",
+     "groupId": "ba95baf6-9147-4df8-ad2d-0f6dfb661048"
     }
    },
    "grouping": {
-    "c78d5fc0-d909-4a10-b2e0-9cffff1a4b94": {
+    "ec7a8be2-af0e-42e0-9128-69d0a9d5bbd6": {
      "title": "Lydkvalitet",
-     "id": "c78d5fc0-d909-4a10-b2e0-9cffff1a4b94",
+     "id": "ec7a8be2-af0e-42e0-9128-69d0a9d5bbd6",
      "references": [
       "6633451e-f23d-4425-ac28-1da719111cd5",
       "3d0a85c2-b21a-4883-9af8-dee2090765bb",
@@ -335,7 +336,7 @@
       "cce26481-0992-46d0-8905-a5ee0a08cbe8",
       "9a9fa433-10e0-4f25-98be-96137e7b6dc7",
       "1dd0f3d2-e857-4290-8d8d-e874fb60d0a0",
-      "33abeb0d-90a6-4886-bce0-c616e06bf50f",
+      "33abeb0d-90a6-4886-bce0-c616e06bf50b",
       "ff804e9a-b6f4-40b3-93ae-353e4abf0ad8",
       "1f91e544-4424-440a-a310-5f4597e0c8fa",
       "eee9138e-5574-478e-9803-5eb63a5b6dc1",
@@ -348,6 +349,9 @@
       "db78f123-19fe-491b-acf1-53cdb1af7c13",
       "74fe7b86-ced8-41c0-86ec-6606d23ae4f7",
       "c7d5ec1d-d7ff-4b53-bebb-a7c06d5957b0",
+      "318dc54c-8365-4636-965f-ab4af69ae2ae",
+      "659c5e75-f1a0-4def-b00b-ea2617344bf1",
+      "4ed702c2-bff4-4c87-bfa7-1994c8c6da7a",
       "b419179a-51d0-4377-8027-486e113bb3d1",
       "30e3021a-5a2c-4ce1-b903-6d2c557c7e12",
       "579beb17-14bf-49e5-a150-e754709ed611",
@@ -355,63 +359,74 @@
       "ce610610-6bd6-4890-a86e-9eec95feaa34",
       "2e471ed3-18f3-48e7-abc2-0af78327f370",
       "fda24da0-83fc-4b80-8356-4790db906c9f",
+      "c1daab23-10fe-43f4-83b7-87c89ac167a6",
       "4eb315e9-9581-4ba9-b8d5-37674ebbf89c"
      ]
     },
-    "19a6fcfc-f318-40ff-919c-224a9d5df2b1": {
+    "4ec328b2-c67a-4a13-a9c4-8d9b9f6592f8": {
      "title": "Opsætning og tilslutning",
-     "id": "19a6fcfc-f318-40ff-919c-224a9d5df2b1",
+     "id": "4ec328b2-c67a-4a13-a9c4-8d9b9f6592f8",
      "references": [
+      "39753fda-2fbf-481f-93ce-cd887c09c30a",
       "6633451e-f23d-4425-ac28-1da719111cd5",
       "3d0a85c2-b21a-4883-9af8-dee2090765bb",
       "9a9fa433-10e0-4f25-98be-96137e7b6dc7",
       "c2a89ec1-8b5a-4621-a2b4-1e4d598661f1",
       "2fea2bbe-73a8-428d-928a-1efa1ea6b439",
       "556c5960-abdc-4e4b-aad9-f811b229e7ee",
-      "eee9138e-5574-478e-9803-5eb63a5b6dc1",
       "b419179a-51d0-4377-8027-486e113bb3d1",
+      "439960d4-0b8b-4063-953d-a41df52bff8c",
       "ce610610-6bd6-4890-a86e-9eec95feaa34",
-      "2e471ed3-18f3-48e7-abc2-0af78327f370",
-      "4eb315e9-9581-4ba9-b8d5-37674ebbf89c"
+      "2e471ed3-18f3-48e7-abc2-0af78327f370"
      ]
     },
-    "9ec3b167-cda2-4804-b166-5a530eff1a2c": {
-     "title": "Design og størrelse",
-     "id": "9ec3b167-cda2-4804-b166-5a530eff1a2c",
+    "54362121-d61e-4349-9ad9-f533289e9ea3": {
+     "title": "Værdi for pengene",
+     "id": "54362121-d61e-4349-9ad9-f533289e9ea3",
      "references": [
-      "6633451e-f23d-4425-ac28-1da719111cd5",
-      "9a9fa433-10e0-4f25-98be-96137e7b6dc7",
+      "39753fda-2fbf-481f-93ce-cd887c09c30a",
+      "3d0a85c2-b21a-4883-9af8-dee2090765bb",
       "cce26481-0992-46d0-8905-a5ee0a08cbe8",
       "eee9138e-5574-478e-9803-5eb63a5b6dc1",
-      "a3bfd881-1635-4fdb-b0c3-a3435d6125b8",
-      "db78f123-19fe-491b-acf1-53cdb1af7c13",
-      "659c5e75-f1a0-4def-b00b-ea2617344bf1",
-      "4ed702c2-bff4-4c87-bfa7-1994c8c6da7a",
-      "579beb17-14bf-49e5-a150-e754709ed611"
+      "0f30d11e-ffdc-4301-b92b-c7d05883eb40",
+      "644fdae5-474c-409e-8427-81a3065d57b3",
+      "1661e6fa-b48c-46f8-9c42-50c9cd83c0e1",
+      "30e3021a-5a2c-4ce1-b903-6d2c557c7e12",
+      "2e471ed3-18f3-48e7-abc2-0af78327f370"
      ]
     },
-    "0c995b22-5246-45dc-ba25-cffdd11a05e2": {
-     "title": "Bas og subwoofer",
-     "id": "0c995b22-5246-45dc-ba25-cffdd11a05e2",
+    "1e671d2d-037d-43df-9315-5833fbb8d9c0": {
+     "title": "Design og størrelse",
+     "id": "1e671d2d-037d-43df-9315-5833fbb8d9c0",
      "references": [
-      "3d0a85c2-b21a-4883-9af8-dee2090765bb",
+      "cce26481-0992-46d0-8905-a5ee0a08cbe8",
+      "9a9fa433-10e0-4f25-98be-96137e7b6dc7",
+      "db78f123-19fe-491b-acf1-53cdb1af7c13",
+      "659c5e75-f1a0-4def-b00b-ea2617344bf1",
+      "a3bfd881-1635-4fdb-b0c3-a3435d6125b8",
+      "579beb17-14bf-49e5-a150-e754709ed611",
+      "9bf550cc-11dc-4d63-a876-9aae7fc9e09e"
+     ]
+    },
+    "ba95baf6-9147-4df8-ad2d-0f6dfb661048": {
+     "title": "Pålidelighed",
+     "id": "ba95baf6-9147-4df8-ad2d-0f6dfb661048",
+     "references": [
       "1dd0f3d2-e857-4290-8d8d-e874fb60d0a0",
-      "1f91e544-4424-440a-a310-5f4597e0c8fa",
-      "eee9138e-5574-478e-9803-5eb63a5b6dc1",
-      "bbb614fc-7a97-4b17-8d58-c606a0a53f29",
-      "2e471ed3-18f3-48e7-abc2-0af78327f370"
+      "2fea2bbe-73a8-428d-928a-1efa1ea6b439",
+      "c7d5ec1d-d7ff-4b53-bebb-a7c06d5957b0"
      ]
     }
    },
-   "rating": 4.55172413793104,
-   "count": 58,
-   "reviewCount": 37,
+   "rating": 4.55932203389831,
+   "count": 59,
+   "reviewCount": 38,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 4,
     "4": 10,
-    "5": 42
+    "5": 43
    }
   },
   "brandName": "Sennheiser",

@@ -931,6 +931,26 @@
    "hifiPlanner": []
   },
   {
+   "type": "MC-pickup",
+   "keys": {
+    "MCpickup": 10
+   },
+   "cats": {
+    "Pladespiller > Pickupper og erstatningsnåle": 10
+   },
+   "count": 10,
+   "bundles": 0,
+   "outlet": 1,
+   "products": 9,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 9,
+    "sizeSelector": 1
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
    "type": "Møbel",
    "keys": {
     "Furniture": 10
@@ -1066,26 +1086,6 @@
    "inCatalogue": 0,
    "variantAxes": {
     "none": 9
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
-   "type": "MC-pickup",
-   "keys": {
-    "MCpickup": 9
-   },
-   "cats": {
-    "Pladespiller > Pickupper og erstatningsnåle": 9
-   },
-   "count": 9,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 9,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 8,
-    "sizeSelector": 1
    },
    "mapped": null,
    "hifiPlanner": []
@@ -2207,6 +2207,27 @@
    "hifiPlanner": []
   },
   {
+   "type": "Radio",
+   "keys": {
+    "Radio": 2
+   },
+   "cats": {
+    "HiFi > DAB radio / FM / internet": 2
+   },
+   "count": 3,
+   "bundles": 0,
+   "outlet": 1,
+   "products": 2,
+   "inCatalogue": 2,
+   "variantAxes": {
+    "colorOptions": 3
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Radios"
+   ]
+  },
+  {
    "type": "Skuffe",
    "keys": {
     "Drawer": 3
@@ -2380,27 +2401,6 @@
    "mapped": "cats",
    "hifiPlanner": [
     "TV"
-   ]
-  },
-  {
-   "type": "Radio",
-   "keys": {
-    "Radio": 2
-   },
-   "cats": {
-    "HiFi > DAB radio / FM / internet": 2
-   },
-   "count": 2,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 2,
-   "inCatalogue": 2,
-   "variantAxes": {
-    "colorOptions": 2
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Radios"
    ]
   },
   {

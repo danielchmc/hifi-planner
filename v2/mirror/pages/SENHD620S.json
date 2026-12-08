@@ -26,7 +26,7 @@
    "6d4c5b56-f3da-4f25-a92c-0cbfb3d674c7",
    "ea9e4105-bdd1-47c9-b01a-956eddce2ba8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 232084,
@@ -146,6 +146,12 @@
    "url": "/horetelefoner/head-fi/",
    "id": 79062
   },
+  "stockItemAlternative": {
+   "save": "200,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SENHD620S",
+   "availableQuantity": 1,
+   "lowestPrice": "1.799,-"
+  },
   "variants": [
    {
     "id": 232085,
@@ -193,11 +199,12 @@
      "productCode": "SENHD620SBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 04. december",
-     "deliveryDate": "2026-12-04T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 47,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -347,48 +354,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENHD620S roses bredt for sin varme, detaljerede og meget engagerende lyd med punchy bas, bløde diskanttoner og imponerende realisme for en lukket hovedtelefon. Komfort og lav vægt bliver generelt værdsat, selv om pasformen kan føles stram eller give tryk for nogle. Hovedtelefonen giver god værdi for pengene, fungerer bedst med en god kilde eller forstærker og leverer en imponerende rummelig gengivelse trods det lukkede design.",
+   "summary": "SENHD620S leverer en varm, detaljeret og punchy lyd med dyb, ren bas, afbalancerede mellemtonefrekvenser og behagelig diskant. Det lukkede design skaber en imponerende rummelig og opslugende gengivelse og giver samtidig sikker over-ear-komfort ved lav vægt. Det gode pris-kval forhold og den overbevisende ydelse gør hovedtelefonerne til et fremragende valg, selv om mobile kilder kan have gavn af ekstra forstærkning, og pasformen kan føles stram for nogle brugere.",
    "headlines": {
-    "detailed, powerful and engaging sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den meget detaljerede gengivelse, den dybe og rene bas, det punchy anslag samt den bløde og afbalancerede diskant.",
-     "simpleTitle": "Detaljeret, kraftfuld og engagerende lyd",
+    "detailed, balanced and engaging sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den meget detaljerede, naturlige og afbalancerede gengivelse med behagelig diskant og en engagerende karakter.",
+     "simpleTitle": "Detaljeret, afbalanceret og engagerende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "9923e5ea-d846-4a19-8d6c-b53341636b7c"
+     "key": "sound-detail",
+     "groupId": "03a5b6b6-ed95-4782-a523-9d00ebc6b7b8"
     },
-    "natural and spacious presentation": {
-     "sentimentAnalysis": "Den lukkede hovedtelefon beskrives gentagne gange som naturlig, realistisk og usædvanligt rummelig med god instrumentadskillelse.",
-     "simpleTitle": "Naturlig og rummelig gengivelse",
+    "lightweight and secure over-ear comfort": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lav vægt, god øredækning og en stabil pasform, der forbliver behagelig ved længere tids lytning.",
+     "simpleTitle": "Let og sikker over-ear-komfort",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "9923e5ea-d846-4a19-8d6c-b53341636b7c"
+     "key": "comfort-positive",
+     "groupId": "56f12aaa-b97e-4655-aaaf-a27bc02c8522"
     },
-    "comfortable and lightweight for long listening": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den lave vægt, de store ørekopper og den sikre, komfortable pasform ved længere tids lytning.",
-     "simpleTitle": "Komfortabel og let til lang tids lytning",
+    "deep, clean and punchy bass": {
+     "sentimentAnalysis": "Lyttere med fokus på bas værdsætter især den dybe, rene bas og den punchy gengivelse.",
+     "simpleTitle": "Dyb, ren og punchy bas",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "03f4e70d-de4a-409e-8d62-c5eb7d9eabf6"
+     "key": "sound-bass",
+     "groupId": "03a5b6b6-ed95-4782-a523-9d00ebc6b7b8"
     },
-    "a capable source or amplifier improves mobile use": {
-     "sentimentAnalysis": "Hovedtelefonen fungerer med almindeligt udstyr, men mobil lytning kan lyde tilbageholdende og har fordel af en passende udgang eller separat forstærker.",
-     "simpleTitle": "En god kilde eller forstærker forbedrer mobil brug",
+    "spacious presentation for a closed headphone": {
+     "sentimentAnalysis": "Den lukkede konstruktion roses for at levere et stort og overbevisende lydbillede uden at miste den lukkede hovedtelefons karakter.",
+     "simpleTitle": "Rummelig gengivelse fra en lukket hovedtelefon",
+     "bias": "positive",
+     "key": "closed-space",
+     "groupId": "3b6253d0-84d7-4a4e-a433-f4f49e3f8c25"
+    },
+    "fit can feel too tight": {
+     "sentimentAnalysis": "En del af komfortanmeldelserne påpeger for meget tryk eller lejlighedsvise gener på issen.",
+     "simpleTitle": "Pasformen kan føles for stram",
+     "bias": "negative",
+     "key": "comfort-tight",
+     "groupId": "56f12aaa-b97e-4655-aaaf-a27bc02c8522"
+    },
+    "mobile listening may need amplification": {
+     "sentimentAnalysis": "Hovedtelefonerne fungerer godt fra kraftigere udgange, mens brug med telefon kan lyde dæmpet uden en passende hovedtelefonforstærker eller dongle.",
+     "simpleTitle": "Mobil lytning kan kræve forstærkning",
      "bias": "meh",
-     "key": "amplification",
-     "groupId": "1894087a-d6e3-4027-a23d-5703a7673c2d"
-    },
-    "strong value for the price": {
-     "sentimentAnalysis": "Produktet betragtes som et fremragende køb, der leverer særlig høj kvalitet i sin prisklasse.",
-     "simpleTitle": "God værdi for pengene",
-     "bias": "positive",
-     "key": "value",
-     "groupId": "9a5c743b-3c4c-4e10-9786-16ad31fab2b7"
+     "key": "amplification-mobile",
+     "groupId": "675044d1-e155-437f-bc84-cff5d121e6f0"
     }
    },
    "grouping": {
-    "9923e5ea-d846-4a19-8d6c-b53341636b7c": {
+    "03a5b6b6-ed95-4782-a523-9d00ebc6b7b8": {
      "title": "Lydkvalitet",
-     "id": "9923e5ea-d846-4a19-8d6c-b53341636b7c",
+     "id": "03a5b6b6-ed95-4782-a523-9d00ebc6b7b8",
      "references": [
       "78f6df51-48fe-4118-96b9-37e7ec800d43",
       "6b5373ac-b23e-4df6-a8b5-5dd3da7d8183",
@@ -410,48 +424,49 @@
       "1b236440-5609-4b22-a076-de0789dc693e"
      ]
     },
-    "03f4e70d-de4a-409e-8d62-c5eb7d9eabf6": {
+    "56f12aaa-b97e-4655-aaaf-a27bc02c8522": {
      "title": "Komfort og pasform",
-     "id": "03f4e70d-de4a-409e-8d62-c5eb7d9eabf6",
+     "id": "56f12aaa-b97e-4655-aaaf-a27bc02c8522",
      "references": [
       "6b5373ac-b23e-4df6-a8b5-5dd3da7d8183",
-      "14a1f327-bae8-437a-b9f2-a0fbce759035",
-      "01350a5f-881f-4e1b-abbf-f51b945089c8",
       "442bb3fd-3fb4-4293-97e6-37a1c1b41482",
+      "01350a5f-881f-4e1b-abbf-f51b945089c8",
       "5da34d24-70ec-4024-ad17-93f1c8fd366a",
-      "7fa23bc4-5d4a-4a0c-9f55-5f2e243a324d",
       "6bf9e43a-28ae-4f74-a179-3e712b191031",
+      "7fa23bc4-5d4a-4a0c-9f55-5f2e243a324d",
       "cf75a0a9-7bc1-498f-9261-c35e7781ff86"
      ]
     },
-    "1894087a-d6e3-4027-a23d-5703a7673c2d": {
+    "3b6253d0-84d7-4a4e-a433-f4f49e3f8c25": {
+     "title": "Lukket design",
+     "id": "3b6253d0-84d7-4a4e-a433-f4f49e3f8c25",
+     "references": [
+      "240cc410-b5f8-4cf8-94b2-91dfa5034708",
+      "14a1f327-bae8-437a-b9f2-a0fbce759035",
+      "dac1b8bf-267f-4e62-b0cc-eaf011c00240",
+      "2c7c39a6-d215-4716-8e28-55c3ad7c8d8e",
+      "1b236440-5609-4b22-a076-de0789dc693e"
+     ]
+    },
+    "675044d1-e155-437f-bc84-cff5d121e6f0": {
      "title": "Kilde og forstærkning",
-     "id": "1894087a-d6e3-4027-a23d-5703a7673c2d",
+     "id": "675044d1-e155-437f-bc84-cff5d121e6f0",
      "references": [
       "240cc410-b5f8-4cf8-94b2-91dfa5034708",
       "3d978ed8-8e00-4120-89b6-b9868d8bbc1c",
       "c177cd3a-bd32-48fd-83b0-42e15da97009"
      ]
-    },
-    "9a5c743b-3c4c-4e10-9786-16ad31fab2b7": {
-     "title": "Værdi for pengene",
-     "id": "9a5c743b-3c4c-4e10-9786-16ad31fab2b7",
-     "references": [
-      "7121e03a-d8eb-4409-80d0-83d244f54c90",
-      "34becd91-353c-427a-a589-ca0579a0d727",
-      "2c7c39a6-d215-4716-8e28-55c3ad7c8d8e"
-     ]
     }
    },
-   "rating": 4.73770491803279,
-   "count": 61,
+   "rating": 4.74193548387097,
+   "count": 62,
    "reviewCount": 29,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 10,
-    "5": 49
+    "5": 50
    }
   },
   "brandName": "Sennheiser",

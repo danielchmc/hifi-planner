@@ -170,8 +170,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "availableQuantity": 5,
+     "numberOfStoresExperience": 1,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -236,14 +236,28 @@
    {
     "modelType": "Head-fi høretelefoner",
     "price": {
-     "price": 34498,
-     "priceFormatted": "34.498,-",
+     "price": 31498,
+     "priceFormatted": "31.498,-",
+     "priceBefore": 34498,
+     "priceBeforeFormatted": "34.498,-",
+     "priceSavingsFormatted": "3.000,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 34498,
+     "unitPrice": 31498,
      "unitPriceBefore": 34498
     },
+    "ribbons": [
+     {
+      "text": "Spar 9%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "title": "HD 820 + HDV820",
     "url": "/sennheiser-hdv820-hd820/"
    }

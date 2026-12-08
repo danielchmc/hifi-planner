@@ -18,7 +18,7 @@
   "gallery": [
    "e4f63a8e-cd2d-4c48-8cf4-cbe9e33ff2da"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 189948,
@@ -97,11 +97,12 @@
      "productCode": "SENAMBEOSBPLUSWMBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 15,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
