@@ -26,7 +26,7 @@
    "d78bfad2-4391-461e-8c3f-3335cc04336a",
    "de4f03ff-3424-48fa-b816-24debe0582d1"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 251516,
@@ -35,15 +35,15 @@
   "brandPage": "/marker/samsung/",
   "recommendedAlternatives": {
    "productCodes": [
-    "HISM2",
     "HISC2PROX",
     "HISC2ULTRAX",
     "HISC3PROX",
     "HISC3ULTRAX",
-    "HISC3ULTRAMAXX",
     "HISPX4PROX",
     "HISPX3PROUSTX",
-    "HISXR10X"
+    "HISXR10X",
+    "HISM2",
+    "HISC3ULTRAMAXX"
    ],
    "isOutlet": "false"
   },
@@ -161,26 +161,11 @@
      "priceValueId": 1223018,
      "price": 3999,
      "priceFormatted": "3.999,-",
-     "priceBefore": 7499,
-     "priceBeforeFormatted": "7.499,-",
-     "priceSavingsFormatted": "3.500,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3999,
-     "unitPriceBefore": 7499
+     "unitPrice": 3999
     },
-    "ribbons": [
-     {
-      "text": "Spar 47%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -225,11 +210,9 @@
      "productCode": "SAMLFF3C"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 2–5 hverdage",
-     "canBuyOnline": true,
-     "availableQuantity": 11,
-     "inventoryStatusType": "dropshippingInStock"
+     "description": "Ukendt leveringstid",
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {

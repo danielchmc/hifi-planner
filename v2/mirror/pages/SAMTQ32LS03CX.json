@@ -34,7 +34,7 @@
    "dc6afdf0-b37e-4d53-a8e0-6f0b987b4ec9",
    "e21a7e6f-a654-47ba-a172-59496d6a6fe9"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 241429,
@@ -81,26 +81,11 @@
      "priceValueId": 1223325,
      "price": 3333,
      "priceFormatted": "3.333,-",
-     "priceBefore": 5499,
-     "priceBeforeFormatted": "5.499,-",
-     "priceSavingsFormatted": "2.166,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3333,
-     "unitPriceBefore": 5499
+     "unitPrice": 3333
     },
-    "ribbons": [
-     {
-      "text": "Spar 39%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -311,11 +296,12 @@
      "productCode": "SAMTQ32LS03C"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T21:59:00Z",
+     "inStock": true,
+     "description": "På lager. Levering om 2–5 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 24,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {

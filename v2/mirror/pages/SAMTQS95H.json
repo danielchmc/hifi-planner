@@ -38,7 +38,7 @@
    "6c74999c-a5d5-4f2b-8a88-d0d62968e6fe",
    "fd4e0f56-bcd6-40be-b42d-a51d11b45462"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285196,
@@ -333,7 +333,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 9,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -616,7 +616,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 51,
+     "availableQuantity": 36,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -908,11 +908,12 @@
      "productCode": "SAMTQ65S95H"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T21:59:00Z",
+     "inStock": true,
+     "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 35,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {
@@ -1192,7 +1193,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 26,
+     "availableQuantity": 24,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1270,34 +1271,34 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SAMTQS95H leverer en enestående seeroplevelse med skarpe, detaljerede billeder, naturlige farver, dyb sort, høj lysstyrke og brede betragtningsvinkler. Det slanke, moderne design tager sig især elegant ud på væggen. Lyden og systemets brugervenlighed får mindre ros, men billedkvaliteten til streamet indhold er samlet set imponerende.",
+   "summary": "Et fremragende TV med enestående skarp, levende og naturligt udseende billedkvalitet. Det slanke, moderne design ser fantastisk ud på væggen, mens QD-forbedret lysstyrke, dyb sort og brede betragtningsvinkler skaber en medrivende oplevelse. Billedet er klart den største styrke, selv om lyden og systemoplevelsen kritiseres.",
    "headlines": {
     "exceptional picture quality": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent billedet som exceptionelt skarpt, imponerende og af høj kvalitet.",
+     "sentimentAnalysis": "Anmelderne beskriver samstemmende billedet som enestående skarpt, detaljeret og imponerende.",
      "simpleTitle": "Enestående billedkvalitet",
      "bias": "positive",
-     "key": "picture_quality",
-     "groupId": "f1bab3b0-da6f-403b-9ce1-985623354c14"
+     "key": "picture-quality",
+     "groupId": "712657b6-4613-4020-971b-70aae0a6507a"
     },
-    "natural colors, deep blacks, and wide viewing angles": {
-     "sentimentAnalysis": "Billedet roses for naturtro farver, perfekt sort og tydelig visning fra forskellige vinkler.",
-     "simpleTitle": "Naturlige farver, dyb sort og brede betragtningsvinkler",
+    "natural colours and wide viewing angles": {
+     "sentimentAnalysis": "Billedet roses for naturlige farver og god visning fra forskellige vinkler.",
+     "simpleTitle": "Naturlige farver og brede betragtningsvinkler",
      "bias": "positive",
-     "key": "picture_quality",
-     "groupId": "f1bab3b0-da6f-403b-9ce1-985623354c14"
+     "key": "picture-quality",
+     "groupId": "712657b6-4613-4020-971b-70aae0a6507a"
     },
     "slim, modern wall-friendly design": {
-     "sentimentAnalysis": "Det slanke, moderne udseende opfattes som attraktivt og særligt velegnet til vægmontering.",
-     "simpleTitle": "Slankt, moderne og vægegnede design",
+     "sentimentAnalysis": "Det slanke, moderne udseende anses for særligt attraktivt til vægmontering.",
+     "simpleTitle": "Slankt, moderne design til vægmontering",
      "bias": "positive",
      "key": "design",
-     "groupId": "5f1bd568-cba9-4bd7-845d-6dbd4a43d833"
+     "groupId": "cd6c9338-5919-4e72-835b-8be246fbc5ec"
     }
    },
    "grouping": {
-    "f1bab3b0-da6f-403b-9ce1-985623354c14": {
+    "712657b6-4613-4020-971b-70aae0a6507a": {
      "title": "Billedkvalitet",
-     "id": "f1bab3b0-da6f-403b-9ce1-985623354c14",
+     "id": "712657b6-4613-4020-971b-70aae0a6507a",
      "references": [
       "707b3eee-1640-4cd7-82b1-b4ac03f9d986",
       "ae65764e-9ead-4ef3-b6a3-ad570640d803",
@@ -1306,9 +1307,9 @@
       "9683035c-c5e8-46c5-a1bc-95bbcc83b71f"
      ]
     },
-    "5f1bd568-cba9-4bd7-845d-6dbd4a43d833": {
+    "cd6c9338-5919-4e72-835b-8be246fbc5ec": {
      "title": "Design",
-     "id": "5f1bd568-cba9-4bd7-845d-6dbd4a43d833",
+     "id": "cd6c9338-5919-4e72-835b-8be246fbc5ec",
      "references": [
       "707b3eee-1640-4cd7-82b1-b4ac03f9d986",
       "ae65764e-9ead-4ef3-b6a3-ad570640d803"
