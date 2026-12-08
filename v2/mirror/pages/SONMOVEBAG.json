@@ -102,8 +102,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 15,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 30,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -163,23 +163,40 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SONMOVEBAG er en solidt fremstillet og pænt udført beskyttelsestaske, der passer perfekt til højttaleren. Praktiske transportfunktioner gør det lettere at tage højttaleren med, især for brugere der ofte flytter den. Den robuste konstruktion og det enkle design skaber tryghed omkring en varm og omsluttende lydoplevelse.",
+   "summary": "SONMOVEBAG er en solid og pænt udført højttalertaske, der giver pålidelig beskyttelse og et praktisk rum til opladeren. Den præcise pasform roses, mens skulderremmen og den manglende hank i låget gør transport mindre behagelig i nogle situationer. En varm og slagkraftig ledsager, der holder mobilt lydudstyr sikkert både i hjemmet og på tur.",
    "headlines": {
-    "sturdy, neat construction protects the speaker": {
-     "sentimentAnalysis": "Tasken roses for solid konstruktion, pæn udførelse, beskyttelse og perfekt pasform.",
-     "simpleTitle": "Solid og pæn udførelse beskytter højttaleren",
+    "sturdy construction protects the speaker": {
+     "sentimentAnalysis": "Tasken beskrives gennemgående som vellavet, solid, pænt udført og effektiv til at beskytte højttaleren.",
+     "simpleTitle": "Robust konstruktion beskytter højttaleren",
      "bias": "positive",
-     "key": "build_protection",
-     "groupId": "5513966e-240a-407e-bc3a-d855af53e18f"
+     "key": "protection",
+     "groupId": "bcb51fd4-ae7c-4837-866a-376e479dcf4c"
+    },
+    "practical for carrying and charging": {
+     "sentimentAnalysis": "Tasken anses for praktisk, når højttaleren skal med, også rundt i huset, og har separat plads til opladeren.",
+     "simpleTitle": "Praktisk til transport og opladning",
+     "bias": "positive",
+     "key": "portability",
+     "groupId": "e7264136-b960-4553-97ac-1a7a68f797b7"
     }
    },
    "grouping": {
-    "5513966e-240a-407e-bc3a-d855af53e18f": {
-     "title": "Kvalitet og beskyttelse",
-     "id": "5513966e-240a-407e-bc3a-d855af53e18f",
+    "bcb51fd4-ae7c-4837-866a-376e479dcf4c": {
+     "title": "Beskyttelse og byggekvalitet",
+     "id": "bcb51fd4-ae7c-4837-866a-376e479dcf4c",
      "references": [
       "38cbf013-64d0-46bb-8b55-a4412f58aedc",
+      "e8377787-fdf7-48fb-8d64-737e8d019819",
       "88148a8b-8ab1-4ff1-aa5d-4b31525424bf"
+     ]
+    },
+    "e7264136-b960-4553-97ac-1a7a68f797b7": {
+     "title": "Transport og bæring",
+     "id": "e7264136-b960-4553-97ac-1a7a68f797b7",
+     "references": [
+      "446699aa-903f-45b6-a16f-b1b34c2acb9e",
+      "4ca2e1e2-9d13-4415-83d4-1799c3e7a082",
+      "e8377787-fdf7-48fb-8d64-737e8d019819"
      ]
     }
    },

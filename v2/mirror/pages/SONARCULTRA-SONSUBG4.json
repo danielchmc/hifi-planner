@@ -307,7 +307,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 33,
+        "availableQuantity": 189,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.379,-",
@@ -330,7 +330,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 223,
+        "availableQuantity": 155,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.379,-",
@@ -342,232 +342,188 @@
      ],
      "parentProductCode": "SONARCULTRA",
      "reviews": {
-      "summary": "SONOS Arc Ultra leverer en varm, kraftfuld og immersiv lydscene med tydelige stemmer, fyldig bas og overbevisende biografstemning. Opsætningen er som regel enkel, og det kompakte design passer godt i mange rum, mens Sub- og Era-højttalere kan give mere dybde og surround. Enkelte oplever problemer med forbindelse, app, synkronisering eller kompatibilitet, og prisen vurderes af nogle som høj.",
+      "summary": "SONOS Arc Ultra leverer en varm, slagkraftig og medrivende opgradering til tv, film og musik med usædvanligt tydelige dialoger, bred rumlig gengivelse og imponerende bas fra én soundbar. Opsætningen er generelt hurtig og enkel, især i Sonos-økosystemet, mens Trueplay og ekstra Era- eller Sub-højttalere kan udvide oplevelsen til overbevisende hjemmebio. Et mindretal oplever forbindelses-, synkroniserings-, app- eller lydstyrkeproblemer, og flere synes, at prisen er høj, men helhedsindtrykket er meget begejstret.",
       "headlines": {
-       "rich, clear sound with strong dialogue": {
-        "sentimentAnalysis": "Anmeldelserne beskriver en klar, detaljeret og omsluttende lyd med særligt tydelige stemmer og overbevisende biografstemning.",
-        "simpleTitle": "Fyldig, klar lyd med tydelige stemmer",
-        "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "24aa3118-876b-4800-bbc4-a344f2b88d06"
-       },
-       "powerful bass without always needing a Sub": {
-        "sentimentAnalysis": "Mange anmeldelser roser den dybe og kraftfulde bas fra soundbaren alene, mens en Sub ses som en valgfri opgradering for maksimal effekt.",
+       "powerful bass, often without a Sub": {
+        "sentimentAnalysis": "Mange anmeldelser oplever bassen som dyb, ren og fyldig nok uden ekstern subwoofer, mens en Sub giver ekstra kraft.",
         "simpleTitle": "Kraftig bas, ofte uden Sub",
         "bias": "positive",
-        "key": "bass-surround",
-        "groupId": "9c042420-3c06-4919-8518-2c82667ed882"
+        "key": "bass",
+        "groupId": "4825de18-24ea-4ae8-b0c4-a1ef7a8f4514"
        },
-       "simple installation and operation": {
-        "sentimentAnalysis": "Opsætning, appbaseret kalibrering og daglig betjening opleves generelt som hurtig, enkel og brugervenlig.",
-        "simpleTitle": "Nem opsætning og betjening",
+       "easy installation and calibration": {
+        "sentimentAnalysis": "Opsætning, app-vejledning og Trueplay-kalibrering beskrives som regel som hurtig, enkel og brugervenlig.",
+        "simpleTitle": "Nem opsætning og kalibrering",
         "bias": "positive",
         "key": "setup",
-        "groupId": "ca31697b-dbbb-4879-b707-bb1262c6ef6d"
+        "groupId": "acc8d481-0630-478c-8a9a-c69945d827f2"
        },
-       "connectivity and compatibility can be troublesome": {
-        "sentimentAnalysis": "Nogle ejere oplever udfald, app-problemer, læbesynkronisering, ændringer i lydstyrken eller Dolby Atmos-kompatibilitet med bestemte tv- og streamingopsætninger.",
-        "simpleTitle": "Forbindelse og kompatibilitet kan give problemer",
+       "surround becomes excellent with Era and Sub speakers": {
+        "sentimentAnalysis": "Ekstra Era- og Sub-højttalere beskrives ofte som det, der forvandler den stærke soundbar-ydelse til et fyldigere og mere biograflignende surroundsystem.",
+        "simpleTitle": "Surround bliver fremragende med Era- og Sub-højttalere",
+        "bias": "positive",
+        "key": "home_cinema",
+        "groupId": "2c0f51b8-0057-4474-bde2-606e81bec036"
+       },
+       "rich, immersive sound with clear dialogue": {
+        "sentimentAnalysis": "Lyden roses gentagne gange som detaljeret, rummelig, biograflignende og særligt tydelig i dialogen.",
+        "simpleTitle": "Fyldig, medrivende lyd med tydelig dialog",
+        "bias": "positive",
+        "key": "sound_quality",
+        "groupId": "49b21030-8d63-4351-8c62-74b4eeb7fba0"
+       },
+       "some users miss the full surround effect": {
+        "sentimentAnalysis": "Uden baghøjttalere eller med standardindstillingerne oplever nogle brugere surroundgengivelsen som mindre overbevisende end forventet.",
+        "simpleTitle": "Nogle savner den fulde surroundeffekt",
         "bias": "negative",
-        "key": "setup",
-        "groupId": "ca31697b-dbbb-4879-b707-bb1262c6ef6d"
+        "key": "home_cinema",
+        "groupId": "2c0f51b8-0057-4474-bde2-606e81bec036"
        }
       },
       "grouping": {
-       "24aa3118-876b-4800-bbc4-a344f2b88d06": {
+       "49b21030-8d63-4351-8c62-74b4eeb7fba0": {
         "title": "Lydkvalitet",
-        "id": "24aa3118-876b-4800-bbc4-a344f2b88d06",
+        "id": "49b21030-8d63-4351-8c62-74b4eeb7fba0",
         "references": [
          "0de26d6e-27e6-4069-bf06-518254afb705",
-         "773f0ef7-c0e4-4dd2-b91f-8ee57c81b964",
          "a9f71f29-85ee-4c1b-9c5a-fe06ea80612b",
          "5ce758ba-174b-4180-9251-8313f5a21ec7",
          "34b4e73f-d33d-4110-a643-40942ed7a683",
-         "d0daffb3-b8d0-45ad-8e97-358da4be50b9",
          "14374268-a3ea-49dc-945a-cb504a3c5a94",
          "fce1199c-6d51-4a0f-b8dc-03fd54643912",
          "317408f0-a4eb-4812-a16d-dd661ed70b7c",
          "8a9355d1-9458-4973-be59-65ba34014516",
-         "1a4be9f5-0b7b-4b3d-b3aa-f89c16583d17",
-         "19500ba7-39da-4e3c-b461-73f70b4c2aa9",
-         "7103cf15-58b9-49ad-aa77-02e875d4051c",
          "02d9df74-464e-47b0-af0f-b2b8b5224941",
-         "ad3ab224-d17a-4770-845a-f41cba7f05a7",
          "8eba5837-561e-4073-871d-041ab1594572",
          "9e052f2d-beda-4908-a22f-2de996e96763",
-         "79a5e2b3-025d-4af0-bb17-c3d4bd2676a0",
          "f12b4231-9d3e-42e2-a10a-b187f73bfdcd",
          "91c8d87b-90e2-49ea-869b-3a5263dd3e71",
-         "658871e9-f74b-48a1-9877-bd25aab7644b",
          "5688a921-e4be-479d-a18c-3a6b5c799a18",
-         "f1833fa0-058c-4de4-ae97-cf478eb3b608",
-         "ac7e4d4a-0376-4bbe-b841-7d2f0d288ef4",
-         "3080eb6f-c719-4555-b1cb-68db11f6814d",
          "ec300da6-6efb-4e00-b875-675096ab8772",
          "13b89a93-97d7-4ddf-964f-56eeb190d5c9",
          "c6c5a893-d1a9-4cd1-93e0-0f9e1dc8200a",
+         "7e902563-e057-4464-b8da-3c6802810563",
          "782ececc-1c48-49f9-bd4f-6c6598b4c983",
          "7eff3f25-bc40-49bd-8460-8a02cb4a4cc4",
-         "203bd3b0-5545-4573-a199-8fe6fd9aa52b",
-         "e8d5252f-7972-47b9-be50-cdb06c85aa2d",
-         "300aa72a-bba4-4259-a596-bbb0f05ca5d2",
-         "eeca69fd-e1d3-47c1-910b-81d52d36821e",
-         "1beb442c-0d92-4186-8eac-e3d3db2c3230",
-         "2283d6e9-bfba-47e0-adc8-e3d860d93fdb",
-         "f90813ec-e50a-472d-a0c2-f0efb631ee0c",
-         "d78cf216-5859-4f3e-8c48-6d55a157ef18",
-         "8cb812ce-27bc-48d7-9e7e-d248f373e829",
-         "a85d7cac-5f0f-4b53-b1e3-ba2d8e70312f",
-         "adc75951-16f4-4416-9dc5-55b934ba8ec2",
-         "386f6c15-fd26-4345-b988-bd6e8f238c07",
-         "53befd2e-d032-4207-ae10-428c5019dbf3",
-         "755365ee-8328-486a-9c6b-1fd272bd4c27",
-         "66589524-7e32-4614-b27c-9148b1cb0e17",
-         "892ceb68-7705-4d9e-b717-cdbc38214794",
-         "7fb98d43-53f1-494b-89b7-1ed17856e56e",
          "a0e06395-c0f3-4e04-acdc-898b48a3b2ae",
-         "c377e1b9-bb32-4bf1-98fc-997b32365ed8",
-         "ab346b43-9e86-4ae6-9e46-1b3f6f1a0dcf",
-         "64a8a6cd-07c7-4384-9b2f-1c53221b1fb6",
-         "0d0e2533-b28b-4bd8-883e-0bc746de117d",
-         "a1f108c0-68bf-43da-aeec-d035a4299b94",
-         "3fb2ca49-c7aa-41fa-a91c-751c84ab1ad7",
-         "c3ba28b4-d872-4af4-9fe2-cbf8e2762268",
-         "0d0517ad-4156-440d-af9c-0b8b7dd5a5ac",
-         "7ed6f962-9717-4943-8b40-70a1c5bee897",
-         "dc6ad7a2-e656-458b-abba-79be35c366fe",
-         "af46fe49-5667-4105-9f4f-893a0aa5f460",
          "5bda3f25-ca68-4cc7-95f6-18a7b720fee2",
-         "5c0a3398-a0b6-49ef-a96b-f578ab29270e",
-         "f5468282-fac6-4184-8b64-d45c887ef2d5",
-         "85a1e4d1-1baa-4b6c-af1b-08015e90642d",
-         "e3d84155-c639-4a64-8ab8-6e11f3241e4e",
-         "5414e5c9-c844-4563-8e09-45f2f53f0333",
-         "5a6eb94b-1e18-4732-b550-823864d72f5b",
-         "4a58dfee-5257-4fea-9660-05f460ff6af5",
-         "143d30fc-80f4-4ddf-8f45-5df62d0d0fc0",
-         "e49b60a1-49ae-49c3-b680-cacddfc0e075",
          "387e1899-1dea-4114-a2f2-62a4cdbb033a",
          "e01a2f2c-954d-481f-a54e-b15a274783dd",
          "43142782-6871-440a-b243-73d24902c5a5",
-         "36709118-0286-40ce-82f3-31412f409b2e",
          "46789695-b0f6-4f63-a028-2e981fcb70f6",
          "2b25005b-dead-41a3-89ec-9a54fed3700f",
-         "8b5f7d14-4e59-4f77-ab20-2cc08cfaef34",
          "9f6179f6-1c58-4424-82ee-3c6d0042d438",
-         "55233fbd-b604-49c6-8435-aeb62c783d32",
          "9a84adee-f9a8-4f6e-801f-b38c2c832b46",
-         "412b8de2-d166-4700-ba63-c735ccc21033",
          "68f42110-6a23-4768-9a65-d04184e1931a",
          "3b256bc0-4ff2-43e2-980a-8c64308369a6",
-         "e3ab5ba2-f04a-4292-a354-1860c847edb3",
-         "391a4c70-b441-4d13-b7d8-34db3920cbf9",
-         "53774021-cd5c-4978-bb74-55b6654ef68b",
          "c3a6cb8f-5742-4cd4-8179-401766a76c20",
-         "880d8ed4-6747-4f85-b65a-30272ff88985",
-         "3f590382-9f7b-4574-aa8f-a631e9766248",
-         "38cffeb5-81d2-4398-8cd3-556263d53f8e",
-         "fafa29d7-d2af-47f9-ae6f-5955bbbc5aec",
-         "3182127f-edd7-4e52-b12a-d1f1c885a916",
-         "b1feb64f-2269-45ad-9541-5cbfa95e3b24",
-         "557b3921-0bc9-415c-9c46-6ae66e0c15ca",
-         "1b88461c-aec8-42c5-9ae3-cef5b7abf0f0",
-         "3af918ed-8ef9-4a39-a913-89a8641baf90",
-         "dbc01ae2-0674-445a-9a4d-829fedf8e32a",
-         "f1eb5fc3-68c8-47c2-848c-83358a1bb882",
-         "1439ab8e-45a6-45ef-aeee-04718eba6c56",
-         "33d933b7-f1e3-42c5-96e0-ff3ba767cb2c",
-         "224bc494-9ffc-42bf-8a7f-0053db8989b42",
-         "6ebeb0f9-e200-4528-9383-45476f359288",
-         "91880db8-f6ee-4541-8b83-a0f357f0374e",
-         "62646f7f-e2fc-4d50-b1a0-355e4123a3e3",
-         "055a2190-f459-4c03-bb1b-08813f131064",
-         "952f3e9c-02d5-4aed-8a49-0eb74d9332c8",
-         "80afa99a-6d5d-46ce-baec-c648d610efbf",
-         "e7716532-dbb2-4f76-b6fd-d6a6465da587",
          "48d6afad-7a45-4903-b166-273a99dad0d7",
          "f33daa99-e7f9-4241-ae4a-fe528666f252",
          "84c847b9-fbb2-4cb7-9792-d7d6f700ef43",
          "37827b14-1f1a-4f82-83f9-480f30add40e",
          "62765ee3-2265-42a2-b81a-1f4ecba857c4",
          "774438d7-0d2e-4542-96a8-66e4d4ed9599",
-         "165ce05f-4e06-4bfe-9fb5-37d484a83f1c"
+         "055a2190-f459-4c03-bb1b-08813f131064",
+         "80afa99a-6d5d-46ce-baec-c648d610efbf",
+         "e7716532-dbb2-4f76-b6fd-d6a6465da587"
         ]
        },
-       "9c042420-3c06-4919-8518-2c82667ed882": {
-        "title": "Bas og surround",
-        "id": "9c042420-3c06-4919-8518-2c82667ed882",
+       "4825de18-24ea-4ae8-b0c4-a1ef7a8f4514": {
+        "title": "Bas",
+        "id": "4825de18-24ea-4ae8-b0c4-a1ef7a8f4514",
         "references": [
-         "d0daffb3-b8d0-45ad-8e97-358da4be50b9",
          "317408f0-a4eb-4812-a16d-dd661ed70b7c",
-         "1a4be9f5-0b7b-4b3d-b3aa-f89c16583d17",
+         "d0daffb3-b8d0-45ad-8e97-358da4be50b9",
          "19500ba7-39da-4e3c-b461-73f70b4c2aa9",
          "7103cf15-58b9-49ad-aa77-02e875d4051c",
          "5688a921-e4be-479d-a18c-3a6b5c799a18",
-         "e8d5252f-7972-47b9-be50-cdb06c85aa2d",
          "eeca69fd-e1d3-47c1-910b-81d52d36821e",
-         "203bd3b0-5545-4573-a199-8fe6fd9aa52b",
-         "8cb812ce-27bc-48d7-9e7e-d248f373e829",
-         "a85d7cac-5f0f-4b53-b1e3-ba2d8e70312f",
-         "53befd2e-d032-4207-ae10-428c5019dbf3",
-         "66589524-7e32-4614-b27c-9148b1cb0e17",
-         "892ceb68-7705-4d9e-b717-cdbc38214794",
-         "7fb98d43-53f1-494b-89b7-1ed17856e56e",
+         "e8d5252f-7972-47b9-be50-cdb06c85aa2d",
          "c3ba28b4-d872-4af4-9fe2-cbf8e2762268",
-         "7ed6f962-9717-4943-8b40-70a1c5bee897",
+         "7fb98d43-53f1-494b-89b7-1ed17856e56e",
+         "44e1ea69-fcdc-4b6d-96fe-02112d075ec6",
          "af46fe49-5667-4105-9f4f-893a0aa5f460",
-         "5bda3f25-ca68-4cc7-95f6-18a7b720fee2",
+         "c5cce566-d939-44d3-95be-b4f6535f7b1d",
+         "5414e5c9-c844-4563-8e09-45f2f53f0333",
          "5a6eb94b-1e18-4732-b550-823864d72f5b",
-         "4a58dfee-5257-4fea-9660-05f460ff6af5",
          "e49b60a1-49ae-49c3-b680-cacddfc0e075",
-         "387e1899-1dea-4114-a2f2-62a4cdbb033a",
          "480559f6-33ee-489b-860b-a84a0f069834",
          "46789695-b0f6-4f63-a028-2e981fcb70f6",
          "2b25005b-dead-41a3-89ec-9a54fed3700f",
-         "9f6179f6-1c58-4424-82ee-3c6d0042d438",
          "9a84adee-f9a8-4f6e-801f-b38c2c832b46",
+         "774438d7-0d2e-4542-96a8-66e4d4ed9599",
+         "91880db8-f6ee-4541-8b83-a0f357f0374e",
+         "1439ab8e-45a6-45ef-aeee-04718eba6c56",
+         "dbc01ae2-0674-445a-9a4d-829fedf8e32a",
+         "f1eb5fc3-68c8-47c2-848c-83358a1bb882",
          "e3ab5ba2-f04a-4292-a354-1860c847edb3",
-         "774438d7-0d2e-4542-96a8-66e4d4ed9599"
+         "224bc494-9ffc-42bf-8a7f-0053db898b42",
+         "c1a25523-8c6b-458e-b372-2a0487c5d63a",
+         "1b88461c-aec8-42c5-9ae3-cef5b7abf0f0"
         ]
        },
-       "ca31697b-dbbb-4879-b707-bb1262c6ef6d": {
-        "title": "Opsætning og brugervenlighed",
-        "id": "ca31697b-dbbb-4879-b707-bb1262c6ef6d",
+       "2c0f51b8-0057-4474-bde2-606e81bec036": {
+        "title": "Hjemmebio og surroundlyd",
+        "id": "2c0f51b8-0057-4474-bde2-606e81bec036",
+        "references": [
+         "773f0ef7-c0e4-4dd2-b91f-8ee57c81b964",
+         "fce1199c-6d51-4a0f-b8dc-03fd54643912",
+         "91c8d87b-90e2-49ea-869b-3a5263dd3e71",
+         "13b89a93-97d7-4ddf-964f-56eeb190d5c9",
+         "203bd3b0-5545-4573-a199-8fe6fd9aa52b",
+         "8cb812ce-27bc-48d7-9e7e-d248f373e829",
+         "755365ee-8328-486a-9c6b-1fd272bd4c27",
+         "7ed6f962-9717-4943-8b40-70a1c5bee897",
+         "3fb2ca49-c7aa-41fa-a91c-751c84ab1ad7",
+         "f5468282-fac6-4184-8b64-d45c887ef2d5",
+         "7d64e489-184a-44dc-9943-5ca0cba22307",
+         "fafa29d7-d2af-47f9-ae6f-5955bbbc5aec",
+         "33d933b7-f1e3-42c5-96e0-ff3ba767cb2c",
+         "e7716532-dbb2-4f76-b6fd-d6a6465da587",
+         "557b3921-0bc9-415c-9c46-6ae66e0c15ca",
+         "892ceb68-7705-4d9e-b717-cdbc38214794",
+         "4a58dfee-5257-4fea-9660-05f460ff6af5",
+         "38cffeb5-81d2-4398-8cd3-556263d53f8e",
+         "a85d7cac-5f0f-4b53-b1e3-ba2d8e70312f",
+         "55233fbd-b604-49c6-8435-aeb62c783d32"
+        ]
+       },
+       "acc8d481-0630-478c-8a9a-c69945d827f2": {
+        "title": "Opsætning og installation",
+        "id": "acc8d481-0630-478c-8a9a-c69945d827f2",
         "references": [
          "34b4e73f-d33d-4110-a643-40942ed7a683",
          "8a9355d1-9458-4973-be59-65ba34014516",
          "19500ba7-39da-4e3c-b461-73f70b4c2aa9",
          "02d9df74-464e-47b0-af0f-b2b8b5224941",
          "78b82db1-6ce8-40d6-8aad-85963df67fc6",
-         "658871e9-f74b-48a1-9877-bd25aab7644b",
+         "5d639659-f86b-4d53-9c60-01ddab18639f",
          "977742d9-cc88-4c03-a365-7f38c74d3d66",
          "13b89a93-97d7-4ddf-964f-56eeb190d5c9",
          "386f6c15-fd26-4345-b988-bd6e8f238c07",
-         "f144b210-7c84-405b-abc1-32fcf994847f",
-         "2283d6e9-bfba-47e0-adc8-e3d860d93fdb",
          "8c4764e9-4fb0-4be0-8621-9b09adfeccb6",
          "a0e06395-c0f3-4e04-acdc-898b48a3b2ae",
-         "0d0517ad-4156-440d-af9c-0b8b7dd5a5ac",
+         "f9b687d5-2e20-47ff-8c9e-37326ae515e2",
+         "143d30fc-80f4-4ddf-8f45-5df62d0d0fc0",
          "f9b687d5-2e20-47ff-8c9e-37326ae515e2",
          "8b5f7d14-4e59-4f77-ab20-2cc08cfaef34",
          "4a58dfee-5257-4fea-9660-05f460ff6af5",
-         "143d30fc-80f4-4ddf-8f45-5df62d0d0fc0",
-         "e7d8e952-8f1b-4034-add2-42d62be91958",
-         "53774021-cd5c-4978-bb74-55b6654ef68b",
-         "33d933b7-f1e3-42c5-96e0-ff3ba767cb2c",
-         "3af918ed-8ef9-4a39-a913-89a8641baf90"
+         "63b1649a-fb0b-45e0-8d3f-684dda8199e2",
+         "0d0517ad-4156-440d-af9c-0b8b7dd5a5ac",
+         "a85d7cac-5f0f-4b53-b1e3-ba2d8e70312f",
+         "1b88461c-aec8-42c5-9ae3-cef5b7abf0f0"
         ]
        }
       },
-      "rating": 4.76335877862595,
-      "count": 524,
+      "rating": 4.76380952380952,
+      "count": 525,
       "reviewCount": 192,
       "distribution": {
        "1": 6,
        "2": 2,
        "3": 17,
        "4": 60,
-       "5": 439
+       "5": 440
       }
      }
     },
@@ -591,7 +547,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 139,
+        "availableQuantity": 88,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.949,-",
@@ -614,7 +570,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 40,
+        "availableQuantity": 4,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.949,-",
@@ -626,74 +582,58 @@
      ],
      "parentProductCode": "SONSUBG4",
      "reviews": {
-      "summary": "Sonos Sub 4 leverer varm, dyb og slagkraftig bas, der giver musik, tv og film en medrivende og fyldig dimension. Den problemfri integration med Arc Ultra og andre Sonos-højttalere, den enkle opsætning og de fleksible justeringsmuligheder i appen gør Sub 4 til en særligt overbevisende opgradering af et Sonos-hjemmebiografsystem. Det stilfulde, diskrete design og den rene, kontrollerede gengivelse får stor ros, selv om enkelte anmeldelser nævner den høje pris, begrænsninger i forbindelse eller app samt mindre effekt end forventet i visse opsætninger.",
+      "summary": "Sonos Sub 4 leverer varm, slagkraftig og dybt omsluttende bas, som giver musik, tv og film mere fylde og dimension. Den nemme integration med Arc Ultra og andre Sonos-højttalere skaber en mere komplet, ren og biograflignende lyd, mens appens justeringer holder gengivelsen kontrolleret frem for buldrende. Det stilrene design og den enkle opsætning styrker det meget positive indtryk, selv om enkelte anmeldelser nævner den høje pris, lejlighedsvise forbindelsesproblemer eller mindre effekt end forventet.",
       "headlines": {
        "deep, powerful and controlled bass": {
-        "sentimentAnalysis": "Anmeldelserne roser konsekvent Sub 4 for dyb og kraftfuld bas, der forbliver ren, stram og fri for uønsket raslen eller forvrængning.",
+        "sentimentAnalysis": "Anmeldelserne fremhæver ofte den dybe, slagkraftige og rene bas, som giver mere dimension uden forvrængning eller uønsket resonans.",
         "simpleTitle": "Dyb, kraftfuld og kontrolleret bas",
         "bias": "positive",
-        "key": "bass_sound",
-        "groupId": "44edcc20-f024-46b9-a112-0d157ebabf96"
+        "key": "deep_bass",
+        "groupId": "1e7e6646-6978-4c6e-9f5e-1394f4eeb803"
        },
-       "simple, seamless setup with Sonos systems": {
-        "sentimentAnalysis": "Anmeldelserne fremhæver gentagne gange hurtig og enkel tilslutning samt stærk kompatibilitet med Arc Ultra, Beam, Era-højttalere og større Sonos-systemer.",
-        "simpleTitle": "Enkel og problemfri opsætning med Sonos-systemer",
+       "simple setup and flexible adjustment": {
+        "sentimentAnalysis": "De fleste anmeldelser oplever opsætningen som hurtig og enkel, mens appen giver nyttige muligheder for at justere fra diskret til kraftig bas.",
+        "simpleTitle": "Enkel opsætning og fleksibel justering",
         "bias": "positive",
-        "key": "setup_integration",
-        "groupId": "964411a7-4dcb-4302-9282-12b72ec479bd"
+        "key": "easy_setup",
+        "groupId": "9bb91c83-9de7-4fff-b854-30bbc070c333"
        },
-       "a major upgrade for TV, films and music": {
-        "sentimentAnalysis": "Sub 4 beskrives bredt som en markant udvidelse af Sonos-systemer, der giver film og musik mere dybde, indlevelse og gennemslagskraft.",
-        "simpleTitle": "En stor opgradering til tv, film og musik",
+       "a fuller experience for TV, film and music": {
+        "sentimentAnalysis": "Sub 4 beskrives ofte som en mærkbar opgradering af filmoplevelsen og musikalsk fylde, især sammen med Arc Ultra og surroundhøjttalere.",
+        "simpleTitle": "En fyldigere oplevelse til tv, film og musik",
         "bias": "positive",
-        "key": "bass_sound",
-        "groupId": "44edcc20-f024-46b9-a112-0d157ebabf96"
+        "key": "immersive_system_sound",
+        "groupId": "1e7e6646-6978-4c6e-9f5e-1394f4eeb803"
        },
        "stylish and easy to place": {
-        "sentimentAnalysis": "Sub 4 roses ofte for den attraktive finish, det diskrete udtryk og den fleksible placering i rummet eller bag møbler.",
-        "simpleTitle": "Stilfuld og nem at placere",
+        "sentimentAnalysis": "Anmeldelserne roser den matte eller satinagtige finish, den diskrete form og det attraktive design, og flere nævner, at Sub’en er nem at skjule.",
+        "simpleTitle": "Stilfuldt design, der er nemt at placere",
         "bias": "positive",
-        "key": "design",
-        "groupId": "f3897b22-40ac-44b3-97fa-327b4b7e12f2"
+        "key": "stylish_design",
+        "groupId": "e1f06d8d-536f-4692-9ef4-35a3fe9547b3"
        },
-       "flexible bass control in the app": {
-        "sentimentAnalysis": "Anmeldelserne værdsætter muligheden for at finjustere bassen i Sonos-appen fra diskret støtte til kraftfuld, rystende effekt.",
-        "simpleTitle": "Fleksibel baskontrol i appen",
-        "bias": "positive",
-        "key": "adjustment_app",
-        "groupId": "c01b7fdf-0611-489c-b22d-de800fdeaee0"
-       },
-       "some setups deliver less impact than expected": {
-        "sentimentAnalysis": "Et mindretal af anmeldelserne nævner udfald, utilstrækkelig dybde eller begrænset output, især sammenlignet med forventningerne eller ved høj lydstyrke.",
-        "simpleTitle": "Nogle opsætninger leverer mindre effekt end forventet",
+       "some users expect deeper or stronger impact": {
+        "sentimentAnalysis": "Et mindretal nævner sporadisk funktion, begrænset output med Arc Ultra eller bas, der ikke når den forventede dybde eller intensitet.",
+        "simpleTitle": "Nogle brugere ønsker mere dybde eller kraft",
         "bias": "negative",
-        "key": "bass_sound",
-        "groupId": "44edcc20-f024-46b9-a112-0d157ebabf96"
-       },
-       "app and compatibility limitations remain": {
-        "sentimentAnalysis": "Nogle anmeldelser peger på en irriterende appoplevelse eller manglende kompatibilitet med ældre Sonos-produkter, mens en anden nævner begrænset output sammen med Arc Ultra.",
-        "simpleTitle": "Begrænsninger i app og kompatibilitet",
-        "bias": "negative",
-        "key": "adjustment_app",
-        "groupId": "c01b7fdf-0611-489c-b22d-de800fdeaee0"
+        "key": "limited_impact",
+        "groupId": "1e7e6646-6978-4c6e-9f5e-1394f4eeb803"
        }
       },
       "grouping": {
-       "44edcc20-f024-46b9-a112-0d157ebabf96": {
-        "title": "Bas og lydkvalitet",
-        "id": "44edcc20-f024-46b9-a112-0d157ebabf96",
+       "1e7e6646-6978-4c6e-9f5e-1394f4eeb803": {
+        "title": "Lydkvalitet",
+        "id": "1e7e6646-6978-4c6e-9f5e-1394f4eeb803",
         "references": [
          "bae2d438-d37e-4907-a983-275675d6f572",
-         "b7b9157e-6f57-4164-ab6b-44e66af0a5e6",
-         "7ad72f23-595c-425c-a606-dc0bd4986f8b",
          "f57f9c28-93eb-4bf4-978d-847502e126f1",
          "ed06a8a7-6738-4e21-8ec7-63e5e67b440f",
-         "ac767dc0-69d0-404c-bef6-6d9e87d73d66",
          "e6e495ef-2d04-44f4-a70a-e12b9c43255a",
          "103f1c05-f1ef-4b37-987e-45565e8e4d26",
          "652be674-6453-402b-bbcd-031f40eb2b3c",
          "be94be00-5504-4153-b250-70f2a2bc0090",
          "ba362a3c-14cc-42d7-b4d8-637b383f5006",
+         "0aafcce8-34a4-4789-9682-4256b7802e65",
          "30926cd5-d06a-4f5c-bd0d-bab42395a836",
          "841bdbcb-eb77-437e-a582-21a146004864",
          "67cdc14e-4062-41e0-99ce-8f0a53e0012a",
@@ -712,22 +652,21 @@
          "a6a8524c-0a72-476f-b1a5-7705024b76f8",
          "e5659b0e-039d-43af-8ef9-e7438ac8ab94",
          "23b1d034-5f71-4740-bf6f-0052259935c1",
-         "a34fe133-3ffe-4f1a-9887-79ad0fc34d2c",
          "7f04601e-5c9c-4d73-9143-761450a75b0e",
          "6df654de-ced6-4da4-8e84-744a57091872",
          "e8daafb8-9e86-4a3a-869c-27e252b36e33",
+         "0a2c3c06-e276-4f80-a2e9-1e2113b6ee44",
+         "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
          "ba20478b-9e18-49da-ba29-6fa14f2fa9ae",
+         "534bcf7a-4b03-4748-a95d-3b15d1507941",
          "7fa6cf90-2227-4b24-a6d9-d0b29e825b0d",
          "b9ffaaa1-b40b-46e8-8daf-603ebf2068be",
-         "ebb713bd-2338-4e91-a96f-05c49170cbcb",
          "2c872dbd-6917-4f49-a3a5-30daa02fee20",
          "70b64f9e-85f7-455e-a489-d27e14b69571",
          "d7a1a3ca-77df-44b3-b0f3-41c18994c118",
-         "783bbb98-94b3-40e5-b32b-8594d1aa668d",
          "4ce63685-1867-40ac-b871-5b2b2ea385e9",
          "1316b33d-64b5-4f9f-9a55-1e2984d984e3",
          "fedb987e-de0d-4f1b-8d57-7d809f54e2c8",
-         "c7498749-12a9-4f25-a746-c8c49f803219",
          "d16f86f5-d08e-4c1d-b7ac-f7a8fb619b9d",
          "0fa68900-9fe9-4c6b-9660-8a16198b9e13",
          "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
@@ -739,90 +678,63 @@
          "c5002f28-3c84-4eb9-8529-6c2aec66e7f4",
          "fbec22de-e1b3-4af8-be64-833b0c245426",
          "5e3040f9-0654-471f-a9fd-f324839e6a40",
-         "77149a6c-7b64-4f85-9c8c-7389eceb3361",
-         "af0c4026-534f-492a-b5cc-403f95a406a8",
-         "f7ffe8f1-0243-4073-b194-3d78d85827cc",
          "67dadf13-8ded-44f9-bc3c-d5a9de7d63d1",
          "dd75c4be-204e-4ba5-8496-9527448587d7",
          "95df4161-62dd-4d11-aee5-52ff6cd59772",
-         "a987f696-fdb9-4782-80e9-f5fdc4c00e97",
-         "312eaa84-04bf-4748-b7ea-804467476401",
-         "6d06d5fc-e2f0-43a8-82c8-903d1c5047aa",
-         "f22095d5-8656-4894-9694-7e31b7994e2f",
          "8ec99a14-1a4e-4e58-b7a8-d3b84bde77d2",
+         "57fd2afc-6e26-48d6-867f-9ebaf3b83ae3",
          "92baece4-3948-488c-a717-66b912be9d75",
          "7c2c2710-4368-4648-8142-b9e9ddb177ba"
         ]
        },
-       "964411a7-4dcb-4302-9282-12b72ec479bd": {
-        "title": "Opsætning og integration",
-        "id": "964411a7-4dcb-4302-9282-12b72ec479bd",
+       "9bb91c83-9de7-4fff-b854-30bbc070c333": {
+        "title": "Opsætning og tilslutning",
+        "id": "9bb91c83-9de7-4fff-b854-30bbc070c333",
         "references": [
          "a9b6019a-6be6-4454-9f61-acbb4be1e73c",
          "9ccb63ad-e00d-4a41-acd8-572ee7d9fe8b",
          "cf2b45ee-30cd-4367-b582-2c19df835d96",
+         "7cec6f56-ceb2-42ed-906d-42581b8306fc",
          "03aa2e2c-4ca9-4525-a78e-8af6520e6a16",
          "1c0e3ed5-bfe2-4a19-a87b-cd15a4b7d36d",
          "ca78094d-af6a-4bf7-9162-507a02b583f9",
          "130f511a-b9cd-408d-921a-9b9bbb2a6471",
-         "87b62210-d6c7-4e01-a954-db2db4f4ea3a",
-         "452c1de2-6640-4844-8221-8ab3463a8535",
-         "67cdc14e-4062-41e0-99ce-8f0a53e0012a",
-         "7d1a1f34-41c7-4384-b02f-8445519dbd8b",
-         "ebb713bd-2338-4e91-a96f-05c49170cbcb",
-         "d0203c88-4f58-4558-81ae-e15f7467d6b8",
+         "e94a8da2-7e2c-4fc5-bf69-3455fd98354d",
          "783bbb98-94b3-40e5-b32b-8594d1aa668d",
-         "c7498749-12a9-4f25-a746-c8c49f803219",
-         "0fa68900-9fe9-4c6b-9660-8a16198b9e13",
-         "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
-         "cb9c04b4-45eb-4982-b9d4-7a63787b0efc",
-         "77149a6c-7b64-4f85-9c8c-7389eceb3361",
          "af0c4026-534f-492a-b5cc-403f95a406a8",
-         "25939485-cb3a-40ea-8ea4-fcbf0f775f71",
          "861e9437-b0fe-4202-b8bd-65831584305d",
-         "f22095d5-8656-4894-9694-7e31b7994e2f"
+         "f22095d5-8656-4894-9694-7e31b7994e2f",
+         "6df654de-ced6-4da4-8e84-744a57091872",
+         "e9?"
         ]
        },
-       "f3897b22-40ac-44b3-97fa-327b4b7e12f2": {
+       "e1f06d8d-536f-4692-9ef4-35a3fe9547b3": {
         "title": "Design",
-        "id": "f3897b22-40ac-44b3-97fa-327b4b7e12f2",
+        "id": "e1f06d8d-536f-4692-9ef4-35a3fe9547b3",
         "references": [
          "9b41b812-30b5-4464-81ed-7185dfa1a771",
-         "be94be00-5504-4153-b250-70f2a2bc0090",
          "cf2b45ee-30cd-4367-b582-2c19df835d96",
+         "be94be00-5504-4153-b250-70f2a2bc0090",
          "a6a8524c-0a72-476f-b1a5-7705024b76f8",
          "a34fe133-3ffe-4f1a-9887-79ad0fc34d2c",
-         "ca78094d-af6a-4bf7-9162-507a02b583f9",
+         "130f511a-b9cd-408d-921a-9b9bbb2a6471",
+         "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
          "783bbb98-94b3-40e5-b32b-8594d1aa668d",
-         "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
          "f22095d5-8656-4894-9694-7e31b7994e2f",
-         "57fd2afc-6e26-48d6-867f-9ebaf3b83ae3"
-        ]
-       },
-       "c01b7fdf-0611-489c-b22d-de800fdeaee0": {
-        "title": "App-justering",
-        "id": "c01b7fdf-0611-489c-b22d-de800fdeaee0",
-        "references": [
-         "e8daafb8-9e86-4a3a-869c-27e252b36e33",
-         "0a2c3c06-e276-4f80-a2e9-1e2113b6ee44",
-         "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
-         "77f33363-e168-4fa2-bf81-88dc219ad349",
-         "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
-         "f22095d5-8656-4894-9694-7e31b7994e2f",
-         "25939485-cb3a-40ea-8ea4-fcbf0f775f71",
-         "b72e2f5a-b388-4081-a2f1-b6d9733f45b8"
+         "57fd2afc-6e26-48d6-867f-9ebaf3b83ae3",
+         "5cc6db76-7820-43e9-ac39-e0915ab15d7d"
         ]
        }
       },
-      "rating": 4.79929577464789,
-      "count": 284,
+      "rating": 4.8,
+      "count": 285,
       "reviewCount": 112,
       "distribution": {
        "1": 1,
        "2": 2,
        "3": 8,
        "4": 31,
-       "5": 242
+       "5": 243
       }
      }
     }
@@ -838,15 +750,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.7759900990099,
-   "count": 808,
+   "rating": 4.77654320987654,
+   "count": 810,
    "reviewCount": 304,
    "distribution": {
     "1": 7,
     "2": 4,
     "3": 25,
     "4": 91,
-    "5": 681
+    "5": 683
    }
   },
   "boxContent": [

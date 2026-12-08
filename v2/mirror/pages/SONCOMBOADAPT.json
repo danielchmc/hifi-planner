@@ -209,11 +209,12 @@
      "productCode": "SONCOMBOADAPTWH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 3,
+     "availableQuantity": 24,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
