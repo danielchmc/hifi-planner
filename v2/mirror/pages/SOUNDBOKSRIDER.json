@@ -32,7 +32,7 @@
    "a89263b0-ab75-47dc-a6cb-f58691fe7873",
    "60cd29e2-b509-480f-8acc-c04c446f9613"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 292430,
@@ -214,11 +214,12 @@
      "productCode": "SOUNDBOKSRIDERBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 101,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

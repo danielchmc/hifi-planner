@@ -26,7 +26,7 @@
    "12766634-b788-4c94-85df-5063d0c1b1c8",
    "334d0cf5-7a30-4e75-895f-03b38edc1c08"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 260771,
@@ -178,11 +178,12 @@
      "productCode": "SOUNDLIGHTBOKSBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 07. december",
-     "deliveryDate": "2026-12-07T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 42,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -341,20 +342,27 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDLIGHTBOKS leverer levende, immersiv festbelysning med stor visuel effekt både i stuen og i store sale. Den brede lysfordeling, musikstyrede effekter og muligheden for at koble flere enheder sammen skaber en dynamisk stemning, der passer perfekt til Soundboks-højttalere. Nem betjening, appstyring, solid kvalitet og god batteritid gør oplevelsen særligt overbevisende.",
+   "summary": "SOUNDLIGHTBOKS leverer levende, varm festbelysning med imponerende stemning og god lysspredning. Nem betjening og høj kvalitet giver ekstra praktisk værdi, mens sammenkoblede enheder kan skabe en endnu mere intens oplevelse. Et solidt batteri og musikreagerende effekter gør oplevelsen særligt kraftfuld og engagerende.",
    "headlines": {
-    "vibrant, immersive party lighting": {
-     "sentimentAnalysis": "Belysningen roses for at være levende og stemningsfuld med bred spredning, imponerende effekter og et stærkt bidrag til fester og Soundboks-opstillinger.",
-     "simpleTitle": "Levende, immersiv festbelysning",
+    "vibrant party lighting creates an impressive atmosphere": {
+     "sentimentAnalysis": "Belysningen roses for at være levende og stemningsfuld og fungerer godt til fester og store rum.",
+     "simpleTitle": "Levende festbelysning skaber en imponerende stemning",
      "bias": "positive",
      "key": "lighting",
-     "groupId": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d"
+     "groupId": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7"
+    },
+    "broad light spread complements Soundboks speakers": {
+     "sentimentAnalysis": "Lysspredningen ses som et nyttigt og visuelt effektivt supplement til Soundboks-højttalere.",
+     "simpleTitle": "God lysspredning supplerer Soundboks-højttalere",
+     "bias": "positive",
+     "key": "lighting",
+     "groupId": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7"
     }
    },
    "grouping": {
-    "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d": {
-     "title": "Belysning",
-     "id": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d",
+    "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7": {
+     "title": "Lyseffekter",
+     "id": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7",
      "references": [
       "e8780c54-d50f-4605-a425-3c0a42863667",
       "0731d00f-874e-4fea-8c30-a64a7ab41fd5",

@@ -111,8 +111,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 26,
-     "availableQuantity": 31,
+     "numberOfStoresExperience": 27,
+     "availableQuantity": 77,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -191,42 +191,44 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDCHARGERUSBC leverer hurtig og pålidelig opladning og gør det forventede som en enkel oplader med ledning. Opladningen føles effektiv og stabil med en praktisk plug-and-play-karakter. Det samlede indtryk er klart, kraftfuldt og tilfredsstillende, selv om enkelte kommentarer nævner et følsomt USB-C-stik og en høj pris sammenlignet med alternativer med højere watt.",
+   "summary": "SOUNDCHARGERUSBC leverer varm og kraftfuld opladning, imponerende hurtig batteriopladning og stabil drift i hverdagen. Opladeren føles smidig og effektiv, passer naturligt ind i daglig brug og giver god værdi for pengene. En følsom USB-C-forbindelse og en relativt høj pris giver enkelte forbehold, men den enkle og tilfredsstillende opladningsoplevelse består.",
    "headlines": {
-    "fast, full charging": {
-     "sentimentAnalysis": "Opladningen beskrives konsekvent som hurtig, herunder opladning til fuld kapacitet på kort tid.",
-     "simpleTitle": "Hurtig opladning til fuld kapacitet",
+    "fast charging": {
+     "sentimentAnalysis": "Opladeren roses konsekvent for hurtig opladning, herunder for at kunne lade batteriet helt op på kort tid.",
+     "simpleTitle": "Hurtig opladning",
      "bias": "positive",
-     "key": "charging_speed",
-     "groupId": "6b3f7555-8f25-4ffa-88ca-aba9df7043b9"
+     "key": "fast-charging",
+     "groupId": "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10"
     },
-    "simple and reliable operation": {
-     "sentimentAnalysis": "Opladeren opfattes som enkel, pålidelig og i stand til præcis at gøre det, den skal.",
-     "simpleTitle": "Enkel og pålidelig funktion",
+    "reliable basic operation": {
+     "sentimentAnalysis": "Opladeren opleves som pålidelig og enkel og gør præcis det, en grundlæggende oplader skal gøre.",
+     "simpleTitle": "Pålidelig grundfunktion",
      "bias": "positive",
-     "key": "functionality",
-     "groupId": "65fc5e58-bc55-4779-9055-565917da5ada"
+     "key": "reliable-operation",
+     "groupId": "ec93ca33-9a81-41af-8c44-5994ca0abe5c"
     }
    },
    "grouping": {
-    "6b3f7555-8f25-4ffa-88ca-aba9df7043b9": {
-     "title": "Opladningshastighed",
-     "id": "6b3f7555-8f25-4ffa-88ca-aba9df7043b9",
+    "ec93ca33-9a81-41af-8c44-5994ca0abe5c": {
+     "title": "Daglig funktion",
+     "id": "ec93ca33-9a81-41af-8c44-5994ca0abe5c",
+     "references": [
+      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
+      "999754a3-b7a4-4e9a-8bf9-121efabbe6cd",
+      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
+      "b24318b4-9d76-4897-a436-5875bfa571ea",
+      "d2699aba-1bb3-4106-b553-043d7a7c86c6",
+      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
+     ]
+    },
+    "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10": {
+     "title": "Ladehastighed",
+     "id": "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10",
      "references": [
       "8c0307e2-2263-4275-95a3-07b7a4843ced",
       "23e857b3-c0a8-4ff1-991a-373e690e44ba",
       "a264ab92-9ff6-4df8-9b21-916f7026843e",
       "bc0a7f28-02b6-473c-9fb6-081b021a4eb6"
-     ]
-    },
-    "65fc5e58-bc55-4779-9055-565917da5ada": {
-     "title": "Funktionalitet",
-     "id": "65fc5e58-bc55-4779-9055-565917da5ada",
-     "references": [
-      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
-      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
-      "b24318b4-9d76-4897-a436-5875bfa571ea",
-      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
      ]
     }
    },

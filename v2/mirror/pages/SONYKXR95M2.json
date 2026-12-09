@@ -336,7 +336,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
+     "numberOfStoresExperience": 15,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -653,11 +653,11 @@
      "productCode": "SONYK65XR95M2"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager mandag den 14. december",
+     "deliveryDate": "2026-12-14T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "numberOfStoresExperience": 15,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -980,11 +980,12 @@
      "productCode": "SONYK75XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 04. december",
-     "deliveryDate": "2026-12-04T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 15,
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -1307,10 +1308,10 @@
      "productCode": "SONYK85XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 04. december",
-     "deliveryDate": "2026-12-04T00:00:00Z",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
+     "numberOfStoresExperience": 15,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -1420,38 +1421,38 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sony Bravia 9 leverer et enestående, varmt og medrivende billede med levende, men naturlige farver, kraftig 4K-lysstyrke og fremragende detaljer. Skærmen er især imponerende i lyse rum, hvor antirefleksbehandlingen bevarer kontrasten og gør billedet behageligt at se på. Den samlede kvalitet føles førsteklasses og overbevisende, med en fremragende seeroplevelse og god værdi for pengene.",
+   "summary": "Sony Bravia 9 leverer et fremragende, varmt og medrivende billede med levende, men naturlige farver, skarpe detaljer og imponerende ydelse i lyse rum. Den effektive refleksionskontrol bevarer kontrasten i dagslys og gør TV'et særligt velegnet til solrige stuer. Den fyldige, klare og kraftfulde lyd øger oplevelsen yderligere, mens den sarte antirefleksbelægning og lidt synlig hakken ved panoreringer er mindre kritikpunkter.",
    "headlines": {
-    "vivid, natural colors and excellent overall picture quality": {
-     "sentimentAnalysis": "Anmelderne roser de levende, naturlige farver, den kraftige 4K-lysstyrke, de imponerende detaljer og den fremragende håndtering af blooming.",
-     "simpleTitle": "Levende, naturlige farver og fremragende billedkvalitet",
+    "vivid, natural colours": {
+     "sentimentAnalysis": "Farverne roses gennemgående som levende, mættede og naturlige, hvilket bidrager til et meget realistisk og imponerende billede.",
+     "simpleTitle": "Levende, naturlige farver",
      "bias": "positive",
      "key": "picture-quality",
-     "groupId": "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a"
+     "groupId": "3418b430-2eab-4fd7-aee9-bdebeef20053"
     },
-    "excellent picture in bright rooms with minimal reflections": {
-     "sentimentAnalysis": "Skærmen vurderes gentagne gange som særligt velegnet til lyse stuer, hvor den matte eller antirefleksbehandlede overflade hjælper med at bevare kontrast og synlighed.",
-     "simpleTitle": "Fremragende billede i lyse rum med minimale refleksioner",
+    "excellent for bright rooms": {
+     "sentimentAnalysis": "Minimale refleksioner og effektiv håndtering af indfaldende lys bevarer kontrast og detaljer, hvilket gør TV'et særligt velegnet til lyse stuer.",
+     "simpleTitle": "Fremragende i lyse rum",
      "bias": "positive",
-     "key": "bright-room-viewing",
-     "groupId": "12a22cb3-3b03-4bc2-adda-80dcf7ddd685"
+     "key": "reflection-control",
+     "groupId": "078f7501-5c76-4f94-baa4-8b2c67ff2565"
     }
    },
    "grouping": {
-    "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a": {
+    "3418b430-2eab-4fd7-aee9-bdebeef20053": {
      "title": "Billedkvalitet",
-     "id": "6f0fcc82-fbeb-4b83-8169-5b20acf45b7a",
+     "id": "3418b430-2eab-4fd7-aee9-bdebeef20053",
      "references": [
       "60d35c46-aea3-40cd-990c-7622568a9301",
-      "9b96e2c4-00bd-4625-b936-93690a888573",
       "9eafade7-b8c0-43b8-a201-0bb5cf887aed",
       "de6fe5be-a07e-4868-a277-2caa129bfd7d",
+      "ccc3e148-9e24-4474-a0bc-0a03873191f6",
       "30c246d3-974d-43a0-aeeb-0570db75d9b5"
      ]
     },
-    "12a22cb3-3b03-4bc2-adda-80dcf7ddd685": {
-     "title": "Billedvisning i lyse rum",
-     "id": "12a22cb3-3b03-4bc2-adda-80dcf7ddd685",
+    "078f7501-5c76-4f94-baa4-8b2c67ff2565": {
+     "title": "Refleksionskontrol",
+     "id": "078f7501-5c76-4f94-baa4-8b2c67ff2565",
      "references": [
       "9eafade7-b8c0-43b8-a201-0bb5cf887aed",
       "de6fe5be-a07e-4868-a277-2caa129bfd7d",

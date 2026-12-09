@@ -289,11 +289,11 @@
      "productCode": "SONYK55XR8M2B"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager onsdag den 13. januar",
+     "deliveryDate": "2027-01-13T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "numberOfStoresExperience": 20,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -552,7 +552,7 @@
      "description": "Forventes på lager onsdag den 30. december",
      "deliveryDate": "2026-12-30T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
+     "numberOfStoresExperience": 20,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -698,48 +698,55 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sony-TV'et leverer et levende, naturligt og medrivende billede med dyb sort, skarpe detaljer og flotte farver, hvilket gør film og almindelig tv-kigning til en fornøjelse. Lydkvaliteten er fin til overraskende god for et indbygget system, mens en soundbar eller surround-anlæg skaber en mere biograflignende oplevelse. Den enkle betjening, stærke smart-tv-funktioner og fremragende samlede kvalitet giver et eksklusivt indtryk, med kun mindre forbehold omkring indstillinger, ældre tilslutninger og enkelte designdetaljer.",
+   "summary": "Dette OLED-tv får stor ros for et usædvanligt skarpt, naturligt og kontrastrigt billede med levende farver, dyb sort og gode betragtningsvinkler. Opsætning og daglig betjening er som regel enkel, selv om enkelte indstillinger og kompatibilitetsbegrænsninger kan give udfordringer. Den indbyggede lyd er acceptabel til god for et tv, men en soundbar eller surround-anlæg giver den medrivende og slagkraftige lyd, der matcher det fremragende biografbillede.",
    "headlines": {
-    "sharp, natural and colourful picture": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående de skarpe detaljer, den naturlige gengivelse, de stærke farver og det imponerende helhedsindtryk.",
-     "simpleTitle": "Skarpt, naturligt og farverigt billede",
+    "exceptionally sharp, natural picture": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende billedet som skarpt, klart, naturligt og detaljeret.",
+     "simpleTitle": "Exceptionelt skarpt og naturligt billede",
      "bias": "positive",
      "key": "picture",
-     "groupId": "455e58d2-8b36-498b-86f5-575a4e241412"
+     "groupId": "02faa612-7c0c-4b93-9761-3971e173ea64"
     },
-    "simple operation and convenient setup": {
-     "sentimentAnalysis": "De fleste kommentarer beskriver opsætning, menuer og daglig betjening som enkel og brugervenlig.",
-     "simpleTitle": "Enkel betjening og nem opsætning",
+    "simple menus and setup": {
+     "sentimentAnalysis": "De fleste kommentarer finder tv'et nemt at sætte op og betjene med logiske menuer og praktiske betjeningsmuligheder.",
+     "simpleTitle": "Enkle menuer og opsætning",
      "bias": "positive",
      "key": "usability",
-     "groupId": "ea12a7f5-f143-4410-92ab-7ae9ced59793"
+     "groupId": "a32441cf-6995-48f7-b377-67b2fe126933"
     },
-    "built-in sound is good, but external audio elevates the experience": {
-     "sentimentAnalysis": "De indbyggede højttalere får ros, mens flere anmeldelser anbefaler en soundbar eller et lydanlæg for den fulde biografeffekt.",
-     "simpleTitle": "Den indbyggede lyd er god, men ekstern lyd løfter oplevelsen",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "aa8e805b-2514-49d3-8cc9-be1dc9162e9c"
-    },
-    "deep blacks and excellent contrast": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver især dyb sort, stor billeddybde og overbevisende HDR- og SDR-kontrast.",
-     "simpleTitle": "Dyb sort og fremragende kontrast",
+    "deep blacks and vivid colours": {
+     "sentimentAnalysis": "OLED-panelet roses for fyldige farver, overbevisende sortniveau og stærk SDR-/HDR-ydeevne.",
+     "simpleTitle": "Dyb sort og levende farver",
      "bias": "positive",
      "key": "picture",
-     "groupId": "455e58d2-8b36-498b-86f5-575a4e241412"
+     "groupId": "02faa612-7c0c-4b93-9761-3971e173ea64"
     },
-    "fast smart-TV performance and useful app support": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter den hurtige processor, Google TV-platformen og det brede udvalg af apps.",
-     "simpleTitle": "Hurtig smart-tv-ydeevne og nyttig app-understøttelse",
+    "sound is good, but external audio is better": {
+     "sentimentAnalysis": "Den indbyggede lyd får ros, men soundbars og surroundanlæg anbefales gentagne gange for en fyldigere og mere biografagtig oplevelse.",
+     "simpleTitle": "God lyd, men ekstern lyd er bedre",
      "bias": "positive",
-     "key": "smart",
-     "groupId": "7d951c8a-d083-48c7-a3ec-59ba1c31b89f"
+     "key": "sound",
+     "groupId": "36ce7170-5da5-4d16-b78d-0745c9e7af32"
+    },
+    "useful smart features and app selection": {
+     "sentimentAnalysis": "Hurtig processor, responsiv Smart-TV-funktion, mange apps og Bluetooth-lyd fremhæves som nyttige styrker.",
+     "simpleTitle": "Nyttige smartfunktioner og appudvalg",
+     "bias": "positive",
+     "key": "smart_connectivity",
+     "groupId": "a0e2374e-7eac-4139-9af6-cca8b15a534e"
+    },
+    "limited compatibility and missing app support": {
+     "sentimentAnalysis": "Nogle kommentarer bemærker understøttelse af få videostandarder og manglende mulighed for at downloade en ønsket app.",
+     "simpleTitle": "Begrænset kompatibilitet og manglende appunderstøttelse",
+     "bias": "negative",
+     "key": "smart_connectivity",
+     "groupId": "a0e2374e-7eac-4139-9af6-cca8b15a534e"
     }
    },
    "grouping": {
-    "455e58d2-8b36-498b-86f5-575a4e241412": {
+    "02faa612-7c0c-4b93-9761-3971e173ea64": {
      "title": "Billedkvalitet",
-     "id": "455e58d2-8b36-498b-86f5-575a4e241412",
+     "id": "02faa612-7c0c-4b93-9761-3971e173ea64",
      "references": [
       "0b1048ba-5a9e-409a-aefa-c9cad70501f5",
       "ab3e1355-4b21-4e83-9d12-c80ecc571115",
@@ -757,22 +764,38 @@
       "a4307751-c0df-4f0d-83e6-00cd4277b3ab",
       "1a9b630e-69c8-49e7-ba99-2be7a8a4d950",
       "7532b041-6ac7-40cd-90a7-60c8991cb372",
-      "567791dc-aac9-4b8c-b745-258b20afded4",
       "7c80494e-f1a6-4e3e-8046-6cf4cdba3fb0",
       "0db4e5dc-8aa0-4b96-b639-582df40e8f47",
       "fc69d37f-1163-40a8-b2a6-9c29993d805c",
       "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
+      "37f913d9-52d0-4413-ba3c-f069f5689b24",
       "22fd646a-5bfb-48bd-975f-55346ae1be34",
       "cba9df30-84fb-405f-bc67-0f7056bba9c2",
       "6d3cbea8-7ff3-4af5-9c9b-1b6422811e45",
       "5c632bf7-13cf-40f8-b935-66173a9ca56d",
-      "64d5ac2e-d861-4bb2-baf4-59b0bd21e810",
       "ce782a4c-cc9d-49c9-86c1-f86dabb9ba7a"
      ]
     },
-    "aa8e805b-2514-49d3-8cc9-be1dc9162e9c": {
+    "a32441cf-6995-48f7-b377-67b2fe126933": {
+     "title": "Opsætning og betjening",
+     "id": "a32441cf-6995-48f7-b377-67b2fe126933",
+     "references": [
+      "ab3e1355-4b21-4e83-9d12-c80ecc571115",
+      "9e2320be-1c84-48db-b6b4-c1ae93acb355",
+      "f521f486-af6d-445b-b412-35f12fec095a",
+      "f12e2c11-b849-4477-b3b3-3452a3a0c312",
+      "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
+      "ba0601e7-a89c-4b36-acb7-6bf5203a3b79",
+      "fc69d37f-1163-40a8-b2a6-9c29993d805c",
+      "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
+      "22fd646a-5bfb-48bd-975f-55346ae1be34",
+      "cba9df30-84fb-405f-bc67-0f7056bba9c2",
+      "5c632bf7-13cf-40f8-b935-66173a9ca56d"
+     ]
+    },
+    "36ce7170-5da5-4d16-b78d-0745c9e7af32": {
      "title": "Lydkvalitet",
-     "id": "aa8e805b-2514-49d3-8cc9-be1dc9162e9c",
+     "id": "36ce7170-5da5-4d16-b78d-0745c9e7af32",
      "references": [
       "0b1048ba-5a9e-409a-aefa-c9cad70501f5",
       "f12e2c11-b849-4477-b3b3-3452a3a0c312",
@@ -785,31 +808,15 @@
       "ce782a4c-cc9d-49c9-86c1-f86dabb9ba7a"
      ]
     },
-    "ea12a7f5-f143-4410-92ab-7ae9ced59793": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "ea12a7f5-f143-4410-92ab-7ae9ced59793",
+    "a0e2374e-7eac-4139-9af6-cca8b15a534e": {
+     "title": "Smartfunktioner og tilslutning",
+     "id": "a0e2374e-7eac-4139-9af6-cca8b15a534e",
      "references": [
-      "ab3e1355-4b21-4e83-9d12-c80ecc571115",
-      "9e2320be-1c84-48db-b6b4-c1ae93acb355",
-      "f521f486-af6d-445b-b412-35f12fec095a",
-      "f12e2c11-b849-4477-b3b3-3452a3a0c312",
-      "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
-      "fc69d37f-1163-40a8-b2a6-9c29993d805c",
-      "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
-      "22fd646a-5bfb-48bd-975f-55346ae1be34",
-      "cba9df30-84fb-405f-bc67-0f7056bba9c2"
-     ]
-    },
-    "7d951c8a-d083-48c7-a3ec-59ba1c31b89f": {
-     "title": "Smart-tv og tilslutning",
-     "id": "7d951c8a-d083-48c7-a3ec-59ba1c31b89f",
-     "references": [
-      "b69d4d2e-c04f-4f5d-b239-89e64e53a6a1",
       "f04239a4-91de-41ec-a0ff-9d3fd31a47a4",
+      "b69d4d2e-c04f-4f5d-b239-89e64e53a6a1",
       "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
-      "6c76a1fd-6294-49ad-a57d-53daa1f268b7",
-      "ba0601e7-a89c-4b36-acb7-6bf5203a3b79",
       "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
+      "c4b1fe4c-e49d-4432-9bd7-d54bc3971948",
       "5c632bf7-13cf-40f8-b935-66173a9ca56d"
      ]
     }

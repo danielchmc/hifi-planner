@@ -22,7 +22,7 @@
    "36666457-59fc-497c-b137-13d2a888965a",
    "6e20c0f1-e1c8-4060-9dd1-de2c76b635a7"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 283472,
@@ -262,10 +262,11 @@
         "productCode": "SONYWH1000XM6B"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 06. december",
-        "deliveryDate": "2026-12-06T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 114,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.299,-",
        "priceRaw": 3299,
@@ -309,7 +310,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 48,
+        "availableQuantity": 47,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.299,-",
@@ -404,10 +405,11 @@
         "productCode": "SONYWF1000XM6B"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 06. december",
-        "deliveryDate": "2026-12-06T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 54,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.299,-",
        "priceRaw": 2299,
@@ -440,76 +442,69 @@
      ],
      "parentProductCode": "SONYWF1000XM6",
      "reviews": {
-      "summary": "SONYWF1000XM6 leverer en fyldig, detaljeret og ofte smukt afbalanceret lyd med særligt effektiv støjreduktion og en velfungerende app. Komfort og pasform er meget individuelle, mens batteritid, pris og lejlighedsvise forbindelses- eller opstartsproblemer forhindrer en ubetinget anbefaling. Samlet føles pakken eksklusiv og let, selv om ejere af XM5 måske ikke finder opgraderingen helt så overbevisende.",
+      "summary": "Sony WF-1000XM6 leverer en varm, detaljeret og ofte omsluttende lyd, en stærk app og generelt fremragende støjreduktion. Komfort og pasform varierer dog betydeligt, mens batteritid, pris og lejlighedsvise forbindelses- eller opladningsfejl svækker den ellers førsteklasses oplevelse. Opgraderingen fra XM5 virker begrænset, især når det gælder støjisolering.",
       "headlines": {
-       "rich, balanced and highly enjoyable sound": {
-        "sentimentAnalysis": "Anmeldelserne roser lyden som fremragende, afbalanceret, organisk, naturlig og meget behagelig.",
-        "simpleTitle": "Fyldig, afbalanceret og meget behagelig lyd",
+       "rich, balanced and powerful sound": {
+        "sentimentAnalysis": "Lyden roses bredt som fremragende, naturlig, afbalanceret og kraftfuld.",
+        "simpleTitle": "Fyldig, afbalanceret og kraftfuld lyd",
         "bias": "positive",
         "key": "sound",
-        "groupId": "6f3764aa-3bd6-4cf3-be45-3f3ec82f6024"
+        "groupId": "fedd60cb-0828-4472-acf2-042e04d3c54e"
        },
-       "outstanding noise cancellation in normal use": {
-        "sentimentAnalysis": "Støjreduktionen beskrives gentagne gange som usædvanligt effektiv og behagelig.",
-        "simpleTitle": "Fremragende støjreduktion i normal brug",
+       "outstanding everyday noise cancellation": {
+        "sentimentAnalysis": "Støjreduktionen beskrives som usædvanligt effektiv og behagelig ved normal brug.",
+        "simpleTitle": "Fremragende støjreduktion i hverdagen",
         "bias": "positive",
         "key": "noise_cancellation",
-        "groupId": "390eeff9-3351-4191-b4c1-1670eb366bcb"
+        "groupId": "5b084859-7c68-4a13-9a28-c821bc28b2ad"
        },
-       "battery life receives mixed reactions": {
-        "sentimentAnalysis": "Batteritiden roses i nogle anmeldelser, men vurderes som svag eller uimponerende i andre.",
-        "simpleTitle": "Batteritiden får blandede vurderinger",
-        "bias": "meh",
-        "key": "battery",
-        "groupId": "06cf7c4b-63af-4f3f-bacd-74ea87b13fcf"
+       "fit can be secure or unusable": {
+        "sentimentAnalysis": "Pasformen varierer markant fra øre til øre; nogle har brug for andre propper, mens andre gentagne gange taber høretelefonerne.",
+        "simpleTitle": "Pasformen kan være sikker eller ubrugelig",
+        "bias": "negative",
+        "key": "fit",
+        "groupId": "d646e254-78f5-44b1-a761-5351c30a34fa"
        },
-       "the app offers useful personalisation": {
-        "sentimentAnalysis": "Anmeldelserne værdsætter appens funktioner, lydprofiltilpasning og indstillingsmuligheder.",
-        "simpleTitle": "Appen giver nyttige tilpasningsmuligheder",
+       "useful, flexible app adjustments": {
+        "sentimentAnalysis": "Appen roses for tilslutning, tilpasningsmuligheder og praktiske lyttefunktioner.",
+        "simpleTitle": "Nyttige og fleksible appjusteringer",
         "bias": "positive",
         "key": "app_controls",
-        "groupId": "1f676e7f-28fb-4d3c-92ad-093349d282e8"
+        "groupId": "4f64c4e9-8d59-4e34-afda-7428758dd917"
        },
-       "the premium price limits the value proposition": {
-        "sentimentAnalysis": "Prisen kritiseres gentagne gange, og værdien beskrives som acceptabel snarere end fremragende.",
-        "simpleTitle": "Den høje pris begrænser værdien",
+       "premium pricing limits value": {
+        "sentimentAnalysis": "Den høje pris ses gentagne gange som en ulempe, mens værdien vurderes som acceptabel snarere end imponerende.",
+        "simpleTitle": "Premiumprisen begrænser værdien",
         "bias": "negative",
         "key": "price",
-        "groupId": "6eab5c2e-a2ab-4880-a991-787115710a79"
+        "groupId": "c6b34b63-b7ed-4a0b-84e3-7fbbcfd2da02"
        },
-       "some listeners want more bass, depth and dynamics": {
-        "sentimentAnalysis": "To anmeldelser kritiserer, at lyden mangler bas, dybde eller dynamik.",
-        "simpleTitle": "Nogle lyttere savner mere bas, dybde og dynamik",
+       "some listeners miss bass, depth and dynamics": {
+        "sentimentAnalysis": "Et mindretal oplever lyden som for lidt dyb, dynamisk eller basrig.",
+        "simpleTitle": "Nogle savner bas, dybde og dynamik",
         "bias": "negative",
         "key": "sound",
-        "groupId": "6f3764aa-3bd6-4cf3-be45-3f3ec82f6024"
+        "groupId": "fedd60cb-0828-4472-acf2-042e04d3c54e"
        },
-       "wind noise makes cycling performance disappointing": {
-        "sentimentAnalysis": "Begge anmeldelser finder specifikt støjreduktionen skuffende ved cykling på grund af vind.",
-        "simpleTitle": "Vindstøj gør ydelsen ved cykling skuffende",
+       "wind noise weakens cycling performance": {
+        "sentimentAnalysis": "Vindhåndteringen er en tydelig svaghed under cykling trods stærk generel ANC.",
+        "simpleTitle": "Vindstøj svækker ydelsen under cykling",
         "bias": "negative",
         "key": "noise_cancellation",
-        "groupId": "390eeff9-3351-4191-b4c1-1670eb366bcb"
+        "groupId": "5b084859-7c68-4a13-9a28-c821bc28b2ad"
        },
-       "fit can be excellent with the right tips": {
-        "sentimentAnalysis": "Nogle anmeldelser beskriver en sikker eller let pasform, især efter valg af passende ørepropper.",
-        "simpleTitle": "Pasformen kan være fremragende med de rigtige ørepropper",
-        "bias": "positive",
-        "key": "comfort_fit",
-        "groupId": "17f5ab17-ac78-40a3-966e-e06a94306645"
-       },
-       "the fit is not reliable for every ear": {
-        "sentimentAnalysis": "To anmeldelser fortæller, at øretelefonerne ikke sidder sikkert eller behageligt uden andre ørepropper.",
-        "simpleTitle": "Pasformen fungerer ikke for alle ører",
+       "battery life feels underwhelming": {
+        "sentimentAnalysis": "Flere anmeldelser ser batteritiden som det tydeligste hardwarekompromis.",
+        "simpleTitle": "Batteritiden skuffer",
         "bias": "negative",
-        "key": "comfort_fit",
-        "groupId": "17f5ab17-ac78-40a3-966e-e06a94306645"
+        "key": "battery",
+        "groupId": "db910605-84cf-418a-95ec-008d2840e325"
        }
       },
       "grouping": {
-       "6f3764aa-3bd6-4cf3-be45-3f3ec82f6024": {
+       "fedd60cb-0828-4472-acf2-042e04d3c54e": {
         "title": "Lydkvalitet",
-        "id": "6f3764aa-3bd6-4cf3-be45-3f3ec82f6024",
+        "id": "fedd60cb-0828-4472-acf2-042e04d3c54e",
         "references": [
          "7e0e495c-126f-4ef2-8a31-2d01620ab73c",
          "14b9189f-b8a8-4d07-9cbc-410b243d596d",
@@ -524,9 +519,9 @@
          "d7ac3430-0694-419c-bc17-5b2ca4b97b27"
         ]
        },
-       "390eeff9-3351-4191-b4c1-1670eb366bcb": {
+       "5b084859-7c68-4a13-9a28-c821bc28b2ad": {
         "title": "Støjreduktion",
-        "id": "390eeff9-3351-4191-b4c1-1670eb366bcb",
+        "id": "5b084859-7c68-4a13-9a28-c821bc28b2ad",
         "references": [
          "7c5d4687-68b4-4561-a6df-d405cdc77983",
          "d471ee4b-0ece-4e6b-bddf-6f53c45a490c",
@@ -536,9 +531,9 @@
          "d7ac3430-0694-419c-bc17-5b2ca4b97b27"
         ]
        },
-       "17f5ab17-ac78-40a3-966e-e06a94306645": {
-        "title": "Komfort og pasform",
-        "id": "17f5ab17-ac78-40a3-966e-e06a94306645",
+       "d646e254-78f5-44b1-a761-5351c30a34fa": {
+        "title": "Pasform og komfort",
+        "id": "d646e254-78f5-44b1-a761-5351c30a34fa",
         "references": [
          "7e0e495c-126f-4ef2-8a31-2d01620ab73c",
          "d471ee4b-0ece-4e6b-bddf-6f53c45a490c",
@@ -547,9 +542,9 @@
          "4adf3dc0-a414-49f0-b65c-554764e2f419"
         ]
        },
-       "06cf7c4b-63af-4f3f-bacd-74ea87b13fcf": {
+       "db910605-84cf-418a-95ec-008d2840e325": {
         "title": "Batteritid",
-        "id": "06cf7c4b-63af-4f3f-bacd-74ea87b13fcf",
+        "id": "db910605-84cf-418a-95ec-008d2840e325",
         "references": [
          "7e0e495c-126f-4ef2-8a31-2d01620ab73c",
          "c3e48176-667c-425b-8d44-afb3ecae68e5",
@@ -557,9 +552,9 @@
          "aeb23888-e3a7-4ca8-a640-6a97c6d2b01b"
         ]
        },
-       "1f676e7f-28fb-4d3c-92ad-093349d282e8": {
+       "4f64c4e9-8d59-4e34-afda-7428758dd917": {
         "title": "App og betjening",
-        "id": "1f676e7f-28fb-4d3c-92ad-093349d282e8",
+        "id": "4f64c4e9-8d59-4e34-afda-7428758dd917",
         "references": [
          "7e0e495c-126f-4ef2-8a31-2d01620ab73c",
          "d471ee4b-0ece-4e6b-bddf-6f53c45a490c",
@@ -567,13 +562,14 @@
          "5d7f1078-6baf-41c9-b854-aed5a3eb0199"
         ]
        },
-       "6eab5c2e-a2ab-4880-a991-787115710a79": {
-        "title": "Pris",
-        "id": "6eab5c2e-a2ab-4880-a991-787115710a79",
+       "c6b34b63-b7ed-4a0b-84e3-7fbbcfd2da02": {
+        "title": "Pris og værdi",
+        "id": "c6b34b63-b7ed-4a0b-84e3-7fbbcfd2da02",
         "references": [
          "d471ee4b-0ece-4e6b-bddf-6f53c45a490c",
          "c3e48176-667c-425b-8d44-afb3ecae68e5",
-         "bfb097d0-07f2-4c70-9937-0b3a2408875d"
+         "bfb097d0-07f2-4c70-9937-0b3a2408875d",
+         "d7ac3430-0694-419c-bc17-5b2ca4b97b27"
         ]
        }
       },
@@ -592,10 +588,10 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager søndag den 06. december",
-    "deliveryDate": "2026-12-06T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 2
+    "numberOfStoresExperience": 7
    }
   },
   "variantNavigationType": "dropDown",

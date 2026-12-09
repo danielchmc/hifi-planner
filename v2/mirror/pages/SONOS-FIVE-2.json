@@ -175,9 +175,9 @@
        },
        "inventoryStatus": {
         "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "På lager. Leveringstid 4-5 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 29,
+        "availableQuantity": 3,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.258,-",
@@ -200,7 +200,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 44,
+        "availableQuantity": 13,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.258,-",
@@ -212,68 +212,77 @@
      ],
      "parentProductCode": "SONFIVE",
      "reviews": {
-      "summary": "SONFIVE leverer varm, fyldig og medrivende lyd med imponerende dybde, klarhed og bas i forhold til den kompakte størrelse. Stereoparring og multiroom-integration gør lydbilledet endnu bredere og mere dynamisk, mens opsætningen som regel er hurtig og brugervenlig. Ustabil app, begrænset kompatibilitet med ældre Sonos-produkter og lejlighedsvis kritik af bas eller hi-fi-nuancer dæmper en ellers meget begejstret vurdering.",
+      "summary": "SONOS Five leverer varm, fyldig og omsluttende lyd med dyb bas, mange detaljer og imponerende fylde fra en kompakt højttaler. Nem opsætning, fleksibel streaming og enkel stereoparring gør systemet særligt velegnet til hverdagslytning, større rum og udendørsområder. Enkelte anmeldelser kritiserer appen, den begrænsede kompatibilitet med ældre Sonos-produkter og afstanden til ægte hi-fi, men den samlede vurdering er meget begejstret.",
       "headlines": {
-       "rich, room-filling sound with strong detail and bass": {
-        "sentimentAnalysis": "Anmeldelserne roser ofte den fyldige, varme og rummelige gengivelse med tilfredsstillende bas, klarhed, dybde og dynamik i forskellige rumstørrelser og ved forskellige lydstyrker.",
-        "simpleTitle": "Fyldig, rumfyldende lyd med gode detaljer og kraftig bas",
+       "warm, detailed and room-filling sound": {
+        "sentimentAnalysis": "Lyden roses gentagne gange som fyldig, varm, detaljeret, rummelig og kraftfuld med imponerende lyd fra et kompakt kabinet.",
+        "simpleTitle": "Varm, detaljeret og rumfyldende lyd",
         "bias": "positive",
-        "key": "sound",
-        "groupId": "3d951552-0a10-460a-b694-49b07c6c88a9"
+        "key": "sound-quality",
+        "groupId": "69fc5f39-9a7d-4648-97b8-62969c9bef03"
        },
-       "easy setup and convenient app control": {
-        "sentimentAnalysis": "De fleste anmeldelser oplever opsætningen som enkel og appstyringen som praktisk; direkte streaming fra tjenester som Spotify og Apple Music fungerer godt.",
-        "simpleTitle": "Nem opsætning og praktisk appstyring",
+       "easy installation and convenient streaming": {
+        "sentimentAnalysis": "Opsætningen beskrives oftest som hurtig og enkel med praktisk app-styring og pålidelig integration med større streamingtjenester.",
+        "simpleTitle": "Nem opsætning og bekvem streaming",
         "bias": "positive",
-        "key": "setup",
-        "groupId": "134762b8-864d-489d-a56d-da685b049b15"
+        "key": "setup-app",
+        "groupId": "7b25b09a-cea1-49d7-a795-3986d8e042ce"
        },
-       "stereo pairs create a wider, more dynamic presentation": {
-        "sentimentAnalysis": "Anmeldelser beskriver to højttalere som stereopar som en markant forbedring med større bredde, dybde og en mere medrivende gengivelse.",
-        "simpleTitle": "Stereopar giver et bredere og mere dynamisk lydbillede",
+       "stereo pairs deliver a broader, stronger experience": {
+        "sentimentAnalysis": "Stereoparring forbindes gentagne gange med en langt bredere, mere omsluttende og kraftfuld gengivelse.",
+        "simpleTitle": "Stereopar giver en bredere og kraftigere oplevelse",
         "bias": "positive",
-        "key": "stereo",
-        "groupId": "73dcdc31-0444-4110-9da7-47a8084ef7c0"
+        "key": "stereo-pairing",
+        "groupId": "c6a4ae8e-5bb7-4b3c-a5a1-3051f8534e41"
        },
-       "bass and audiophile refinement can fall short": {
-        "sentimentAnalysis": "En mindre gruppe anmeldelser oplever lyden som middelmådig, med for lidt bas eller for dunkel sammenlignet med dedikeret hi-fi-udstyr.",
-        "simpleTitle": "Bas og hi-fi-finesser kan skuffe",
+       "some listeners find the bass or clarity insufficient": {
+        "sentimentAnalysis": "En minoritet beskriver lyden som middelmådig, dæmpet eller med for lidt bas, især sammenlignet med dedikerede hi-fi-systemer eller egne forventninger.",
+        "simpleTitle": "Nogle savner bas eller klarhed",
         "bias": "negative",
-        "key": "sound",
-        "groupId": "3d951552-0a10-460a-b694-49b07c6c88a9"
+        "key": "sound-quality",
+        "groupId": "69fc5f39-9a7d-4648-97b8-62969c9bef03"
        },
-       "app reliability and product compatibility can disappoint": {
-        "sentimentAnalysis": "Nogle anmeldelser nævner en ustabil eller ulogisk app, manglende fjernbetjening og begrænsninger ved kombination med ældre eller andre Sonos-produkter.",
-        "simpleTitle": "Appens stabilitet og produktkompatibilitet kan skuffe",
+       "bass and dynamics can exceed expectations": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver dyb bas, god dynamik og en fyldigere gengivelse, til tider uden behov for en subwoofer.",
+        "simpleTitle": "Bas og dynamik kan overgå forventningerne",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "69fc5f39-9a7d-4648-97b8-62969c9bef03"
+       },
+       "the app can be unstable or unintuitive": {
+        "sentimentAnalysis": "Flere brugere rapporterer frustrerende problemer eller en ustabil app, selv om andre oplever opsætningen som nem.",
+        "simpleTitle": "Appen kan være ustabil eller ulogisk",
         "bias": "negative",
-        "key": "setup",
-        "groupId": "134762b8-864d-489d-a56d-da685b049b15"
+        "key": "setup-app",
+        "groupId": "7b25b09a-cea1-49d7-a795-3986d8e042ce"
+       },
+       "compatibility limits cause disappointment": {
+        "sentimentAnalysis": "Nogle købere er skuffede over, at Five ikke kan danne stereopar med bestemte ældre eller andre Sonos-højttalermodeller.",
+        "simpleTitle": "Kompatibilitetsbegrænsninger skaber skuffelse",
+        "bias": "negative",
+        "key": "stereo-pairing",
+        "groupId": "c6a4ae8e-5bb7-4b3c-a5a1-3051f8534e41"
        }
       },
       "grouping": {
-       "3d951552-0a10-460a-b694-49b07c6c88a9": {
+       "69fc5f39-9a7d-4648-97b8-62969c9bef03": {
         "title": "Lydkvalitet",
-        "id": "3d951552-0a10-460a-b694-49b07c6c88a9",
+        "id": "69fc5f39-9a7d-4648-97b8-62969c9bef03",
         "references": [
-         "b5ba1159-b2c5-4c99-8778-f07fc0044524",
-         "1b772132-8086-4670-8d0a-f6e9db70f151",
          "15d4a8c2-7e2e-46f4-88de-97778aa617b3",
          "7225b6a7-a471-43b7-9deb-84270ec7e985",
          "6ee60d45-9bdb-42ec-9a9a-05145d678869",
          "9527e64b-ba61-49d3-bb29-cc871f43be71",
          "7243a166-21eb-4fa5-b32f-cb823642ce8e",
          "d670075a-9ec7-45f2-9bb0-3df64c45347b",
-         "4f2fd432-1d82-45b9-b7a5-a9de613f0740",
          "fd10fe14-4bcf-4cfc-bce6-dfc15be7796a",
          "97fba45f-9363-4855-be51-0b0c0dc642ed",
          "2c3234a7-7b99-4078-9bbb-c8f9e2ac9639",
          "171aa07d-b749-4587-81e0-fdcf8ae6138f",
-         "e830825e-a9cd-4086-a607-c2c7ebaf0c5b",
          "bb4c9471-bd44-4355-9db8-caf9a66b8ca1",
          "99052eee-8d92-48c2-9849-409f6e156465",
          "4040a810-dbb6-4d05-823d-aae97bbd363e",
          "7e0ac2a1-2e58-4a4f-93a2-60e9cdf6d95e",
-         "ca717d2f-3f38-42b7-870a-09620e25321a",
          "49870b94-78f1-454c-b846-5de05d353d13",
          "965a6d85-36ba-4253-a234-977ab748d81d",
          "0269c11b-24ba-4ff5-98b8-5dee3f926104",
@@ -290,32 +299,27 @@
          "ee44df1d-66b2-4625-a745-a1e37e8557a5",
          "a0be9f06-ef3b-4f3a-b603-6d6fa478deb2",
          "ad7e3b22-0580-4874-827c-459802aba807",
-         "dbf559d0-ee01-45ab-8ef8-addb87ac65e1",
          "6d4e6970-d50d-4aee-9350-00c2226d4600",
          "8e501217-5c93-47ab-8c99-02c5ca8c8725",
-         "660f90a8-2933-436c-8fa0-af9c957b0078",
-         "b89695e6-1aad-4064-a74d-ce88abe6d33b",
          "af53f83b-5b50-4ae4-b3d1-b821bdc179b9",
+         "b89695e6-1aad-4064-a74d-ce88abe6d33b",
+         "0e49e45f-99ff-4469-aefb-608349606e77",
          "bcd5ca90-7c60-4c38-be7f-cd7e63bf4a5f",
          "d82a28b9-6ab1-43c8-9ce1-98a2bcd3983b",
          "3a2ea397-b7b1-428f-9fb8-a9e70c246473",
-         "e14f247b-c280-4fb2-81bd-c9678816f792",
          "784ca78d-ba00-493f-be6d-350e074cc904",
          "7605ab96-ebe8-4571-899b-c15a67195e33",
          "e11e8f82-40fb-4367-ac01-d95e1437ef79",
          "3baf4bd0-7587-4ca0-b426-50fd11f121a4",
          "a1a466f7-f328-46c6-b937-8976d6fea6c1",
-         "1b377616-67d4-4c30-887c-d33e32b676fb",
-         "ee82d9c9-ec6b-4fe9-81b9-3234af4942c9",
          "7250c910-8255-48a1-a3e8-1ca295528501",
          "8281f21a-3fbb-405e-8350-c8d93fbb9c12",
-         "a2d1b52b-a2d1-431c-b32d-d4ddc53ab659",
-         "23db6811-058f-4818-9fe5-af3d74acfd2f"
+         "a2d1b52b-a2d1-431c-b32d-d4ddc53ab659"
         ]
        },
-       "134762b8-864d-489d-a56d-da685b049b15": {
+       "7b25b09a-cea1-49d7-a795-3986d8e042ce": {
         "title": "Opsætning og app",
-        "id": "134762b8-864d-489d-a56d-da685b049b15",
+        "id": "7b25b09a-cea1-49d7-a795-3986d8e042ce",
         "references": [
          "15d4a8c2-7e2e-46f4-88de-97778aa617b3",
          "6ee60d45-9bdb-42ec-9a9a-05145d678869",
@@ -329,29 +333,25 @@
          "137c752d-b4b7-4cff-bcd3-3acde2904868",
          "dbf559d0-ee01-45ab-8ef8-addb87ac65e1",
          "c1f4e745-847a-4845-af08-a3f5e5660e7d",
-         "1b377616-67d4-4c30-887c-d33e32b676fb",
-         "a2d1b52b-a2d1-431c-b32d-d4ddc53ab659",
-         "d0506ae2-2a84-4376-ae61-03f5f4336daf",
          "23db6811-058f-4818-9fe5-af3d74acfd2f",
+         "d0506ae2-2a84-4376-ae61-03f5f4336daf",
          "91cbb308-6ab4-43ad-854b-2daef60212b7"
         ]
        },
-       "73dcdc31-0444-4110-9da7-47a8084ef7c0": {
-        "title": "Stereoparring og kompatibilitet",
-        "id": "73dcdc31-0444-4110-9da7-47a8084ef7c0",
+       "c6a4ae8e-5bb7-4b3c-a5a1-3051f8534e41": {
+        "title": "Stereoparring",
+        "id": "c6a4ae8e-5bb7-4b3c-a5a1-3051f8534e41",
         "references": [
          "297cafce-ad1d-4c9d-a535-4cffaa0b6254",
          "4f2fd432-1d82-45b9-b7a5-a9de613f0740",
          "b0808575-f9ae-4d39-9413-71e5311d61d2",
-         "7e0ac2a1-2e58-4a4f-93a2-60e9cdf6d95e",
-         "f62d9a1f-3acb-4f20-a747-d92cab609165",
-         "e899141b-57b7-4dca-8fa6-ef0db8474b04",
-         "ad7e3b22-0580-4874-827c-459802aba807",
-         "71f4b2ca-006f-40b0-abbc-404c6b0c7780",
          "bd273d85-615a-48c1-b282-c06ad79a402a",
+         "ad7e3b22-0580-4874-827c-459802aba807",
+         "d82a28b9-6ab1-43c8-9ce1-98a2bcd3983b",
          "3baf4bd0-7587-4ca0-b426-50fd11f121a4",
          "a1a466f7-f328-46c6-b937-8976d6fea6c1",
-         "8281f21a-3fbb-405e-8350-c8d93fbb9c12"
+         "8281f21a-3fbb-405e-8350-c8d93fbb9c12",
+         "71f4b2ca-006f-40b0-abbc-404c6b0c7780"
         ]
        }
       },
@@ -371,9 +371,9 @@
    "sellableOnWeb": true,
    "inventoryStatus": {
     "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "På lager. Leveringstid 4-5 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 15
+    "numberOfStoresExperience": 13
    }
   },
   "variantNavigationType": "dropDown",

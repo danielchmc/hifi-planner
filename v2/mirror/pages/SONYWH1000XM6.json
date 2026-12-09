@@ -29,7 +29,7 @@
    "a9293f25-2ee6-4c47-b803-84bab7b11b64",
    "11780cd6-212f-43b9-b0f4-a684024d5289"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 257559,
@@ -179,6 +179,12 @@
    "url": "/horetelefoner/on-ear-over-ear/",
    "id": 69686
   },
+  "stockItemAlternative": {
+   "save": "200,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SONYWH1000XM6",
+   "availableQuantity": 1,
+   "lowestPrice": "3.099,-"
+  },
   "variants": [
    {
     "id": 257564,
@@ -226,11 +232,12 @@
      "productCode": "SONYWH1000XM6B"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 26,
+     "availableQuantity": 114,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -492,7 +499,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 48,
+     "availableQuantity": 47,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -1092,72 +1099,77 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sony WH-1000XM6 får bred ros for enestående støjreduktion, omsluttende og generelt fremragende lyd, lang batteritid og god komfort i hverdagen. Høretelefonerne skaber en imponerende stille boble i offentlig transport, på kontoret, under rejser og i støjende omgivelser, mens appen giver mange muligheder for tilpasning. Den høje pris, varme ørepuder, lejlighedsvis stramme pasform samt kritik af musikalske detaljer og mikrofoner forhindrer en helt perfekt vurdering.",
+   "summary": "Sony WH-1000XM6 leverer en begejstrende allroundoplevelse med varm, fyldig og medrivende lyd, fremragende støjreduktion og stærk anvendelighed i hverdagen. Komfort, batteritid og app-funktioner er generelt imponerende, selv om nogle oplever pasformen som varm eller stram, og lyden som mindre detaljeret end prisen antyder. Produktet er især overbevisende på rejser og kontoret, hvor en bemærkelsesværdigt stille lytteboble møder raffineret lyd.",
    "headlines": {
     "outstanding noise cancellation": {
-     "sentimentAnalysis": "Støjreduktionen er den største styrke og skaber en meget effektiv stille boble på kontorer, i offentlig transport og andre støjende omgivelser.",
+     "sentimentAnalysis": "Støjreduktionen roses gentagne gange som førende i klassen og særdeles effektiv i offentlig transport, på kontorer og ved baggrundsmusik.",
      "simpleTitle": "Fremragende støjreduktion",
      "bias": "positive",
      "key": "noise-cancellation",
-     "groupId": "eb6c30a1-a7d7-4561-8466-4bd121e2480a"
+     "groupId": "c31f01ce-99e8-4bfa-9257-488ccda5ed47"
     },
-    "immersive, clear and powerful sound": {
-     "sentimentAnalysis": "Lyden beskrives bredt som klar, fyldig, kraftfuld og behagelig til musik, podcasts og streaming.",
-     "simpleTitle": "Omsluttende, klar og kraftfuld lyd",
+    "clear, rich and enjoyable sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, fyldig, detaljeret og behagelig til musik, podcasts og streaming.",
+     "simpleTitle": "Klar, fyldig og behagelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "2a2373c1-4dfe-416f-a83f-71a75a5c0210"
+     "groupId": "fe468a6f-a82a-4798-8016-fbe666a7778c"
     },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Flere brugere beskriver høretelefonerne som behagelige, også ved længere tids brug og med briller.",
-     "simpleTitle": "Behagelige ved lang tids brug",
+    "comfortable for extended listening": {
+     "sentimentAnalysis": "De fleste kommentarer om komfort roser den bløde pasform og egnetheden til lang tids brug, også med briller.",
+     "simpleTitle": "Behagelige ved længere tids brug",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "1f6719f4-412b-4673-acac-4d44d4a27418"
+     "groupId": "ce154964-70c2-4693-99a1-b4fca0633ee9"
     },
-    "some listeners want more detail and treble": {
-     "sentimentAnalysis": "En minoritet oplever lyden som mudret eller for basfokuseret og savner diskant og detaljer ved kritisk lytning.",
-     "simpleTitle": "Nogle savner flere detaljer og mere diskant",
+    "bass can overwhelm detail": {
+     "sentimentAnalysis": "Nogle anmeldelser oplever lyden som mudret eller uden tilstrækkelig diskant og fine detaljer, især til den høje pris.",
+     "simpleTitle": "Bassen kan overdøve detaljer",
      "bias": "negative",
      "key": "sound",
-     "groupId": "2a2373c1-4dfe-416f-a83f-71a75a5c0210"
+     "groupId": "fe468a6f-a82a-4798-8016-fbe666a7778c"
     },
-    "tight fit and warm ear cushions": {
-     "sentimentAnalysis": "Nogle brugere oplever varme og tryk omkring hoved eller ører, hvilket gør længere tids brug mindre behagelig.",
-     "simpleTitle": "Stram pasform og varme ørepuder",
+    "tight and warm fit can reduce comfort": {
+     "sentimentAnalysis": "Nogle brugere oplever varme, tryk omkring hoved eller ører og mindre komfort ved længere tids brug.",
+     "simpleTitle": "En stram og varm pasform kan mindske komforten",
      "bias": "negative",
      "key": "comfort",
-     "groupId": "1f6719f4-412b-4673-acac-4d44d4a27418"
+     "groupId": "ce154964-70c2-4693-99a1-b4fca0633ee9"
     },
     "long battery life and fast charging": {
-     "sentimentAnalysis": "Batteritiden får konsekvent ros, og en anmeldelse fremhæver også hurtig opladning.",
+     "sentimentAnalysis": "Batteritiden vurderes konsekvent som god, og hurtig opladning giver ekstra praktisk værdi.",
      "simpleTitle": "Lang batteritid og hurtig opladning",
      "bias": "positive",
      "key": "battery",
-     "groupId": "f98866a1-4987-45ba-bb8c-8c93ec9534d5"
+     "groupId": "f7d68a64-61ac-45b2-9101-3c9f67ad6e50"
     },
-    "flexible app customization": {
-     "sentimentAnalysis": "Appen værdsættes for EQ-styring, mange indstillinger og nyttige hverdagsfunktioner, der passer både til brugere, som vil justere, og til plug-and-play-brugere.",
-     "simpleTitle": "Fleksibel tilpasning i appen",
+    "useful, flexible app controls": {
+     "sentimentAnalysis": "Appen roses for EQ-justering, mange indstillinger og nyttige daglige funktioner, der passer både til entusiaster og brugere, som bare vil have, at det fungerer.",
+     "simpleTitle": "Nyttige og fleksible appfunktioner",
      "bias": "positive",
      "key": "app-features",
-     "groupId": "8f1a4612-7096-4c77-807d-578882befb92"
+     "groupId": "d2b5448a-59bb-46ee-a3b7-0fc182bdbf53"
     },
-    "premium price is difficult to justify": {
-     "sentimentAnalysis": "Trods den stærke ydeevne mener nogle brugere, at lydkvaliteten eller materialerne ikke helt står mål med den høje pris.",
-     "simpleTitle": "Den høje pris er svær at retfærdiggøre",
+    "noise cancellation may fall short for highly sensitive listeners": {
+     "sentimentAnalysis": "Et mindretal af anmeldelserne oplever støjreduktionen som mindre komplet end forventet, især uden musik og ved høj følsomhed over for stemmer eller omgivelser.",
+     "simpleTitle": "Støjreduktionen kan være utilstrækkelig for meget lydfølsomme brugere",
      "bias": "negative",
-     "key": "price-value",
-     "groupId": "1c4df2d5-01fc-4fe6-8432-410ebc29be48"
+     "key": "noise-cancellation",
+     "groupId": "c31f01ce-99e8-4bfa-9257-488ccda5ed47"
+    },
+    "device switching is less intuitive": {
+     "sentimentAnalysis": "Anmeldelser peger på begrænsninger ved valg af aktiv tilsluttet enhed og manglen på fysiske knapper til skift.",
+     "simpleTitle": "Skift mellem enheder er mindre intuitivt",
+     "bias": "negative",
+     "key": "app-features",
+     "groupId": "d2b5448a-59bb-46ee-a3b7-0fc182bdbf53"
     }
    },
    "grouping": {
-    "eb6c30a1-a7d7-4561-8466-4bd121e2480a": {
+    "c31f01ce-99e8-4bfa-9257-488ccda5ed47": {
      "title": "Støjreduktion",
-     "id": "eb6c30a1-a7d7-4561-8466-4bd121e2480a",
+     "id": "c31f01ce-99e8-4bfa-9257-488ccda5ed47",
      "references": [
-      "7f75d9b1-8b22-4f26-a26c-27e06b6665ef",
-      "eeaf46b7-167b-4618-8978-83f9f1cf3fdc",
       "20c78918-60e9-4af6-aa14-36b34e1aec99",
       "72a5e0ad-0638-4bdb-abcc-94c20162bfd9",
       "9debb373-7359-45c5-a883-17779cf6dc21",
@@ -1167,24 +1179,22 @@
       "9672e985-82fa-4a76-ae10-54a5d08cae6e",
       "460c0ee4-590d-4d58-9ddb-35f5d8ad5245",
       "8d30f02f-e2e3-4a00-b7bd-31f6ba975395",
+      "ddd5f5c0-4ae4-4a80-82b2-74fdd3cd11c0",
       "cf8e355c-1bc9-4063-aaac-75ef26d6b456",
       "a84fd9e4-71df-4230-9dfa-8accbccf99ca",
       "764be53a-d001-411d-8b85-4301fcec3d79",
+      "d1be7f1a-32ee-4071-9a35-87252fa2afaf",
       "4baccde9-b35f-421d-95ea-3c08ca5d7dac",
       "94506116-e278-4dbb-a073-1895b956e0a9",
       "52ce17c1-fc70-49a1-8357-7d3f63704f3f",
-      "97434d72-ec6a-4e6f-b3c6-deacc548137c",
-      "61c52877-0fbd-43b1-9a04-866bc9642ddd",
-      "48e6c292-ab84-40bd-b4e4-73b4c9105f44",
-      "a06cc88f-1d48-4278-b476-ae47f0f6c3c3",
       "623972cb-1670-4ec6-b955-59369815ee11",
       "5cad8d75-2e9f-4273-9d68-2d418ba0bdd1",
       "7b4047a7-e980-4528-9513-5e16e23944d0"
      ]
     },
-    "2a2373c1-4dfe-416f-a83f-71a75a5c0210": {
+    "fe468a6f-a82a-4798-8016-fbe666a7778c": {
      "title": "Lydkvalitet",
-     "id": "2a2373c1-4dfe-416f-a83f-71a75a5c0210",
+     "id": "fe468a6f-a82a-4798-8016-fbe666a7778c",
      "references": [
       "72a5e0ad-0638-4bdb-abcc-94c20162bfd9",
       "9debb373-7359-45c5-a883-17779cf6dc21",
@@ -1202,15 +1212,14 @@
       "a9b1c6c8-52ae-4aa7-b099-1eb2fad36b80",
       "d3c5de9d-91ee-4b9a-8fbf-f96a2a6cfd95",
       "52ce17c1-fc70-49a1-8357-7d3f63704f3f",
-      "48e6c292-ab84-40bd-b4e4-73b4c9105f44",
       "623972cb-1670-4ec6-b955-59369815ee11",
       "5cad8d75-2e9f-4273-9d68-2d418ba0bdd1",
       "7b4047a7-e980-4528-9513-5e16e23944d0"
      ]
     },
-    "1f6719f4-412b-4673-acac-4d44d4a27418": {
-     "title": "Komfort og pasform",
-     "id": "1f6719f4-412b-4673-acac-4d44d4a27418",
+    "ce154964-70c2-4693-99a1-b4fca0633ee9": {
+     "title": "Komfort",
+     "id": "ce154964-70c2-4693-99a1-b4fca0633ee9",
      "references": [
       "72a5e0ad-0638-4bdb-abcc-94c20162bfd9",
       "9debb373-7359-45c5-a883-17779cf6dc21",
@@ -1223,9 +1232,9 @@
       "623972cb-1670-4ec6-b955-59369815ee11"
      ]
     },
-    "f98866a1-4987-45ba-bb8c-8c93ec9534d5": {
+    "f7d68a64-61ac-45b2-9101-3c9f67ad6e50": {
      "title": "Batteritid",
-     "id": "f98866a1-4987-45ba-bb8c-8c93ec9534d5",
+     "id": "f7d68a64-61ac-45b2-9101-3c9f67ad6e50",
      "references": [
       "72a5e0ad-0638-4bdb-abcc-94c20162bfd9",
       "8d30f02f-e2e3-4a00-b7bd-31f6ba975395",
@@ -1233,23 +1242,14 @@
       "7b4047a7-e980-4528-9513-5e16e23944d0"
      ]
     },
-    "8f1a4612-7096-4c77-807d-578882befb92": {
+    "d2b5448a-59bb-46ee-a3b7-0fc182bdbf53": {
      "title": "App og funktioner",
-     "id": "8f1a4612-7096-4c77-807d-578882befb92",
+     "id": "d2b5448a-59bb-46ee-a3b7-0fc182bdbf53",
      "references": [
       "9debb373-7359-45c5-a883-17779cf6dc21",
       "460c0ee4-590d-4d58-9ddb-35f5d8ad5245",
       "52ce17c1-fc70-49a1-8357-7d3f63704f3f",
       "a06cc88f-1d48-4278-b476-ae47f0f6c3c3"
-     ]
-    },
-    "1c4df2d5-01fc-4fe6-8432-410ebc29be48": {
-     "title": "Pris og værdi",
-     "id": "1c4df2d5-01fc-4fe6-8432-410ebc29be48",
-     "references": [
-      "d8d27515-a2b4-4653-b062-7e2075177eab",
-      "97434d72-ec6a-4e6f-b3c6-deacc548137c",
-      "623972cb-1670-4ec6-b955-59369815ee11"
      ]
     }
    },

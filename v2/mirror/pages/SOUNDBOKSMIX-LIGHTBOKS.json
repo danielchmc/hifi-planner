@@ -22,7 +22,7 @@
    "7ab2c491-8f96-4988-8d8c-ca484f72889b",
    "334d0cf5-7a30-4e75-895f-03b38edc1c08"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 282678,
@@ -174,10 +174,11 @@
         "productCode": "SOUNDLIGHTBOKSBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager mandag den 07. december",
-        "deliveryDate": "2026-12-07T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 42,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.499,-",
        "priceRaw": 2499,
@@ -188,20 +189,27 @@
      ],
      "parentProductCode": "SOUNDLIGHTBOKS",
      "reviews": {
-      "summary": "SOUNDLIGHTBOKS leverer levende, immersiv festbelysning med stor visuel effekt både i stuen og i store sale. Den brede lysfordeling, musikstyrede effekter og muligheden for at koble flere enheder sammen skaber en dynamisk stemning, der passer perfekt til Soundboks-højttalere. Nem betjening, appstyring, solid kvalitet og god batteritid gør oplevelsen særligt overbevisende.",
+      "summary": "SOUNDLIGHTBOKS leverer levende, varm festbelysning med imponerende stemning og god lysspredning. Nem betjening og høj kvalitet giver ekstra praktisk værdi, mens sammenkoblede enheder kan skabe en endnu mere intens oplevelse. Et solidt batteri og musikreagerende effekter gør oplevelsen særligt kraftfuld og engagerende.",
       "headlines": {
-       "vibrant, immersive party lighting": {
-        "sentimentAnalysis": "Belysningen roses for at være levende og stemningsfuld med bred spredning, imponerende effekter og et stærkt bidrag til fester og Soundboks-opstillinger.",
-        "simpleTitle": "Levende, immersiv festbelysning",
+       "vibrant party lighting creates an impressive atmosphere": {
+        "sentimentAnalysis": "Belysningen roses for at være levende og stemningsfuld og fungerer godt til fester og store rum.",
+        "simpleTitle": "Levende festbelysning skaber en imponerende stemning",
         "bias": "positive",
         "key": "lighting",
-        "groupId": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d"
+        "groupId": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7"
+       },
+       "broad light spread complements Soundboks speakers": {
+        "sentimentAnalysis": "Lysspredningen ses som et nyttigt og visuelt effektivt supplement til Soundboks-højttalere.",
+        "simpleTitle": "God lysspredning supplerer Soundboks-højttalere",
+        "bias": "positive",
+        "key": "lighting",
+        "groupId": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7"
        }
       },
       "grouping": {
-       "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d": {
-        "title": "Belysning",
-        "id": "2dc12dac-cdd4-4ba8-90b8-be2b25d23f3d",
+       "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7": {
+        "title": "Lyseffekter",
+        "id": "2ceb8c61-6f7f-4eaf-829b-7a35e72ca9a7",
         "references": [
          "e8780c54-d50f-4605-a425-3c0a42863667",
          "0731d00f-874e-4fea-8c30-a64a7ab41fd5",
@@ -242,7 +250,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 45,
+        "availableQuantity": 62,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.299,-",
@@ -252,15 +260,93 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "SOUNDBOKSMIX"
+     "parentProductCode": "SOUNDBOKSMIX",
+     "reviews": {
+      "summary": "SOUNDBOKS MIX leverer varm, slagkraftig og bemærkelsesværdigt balanceret lyd i et kompakt og meget transportabelt format. Kraftig bas, klare høje toner og fleksible EQ-indstillinger skaber en medrivende oplevelse til fester, udendørs brug og forskellige musikgenrer. Den lange batteritid og nemme betjening gør den endnu mere attraktiv, mens manglen på WiFi eller AirPlay er den væsentligste nævnte begrænsning.",
+      "headlines": {
+       "powerful, balanced sound": {
+        "sentimentAnalysis": "Anmeldelserne roser den kraftfulde gengivelse, klare høje toner, dybe bas og den generelt balancerede lyd.",
+        "simpleTitle": "Kraftfuld, balanceret lyd",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+       },
+       "compact and easy to carry": {
+        "sentimentAnalysis": "Det mindre format og den lave vægt gør højttaleren væsentligt lettere at transportere end større Soundboks-modeller.",
+        "simpleTitle": "Kompakt og nem at bære",
+        "bias": "positive",
+        "key": "portability",
+        "groupId": "99be0aa6-e114-432c-8bea-7ccea0f86253"
+       },
+       "customizable sound for different genres": {
+        "sentimentAnalysis": "Equalizer og flere presets gør det muligt at tilpasse lyden til genrer samt indendørs eller udendørs lytning.",
+        "simpleTitle": "Tilpasselig lyd til forskellige genrer",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+       },
+       "long-lasting battery": {
+        "sentimentAnalysis": "Den lange batteritid understøtter langvarig brug og gør højttaleren velegnet til fester og udendørs aktiviteter.",
+        "simpleTitle": "Lang batteritid",
+        "bias": "positive",
+        "key": "battery-life",
+        "groupId": "2b47b949-ea28-4259-9abc-6eca9d47ceb4"
+       }
+      },
+      "grouping": {
+       "450ffeb8-381c-4495-ba4b-29a4cb2b105a": {
+        "title": "Lydkvalitet",
+        "id": "450ffeb8-381c-4495-ba4b-29a4cb2b105a",
+        "references": [
+         "15f38738-f6f0-4460-9aaa-0d23c8979025",
+         "6019fa02-9852-430e-bc40-5525fde404fe",
+         "eebf791f-1304-4887-9bef-111fbf8ac8c7",
+         "d150432a-b059-4270-9a2a-5ec8ce68f1e9",
+         "204600c7-c4b8-43aa-ad0e-f2fb80195202",
+         "7efd3c44-c8d1-47b0-b94b-7bca58749586",
+         "eb6d7e0b-7a20-4613-9370-40174b7d122a",
+         "82ee8401-f34b-4cc7-9317-84159cb92571",
+         "52fc6d2f-a9e4-4b9a-be59-65622935414d",
+         "bf3532ad-5274-4af1-a1c7-739e604ba60a"
+        ]
+       },
+       "99be0aa6-e114-432c-8bea-7ccea0f86253": {
+        "title": "Transportabilitet",
+        "id": "99be0aa6-e114-432c-8bea-7ccea0f86253",
+        "references": [
+         "eebf791f-1304-4887-9bef-111fbf8ac8c7",
+         "86a6ba9d-6606-4953-99eb-1c8a529075b7",
+         "bf3532ad-5274-4af1-a1c7-739e604ba60a"
+        ]
+       },
+       "2b47b949-ea28-4259-9abc-6eca9d47ceb4": {
+        "title": "Batteritid",
+        "id": "2b47b949-ea28-4259-9abc-6eca9d47ceb4",
+        "references": [
+         "86a6ba9d-6606-4953-99eb-1c8a529075b7",
+         "82ee8401-f34b-4cc7-9317-84159cb92571"
+        ]
+       }
+      },
+      "rating": 4.84,
+      "count": 25,
+      "reviewCount": 12,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 1,
+       "4": 2,
+       "5": 22
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager mandag den 07. december",
-    "deliveryDate": "2026-12-07T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 11
+    "numberOfStoresExperience": 12
    }
   },
   "variantNavigationType": "dropDown",

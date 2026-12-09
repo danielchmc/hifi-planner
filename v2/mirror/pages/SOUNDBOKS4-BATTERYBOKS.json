@@ -19,7 +19,7 @@
    "22c3e587-67aa-4c17-89e5-ec0659fa5e63",
    "d6271298-bda3-4d04-9ed5-d1f9cc444202"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 225841,
@@ -107,7 +107,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 296,
+        "availableQuantity": 282,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.499,-",
@@ -119,82 +119,66 @@
      ],
      "parentProductCode": "SOUNDBATTERYBOKSUSBC",
      "reviews": {
-      "summary": "SOUNDBOKS-batterierne roses bredt for lang batteritid, stærk effekt og pålidelig ydeevne i hverdagen. USB-C-opladning og muligheden for at lade batteriet være tilsluttet under brug gør systemet særligt praktisk, mens ekstra batterier holder musikken kørende under lange arrangementer. Hurtig support og god udskiftningsservice skaber ekstra tryghed, selv om opladning kan kræve en tilstrækkeligt kraftig USB-C-oplader, og enkelte holdbarhedsproblemer er forekommet.",
+      "summary": "SOUNDBOKS-batterierne roses bredt for lang batteritid, høj effekt, nem USB-C-opladning og muligheden for at medbringe et ekstra opladet batteri. Batteriet kan også forsyne højttaleren med strøm under opladning, og kundeservicen reagerer hurtigt ved problemer. Opladning kan kræve en kraftig USB-C-oplader, og enkelte anmeldelser nævner batterifejl og en høj pris.",
       "headlines": {
-       "long-lasting battery life": {
-        "sentimentAnalysis": "Batteriet beskrives konsekvent som langtidsholdbart og understøtter lang tids afspilning samt gentagen daglig brug.",
-        "simpleTitle": "Lang batteritid",
+       "long runtime and effortless backup power": {
+        "sentimentAnalysis": "Anmeldelserne beskriver en meget lang spilletid og værdsætter muligheden for at medbringe eller skifte et ekstra batteri for uafbrudt musik.",
+        "simpleTitle": "Lang batteritid og nem reservekapacitet",
         "bias": "positive",
         "key": "battery-life",
-        "groupId": "d0528096-8731-4540-879b-2897515f0af6"
+        "groupId": "be8e4bb5-2c87-4785-8057-87742714554d"
        },
-       "extra batteries keep music running": {
-        "sentimentAnalysis": "Et ekstra batteri forhindrer afbrydelser og holder højttaleren klar til lange arrangementer.",
-        "simpleTitle": "Ekstra batterier holder musikken i gang",
-        "bias": "positive",
-        "key": "extra-batteries",
-        "groupId": "c3b66a81-3698-4994-938e-d953c4dec5ce"
-       },
-       "usB-C charging is convenient": {
-        "sentimentAnalysis": "USB-C ses som en enklere og forbedret opladningsmetode, og muligheden for opladning under brug værdsættes også.",
-        "simpleTitle": "USB-C-opladning er praktisk",
+       "usB-C charging is convenient and versatile": {
+        "sentimentAnalysis": "Standard-USB-C-opladning, opladning af telefoner, opladning under brug og forbedringen i forhold til tidligere generationer fremhæves alle positivt.",
+        "simpleTitle": "USB-C-opladning er nem og fleksibel",
         "bias": "positive",
         "key": "charging",
-        "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+        "groupId": "d6d1301c-ef54-4011-aec1-6d4d05c2d515"
        },
-       "helpful, fast customer service": {
-        "sentimentAnalysis": "Kundeservicen roses for hurtighed, effektivitet, fair priser og evnen til at løse et batteriproblem.",
-        "simpleTitle": "Hurtig og hjælpsom kundeservice",
+       "helpful service resolves battery problems": {
+        "sentimentAnalysis": "Den hurtige, venlige og effektive kundeservice roses, blandt andet for udskiftning af et defekt batteri og akut hjælp til en optræden.",
+        "simpleTitle": "God service løser batteriproblemer",
         "bias": "positive",
         "key": "service",
-        "groupId": "1e943d34-932a-4818-8530-82be51d29e00"
+        "groupId": "fefdc343-7b15-4194-bee4-2fcd4b519db2"
        },
-       "a powerful USB-C charger may be required": {
-        "sentimentAnalysis": "Opladning kan være besværlig, hvis en almindelig USB-C-oplader til en bærbar computer ikke leverer nok strøm.",
-        "simpleTitle": "En kraftig USB-C-oplader kan være nødvendig",
+       "a powerful charger may be necessary": {
+        "sentimentAnalysis": "USB-C-opladning er praktisk, men en svagere laptopoplader leverer muligvis ikke nok effekt, så den originale oplader bliver nødvendig.",
+        "simpleTitle": "En kraftig oplader kan være nødvendig",
         "bias": "negative",
         "key": "charging",
-        "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+        "groupId": "d6d1301c-ef54-4011-aec1-6d4d05c2d515"
        }
       },
       "grouping": {
-       "d0528096-8731-4540-879b-2897515f0af6": {
+       "be8e4bb5-2c87-4785-8057-87742714554d": {
         "title": "Batteritid",
-        "id": "d0528096-8731-4540-879b-2897515f0af6",
+        "id": "be8e4bb5-2c87-4785-8057-87742714554d",
         "references": [
          "a802a422-cc1a-4221-a43d-9a516ed7509f",
          "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
+         "2ae700b7-bd2e-4751-97cc-1b841898d662",
+         "ce31fba4-4eed-44fe-a3f9-b9d23874d47a",
          "28dff4f5-4abc-4a5c-abba-a2cc8abf0b81",
          "34b52919-c2bf-477c-ad94-6cbe734dc647",
          "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
          "33596b7c-25a9-4190-8f54-bd5025b59448"
         ]
        },
-       "45a2ceb1-1567-4303-af54-60bf2f1ba229": {
+       "d6d1301c-ef54-4011-aec1-6d4d05c2d515": {
         "title": "Opladning",
-        "id": "45a2ceb1-1567-4303-af54-60bf2f1ba229",
+        "id": "d6d1301c-ef54-4011-aec1-6d4d05c2d515",
         "references": [
          "88f8d04b-da30-4800-b72c-6e9d9b91b7c8",
          "50129367-95d1-46ad-8f47-80a225ebc133",
          "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
          "25e2a57c-c156-4f85-8762-4ec46627f1b5",
-         "db79896a-23de-4f43-bc09-9fa6c1d7e24c",
-         "3479473a-deda-4148-9488-49f9f92d2ef0"
+         "db79896a-23de-4f43-bc09-9fa6c1d7e24c"
         ]
        },
-       "c3b66a81-3698-4994-938e-d953c4dec5ce": {
-        "title": "Ekstra batterier",
-        "id": "c3b66a81-3698-4994-938e-d953c4dec5ce",
-        "references": [
-         "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
-         "ce31fba4-4eed-44fe-a3f9-b9d23874d47a",
-         "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
-         "33596b7c-25a9-4190-8f54-bd5025b59448"
-        ]
-       },
-       "1e943d34-932a-4818-8530-82be51d29e00": {
-        "title": "Service",
-        "id": "1e943d34-932a-4818-8530-82be51d29e00",
+       "fefdc343-7b15-4194-bee4-2fcd4b519db2": {
+        "title": "Kundeservice",
+        "id": "fefdc343-7b15-4194-bee4-2fcd4b519db2",
         "references": [
          "467c7b61-cfbb-436b-b898-634a75acaa03",
          "e11f2c9b-d6dc-4a50-ad15-5b51d68b7eaa",
@@ -231,10 +215,11 @@
         "productCode": "SOUNDBOKS4BB4BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager mandag den 07. december",
-        "deliveryDate": "2026-12-07T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 68,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.999,-",
        "priceRaw": 7999,
@@ -256,7 +241,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 14,
+        "availableQuantity": 12,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.999,-",
@@ -268,63 +253,64 @@
      ],
      "parentProductCode": "SOUNDBOKS4BB4",
      "reviews": {
-      "summary": "SOUNDBOKS4BB4 leverer varm, kraftfuld og omsluttende lyd med imponerende volumen, stærk udendørs ydeevne og meget lang batteritid. Den robuste konstruktion, den nemme appstyring og den alsidige brug til fester og arrangementer gør højttaleren meget attraktiv. Bassen kan virke lidt svag i forhold til prisen, mens manglende opladere, langsom parring og begrænset Bluetooth-rækkevidde er mærkbare ulemper.",
+      "summary": "SOUNDBOKS4BB4 leverer varm, kraftfuld og medrivende lyd med imponerende lydstyrke, stærk dynamik og solid festbas. Det langtidsholdbare batteri, den robuste konstruktion og mobiliteten gør højttaleren særligt attraktiv til festivaler, udendørs sammenkomster og arrangementer. Enkelte ejere nævner dog mindre imponerende bas, problemer med parring eller mikrofon, vægt, pris samt at opladningstilbehør ikke medfølger.",
       "headlines": {
-       "powerful, clear sound with impressive volume": {
-        "sentimentAnalysis": "Højttaleren roses bredt for høj, klar, dynamisk og kraftfuld lyd, der egner sig både inde og ude.",
-        "simpleTitle": "Kraftfuld, klar lyd med imponerende volumen",
+       "powerful, clear sound at high volume": {
+        "sentimentAnalysis": "Højttaleren roses gentagne gange for sin høje, klare, kraftfulde og dynamiske lyd, der egner sig til fester og udendørs brug.",
+        "simpleTitle": "Kraftfuld, klar lyd ved høj lydstyrke",
         "bias": "positive",
-        "key": "sound-power",
-        "groupId": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39"
+        "key": "sound",
+        "groupId": "19bf2f3f-c00a-4e36-b009-1c7ef6defb63"
        },
-       "battery lasts through long sessions": {
-        "sentimentAnalysis": "Den lange batteritid er en klar styrke og rækker også til weekender og længere arrangementer.",
-        "simpleTitle": "Batteriet holder til lange sessioner",
+       "long-lasting battery for full-day events": {
+        "sentimentAnalysis": "Batteritiden beskrives konsekvent som meget god og tilstrækkelig til lange fester, festivaler og weekender.",
+        "simpleTitle": "Lang batteritid til heldagsarrangementer",
         "bias": "positive",
-        "key": "battery-endurance",
-        "groupId": "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14"
+        "key": "battery",
+        "groupId": "e6787548-6348-4cf5-9e7a-2200191ef6d6"
        },
-       "rugged and well suited to outdoor use": {
-        "sentimentAnalysis": "Højttaleren værdsættes for sin robuste konstruktion, mobilitet og evne til især at fungere godt udendørs og til arrangementer.",
-        "simpleTitle": "Robust og velegnet til udendørs brug",
+       "rugged and easy to take outdoors": {
+        "sentimentAnalysis": "Anmeldelserne beskriver højttaleren som holdbar, mobil og særligt velegnet til udendørs arrangementer og krævende brug.",
+        "simpleTitle": "Robust og nem at tage med ud",
         "bias": "positive",
-        "key": "rugged-outdoor",
-        "groupId": "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc"
+        "key": "portability",
+        "groupId": "f8fb5b1c-19d8-47d9-b8a4-cc2a8ea0fdd2"
        },
-       "easy app control and setup": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver opsætning, appstyring og sammenkobling af flere højttalere som enkelt og praktisk.",
-        "simpleTitle": "Nem appstyring og opsætning",
+       "strong bass and punchy dynamics": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver den gode bas, den store lyd og den overraskende gode dynamik.",
+        "simpleTitle": "Kraftig bas og dynamik med tryk",
         "bias": "positive",
-        "key": "easy-setup",
-        "groupId": "203e2023-9d38-40e2-9f0b-a939343cb9ab"
+        "key": "sound",
+        "groupId": "19bf2f3f-c00a-4e36-b009-1c7ef6defb63"
        },
-       "bass can feel too restrained for the price": {
-        "sentimentAnalysis": "Trods den generelt stærke lydkvalitet finder to anmeldelser bassen skuffende i forhold til den høje pris.",
-        "simpleTitle": "Bassen kan virke for tilbageholdende i forhold til prisen",
+       "bass can feel underwhelming": {
+        "sentimentAnalysis": "Et mindretal af anmeldelserne oplever, at bassen er for beskeden i forhold til pris eller forventninger.",
+        "simpleTitle": "Bassen kan skuffe",
         "bias": "negative",
-        "key": "bass-limit",
-        "groupId": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39"
+        "key": "sound",
+        "groupId": "19bf2f3f-c00a-4e36-b009-1c7ef6defb63"
        },
-       "pairing and wireless microphone issues": {
-        "sentimentAnalysis": "Forbindelsen er ikke fejlfri, med klager over en ubrugelig trådløs mikrofon, langsom Bluetooth-parring og kort rækkevidde.",
-        "simpleTitle": "Problemer med parring og trådløs mikrofon",
-        "bias": "negative",
-        "key": "connectivity-issues",
-        "groupId": "203e2023-9d38-40e2-9f0b-a939343cb9ab"
+       "app and pairing make control convenient": {
+        "sentimentAnalysis": "Positive kommentarer beskriver enkel appstyring, nem parring og praktisk sammenkobling af flere højttalere.",
+        "simpleTitle": "App og parring gør betjeningen nem",
+        "bias": "positive",
+        "key": "connectivity",
+        "groupId": "c3136e26-4329-4cec-917e-34501ee33b3f"
        },
-       "charger is not included": {
-        "sentimentAnalysis": "Manglen på oplader og ladekabel er frustrerende, fordi højttaleren ikke kan bruges med det samme uden ekstra udstyr.",
-        "simpleTitle": "Oplader medfølger ikke",
+       "pairing and wireless microphone use can be frustrating": {
+        "sentimentAnalysis": "Nogle ejere oplever begrænset Bluetooth-rækkevidde, langsom forbindelsesreaktion og problemer med at få en trådløs mikrofon til at virke.",
+        "simpleTitle": "Parring og trådløs mikrofon kan være frustrerende",
         "bias": "negative",
-        "key": "missing-charger",
-        "groupId": "8118e017-a098-4a4e-9be2-6c2d760143d8"
+        "key": "connectivity",
+        "groupId": "c3136e26-4329-4cec-917e-34501ee33b3f"
        }
       },
       "grouping": {
-       "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39": {
+       "19bf2f3f-c00a-4e36-b009-1c7ef6defb63": {
         "title": "Lydkvalitet",
-        "id": "ae96bdb1-fe6d-4421-af54-7fee1a8ddb39",
+        "id": "19bf2f3f-c00a-4e36-b009-1c7ef6defb63",
         "references": [
+         "696d00ba-9b26-418d-8e55-41d04f65ab50",
          "97c9e110-fd79-4822-929e-d836a6f347d3",
          "6154afe5-f62b-458b-93e2-516729bf4e3f",
          "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
@@ -332,6 +318,7 @@
          "c1e26889-ce5f-4715-8d2f-9d9fa5ce9447",
          "0429b95c-59c5-403f-a705-30fb7742663c",
          "788744b0-068d-468e-b039-68bb9c4f7717",
+         "da3244a3-c506-4d38-b131-063a3230052b",
          "4fb6f3a0-0202-477b-b0e9-98f15c90fb32",
          "1bccab0c-ca53-46e9-99c2-77fcb32ee109",
          "7b3fee1c-1862-4809-bdfe-f0fa09abf673",
@@ -347,8 +334,7 @@
          "15d96995-b232-401e-a137-48808d8ba5c6",
          "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7",
          "e458ed7f-ee15-410d-92f5-2d3698b7536d",
-         "f2bce601-d16c-4c5a-89f2-b30aacfbfed8",
-         "29b1f241-2836-49e4-be2e-10c1eb5ee12e",
+         "f2bce601-d16d-4c5a-89f2-b30aacfbfed8",
          "1af16a3d-b501-4fc2-9dd2-d42ed0de4713",
          "100ebc06-2bb3-424c-86a0-aa083173dc80",
          "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
@@ -363,9 +349,9 @@
          "0014da28-aab7-4628-b069-23041abd10a6"
         ]
        },
-       "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14": {
+       "e6787548-6348-4cf5-9e7a-2200191ef6d6": {
         "title": "Batteritid",
-        "id": "37a2cdbf-b06c-4aa2-bf9e-16bc1a475c14",
+        "id": "e6787548-6348-4cf5-9e7a-2200191ef6d6",
         "references": [
          "6154afe5-f62b-458b-93e2-516729bf4e3f",
          "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
@@ -373,50 +359,36 @@
          "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
          "cfac94ef-285b-4453-9ed8-6cc5632fc29d",
          "15d96995-b232-401e-a137-48808d8ba5c6",
+         "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7",
          "9e04b921-d1a8-412b-82b5-f0b4030d43d1",
          "f351aca2-1653-4113-b614-089c5b05a1ab",
          "46d32b1f-595c-4d44-b0be-a4b7061ee55b",
          "419ebf3f-1c20-4f0c-90bd-7d339e60672e",
-         "bf62d835-3838-4f71-b7aa-cad9a9bdda52",
-         "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7"
+         "bf62d835-3838-4f71-b7aa-cad9a9bdda52"
         ]
        },
-       "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc": {
-        "title": "Robusthed og mobilitet",
-        "id": "8d5a0da1-254a-4dc7-8029-ea1faaf58ffc",
+       "f8fb5b1c-19d8-47d9-b8a4-cc2a8ea0fdd2": {
+        "title": "Mobilitet og holdbarhed",
+        "id": "f8fb5b1c-19d8-47d9-b8a4-cc2a8ea0fdd2",
         "references": [
          "c1e26889-ce5f-4715-8d2f-9d9fa5ce9447",
-         "0429b95c-59c5-403f-a705-30fb7742663c",
-         "da3244a3-c506-4d38-b131-063a3230052b",
+         "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
          "9e04b921-d1a8-412b-82b5-f0b4030d43d1",
          "9c7aafd2-a905-4568-8b25-6c9cda090d24",
-         "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
          "bf62d835-3838-4f71-b7aa-cad9a9bdda52",
-         "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad"
+         "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad",
+         "f351aca2-1653-4113-b614-089c5b05a1ab"
         ]
        },
-       "203e2023-9d38-40e2-9f0b-a939343cb9ab": {
-        "title": "Forbindelse og opsætning",
-        "id": "203e2023-9d38-40e2-9f0b-a939343cb9ab",
+       "c3136e26-4329-4cec-917e-34501ee33b3f": {
+        "title": "Tilslutning og betjening",
+        "id": "c3136e26-4329-4cec-917e-34501ee33b3f",
         "references": [
-         "6154afe5-f62b-458b-93e2-516729bf4e3f",
+         "696d00ba-9b26-418d-8e55-41d04f65ab50",
          "7b3fee1c-1862-4809-bdfe-f0fa09abf673",
          "b1793cbb-0dbc-4770-a986-f55dc6d5ccbf",
-         "23cd557d-0007-425d-ad1c-307411dd5e91",
          "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
-         "15d96995-b232-401e-a137-48808d8ba5c6",
-         "419ebf3f-1c20-4f0c-90bd-7d339e60672e"
-        ]
-       },
-       "8118e017-a098-4a4e-9be2-6c2d760143d8": {
-        "title": "Opladning og tilbehør",
-        "id": "8118e017-a098-4a4e-9be2-6c2d760143d8",
-        "references": [
-         "fedf6f59-5dcd-4262-a59b-734c2076ff53",
-         "cfac94ef-285b-4453-9ed8-6cc5632fc29d",
-         "e074fe6a-eaba-4650-9a0f-bcfa5d1435f8",
-         "12f09704-3bcb-4525-9e65-ce50bb2da8b9",
-         "419ebf3f-1c20-4f0c-90bd-7d339e60672e"
+         "23cd557d-0007-425d-ad1c-307411dd5e91"
         ]
        }
       },
@@ -435,10 +407,10 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager mandag den 07. december",
-    "deliveryDate": "2026-12-07T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 20
+    "numberOfStoresExperience": 21
    }
   },
   "variantNavigationType": "dropDown",

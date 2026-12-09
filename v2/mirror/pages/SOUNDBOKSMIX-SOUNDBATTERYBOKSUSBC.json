@@ -133,7 +133,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 296,
+        "availableQuantity": 282,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.499,-",
@@ -145,82 +145,66 @@
      ],
      "parentProductCode": "SOUNDBATTERYBOKSUSBC",
      "reviews": {
-      "summary": "SOUNDBOKS-batterierne roses bredt for lang batteritid, stærk effekt og pålidelig ydeevne i hverdagen. USB-C-opladning og muligheden for at lade batteriet være tilsluttet under brug gør systemet særligt praktisk, mens ekstra batterier holder musikken kørende under lange arrangementer. Hurtig support og god udskiftningsservice skaber ekstra tryghed, selv om opladning kan kræve en tilstrækkeligt kraftig USB-C-oplader, og enkelte holdbarhedsproblemer er forekommet.",
+      "summary": "SOUNDBOKS-batterierne roses bredt for lang batteritid, høj effekt, nem USB-C-opladning og muligheden for at medbringe et ekstra opladet batteri. Batteriet kan også forsyne højttaleren med strøm under opladning, og kundeservicen reagerer hurtigt ved problemer. Opladning kan kræve en kraftig USB-C-oplader, og enkelte anmeldelser nævner batterifejl og en høj pris.",
       "headlines": {
-       "long-lasting battery life": {
-        "sentimentAnalysis": "Batteriet beskrives konsekvent som langtidsholdbart og understøtter lang tids afspilning samt gentagen daglig brug.",
-        "simpleTitle": "Lang batteritid",
+       "long runtime and effortless backup power": {
+        "sentimentAnalysis": "Anmeldelserne beskriver en meget lang spilletid og værdsætter muligheden for at medbringe eller skifte et ekstra batteri for uafbrudt musik.",
+        "simpleTitle": "Lang batteritid og nem reservekapacitet",
         "bias": "positive",
         "key": "battery-life",
-        "groupId": "d0528096-8731-4540-879b-2897515f0af6"
+        "groupId": "be8e4bb5-2c87-4785-8057-87742714554d"
        },
-       "extra batteries keep music running": {
-        "sentimentAnalysis": "Et ekstra batteri forhindrer afbrydelser og holder højttaleren klar til lange arrangementer.",
-        "simpleTitle": "Ekstra batterier holder musikken i gang",
-        "bias": "positive",
-        "key": "extra-batteries",
-        "groupId": "c3b66a81-3698-4994-938e-d953c4dec5ce"
-       },
-       "usB-C charging is convenient": {
-        "sentimentAnalysis": "USB-C ses som en enklere og forbedret opladningsmetode, og muligheden for opladning under brug værdsættes også.",
-        "simpleTitle": "USB-C-opladning er praktisk",
+       "usB-C charging is convenient and versatile": {
+        "sentimentAnalysis": "Standard-USB-C-opladning, opladning af telefoner, opladning under brug og forbedringen i forhold til tidligere generationer fremhæves alle positivt.",
+        "simpleTitle": "USB-C-opladning er nem og fleksibel",
         "bias": "positive",
         "key": "charging",
-        "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+        "groupId": "d6d1301c-ef54-4011-aec1-6d4d05c2d515"
        },
-       "helpful, fast customer service": {
-        "sentimentAnalysis": "Kundeservicen roses for hurtighed, effektivitet, fair priser og evnen til at løse et batteriproblem.",
-        "simpleTitle": "Hurtig og hjælpsom kundeservice",
+       "helpful service resolves battery problems": {
+        "sentimentAnalysis": "Den hurtige, venlige og effektive kundeservice roses, blandt andet for udskiftning af et defekt batteri og akut hjælp til en optræden.",
+        "simpleTitle": "God service løser batteriproblemer",
         "bias": "positive",
         "key": "service",
-        "groupId": "1e943d34-932a-4818-8530-82be51d29e00"
+        "groupId": "fefdc343-7b15-4194-bee4-2fcd4b519db2"
        },
-       "a powerful USB-C charger may be required": {
-        "sentimentAnalysis": "Opladning kan være besværlig, hvis en almindelig USB-C-oplader til en bærbar computer ikke leverer nok strøm.",
-        "simpleTitle": "En kraftig USB-C-oplader kan være nødvendig",
+       "a powerful charger may be necessary": {
+        "sentimentAnalysis": "USB-C-opladning er praktisk, men en svagere laptopoplader leverer muligvis ikke nok effekt, så den originale oplader bliver nødvendig.",
+        "simpleTitle": "En kraftig oplader kan være nødvendig",
         "bias": "negative",
         "key": "charging",
-        "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+        "groupId": "d6d1301c-ef54-4011-aec1-6d4d05c2d515"
        }
       },
       "grouping": {
-       "d0528096-8731-4540-879b-2897515f0af6": {
+       "be8e4bb5-2c87-4785-8057-87742714554d": {
         "title": "Batteritid",
-        "id": "d0528096-8731-4540-879b-2897515f0af6",
+        "id": "be8e4bb5-2c87-4785-8057-87742714554d",
         "references": [
          "a802a422-cc1a-4221-a43d-9a516ed7509f",
          "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
+         "2ae700b7-bd2e-4751-97cc-1b841898d662",
+         "ce31fba4-4eed-44fe-a3f9-b9d23874d47a",
          "28dff4f5-4abc-4a5c-abba-a2cc8abf0b81",
          "34b52919-c2bf-477c-ad94-6cbe734dc647",
          "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
          "33596b7c-25a9-4190-8f54-bd5025b59448"
         ]
        },
-       "45a2ceb1-1567-4303-af54-60bf2f1ba229": {
+       "d6d1301c-ef54-4011-aec1-6d4d05c2d515": {
         "title": "Opladning",
-        "id": "45a2ceb1-1567-4303-af54-60bf2f1ba229",
+        "id": "d6d1301c-ef54-4011-aec1-6d4d05c2d515",
         "references": [
          "88f8d04b-da30-4800-b72c-6e9d9b91b7c8",
          "50129367-95d1-46ad-8f47-80a225ebc133",
          "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
          "25e2a57c-c156-4f85-8762-4ec46627f1b5",
-         "db79896a-23de-4f43-bc09-9fa6c1d7e24c",
-         "3479473a-deda-4148-9488-49f9f92d2ef0"
+         "db79896a-23de-4f43-bc09-9fa6c1d7e24c"
         ]
        },
-       "c3b66a81-3698-4994-938e-d953c4dec5ce": {
-        "title": "Ekstra batterier",
-        "id": "c3b66a81-3698-4994-938e-d953c4dec5ce",
-        "references": [
-         "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
-         "ce31fba4-4eed-44fe-a3f9-b9d23874d47a",
-         "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
-         "33596b7c-25a9-4190-8f54-bd5025b59448"
-        ]
-       },
-       "1e943d34-932a-4818-8530-82be51d29e00": {
-        "title": "Service",
-        "id": "1e943d34-932a-4818-8530-82be51d29e00",
+       "fefdc343-7b15-4194-bee4-2fcd4b519db2": {
+        "title": "Kundeservice",
+        "id": "fefdc343-7b15-4194-bee4-2fcd4b519db2",
         "references": [
          "467c7b61-cfbb-436b-b898-634a75acaa03",
          "e11f2c9b-d6dc-4a50-ad15-5b51d68b7eaa",
@@ -260,7 +244,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 45,
+        "availableQuantity": 62,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.299,-",
@@ -270,7 +254,85 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "SOUNDBOKSMIX"
+     "parentProductCode": "SOUNDBOKSMIX",
+     "reviews": {
+      "summary": "SOUNDBOKS MIX leverer varm, slagkraftig og bemærkelsesværdigt balanceret lyd i et kompakt og meget transportabelt format. Kraftig bas, klare høje toner og fleksible EQ-indstillinger skaber en medrivende oplevelse til fester, udendørs brug og forskellige musikgenrer. Den lange batteritid og nemme betjening gør den endnu mere attraktiv, mens manglen på WiFi eller AirPlay er den væsentligste nævnte begrænsning.",
+      "headlines": {
+       "powerful, balanced sound": {
+        "sentimentAnalysis": "Anmeldelserne roser den kraftfulde gengivelse, klare høje toner, dybe bas og den generelt balancerede lyd.",
+        "simpleTitle": "Kraftfuld, balanceret lyd",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+       },
+       "compact and easy to carry": {
+        "sentimentAnalysis": "Det mindre format og den lave vægt gør højttaleren væsentligt lettere at transportere end større Soundboks-modeller.",
+        "simpleTitle": "Kompakt og nem at bære",
+        "bias": "positive",
+        "key": "portability",
+        "groupId": "99be0aa6-e114-432c-8bea-7ccea0f86253"
+       },
+       "customizable sound for different genres": {
+        "sentimentAnalysis": "Equalizer og flere presets gør det muligt at tilpasse lyden til genrer samt indendørs eller udendørs lytning.",
+        "simpleTitle": "Tilpasselig lyd til forskellige genrer",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+       },
+       "long-lasting battery": {
+        "sentimentAnalysis": "Den lange batteritid understøtter langvarig brug og gør højttaleren velegnet til fester og udendørs aktiviteter.",
+        "simpleTitle": "Lang batteritid",
+        "bias": "positive",
+        "key": "battery-life",
+        "groupId": "2b47b949-ea28-4259-9abc-6eca9d47ceb4"
+       }
+      },
+      "grouping": {
+       "450ffeb8-381c-4495-ba4b-29a4cb2b105a": {
+        "title": "Lydkvalitet",
+        "id": "450ffeb8-381c-4495-ba4b-29a4cb2b105a",
+        "references": [
+         "15f38738-f6f0-4460-9aaa-0d23c8979025",
+         "6019fa02-9852-430e-bc40-5525fde404fe",
+         "eebf791f-1304-4887-9bef-111fbf8ac8c7",
+         "d150432a-b059-4270-9a2a-5ec8ce68f1e9",
+         "204600c7-c4b8-43aa-ad0e-f2fb80195202",
+         "7efd3c44-c8d1-47b0-b94b-7bca58749586",
+         "eb6d7e0b-7a20-4613-9370-40174b7d122a",
+         "82ee8401-f34b-4cc7-9317-84159cb92571",
+         "52fc6d2f-a9e4-4b9a-be59-65622935414d",
+         "bf3532ad-5274-4af1-a1c7-739e604ba60a"
+        ]
+       },
+       "99be0aa6-e114-432c-8bea-7ccea0f86253": {
+        "title": "Transportabilitet",
+        "id": "99be0aa6-e114-432c-8bea-7ccea0f86253",
+        "references": [
+         "eebf791f-1304-4887-9bef-111fbf8ac8c7",
+         "86a6ba9d-6606-4953-99eb-1c8a529075b7",
+         "bf3532ad-5274-4af1-a1c7-739e604ba60a"
+        ]
+       },
+       "2b47b949-ea28-4259-9abc-6eca9d47ceb4": {
+        "title": "Batteritid",
+        "id": "2b47b949-ea28-4259-9abc-6eca9d47ceb4",
+        "references": [
+         "86a6ba9d-6606-4953-99eb-1c8a529075b7",
+         "82ee8401-f34b-4cc7-9317-84159cb92571"
+        ]
+       }
+      },
+      "rating": 4.84,
+      "count": 25,
+      "reviewCount": 12,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 1,
+       "4": 2,
+       "5": 22
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
@@ -278,7 +340,7 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 21
+    "numberOfStoresExperience": 22
    }
   },
   "variantNavigationType": "dropDown",
