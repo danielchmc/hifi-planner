@@ -58,7 +58,7 @@
     "productCode": "ARGFORTECBL10MBK",
     "ean": "5706957013463",
     "priceDetails": {
-     "priceValueId": 900842,
+     "priceValueId": 1314167,
      "price": 299,
      "priceFormatted": "299,-",
      "salesUnit": "stk",
@@ -114,7 +114,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 92,
+     "availableQuantity": 89,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -137,7 +137,7 @@
     "productCode": "ARGFORTECBL10MWH",
     "ean": "5706957013586",
     "priceDetails": {
-     "priceValueId": 900847,
+     "priceValueId": 1314177,
      "price": 299,
      "priceFormatted": "299,-",
      "salesUnit": "stk",
@@ -192,8 +192,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 8,
-     "availableQuantity": 145,
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 142,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -215,42 +215,35 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGFORTECBL10 leverer ren, detaljeret og varm lyd med imponerende lydstyrke i forhold til den kompakte størrelse. Lydkvaliteten opleves generelt som meget tilfredsstillende, selv om større rum kan kræve kraftigere bas. Prisen kritiseres på grund af det proprietære stik og de anslåede produktionsomkostninger, men kablet er stadig et pålideligt valg til kompatible Argon-højttalere.",
+   "summary": "ARGFORTECBL10 får stor ros for en ren, detaljeret og overraskende rummelig lyd. Lydgengivelsen virker varm, præcis og fyldig for kompakte højttalere og giver en omsluttende lydoplevelse. Den høje pris for det proprietære stik er fortsat den største indvending.",
    "headlines": {
-    "clean, detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne roser kablets rene og meget detaljerede lyd.",
-     "simpleTitle": "Ren og detaljeret lyd",
+    "clean, detailed sound with generous volume": {
+     "sentimentAnalysis": "Lyden roses for at være meget detaljeret, ren og overraskende fyldig for kompakte højttalere.",
+     "simpleTitle": "Ren og detaljeret lyd med stort volumen",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "e3e5da08-1dca-4b20-b5d7-ad71411bd4e5"
+     "key": "sound-quality",
+     "groupId": "c8a18584-8579-41a1-a1dd-98d568439f3e"
     },
-    "strong volume for its size": {
-     "sentimentAnalysis": "De kompakte højttalere vurderes at kunne levere en overraskende stor og omsluttende lyd.",
-     "simpleTitle": "Stor lydstyrke i forhold til størrelsen",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "e3e5da08-1dca-4b20-b5d7-ad71411bd4e5"
-    },
-    "expensive proprietary connection": {
-     "sentimentAnalysis": "Prisen anses for høj, især på grund af det proprietære stik og de anslåede produktionsomkostninger.",
-     "simpleTitle": "Dyr proprietær tilslutning",
+    "the proprietary connector feels overpriced": {
+     "sentimentAnalysis": "Prisen på produktet eller stikket anses for høj, især i forhold til fremstillingsomkostninger og det proprietære design.",
+     "simpleTitle": "Det proprietære stik virker overprissat",
      "bias": "negative",
-     "key": "price",
-     "groupId": "d71c2088-a1a3-48ff-86bd-432f8dce47a0"
+     "key": "price-value",
+     "groupId": "68e1540a-f4a2-42a5-ba3e-058bfa1d2e6a"
     }
    },
    "grouping": {
-    "e3e5da08-1dca-4b20-b5d7-ad71411bd4e5": {
+    "c8a18584-8579-41a1-a1dd-98d568439f3e": {
      "title": "Lydkvalitet",
-     "id": "e3e5da08-1dca-4b20-b5d7-ad71411bd4e5",
+     "id": "c8a18584-8579-41a1-a1dd-98d568439f3e",
      "references": [
       "1cba522a-4715-4656-830e-c6c8ceebcb3f",
       "f514a7f1-b549-4d70-abb6-5e79e62be879"
      ]
     },
-    "d71c2088-a1a3-48ff-86bd-432f8dce47a0": {
-     "title": "Pris",
-     "id": "d71c2088-a1a3-48ff-86bd-432f8dce47a0",
+    "68e1540a-f4a2-42a5-ba3e-058bfa1d2e6a": {
+     "title": "Pris og værdi",
+     "id": "68e1540a-f4a2-42a5-ba3e-058bfa1d2e6a",
      "references": [
       "677d69ff-1b4e-4ce8-9c0f-5d621484bc93",
       "02eccc9f-c899-4dd8-9806-539ac7dffc6a"

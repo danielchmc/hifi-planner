@@ -136,13 +136,14 @@
     "productCode": "ARGTTAURORABK",
     "ean": "5706957021406",
     "priceDetails": {
-     "priceValueId": 1185103,
+     "priceValueId": 1317082,
      "price": 9999,
      "priceFormatted": "9.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 9999
+     "unitPrice": 9999,
+     "unitPriceBefore": 7999
     },
     "techSpecs": [
      {
@@ -174,8 +175,8 @@
      "productCode": "ARGTTAURORABK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 16. april",
-     "deliveryDate": "2027-04-16T00:00:00Z",
+     "description": "Forventes på lager fredag den 02. april",
+     "deliveryDate": "2027-04-02T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
      "inventoryStatusType": "notInStockAtpDate"
@@ -246,13 +247,14 @@
     "productCode": "ARGTTAURORAWA",
     "ean": "5706957021413",
     "priceDetails": {
-     "priceValueId": 1185108,
+     "priceValueId": 1317095,
      "price": 9999,
      "priceFormatted": "9.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 9999
+     "unitPrice": 9999,
+     "unitPriceBefore": 7999
     },
     "techSpecs": [
      {
@@ -288,7 +290,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 166,
+     "availableQuantity": 158,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -355,15 +357,50 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
+   "summary": "ARGTTAURORA kombinerer varm, detaljeret og meget behagelig lyd med et iøjnefaldende design. Den jævne, stabile gang og den enkle manuelle betjening gør vinyloplevelsen særligt engagerende. Den store tilfredshed peger på en førsteklasses pladespilleroplevelse, der er investeringen værd.",
+   "headlines": {
+    "excellent sound reproduction": {
+     "sentimentAnalysis": "Pladespilleren roses for fremragende og meget behagelig lydgengivelse.",
+     "simpleTitle": "Fremragende lydgengivelse",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "b297f0c9-e115-42c0-86b0-1f2cad0dd6e2"
+    },
+    "striking visual design": {
+     "sentimentAnalysis": "Pladespilleren opfattes som flot og iøjnefaldende.",
+     "simpleTitle": "Iøjnefaldende design",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "0638d579-9bcf-4e33-b4ab-275ed83cc33f"
+    }
+   },
+   "grouping": {
+    "b297f0c9-e115-42c0-86b0-1f2cad0dd6e2": {
+     "title": "Lydkvalitet",
+     "id": "b297f0c9-e115-42c0-86b0-1f2cad0dd6e2",
+     "references": [
+      "d3055fac-ac38-4bdb-b3b1-ae47f0420e24",
+      "5f56b877-c36f-4889-be9d-942521508715"
+     ]
+    },
+    "0638d579-9bcf-4e33-b4ab-275ed83cc33f": {
+     "title": "Design",
+     "id": "0638d579-9bcf-4e33-b4ab-275ed83cc33f",
+     "references": [
+      "d3055fac-ac38-4bdb-b3b1-ae47f0420e24",
+      "650503dd-62ab-4dd6-becc-b8dcc5ede94d"
+     ]
+    }
+   },
    "rating": 5,
-   "count": 13,
+   "count": 15,
    "reviewCount": 6,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 13
+    "5": 15
    }
   },
   "boxContent": [

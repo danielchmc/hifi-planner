@@ -21,7 +21,7 @@
   "gallery": [
    "80bf8a83-1954-4ade-9f87-4b7f136d0961"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 158380,
@@ -148,7 +148,7 @@
     "productCode": "AUDLCDXCBK",
     "ean": "819343013864",
     "priceDetails": {
-     "priceValueId": 1214184,
+     "priceValueId": 1353673,
      "price": 10990,
      "priceFormatted": "10.990,-",
      "salesUnit": "stk",
@@ -190,11 +190,12 @@
      "productCode": "AUDLCDXCBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -236,7 +237,7 @@
     "productCode": "AUDLCDXCLFBK",
     "ean": "819343015080",
     "priceDetails": {
-     "priceValueId": 1217845,
+     "priceValueId": 1350336,
      "price": 9699,
      "priceFormatted": "9.699,-",
      "salesUnit": "stk",

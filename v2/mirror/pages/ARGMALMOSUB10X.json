@@ -154,7 +154,7 @@
   "stockItemAlternative": {
    "save": "500,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=ARGMALMOSUB10X",
-   "availableQuantity": 3,
+   "availableQuantity": 2,
    "lowestPrice": "2.999,-"
   },
   "variants": [
@@ -166,13 +166,14 @@
     "productCode": "ARGMALMOSUB10BK",
     "ean": "5706957016143",
     "priceDetails": {
-     "priceValueId": 905790,
+     "priceValueId": 1315085,
      "price": 3499,
      "priceFormatted": "3.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3499
+     "unitPrice": 3499,
+     "unitPriceBefore": 2699
     },
     "techSpecs": [
      {
@@ -212,7 +213,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 704,
+     "availableQuantity": 686,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -276,13 +277,14 @@
     "productCode": "ARGMALMOSUB10WA",
     "ean": "5706957016150",
     "priceDetails": {
-     "priceValueId": 905802,
+     "priceValueId": 1315097,
      "price": 3499,
      "priceFormatted": "3.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3499
+     "unitPrice": 3499,
+     "unitPriceBefore": 2699
     },
     "techSpecs": [
      {
@@ -326,7 +328,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 284,
+     "availableQuantity": 265,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -381,13 +383,14 @@
     "productCode": "ARGMALMOSUB10WH",
     "ean": "5706957016167",
     "priceDetails": {
-     "priceValueId": 905810,
+     "priceValueId": 1315109,
      "price": 3499,
      "priceFormatted": "3.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3499
+     "unitPrice": 3499,
+     "unitPriceBefore": 2699
     },
     "techSpecs": [
      {
@@ -427,7 +430,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 397,
+     "availableQuantity": 396,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -473,6 +476,9 @@
     "price": {
      "price": 5698,
      "priceFormatted": "5.698,-",
+     "priceBefore": 6298,
+     "priceBeforeFormatted": "6.298,-",
+     "priceSavingsFormatted": "600,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
@@ -480,8 +486,48 @@
      "unitPriceBefore": 6298
     },
     "image": "https://images.hifiklubben.com/image/e90c3150-7fde-48d2-abd4-960d570aa695",
+    "ribbons": [
+     {
+      "text": "Spar 10%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "title": "Argon Audio FENRIS A4 + MALMO 10\"",
     "url": "/fenris-bass10/"
+   },
+   {
+    "modelType": "Stereosystem til TV",
+    "price": {
+     "price": 6198,
+     "priceFormatted": "6.198,-",
+     "priceBefore": 6798,
+     "priceBeforeFormatted": "6.798,-",
+     "priceSavingsFormatted": "600,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 6198,
+     "unitPriceBefore": 6798
+    },
+    "image": "https://images.hifiklubben.com/image/5157b1fc-c701-4fdf-8186-975e3013f294",
+    "ribbons": [
+     {
+      "text": "Spar 9%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
+    "title": "FENRIS A5 + MALMO SUB 10",
+    "url": "/argfenrisa5-argmalmosub10/"
    },
    {
     "modelType": "Hjemmebio-system",
@@ -497,21 +543,6 @@
     "image": "https://images.hifiklubben.com/image/28df3ef5-679b-41ae-b038-c4b2ecc19ed8",
     "title": "Forus 55 Surround",
     "url": "/argon-audio-forus55-surround/"
-   },
-   {
-    "modelType": "Stereosystem til TV",
-    "price": {
-     "price": 6198,
-     "priceFormatted": "6.198,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 6198,
-     "unitPriceBefore": 6798
-    },
-    "image": "https://images.hifiklubben.com/image/5157b1fc-c701-4fdf-8186-975e3013f294",
-    "title": "FENRIS A5 + MALMO SUB 10",
-    "url": "/argfenrisa5-argmalmosub10/"
    },
    {
     "modelType": "Gulvhøjtaler – Aktive",
@@ -561,68 +592,76 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Malmö Sub 10 leverer varm, dyb og slagkraftig bas med imponerende kraft til film, spil og musik, så højttalersystemer lyder fyldigere og mere medrivende. Integrationen er som regel enkel, og det kompakte, flotte kabinet giver meget for pengene, selv om niveau og placering kræver omhyggelig justering. Nogle lyttere synes, at bassen er mindre præcis eller mangler den ultimative dybde, mens automatisk standby og manglen på en dedikeret LFE-indgang er tilbagevendende irritationsmomenter.",
+   "summary": "Argon Audio Malmö Sub 10 roses bredt for at tilføre dyb, varm og kraftfuld bas, som løfter musik, film og gaming markant. Den kompakte subwoofer passer godt ind i mange højttalersystemer, giver meget for pengene og kan fylde både små og store rum, men kræver ofte omhyggelig justering. En mindre del af anmeldelserne nævner blød eller mudret bas, manglende dybde, manglende kabler og en upraktisk standby-funktion.",
    "headlines": {
-    "deep, powerful bass adds impact": {
-     "sentimentAnalysis": "Subwooferen roses bredt for dyb, fyldig og rumfyldende bas med mærkbart tryk.",
-     "simpleTitle": "Dyb og kraftfuld bas giver mere effekt",
+    "deep, powerful bass": {
+     "sentimentAnalysis": "Anmeldelserne beskriver bassen som dyb, fyldig, kraftfuld og fysisk mærkbar, især til film og musik.",
+     "simpleTitle": "Dyb og kraftfuld bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "3481d493-c2f4-412c-86cf-edb8f9bfe8a8"
+     "key": "deep_powerful_bass",
+     "groupId": "fbb4f89b-64e0-414b-b52c-0cf20cb1f984"
     },
-    "a strong complement for music and cinema systems": {
-     "sentimentAnalysis": "Anmeldelserne beskriver subwooferen som en meget effektiv udvidelse af eksisterende højttalersystemer, især til film og musik.",
-     "simpleTitle": "Et stærkt supplement til musik- og filmanlæg",
+    "a strong upgrade for existing speakers": {
+     "sentimentAnalysis": "Subwooferen beskrives ofte som en komplettering og markant opgradering af eksisterende stereo-, hjemmebio- og surroundsystemer.",
+     "simpleTitle": "En markant opgradering af eksisterende højttalere",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "3481d493-c2f4-412c-86cf-edb8f9bfe8a8"
+     "key": "speaker_upgrade",
+     "groupId": "fbb4f89b-64e0-414b-b52c-0cf20cb1f984"
     },
-    "easy integration, but placement and adjustment matter": {
-     "sentimentAnalysis": "Opsætningen er som regel enkel og fleksibel, men omhyggelig placering, justering eller kabling kan forbedre resultatet mærkbart.",
-     "simpleTitle": "Nem integration, men placering og justering er vigtig",
+    "easy integration and adjustment": {
+     "sentimentAnalysis": "Mange ejere fremhæver enkel tilslutning, fleksible justeringer og vellykket integration med mange forskellige højttaler- og forstærkersystemer.",
+     "simpleTitle": "Nem integration og justering",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "79bc27c9-2080-4dab-80ce-0828270fa35a"
+     "key": "easy_integration",
+     "groupId": "e46e5be3-88ef-4995-8ad9-5fc91d6eb1d9"
     },
-    "auto-standby timing is inconsistent": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at automatisk standby aktiveres for tidligt, for sent eller med hørbar støj, især ved lav lydstyrke.",
-     "simpleTitle": "Tidspunktet for automatisk standby er ustabilt",
+    "bass can become loose or muddy": {
+     "sentimentAnalysis": "Flere anmeldelser oplever bassen som mindre præcis, blød, mudret eller uden tilstrækkelig dybde, især ved høj lydstyrke eller musiklytning.",
+     "simpleTitle": "Bassen kan blive blød eller mudret",
      "bias": "negative",
-     "key": "standby",
-     "groupId": "39734322-48c4-462e-b036-88d93f9b2481"
+     "key": "bass_precision_limits",
+     "groupId": "fbb4f89b-64e0-414b-b52c-0cf20cb1f984"
     },
-    "bass can become loose or lack ultimate depth": {
-     "sentimentAnalysis": "En mindre gruppe anmeldelser kritiserer bassen for at være løs, mudret eller mangle den dybeste udstrækning, især ved højt niveau eller primært musikbrug.",
-     "simpleTitle": "Bassen kan blive løs eller mangle den dybeste dybde",
+    "standby behaviour and missing cables are frustrating": {
+     "sentimentAnalysis": "Kritiske anmeldelser nævner forsinket eller for tidlig standby-aktivering, hørbare klik, manglende subwooferkabler og behov for splittere eller andre kabler.",
+     "simpleTitle": "Standby-funktion og manglende kabler er frustrerende",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "3481d493-c2f4-412c-86cf-edb8f9bfe8a8"
+     "key": "standby_cables",
+     "groupId": "e46e5be3-88ef-4995-8ad9-5fc91d6eb1d9"
     }
    },
    "grouping": {
-    "3481d493-c2f4-412c-86cf-edb8f9bfe8a8": {
+    "fbb4f89b-64e0-414b-b52c-0cf20cb1f984": {
      "title": "Lydkvalitet",
-     "id": "3481d493-c2f4-412c-86cf-edb8f9bfe8a8",
+     "id": "fbb4f89b-64e0-414b-b52c-0cf20cb1f984",
      "references": [
-      "fc9f9123-5bd2-47c0-a95a-806723e6e55f",
+      "683ed299-97b5-4037-b79b-8a898881346d",
+      "743bc5b6-74a0-4519-bc7a-8d16fd9b3a89",
       "fd5535a8-5b24-46f4-9450-d8b7aa9db591",
       "c04f105a-4efa-4a15-bf6f-6b8bd1e30f0a",
       "db9e048d-1e85-42ed-90ca-715ab7ab6af8",
       "8670fc50-f9bc-4b1f-8d39-bfb4c1e381dc",
       "6bf4078a-1ab7-4cce-b881-377bc05e6a43",
       "6aa542fb-98f4-4e42-b30b-557851e2fffd",
+      "77b69273-b29a-419e-9480-cc079bc39692",
+      "6d35eade-e3d1-4713-9e3c-e35ec9544bf3",
       "4c91c8af-98e5-461c-9505-e41049087513",
       "570072bb-ccd4-4188-817e-15ae927e65fe",
       "d38483fe-759a-43f2-9e61-e464908520e1",
       "293a81ea-3d03-482d-beb8-bc945b2645c7",
+      "57d6b252-3ab0-4b78-a5ea-0423f15086c0",
       "65e3a493-984a-4dee-ba10-6e3afa415964",
       "f0fb316a-d5fb-4264-ad75-6b25ec97361c",
+      "9d06dcf1-bccc-4e20-8028-29c31b952c2f",
       "93dfbb7a-6d96-4856-95f4-9c2e9656e193",
       "bd1c14ea-27fb-43b6-85e1-5f6218a1dbf6",
+      "609cd1d1-16eb-46b8-8d9a-be63b08e3797",
       "0f2abc8d-3b37-429b-af82-d81aefb21b22",
       "e75bb66b-4670-4ed2-9bf8-366cb9930485",
+      "4f02b724-daeb-4d8e-ae80-9bf1c919b892",
       "8a5102be-57d5-4f59-a296-44be17085228",
       "af8d4fa5-1843-4f88-b3a5-1d7784e7f6c0",
+      "734a1711-ed00-4254-b860-a2f93f623107",
       "882d477b-9c83-48da-b96e-daa1fcc75463",
       "110be86a-75b0-4e72-9efb-6a9923e45995",
       "ce1d1789-5690-44c2-bf90-ab085201c5b2",
@@ -636,35 +675,49 @@
       "eecdaed2-abb8-409a-b6c9-6eb5f087283f",
       "c1cad5f4-9f55-40b8-9b56-958f4796bf0a",
       "5758d82c-e897-4fef-bddc-31f81a28ad8c",
-      "6043a139-901f-490c-870f-9bd7922cc8f3",
       "a5e32432-ebeb-4fc7-93b7-6578cd2f9216",
+      "44e06d48-cb14-4898-8e72-4bad987986b9",
+      "00ba996e-19e8-4e71-a2b4-75c650339a03",
       "375eb3ad-d264-4dfb-905e-1bda66d73525",
-      "555b9fc1-f9a8-40ea-8a6d-cb6358c22a0b",
       "529b1e1d-8463-4176-99ce-6f68af1d2fcf",
       "faef8bdf-6431-41e8-82e3-c32c329398a8",
       "2ff44960-6ac4-4c6c-9427-cad09ebf14c7",
       "cc65fc9c-f327-4c7e-9670-100ea2d7d2c6",
+      "5d7d798f-a10d-4882-9ad0-0baaab4a4bd0",
+      "2b07e8cb-b61d-4707-94ae-e308fd422bf3",
       "d8e6fcbd-619a-4b23-b6e6-a29e8088a7cb",
       "43870474-2264-48f6-8448-3758d49c4511",
+      "5e77949f-45e7-4a13-aa8a-83ae4876d836",
       "983e0c09-5eff-4ad2-aca8-6efd414b3dc3",
+      "b2b58844-3e2e-4822-baf6-136e9589fb2b",
       "8c0e4337-2187-45fb-8b53-ecc9f56de0d3",
+      "c5ee3069-3b75-402a-91cd-50f5051f778a",
       "9f0cec60-8701-4c21-8b9a-1cc04d92fa02",
       "9f0ca924-552c-4543-aeb1-1ff90f8591b0",
       "5cd6ae13-6405-4841-952a-d91f29311ab3",
+      "7aacac4f-7e77-4812-a26f-fe3baff62d25",
       "1da9d7f9-450b-456b-950b-77bec44bf88c",
+      "a2772a1f-bf37-4ff8-8b13-78697f7d8ae3",
+      "eca2262e-61a6-49bc-8b88-7b8f0d2db59c",
       "bd787cc8-c858-4981-be77-ca758ae42d50",
       "b7b18d4b-2b44-4309-95a3-ea7759d29cac",
+      "ed781da3-c5fe-4918-b7d9-a9dca901ecb3",
+      "169dfc47-061f-446f-b13e-7a2208233267",
       "11f76fea-71e2-4276-bca1-5d5f3382d1ee",
       "9dfa2689-acf7-43e3-bc33-35de4340d85b",
+      "1d4e1d10-b416-471d-9231-9a43abdf3891",
       "b8a7fbdd-cc09-4d6e-ad36-5e2f84641607",
       "4608b816-8002-4100-8018-d9e77e93dc55",
       "9a46f864-5cb3-4c6c-9886-2e28725ee857",
       "b23e0d62-d6d0-4212-aa52-cdb92e1d7167",
+      "65d802c9-780b-4e6a-8ae2-e36e16a2f2ce",
       "b3957364-77b0-4015-890f-fc86a16dc6f9",
       "833ebe2a-f00e-4b5b-932b-6a7bd6f3edbc",
+      "cb12f195-a8b3-4f37-9721-2fa3a76c0311",
       "a28e5b31-5af1-459f-969e-bcb7ffc8097c",
       "82a4ba4a-5494-4d75-a290-aaf143e9df09",
       "4ad21429-3e7a-4f16-912e-0da62da66190",
+      "6edf228d-e2b7-43b1-b2fe-fbc902defec7",
       "72da8d52-c682-4bbf-91f6-d65b892fc786",
       "6aff51e6-b7ee-46f5-9f17-6cec888df486",
       "d7403dfd-d88f-44df-a1b0-fa787264a56e",
@@ -675,62 +728,44 @@
       "981c5dc7-36f5-46c7-9a5e-95e03f835e4b",
       "84c7d583-3f2b-4147-8380-ac0b3dd953f5",
       "47f61830-74a1-4cdd-b258-32a6851f27dc",
-      "8641b386-5659-406f-871c-967fd8746f4f",
-      "5d7d798f-a10d-4882-9ad0-0baaab4a4bd0",
-      "4f9d5f5e-50e4-472c-895f-ae8ff7655bbc",
-      "26ded350-08cc-4681-99c9-1732c4bfcf20",
-      "3868db34-c333-4c09-84f4-a39a90de594f"
+      "8641b386-5659-406f-871c-967fd8746f4f"
      ]
     },
-    "79bc27c9-2080-4dab-80ce-0828270fa35a": {
+    "e46e5be3-88ef-4995-8ad9-5fc91d6eb1d9": {
      "title": "Opsætning og integration",
-     "id": "79bc27c9-2080-4dab-80ce-0828270fa35a",
+     "id": "e46e5be3-88ef-4995-8ad9-5fc91d6eb1d9",
      "references": [
       "fd5535a8-5b24-46f4-9450-d8b7aa9db591",
       "1a8118ad-54e3-4321-b091-d1e72116eba0",
-      "db9e048d-1e85-42ed-90ca-715ab7ab6af8",
       "04abde67-da0c-49ed-ab12-deaedebe10c3",
       "6bf4078a-1ab7-4cce-b881-377bc05e6a43",
-      "77b69273-b29a-419e-9480-cc079bc39692",
+      "dbbae71d-ed10-4ab2-a6f8-4ed3e84c75d5",
       "f960c71b-1805-48d8-b301-4d4ebe68735d",
       "210fbc0d-c18d-46a3-ba86-c9cdd9696499",
       "36121fa1-9ddb-4301-bb25-560eff7a047b",
-      "970b3e13-a67e-4a4a-820b-5954196ddb25",
+      "a5e32432-ebeb-4fc7-93b7-6578cd2f9216",
       "b2b58844-3e2e-4822-baf6-136e9589fb2b",
-      "a28e5b31-5af1-459f-969e-bcb7ffc8097c",
-      "47f61830-74a1-4cdd-b258-32a6851f27dc",
+      "375eb3ad-d264-4dfb-905e-1bda66d73525",
       "f1a99cee-a37f-45ba-a843-9285690d1a0c",
       "3a528277-c18f-4cd7-84a9-2565f13bb052",
+      "47f61830-74a1-4cdd-b258-32a6851f27dc",
+      "970b3e13-a67e-4a4a-820b-5954196ddb25",
       "6edf228d-e2b7-43b1-b2fe-fbc902defec7",
-      "169dfc47-061f-446f-b13e-7a2208233267",
-      "a5e32432-ebeb-4fc7-93b7-6578cd2f9216",
-      "d8e6fcbd-619a-4b23-b6e6-a29e8088a7cb",
-      "375eb3ad-d264-4dfb-905e-1bda66d73525"
-     ]
-    },
-    "39734322-48c4-462e-b036-88d93f9b2481": {
-     "title": "Standby-funktion",
-     "id": "39734322-48c4-462e-b036-88d93f9b2481",
-     "references": [
-      "fb2e50d1-a99a-45c9-9b26-148a2b959add",
-      "dbbae71d-ed10-4ab2-a6f8-4ed3e84c75d5",
-      "b82ba070-c695-4f59-beaa-efc49b4af9c8",
       "e15af1da-f3d6-4496-928b-a347e8526dea",
       "d0556d64-edd2-4854-8dca-6d59d2e6eb31",
-      "6edf228d-e2b7-43b1-b2fe-fbc902defec7",
-      "3a528277-c18f-4cd7-84a9-2565f13bb052"
+      "bd787cc8-c858-4981-be77-ca758ae42d50"
      ]
     }
    },
-   "rating": 4.71062271062271,
-   "count": 273,
-   "reviewCount": 128,
+   "rating": 4.71326164874552,
+   "count": 279,
+   "reviewCount": 132,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 7,
-    "4": 55,
-    "5": 208
+    "4": 56,
+    "5": 213
    }
   },
   "brandName": "Argon Audio",
