@@ -142,6 +142,17 @@
   "bundle": {
    "name": "Argon Audio FENRIS A5 + MALMO SUB 10 Stereosystem til TV",
    "code": "ARGFENRISA5-ARGMALMOSUB10",
+   "ribbons": [
+    {
+     "text": "Spar 9%",
+     "ribbonType": "discount",
+     "link": {
+      "title": "",
+      "target": "_blank",
+      "kind": "LinkInfo"
+     }
+    }
+   ],
    "images": [
     {
      "url": "https://images.hifiklubben.com/image/5157b1fc-c701-4fdf-8186-975e3013f294"
@@ -170,6 +181,9 @@
    "priceDetails": {
     "price": 6198,
     "priceFormatted": "6.198,-",
+    "priceBefore": 6798,
+    "priceBeforeFormatted": "6.798,-",
+    "priceSavingsFormatted": "600,-",
     "salesUnit": "System",
     "rawSalesUnit": "system",
     "salesQuantity": 1,
@@ -197,7 +211,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 313,
+        "availableQuantity": 272,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.699,-",
@@ -242,7 +256,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 266,
+        "availableQuantity": 205,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.699,-",
@@ -262,11 +276,10 @@
         "productCode": "ARGFENRISA5BK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager onsdag den 16. december",
+        "deliveryDate": "2026-12-16T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 24,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "2.699,-",
        "priceRaw": 2699,
@@ -288,7 +301,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 175,
+        "availableQuantity": 133,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.699,-",
@@ -309,7 +322,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 219,
+        "availableQuantity": 181,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.699,-",
@@ -321,165 +334,121 @@
      ],
      "parentProductCode": "ARGFENRISA5",
      "reviews": {
-      "summary": "Argon Audio Fenris A5 leverer varm, slagkraftig og imponerende rummelig lyd fra et kompakt aktivt højttalersystem med klare detaljer, tilfredsstillende bas og rigelig effekt til de fleste rum. TV-lyd, vinyl og Bluetooth roses gennemgående, mens HDMI ARC, phono og flere indgange gør systemet alsidigt og nemt at bruge. Bassen kan være kraftig eller utilstrækkelig afhængigt af rum og smag, og enkelte oplever forvrængning, støj eller forbindelsesproblemer, men den samlede værdi for pengene er fremragende.",
+      "summary": "Argon Audio Fenris A5 leverer varm, slagkraftig og overraskende rummelig lyd fra et kompakt aktivt højttalersystem med klare detaljer, overbevisende bas og rigelig effekt til musik, TV og gaming. Det stærke forhold mellem pris og kvalitet, det attraktive design og de mange tilslutninger gør systemet til et overbevisende alternativ til soundbarer og større hi-fi-anlæg. Der kan mangle dybbas i større rum, mens enkelte ejere oplever for kraftig bas, baggrundsstøj, automatisk slukning eller problemer med Bluetooth og TV-forbindelse.",
       "headlines": {
        "clear, detailed and powerful sound": {
-        "sentimentAnalysis": "Anmeldelserne roser ofte detaljering, klarhed, kontrol og den fyldige, engagerende lyd fra de kompakte kabinetter.",
+        "sentimentAnalysis": "Anmeldelserne fremhæver ofte den klare, detaljerede, kontrollerede og rummelige lyd, især set i forhold til den kompakte størrelse og prisen.",
         "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
         "bias": "positive",
         "key": "sound",
-        "groupId": "d0be75f6-6a18-4eda-ac9b-dacbf779e840"
+        "groupId": "72e5626e-1783-4e08-a8f1-eb35aa2001ef"
        },
-       "excellent TV alternative to a soundbar": {
-        "sentimentAnalysis": "Højttalerne opfattes bredt som en markant forbedring i forhold til TV-lyd og som et mere musikalsk og attraktivt alternativ til mange soundbars.",
-        "simpleTitle": "Fremragende TV-alternativ til en soundbar",
+       "a strong TV and soundbar alternative": {
+        "sentimentAnalysis": "TV-ejere oplever ofte en markant forbedring i forhold til TV-højttalere og soundbarer, mens HDMI ARC, Bluetooth og flere indgange gør den daglige brug alsidig.",
+        "simpleTitle": "Et stærkt alternativ til TV og soundbar",
         "bias": "positive",
         "key": "tv",
-        "groupId": "6fa22311-853c-4e43-9ef5-c37a4a16ceef"
+        "groupId": "600312a2-c3d0-45df-95ca-537d3ce584af"
        },
-       "simple setup and versatile connections": {
-        "sentimentAnalysis": "Phono, HDMI ARC, Bluetooth og andre indgange beskrives ofte som praktiske, stabile og nemme at bruge, og plug-and-play-opsætningen roses.",
-        "simpleTitle": "Nem opsætning og alsidige tilslutninger",
-        "bias": "positive",
-        "key": "connectivity",
-        "groupId": "e7f39538-caef-43c1-be09-05e97c45be21"
-       },
-       "surprisingly deep bass for the size": {
-        "sentimentAnalysis": "Mange anmeldelser oplever en usædvanligt fyldig og dyb bas for så små højttalere, ofte uden behov for subwoofer i mindre rum.",
-        "simpleTitle": "Overraskende dyb bas i størrelsen",
+       "surprisingly full bass for the size": {
+        "sentimentAnalysis": "Mange ejere beskriver bassen som dyb, fyldig og slagkraftig i de kompakte kabinetter, og til normal lytning er der ofte ikke behov for en subwoofer.",
+        "simpleTitle": "Overraskende fyldig bas i forhold til størrelsen",
         "bias": "positive",
         "key": "bass",
-        "groupId": "01212e65-6006-48e8-9a4d-afce6498f86d"
+        "groupId": "e69fd374-aa8d-499a-88c2-0b2857d16748"
        },
-       "some systems need a subwoofer for deeper bass": {
-        "sentimentAnalysis": "Til store rum, fester eller basrig musik anbefaler flere anmeldelser en subwoofer for dybere frekvenser og mere tryk.",
-        "simpleTitle": "Nogle systemer har brug for en subwoofer til dybere bas",
+       "some systems need a subwoofer in larger rooms": {
+        "sentimentAnalysis": "Flere anmeldelser fortæller, at dybere, rumfyldende bas og højere lydtryk bliver markant bedre med en separat subwoofer, især i større rum samt til film og musik.",
+        "simpleTitle": "Større rum kan have brug for en subwoofer",
         "bias": "negative",
         "key": "bass",
-        "groupId": "01212e65-6006-48e8-9a4d-afce6498f86d"
-       },
-       "a few reports of distortion, noise or connection issues": {
-        "sentimentAnalysis": "En minoritet oplever forvrængning ved højere lydstyrke, baggrundsstøj, kraftige basvibrationer eller ustabile Bluetooth- og TV-forbindelser.",
-        "simpleTitle": "Enkelte rapporter om forvrængning, støj eller forbindelsesproblemer",
-        "bias": "negative",
-        "key": "sound",
-        "groupId": "d0be75f6-6a18-4eda-ac9b-dacbf779e840"
+        "groupId": "e69fd374-aa8d-499a-88c2-0b2857d16748"
        }
       },
       "grouping": {
-       "d0be75f6-6a18-4eda-ac9b-dacbf779e840": {
+       "72e5626e-1783-4e08-a8f1-eb35aa2001ef": {
         "title": "Lydkvalitet",
-        "id": "d0be75f6-6a18-4eda-ac9b-dacbf779e840",
+        "id": "72e5626e-1783-4e08-a8f1-eb35aa2001ef",
         "references": [
          "32e0927e-1ecf-4ef2-bfd7-d7ebb2633805",
          "0688ce56-3fc9-4717-af0e-93074bede996",
          "6596c13d-52ab-4f24-afe2-b500dfa52472",
-         "ad70691e-6656-4b1e-8feb-d3f668fbf2b4",
-         "987dd5fd-4659-4610-b31c-aa1bb1c5b14a",
-         "f6292ce0-5ef2-49a8-babb-e35b4ee21adb",
          "95df8300-1a8b-4735-8250-cb67b927c599",
          "8d3cc644-f612-45ce-a785-9c79d70b3489",
+         "987dd5fd-4659-4610-b31c-aa1bb1c5b14a",
+         "f6292ce0-5ef2-49a8-babb-e35b4ee21adb",
+         "99166bdb-3a75-409f-9976-33254909cc27",
+         "3566ead4-2787-4dbf-bd99-cc4c5cd72693",
+         "b293820a-b1d5-45a3-99bd-e73e8780c8c9",
          "ff856596-5a10-4ea2-bff3-15461999b8c5",
          "701ee623-0ec9-4d2f-8ee5-0f6390a1444e",
          "2741429d-771f-4123-8c68-31f40f704bc2",
          "5748a498-fe18-4220-81da-6821660e6484",
-         "fa01f823-3a23-4ec0-b833-cfde94452552",
+         "b2564fcd-21b0-4cb4-916a-63f34c9dc0e6",
          "9e01b790-ddb2-46d0-8269-4e0bfef3e39c",
-         "10686aa1-1a64-4272-bbea-684034750b64",
+         "fa01f823-3a23-4ec0-b833-cfde94452552",
          "2c8259fb-6792-4936-9022-ea494f730534",
-         "097569b9-e8dc-45ac-9d12-1c8925b0a24a",
          "410deafb-5a99-4021-8a9a-b8c7d98e3f3e",
-         "bf4c7b5f-6799-4521-9c67-a3a886d59859",
-         "c8a88af7-20e5-46e3-9b98-3966886959b6",
-         "d55dc9a4-66d8-4986-b512-213e6e7ca965",
-         "b6a1e9e8-b55a-4633-b46f-0945a6a91cd9",
-         "0f0a1b27-7832-4e4c-862b-de0240f6bd86",
+         "bc2cfe29-2295-4938-827b-5d00eae7c650",
+         "dfae9bfb-ad10-4fbb-a41b-4e209e6cc307",
+         "097569b9-e8dc-45ac-9d12-1c8925b0a24a",
          "62ae3d02-88c2-4041-b0d3-81ffec6df4be",
-         "e11513cf-b344-4953-980d-0a9d511fc82a"
+         "c7029908-9fa9-472a-a5e9-2f05e0a6eec6",
+         "d55dc9a4-66d8-4986-b512-213e6e7ca965"
         ]
        },
-       "01212e65-6006-48e8-9a4d-afce6498f86d": {
-        "title": "Bas",
-        "id": "01212e65-6006-48e8-9a4d-afce6498f86d",
+       "e69fd374-aa8d-499a-88c2-0b2857d16748": {
+        "title": "Basgengivelse",
+        "id": "e69fd374-aa8d-499a-88c2-0b2857d16748",
         "references": [
          "ad70691e-6656-4b1e-8feb-d3f668fbf2b4",
-         "95df8300-1a8b-4735-8250-cb67b927c599",
          "8d3cc644-f612-45ce-a785-9c79d70b3489",
+         "95df8300-1a8b-4735-8250-cb67b927c599",
          "99166bdb-3a75-409f-9976-33254909cc27",
          "3566ead4-2787-4dbf-bd99-cc4c5cd72693",
          "cbd20fb5-566f-4098-80f8-09fb99f574f4",
          "00780542-acdf-43e8-9608-e4696229e12f",
-         "9e01b790-ddb2-46d0-8269-4e0bfef3e39c",
          "fa01f823-3a23-4ec0-b833-cfde94452552",
          "f200f4b9-7a0c-483a-9173-4abeb2dc56cd",
          "2627f054-6a4f-456b-89d0-2ba1b10b2c9f",
          "9bb4e9d7-aba8-4e9a-a73b-eb286ca8b56b",
-         "bc2cfe29-2295-4938-827b-5d00eae7c650",
+         "097b4f17-88fe-455d-84a0-777963e17f3b",
          "e11513cf-b344-4953-980d-0a9d511fc82a",
-         "4fe22320-cf56-44a0-a70c-100fd2e1cdb6",
-         "c625e688-6778-4fb2-8a9b-9a8406d37334",
          "31f67801-f753-4036-b83b-aa17a710ab78",
-         "c7029908-9fa9-472a-a5e9-2f05e0a6eec6",
-         "6d9df4cc-c655-48f1-bc0e-f5cd112b8f91",
-         "51caa473-b395-4594-97fb-e7327d3ff861",
+         "c625e688-6778-4fb2-8a9b-9a8406d37334",
+         "a95dc897-4dc5-4da1-856f-e1a74d9c7c6b",
+         "fe559b69-91ad-4266-b679-f61d182c9779",
          "b116e418-08ae-4b3f-9e53-5d425bf9e34e",
-         "1ca4fbac-9d5d-4068-b2df-28f5110d2e4c",
-         "a787c9fe-3a6d-4e90-9a3c-0559e7ae1189",
-         "8559dedc-0412-444e-b347-2f724c7114ed"
+         "51caa473-b395-4594-97fb-e7327d3ff861",
+         "d983eb44-1314-4b37-bada-fcb80aaef829",
+         "4889b377-f9d2-49cf-9605-1f75100c37a4",
+         "4f4fa4388-6fae-41c4-8222-426fb4ac9c76"
         ]
        },
-       "e7f39538-caef-43c1-be09-05e97c45be21": {
-        "title": "Tilslutning og opsætning",
-        "id": "e7f39538-caef-43c1-be09-05e97c45be21",
-        "references": [
-         "3b712508-5ae4-44da-bcbe-ea0b2136208f",
-         "170f0f6e-3f06-49ec-9bba-fd2ad3e3cce4",
-         "7c5ed70d-5aad-4627-b72e-bebb8628e59f",
-         "2d11e646-063d-444d-bbeb-bcc066a9f71a",
-         "3f3da222-86d2-455c-a43e-f2e763a6cc8d",
-         "47328c0a-05b5-4008-9716-3a275bbc5de9",
-         "96b0ef05-24b9-4ee6-9b43-30ea4e111e9b",
-         "0af4019d-7e6f-4d35-9d3d-170cc582ac3b",
-         "0391bb98-84b4-410b-a7e9-05c7065da40a",
-         "1422dfac-9fd0-4649-a9b5-48c90acb5045",
-         "85a41abc-15a3-498f-9f19-9431e97cfedf",
-         "dc16e20b-b0ee-43c3-bae8-7b0766689010",
-         "0fe61df1-5f77-45f1-a0dc-aa9065bf6ef9",
-         "1832ad13-9c96-446e-b7a2-91847484361d",
-         "18721ce8-9859-42df-9f85-a20ff18bb32b",
-         "441c68e8-b78b-4d70-81f7-91e13d3cecbd",
-         "c1072d72-997b-4557-9e49-f742a2b59cef",
-         "e1e2c887-2424-4007-b381-e8d685fe0781",
-         "31505c84-e92b-4ef9-af93-5626dbc56d54",
-         "1e6b4847-b79a-41f8-bc1e-6b1d62574a0e",
-         "7e6dffb8-624b-46ce-9b2b-9d51826bdab4",
-         "a6461fcf-88df-4b83-9c07-cf1786ea04f7"
-        ]
-       },
-       "6fa22311-853c-4e43-9ef5-c37a4a16ceef": {
-        "title": "TV- og mediebrug",
-        "id": "6fa22311-853c-4e43-9ef5-c37a4a16ceef",
+       "600312a2-c3d0-45df-95ca-537d3ce584af": {
+        "title": "TV og tilslutning",
+        "id": "600312a2-c3d0-45df-95ca-537d3ce584af",
         "references": [
          "959a54a6-2769-4290-a194-a5ebc4847d81",
-         "193ad911-fb90-4485-81af-15d0475a8e43",
-         "3f3da222-86d2-455c-a43e-f2e763a6cc8d",
+         "3b712508-5ae4-44da-bcbe-ea0b2136208f",
          "1085c7a1-c906-4b15-a4d5-aa6312c93bf0",
+         "3f3da222-86d2-455c-a43e-f2e763a6cc8d",
+         "2d11e646-063d-444d-bbeb-bcc066a9f71a",
+         "7c5ed70d-5aad-4627-b72e-bebb8628e59f",
          "1d2458dd-185c-491e-bc8b-d204dc76bbca",
          "e7807526-eab4-4971-9c38-ef7ced59240f",
+         "59cc9000-a575-488a-bf07-148c1c8efe82",
+         "e732526e-cc83-4e9e-ab0d-d1053ebe2284",
+         "de19af96-88a9-4869-93fc-f8d3e70c9586",
          "eb0c8602-2793-4a62-9881-ed0fcf11bde6",
-         "85af4b01-64a1-476e-91ab-a12720c7aff1",
-         "f81a8b2c-3b71-416a-8f15-130ca88b16fd",
-         "250a949a-ef69-445f-965f-bf94b9478e01",
-         "1b09e0ca-214e-4c42-bf37-cab32a1a1fbc",
+         "47328c0a-05b5-4008-9716-3a275bbc5de9",
+         "e68324ba-e583-40dd-9507-46767d694d6f",
+         "94091462-57d5-4b0e-be18-ab26f6eabf98",
          "c1072d72-997b-4557-9e49-f742a2b59cef",
-         "56625668-c237-438f-beea-e94229fbd3de",
-         "c993e2ef-f9ba-4aaf-9ced-a3304e10fd95",
+         "18721ce8-9859-42df-9f85-a20ff18bb32b",
          "2c5ba670-757e-4b62-b3da-001c108963b3",
-         "882d430e-e754-4209-971a-7fa34a5f7f15",
-         "98d5ec97-cfe0-45fb-8bcb-a577de60ecc2",
-         "65882dfb-b1c8-4ee5-8bc7-e6b46139a4af",
-         "78f7dc52-f0b0-45c7-a61f-a672f545a722",
-         "5a410407-6707-4b34-8f2f-1909c9af94b7"
+         "5a410407-6707-4b34-8f2f-1909c9af94b7",
+         "8530dc74-654e-439f-a33e-17501c704d3a"
         ]
        }
       },
@@ -515,7 +484,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 706,
+        "availableQuantity": 687,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.499,-",
@@ -538,7 +507,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 288,
+        "availableQuantity": 266,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.499,-",
@@ -561,7 +530,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 397,
+        "availableQuantity": 396,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.499,-",
@@ -585,15 +554,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.69826707441386,
-   "count": 981,
-   "reviewCount": 463,
+   "rating": 4.69908814589666,
+   "count": 987,
+   "reviewCount": 467,
    "distribution": {
     "1": 10,
     "2": 7,
     "3": 33,
-    "4": 169,
-    "5": 762
+    "4": 170,
+    "5": 767
    }
   },
   "boxContent": [],

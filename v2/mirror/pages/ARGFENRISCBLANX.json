@@ -55,13 +55,14 @@
     "productCode": "ARGFENRISCBLAN3MBK",
     "ean": "5706957014927",
     "priceDetails": {
-     "priceValueId": 962115,
-     "price": 149,
-     "priceFormatted": "149,-",
+     "priceValueId": 1313860,
+     "price": 99,
+     "priceFormatted": "99,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 149
+     "unitPrice": 99,
+     "unitPriceBefore": 99
     },
     "techSpecs": [
      {
@@ -111,7 +112,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 105,
+     "availableQuantity": 99,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -132,15 +133,16 @@
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "productCode": "ARGFENRISCBLAN6MBK",
-    "ean": "5706957014934",
+    "ean": "5706957014415",
     "priceDetails": {
-     "priceValueId": 962118,
-     "price": 199,
-     "priceFormatted": "199,-",
+     "priceValueId": 1313862,
+     "price": 149,
+     "priceFormatted": "149,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 199
+     "unitPrice": 149,
+     "unitPriceBefore": 149
     },
     "techSpecs": [
      {
@@ -189,8 +191,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 204,
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 186,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -213,13 +215,14 @@
     "productCode": "ARGFENRISCBLAN10MBK",
     "ean": "5706957014941",
     "priceDetails": {
-     "priceValueId": 962112,
-     "price": 299,
-     "priceFormatted": "299,-",
+     "priceValueId": 1313838,
+     "price": 249,
+     "priceFormatted": "249,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 299
+     "unitPrice": 249,
+     "unitPriceBefore": 249
     },
     "techSpecs": [
      {
@@ -268,8 +271,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 7,
-     "availableQuantity": 96,
+     "numberOfStoresExperience": 6,
+     "availableQuantity": 91,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -291,81 +294,82 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGFENRISCBLANX er et vellavet og praktisk kabel, der leverer klar og behagelig lyd til en fair pris. Fleksible kabellængder, enkel betjening og hurtig levering giver ekstra bekvemmelighed i hverdagen. Helhedsindtrykket er varmt, fyldigt og pålideligt tilfredsstillende.",
+   "summary": "ARGFENRISCBLANX får ros for solid kvalitet, klar lyd og pålidelig kabelydelse. Valgfrie kabellængder giver praktisk fleksibilitet, mens hurtig levering og god service styrker helhedsoplevelsen. Varm, fyldig lyd og enkel betjening gør produktet særligt attraktivt til prisen.",
    "headlines": {
-    "reliable build quality": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som af god kvalitet, pålideligt og fuldt ud i overensstemmelse med forventningerne.",
-     "simpleTitle": "Pålidelig byggekvalitet",
+    "solid overall quality": {
+     "sentimentAnalysis": "Anmeldelserne beskriver kablet som af høj kvalitet, pålideligt og fuldt ud som forventet.",
+     "simpleTitle": "Solid kvalitet",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "cb143e1a-04a7-471c-bed2-194f8b5a3743"
+     "key": "quality",
+     "groupId": "f5c06576-89bd-4818-bfdc-95bfaca77edc"
+    },
+    "fast, helpful service": {
+     "sentimentAnalysis": "Service og ordrebehandling roses for at være hurtig, professionel og tilfredsstillende.",
+     "simpleTitle": "Hurtig og hjælpsom service",
+     "bias": "positive",
+     "key": "service-delivery",
+     "groupId": "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8"
     },
     "flexible cable lengths": {
-     "sentimentAnalysis": "Muligheden for at vælge eller bruge et længere kabel værdsættes på grund af den ekstra bekvemmelighed og fleksibilitet.",
+     "sentimentAnalysis": "Muligheden for at vælge eller bruge et længere kabel opfattes som praktisk og bekvem.",
      "simpleTitle": "Fleksible kabellængder",
      "bias": "positive",
-     "key": "cable_length",
-     "groupId": "28ff5617-0746-4510-b20a-d44415d3a404"
+     "key": "cable-length",
+     "groupId": "c5ef6337-67da-4e6d-a731-6f733b048be9"
     },
     "clear, enjoyable sound": {
-     "sentimentAnalysis": "Lyden vurderes som god til prisen, og højttalerne giver en behagelig og klar lytteoplevelse.",
+     "sentimentAnalysis": "Lyden vurderes som god til prisen, og højttalerne leverer en behagelig lyd.",
      "simpleTitle": "Klar og behagelig lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3"
-    },
-    "fast delivery": {
-     "sentimentAnalysis": "Begge leveringsoplevelser beskrives som hurtige og effektive.",
-     "simpleTitle": "Hurtig levering",
-     "bias": "positive",
-     "key": "delivery",
-     "groupId": "a35de76e-a1ed-4612-9e1a-c4642adb3862"
+     "key": "sound-quality",
+     "groupId": "3ee05526-e354-41a4-b18e-72ead58a410a"
     }
    },
    "grouping": {
-    "cb143e1a-04a7-471c-bed2-194f8b5a3743": {
+    "f5c06576-89bd-4818-bfdc-95bfaca77edc": {
      "title": "Byggekvalitet",
-     "id": "cb143e1a-04a7-471c-bed2-194f8b5a3743",
+     "id": "f5c06576-89bd-4818-bfdc-95bfaca77edc",
      "references": [
       "d7b04f80-6ea2-45a1-936b-c6f6bdb1563a",
       "bd14ed95-0faf-418e-a4d7-85849e9cd8a6",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
      ]
     },
-    "28ff5617-0746-4510-b20a-d44415d3a404": {
+    "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8": {
+     "title": "Service og levering",
+     "id": "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8",
+     "references": [
+      "8562431f-f54f-40b5-9834-441a9f5692ba",
+      "a664b35c-3141-4e55-bad7-3e662664c855",
+      "0345d05f-5be2-41b4-a5c6-9e0048dca510"
+     ]
+    },
+    "c5ef6337-67da-4e6d-a731-6f733b048be9": {
      "title": "Kabellængde",
-     "id": "28ff5617-0746-4510-b20a-d44415d3a404",
+     "id": "c5ef6337-67da-4e6d-a731-6f733b048be9",
      "references": [
       "09a3f0e3-1626-414d-8af9-946a18c9ffa0",
       "befc6eab-0e85-4f4a-a2b1-f78a19c01d02"
      ]
     },
-    "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3": {
+    "3ee05526-e354-41a4-b18e-72ead58a410a": {
      "title": "Lydkvalitet",
-     "id": "fc215d4b-ca8b-412e-ac4f-cecdf769d5e3",
+     "id": "3ee05526-e354-41a4-b18e-72ead58a410a",
      "references": [
       "9fe20440-8d1f-4dff-b5f8-cfac724335d1",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
      ]
-    },
-    "a35de76e-a1ed-4612-9e1a-c4642adb3862": {
-     "title": "Levering",
-     "id": "a35de76e-a1ed-4612-9e1a-c4642adb3862",
-     "references": [
-      "a664b35c-3141-4e55-bad7-3e662664c855",
-      "0345d05f-5be2-41b4-a5c6-9e0048dca510"
-     ]
     }
    },
-   "rating": 4.94285714285714,
-   "count": 35,
+   "rating": 4.94444444444444,
+   "count": 36,
    "reviewCount": 10,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 33
+    "5": 34
    }
   },
   "brandName": "Argon Audio",

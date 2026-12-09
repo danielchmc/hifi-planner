@@ -75,13 +75,14 @@
     "productCode": "SOUNDBATTERYBOKS4",
     "ean": "5714295004630",
     "priceDetails": {
-     "priceValueId": 1189920,
+     "priceValueId": 1348984,
      "price": 1499,
      "priceFormatted": "1.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499
+     "unitPrice": 1499,
+     "unitPriceBefore": 1199
     },
     "techSpecs": [
      {
@@ -117,7 +118,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 296,
+     "availableQuantity": 280,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -218,86 +219,83 @@
    }
   ],
   "reviews": {
-   "summary": "SOUNDBOKS-batterierne roses bredt for lang batteritid, stærk effekt og pålidelig ydeevne i hverdagen. USB-C-opladning og muligheden for at lade batteriet være tilsluttet under brug gør systemet særligt praktisk, mens ekstra batterier holder musikken kørende under lange arrangementer. Hurtig support og god udskiftningsservice skaber ekstra tryghed, selv om opladning kan kræve en tilstrækkeligt kraftig USB-C-oplader, og enkelte holdbarhedsproblemer er forekommet.",
+   "summary": "SOUNDBOKS-batterier leverer varm, kraftfuld og pålidelig energi med imponerende lang batteritid, så udendørsfester kan fortsætte med en medrivende lyd uden afbrydelser. USB-C-opladning giver ekstra bekvemmelighed, inklusive opladning af telefoner og brug under opladning, men kræver en tilstrækkeligt kraftig oplader. Ekstra batterier giver en fremragende backup, mens hurtig service og god værdi for pengene styrker den samlede tilfredshed.",
    "headlines": {
-    "long-lasting battery life": {
-     "sentimentAnalysis": "Batteriet beskrives konsekvent som langtidsholdbart og understøtter lang tids afspilning samt gentagen daglig brug.",
-     "simpleTitle": "Lang batteritid",
+    "long-lasting battery with strong power": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den imponerende batteritid, den høje effekt og den pålidelige funktion ved længere tids brug.",
+     "simpleTitle": "Langtidsholdbart batteri med stærk effekt",
      "bias": "positive",
      "key": "battery-life",
-     "groupId": "d0528096-8731-4540-879b-2897515f0af6"
+     "groupId": "22b6e216-2bb3-4fe2-9706-6f2562478601"
     },
-    "extra batteries keep music running": {
-     "sentimentAnalysis": "Et ekstra batteri forhindrer afbrydelser og holder højttaleren klar til lange arrangementer.",
+    "extra batteries keep the music going": {
+     "sentimentAnalysis": "Flere anmeldelser værdsætter ekstra batterier for problemfri udskiftning, konstant klarhed og nærmest endeløse fester.",
      "simpleTitle": "Ekstra batterier holder musikken i gang",
      "bias": "positive",
-     "key": "extra-batteries",
-     "groupId": "c3b66a81-3698-4994-938e-d953c4dec5ce"
+     "key": "extra-battery",
+     "groupId": "603d47af-1544-4219-821a-7d456775c045"
     },
     "usB-C charging is convenient": {
-     "sentimentAnalysis": "USB-C ses som en enklere og forbedret opladningsmetode, og muligheden for opladning under brug værdsættes også.",
+     "sentimentAnalysis": "USB-C betragtes som en klar forbedring med enkel opladning og nyttig enhedskompatibilitet.",
      "simpleTitle": "USB-C-opladning er praktisk",
      "bias": "positive",
-     "key": "charging",
-     "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+     "key": "usb-c-charging",
+     "groupId": "56993b9f-2442-41dd-83cb-3f3b0a9179cf"
     },
-    "helpful, fast customer service": {
-     "sentimentAnalysis": "Kundeservicen roses for hurtighed, effektivitet, fair priser og evnen til at løse et batteriproblem.",
-     "simpleTitle": "Hurtig og hjælpsom kundeservice",
+    "charging while playing supports uninterrupted use": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter uafbrudt afspilning ved høj lydstyrke, mens batteriet er tilsluttet opladeren.",
+     "simpleTitle": "Opladning under afspilning muliggør uafbrudt brug",
      "bias": "positive",
-     "key": "service",
-     "groupId": "1e943d34-932a-4818-8530-82be51d29e00"
+     "key": "continuous-playback",
+     "groupId": "8c66316a-77c1-44b0-8fdd-50bc922581d5"
     },
-    "a powerful USB-C charger may be required": {
-     "sentimentAnalysis": "Opladning kan være besværlig, hvis en almindelig USB-C-oplader til en bærbar computer ikke leverer nok strøm.",
-     "simpleTitle": "En kraftig USB-C-oplader kan være nødvendig",
+    "usB-C charging needs a powerful charger": {
+     "sentimentAnalysis": "USB-C-opladning er praktisk, men almindelige opladere med lav effekt leverer muligvis ikke nok energi.",
+     "simpleTitle": "USB-C-opladning kræver en kraftig oplader",
      "bias": "negative",
-     "key": "charging",
-     "groupId": "45a2ceb1-1567-4303-af54-60bf2f1ba229"
+     "key": "usb-c-charging",
+     "groupId": "56993b9f-2442-41dd-83cb-3f3b0a9179cf"
     }
    },
    "grouping": {
-    "d0528096-8731-4540-879b-2897515f0af6": {
+    "22b6e216-2bb3-4fe2-9706-6f2562478601": {
      "title": "Batteritid",
-     "id": "d0528096-8731-4540-879b-2897515f0af6",
+     "id": "22b6e216-2bb3-4fe2-9706-6f2562478601",
      "references": [
       "a802a422-cc1a-4221-a43d-9a516ed7509f",
-      "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
+      "2ae700b7-bd2e-4751-97cc-1b841898d662",
       "28dff4f5-4abc-4a5c-abba-a2cc8abf0b81",
       "34b52919-c2bf-477c-ad94-6cbe734dc647",
-      "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
-      "33596b7c-25a9-4190-8f54-bd5025b59448"
+      "35a284c9-0edc-400e-a2af-1b8ea7e631cf"
      ]
     },
-    "45a2ceb1-1567-4303-af54-60bf2f1ba229": {
-     "title": "Opladning",
-     "id": "45a2ceb1-1567-4303-af54-60bf2f1ba229",
+    "56993b9f-2442-41dd-83cb-3f3b0a9179cf": {
+     "title": "USB-C-opladning",
+     "id": "56993b9f-2442-41dd-83cb-3f3b0a9179cf",
      "references": [
       "88f8d04b-da30-4800-b72c-6e9d9b91b7c8",
       "50129367-95d1-46ad-8f47-80a225ebc133",
-      "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
       "25e2a57c-c156-4f85-8762-4ec46627f1b5",
       "db79896a-23de-4f43-bc09-9fa6c1d7e24c",
-      "3479473a-deda-4148-9488-49f9f92d2ef0"
+      "35a284c9-0edc-400e-a2af-1b8ea7e631cf"
      ]
     },
-    "c3b66a81-3698-4994-938e-d953c4dec5ce": {
-     "title": "Ekstra batterier",
-     "id": "c3b66a81-3698-4994-938e-d953c4dec5ce",
+    "603d47af-1544-4219-821a-7d456775c045": {
+     "title": "Ekstra batteri",
+     "id": "603d47af-1544-4219-821a-7d456775c045",
      "references": [
       "8712ac3a-2b70-4e71-89b5-723f3c7244cb",
       "ce31fba4-4eed-44fe-a3f9-b9d23874d47a",
-      "35a284c9-0edc-400e-a2af-1b8ea7e631cf",
-      "33596b7c-25a9-4190-8f54-bd5025b59448"
+      "33596b7c-25a9-4190-8f54-bd5025b59448",
+      "35a284c9-0edc-400e-a2af-1b8ea7e631cf"
      ]
     },
-    "1e943d34-932a-4818-8530-82be51d29e00": {
-     "title": "Service",
-     "id": "1e943d34-932a-4818-8530-82be51d29e00",
+    "8c66316a-77c1-44b0-8fdd-50bc922581d5": {
+     "title": "Kontinuerlig afspilning",
+     "id": "8c66316a-77c1-44b0-8fdd-50bc922581d5",
      "references": [
-      "467c7b61-cfbb-436b-b898-634a75acaa03",
-      "e11f2c9b-d6dc-4a50-ad15-5b51d68b7eaa",
-      "51e3735c-03b2-4b4e-964d-81c16e2b3b6f"
+      "3479473a-deda-4148-9488-49f9f92d2ef0",
+      "25e2a57c-c156-4f85-8762-4ec46627f1b5"
      ]
     }
    },

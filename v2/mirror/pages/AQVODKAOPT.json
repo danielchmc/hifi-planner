@@ -34,7 +34,8 @@
     "DENDNP2000NE",
     "DENDCD1700NE",
     "MARACD50N",
-    "MARACD60X"
+    "MARACD60X",
+    "MARACD60"
    ],
    "isOutlet": "false"
   },
@@ -83,7 +84,7 @@
     "productCode": "AQVODKAOPT0,75",
     "ean": "092592051614",
     "priceDetails": {
-     "priceValueId": 1014321,
+     "priceValueId": 1307162,
      "price": 2299,
      "priceFormatted": "2.299,-",
      "salesUnit": "stk",
@@ -139,7 +140,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 3,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -161,7 +162,7 @@
     "productCode": "AQVODKAOPT1,5",
     "ean": "092592051638",
     "priceDetails": {
-     "priceValueId": 1014327,
+     "priceValueId": 1307172,
      "price": 2899,
      "priceFormatted": "2.899,-",
      "salesUnit": "stk",
@@ -239,7 +240,7 @@
     "productCode": "AQVODKAOPT3,0",
     "ean": "092592052123",
     "priceDetails": {
-     "priceValueId": 1014333,
+     "priceValueId": 1307188,
      "price": 4499,
      "priceFormatted": "4.499,-",
      "salesUnit": "stk",
@@ -316,7 +317,7 @@
     "productCode": "AQVODKAOPT5,0",
     "ean": "092592054004",
     "priceDetails": {
-     "priceValueId": 1014339,
+     "priceValueId": 1307199,
      "price": 6399,
      "priceFormatted": "6.399,-",
      "salesUnit": "stk",
@@ -393,34 +394,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQVODKAOPT leverer en imponerende klar, varm og musikalsk gengivelse med dyb bas, mange detaljer og et mere omsluttende lydbillede. Kablet roses for at tilføre dybde, lagdeling og tredimensionalitet, så velkendt musik opleves på ny. Premiumprisen anses som berettiget på grund af den markante forbedring af lydkvaliteten.",
+   "summary": "AQVODKAOPT leverer et begejstrende løft i den optiske lydgengivelse med varm, kraftfuld og meget musikalsk lyd. Anmeldelserne fremhæver dyb bas, glasklare detaljer, større lagdeling og et medrivende tredimensionelt lydbillede. Premiumprisen vurderes som rimelig, fordi kablet ofte overgår almindelige optiske og koaksiale alternativer.",
    "headlines": {
-    "detailed, rich and musical sound": {
-     "sentimentAnalysis": "Kablet roses for en meget detaljeret, fyldig og musikalsk gengivelse med klarhed og dyb bas.",
-     "simpleTitle": "Detaljeret, fyldig og musikalsk lyd",
+    "rich, musical and highly detailed sound": {
+     "sentimentAnalysis": "Kablet roses for en usædvanligt rig, lagdelt, musikalsk og detaljeret gengivelse.",
+     "simpleTitle": "Rig, musikalsk og meget detaljeret lyd",
      "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "41c91889-f5c5-4532-936a-725f85335f97"
+     "key": "rich-musical-detail",
+     "groupId": "eab1094c-393b-49dd-9a26-4fce32f5132a"
     },
-    "a major improvement to the soundstage": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver et markant løft af lydbilledet med større skala, separation og tredimensionalitet.",
-     "simpleTitle": "Markant forbedring af lydbilledet",
+    "a wider, more immersive three-dimensional soundstage": {
+     "sentimentAnalysis": "Kablet får æren for markant større rumlig dybde, separation og indlevelse.",
+     "simpleTitle": "Et bredere og mere medrivende tredimensionelt lydbillede",
      "bias": "positive",
-     "key": "soundstage-improvement",
-     "groupId": "41c91889-f5c5-4532-936a-725f85335f97"
+     "key": "three-dimensional-soundstage",
+     "groupId": "eab1094c-393b-49dd-9a26-4fce32f5132a"
     },
-    "exceptional clarity and musical immersion": {
-     "sentimentAnalysis": "Gengivelsen beskrives som enestående klar, rummelig, fyldig og musikalsk engagerende.",
-     "simpleTitle": "Enestående klarhed og musikalsk indlevelse",
+    "a major upgrade over standard cables": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som en markant opgradering, der kan overgå velkendte optiske og koaksiale alternativer.",
+     "simpleTitle": "En markant forbedring i forhold til standardkabler",
      "bias": "positive",
-     "key": "clarity-immersion",
-     "groupId": "41c91889-f5c5-4532-936a-725f85335f97"
+     "key": "upgrade-over-standard-cables",
+     "groupId": "eab1094c-393b-49dd-9a26-4fce32f5132a"
+    },
+    "deep bass and crystal-clear clarity": {
+     "sentimentAnalysis": "Lyden beskrives som en kombination af kraftfulde dybe frekvenser og usædvanligt klare detaljer.",
+     "simpleTitle": "Dyb bas og krystalklar klarhed",
+     "bias": "positive",
+     "key": "bass-clarity",
+     "groupId": "eab1094c-393b-49dd-9a26-4fce32f5132a"
     }
    },
    "grouping": {
-    "41c91889-f5c5-4532-936a-725f85335f97": {
+    "eab1094c-393b-49dd-9a26-4fce32f5132a": {
      "title": "Lydkvalitet",
-     "id": "41c91889-f5c5-4532-936a-725f85335f97",
+     "id": "eab1094c-393b-49dd-9a26-4fce32f5132a",
      "references": [
       "1a9db6c4-83a1-4c3e-84c0-63e737118955",
       "160532e6-400f-4f03-8cf2-2f3f4aff5f52",
