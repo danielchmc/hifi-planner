@@ -150,7 +150,7 @@
     "productCode": "BWDB4WH",
     "ean": "0714346328833",
     "priceDetails": {
-     "priceValueId": 1087477,
+     "priceValueId": 1326338,
      "price": 17999,
      "priceFormatted": "17.999,-",
      "salesUnit": "stk",
@@ -196,8 +196,8 @@
      "productCode": "BWDB4WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "description": "Forventes på lager søndag den 13. december",
+     "deliveryDate": "2026-12-13T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
      "inventoryStatusType": "notInStockAtpDate"
@@ -238,7 +238,7 @@
     "productCode": "BWDB4HGBK",
     "ean": "0714346330102",
     "priceDetails": {
-     "priceValueId": 1087474,
+     "priceValueId": 1326318,
      "price": 17999,
      "priceFormatted": "17.999,-",
      "salesUnit": "stk",
@@ -288,7 +288,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 19,
+     "availableQuantity": 28,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -348,75 +348,69 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWDB4 leverer varm, dyb, stram og meget velkontrolleret bas med en særdeles musikalsk og slagkraftig karakter. Den sømløse integration med mange højttalersystemer tilfører vægt, detaljer og et medrivende fundament til både musik og film, mens det kompakte kabinet leverer imponerende output. Appen gør finjustering mulig, men opsætningen kan kræve tålmodighed, og brugerfladen føles mindre intuitiv end den fremragende lyd fortjener.",
+   "summary": "BWDB4 leverer varm, dyb og slagkraftig bas med imponerende kontrol og giver både musik og film et medrivende fundament. Den sømløse integration med mange højttalersystemer gør lydbilledet fyldigere, mere åbent og rigere uden at virke påtrængende. Det kompakte design og den kraftfulde ydelse roses højt, mens appen kan kræve tålmodighed at lære.",
    "headlines": {
-    "deep, tight and controlled bass": {
-     "sentimentAnalysis": "Anmelderne roser den hurtige respons, den dybe bas, den stramme kontrol og den præcise, musikalske gengivelse.",
-     "simpleTitle": "Dyb, stram og kontrolleret bas",
-     "bias": "positive",
-     "key": "bass",
-     "groupId": "e2d4135b-2ae6-45a2-a796-41d89d74ac32"
-    },
-    "a subtle but richer foundation for music and film": {
-     "sentimentAnalysis": "Bassen beskrives som afbalanceret og diskret og tilfører varme, fylde og biografisk effekt selv ved lav lydstyrke.",
-     "simpleTitle": "Et subtilt, men fyldigere fundament til musik og film",
-     "bias": "positive",
-     "key": "bass",
-     "groupId": "e2d4135b-2ae6-45a2-a796-41d89d74ac32"
-    },
     "seamless speaker integration": {
-     "sentimentAnalysis": "Den naturlige integration med B&W- og andre højttalersystemer roses gentagne gange for at udvide lydbilledet og aflaste hovedhøjttalerne.",
+     "sentimentAnalysis": "Subwooferen roses gentagne gange som en naturlig og velafstemt opgradering, der åbner og beriger eksisterende højttalersystemer.",
      "simpleTitle": "Sømløs integration med højttalere",
      "bias": "positive",
-     "key": "integration",
-     "groupId": "3a9871d9-93fd-45a6-924d-e20174ff8c0f"
+     "key": "seamless-integration",
+     "groupId": "42463c1d-590a-4f5f-9e79-24000ad5d834"
     },
-    "the app takes patience to master": {
-     "sentimentAnalysis": "Flere anmeldelser oplever appen som besværlig eller uintuitiv, mens opsætning og rumkorrektion kræver tålmodighed og tilvænning.",
-     "simpleTitle": "Appen kræver tålmodighed",
-     "bias": "negative",
-     "key": "app",
-     "groupId": "9dbb6089-49b9-4b7e-ae2a-0a09ab29c366"
-    },
-    "compact cabinet, impressive output": {
-     "sentimentAnalysis": "Den kompakte størrelse og flotte finish imponerer især, fordi kabinettet stadig leverer kraftig bas til større rum.",
-     "simpleTitle": "Kompakt kabinet, imponerende ydelse",
+    "deep, fast and controlled bass": {
+     "sentimentAnalysis": "Anmeldelserne roser den dybe gengivelse, hurtige respons, stramme definition og fremragende kontrol.",
+     "simpleTitle": "Dyb, hurtig og kontrolleret bas",
      "bias": "positive",
-     "key": "design",
-     "groupId": "77198540-2dff-4d74-a200-fedcbf3ef792"
+     "key": "deep-fast-controlled-bass",
+     "groupId": "2658500e-1e18-4aa0-bcd9-09813b8951ea"
+    },
+    "warm and immersive musical bass": {
+     "sentimentAnalysis": "Bassen beskrives som varm, fyldig og behagelig og giver mere stemning til musik og film selv ved lav lydstyrke.",
+     "simpleTitle": "Varm og medrivende musikbas",
+     "bias": "positive",
+     "key": "warm-immersive-bass",
+     "groupId": "2658500e-1e18-4aa0-bcd9-09813b8951ea"
+    },
+    "app takes patience to master": {
+     "sentimentAnalysis": "Flere anmeldelser oplever appen som besværlig eller ulogisk i starten, mens opsætning og justering kræver tålmodighed og tilvænning.",
+     "simpleTitle": "Appen kræver tilvænning",
+     "bias": "negative",
+     "key": "app-learning-curve",
+     "groupId": "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e"
+    },
+    "compact design, powerful output": {
+     "sentimentAnalysis": "Anmeldelserne roser det elegante udseende og de kompakte mål samt den overraskende kraftige ydelse i forhold til størrelsen.",
+     "simpleTitle": "Kompakt design, kraftig ydelse",
+     "bias": "positive",
+     "key": "compact-powerful-design",
+     "groupId": "992b8286-888f-4473-88b7-b2783d37aa82"
     }
    },
    "grouping": {
-    "e2d4135b-2ae6-45a2-a796-41d89d74ac32": {
-     "title": "Basgengivelse",
-     "id": "e2d4135b-2ae6-45a2-a796-41d89d74ac32",
+    "2658500e-1e18-4aa0-bcd9-09813b8951ea": {
+     "title": "Lydkvalitet",
+     "id": "2658500e-1e18-4aa0-bcd9-09813b8951ea",
      "references": [
       "ddd00417-e45b-4ce2-a440-57e1d237a4ff",
       "57d4af57-6609-42d5-8819-163520e9af86",
       "1731cb0e-52a7-4280-98c5-d64a3894d28d",
-      "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
       "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
-      "19ff199c-3f95-4ebc-b72e-4f7fbc32a447",
       "b1027d9a-cac1-4d47-85a5-64835b782311",
       "bc7b11d5-d6ac-4195-a0d8-5a4ace85f53b",
-      "a9de1310-a784-47bf-9f95-d53a0491b548",
       "25a69995-dfbd-4fe9-9423-81aa35d493e9",
-      "cbfa586e-5634-4ffd-9952-90e2bf0023cb",
       "decf9817-9499-45a3-8b8e-def55e8011b0",
       "92c3928c-257d-4ef2-b3fb-04806953bac3",
       "7f5911b3-8247-424a-b81a-6c9b67947bf7",
       "2361aed8-063c-4c51-bee8-e209cba1b312",
-      "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
       "15ad1f0c-d651-4815-aeef-addfad420de1",
-      "1ee81b88-165c-4a0c-8cbf-959dec90b393",
+      "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
       "7ce63384-2851-44bf-99f4-9e131501ae8a"
      ]
     },
-    "3a9871d9-93fd-45a6-924d-e20174ff8c0f": {
+    "42463c1d-590a-4f5f-9e79-24000ad5d834": {
      "title": "Integration med højttalere",
-     "id": "3a9871d9-93fd-45a6-924d-e20174ff8c0f",
+     "id": "42463c1d-590a-4f5f-9e79-24000ad5d834",
      "references": [
-      "57d4af57-6609-42d5-8819-163520e9af86",
       "06f3f59f-f404-402c-88ff-31c1ccf78142",
       "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
       "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
@@ -432,9 +426,9 @@
       "529c097f-9e01-4952-a344-831e066c53ab"
      ]
     },
-    "9dbb6089-49b9-4b7e-ae2a-0a09ab29c366": {
+    "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e": {
      "title": "App og opsætning",
-     "id": "9dbb6089-49b9-4b7e-ae2a-0a09ab29c366",
+     "id": "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e",
      "references": [
       "57d4af57-6609-42d5-8819-163520e9af86",
       "35125d38-ef8d-42fa-acad-4073021045c6",
@@ -444,14 +438,14 @@
       "1ee81b88-165c-4a0c-8cbf-959dec90b393"
      ]
     },
-    "77198540-2dff-4d74-a200-fedcbf3ef792": {
-     "title": "Størrelse og design",
-     "id": "77198540-2dff-4d74-a200-fedcbf3ef792",
+    "992b8286-888f-4473-88b7-b2783d37aa82": {
+     "title": "Design og størrelse",
+     "id": "992b8286-888f-4473-88b7-b2783d37aa82",
      "references": [
       "fd27431b-45c2-41dc-8eb8-6ee915c0f507",
       "73531214-88fa-48bb-8e68-9acb6899e3b1",
       "3834aefb-5a61-40c9-b409-a6ab45060f51",
-      "046c3df7-6ec4-4fe9-a884-4eaa48a3bf1c"
+      "1ee81b88-165c-4a0c-8cbf-959dec90b393"
      ]
     }
    },

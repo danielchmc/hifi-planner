@@ -27,7 +27,7 @@
    "30066fd4-b1ef-421b-9ae3-463d5c87bfd5",
    "bf02ce52-6595-4f0a-93ca-90b1547310b1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 197578,
@@ -148,7 +148,7 @@
     "productCode": "BWCDA4DBK",
     "ean": "0714346339990",
     "priceDetails": {
-     "priceValueId": 1087399,
+     "priceValueId": 1325200,
      "price": 16499,
      "priceFormatted": "16.499,-",
      "salesUnit": "stk",
@@ -190,10 +190,11 @@
      "productCode": "BWCDA4DBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

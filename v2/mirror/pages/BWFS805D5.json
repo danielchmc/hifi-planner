@@ -19,7 +19,7 @@
    "71508ea9-4332-482d-99b8-bc1b55454b3e",
    "9ebf025b-cd10-4ba3-a0f5-a5b925d114ec"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 288494,
@@ -60,7 +60,7 @@
     "productCode": "BWFS805D5BK",
     "ean": "714346348404",
     "priceDetails": {
-     "priceValueId": 1164031,
+     "priceValueId": 1326928,
      "price": 13498,
      "priceFormatted": "13.498,-",
      "salesUnit": "sæt",
@@ -102,7 +102,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 1,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -127,7 +127,7 @@
     "productCode": "BWFS805D5SI",
     "ean": "714346348398",
     "priceDetails": {
-     "priceValueId": 1164037,
+     "priceValueId": 1326938,
      "price": 13498,
      "priceFormatted": "13.498,-",
      "salesUnit": "sæt",
@@ -165,11 +165,12 @@
      "productCode": "BWFS805D5SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
