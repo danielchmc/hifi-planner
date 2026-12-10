@@ -182,13 +182,14 @@
     "productCode": "BOEXPLOREBK",
     "ean": "5705260089738",
     "priceDetails": {
-     "priceValueId": 1129538,
+     "priceValueId": 1320730,
      "price": 1899,
      "priceFormatted": "1.899,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1899
+     "unitPrice": 1899,
+     "unitPriceBefore": 1291
     },
     "techSpecs": [
      {
@@ -324,13 +325,14 @@
     "productCode": "BOEXPLOREGR",
     "ean": "5705260090895",
     "priceDetails": {
-     "priceValueId": 1215702,
+     "priceValueId": 1320756,
      "price": 1899,
      "priceFormatted": "1.899,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1899
+     "unitPrice": 1899,
+     "unitPriceBefore": 1291
     },
     "techSpecs": [
      {
@@ -366,11 +368,12 @@
      "productCode": "BOEXPLOREGR"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 32,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -459,13 +462,14 @@
     "productCode": "BOEXPLOREGREEN",
     "ean": "5705260090901",
     "priceDetails": {
-     "priceValueId": 1129555,
+     "priceValueId": 1320771,
      "price": 1899,
      "priceFormatted": "1.899,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1899
+     "unitPrice": 1899,
+     "unitPriceBefore": 1291
     },
     "techSpecs": [
      {
@@ -509,7 +513,7 @@
      "description": "Forventes på lager søndag den 13. december",
      "deliveryDate": "2026-12-13T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
+     "numberOfStoresExperience": 26,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -590,13 +594,14 @@
     "productCode": "BOEXPLOREORANGE",
     "ean": "5705260117745",
     "priceDetails": {
-     "priceValueId": 1204933,
+     "priceValueId": 1320792,
      "price": 1899,
      "priceFormatted": "1.899,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1899
+     "unitPrice": 1899,
+     "unitPriceBefore": 1291
     },
     "techSpecs": [
      {
@@ -635,7 +640,7 @@
      "description": "Forventes på lager søndag den 13. december",
      "deliveryDate": "2026-12-13T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
+     "numberOfStoresExperience": 25,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -692,48 +697,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOEXPLORE leverer en bemærkelsesværdig varm, punchy og rummelig lyd fra en kompakt og stilfuld højttaler. Den gode mobilitet, solide konstruktion, enkle betjening og pålidelige batteritid gør højttaleren særligt attraktiv til rejser, udendørs lytning og hverdagsbrug. Basdybde, maksimal lydstyrke og enkelte problemer med forbindelse eller opsætning kritiseres af nogle, men helhedsindtrykket er stadig meget positivt og musikalsk.",
+   "summary": "BOEXPLORE er en stilfuld og kompakt højttaler med overraskende fyldig, varm og ofte slagkraftig lyd i forhold til størrelsen. Den gode mobilitet, robuste konstruktion, enkle betjening og lange batteritid gør den særligt velegnet til udendørs brug, rejser og hverdagslytning. Et mindretal oplever lyden som lidt indelukket, flad eller mørk, mens automatisk Bluetooth-forbindelse, begrænsede indstillingsmuligheder og lejlighedsvise app- eller parringsproblemer går igen som ulemper.",
    "headlines": {
-    "compact, stylish and rugged for life outdoors": {
-     "sentimentAnalysis": "Højttaleren roses gentagne gange for sit attraktive design, kompakte størrelse, solide konstruktion og egnethed til rejser, haver, camping og andre udendørs omgivelser.",
-     "simpleTitle": "Kompakt, stilfuld og robust til udendørslivet",
+    "surprisingly rich, full sound for a compact speaker": {
+     "sentimentAnalysis": "Det dominerende indtryk er en usædvanligt fyldig, detaljeret og rummelig lyd trods den lille størrelse.",
+     "simpleTitle": "Overraskende fyldig lyd fra en kompakt højttaler",
      "bias": "positive",
-     "key": "portability-design-build",
-     "groupId": "4d48ff9d-09ae-41ee-871d-1a2e11cadf3a"
+     "key": "sound_quality",
+     "groupId": "bad7daf3-efb5-4e88-a638-488324cf48e4"
     },
-    "simple pairing and operation": {
-     "sentimentAnalysis": "Mange anmeldelser fremhæver hurtig Bluetooth-parring, intuitiv betjening og god tilgængelighed for brugere, der foretrækker enkel håndtering.",
-     "simpleTitle": "Nem parring og betjening",
+    "stylish, sturdy and easy to take outdoors": {
+     "sentimentAnalysis": "Højttaleren roses gentagne gange for sit attraktive design, solide konstruktion, kompakte format og egnethed til rejser, haver og andre udendørs omgivelser.",
+     "simpleTitle": "Stilfuld, robust og nem at tage med ud",
      "bias": "positive",
-     "key": "ease-of-use-connectivity",
-     "groupId": "ed847dd9-8d54-4df2-8606-22049a7d53ec"
+     "key": "portability_design",
+     "groupId": "0b96d719-90cc-4080-9daf-dcae73c95a9e"
     },
-    "surprisingly rich, powerful sound for a small speaker": {
-     "sentimentAnalysis": "Anmeldelserne beskriver ofte lyden som usædvanligt god, fyldig og kraftfuld for så kompakt en højttaler, med overbevisende bas og bred spredning.",
-     "simpleTitle": "Overraskende fyldig og kraftfuld lyd for en lille højttaler",
+    "simple operation and quick Bluetooth pairing": {
+     "sentimentAnalysis": "Brugervenlighed er en klar styrke med enkel betjening, hurtig parring og god tilgængelighed for mindre teknisk erfarne brugere.",
+     "simpleTitle": "Enkel betjening og hurtig Bluetooth-parring",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "21950f34-1d50-4a4e-af7c-0b5d4f883fe9"
+     "key": "ease_connectivity",
+     "groupId": "fe2578c3-6d6c-42b6-b4bf-d465b1b4aff2"
     },
-    "bass and volume can feel limited": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever lyden som dåseagtig, flad, mørk eller med for lidt bas, mens andre finder lydstyrke og samlet kvalitet for beskeden til prisen.",
-     "simpleTitle": "Bas og lydstyrke kan føles begrænset",
+    "battery life is generally strong": {
+     "sentimentAnalysis": "De fleste kommentarer om batteriet beskriver en pålidelig batteritid til udendørs brug og hverdagsbrug, inklusive rapporter om lang driftstid.",
+     "simpleTitle": "Batteritiden er generelt god",
+     "bias": "positive",
+     "key": "battery_life",
+     "groupId": "7aebb8c8-6c2b-4bd0-901b-a69e5c7b514b"
+    },
+    "warm, punchy bass is generally well balanced": {
+     "sentimentAnalysis": "Flere anmeldelser roser den tydelige bas og det brede område, som tilfører varme og musikalitet uden at blive dominerende.",
+     "simpleTitle": "Varm og slagkraftig bas er generelt velafbalanceret",
+     "bias": "positive",
+     "key": "balanced_bass",
+     "groupId": "bad7daf3-efb5-4e88-a638-488324cf48e4"
+    },
+    "some listeners find the sound boxy, flat or too dark": {
+     "sentimentAnalysis": "Et mindre, men tilbagevendende kritikpunkt beskriver klangbalancen som lidt indelukket, flad, mørk eller ikke høj nok i forhold til prisen.",
+     "simpleTitle": "Nogle oplever lyden som indelukket, flad eller for mørk",
      "bias": "negative",
-     "key": "sound-quality",
-     "groupId": "21950f34-1d50-4a4e-af7c-0b5d4f883fe9"
-    },
-    "battery life is generally dependable": {
-     "sentimentAnalysis": "Batteriydelsen beskrives ofte som god eller langtidsholdbar og understøtter udendørs brug og længere tids lytning.",
-     "simpleTitle": "Batteritiden er generelt pålidelig",
-     "bias": "positive",
-     "key": "battery-life",
-     "groupId": "838349ed-eea5-4dab-aec7-d272a7580625"
+     "key": "sound_limitations",
+     "groupId": "bad7daf3-efb5-4e88-a638-488324cf48e4"
     }
    },
    "grouping": {
-    "21950f34-1d50-4a4e-af7c-0b5d4f883fe9": {
+    "bad7daf3-efb5-4e88-a638-488324cf48e4": {
      "title": "Lydkvalitet",
-     "id": "21950f34-1d50-4a4e-af7c-0b5d4f883fe9",
+     "id": "bad7daf3-efb5-4e88-a638-488324cf48e4",
      "references": [
       "49e39506-2d57-475a-bc40-dd6bdf5fffd1",
       "8c6201ec-f121-4898-b4fb-0efb6ceb919c",
@@ -758,7 +770,6 @@
       "6a08fa5c-cdd0-4f29-8bf6-d30cae049715",
       "7878e432-8bba-41eb-9b77-7c9d293cf6af",
       "242e5f8f-5120-4bbd-89ef-2eae822c1174",
-      "c7af3163-9d6c-4d75-b64f-dce3a80a86f1",
       "e18871cd-ef9e-4d76-beae-fcf1d9b4fec0",
       "4115384b-01c4-4a65-82c0-f6ef159066ff",
       "13fd798c-6886-42a0-aa6f-f912d55f33f4",
@@ -812,15 +823,13 @@
       "f92abe17-e14c-4e9c-9fb2-7c1e9b76e95f"
      ]
     },
-    "4d48ff9d-09ae-41ee-871d-1a2e11cadf3a": {
-     "title": "Mobilitet, design og konstruktion",
-     "id": "4d48ff9d-09ae-41ee-871d-1a2e11cadf3a",
+    "0b96d719-90cc-4080-9daf-dcae73c95a9e": {
+     "title": "Mobilitet og design",
+     "id": "0b96d719-90cc-4080-9daf-dcae73c95a9e",
      "references": [
       "32e4c7e1-f36b-4d12-bf88-f105ab1ac0e4",
       "b437da05-e70e-4d15-9788-4e4205823e26",
       "6ec12bb5-2db1-4468-9c05-429131e799ac",
-      "9253fd75-b2e1-41d2-93ef-604b4d7b0b88",
-      "82dc0d19-8b4f-4cf0-a130-4d82cd3b0c0e",
       "e0485b5d-844a-4f83-9a42-655421f0d62d",
       "962bd02f-0de1-4ee5-bd8f-f9f5ae6593f5",
       "c25d444b-719e-4b1b-a7b4-c6d8050d31da",
@@ -830,56 +839,52 @@
       "fd299a8a-4657-4dd0-8902-1f8e88db0819",
       "851f4d7c-e0e0-4e16-b11a-75a0cee79378",
       "a5b938d5-3dd0-425d-8728-1486b9ffce9b",
-      "bcc68097-e069-4c88-b16a-fad01ad0334a",
-      "1b7ea902-2ff1-482d-9847-6fa7b4b8fe17",
       "8262cd06-80fa-4dde-a925-461a856ebe09",
-      "b3644ea7-537d-43d0-abd4-099e954ec8af",
       "65da07d3-523b-4d74-9f4f-dbe5807a7a34",
-      "470b85d1-ab35-41fa-8e52-fac6cd715ce8",
       "d31e2db1-b3ca-4bbc-938a-ab33b945bd74",
-      "267e4d7c-2da7-4b68-9b07-d5bba33baba8",
+      "159020a1-7ec6-439e-b661-ba0a8b0de769",
       "7d7a7a36-adf4-4d65-89ed-ce13fe937f91",
       "c0d5ad87-ddaa-4b38-8924-b4e26d42e793",
-      "0e0ac317-b168-478c-bdb2-04c0847ea6c5",
       "1ac8f43e-b53c-40a7-a1e2-2051a2e7ef58",
-      "3f8b2cbf-00c4-4ce9-a19c-509f22094050",
-      "159497e9-f4d0-492f-aeea-566933276951",
-      "f24a5b03-b228-4ed7-b412-03042d887631",
+      "f0d8341a-3d37-41bf-a218-2a4db71ec6e5",
+      "377760ed-0f03-4801-8b2d-7619daf2c7eb",
+      "147d966b-7c07-45bd-9733-438c539cbd19",
       "62b1d658-96cf-43fa-9246-a44ef1e80e0d",
       "2dac4433-8374-4e94-b86d-98b863ba4857",
-      "93f8248a-20f0-46ba-a682-bf9c7ed00f78",
-      "c3f2c125-f2d2-4b6b-a5a6-8dbc8591a218",
+      "144942b1-850d-46ba-8ac8-b33a84245fdc",
+      "159497e9-f4d0-492f-aeea-566933276951",
+      "f24a5b03-b228-4ed7-b412-03042d887631",
+      "0fdb154b-2bdf-4c05-bf6f-abcde0022e88",
+      "3f8b2cbf-00c4-4ce9-a19c-509f22094050",
       "edc5ec82-0a8a-4c9f-bc68-9d47cf47f803",
-      "159020a1-7ec6-439e-b661-ba0a8b0de769",
-      "f92abe17-e14c-4e9c-9fb2-7c1e9b76e95f"
+      "a5ecc559-a033-48c2-a828-1025178513ea"
      ]
     },
-    "ed847dd9-8d54-4df2-8606-22049a7d53ec": {
-     "title": "Betjening og forbindelse",
-     "id": "ed847dd9-8d54-4df2-8606-22049a7d53ec",
+    "fe2578c3-6d6c-42b6-b4bf-d465b1b4aff2": {
+     "title": "Brugervenlighed og tilslutning",
+     "id": "fe2578c3-6d6c-42b6-b4bf-d465b1b4aff2",
      "references": [
       "32e4c7e1-f36b-4d12-bf88-f105ab1ac0e4",
+      "49e39506-2d57-475a-bc40-dd6bdf5fffd1",
       "f48106a6-cdc8-4542-8661-1666001a8993",
       "a0bff1c8-6625-4826-8c82-a9413ba7b45e",
       "547c5f8e-acab-452e-8cca-3132f1d94935",
       "13fd798c-6886-42a0-aa6f-f912d55f33f4",
-      "c7af3163-9d6c-4d75-b64f-dce3a80a86f1",
       "851f4d7c-e0e0-4e16-b11a-75a0cee79378",
-      "a5b938d5-3dd0-425d-8728-1486b9ffce9b",
       "90a90787-2455-404d-a3f0-b7c6640cd837",
-      "65da07d3-523b-4d74-9f4f-dbe5807a7a34",
-      "d33ab3b7-de5c-4188-b09a-a45f8437e265",
       "12a21223-776f-4bb6-9775-495c74dd3f44",
       "27d3bfec-a43e-4445-ac24-d5051d6cf085",
       "d2ce1151-b120-4194-b4eb-afbceac955d4",
       "92e4d69c-d77c-4dac-9acb-6078bdc39636",
       "0719a9b3-4229-4e8d-899a-d5cf9e7170e6",
-      "7b8988b8-2cbb-4144-b4f5-e11eeda77eee"
+      "7b8988b8-2cbb-4144-b4f5-e11eeda77eee",
+      "f8dcb9da-e942-4d24-a3e0-a4d8489bf6e6",
+      "a5ecc559-a033-48c2-a828-1025178513ea"
      ]
     },
-    "838349ed-eea5-4dab-aec7-d272a7580625": {
+    "7aebb8c8-6c2b-4bd0-901b-a69e5c7b514b": {
      "title": "Batteritid",
-     "id": "838349ed-eea5-4dab-aec7-d272a7580625",
+     "id": "7aebb8c8-6c2b-4bd0-901b-a69e5c7b514b",
      "references": [
       "e4fdcb55-3b58-4c0b-963a-be838069aab4",
       "e18871cd-ef9e-4d76-beae-fcf1d9b4fec0",

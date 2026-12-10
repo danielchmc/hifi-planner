@@ -122,10 +122,11 @@
         "productCode": "BWCDA4DBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 12. december",
-        "deliveryDate": "2026-12-12T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "16.499,-",
        "priceRaw": 16499,
@@ -139,8 +140,7 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 12. december",
-    "deliveryDate": "2026-12-12T00:00:00Z",
+    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
     "canBuyOnline": true
    }
   },

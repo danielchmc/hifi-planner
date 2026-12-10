@@ -157,7 +157,7 @@
     "productCode": "BW706S3HGBK",
     "ean": "0714346338245",
     "priceDetails": {
-     "priceValueId": 1087219,
+     "priceValueId": 1323274,
      "price": 16598,
      "priceFormatted": "16.598,-",
      "salesUnit": "par",
@@ -207,7 +207,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 32,
+     "availableQuantity": 26,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -256,7 +256,7 @@
     "productCode": "BW706S3MA",
     "ean": "0714346339440",
     "priceDetails": {
-     "priceValueId": 1087221,
+     "priceValueId": 1323283,
      "price": 16598,
      "priceFormatted": "16.598,-",
      "salesUnit": "par",
@@ -302,11 +302,12 @@
      "productCode": "BW706S3MA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 20,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -357,7 +358,7 @@
     "productCode": "BW706S3WH",
     "ean": "0714346339525",
     "priceDetails": {
-     "priceValueId": 1087223,
+     "priceValueId": 1323299,
      "price": 16598,
      "priceFormatted": "16.598,-",
      "salesUnit": "par",
@@ -474,59 +475,63 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BW706S3 leverer en klar, detaljeret og raffineret lyd med et åbent, præcist lydbillede, stærke vokaler og overbevisende præstation ved både lav og høj lydstyrke. Bassen er generelt stram og musikalsk, men flere lyttere foretrækker en subwoofer for dybere eller kraftigere bas, især med krævende musik eller i større rum. Omhyggelig systemmatching og lidt tilspilning forbedrer resultatet, mens det kompakte, attraktive kabinet og den høje finish gør højtalerne pengene værd.",
+   "summary": "BW706S3 leverer et imponerende, klart og meget detaljeret lydbillede med tydelige vokaler, sprøde diskanttoner og en varm, rummelig gengivelse. De kompakte kabinetter passer godt i mindre rum og spiller overbevisende ved både lav og høj lydstyrke, mens en passende forstærker og lidt tilspilning kan løfte resultatet yderligere. Bassen er som regel kontrolleret og musikalsk, men kan virke tør eller begrænset ved krævende musik, så en subwoofer kan give mere dybde og slagkraft.",
    "headlines": {
-    "clear, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, præcise, detaljerede og rummelige gengivelse samt især vokaler og instrumentadskillelse.",
-     "simpleTitle": "Klar, detaljeret og omsluttende lyd",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, detaljerede, præcise og rummelige gengivelse, især af vokaler og instrumenter.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "ca116365-c1eb-4ad9-933e-174acc2279e8"
+     "groupId": "da8f7080-3f02-44a8-a7f3-c41771b0085f"
     },
-    "bass is tight, but a subwoofer adds depth": {
-     "sentimentAnalysis": "Bassen opleves som ren og tilstrækkelig i mange rum, mens en subwoofer gentagne gange anbefales til dybere, fyldigere eller kraftigere bas.",
-     "simpleTitle": "Stram bas, men en subwoofer giver mere dybde",
+    "bass is controlled but benefits from a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser finder bassen tilfredsstillende og musikalsk, men bemærker, at en subwoofer kan tilføje mere dybde og slagkraft.",
+     "simpleTitle": "Kontrolleret bas får hjælp af en subwoofer",
      "bias": "positive",
      "key": "bass",
-     "groupId": "a3177e5b-a525-4469-8bd1-341fae14511b"
+     "groupId": "aa5c2f85-6338-40f0-b9f2-55d14e417c68"
     },
-    "sound improves with careful setup and break-in": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at kalibrering, placering og en periode med brug gør lyden mere afbalanceret, blødere og fyldigere.",
-     "simpleTitle": "Lyden forbedres med omhyggelig opsætning og tilspilning",
-     "bias": "positive",
+    "run-in and amplification matter": {
+     "sentimentAnalysis": "Anmeldelserne viser, at omhyggelig kalibrering, tilstrækkelig forstærkereffekt og flere ugers tilspilning kan påvirke balance og bas mærkbart.",
+     "simpleTitle": "Tilspilning og forstærker har betydning",
+     "bias": "meh",
      "key": "setup",
-     "groupId": "e8eaef6c-ecff-4074-a7fc-55a3a7a52f77"
+     "groupId": "19b46b5b-8968-4f8f-8e79-ae9b4c07161a"
     },
-    "some listeners find the treble too sharp": {
-     "sentimentAnalysis": "To anmeldelser kritiserer en for lys eller unaturlig diskant og finder lyden mindre egnet til visse klassiske eller krævende musiktyper.",
-     "simpleTitle": "Nogle lyttere oplever diskanten som for skarp",
+    "bass can feel light or dry with demanding music": {
+     "sentimentAnalysis": "Nogle lyttere oplever dybbassen som utilstrækkelig ved krævende musik eller beskriver den som tør, især uden subwoofer.",
+     "simpleTitle": "Bassen kan virke let eller tør ved krævende musik",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "ca116365-c1eb-4ad9-933e-174acc2279e8"
+     "key": "bass",
+     "groupId": "aa5c2f85-6338-40f0-b9f2-55d14e417c68"
+    },
+    "compact and attractive design": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter den flotte finish, den kompakte størrelse og det samlede udtryk.",
+     "simpleTitle": "Kompakt og attraktivt design",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "2e74d202-7fe4-4b1c-8744-9433c6260c47"
     }
    },
    "grouping": {
-    "ca116365-c1eb-4ad9-933e-174acc2279e8": {
+    "da8f7080-3f02-44a8-a7f3-c41771b0085f": {
      "title": "Lydkvalitet",
-     "id": "ca116365-c1eb-4ad9-933e-174acc2279e8",
+     "id": "da8f7080-3f02-44a8-a7f3-c41771b0085f",
      "references": [
+      "51d70ab1-d265-4100-b6df-f485a4c08805",
       "43ad465f-5bdb-4ec9-9cdf-f759159b3ef9",
+      "c0ab1cea-5dcc-4a7d-8b8a-8410d4ebbfb5",
       "50c79847-f9b1-41f1-a68b-7ea5a395a4a4",
       "01181802-9154-456c-8a91-06ec32ef5603",
       "364804af-36c3-4849-aad7-258f0fbfee15",
-      "1d140e78-7e31-4e30-8d32-8ed24db37891",
+      "1d140e78-7e31-4e30-bc96-2183cbd88b87",
       "0686dd96-c928-4103-9506-1c6c338643d5",
       "5ed3d874-35bc-4ef6-aaec-5129a71db2db",
-      "f78dd3a6-21d6-4d2c-a600-42fa6088cbad",
       "f283aeea-4682-4f46-9616-2b1f4a64ea17",
-      "a3a93a09-ea05-4c3c-b4da-6dcdcd4be81b",
-      "7456f7fb-c62f-45f6-98eb-bd9ea2ed9c9e",
-      "5895d581-a6ff-43a3-b888-82242e7505f4",
       "e76bfbf6-a41f-4cd6-918f-9230f4a8eead",
       "17dead79-7edb-4ee6-97af-58f6835cb2e9",
-      "093a2d99-3f95-4d79-986e-c2f8b40055f1",
-      "5bdd63a9-79bd-43df-a010-05c261851ab4",
       "2a23e7c1-b74e-4d3a-a013-da5e5c249d91",
+      "2d3a9b5b-fdca-4e30-bc2c-88d1d3472eb0",
       "67d5f3f5-e1ff-4b63-8aca-82f790ab085b",
       "dddc52c0-16b5-4644-82f2-6161e01f07be",
       "91211a5e-d63a-4ece-9796-feeee8810dac",
@@ -544,51 +549,67 @@
       "d7d70692-a567-496f-b643-d05ca2a13ae2"
      ]
     },
-    "a3177e5b-a525-4469-8bd1-341fae14511b": {
+    "aa5c2f85-6338-40f0-b9f2-55d14e417c68": {
      "title": "Bas og subwoofer",
-     "id": "a3177e5b-a525-4469-8bd1-341fae14511b",
+     "id": "aa5c2f85-6338-40f0-b9f2-55d14e417c68",
      "references": [
       "43ad465f-5bdb-4ec9-9cdf-f759159b3ef9",
       "9b8715c8-074b-4140-8059-754ec2a1ea38",
-      "0686dd96-c928-4103-9506-1c6c338643d5",
       "fac79c1d-bf80-4f05-958f-8f5057f2f9a6",
-      "f78dd3a6-21d6-4d2c-a600-42fa6088cbad",
+      "0686dd96-c928-4103-9506-1c6c338643d5",
       "a2d4f6ad-4efd-4304-a9c8-66757e512013",
+      "f78dd3a6-21d6-4d2c-a600-42fa6088cbad",
       "a3a93a09-ea05-4c3c-b4da-6dcdcd4be81b",
       "41caa4f7-2fca-4ccf-b070-bf7935202d38",
       "5895d581-a6ff-43a3-b888-82242e7505f4",
-      "17dead79-7edb-4ee6-97af-58f6835cb2e9",
-      "093a2d99-3f95-4d79-986e-c2f8b40055f1",
       "5bdd63a9-79bd-43df-a010-05c261851ab4",
       "dddc52c0-16b5-4644-82f2-6161e01f07be",
       "91211a5e-d63a-4ece-9796-feeee8810dac",
       "054b1477-aace-44fb-b20a-225e3c2dbbb1",
+      "8029f1ac-40a1-4a24-8e4a-16fe7ac8ca20",
       "dc4b1713-a936-4ce6-847b-e226475e512c",
       "d72d65a8-3767-4df0-ba57-e92f785f1f48",
       "71804c6b-5a78-4e30-86d8-ea696748b169"
      ]
     },
-    "e8eaef6c-ecff-4074-a7fc-55a3a7a52f77": {
-     "title": "Opsætning og tilspilning",
-     "id": "e8eaef6c-ecff-4074-a7fc-55a3a7a52f77",
+    "19b46b5b-8968-4f8f-8e79-ae9b4c07161a": {
+     "title": "Opsætning og kompatibilitet",
+     "id": "19b46b5b-8968-4f8f-8e79-ae9b4c07161a",
      "references": [
       "c0ab1cea-5dcc-4a7d-8b8a-8410d4ebbfb5",
-      "30bde8b7-f325-4ef6-ad16-250984a056f6",
+      "9b8715c8-074b-4140-8059-754ec2a1ea38",
+      "3677f3bd-24cd-4bf6-ab93-1620041b46ca",
       "41caa4f7-2fca-4ccf-b070-bf7935202d38",
+      "7456f7fb-c62f-45f6-98eb-bd9ea2ed9c9e",
       "5895d581-a6ff-43a3-b888-82242e7505f4",
-      "5bdd63a9-79bd-43df-a010-05c261851ab4"
+      "a1bd28e5-15c6-4ae9-a161-fb4fc8528ff1",
+      "48d8b034-db87-4775-bbf2-684392994e86",
+      "89caab1c-1e65-49b4-95eb-8c96d801493a"
+     ]
+    },
+    "2e74d202-7fe4-4b1c-8744-9433c6260c47": {
+     "title": "Design og byggekvalitet",
+     "id": "2e74d202-7fe4-4b1c-8744-9433c6260c47",
+     "references": [
+      "51d70ab1-d265-4100-b6df-f485a4c08805",
+      "50c79847-f9b1-41f1-a68b-7ea5a395a4a4",
+      "70ea9400-7f08-4a50-9026-42392b69ebc0",
+      "7456f7fb-c62f-45f6-98eb-bd9ea2ed9c9e",
+      "8029f1ac-40a1-4a24-8e4a-16fe7ac8ca20",
+      "89caab1c-1e65-49b4-95eb-8c96d801493a",
+      "2583d313-501b-4f13-9e28-e3d840baff58"
      ]
     }
    },
-   "rating": 4.8125,
-   "count": 96,
-   "reviewCount": 53,
+   "rating": 4.81443298969072,
+   "count": 97,
+   "reviewCount": 54,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 1,
     "4": 13,
-    "5": 81
+    "5": 82
    }
   },
   "displayDecadeWarranty": true,

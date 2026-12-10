@@ -53,12 +53,12 @@
     "ESSEX1BANBFASIX",
     "ESSPR1SCX",
     "ESSEX2BANAIRGOX",
-    "BWFS805D5",
     "AQBANANA300SX",
     "AQROCKET33SCX",
     "AQBANANA100SX",
     "AQBANANA500SX",
-    "AQROCKET44SCX"
+    "AQROCKET44SCX",
+    "BWFS805D5"
    ],
    "isOutlet": "false"
   },
@@ -183,7 +183,7 @@
     "productCode": "BW805D5DWA",
     "ean": "714346345625",
     "priceDetails": {
-     "priceValueId": 1164007,
+     "priceValueId": 1324147,
      "price": 89900,
      "priceFormatted": "89.900,-",
      "salesUnit": "par",
@@ -285,7 +285,7 @@
     "productCode": "BW805D5LWA",
     "ean": "714346345632",
     "priceDetails": {
-     "priceValueId": 1164013,
+     "priceValueId": 1324161,
      "price": 89900,
      "priceFormatted": "89.900,-",
      "salesUnit": "par",
@@ -389,7 +389,7 @@
     "productCode": "BW805D5SBK",
     "ean": "714346343133",
     "priceDetails": {
-     "priceValueId": 1164019,
+     "priceValueId": 1324170,
      "price": 89900,
      "priceFormatted": "89.900,-",
      "salesUnit": "par",
@@ -487,7 +487,7 @@
     "productCode": "BW805D5WWH",
     "ean": "714346345649",
     "priceDetails": {
-     "priceValueId": 1164025,
+     "priceValueId": 1324185,
      "price": 89900,
      "priceFormatted": "89.900,-",
      "salesUnit": "par",
@@ -525,11 +525,12 @@
      "productCode": "BW805D5WWH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
