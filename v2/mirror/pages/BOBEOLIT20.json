@@ -139,13 +139,14 @@
     "productCode": "BOBEOLIT20BK",
     "ean": "5705260087994",
     "priceDetails": {
-     "priceValueId": 1129509,
+     "priceValueId": 1320205,
      "price": 4890,
      "priceFormatted": "4.890,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 4890
+     "unitPrice": 4890,
+     "unitPriceBefore": 3669
     },
     "techSpecs": [
      {
@@ -230,13 +231,14 @@
     "productCode": "BOBEOLIT20GR",
     "ean": "5705260088021",
     "priceDetails": {
-     "priceValueId": 1129516,
+     "priceValueId": 1320219,
      "price": 4890,
      "priceFormatted": "4.890,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 4890
+     "unitPrice": 4890,
+     "unitPriceBefore": 3669
     },
     "techSpecs": [
      {
@@ -279,8 +281,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "availableQuantity": 122,
+     "numberOfStoresExperience": 26,
+     "availableQuantity": 110,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -330,62 +332,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "B&O Beolit 20 roses bredt for varm, fyldig og medrivende lyd med kraftfuld bas, klare detaljer og imponerende lydspredning. Elegant design, solid konstruktion, mobilitet og praktisk trådløs mobilopladning giver ekstra værdi i hverdagen, mens batteritiden generelt vurderes som god. Enkelte anmeldelser nævner begrænset lydstyrke, lejlighedsvise forbindelsesproblemer, den klodsede størrelse, den høje pris samt manglende Wi‑Fi eller AirPlay, men den samlede vurdering er meget begejstret.",
+   "summary": "B&O Beolit 20 er en imponerende transportabel højttaler med varm, fyldig og kraftfuld lyd, dyb bas, klare detaljer og en omsluttende gengivelse, der fylder rummet. Det elegante design, den solide kvalitet, den enkle betjening, mobiliteten og den praktiske trådløse opladning gør den både alsidig og eksklusiv, mens batteritiden generelt får ros. Enkelte anmeldelser nævner begrænset maksimal lydstyrke, lejlighedsvise forbindelsesproblemer, den høje pris og det lidt klodsede format, men den samlede vurdering er meget begejstret.",
    "headlines": {
-    "elegant, premium design and solid construction": {
-     "sentimentAnalysis": "Højttaleren beskrives gentagne gange som smuk, diskret og velbygget med et eksklusivt udtryk, der passer godt ind i hjemmet.",
-     "simpleTitle": "Elegant premiumdesign og solid konstruktion",
+    "warm, rich and room-filling sound": {
+     "sentimentAnalysis": "Højttaleren roses bredt for varm, fyldig og detaljeret lyd med kraftig bas og bred spredning.",
+     "simpleTitle": "Varm, fyldig og rumfyldende lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "569bc6c3-bfb5-49e1-bd74-0f731fd28fc4"
+    },
+    "elegant premium design": {
+     "sentimentAnalysis": "Designet beskrives konsekvent som smukt, stilfuldt, diskret og velegnet til at stå fremme i hjemmet.",
+     "simpleTitle": "Elegant premiumdesign",
      "bias": "positive",
      "key": "design",
-     "groupId": "095c1997-dd18-49cb-9728-daf0aae0ccc6"
+     "groupId": "3451005f-8f14-4d94-86e4-058c7538618d"
     },
-    "pairing and app features are convenient": {
-     "sentimentAnalysis": "Anmeldelserne oplever generelt opsætning, Bluetooth-parring, appstyring og stereoparring som nemt og nyttigt.",
-     "simpleTitle": "Parring og appfunktioner er praktiske",
-     "bias": "positive",
-     "key": "connectivity",
-     "groupId": "08dab770-1c16-4aff-b561-7cbf40eaf59f"
-    },
-    "warm, rich sound with powerful bass": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående den varme, fyldige gengivelse, den dybe bas og den stærke musikalske virkning, især til basrig musik og udendørs brug.",
-     "simpleTitle": "Varm og fyldig lyd med kraftfuld bas",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "8f2da105-4726-4711-ac89-b314abe645f1"
-    },
-    "battery life is generally strong": {
-     "sentimentAnalysis": "De fleste batterikommentarer beskriver lang eller pålidelig afspilning, som understøtter udendørs brug og lang tids lytning mellem opladninger.",
-     "simpleTitle": "Batteritiden er generelt god",
+    "long-lasting battery": {
+     "sentimentAnalysis": "Batteritiden vurderes ofte som lang eller tilstrækkelig til længere brug både inde og ude.",
+     "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "70fa100d-086a-4743-bab0-d3fe5a36eb9e"
+     "groupId": "63f7933c-1f6c-4584-af08-96052df8b7fb"
     },
-    "clear detail and room-filling projection": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver detaljerede diskanttoner, afbalancerede mellemtoner, bred rundstrålende lydspredning og overbevisende lydstyrke både lavt og højt.",
-     "simpleTitle": "Klare detaljer og fyldig lydspredning",
+    "convenient wireless phone charging": {
+     "sentimentAnalysis": "Den trådløse opladning på toppen fremhæves gentagne gange som en nyttig og velkommen ekstra funktion.",
+     "simpleTitle": "Praktisk trådløs mobilopladning",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "8f2da105-4726-4711-ac89-b314abe645f1"
+     "key": "wireless-charging",
+     "groupId": "dd355ed1-c353-4d7e-bef4-8284079cee36"
     },
-    "some listeners want more volume and clarity": {
-     "sentimentAnalysis": "Et mindretal oplever den maksimale lydstyrke som begrænset; nogle savner trøkk og klarhed, og bassen kan lejlighedsvis overdøve diskanten indendørs.",
-     "simpleTitle": "Nogle savner mere lydstyrke og klarhed",
+    "maximum volume can feel limited": {
+     "sentimentAnalysis": "Flere anmeldelser oplever, at højttaleren er mere stille end forventet i forhold til størrelsen, trods den ellers gode lydkvalitet.",
+     "simpleTitle": "Maksimal lydstyrke kan føles begrænset",
      "bias": "negative",
      "key": "sound",
-     "groupId": "8f2da105-4726-4711-ac89-b314abe645f1"
-    },
-    "multi-device connection and wireless standards are limited": {
-     "sentimentAnalysis": "Nogle brugere oplever upålidelig parring eller manglende mulighed for at forbinde flere enheder, mens en anmeldelse savner Wi‑Fi og AirPlay.",
-     "simpleTitle": "Forbindelse til flere enheder og trådløse standarder er begrænset",
-     "bias": "negative",
-     "key": "connectivity",
-     "groupId": "08dab770-1c16-4aff-b561-7cbf40eaf59f"
+     "groupId": "569bc6c3-bfb5-49e1-bd74-0f731fd28fc4"
     }
    },
    "grouping": {
-    "8f2da105-4726-4711-ac89-b314abe645f1": {
+    "569bc6c3-bfb5-49e1-bd74-0f731fd28fc4": {
      "title": "Lydkvalitet",
-     "id": "8f2da105-4726-4711-ac89-b314abe645f1",
+     "id": "569bc6c3-bfb5-49e1-bd74-0f731fd28fc4",
      "references": [
       "62a61ee9-9d4b-4edd-900b-52ad2772f475",
       "e824bf08-6dc5-4986-88f1-ef3ed5776478",
@@ -416,9 +404,14 @@
       "d44ff400-811e-406b-8ca9-844fe4e61e78",
       "bb441565-2174-4354-816b-78ff9facfcfc",
       "28b80f19-1841-45a0-a4af-0d5f26ef6eea",
+      "d866f5d8-09ad-4bd4-8400-b9f8f8a9ad7b",
       "e2988743-3bf2-413b-9be9-9e3843c8829b",
       "647e5b1a-830c-42b3-bc28-855f9ed85110",
+      "97d7c5fc-6b71-47ce-b7b8-92c1a4895db8",
+      "b809c333-200d-47ec-9dbd-d3c91b4b396c",
       "8fd5fadd-7ec0-4837-b7fb-3a2e0f267142",
+      "4bf85f6a-dbb9-4f83-9ccb-8818c2d027ee",
+      "e53ecdbf-8c8f-4add-bda2-5bd7da25c2b9",
       "ec11293a-7fee-41e8-be2b-cdaf2bf296ff",
       "81f9fce2-fc7e-4d6d-9a8c-d56f6a0b95ac",
       "e1310014-4262-4c26-9d92-f404ade33f63",
@@ -446,7 +439,7 @@
       "650477b7-d2f6-4ce9-ae8f-743a70f31f86",
       "6e194104-1863-4f1e-b579-3a0b62982b3f",
       "6ec26fd3-2cbc-42f0-88af-dedead3d9cf7",
-      "ba98a3a1-49c4-4ceb-8a97-d60221260459",
+      "c628bd18-d58a-439f-9c90-6d5195f163bc",
       "48ff2b07-9799-4728-b8fb-f1924ec5e7c7",
       "a315b9d1-577b-44e4-88ad-ad2403d749f8",
       "1dfe2255-5356-415b-89fc-fc6b489b7d94",
@@ -455,83 +448,78 @@
       "90926cdd-8cb3-4ae8-a9ff-04a9ffd3529a"
      ]
     },
-    "095c1997-dd18-49cb-9728-daf0aae0ccc6": {
-     "title": "Design og konstruktion",
-     "id": "095c1997-dd18-49cb-9728-daf0aae0ccc6",
+    "3451005f-8f14-4d94-86e4-058c7538618d": {
+     "title": "Design og kvalitet",
+     "id": "3451005f-8f14-4d94-86e4-058c7538618d",
      "references": [
       "c1b97389-d24b-489d-9da1-a6ffb91c9bc0",
       "61dc0c9d-b107-4779-8ee4-943f7a2f2895",
       "69487007-f999-416a-9c5c-1ee341383c28",
-      "70f06b4a-ebe3-468c-8811-25e96b252236",
-      "af274ae1-9dd1-4b95-9f86-70cd51a61ae8",
       "e8478610-fcb2-4c5f-b9d7-7b8796653c80",
       "bb441565-2174-4354-816b-78ff9facfcfc",
+      "b809c333-200d-47ec-9dbd-d3c91b4b396c",
       "8fd5fadd-7ec0-4837-b7fb-3a2e0f267142",
       "e53ecdbf-8c8f-4add-bda2-5bd7da25c2b9",
       "81f9fce2-fc7e-4d6d-9a8c-d56f6a0b95ac",
+      "e2d91acf-48f3-4b93-a797-b3340300a9c2",
       "e0004368-a425-4675-a5a7-2267e21a1a6a",
       "c6a56397-311f-41b4-9a93-aceba5824dba",
+      "b45c2cba-432f-490d-abaa-018ebadfd05c",
       "42c748b6-e4ae-4526-b086-2602ed5a1d8e",
       "d472630b-52d2-4669-b334-d625b778e782",
+      "a66be050-385a-4b7f-ad28-7ee62f1b52e6",
       "25700388-3a98-48f5-a03c-f6cff799dd5c",
       "8a88c580-c084-4634-957e-b43ce2e6e2af",
       "99c545c8-a0c3-4231-897b-b18d7dbde332",
       "650477b7-d2f6-4ce9-ae8f-743a70f31f86",
       "6e194104-1863-4f1e-b579-3a0b62982b3f",
       "6ec26fd3-2cbc-42f0-88af-dedead3d9cf7",
-      "a66be050-385a-4b7f-ad28-7ee62f1b52e6",
+      "a315b9d1-577b-44e4-88ad-ad2403d749f8",
       "1dfe2255-5356-415b-89fc-fc6b489b7d94"
      ]
     },
-    "08dab770-1c16-4aff-b561-7cbf40eaf59f": {
-     "title": "Forbindelse og betjening",
-     "id": "08dab770-1c16-4aff-b561-7cbf40eaf59f",
-     "references": [
-      "e824bf08-6dc5-4986-88f1-ef3ed5776478",
-      "29ffe7f9-dd80-4bea-9411-df6d814422cd",
-      "445144b0-70b6-4ae1-8805-527cb8132666",
-      "47766959-8893-4ce4-8738-f92d69a8e67a",
-      "2fc5aec6-0c0e-4bb8-a414-15c49eadd874",
-      "d866f5d8-09ad-4bd4-8400-b9f8f8a9ad7b",
-      "bfbc65e7-31d9-4eda-8eff-f9d57fa87c4d",
-      "c628bd18-d58a-439f-9c90-6d5195f163bc",
-      "708c0c20-5940-47e6-9a2a-5bf440954c3c",
-      "845f9c86-aff2-4d6f-a86b-1189a36235b2",
-      "3f1019f6-6dc0-4142-86c1-3a931f8c3c17",
-      "c6a56397-311f-41b4-9a93-aceba5824dba",
-      "e0004368-a425-4675-a5a7-2267e21a1a6a",
-      "f5bf5eea-7483-43db-b687-58304d50a10d",
-      "2a71225c-aee0-4a01-981d-63f5bdc05ec6"
-     ]
-    },
-    "70fa100d-086a-4743-bab0-d3fe5a36eb9e": {
+    "63f7933c-1f6c-4584-af08-96052df8b7fb": {
      "title": "Batteritid",
-     "id": "70fa100d-086a-4743-bab0-d3fe5a36eb9e",
+     "id": "63f7933c-1f6c-4584-af08-96052df8b7fb",
      "references": [
       "099c7824-0d43-4f4b-8c76-d68fc239c1d3",
       "39d5c252-0046-4d82-9b42-79a0ccbb4bd7",
       "e85113c1-5237-4089-be22-00f14b0ee41b",
       "bb441565-2174-4354-816b-78ff9facfcfc",
-      "25700388-3a98-48f5-a03c-f6cff799dd5c",
       "e0004368-a425-4675-a5a7-2267e21a1a6a",
+      "25700388-3a98-48f5-a03c-f6cff799dd5c",
+      "708c0c20-5940-47e6-9a2a-5bf440954c3c",
       "f7ef36b2-30df-46ee-9761-907e6694e39a",
       "650477b7-d2f6-4ce9-ae8f-743a70f31f86",
       "c628bd18-d58a-439f-9c90-6d5195f163bc",
-      "f7ef36b2-30df-46ee-9761-907e6694e39a",
       "fbf709ba-63e0-4e1e-a036-21f638df9c57",
-      "708c0c20-5940-47e6-9a2a-5bf440954c3c"
+      "af274ae1-9dd1-4b95-9f86-70cd51a61ae8"
+     ]
+    },
+    "dd355ed1-c353-4d7e-bef4-8284079cee36": {
+     "title": "Trådløs opladning",
+     "id": "dd355ed1-c353-4d7e-bef4-8284079cee36",
+     "references": [
+      "70f06b4a-ebe3-468c-8811-25e96b252236",
+      "af274ae1-9dd1-4b95-9f86-70cd51a61ae8",
+      "d44ff400-811e-406b-8ca9-844fe4e61e78",
+      "e0004368-a425-4675-a5a7-2267e21a1a6a",
+      "c6a56397-311f-41b4-9a93-aceba5824dba",
+      "25700388-3a98-48f5-a03c-f6cff799dd5c",
+      "845f9c86-aff2-4d6f-a86b-1189a36235b2",
+      "1dfe2255-5356-415b-89fc-fc6b489b7d94"
      ]
     }
    },
-   "rating": 4.6986301369863,
-   "count": 219,
+   "rating": 4.7,
+   "count": 220,
    "reviewCount": 110,
    "distribution": {
     "1": 4,
     "2": 1,
     "3": 8,
     "4": 31,
-    "5": 175
+    "5": 176
    }
   },
   "brandName": "Bang & Olufsen",

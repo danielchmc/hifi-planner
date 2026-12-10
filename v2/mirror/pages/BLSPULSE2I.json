@@ -198,7 +198,7 @@
     "productCode": "BLSPULSE2IBK",
     "ean": "5703120290676",
     "priceDetails": {
-     "priceValueId": 1211486,
+     "priceValueId": 1352949,
      "price": 5799,
      "priceFormatted": "5.799,-",
      "priceBefore": 6799,
@@ -264,7 +264,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 23,
-     "availableQuantity": 59,
+     "availableQuantity": 50,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -325,7 +325,7 @@
     "productCode": "BLSPULSE2IWH",
     "ean": "5703120291673",
     "priceDetails": {
-     "priceValueId": 1211489,
+     "priceValueId": 1352953,
      "price": 5799,
      "priceFormatted": "5.799,-",
      "priceBefore": 6799,
@@ -391,7 +391,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 23,
-     "availableQuantity": 26,
+     "availableQuantity": 13,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -495,48 +495,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BLSPULSE2I får bred ros for varm, klar og kraftfuld lyd med imponerende bas, detaljer og evne til at fylde rummet i forhold til størrelse og pris. Den kompakte og alsidige højttaler fungerer især godt som stereopar, mens BluOS giver mange kontrolmuligheder og nyttige justeringer. Opsætning og software kan dog være mindre intuitive, og enkelte oplever problemer med Wi-Fi, forbindelser og stabilitet samt for dominerende bas eller et mindre raffineret mellemregister.",
+   "summary": "BLSPULSE2I leverer en varm, klar og slagkraftig lyd med overraskende dyb bas, fine detaljer og nok kraft til at fylde alt fra et køkken til et stort rum. Den kompakte højttaler fungerer især godt som del af et stereopar, mens BluOS giver omfattende styring og nyttige lydjusteringer, selv om appen og den trådløse stabilitet indimellem kan være frustrerende. Samlet set er BLSPULSE2I en imponerende, omsluttende og meget anbefalelsesværdig højttaler til prisen.",
    "headlines": {
-    "warm, clear and powerful sound": {
-     "sentimentAnalysis": "Anmelderne beskriver lyden som klar, fyldig, kraftfuld og basrig med gode detaljer og stor gennemslagskraft.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd",
+    "rich, clear sound with deep bass": {
+     "sentimentAnalysis": "Anmeldelserne roser den fyldige, rene og kraftfulde gengivelse, især den dybe bas, klarheden og detaljerne.",
+     "simpleTitle": "Fyldig, klar lyd med dyb bas",
      "bias": "positive",
      "key": "sound",
-     "groupId": "8a60d4ab-9b84-4946-af55-32b2d4244856"
+     "groupId": "5490d59d-d70c-49ee-8016-f738b54135d2"
     },
-    "wi-Fi and connection stability can be inconsistent": {
-     "sentimentAnalysis": "En mindre del af anmeldelserne rapporterer om Wi-Fi-udfald, svagt signal, lydafbrydelser eller forbindelsesproblemer mellem komponenterne.",
-     "simpleTitle": "Wi-Fi og forbindelsesstabilitet kan variere",
+    "bluOS offers useful control and adjustment": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter intuitiv appstyring, lydjustering, mange muligheder og praktisk adgang fra mobil eller computer.",
+     "simpleTitle": "BluOS giver nyttig styring og justering",
+     "bias": "positive",
+     "key": "app",
+     "groupId": "25352f9f-d795-4029-8f5d-54b74dfa9231"
+    },
+    "the app and wireless connections can be unstable": {
+     "sentimentAnalysis": "Anmeldelserne nævner Wi-Fi-udfald, afbrydelser i afspilningen, parringsfejl og langsomme forbindelser mellem højttalere og mobile enheder.",
+     "simpleTitle": "Appen og trådløse forbindelser kan være ustabile",
      "bias": "negative",
      "key": "connectivity",
-     "groupId": "f6317e5f-81bb-4010-bc94-127574b959c5"
+     "groupId": "e3d7fd80-2fdf-447d-a63a-89015da84f35"
     },
-    "bass can overpower the midrange": {
-     "sentimentAnalysis": "Nogle lyttere oplever bassen som for dominerende eller ønsker mere dybde, mens en anden savner lidt mellemregister.",
-     "simpleTitle": "Bassen kan dominere mellemtonen",
-     "bias": "negative",
+    "powerful enough for large spaces": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en ren, høj og rumfyldende gengivelse i køkkener, stuer og et stort showroom.",
+     "simpleTitle": "Kraftig nok til store rum",
+     "bias": "positive",
      "key": "sound",
-     "groupId": "8a60d4ab-9b84-4946-af55-32b2d4244856"
+     "groupId": "5490d59d-d70c-49ee-8016-f738b54135d2"
     },
-    "stereo pairing improves the presentation": {
-     "sentimentAnalysis": "To højttalere kan med succes kombineres til et stærkere stereosystem med bedre rumfornemmelse og ydeevne.",
-     "simpleTitle": "Stereoparring forbedrer gengivelsen",
+    "stereo pairing improves the sound": {
+     "sentimentAnalysis": "Anmeldelserne fortæller, at to sammenkoblede højttalere giver en effektiv og tydeligt bedre stereogengivelse.",
+     "simpleTitle": "Stereoparring forbedrer lyden",
      "bias": "positive",
      "key": "stereo",
-     "groupId": "66001ab1-fc17-41f6-9ac7-16ad37c725fd"
+     "groupId": "44f5c308-e0d5-4925-816d-230202135b1d"
     },
-    "software and controls take time to master": {
-     "sentimentAnalysis": "Flere anmeldelser nævner en indlæringskurve, mindre intuitiv software eller besværlig direkte betjening.",
-     "simpleTitle": "Software og betjening kræver tilvænning",
+    "some listeners find the bass too dominant or the midrange too thin": {
+     "sentimentAnalysis": "Nogle anmeldelser efterlyser en mere afbalanceret klang med mindre dominerende bas, tydeligere vokaler eller mere dybbas.",
+     "simpleTitle": "Nogle lyttere oplever bassen som for dominerende eller mellemtonen som for tynd",
      "bias": "negative",
-     "key": "usability",
-     "groupId": "1e58c5b0-27d7-442a-958b-fc8c92d43321"
+     "key": "sound",
+     "groupId": "5490d59d-d70c-49ee-8016-f738b54135d2"
     }
    },
    "grouping": {
-    "8a60d4ab-9b84-4946-af55-32b2d4244856": {
+    "5490d59d-d70c-49ee-8016-f738b54135d2": {
      "title": "Lydkvalitet",
-     "id": "8a60d4ab-9b84-4946-af55-32b2d4244856",
+     "id": "5490d59d-d70c-49ee-8016-f738b54135d2",
      "references": [
       "db846b81-7a8a-4882-852f-7278663df3e1",
       "dd156069-61b1-4c91-93fb-b70e0eab9acb",
@@ -547,13 +554,13 @@
       "888dac13-b9eb-455c-bf32-506e0bdbbf20",
       "44179c9b-513c-42a5-b31b-b7e18cc02dc1",
       "46ddd096-d3b1-467c-8ce4-5f001496d22f",
+      "d08c8ffa-817c-4d94-be0a-2dba50e99bf5",
       "e3d28a76-490d-40ce-b536-20c91630d632",
       "5902ca71-1db0-4495-96b6-77bca6ab41e9",
       "2cb98cfd-e0ef-4d26-b493-e9ee54139b68",
       "4ab69097-77e1-4bb3-923e-41a1da59243f",
       "c7434ab5-82c9-4f97-9d97-733eb18fdfee",
       "03fcd760-f575-4f46-985f-f59cc2abdd17",
-      "04ce5a5c-6937-4cb9-8921-8353aacf5d59",
       "53693d47-8541-4a68-a351-d418dc2690da",
       "f600a003-b5e0-4e9d-9e64-da3e1bcadee9",
       "9fb44521-68de-4a07-87c4-cb8776aa901f",
@@ -566,54 +573,50 @@
       "e64567b0-3126-4539-a334-bc89fc3a1230",
       "754140f5-5d93-480a-b62f-5050934f84bd",
       "2e9a78a5-c4e9-4403-a969-0f95b556cda1",
-      "a177d910-db9d-47ad-a059-b00f9e6faa3a",
       "5ae2c3be-e1f7-490b-97df-9a697f228009",
       "4313f706-6fe6-45bf-9fd4-f57181ed1a4d",
       "9e3b1dd2-6ec6-4883-907c-d04bb172be5c",
       "321d4e51-7a09-4d91-8ece-9fd9cd4a5533",
-      "d08c8ffa-817c-4d94-be0a-2dba50e99bf5",
-      "27495bbf-82e1-4a2d-97c8-d492f8640313",
       "8614b756-27bc-48de-ba60-3af798d0ba28"
      ]
     },
-    "1e58c5b0-27d7-442a-958b-fc8c92d43321": {
-     "title": "Brugervenlighed",
-     "id": "1e58c5b0-27d7-442a-958b-fc8c92d43321",
+    "25352f9f-d795-4029-8f5d-54b74dfa9231": {
+     "title": "App og brugervenlighed",
+     "id": "25352f9f-d795-4029-8f5d-54b74dfa9231",
      "references": [
       "db846b81-7a8a-4882-852f-7278663df3e1",
       "a8d39d81-4f1b-4822-acb1-2a07fd4abbae",
-      "fb28102b-5ab5-4147-b5c8-a48fc623e24f",
       "46ddd096-d3b1-467c-8ce4-5f001496d22f",
+      "fb28102b-5ab5-4147-b5c8-a48fc623e24f",
+      "00042782-2587-4514-b7d1-2a90e5e2f2a2",
+      "05d80fd8-8b66-4ee2-aeab-5e824a8da55d",
       "dab2811f-cc7f-49be-ad57-2c3067cd1b73",
       "9fb44521-68de-4a07-87c4-cb8776aa901f",
       "1a6123f0-4b82-43db-9245-91878f3cf5c9",
       "efa662eb-a0bf-496a-bc1c-bfdee0da4338",
-      "2e9a78a5-c4e9-4403-a969-0f95b556cda1",
       "a177d910-db9d-47ad-a059-b00f9e6faa3a",
       "321d4e51-7a09-4d91-8ece-9fd9cd4a5533",
-      "05d80fd8-8b66-4ee2-aeab-5e824a8da55f",
       "16c90b8a-4f62-40dd-9f32-3af4c5b3ad85"
      ]
     },
-    "f6317e5f-81bb-4010-bc94-127574b959c5": {
-     "title": "Forbindelse",
-     "id": "f6317e5f-81bb-4010-bc94-127574b959c5",
-     "references": [
-      "00042782-2587-4514-b7d1-2a90e5e2f2a2",
-      "f600a003-b5e0-4e9d-9e64-da3e1bcadee9",
-      "9a0a6f9f-51f0-434f-96a0-713f65975f65",
-      "16c90b8a-4f62-40dd-9f32-3af4c5b3ad85",
-      "a177d910-db9d-47ad-a059-b00f9e6faa3a"
-     ]
-    },
-    "66001ab1-fc17-41f6-9ac7-16ad37c725fd": {
+    "44f5c308-e0d5-4925-816d-230202135b1d": {
      "title": "Stereoparring",
-     "id": "66001ab1-fc17-41f6-9ac7-16ad37c725fd",
+     "id": "44f5c308-e0d5-4925-816d-230202135b1d",
      "references": [
       "61028da9-ed92-42d2-a546-9a1d0b96746c",
       "04ce5a5c-6937-4cb9-8921-8353aacf5d59",
       "a177d910-db9d-47ad-a059-b00f9e6faa3a",
       "321d4e51-7a09-4d91-8ece-9fd9cd4a5533",
+      "16c90b8a-4f62-40dd-9f32-3af4c5b3ad85"
+     ]
+    },
+    "e3d7fd80-2fdf-447d-a63a-89015da84f35": {
+     "title": "Trådløs forbindelse",
+     "id": "e3d7fd80-2fdf-447d-a63a-89015da84f35",
+     "references": [
+      "00042782-2587-4514-b7d1-2a90e5e2f2a2",
+      "f600a003-b5e0-4e9d-9e64-da3e1bcadee9",
+      "9a0a6f9f-51f0-434f-96a0-713f65975f65",
       "16c90b8a-4f62-40dd-9f32-3af4c5b3ad85"
      ]
     }

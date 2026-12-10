@@ -214,7 +214,7 @@
     "productCode": "BLSP431BK",
     "ean": "786357003245",
     "priceDetails": {
-     "priceValueId": 1217470,
+     "priceValueId": 1352956,
      "price": 5999,
      "priceFormatted": "5.999,-",
      "priceBefore": 7499,
@@ -276,7 +276,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 636,
+     "availableQuantity": 616,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -340,7 +340,7 @@
     "productCode": "BLSP431TAN",
     "ean": "786357003313",
     "priceDetails": {
-     "priceValueId": 1217493,
+     "priceValueId": 1352959,
      "price": 5999,
      "priceFormatted": "5.999,-",
      "priceBefore": 7499,
@@ -406,7 +406,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 71,
+     "availableQuantity": 147,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -552,58 +552,51 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BLSP431 leverer varm, fyldig og slagkraftig lyd fra et kompakt design med tydelige dialoger og stærk gengivelse af musik og TV i mindre rum. Installationen er generelt enkel, især via appen, og det diskrete design passer godt ind i hjemmet. Lejlighedsvise problemer med opstart, synkronisering og app-betjening trækker ned, mens Dolby Atmos og evnen til at fylde større rum er begrænset.",
+   "summary": "BLSP431 leverer varm, kraftfuld og detaljeret lyd fra en kompakt soundbar med tydelige dialoger og overbevisende fylde i mindre stuer. Opsætningen er som regel enkel, BluOS-integrationen er alsidig, og det diskrete design passer flot ind i hjemmet. Lejlighedsvise problemer ved opstart, stabilitet og betjening samt begrænset Dolby Atmos-effekt og utilstrækkelig basreduktion i nattilstand dæmper dog den ellers meget begejstrede vurdering.",
    "headlines": {
-    "warm, full sound with clear dialogue": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den fyldige, kraftige lyd, den gode bas og især tydelige TV-dialoger.",
+    "warm, rich sound with clear dialogue": {
+     "sentimentAnalysis": "Lyden roses gentagne gange som god, fyldig og detaljeret, især på grund af tydelige TV-dialoger og kraftig bas for en kompakt soundbar.",
      "simpleTitle": "Varm og fyldig lyd med tydelige dialoger",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2b50260c-c19a-439a-9c59-b525b8f80354"
+     "key": "sound",
+     "groupId": "6199b30c-b84f-4ea8-b285-7537822e23e5"
+    },
+    "easy setup and everyday operation": {
+     "sentimentAnalysis": "Installationen beskrives ofte som nem, hvor app-vejledning, TV-fjernbetjening og god service bidrager til en problemfri start.",
+     "simpleTitle": "Nem opsætning og betjening",
+     "bias": "positive",
+     "key": "setup",
+     "groupId": "f0dcd36d-253e-49c5-84cb-6e42957bd759"
     },
     "compact design suits smaller rooms": {
-     "sentimentAnalysis": "Den kompakte og solide soundbar falder ind i indretningen og fungerer især godt i mindre stuer.",
+     "sentimentAnalysis": "Den kompakte form, det flotte udseende og den gode ydelse i mindre stuer bliver konsekvent værdsat.",
      "simpleTitle": "Kompakt design passer til mindre rum",
      "bias": "positive",
-     "key": "design-size",
-     "groupId": "2bf3d86f-dfef-4232-a8f5-ec21440d1c08"
+     "key": "design",
+     "groupId": "23888891-5078-47fc-82a9-1a9c86478175"
     },
-    "easy installation and everyday control": {
-     "sentimentAnalysis": "Installationen beskrives ofte som nem, og app-hjælp, TV-fjernbetjening og god service får ros.",
-     "simpleTitle": "Nem installation og daglig betjening",
-     "bias": "positive",
-     "key": "installation",
-     "groupId": "0738f59a-1ade-45f9-8b12-9605841b4350"
-    },
-    "startup and system stability need improvement": {
-     "sentimentAnalysis": "Flere anmeldelser nævner nedlukninger, langsom eller forvrænget lyd efter TV-opstart samt ustabilitet med ekstra baghøjttalere.",
-     "simpleTitle": "Opstart og systemstabilitet bør forbedres",
+    "startup glitches require restarting or muting": {
+     "sentimentAnalysis": "Flere anmeldelser rapporterer lydproblemer efter TV-opstart, hvor genstart eller mute og unmute er nødvendigt for at få normal lyd tilbage.",
+     "simpleTitle": "Problemer ved opstart kræver genstart eller lydløs tilstand",
      "bias": "negative",
      "key": "reliability",
-     "groupId": "21b5ce49-2b07-449f-9691-bb2190ce9714"
+     "groupId": "72be7843-5601-4524-9a9e-7d07594af51a"
     },
-    "immersive stereo effect and music playback": {
-     "sentimentAnalysis": "Musik lyder godt med understøttelse af hovedtelefoner og USB-afspilning samt en lejlighedsvis rumfyldende stereoeffekt.",
-     "simpleTitle": "Rumlig stereoeffekt og musikafspilning",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2b50260c-c19a-439a-9c59-b525b8f80354"
-    },
-    "limited app clarity and Dolby Atmos impact": {
-     "sentimentAnalysis": "App-betjeningen kan virke uoverskuelig, især med ekstra højttalere, mens Dolby Atmos er vanskelig at opleve.",
-     "simpleTitle": "Uoverskuelig app og begrænset Dolby Atmos-effekt",
+    "app and extra controls can be unclear": {
+     "sentimentAnalysis": "Nogle brugere oplever appen og betjeningen som uklare, især med ekstra Pulse Flex-højttalere, mens ekstraknapperne vurderes som begrænsede.",
+     "simpleTitle": "App og ekstra betjening kan være uklar",
      "bias": "negative",
-     "key": "operation",
-     "groupId": "97fc3be8-c68d-4851-b3c5-656dd70fcdab"
+     "key": "control",
+     "groupId": "1069bd18-db1b-43d1-9007-0e1f6401dcbd"
     }
    },
    "grouping": {
-    "2b50260c-c19a-439a-9c59-b525b8f80354": {
+    "6199b30c-b84f-4ea8-b285-7537822e23e5": {
      "title": "Lydkvalitet",
-     "id": "2b50260c-c19a-439a-9c59-b525b8f80354",
+     "id": "6199b30c-b84f-4ea8-b285-7537822e23e5",
      "references": [
-      "b86eb16b-63c2-48e4-a66e-4645bb68c616",
       "028540d4-1b6a-4f17-af96-39f233c1b4db",
+      "b86eb16b-63c2-48e4-a66e-4645bb68c616",
       "2fbc7e47-12a6-467f-82da-2579e500e3e4",
       "ad388058-ad2c-4577-bbbc-a3502c917772",
       "92b2c287-83d5-43dd-8075-6ebfed78aab2",
@@ -613,6 +606,7 @@
       "f8834b83-def5-4682-a848-4c20d7e0f6cc",
       "6afb196f-d4e9-401b-8629-6b1f06293267",
       "3576a78c-d52e-4984-8702-b795f757f5c3",
+      "ed718023-5611-4655-8f9a-daf2cf4e7939",
       "9c9975d3-9aef-49b7-8bbb-42f7ded3973d",
       "c546bcb8-607e-41c6-90c3-500e8067e792",
       "61eca6f7-1e5c-482f-a1a5-df0148234cae",
@@ -621,11 +615,25 @@
       "12ad4cca-6188-4498-95fd-95bfc6523a5c"
      ]
     },
-    "0738f59a-1ade-45f9-8b12-9605841b4350": {
-     "title": "Installation og opsætning",
-     "id": "0738f59a-1ade-45f9-8b12-9605841b4350",
+    "23888891-5078-47fc-82a9-1a9c86478175": {
+     "title": "Design og rumstørrelse",
+     "id": "23888891-5078-47fc-82a9-1a9c86478175",
      "references": [
-      "b86eb16b-63c2-48e4-a66e-4645bb68c616",
+      "2f48f777-dd84-4175-a408-6fa7bb59eab8",
+      "ad388058-ad2c-4577-bbbc-a3502c917772",
+      "7bd15b34-5a2f-4fae-9b06-5f95b30663ac",
+      "df9dfca7-33f2-4274-836c-bbaf53cbda31",
+      "9c9975d3-9aef-49b7-8bbb-42f7ded3973d",
+      "c546bcb8-607e-41c6-90c3-500e8067e792",
+      "61eca6f7-1e5c-482f-a1a5-df0148234cae",
+      "755d8d3c-a7b6-4524-b51a-8ca7ee11cafd"
+     ]
+    },
+    "f0dcd36d-253e-49c5-84cb-6e42957bd759": {
+     "title": "Opsætning og installation",
+     "id": "f0dcd36d-253e-49c5-84cb-6e42957bd759",
+     "references": [
+      "2f48f777-dd84-4175-a408-6fa7bb59eab8",
       "2fbc7e47-12a6-467f-82da-2579e500e3e4",
       "ad388058-ad2c-4577-bbbc-a3502c917772",
       "f8834b83-def5-4682-a848-4c20d7e0f6cc",
@@ -633,33 +641,21 @@
       "27c5e585-b40a-4b3d-8e58-e254023529c5"
      ]
     },
-    "97fc3be8-c68d-4851-b3c5-656dd70fcdab": {
-     "title": "Betjening og app",
-     "id": "97fc3be8-c68d-4851-b3c5-656dd70fcdab",
+    "1069bd18-db1b-43d1-9007-0e1f6401dcbd": {
+     "title": "App og betjening",
+     "id": "1069bd18-db1b-43d1-9007-0e1f6401dcbd",
      "references": [
+      "2fbc7e47-12a6-467f-82da-2579e500e3e4",
       "92b2c287-83d5-43dd-8075-6ebfed78aab2",
       "f4a21b82-8a96-4634-827b-c448f9bbbbdc",
       "f8834b83-def5-4682-a848-4c20d7e0f6cc",
       "c546bcb8-607e-41c6-90c3-500e8067e792",
-      "83cff80b-1aea-433a-b92e-a6fef9572ffc",
-      "72acde33-9378-4913-a289-b77b93f7c16b"
+      "83cff80b-1aea-433a-b92e-a6fef9572ffc"
      ]
     },
-    "2bf3d86f-dfef-4232-a8f5-ec21440d1c08": {
-     "title": "Design og rumstørrelse",
-     "id": "2bf3d86f-dfef-4232-a8f5-ec21440d1c08",
-     "references": [
-      "ad388058-ad2c-4577-bbbc-a3502c917772",
-      "7bd15b34-5a2f-4fae-9b06-5f95b30663ac",
-      "9c9975d3-9aef-49b7-8bbb-42f7ded3973d",
-      "61eca6f7-1e5c-482f-a1a5-df0148234cae",
-      "755d8d3c-a7b6-4524-b51a-8ca7ee11cafd",
-      "c546bcb8-607e-41c6-90c3-500e8067e792"
-     ]
-    },
-    "21b5ce49-2b07-449f-9691-bb2190ce9714": {
-     "title": "Pålidelighed og stabilitet",
-     "id": "21b5ce49-2b07-449f-9691-bb2190ce9714",
+    "72be7843-5601-4524-9a9e-7d07594af51a": {
+     "title": "Driftssikkerhed og stabilitet",
+     "id": "72be7843-5601-4524-9a9e-7d07594af51a",
      "references": [
       "b86eb16b-63c2-48e4-a66e-4645bb68c616",
       "f8834b83-def5-4682-a848-4c20d7e0f6cc",
@@ -669,15 +665,15 @@
      ]
     }
    },
-   "rating": 4.51020408163265,
-   "count": 49,
-   "reviewCount": 24,
+   "rating": 4.52,
+   "count": 50,
+   "reviewCount": 25,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 3,
     "4": 15,
-    "5": 30
+    "5": 31
    }
   },
   "brandName": "Bluesound",

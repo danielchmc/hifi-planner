@@ -25,7 +25,7 @@
    "59aae136-9f36-45bf-ab32-20290f3ed31a",
    "50e63201-7dbf-4eac-bbde-caa8cefd6327"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 243083,
@@ -177,13 +177,14 @@
     "productCode": "BO11ALU",
     "ean": "5705260118988",
     "priceDetails": {
-     "priceValueId": 1129442,
+     "priceValueId": 1319784,
      "price": 3749,
      "priceFormatted": "3.749,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3749
+     "unitPrice": 3749,
+     "unitPriceBefore": 2479
     },
     "techSpecs": [
      {
@@ -223,11 +224,12 @@
      "productCode": "BO11ALU"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 39,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -298,13 +300,14 @@
     "productCode": "BO11COP",
     "ean": "5705260118995",
     "priceDetails": {
-     "priceValueId": 1129470,
+     "priceValueId": 1319804,
      "price": 3749,
      "priceFormatted": "3.749,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3749
+     "unitPrice": 3749,
+     "unitPriceBefore": 2479
     },
     "techSpecs": [
      {
@@ -344,11 +347,12 @@
      "productCode": "BO11COP"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 16,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -416,13 +420,14 @@
     "productCode": "BO11GREUC",
     "ean": "5705260127850",
     "priceDetails": {
-     "priceValueId": 1129463,
+     "priceValueId": 1319809,
      "price": 3749,
      "priceFormatted": "3.749,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3749
+     "unitPrice": 3749,
+     "unitPriceBefore": 2479
     },
     "techSpecs": [
      {
@@ -529,7 +534,7 @@
     "productCode": "BO11BK",
     "ean": "5705260136616",
     "priceDetails": {
-     "priceValueId": 1222257,
+     "priceValueId": 1319789,
      "price": 3749,
      "priceFormatted": "3.749,-",
      "salesUnit": "stk",
@@ -572,11 +577,12 @@
      "productCode": "BO11BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 20,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [],
     "lifestyleImages": [],
@@ -649,55 +655,100 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BO11X leverer en førsteklasses, varm og kraftfuld lytteoplevelse med tydelige detaljer, stærk bas og en bred, immersiv gengivelse. Komfort, sikkert fit, byggekvalitet og alsidighed i hverdagen bliver ofte rost, mens forbindelsen som regel er stabil. Forbeholdene gælder en lejlighedsvis ustabil Bluetooth-forbindelse, middelmådig vind- og støjreduktion, enkelte betjeningsproblemer samt sporadiske problemer med pasform eller lyd afhængigt af enhed og ører.",
+   "summary": "BO11X leverer en varm, punchy og meget detaljeret lyd med imponerende bas, klarhed og stor rumfornemmelse. Premiumkomfort, sikkert fit og elegant kvalitet gør øretelefonerne behagelige i hverdagen, mens forbindelsen og støjreduktionen får blandede vurderinger. Samlet set føles BO11X som en overbevisende og immersiv opgradering for lyttere, der søger kraftfuld true-wireless-lyd.",
    "headlines": {
-    "warm, detailed and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser en fyldig, varm, afbalanceret og meget detaljeret gengivelse med især kraftig bas og tydelig instrumentseparation.",
-     "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
+    "warm, powerful and highly detailed sound": {
+     "sentimentAnalysis": "Anmelderne roser den varme, fyldige, kraftfulde og afbalancerede gengivelse med tydelige detaljer, kraftig bas og stor rumfornemmelse.",
+     "simpleTitle": "Varm, kraftfuld og meget detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "1af73d4c-8f13-407e-a196-0393d4659436"
+     "groupId": "c1c4f348-6320-4c35-a103-fbf86ba3f65a"
     },
-    "secure and comfortable fit": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver et sikkert og behageligt fit, der bliver siddende og næsten ikke mærkes under brug.",
-     "simpleTitle": "Sikkert og behageligt fit",
+    "comfortable and secure fit": {
+     "sentimentAnalysis": "Øretelefonerne beskrives som komfortable, stabile og næsten umærkelige under brug.",
+     "simpleTitle": "Komfortabel og sikker pasform",
      "bias": "positive",
      "key": "fit",
-     "groupId": "2b03b87f-110a-4ea7-b5d1-e79632ca7b06"
+     "groupId": "d1c4ecd3-6b25-48e0-b15b-f58f25bb65f0"
     },
-    "insufficient volume and lifeless bass": {
-     "sentimentAnalysis": "Nogle anmeldelser beskriver lyden som skuffende med for lidt fylde, svag bas eller dårligere ydelse end konkurrerende earbuds.",
-     "simpleTitle": "For lidt fylde og livløs bas",
+    "fit is not ideal for every ear": {
+     "sentimentAnalysis": "En mindre del af anmeldelserne nævner ubehag, dårlig pasform eller øretelefoner, der let falder ud.",
+     "simpleTitle": "Pasformen passer ikke til alle ører",
+     "bias": "negative",
+     "key": "fit",
+     "groupId": "d1c4ecd3-6b25-48e0-b15b-f58f25bb65f0"
+    },
+    "bass and fullness can feel underwhelming": {
+     "sentimentAnalysis": "Nogle anmeldere synes, at lyden er ren, men mangler fylde, levende bas eller den forventede forbedring i forhold til konkurrerende modeller.",
+     "simpleTitle": "Bas og fylde kan skuffe",
      "bias": "negative",
      "key": "sound",
-     "groupId": "1af73d4c-8f13-407e-a196-0393d4659436"
+     "groupId": "c1c4f348-6320-4c35-a103-fbf86ba3f65a"
+    },
+    "reliable connection for daily use": {
+     "sentimentAnalysis": "Nogle anmeldelser fremhæver den skarpere og konstant stabile forbindelse.",
+     "simpleTitle": "Stabil forbindelse i hverdagen",
+     "bias": "positive",
+     "key": "connectivity",
+     "groupId": "eebe8a67-8ab2-492d-a6b6-a5810cf93be4"
     },
     "bluetooth connection can be unreliable": {
-     "sentimentAnalysis": "Nogle brugere rapporterer problemer med parring, udfald, støj og afbrydelser i den ene kanal samt forskelle afhængigt af enheden.",
+     "sentimentAnalysis": "Forbindelsesproblemer forbindes med udfald, støj, vanskelig parring og lyd i kun den ene øretelefon.",
      "simpleTitle": "Bluetooth-forbindelsen kan være ustabil",
      "bias": "negative",
      "key": "connectivity",
-     "groupId": "e7781492-77eb-4faf-ba27-adbb7469c11b"
+     "groupId": "eebe8a67-8ab2-492d-a6b6-a5810cf93be4"
     },
-    "noise cancellation handles ordinary noise better than wind": {
-     "sentimentAnalysis": "Støjreduktionen får blandede vurderinger: Den er nyttig under pendling og roses af nogle for vinddæmpning, men kritiseres af andre som svag eller ineffektiv i blæsevejr.",
-     "simpleTitle": "Støjreduktionen klarer almindelig støj bedre end vind",
-     "bias": "meh",
+    "noise cancellation works well in transit": {
+     "sentimentAnalysis": "Støjreduktionen vurderes som god i tog og effektiv mod generel støj og vind af nogle anmeldere.",
+     "simpleTitle": "Støjreduktionen fungerer godt på farten",
+     "bias": "positive",
      "key": "noise-cancellation",
-     "groupId": "59e30ae3-af2c-468d-bfe6-4ba4bbbfdb43"
+     "groupId": "a3ddef89-1a63-4f20-b6d8-c95dcf944af0"
+    },
+    "wind and noise cancellation remain imperfect": {
+     "sentimentAnalysis": "Kritikken fokuserer på kraftig vindstøj og en støjreduktion med plads til forbedring.",
+     "simpleTitle": "Vind- og støjreduktionen er ikke perfekt",
+     "bias": "negative",
+     "key": "noise-cancellation",
+     "groupId": "a3ddef89-1a63-4f20-b6d8-c95dcf944af0"
+    },
+    "app operation is convenient": {
+     "sentimentAnalysis": "B&O-appen roses for enkel betjening, selv om der stadig ønskes flere forbedringer.",
+     "simpleTitle": "App-betjeningen er praktisk",
+     "bias": "positive",
+     "key": "controls",
+     "groupId": "9d51c5a0-7686-49d4-b880-413d7d8326f2"
+    },
+    "on-ear controls are not fully convincing": {
+     "sentimentAnalysis": "De fysiske betjeningselementer kræver tilvænning og opleves af nogle anmeldere som uintuitive eller utilstrækkelige.",
+     "simpleTitle": "Betjeningen på øretelefonerne overbeviser ikke helt",
+     "bias": "negative",
+     "key": "controls",
+     "groupId": "9d51c5a0-7686-49d4-b880-413d7d8326f2"
+    },
+    "battery performance is generally solid": {
+     "sentimentAnalysis": "Batteritiden vurderes som tilstrækkelig til regelmæssig brug med acceptable kompromiser i forhold til andre egenskaber.",
+     "simpleTitle": "Batteriydelsen er generelt solid",
+     "bias": "positive",
+     "key": "battery",
+     "groupId": "cf2d77d7-3a46-456f-91bd-b202e0fa8f4b"
     }
    },
    "grouping": {
-    "1af73d4c-8f13-407e-a196-0393d4659436": {
+    "c1c4f348-6320-4c35-a103-fbf86ba3f65a": {
      "title": "Lydkvalitet",
-     "id": "1af73d4c-8f13-407e-a196-0393d4659436",
+     "id": "c1c4f348-6320-4c35-a103-fbf86ba3f65a",
      "references": [
+      "021d3e55-cdf3-47b4-b787-1bd7cf58a729",
       "493a07d8-a348-4814-8404-b33af2d4952b",
       "b81b39d4-8a14-4010-8b7d-1a43ec8fda76",
       "1350b352-6f79-4704-ae37-3ef5acbf8383",
       "379a8931-2e18-4def-889b-70f51eb15bfb",
+      "71a8a574-8afc-4bb6-9fdf-b441c8f3703a",
       "8efead10-0dd2-4f34-bf41-8cc75ef91d42",
       "59d16172-f820-4733-ba48-e15de4e2b7bb",
+      "7baa191e-b26f-4471-9379-95fa4e3e25e7",
       "731593f7-ba5a-4597-a009-eb7480e42e1e",
       "dce68537-fa35-4f03-b58b-5a4e67f73262",
       "f3a655d1-1a98-4469-bdc2-4886bcd72688",
@@ -714,19 +765,20 @@
       "865aed72-8a5f-49e5-8820-34259b7352ed",
       "df0f19ea-0c6e-4a0b-aa5a-9f44f673f015",
       "578c5859-5a48-4cee-9243-76bf58002c1f",
+      "3655e851-455f-44e2-80f3-3d42fa2f8441",
       "ac548add-90e1-4cd8-9a24-797251c7091d",
       "89e302f2-51b8-43a0-8c62-7ea508470658",
       "3242b425-f205-4136-ada1-44448a32e441",
       "109b9d97-d4dc-47af-83fe-026294539ff9"
      ]
     },
-    "2b03b87f-110a-4ea7-b5d1-e79632ca7b06": {
-     "title": "Komfort og pasform",
-     "id": "2b03b87f-110a-4ea7-b5d1-e79632ca7b06",
+    "d1c4ecd3-6b25-48e0-b15b-f58f25bb65f0": {
+     "title": "Pasform og komfort",
+     "id": "d1c4ecd3-6b25-48e0-b15b-f58f25bb65f0",
      "references": [
       "379a8931-2e18-4def-889b-70f51eb15bfb",
       "8efead10-0dd2-4f34-bf41-8cc75ef91d42",
-      "dce68537-fa35-4f03-b58b-5a4e67f73262",
+      "4076b765-9d89-4499-b63d-2d52978d2566",
       "f3a655d1-1a98-4469-bdc2-4886bcd72688",
       "2d61a700-6a51-48bc-aa67-b92082320453",
       "50c8292c-0705-4521-b742-a84ea3cbad45",
@@ -735,26 +787,43 @@
       "3242b425-f205-4136-ada1-44448a32e441"
      ]
     },
-    "e7781492-77eb-4faf-ba27-adbb7469c11b": {
+    "eebe8a67-8ab2-492d-a6b6-a5810cf93be4": {
      "title": "Forbindelse",
-     "id": "e7781492-77eb-4faf-ba27-adbb7469c11b",
+     "id": "eebe8a67-8ab2-492d-a6b6-a5810cf93be4",
      "references": [
       "71a8a574-8afc-4bb6-9fdf-b441c8f3703a",
       "2746f136-e91c-49eb-9af2-b120dfd2ebfd",
-      "578c5859-5a48-4cee-9243-76bf58002c1f",
-      "3655e851-455f-44e2-80f3-3d42fa2f8441",
       "d45fe4fa-e292-4bf4-962c-13d96269a29c",
-      "ac548add-90e1-4cd8-9a24-797251c7091d",
+      "578c5859-5a48-4cee-9243-76bf58002c1f",
+      "3655e851-455f-44e2-80f3-3d42fa2f8441"
+     ]
+    },
+    "9d51c5a0-7686-49d4-b880-413d7d8326f2": {
+     "title": "Betjening og app",
+     "id": "9d51c5a0-7686-49d4-b880-413d7d8326f2",
+     "references": [
+      "71a8a574-8afc-4bb6-9fdf-b441c8f3703a",
+      "2746f136-e91c-49eb-9af2-b120dfd2ebfd",
+      "2d61a700-6a51-48bc-aa67-b92082320453",
       "f3a655d1-1a98-4469-bdc2-4886bcd72688"
      ]
     },
-    "59e30ae3-af2c-468d-bfe6-4ba4bbbfdb43": {
+    "a3ddef89-1a63-4f20-b6d8-c95dcf944af0": {
      "title": "Støjreduktion",
-     "id": "59e30ae3-af2c-468d-bfe6-4ba4bbbfdb43",
+     "id": "a3ddef89-1a63-4f20-b6d8-c95dcf944af0",
      "references": [
       "1350b352-6f79-4704-ae37-3ef5acbf8383",
       "dce68537-fa35-4f03-b58b-5a4e67f73262",
       "f3a655d1-1a98-4469-bdc2-4886bcd72688"
+     ]
+    },
+    "cf2d77d7-3a46-456f-91bd-b202e0fa8f4b": {
+     "title": "Batteritid",
+     "id": "cf2d77d7-3a46-456f-91bd-b202e0fa8f4b",
+     "references": [
+      "7baa191e-b26f-4471-9379-95fa4e3e25e7",
+      "8efead10-0dd2-4f34-bf41-8cc75ef91d42",
+      "379a8931-2e18-4def-889b-70f51eb15bfb"
      ]
     }
    },

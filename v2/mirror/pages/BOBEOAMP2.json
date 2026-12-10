@@ -26,7 +26,7 @@
    "66e047eb-76f3-4a02-8a64-6f6c31b049e6",
    "fb668fdc-0a20-44ea-9c3c-e3a46f19fe0e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 169513,
@@ -55,14 +55,14 @@
    "productCodes": [
     "BLSN230",
     "BLSN330",
+    "NADCI720V2",
     "SONAMP",
     "DENHOMEAMP",
     "MARAMODELM1",
+    "MARAMODELM4",
     "NADCI8-120DSP",
     "NADCI980",
-    "BLSN331",
-    "NADCI720V2",
-    "MARAMODELM4"
+    "BLSN331"
    ],
    "isOutlet": "false"
   },
@@ -165,7 +165,7 @@
     "productCode": "BOBEOAMP2BK",
     "ean": "5705260063264",
     "priceDetails": {
-     "priceValueId": 904292,
+     "priceValueId": 1320198,
      "price": 5100,
      "priceFormatted": "5.100,-",
      "salesUnit": "stk",
@@ -207,10 +207,11 @@
      "productCode": "BOBEOAMP2BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -233,7 +233,7 @@
     "productCode": "BOA5DARKOAK",
     "ean": "5705260097214",
     "priceDetails": {
-     "priceValueId": 1129479,
+     "priceValueId": 1319960,
      "price": 11990,
      "priceFormatted": "11.990,-",
      "salesUnit": "stk",
@@ -284,7 +284,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 8,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -334,7 +334,7 @@
     "productCode": "BOA5NORDICWEAVE",
     "ean": "5705260097221",
     "priceDetails": {
-     "priceValueId": 1129488,
+     "priceValueId": 1319969,
      "price": 10490,
      "priceFormatted": "10.490,-",
      "salesUnit": "stk",
@@ -431,7 +431,7 @@
     "productCode": "BOA5OAK",
     "ean": "5705260123562",
     "priceDetails": {
-     "priceValueId": 1129498,
+     "priceValueId": 1319981,
      "price": 11990,
      "priceFormatted": "11.990,-",
      "salesUnit": "stk",
@@ -473,7 +473,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 22,
+     "availableQuantity": 25,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -515,9 +515,18 @@
     "id": 293338,
     "displayName": "BOA5CHCL",
     "condition": "NewNeverUsedAndNotOpened",
-    "disableCollectAtStore": true,
+    "sellableOnWeb": true,
     "productCode": "BOA5CHCL",
     "ean": "5705260137255",
+    "priceDetails": {
+     "priceValueId": 1319948,
+     "price": 9000,
+     "priceFormatted": "9.000,-",
+     "salesUnit": "stk",
+     "rawSalesUnit": "piece",
+     "salesQuantity": 1,
+     "unitPrice": 9000
+    },
     "ribbons": [
      {
       "text": "Nyhed",
@@ -554,7 +563,7 @@
     },
     "inventoryStatus": {
      "inStock": true,
-     "description": "På lager",
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
      "availableQuantity": 19,
@@ -645,64 +654,58 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOA5 leverer et bemærkelsesværdigt varmt, kraftfuldt og omsluttende lydbillede med tydelige detaljer og overraskende fyldig bas for så kompakt en højttaler. Det eksklusive design, de gode materialer og de fleksible trådløse funktioner gør BOA5 til en elegant og fornøjelig ledsager både inde og ude. Batteritid, standby-adfærd og app-afhængige indstillinger er de største svagheder, men den fremragende lyd giver samlet set et meget positivt indtryk.",
+   "summary": "BOA5 leverer en imponerende stor, varm og detaljeret lyd fra en kompakt og smukt udført højttaler med fyldig bas og klare diskanttoner, der fungerer godt både inde og ude. Design, materialer og brugervenlighed får stor ros, mens batteritid og software er de største svagheder. Samlet føles BOA5 eksklusiv, fleksibel og omsluttende, selv om den høje pris og den svingende batteriydelse dæmper et ellers fremragende indtryk.",
    "headlines": {
-    "exceptional overall sound quality": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den fyldige, detaljerede og meget fornøjelige lyd, som ofte beskrives som i topklasse eller fantastisk.",
-     "simpleTitle": "Fremragende lydkvalitet",
+    "large, rich and clear sound": {
+     "sentimentAnalysis": "Højttaleren roses gentagne gange for en usædvanligt stor, fyldig, klar og detaljeret lyd i forhold til størrelsen.",
+     "simpleTitle": "Stor, fyldig og klar lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "5ba17968-3af2-46a3-b7a8-ecb9a59a0448"
+     "key": "large-rich-and-clear-sound",
+     "groupId": "1a64717d-3a61-47ca-b5ad-3779d23084a9"
     },
-    "premium, attractive design": {
-     "sentimentAnalysis": "Det elegante udseende, de gode materialer og det interiørvenlige design fremhæves gentagne gange som en stor styrke.",
+    "premium and attractive design": {
+     "sentimentAnalysis": "Design, finish, materialer og udseende beskrives konsekvent som flot, eksklusivt og af høj kvalitet.",
      "simpleTitle": "Eksklusivt og flot design",
      "bias": "positive",
-     "key": "design",
-     "groupId": "1427ce13-3a88-4521-8546-12108089a53a"
+     "key": "premium-and-attractive-design",
+     "groupId": "02cb5cfd-f942-4bf5-8e59-55c21060168c"
     },
-    "battery life and standby behavior disappoint": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver kortere afspilningstid end forventet, hurtigt batteriforbrug i standby eller besværlig slukning, hvilket svækker mobiliteten.",
-     "simpleTitle": "Batteritid og standby-adfærd skuffer",
+    "battery life falls short": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver kortere driftstid end forventet, hurtigt batteriforbrug i standby- eller opbevaringstilstand og hyppig opladning.",
+     "simpleTitle": "Batteritiden lever ikke op til forventningerne",
      "bias": "negative",
-     "key": "battery",
-     "groupId": "51027320-eb0d-46c8-93d9-804727c3bc51"
+     "key": "battery-life-falls-short",
+     "groupId": "7fea28a2-7f9f-4084-ba03-4f06f4c5415b"
     },
-    "app and controls need refinement": {
-     "sentimentAnalysis": "Betjeningen kan være svær at se eller mærke, mens afhængighed af app og netværk gør håndtering af radio, lydtilstande og afspilning mere besværlig.",
-     "simpleTitle": "App og betjening kræver forbedringer",
+    "punchy bass and clear treble": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver især den overraskende kraftige bas samt klart gengivet bas og diskant.",
+     "simpleTitle": "Fyldig bas og klar diskant",
+     "bias": "positive",
+     "key": "punchy-bass-and-clear-treble",
+     "groupId": "1a64717d-3a61-47ca-b5ad-3779d23084a9"
+    },
+    "software limits some functions": {
+     "sentimentAnalysis": "Afhængighed af software og netværk giver problemer med streamingtjenester og forhindrer visse lydjusteringer ved offline Bluetooth-brug.",
+     "simpleTitle": "Software begrænser nogle funktioner",
      "bias": "negative",
-     "key": "software",
-     "groupId": "b3286bf3-2093-4b85-8abd-2729faa048e0"
-    },
-    "big, clear sound with powerful bass": {
-     "sentimentAnalysis": "Højttaleren leverer en uventet stor, fyldig og klar lyd i forhold til størrelsen, især med imponerende bas.",
-     "simpleTitle": "Stor, klar lyd med kraftfuld bas",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "5ba17968-3af2-46a3-b7a8-ecb9a59a0448"
-    },
-    "wireless charging adds convenience": {
-     "sentimentAnalysis": "Trådløs Qi-opladning værdsættes som en fleksibel og praktisk funktion.",
-     "simpleTitle": "Trådløs opladning er praktisk",
-     "bias": "positive",
-     "key": "charging",
-     "groupId": "a84586a7-652c-467e-a451-845f4e312e66"
+     "key": "software-limits-some-functions",
+     "groupId": "51715bf2-b725-4df6-89fe-7e034ccb9776"
     }
    },
    "grouping": {
-    "5ba17968-3af2-46a3-b7a8-ecb9a59a0448": {
+    "1a64717d-3a61-47ca-b5ad-3779d23084a9": {
      "title": "Lydkvalitet",
-     "id": "5ba17968-3af2-46a3-b7a8-ecb9a59a0448",
+     "id": "1a64717d-3a61-47ca-b5ad-3779d23084a9",
      "references": [
       "097d9592-d725-47a9-a752-8b2555bed50d",
       "74076c8f-468c-425e-9ff7-75cb41ebb28f",
-      "9aa74565-7c5b-4653-b29b-dad3a5b6011f",
+      "9aa7452f-7c5b-4653-b29b-dad3a5b6011f",
       "efedb106-6292-4e41-a378-0e7e145ecf34",
       "6e671ff7-b69c-4bb4-87f0-ef6fd99e56c0",
       "56b49565-7197-491f-bb7a-a400c4dcc3ab",
       "f2acfb8e-e911-49bd-ad85-f1d812274312",
       "64ca2bca-cf27-48fa-9e63-eeb4793c38f8",
+      "f5b15eea-60a8-4838-ba39-534f40a05606",
       "99a48610-bffe-4557-89c8-8a9a6b93429d",
       "d49a60bf-838e-42a2-b450-31332cc4aea6",
       "0a921a09-ec9e-4826-bb49-f1b6ea04fdbb",
@@ -717,9 +720,9 @@
       "edcad831-e485-4b8f-9ad0-1ed076496154",
       "6a66490b-959a-4b77-899a-2c2216758932",
       "3dbd0d77-7624-4168-b9c0-36b57d5139ff",
+      "d7252821-c6bf-4e2e-a59a-f08f603135db",
       "f28d0388-c536-43e1-9414-9e54f44d97be",
       "a4fca6a6-c3cb-44c8-b7ae-787665b5240a",
-      "5051b2d7-2200-464d-8af7-e2f8c6eb9c4a",
       "78d4167c-3061-4eff-b7fc-3882076887e3",
       "d4fc7adb-9e02-44ca-a185-e03cb10a3f28",
       "0c5cdb51-2d6d-4051-b89b-d2575d812303",
@@ -730,15 +733,15 @@
       "5650a8cc-f7df-4cc1-bf35-1d03bed78aba"
      ]
     },
-    "1427ce13-3a88-4521-8546-12108089a53a": {
-     "title": "Design og materialer",
-     "id": "1427ce13-3a88-4521-8546-12108089a53a",
+    "02cb5cfd-f942-4bf5-8e59-55c21060168c": {
+     "title": "Design og byggekvalitet",
+     "id": "02cb5cfd-f942-4bf5-8e59-55c21060168c",
      "references": [
       "74076c8f-468c-425e-9ff7-75cb41ebb28f",
       "56b49565-7197-491f-bb7a-a400c4dcc3ab",
       "64ca2bca-cf27-48fa-9e63-eeb4793c38f8",
-      "99a48610-bffe-4557-89c8-8a9a6b93429d",
       "f5b15eea-60a8-4838-ba39-534f40a05606",
+      "99a48610-bffe-4557-89c8-8a9a6b93429d",
       "c974a7de-4d58-4dcb-a104-9af82a6d897f",
       "546e6d7c-e6e9-4211-b265-5b641cbbb0c5",
       "b811e78d-64f6-4e8a-9a12-6fe928a32a61",
@@ -754,46 +757,36 @@
       "0c5cdb51-2d6d-4051-b89b-d2575d812303",
       "d9aac604-7c4d-4fa9-80f3-1d67043e83a0",
       "16b1f1e8-d6b4-448d-a0a8-92102ec33d4a",
-      "eceadef8-8751-4c3e-8111-3f605fcabf08",
       "5650a8cc-f7df-4cc1-bf35-1d03bed78aba"
      ]
     },
-    "51027320-eb0d-46c8-93d9-804727c3bc51": {
+    "7fea28a2-7f9f-4084-ba03-4f06f4c5415b": {
      "title": "Batteritid",
-     "id": "51027320-eb0d-46c8-93d9-804727c3bc51",
+     "id": "7fea28a2-7f9f-4084-ba03-4f06f4c5415b",
      "references": [
       "f2acfb8e-e911-49bd-ad85-f1d812274312",
       "0a921a09-ec9e-4826-bb49-f1b6ea04fdbb",
-      "f5b15eea-60a8-4838-ba39-534f40a05606",
       "4bfb5336-8b9e-4137-9668-bb20fe5a6d42",
       "b811e78d-64f6-4e8a-9a12-6fe928a32a61",
       "403098d9-5b9a-499a-86ac-c858dfe63e12",
       "814e5f79-f030-404e-bd8c-1fec20925c8d",
       "e6cbaeb4-68a6-4789-a2b8-0649a71bba39",
-      "a4fca6a6-c3cb-44c8-b7ae-787665b5240a"
+      "3dbd0d77-7624-4168-b9c0-36b57d5139ff",
+      "a4fca6a6-c3cb-44c8-b7ae-787665b5240a",
+      "eceadef8-8751-4c3e-8111-3f605fcabf08"
      ]
     },
-    "b3286bf3-2093-4b85-8abd-2729faa048e0": {
-     "title": "App og betjening",
-     "id": "b3286bf3-2093-4b85-8abd-2729faa048e0",
+    "51715bf2-b725-4df6-89fe-7e034ccb9776": {
+     "title": "Software og tilslutning",
+     "id": "51715bf2-b725-4df6-89fe-7e034ccb9776",
      "references": [
-      "f2acfb8e-e911-49bd-ad85-f1d812274312",
+      "56b49565-7197-491f-bb7a-a400c4dcc3ab",
       "64ca2bca-cf27-48fa-9e63-eeb4793c38f8",
-      "f5b15eea-60a8-4838-ba39-534f40a05606",
-      "99a48610-bffe-4557-89c8-8a9a6b93429d",
       "546e6d7c-e6e9-4211-b265-5b641cbbb0c5",
       "b811e78d-64f6-4e8a-9a12-6fe928a32a61",
       "e6cbaeb4-68a6-4789-a2b8-0649a71bba39",
-      "5051b2d7-2200-464d-8af7-e2f8c6eb9c4a"
-     ]
-    },
-    "a84586a7-652c-467e-a451-845f4e312e66": {
-     "title": "Opladning",
-     "id": "a84586a7-652c-467e-a451-845f4e312e66",
-     "references": [
-      "546e6d7c-e6e9-4211-b265-5b641cbbb0c5",
       "3dbd0d77-7624-4168-b9c0-36b57d5139ff",
-      "403098d9-5b9a-499a-86ac-c858dfe63e12"
+      "5051b2d7-2200-464d-8af7-e2f8c6eb9c4a"
      ]
     }
    },

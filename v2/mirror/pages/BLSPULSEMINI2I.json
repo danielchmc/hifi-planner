@@ -179,7 +179,7 @@
     "productCode": "BLSPULSEMINI2IWH",
     "ean": "5703120291697",
     "priceDetails": {
-     "priceValueId": 1211483,
+     "priceValueId": 1352946,
      "price": 4799,
      "priceFormatted": "4.799,-",
      "priceBefore": 5699,
@@ -245,7 +245,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 176,
+     "availableQuantity": 165,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -306,7 +306,7 @@
     "productCode": "BLSPULSEMINI2IBK",
     "ean": "5703120290690",
     "priceDetails": {
-     "priceValueId": 1211480,
+     "priceValueId": 1352943,
      "price": 4799,
      "priceFormatted": "4.799,-",
      "priceBefore": 5699,
@@ -372,7 +372,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 130,
+     "availableQuantity": 124,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -483,69 +483,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bluesound Pulse Mini 2i får bred ros for varm, klar og kraftfuld lyd, der virker imponerende i forhold til den kompakte størrelse, især som stereopar og i multiroom-opsætninger. Den fleksible placering, den brede streamingunderstøttelse og den velfungerende app gør højttaleren alsidig og behagelig i hverdagen. Enkelte anmeldelser nævner dog svagere bas, lejlighedsvise netværks- eller appproblemer og en pris, der kan føles høj, mens hurtig service og solid byggekvalitet skaber ekstra tryghed.",
+   "summary": "Bluesound Pulse Mini 2i får stor ros for varm, klar og fyldig lyd, der virker imponerende stor og omsluttende fra så kompakt en højttaler. Den fleksible placering, stærke multiroom- og streamingfunktioner samt den gennemførte app gør højttaleren alsidig, mens stereopar giver et særligt stort lydbillede. Enkelte anmeldelser nævner begrænset bas, lejlighedsvise netværks- eller opsætningsproblemer og en høj pris, men den fremragende service og stærke samlede ydelse giver en klar anbefaling.",
    "headlines": {
-    "clear, powerful sound for a compact speaker": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, detaljeret, kraftfuld og fyldig med en imponerende størrelse i forhold til højttaleren.",
-     "simpleTitle": "Klar og kraftfuld lyd fra en kompakt højttaler",
+    "big, clear sound from a compact speaker": {
+     "sentimentAnalysis": "Anmeldelserne beskriver klar, detaljeret, kraftfuld og stor lyd, som er usædvanligt imponerende i forhold til størrelsen.",
+     "simpleTitle": "Stor og klar lyd fra en kompakt højttaler",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "b2205f84-e3d6-454f-bb04-37d1ee0e4596"
+     "key": "sound_quality",
+     "groupId": "e47596cd-85f8-4d7b-b9ba-4e3fe5d64f78"
     },
-    "easy app control and broad streaming support": {
-     "sentimentAnalysis": "Appen, Spotify Connect, mobil betjening og streaming i høj opløsning beskrives gentagne gange som praktiske og effektive.",
-     "simpleTitle": "Nem app-betjening og bred streamingunderstøttelse",
+    "the app and streaming experience is mostly easy": {
+     "sentimentAnalysis": "BluOS-appen, Spotify Connect og mobil betjening opleves oftest som intuitiv, stabil og praktisk.",
+     "simpleTitle": "App og streaming er for det meste nemt",
      "bias": "positive",
      "key": "app_connectivity",
-     "groupId": "a3fbb7b7-9cc4-4229-b853-12a718c5062a"
+     "groupId": "75352272-38db-4340-a134-717caa61062a"
     },
-    "flexible, attractive compact design": {
-     "sentimentAnalysis": "Det kompakte udseende, det flotte design og den nemme placering eller flytning fremhæves gentagne gange som styrker.",
-     "simpleTitle": "Fleksibelt og attraktivt kompakt design",
+    "setup and network connections can be inconsistent": {
+     "sentimentAnalysis": "Nogle ejere oplever vanskelig opsætning, forsinkede firmwareopdateringer, ustabilt Wi-Fi eller uklare appindstillinger og sammenkobling.",
+     "simpleTitle": "Opsætning og netværksforbindelser kan være ustabile",
+     "bias": "negative",
+     "key": "app_connectivity",
+     "groupId": "75352272-38db-4340-a134-717caa61062a"
+    },
+    "stereo pairing creates an expansive presentation": {
+     "sentimentAnalysis": "Stereobrug forbindes med en særligt bred og fornøjelig lydbillede samt stærk gengivelse af højopløselige filer.",
+     "simpleTitle": "Stereopar skaber et stort lydbillede",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "e47596cd-85f8-4d7b-b9ba-4e3fe5d64f78"
+    },
+    "bass depth and tonal clarity can fall short": {
+     "sentimentAnalysis": "En mindre del af anmeldelserne oplever mindre klarhed eller dybde, især ved tæt musik eller brug af én højttaler.",
+     "simpleTitle": "Basdybde og klanglig klarhed kan mangle",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "e47596cd-85f8-4d7b-b9ba-4e3fe5d64f78"
+    },
+    "helpful service resolves product issues": {
+     "sentimentAnalysis": "Butiks- og producentservice får ros for rådgivning, ombytninger og omhyggelig håndtering af fejl.",
+     "simpleTitle": "God service løser produktproblemer",
+     "bias": "positive",
+     "key": "service",
+     "groupId": "781c2d77-2faf-4673-babc-2c8e9a710ed6"
+    },
+    "flexible placement and multiroom integration": {
+     "sentimentAnalysis": "De kompakte mål, kabelfri opsætning og nemme flytning gør højttaleren velegnet til køkkener, vanskelige rum og synkroniseret multiroom-afspilning.",
+     "simpleTitle": "Fleksibel placering og multiroom-integration",
      "bias": "positive",
      "key": "design_placement",
-     "groupId": "77a85283-443f-4555-b9e5-6156b4885617"
-    },
-    "strong performance in stereo and multiroom setups": {
-     "sentimentAnalysis": "Stereoparring og multiroom-brug roses for større lyd, synkroniseret afspilning og rumfyldende lyd.",
-     "simpleTitle": "Stærk ydelse i stereo- og multiroom-opsætninger",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "b2205f84-e3d6-454f-bb04-37d1ee0e4596"
-    },
-    "bass and complex passages can sound restrained": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever mindre klarhed ved tæt musik og bemærker begrænset dybde eller bas, især ved brug af én højttaler.",
-     "simpleTitle": "Bas og komplekse passager kan lyde tilbageholdende",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "b2205f84-e3d6-454f-bb04-37d1ee0e4596"
-    },
-    "network and setup issues can occur": {
-     "sentimentAnalysis": "En mindre del af anmeldelserne nævner vanskelig opsætning, ustabilt Wi-Fi eller uklare appindstillinger, selv om nogle problemer blev løst med hjælp.",
-     "simpleTitle": "Der kan opstå netværks- og opsætningsproblemer",
-     "bias": "negative",
-     "key": "app_connectivity",
-     "groupId": "a3fbb7b7-9cc4-4229-b853-12a718c5062a"
-    },
-    "helpful service offsets occasional product issues": {
-     "sentimentAnalysis": "Butiks- og producentservice roses for nyttige råd og hurtig løsning af hardware- eller forbindelsesproblemer.",
-     "simpleTitle": "God service opvejer lejlighedsvise produktproblemer",
-     "bias": "positive",
-     "key": "service_price",
-     "groupId": "0bf1079b-c396-4b07-9de5-f716b8832ada"
-    },
-    "price can feel high": {
-     "sentimentAnalysis": "Nogle anmeldelser finder højttaleren dyr i forhold til størrelse eller værdi, især uden rabat.",
-     "simpleTitle": "Prisen kan føles høj",
-     "bias": "negative",
-     "key": "service_price",
-     "groupId": "0bf1079b-c396-4b07-9de5-f716b8832ada"
+     "groupId": "61494396-5926-438b-aba2-95c57c0f124f"
     }
    },
    "grouping": {
-    "b2205f84-e3d6-454f-bb04-37d1ee0e4596": {
+    "e47596cd-85f8-4d7b-b9ba-4e3fe5d64f78": {
      "title": "Lydkvalitet",
-     "id": "b2205f84-e3d6-454f-bb04-37d1ee0e4596",
+     "id": "e47596cd-85f8-4d7b-b9ba-4e3fe5d64f78",
      "references": [
       "f9a5a3de-be7d-4be1-9d06-9fbf60b9a3f7",
       "61803e43-8c4e-4795-a128-88a943db32a9",
@@ -557,6 +550,7 @@
       "f86b7da7-a4b7-4655-ae0c-85db2e097a3f",
       "35fb4d19-7061-41d4-9165-af1f5b9b0ca0",
       "c34f92de-ac6b-49df-8d74-6f973d923b1a",
+      "bdc15ba8-1027-423e-a06a-145928819fe5",
       "7127f6e6-cca4-4546-b2da-f267f87235dc",
       "f859bb9a-8e2a-4c6f-8460-3ee2074890de",
       "d68b1b34-75d4-49f1-be23-533219d0da58",
@@ -566,6 +560,7 @@
       "0a378b32-c9cf-460e-9468-30f73c534c93",
       "2baabd22-c6fe-4fb3-bcac-3a490e7a73b6",
       "44da956e-c07d-413d-9c40-b6fa7db71056",
+      "8afad525-a1f7-4aed-ba63-ab19884e6568",
       "7d0f423c-4377-4a13-9146-a69778b741b9",
       "2ab16687-f7e0-443c-8eed-ab3b01b825b0",
       "00d1f450-4f9e-4e7f-8030-e34366804632",
@@ -574,6 +569,7 @@
       "10542622-e42d-49e6-9c98-01bb6e92daab",
       "045a2da0-615b-4259-b943-1a6ea8c5a257",
       "f8ce770f-21ab-49bd-a453-e5f7102c3f8f",
+      "1a676d32-2b26-422c-b6fd-c1d3141b0953",
       "69087332-1868-4856-addd-93889eb91178",
       "c5302d79-80c0-411c-9f37-00e994f8e13d",
       "431434fd-e696-4e47-824e-15fefcebb270",
@@ -591,28 +587,32 @@
       "1163bb97-a0d2-43f8-9226-4ed126033162"
      ]
     },
-    "a3fbb7b7-9cc4-4229-b853-12a718c5062a": {
+    "75352272-38db-4340-a134-717caa61062a": {
      "title": "App og forbindelse",
-     "id": "a3fbb7b7-9cc4-4229-b853-12a718c5062a",
+     "id": "75352272-38db-4340-a134-717caa61062a",
      "references": [
-      "61803e43-8c4e-4795-a128-88a943db32a9",
+      "4c343685-32db-4e10-b9b7-063b09253352",
       "f97e85d3-e704-4f9f-a608-1087bd085256",
       "b81f424e-7763-4483-9ab9-f04e9d3c5ddd",
       "bdc15ba8-1027-423e-a06a-145928819fe5",
       "7127f6e6-cca4-4546-b2da-f267f87235dc",
       "b495440d-2935-4148-a994-792650b618ca",
       "44da956e-c07d-413d-9c40-b6fa7db71056",
-      "2ab16687-f7e0-443c-8eed-ab3b01b825b0",
       "00d1f450-4f9e-4e7f-8030-e34366804632",
+      "d88752da-89cd-4e8f-baca-144474a5593b",
       "c5302d79-80c0-411c-9f37-00e994f8e13d",
+      "7d05b413-2c75-4b03-b242-4b337c25e717",
+      "8b3154a9-f5c5-43a1-8783-940af9b27c5f",
+      "4bed001a-eaf6-48ca-8e67-8349b268c238",
+      "db0fbf8a-3cd3-4b0a-a68c-d0341f19c703",
       "9ae21a68-d45c-436d-9b58-fa8bd9070a86",
       "e3a65e6e-0b4a-424d-bc32-8f84c8765d49",
       "1163bb97-a0d2-43f8-9226-4ed126033162"
      ]
     },
-    "77a85283-443f-4555-b9e5-6156b4885617": {
+    "61494396-5926-438b-aba2-95c57c0f124f": {
      "title": "Design og placering",
-     "id": "77a85283-443f-4555-b9e5-6156b4885617",
+     "id": "61494396-5926-438b-aba2-95c57c0f124f",
      "references": [
       "8ad52cef-323c-4256-a9d6-75398b5065e4",
       "f0c56f2a-ab51-4283-9f49-ee2afcf1a0b9",
@@ -620,20 +620,20 @@
       "d68b1b34-75d4-49f1-be23-533219d0da58",
       "b495440d-2935-4148-a994-792650b618ca",
       "f8ce770f-21ab-49bd-a453-e5f7102c3f8f",
+      "387e199d-9e31-46ca-958f-93261b4af46c",
       "999c1cf4-3122-4a5c-bf35-39bb47c08b71"
      ]
     },
-    "0bf1079b-c396-4b07-9de5-f716b8832ada": {
-     "title": "Service og værdi",
-     "id": "0bf1079b-c396-4b07-9de5-f716b8832ada",
+    "781c2d77-2faf-4673-babc-2c8e9a710ed6": {
+     "title": "Kundeservice",
+     "id": "781c2d77-2faf-4673-babc-2c8e9a710ed6",
      "references": [
       "61803e43-8c4e-4795-a128-88a943db32a9",
-      "9259fcb0-7e33-4e27-b7c4-b5c6b43f0685",
+      "c87f558b-d812-4a81-999b-68b2d0384a37",
       "f859bb9a-8e2a-4c6f-8460-3ee2074890de",
-      "44da956e-c07d-413d-9c40-b6fa7db71056",
       "8afad525-a1f7-4aed-ba63-ab19884e6568",
-      "387e199d-9e31-46ca-958f-93261b4af46c",
-      "10542622-e42d-49e6-9c98-01bb6e92daab"
+      "d88752da-89cd-4e8f-baca-144474a5593b",
+      "1163bb97-a0d2-43f8-9226-4ed126033162"
      ]
     }
    },
