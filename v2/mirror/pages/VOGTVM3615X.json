@@ -21,7 +21,7 @@
    "bde165ec-147d-493e-8ea2-50024547e871",
    "72013690-042d-47d8-baca-6ab3a754cf90"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 169114,
@@ -150,11 +150,12 @@
      "productCode": "VOGTVM3615BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 14. december",
-     "deliveryDate": "2026-12-14T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

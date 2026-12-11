@@ -22,7 +22,7 @@
    "55cc063e-3b67-44be-84ae-f1c95d732646",
    "90f95718-b645-429e-bf0b-b18286a6ea1c"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 190134,
@@ -165,7 +165,7 @@
     "productCode": "BWHTM71S3WH",
     "ean": "0714346339549",
     "priceDetails": {
-     "priceValueId": 1087519,
+     "priceValueId": 1327509,
      "price": 16499,
      "priceFormatted": "16.499,-",
      "salesUnit": "stk",
@@ -207,11 +207,12 @@
      "productCode": "BWHTM71S3WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -251,7 +252,7 @@
     "productCode": "BWHTM71S3HGBK",
     "ean": "0714346339303",
     "priceDetails": {
-     "priceValueId": 1087509,
+     "priceValueId": 1327443,
      "price": 16499,
      "priceFormatted": "16.499,-",
      "salesUnit": "stk",
@@ -297,11 +298,12 @@
      "productCode": "BWHTM71S3HGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -341,7 +343,7 @@
     "productCode": "BWHTM71S3MA",
     "ean": "0714346339464",
     "priceDetails": {
-     "priceValueId": 1087512,
+     "priceValueId": 1327460,
      "price": 16499,
      "priceFormatted": "16.499,-",
      "salesUnit": "stk",
@@ -387,11 +389,11 @@
      "productCode": "BWHTM71S3MA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -426,41 +428,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWHTM71S3 leverer varm, kraftfuld og særdeles detaljeret lyd med usædvanligt tydelig dialog samt en medrivende og dynamisk gengivelse til film og musik. Centerhøjttaleren passer fremragende ind i kompatible Bowers & Wilkins-systemer og er en markant opgradering fra flere ældre eller mindre centerhøjttalere. Det store kabinet kræver omhyggelig placering, og nogle forstærkere kan have brug for ekstra effekt, mens den høje pris for enkelte lyttere virker mindre berettiget.",
+   "summary": "BWHTM71S3 roses bredt for varm, krystalklar og meget detaljeret lyd med en slagkraftig dynamik, der gør film medrivende og dialog let at følge. Centeren integrerer overbevisende med B&W-systemer og beskrives ofte som en markant opgradering i forhold til ældre centerhøjttalere. Det store kabinet kræver omhyggelig placering, og én anmeldelse sætter spørgsmålstegn ved værdien af opgraderingen, mens en anden bemærker, at visse forstærkere kan have svært ved at drive hele systemet.",
    "headlines": {
-    "major upgrade in sound quality": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en markant forbedring i forhold til tidligere centerhøjttalere eller systemer, især med hensyn til detaljer, klarhed og den samlede lyd.",
-     "simpleTitle": "Markant lydmæssig opgradering",
+    "warm, detailed and dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klar, raffineret, kraftfuld og meget dynamisk gengivelse med et åbent lydbillede og stærk musikalitet.",
+     "simpleTitle": "Varm, detaljeret og dynamisk lyd",
      "bias": "positive",
-     "key": "sound-upgrade",
-     "groupId": "bd62570f-906a-4a21-834c-48bffa95b8f0"
+     "key": "sound-quality",
+     "groupId": "ddf9bfa7-c4b0-4bbf-bebd-185a452a53e6"
     },
-    "clear, detailed dialogue": {
-     "sentimentAnalysis": "Anmeldelserne roser særdeles klare, krystalklare og detaljerede stemmer, som gør filmdialog let at følge.",
-     "simpleTitle": "Klar og detaljeret dialog",
+    "major improvement over older centers": {
+     "sentimentAnalysis": "Flere sammenligninger beskriver en markant forbedring af lyd, detaljer og den samlede hjemmebiografoplevelse i forhold til tidligere højttalere.",
+     "simpleTitle": "Markant forbedring i forhold til ældre centere",
      "bias": "positive",
-     "key": "clear-dialogue",
-     "groupId": "bd62570f-906a-4a21-834c-48bffa95b8f0"
+     "key": "upgrade-value",
+     "groupId": "7426f174-d3ce-4b6d-b3d5-edbd916edaf3"
     },
-    "powerful and dynamic presentation": {
-     "sentimentAnalysis": "Centerhøjttaleren beskrives som kraftfuld, dynamisk og åben, hvilket giver actionfilm fysisk gennemslagskraft og gengivelsen ekstra punch.",
-     "simpleTitle": "Kraftfuld og dynamisk gengivelse",
+    "convincing match with B&W systems": {
+     "sentimentAnalysis": "Centeren vurderes som et naturligt klangligt og ydelsesmæssigt match til flere B&W-serier.",
+     "simpleTitle": "Overbevisende match med B&W-systemer",
      "bias": "positive",
-     "key": "powerful-dynamic",
-     "groupId": "bd62570f-906a-4a21-834c-48bffa95b8f0"
+     "key": "system-matching",
+     "groupId": "313a9e32-6a5b-4ef0-a2a3-67c5ad3c2a85"
+    },
+    "clear and articulate dialogue": {
+     "sentimentAnalysis": "Dialoger og stemmer roses konsekvent for klarhed, detaljer og tydelighed.",
+     "simpleTitle": "Klar og tydelig dialog",
+     "bias": "positive",
+     "key": "dialogue",
+     "groupId": "a7481e7a-6c59-4616-9220-c3f4623b53ef"
     },
     "large cabinet needs careful placement": {
-     "sentimentAnalysis": "Det store kabinet nævnes som en praktisk overvejelse og kræver tilstrækkelig plads, nøjagtige mål samt korrekt vinkling mod lyttepositionen.",
+     "sentimentAnalysis": "Den betydelige størrelse nævnes som en praktisk overvejelse, hvor korrekt retning mod lyttepladsen er vigtig.",
      "simpleTitle": "Stort kabinet kræver omhyggelig placering",
      "bias": "meh",
-     "key": "large-cabinet",
-     "groupId": "a8d8d600-bc6e-4916-b30a-30fec407ef0f"
+     "key": "size-placement",
+     "groupId": "55485df4-0059-4aa5-8786-54a59799694c"
     }
    },
    "grouping": {
-    "bd62570f-906a-4a21-834c-48bffa95b8f0": {
+    "ddf9bfa7-c4b0-4bbf-bebd-185a452a53e6": {
      "title": "Lydkvalitet",
-     "id": "bd62570f-906a-4a21-834c-48bffa95b8f0",
+     "id": "ddf9bfa7-c4b0-4bbf-bebd-185a452a53e6",
      "references": [
       "4aa131bc-6dba-4e4b-a61f-c013aff15226",
       "d2bffd69-c624-4761-87be-c099d892180f",
@@ -472,19 +481,47 @@
       "39ca1926-bea1-48bf-bcc0-8d0cc29349cd",
       "3d8d77d8-678b-4fbf-80b0-31883fc89a99",
       "fbb33f04-1238-41b7-a15e-8fcccf9caf34",
-      "9124561f-aa83-469c-84d5-a43543aaccac",
       "4328d5ee-7308-4577-af8f-9768da550be1",
-      "550d2c57-988d-416d-a883-92c91aa15e96",
-      "2f1d6b0a-1818-4aff-bc4b-15ad974068d6",
       "a5fae16a-26a7-45c1-a903-c03ff7249638",
       "ca800d03-3832-4159-adca-9aa6dd063ac6",
       "8b075c8f-3f86-4ace-908f-4a6dca10120d",
       "b90f0c19-27a7-45c3-a5a2-e556f43580dc"
      ]
     },
-    "a8d8d600-bc6e-4916-b30a-30fec407ef0f": {
+    "7426f174-d3ce-4b6d-b3d5-edbd916edaf3": {
+     "title": "Opgraderingsværdi",
+     "id": "7426f174-d3ce-4b6d-b3d5-edbd916edaf3",
+     "references": [
+      "d2bffd69-c624-4761-87be-c099d892180f",
+      "3d8d77d8-678b-4fbf-80b0-31883fc89a99",
+      "550d2c57-988d-416d-a883-92c91aa15e96",
+      "2f1d6b0a-1818-4aff-bc4b-15ad974068d6",
+      "a5fae16a-26a7-45c1-a903-c03ff7249638",
+      "9124561f-aa83-469c-84d5-a43543aaccac"
+     ]
+    },
+    "313a9e32-6a5b-4ef0-a2a3-67c5ad3c2a85": {
+     "title": "Systemtilpasning",
+     "id": "313a9e32-6a5b-4ef0-a2a3-67c5ad3c2a85",
+     "references": [
+      "39ca1926-bea1-48bf-bcc0-8d0cc29349cd",
+      "e0453f16-85ad-46a8-9759-e2cb6e14e51b",
+      "b90f0c19-27a7-45c3-a5a2-e556f43580dc",
+      "f9aba802-41cf-492c-8861-bc54ca724661"
+     ]
+    },
+    "a7481e7a-6c59-4616-9220-c3f4623b53ef": {
+     "title": "Dialogklarhed",
+     "id": "a7481e7a-6c59-4616-9220-c3f4623b53ef",
+     "references": [
+      "d2bffd69-c624-4761-87be-c099d892180f",
+      "816a7ea0-dc31-4b1e-8fb3-2d01f3acd118",
+      "4328d5ee-7308-4577-af8f-9768da550be1"
+     ]
+    },
+    "55485df4-0059-4aa5-8786-54a59799694c": {
      "title": "Størrelse og placering",
-     "id": "a8d8d600-bc6e-4916-b30a-30fec407ef0f",
+     "id": "55485df4-0059-4aa5-8786-54a59799694c",
      "references": [
       "d2bffd69-c624-4761-87be-c099d892180f",
       "3d8d77d8-678b-4fbf-80b0-31883fc89a99"

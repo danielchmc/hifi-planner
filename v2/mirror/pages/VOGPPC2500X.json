@@ -18,7 +18,7 @@
   "gallery": [
    "f6ecea72-0fdf-4936-9a3e-28d1230e4a9e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 1526,
@@ -130,11 +130,11 @@
      "productCode": "VOGPPC2500"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 06. december",
-     "deliveryDate": "2026-12-06T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 9,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

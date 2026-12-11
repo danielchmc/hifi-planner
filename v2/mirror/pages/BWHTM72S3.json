@@ -22,7 +22,7 @@
    "2de6d66a-f822-45d5-bca1-11268cc9dff0",
    "cc7af41a-ad9f-41ab-84d8-44223598a9a9"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 190128,
@@ -163,7 +163,7 @@
     "productCode": "BWHTM72S3WH",
     "ean": "0714346339556",
     "priceDetails": {
-     "priceValueId": 1087526,
+     "priceValueId": 1327586,
      "price": 10499,
      "priceFormatted": "10.499,-",
      "salesUnit": "stk",
@@ -209,11 +209,12 @@
      "productCode": "BWHTM72S3WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -247,7 +248,7 @@
     "productCode": "BWHTM72S3MA",
     "ean": "0714346339471",
     "priceDetails": {
-     "priceValueId": 1087524,
+     "priceValueId": 1327569,
      "price": 10499,
      "priceFormatted": "10.499,-",
      "salesUnit": "stk",
@@ -297,7 +298,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 3,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -335,7 +336,7 @@
     "productCode": "BWHTM72S3HGBK",
     "ean": "0714346339310",
     "priceDetails": {
-     "priceValueId": 1087522,
+     "priceValueId": 1327557,
      "price": 10499,
      "priceFormatted": "10.499,-",
      "salesUnit": "stk",
@@ -381,11 +382,12 @@
      "productCode": "BWHTM72S3HGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -460,35 +462,37 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWHTM72S3 leverer en varm, kraftfuld og meget omsluttende lyd med særligt klare og livagtige filmdialoger. Den gode klanglige matchning med Bowers & Wilkins-højttalere i 700-serien gør centeren til et overbevisende valg til hjemmebiografen. Den fine finish og den meget gode pris gør en allerede imponerende pakke endnu stærkere.",
+   "summary": "Bowers & Wilkins HTM72 S3 leverer varm, klar og slagkraftig dialog med imponerende stemmegengivelse og en stærk samlet lyd. Den sømløse klanglige matchning på tværs af 7-serien gør centerhøjttaleren særligt medrivende i hjemmebiografen. De kompakte mål, den flotte finish og den gode pris styrker helhedsindtrykket, selv om én anmelder foretrækker det tidligere frontgitter.",
    "headlines": {
-    "excellent overall sound": {
-     "sentimentAnalysis": "Centertalerens meget gode og imponerende lyd fremhæves konsekvent.",
-     "simpleTitle": "Fremragende lyd",
+    "very good overall sound": {
+     "sentimentAnalysis": "Højttaleren roses gentagne gange for fremragende, meget god eller behagelig lyd.",
+     "simpleTitle": "Meget god samlet lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "8cb34e3e-05be-4c21-998b-3de35af2a054"
+     "key": "sound",
+     "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
     },
-    "seamless 700 Series integration": {
-     "sentimentAnalysis": "Højttaleren passer særligt godt ind i 700-serieopsætninger, herunder systemer med 704 og 804.",
-     "simpleTitle": "Problemfri integration i 700-serien",
+    "excellent match with other 7 Series speakers": {
+     "sentimentAnalysis": "HTM72 S3 integreres problemfrit i flere Bowers & Wilkins 7-serie-opsætninger.",
+     "simpleTitle": "Fremragende match med andre højttalere i 7-serien",
      "bias": "positive",
-     "key": "system-matching",
-     "groupId": "37a9bd30-08fc-4202-81e7-63cc1e7c7c03"
+     "key": "system-match",
+     "groupId": "35b28950-969c-4a13-9b42-822353a3413a"
     },
-    "clear, lifelike dialogue": {
-     "sentimentAnalysis": "Filmstemmer og dialoger gengives med enestående klarhed og nærvær.",
-     "simpleTitle": "Klar og livagtig dialog",
+    "clear, powerful dialogue and vocals": {
+     "sentimentAnalysis": "Dialog og stemmer gengives med enestående klarhed og nærvær.",
+     "simpleTitle": "Klar og kraftfuld dialog og stemmegengivelse",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "8cb34e3e-05be-4c21-998b-3de35af2a054"
+     "key": "sound",
+     "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
     }
    },
    "grouping": {
-    "8cb34e3e-05be-4c21-998b-3de35af2a054": {
+    "54d6dd88-f7bd-43c3-b241-2b176a76386e": {
      "title": "Lydkvalitet",
-     "id": "8cb34e3e-05be-4c21-998b-3de35af2a054",
+     "id": "54d6dd88-f7bd-43c3-b241-2b176a76386e",
      "references": [
+      "1074c727-4969-477c-a336-bc7f4c8c7c63",
+      "e7652a01-87ed-4e3a-8050-2a2182e7c103",
       "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
       "26d1fef4-4da4-4777-b419-50b391a6e62f",
       "dc14974a-877d-409e-8897-5ec5306acef7",
@@ -496,10 +500,11 @@
       "63cd04ca-606f-4666-83c4-47ea328ba840"
      ]
     },
-    "37a9bd30-08fc-4202-81e7-63cc1e7c7c03": {
+    "35b28950-969c-4a13-9b42-822353a3413a": {
      "title": "Systemmatchning",
-     "id": "37a9bd30-08fc-4202-81e7-63cc1e7c7c03",
+     "id": "35b28950-969c-4a13-9b42-822353a3413a",
      "references": [
+      "1074c727-4969-477c-a336-bc7f4c8c7c63",
       "e7652a01-87ed-4e3a-8050-2a2182e7c103",
       "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
       "a798bb7e-3dc4-4dd0-8e17-9d8edf56d592",

@@ -238,7 +238,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 196,
+     "availableQuantity": 690,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -328,65 +328,64 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Vestlyd Stage A4 roses bredt for varm, fyldig, klar og overraskende kraftfuld lyd fra en kompakt monohøjttaler, især den imponerende bas, dynamik og detaljerede gengivelse af stemmer. Lang batteritid, mobilitet, solid konstruktion og et karakteristisk retrodesign gør højttaleren attraktiv både inde og ude. Enkelte anmeldelser nævner dog for kraftig bas, begrænset Bluetooth-lydstyrke eller forbindelsesproblemer samt en bærerem, der kunne være mere robust.",
+   "summary": "VESTSTAGEA4 leverer varm, fyldig og slagkraftig lyd fra et kompakt monokabinet med dyb bas, tydelige detaljer og imponerende lydstyrke. Lang batteritid, bærbarhed, attraktivt retrodesign og solid konstruktion gør den alsidig både inde, ude og på farten. Bassen kan være for kraftig for nogle, Bluetooth har enkelte begrænsninger, og bærestroppen kunne være mere robust, men den samlede værdi og musikglæde er fremragende.",
    "headlines": {
+    "strong output from a compact speaker": {
+     "sentimentAnalysis": "Det kompakte kabinet beskrives gentagne gange som overraskende højt og kraftfuldt med rigelige reserver til have, små sammenkomster og hverdagsrum.",
+     "simpleTitle": "Kraftig lyd fra en kompakt højttaler",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "c021aae0-f259-4e15-a23a-d34716351d9f"
+    },
+    "easy to carry and attractive retro design": {
+     "sentimentAnalysis": "Højttalerens bærbarhed og markante, guitarforstærker-inspirerede design værdsættes til brug hjemme, udendørs og på rejser.",
+     "simpleTitle": "Nem at tage med og attraktivt retrodesign",
+     "bias": "positive",
+     "key": "portability-design",
+     "groupId": "55b9623c-21e2-4bc3-9d41-7ff82dcbc5a3"
+    },
     "warm, full and detailed sound": {
-     "sentimentAnalysis": "Højttaleren leverer en fyldig, naturlig og kontrolleret gengivelse med klare stemmer, detaljeret diskant, god dynamik og overbevisende fylde for et kompakt monodesign.",
+     "sentimentAnalysis": "Anmelderne roser den fyldige og velbalancerede gengivelse, klare vokaler, detaljerede diskant, dybe bas og overbevisende lydbillede for en bærbar monohøjttaler.",
      "simpleTitle": "Varm, fyldig og detaljeret lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "cd385f22-9a01-472a-86ad-e80ea385137a"
-    },
-    "deep, punchy bass": {
-     "sentimentAnalysis": "Bassen beskrives gentagne gange som dyb, ægte, fyldig og punchy og overgår forventningerne til kabinettets størrelse, samtidig med at den forbliver kontrolleret ved højere lydstyrke.",
-     "simpleTitle": "Dyb og punchy bas",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "cd385f22-9a01-472a-86ad-e80ea385137a"
+     "key": "sound-quality",
+     "groupId": "c021aae0-f259-4e15-a23a-d34716351d9f"
     },
     "long-lasting battery": {
-     "sentimentAnalysis": "Batteritiden opleves som imponerende og understøtter lange lytte-sessioner; én anmeldelse nævner endda flere dages afspilning ved lav lydstyrke.",
+     "sentimentAnalysis": "Batteritiden roses gentagne gange, blandt andet til flere dages brug ved lav lydstyrke, lange sessioner og hurtig opladning via USB-C.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "21e2fe0e-ba90-4f7e-bcbb-eb75a1ab6309"
+     "key": "battery-life",
+     "groupId": "bb4ae928-3556-4d5f-b05c-bf323b118341"
     },
-    "easy to take outdoors": {
-     "sentimentAnalysis": "Det kompakte og mobile format fungerer godt inde, i haven, på stranden og på rejser uden at gå på kompromis med den gode lyd.",
-     "simpleTitle": "Nem at tage med ud",
-     "bias": "positive",
-     "key": "portability",
-     "groupId": "3d7975a8-81c2-44e5-976b-d80aaf2257b2"
+    "bluetooth is generally reliable but not flawless": {
+     "sentimentAnalysis": "Bluetooth-rækkevidde og parring er ofte tilfredsstillende eller gode, men nogle enheder oplever forbindelsesproblemer, og én anmeldelse nævner problemer med computere.",
+     "simpleTitle": "Bluetooth er generelt stabilt, men ikke fejlfrit",
+     "bias": "meh",
+     "key": "bluetooth-connectivity",
+     "groupId": "578f0261-a42f-4b28-899c-e100b82f983d"
     },
-    "distinctive retro design and solid construction": {
-     "sentimentAnalysis": "Det guitarforstærker-inspirerede udseende, den nostalgiske stil og den robuste konstruktion giver et stærkt visuelt og fysisk kvalitetsindtryk.",
-     "simpleTitle": "Karakteristisk retrodesign og solid konstruktion",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "b2bcc48c-27a1-4439-9ce9-57bc13e8a7fc"
-    },
-    "bass can be too prominent": {
-     "sentimentAnalysis": "Flere lyttere oplever, at bassen bliver for kraftig i visse situationer, og skruer den betydeligt ned; reguleringen på bagsiden giver ikke altid nok spillerum.",
-     "simpleTitle": "Bassen kan blive for kraftig",
+    "bass can be too strong or the sound too dark": {
+     "sentimentAnalysis": "Nogle lyttere oplever klangen som for bastung eller mørk; utilstrækkelig basregulering og et svagt mellemregister kritiseres også i en vurdering.",
+     "simpleTitle": "Bassen kan være for kraftig eller lyden for mørk",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "cd385f22-9a01-472a-86ad-e80ea385137a"
+     "key": "sound-quality",
+     "groupId": "c021aae0-f259-4e15-a23a-d34716351d9f"
     },
-    "carry strap could be sturdier": {
-     "sentimentAnalysis": "Den medfølgende rem opfattes som et svagt punkt, fordi den kan give for meget efter eller løsne sig fra beslagene, når den relativt tunge højttaler bæres.",
-     "simpleTitle": "Bæreremmen kunne være mere robust",
+    "carrying strap needs to be sturdier": {
+     "sentimentAnalysis": "To anmeldelser peger på bærestrop eller håndtag som den største fysiske svaghed med for meget eftergivenhed eller risiko for at løsne sig ved skæv bæring.",
+     "simpleTitle": "Bærestroppen bør være mere robust",
      "bias": "negative",
-     "key": "portability",
-     "groupId": "3d7975a8-81c2-44e5-976b-d80aaf2257b2"
+     "key": "portability-design",
+     "groupId": "55b9623c-21e2-4bc3-9d41-7ff82dcbc5a3"
     }
    },
    "grouping": {
-    "cd385f22-9a01-472a-86ad-e80ea385137a": {
+    "c021aae0-f259-4e15-a23a-d34716351d9f": {
      "title": "Lydkvalitet",
-     "id": "cd385f22-9a01-472a-86ad-e80ea385137a",
+     "id": "c021aae0-f259-4e15-a23a-d34716351d9f",
      "references": [
       "18fa998a-2340-4c1f-b760-7041cd123a52",
-      "a63ba516-9ad9-48ee-a405-0e9e24aaea0d",
       "fa564a2f-344b-4226-add7-cdac2142eb9a",
       "37f8ac9c-52d3-4e0b-a875-e58f03045841",
       "c05adf2b-3116-4e0e-8466-aa7331847186",
@@ -398,7 +397,6 @@
       "27db5c59-23ee-4bd2-b5c7-c77dafb061e0",
       "e9a4a1da-0d89-4f87-b23a-db6cf2e73e17",
       "c944feed-ae34-434f-af8b-cfe037713003",
-      "f31ac4c7-e932-45d0-a2f6-1451b7f0df47",
       "c709595b-abdb-436a-85da-12bccc9013a2",
       "d3a378ca-1945-4870-a14e-bd9f3f55e05b",
       "d38a0b51-e2d2-4818-babf-20f299d67506",
@@ -426,9 +424,25 @@
       "37359f65-8d31-4be7-82df-cdbccd1cc12b"
      ]
     },
-    "21e2fe0e-ba90-4f7e-bcbb-eb75a1ab6309": {
+    "55b9623c-21e2-4bc3-9d41-7ff82dcbc5a3": {
+     "title": "Bærbarhed og design",
+     "id": "55b9623c-21e2-4bc3-9d41-7ff82dcbc5a3",
+     "references": [
+      "18fa998a-2340-4c1f-b760-7041cd123a52",
+      "37f8ac9c-52d3-4e0b-a875-e58f03045841",
+      "7bdd1750-3960-4eda-a48a-a19ec01e04f9",
+      "93e61035-b779-4bb0-b7b1-779de7b6c6fc",
+      "f876fc53-7c36-426f-b3ac-8280fbcc58cb",
+      "79c7c8cc-07fe-441e-bb81-9a838f4abbd7",
+      "f89c8918-051d-4c0b-854d-488790340129",
+      "44de5f0a-87fa-40f4-bb47-1c6195e9a444",
+      "05114eba-e731-4ed4-a84f-4f5f39a43c53",
+      "37359f65-8d31-4be7-82df-cdbccd1cc12b"
+     ]
+    },
+    "bb4ae928-3556-4d5f-b05c-bf323b118341": {
      "title": "Batteritid",
-     "id": "21e2fe0e-ba90-4f7e-bcbb-eb75a1ab6309",
+     "id": "bb4ae928-3556-4d5f-b05c-bf323b118341",
      "references": [
       "c05adf2b-3116-4e0e-8466-aa7331847186",
       "27db5c59-23ee-4bd2-b5c7-c77dafb061e0",
@@ -437,33 +451,20 @@
       "3e465ddc-bc8a-4185-9809-3960d68052dc",
       "f89c8918-051d-4c0b-854d-488790340129",
       "05114eba-e731-4ed4-a84f-4f5f39a43c53",
-      "fd7211d7-e582-4c21-ad8d-41726f38fc62"
+      "fd7211d7-e582-4c21-ad8d-41726f38fc62",
+      "9401abc2-7a9d-4dc2-997e-1a42770c9af0"
      ]
     },
-    "3d7975a8-81c2-44e5-976b-d80aaf2257b2": {
-     "title": "Mobilitet",
-     "id": "3d7975a8-81c2-44e5-976b-d80aaf2257b2",
+    "578f0261-a42f-4b28-899c-e100b82f983d": {
+     "title": "Bluetooth-forbindelse",
+     "id": "578f0261-a42f-4b28-899c-e100b82f983d",
      "references": [
-      "37f8ac9c-52d3-4e0b-a875-e58f03045841",
-      "7bdd1750-3960-4eda-a48a-a19ec01e04f9",
-      "f31ac4c7-e932-45d0-a2f6-1451b7f0df47",
-      "f876fc53-7c36-426f-b3ac-8280fbcc58cb",
-      "f89c8918-051d-4c0b-854d-488790340129",
-      "44de5f0a-87fa-40f4-bb47-1c6195e9a444",
-      "05114eba-e731-4ed4-a84f-4f5f39a43c53"
-     ]
-    },
-    "b2bcc48c-27a1-4439-9ce9-57bc13e8a7fc": {
-     "title": "Design og byggekvalitet",
-     "id": "b2bcc48c-27a1-4439-9ce9-57bc13e8a7fc",
-     "references": [
-      "18fa998a-2340-4c1f-b760-7041cd123a52",
-      "93e61035-b779-4bb0-b7b1-779de7b6c6fc",
-      "fd1824c6-5172-4b43-83ff-31c5a3cd7861",
-      "c944feed-ae34-434f-af8b-cfe037713003",
-      "79c7c8cc-07fe-441e-bb81-9a838f4abbd7",
-      "f89c8918-051d-4c0b-854d-488790340129",
-      "37359f65-8d31-4be7-82df-cdbccd1cc12b"
+      "fa564a2f-344b-4226-add7-cdac2142eb9a",
+      "d15fd2eb-d406-4142-9227-87e7e79bf26a",
+      "e2953937-b9c1-40fd-a02f-4562792c2cec",
+      "58ed81ea-be9a-49ef-8a46-703727166d0d",
+      "6aa67881-3eac-4f5b-ba60-0813c3d3a6c5",
+      "9401abc2-7a9d-4dc2-997e-1a42770c9af0"
      ]
     }
    },

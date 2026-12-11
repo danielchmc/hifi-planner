@@ -59,7 +59,7 @@
     "sellableOnWeb": true,
     "productCode": "BWFSHTMD5BK",
     "priceDetails": {
-     "priceValueId": 1164067,
+     "priceValueId": 1327024,
      "price": 9999,
      "priceFormatted": "9.999,-",
      "salesUnit": "stk",
@@ -97,10 +97,11 @@
      "productCode": "BWFSHTMD5BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -123,7 +124,7 @@
     "sellableOnWeb": true,
     "productCode": "BWFSHTMD5SI",
     "priceDetails": {
-     "priceValueId": 1164073,
+     "priceValueId": 1327034,
      "price": 9999,
      "priceFormatted": "9.999,-",
      "salesUnit": "stk",
