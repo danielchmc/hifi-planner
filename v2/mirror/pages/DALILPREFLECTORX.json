@@ -19,7 +19,7 @@
    "8ef71746-c267-4856-bc16-4a04cd7b0b99",
    "d07e0558-48b9-420b-b206-55169bf62314"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 164783,
@@ -60,7 +60,7 @@
     "productCode": "DALILPREFELCTOR",
     "ean": "5703120112824",
     "priceDetails": {
-     "priceValueId": 1198661,
+     "priceValueId": 1345656,
      "price": 259,
      "priceFormatted": "259,-",
      "salesUnit": "stk",
@@ -98,11 +98,12 @@
      "productCode": "DALILPREFELCTOR"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

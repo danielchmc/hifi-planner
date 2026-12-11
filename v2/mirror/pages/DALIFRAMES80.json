@@ -27,7 +27,7 @@
    "aa676dbd-8796-4173-8946-06c63cddded5",
    "46761b2a-4de9-4b18-baa6-8eb492c64b56"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 124248,
@@ -67,7 +67,7 @@
     "productCode": "DALIFRAMES80WH",
     "ean": "5703120110660",
     "priceDetails": {
-     "priceValueId": 1087721,
+     "priceValueId": 1344286,
      "price": 2399,
      "priceFormatted": "2.399,-",
      "salesUnit": "stk",
@@ -109,11 +109,12 @@
      "productCode": "DALIFRAMES80WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 16. december",
-     "deliveryDate": "2026-12-16T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -66,6 +66,30 @@
    ]
   },
   {
+   "type": "Højtalerkabel",
+   "keys": {
+    "LoudSpeakerCable": 34
+   },
+   "cats": {
+    "Kabler > Højtalerkabel": 34
+   },
+   "count": 36,
+   "bundles": 0,
+   "outlet": 2,
+   "products": 34,
+   "inCatalogue": 34,
+   "variantAxes": {
+    "dropDown": 3,
+    "meterQuantitySelector": 14,
+    "sizeSelector": 13,
+    "colorOptions": 6
+   },
+   "mapped": "cable",
+   "hifiPlanner": [
+    "Cable: speaker"
+   ]
+  },
+  {
    "type": "Soundbar system/pakke",
    "keys": {
     "SoundbarSystem": 34
@@ -104,30 +128,6 @@
    },
    "mapped": null,
    "hifiPlanner": []
-  },
-  {
-   "type": "Højtalerkabel",
-   "keys": {
-    "LoudSpeakerCable": 34
-   },
-   "cats": {
-    "Kabler > Højtalerkabel": 34
-   },
-   "count": 35,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 34,
-   "inCatalogue": 34,
-   "variantAxes": {
-    "dropDown": 3,
-    "meterQuantitySelector": 14,
-    "sizeSelector": 12,
-    "colorOptions": 6
-   },
-   "mapped": "cable",
-   "hifiPlanner": [
-    "Cable: speaker"
-   ]
   },
   {
    "type": "Højtalerstander",
@@ -471,18 +471,18 @@
   {
    "type": "USB-kabel",
    "keys": {
-    "USBCabel": 16
+    "USBCabel": 17
    },
    "cats": {
-    "Kabler > Digital kabel": 16
+    "Kabler > Digital kabel": 17
    },
-   "count": 17,
+   "count": 18,
    "bundles": 0,
    "outlet": 1,
-   "products": 16,
+   "products": 17,
    "inCatalogue": 16,
    "variantAxes": {
-    "sizeSelector": 16,
+    "sizeSelector": 17,
     "colorOptions": 1
    },
    "mapped": "cable",
@@ -633,6 +633,28 @@
    "hifiPlanner": []
   },
   {
+   "type": "Kompaktanlæg med Streaming",
+   "keys": {
+    "Musicsystemwithstreaming": 13
+   },
+   "cats": {
+    "HiFi > Mini anlæg": 13
+   },
+   "count": 14,
+   "bundles": 4,
+   "outlet": 1,
+   "products": 9,
+   "inCatalogue": 9,
+   "variantAxes": {
+    "colorOptions": 10,
+    "none": 4
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Compact Amplifiers with Streaming"
+   ]
+  },
+  {
    "type": "Pladespiller system",
    "keys": {
     "TurntableSystem": 14
@@ -773,28 +795,6 @@
    ]
   },
   {
-   "type": "Kompaktanlæg med Streaming",
-   "keys": {
-    "Musicsystemwithstreaming": 13
-   },
-   "cats": {
-    "HiFi > Mini anlæg": 13
-   },
-   "count": 13,
-   "bundles": 4,
-   "outlet": 0,
-   "products": 9,
-   "inCatalogue": 9,
-   "variantAxes": {
-    "colorOptions": 9,
-    "none": 4
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Compact Amplifiers with Streaming"
-   ]
-  },
-  {
    "type": "Møbeltilbehør",
    "keys": {
     "FurnitureAccessories": 13
@@ -869,6 +869,28 @@
    },
    "mapped": null,
    "hifiPlanner": []
+  },
+  {
+   "type": "Væghøjtaler",
+   "keys": {
+    "Onwallloudspeaker": 10
+   },
+   "cats": {
+    "Højtaler > Kompakt højtaler": 10
+   },
+   "count": 11,
+   "bundles": 0,
+   "outlet": 2,
+   "products": 9,
+   "inCatalogue": 9,
+   "variantAxes": {
+    "colorOptions": 11
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Passive Speakers",
+    "On-Wall Speakers"
+   ]
   },
   {
    "type": "Backbox",
@@ -1007,28 +1029,6 @@
    },
    "mapped": null,
    "hifiPlanner": []
-  },
-  {
-   "type": "Væghøjtaler",
-   "keys": {
-    "Onwallloudspeaker": 9
-   },
-   "cats": {
-    "Højtaler > Kompakt højtaler": 9
-   },
-   "count": 10,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 9,
-   "inCatalogue": 9,
-   "variantAxes": {
-    "colorOptions": 10
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "Passive Speakers",
-    "On-Wall Speakers"
-   ]
   },
   {
    "type": "HDMI-kabel",
