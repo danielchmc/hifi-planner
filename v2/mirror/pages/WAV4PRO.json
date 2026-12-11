@@ -23,7 +23,7 @@
    "5741ef74-d03a-4b55-b834-dc1f7a11b075",
    "c99af670-7692-4929-b928-3e1cffce1788"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 285681,
@@ -173,13 +173,14 @@
     "productCode": "WAV4PROBK",
     "ean": "5745000424559",
     "priceDetails": {
-     "priceValueId": 1152603,
+     "priceValueId": 1349837,
      "price": 999,
      "priceFormatted": "999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 999
+     "unitPrice": 999,
+     "unitPriceBefore": 599
     },
     "techSpecs": [
      {
@@ -211,12 +212,11 @@
      "productCode": "WAV4PROBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 14. december",
+     "deliveryDate": "2026-12-14T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 22,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -368,39 +368,20 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "WAV4PRO leverer en varm, fyldig og kraftfuld lyd samt pålidelig ydeevne i hverdagen til en attraktiv pris. Øretelefonerne er nemme at bruge og kan sidde sikkert i ørerne, mens gummidutterne kan begrænse komforten ved længere tids brug. Vindstøj og forstyrrelser fra batteriværktøj kan forringe lytteoplevelsen i krævende omgivelser.",
+   "summary": "WAV4PRO leverer en varm, fyldig og slagkraftig lyd til en attraktiv pris. En behagelig pasform i øret og enkel opsætning øger den praktiske anvendelighed. Vindstøj og forstyrrelser fra batteridrevne værktøjer kan forringe musikoplevelsen i krævende omgivelser.",
    "headlines": {
-    "strong overall satisfaction": {
-     "sentimentAnalysis": "Produktet opfattes generelt som pålideligt, pengene værd og i overensstemmelse med forventningerne.",
-     "simpleTitle": "Stor samlet tilfredshed",
-     "bias": "positive",
-     "key": "overall-satisfaction",
-     "groupId": "023b4156-cf8b-45d8-9b4d-a2b85e146069"
-    },
-    "warm, full sound": {
-     "sentimentAnalysis": "Lyden roses gennemgående som god, fyldig og rig.",
+    "warm, full-bodied sound": {
+     "sentimentAnalysis": "Lyden roses som god, fyldig og behagelig med en varm og engagerende lydprofil.",
      "simpleTitle": "Varm og fyldig lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "268a15c7-dc1f-4106-8c7f-675cc3990d80"
+     "groupId": "a5144e36-2790-4d75-af21-72c021609ee7"
     }
    },
    "grouping": {
-    "023b4156-cf8b-45d8-9b4d-a2b85e146069": {
-     "title": "Samlet tilfredshed",
-     "id": "023b4156-cf8b-45d8-9b4d-a2b85e146069",
-     "references": [
-      "b7b70792-797d-4743-89d6-0fe18d840395",
-      "82c7574c-2078-49d3-a598-26ca74abaf18",
-      "8f88189d-efe3-46f9-ab78-cfa5dd12a41f",
-      "92b0c125-a48d-4b7c-b1ac-5efd77c7eead",
-      "def8a2a3-d391-4e0f-879d-cf3a094c15cb",
-      "60a3cc73-5222-4535-889e-18e9c0b2b5cc"
-     ]
-    },
-    "268a15c7-dc1f-4106-8c7f-675cc3990d80": {
+    "a5144e36-2790-4d75-af21-72c021609ee7": {
      "title": "Lydkvalitet",
-     "id": "268a15c7-dc1f-4106-8c7f-675cc3990d80",
+     "id": "a5144e36-2790-4d75-af21-72c021609ee7",
      "references": [
       "b1a1e6b8-6f1c-4277-a36e-9f7e7661ab68",
       "b97ec164-71fd-45ba-9c6e-f58bd3dc3469"

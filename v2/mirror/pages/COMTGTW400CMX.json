@@ -58,7 +58,7 @@
     "productCode": "COMTGTW400CM",
     "ean": "655942351453",
     "priceDetails": {
-     "priceValueId": 1169909,
+     "priceValueId": 1341293,
      "price": 229,
      "priceFormatted": "229,-",
      "salesUnit": "sæt",
@@ -103,8 +103,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
-     "availableQuantity": 104,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 102,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -127,7 +127,7 @@
     "productCode": "COMTGTW400CL",
     "ean": "655942351460",
     "priceDetails": {
-     "priceValueId": 1156262,
+     "priceValueId": 1341281,
      "price": 229,
      "priceFormatted": "229,-",
      "salesUnit": "sæt",
@@ -172,7 +172,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 16,
+     "availableQuantity": 15,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -195,7 +195,7 @@
     "productCode": "COMTGTW400CS",
     "ean": "655942351446",
     "priceDetails": {
-     "priceValueId": 1156226,
+     "priceValueId": 1341301,
      "price": 229,
      "priceFormatted": "229,-",
      "salesUnit": "sæt",
@@ -240,6 +240,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
+     "numberOfStoresExperience": 1,
      "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -262,48 +263,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse skumpropper kan give en sikker og behagelig pasform med bedre forsegling, forbedret støjreduktion og en varmere, mere detaljeret lyd med mere markant bas. Komfort og afskærmning er fremragende for mange ører, men størrelsen passer ikke ens for alle, og nogle brugere synes, at propperne er for store eller svære at placere korrekt. Den samlede oplevelse er meget positiv, når den rigtige pasform opnås, men bekymringer om holdbarhed og kompatibilitet reducerer værdien for nogle.",
+   "summary": "Disse ørepropper kan give en sikker og behagelig pasform med bedre forsegling, kraftigere støjisolering og en varmere, mere detaljeret lyd med mere fyldig bas. Pasform og størrelse er dog uensartede, da flere brugere oplever propperne som for store eller svære at placere korrekt. Ydelsen er imponerende, når forseglingen er rigtig, men kompatibilitets- og holdbarhedsproblemer gør oplevelsen blandet.",
    "headlines": {
     "comfortable, secure fit": {
-     "sentimentAnalysis": "Flere brugere beskriver propperne som behagelige og sikre og fremhæver, at de holder øretelefonerne på plads.",
-     "simpleTitle": "Behagelig, sikker pasform",
+     "sentimentAnalysis": "Flere anmeldelser roser propperne som behagelige, sikre og nemme at bruge, når de først sidder rigtigt.",
+     "simpleTitle": "Behagelig og sikker pasform",
      "bias": "positive",
-     "key": "fit",
-     "groupId": "f47c9518-8c88-44b6-b4c8-978c6f95b6d2"
+     "key": "fit_comfort",
+     "groupId": "cd575fd9-3c64-4264-9444-de540eecbaba"
     },
-    "sizing can be too large or difficult": {
-     "sentimentAnalysis": "Flere brugere rapporterer, at propperne er for store, at størrelserne varierer, eller at det er svært at opnå en korrekt pasform.",
-     "simpleTitle": "Størrelsen kan være for stor eller svær",
+    "improved seal and noise isolation": {
+     "sentimentAnalysis": "En god forsegling forbindes gentagne gange med mærkbart bedre ANC og passiv støjreduktion.",
+     "simpleTitle": "Bedre forsegling og støjisolering",
+     "bias": "positive",
+     "key": "noise_isolation",
+     "groupId": "252eaf51-067c-4b2b-a016-505b52256341"
+    },
+    "tips can be too large or hard to fit": {
+     "sentimentAnalysis": "Flere brugere oplever, at størrelsen er større end forventet eller svær at tilpasse til ører og øretelefoner.",
+     "simpleTitle": "Propperne kan være for store eller svære at tilpasse",
      "bias": "negative",
-     "key": "fit",
-     "groupId": "f47c9518-8c88-44b6-b4c8-978c6f95b6d2"
+     "key": "size_compatibility",
+     "groupId": "f2102638-dbf4-47cc-b608-42dda93220cc"
     },
-    "improved noise cancellation and isolation": {
-     "sentimentAnalysis": "Flere brugere roser den bedre forsegling og den mærkbart forbedrede støjreduktion eller lydafskærmning.",
-     "simpleTitle": "Forbedret støjreduktion og isolering",
+    "richer, more detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver hørbare forbedringer i den samlede gengivelse, basdetaljer og den lydkvalitet, som forseglingen giver.",
+     "simpleTitle": "Fyldigere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "isolation",
-     "groupId": "3cdac8c9-2fe7-438a-837f-4c450ab11835"
+     "key": "sound_quality",
+     "groupId": "742a221e-a2c9-491a-84fb-d9eaf67cee2b"
     },
-    "clearer, fuller sound with stronger bass": {
-     "sentimentAnalysis": "Flere brugere rapporterer forbedret lyd med flere detaljer, kraftigere bas og en mere behagelig gengivelse.",
-     "simpleTitle": "Klarere og fyldigere lyd med kraftigere bas",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "f27d6278-8c7a-4ff3-94fa-8f89cf0c9390"
-    },
-    "noise cancellation does not work for everyone": {
-     "sentimentAnalysis": "Nogle brugere oplever ineffektiv støjreduktion eller dårlig forsegling, når pasformen ikke er korrekt.",
-     "simpleTitle": "Støjreduktionen fungerer ikke for alle",
+    "noise cancelling may fail with some setups": {
+     "sentimentAnalysis": "Nogle kombinationer af ørepropper og øretelefoner giver ikke den forventede forbedring af ANC.",
+     "simpleTitle": "Støjreduktionen kan svigte med visse kombinationer",
      "bias": "negative",
-     "key": "isolation",
-     "groupId": "3cdac8c9-2fe7-438a-837f-4c450ab11835"
+     "key": "noise_isolation",
+     "groupId": "252eaf51-067c-4b2b-a016-505b52256341"
     }
    },
    "grouping": {
-    "f47c9518-8c88-44b6-b4c8-978c6f95b6d2": {
+    "cd575fd9-3c64-4264-9444-de540eecbaba": {
      "title": "Pasform og komfort",
-     "id": "f47c9518-8c88-44b6-b4c8-978c6f95b6d2",
+     "id": "cd575fd9-3c64-4264-9444-de540eecbaba",
      "references": [
       "71ef5166-14c6-4a17-b2cd-df76fc2e21e4",
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
@@ -320,26 +321,39 @@
       "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     },
-    "3cdac8c9-2fe7-438a-837f-4c450ab11835": {
+    "252eaf51-067c-4b2b-a016-505b52256341": {
      "title": "Støjisolering",
-     "id": "3cdac8c9-2fe7-438a-837f-4c450ab11835",
+     "id": "252eaf51-067c-4b2b-a016-505b52256341",
      "references": [
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
       "64558c3b-fd36-4bcb-b6b7-3a405bd0ea31",
-      "021104f7-b13c-49f4-a17e-7437367c96d7",
       "7835b381-ef19-4a6d-98f2-d810751d855c",
-      "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
       "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
+      "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
+      "e8ad08fc-6461-43f7-9457-1daf352918bb",
+      "021104f7-b13c-49f4-a17e-7437367c96d7",
       "52e0eccf-a6d0-4e31-a3e4-3191d82202b4"
      ]
     },
-    "f27d6278-8c7a-4ff3-94fa-8f89cf0c9390": {
+    "742a221e-a2c9-491a-84fb-d9eaf67cee2b": {
      "title": "Lydkvalitet",
-     "id": "f27d6278-8c7a-4ff3-94fa-8f89cf0c9390",
+     "id": "742a221e-a2c9-491a-84fb-d9eaf67cee2b",
      "references": [
       "3bbaccc8-ff62-42ba-9620-f3ab497819fb",
       "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
+      "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
       "e8ad08fc-6461-43f7-9457-1daf352918bb",
+      "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
+     ]
+    },
+    "f2102638-dbf4-47cc-b608-42dda93220cc": {
+     "title": "Størrelse og kompatibilitet",
+     "id": "f2102638-dbf4-47cc-b608-42dda93220cc",
+     "references": [
+      "71ef5166-14c6-4a17-b2cd-df76fc2e21e4",
+      "a00569d3-a01f-403e-9566-231dd09d6eed",
+      "85ef45a6-73c1-4a64-bbf5-d5f41fa4a786",
+      "52e0eccf-a6d0-4e31-a3e4-3191d82202b4",
       "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     }

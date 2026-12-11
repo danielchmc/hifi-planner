@@ -156,13 +156,14 @@
     "productCode": "WAV4AEROWH",
     "ean": "5745000424641",
     "priceDetails": {
-     "priceValueId": 1152593,
+     "priceValueId": 1349827,
      "price": 1399,
      "priceFormatted": "1.399,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1399
+     "unitPrice": 1399,
+     "unitPriceBefore": 1099
     },
     "techSpecs": [
      {
@@ -202,7 +203,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 57,
+     "availableQuantity": 44,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -272,6 +273,17 @@
     "title": "Wavell 4 Aero In-ear høretelefoner",
     "tests": [
      {
+      "awardLanguage": "Svensk",
+      "link": {
+       "title": "Aftonbladet.se",
+       "url": "https://www.aftonbladet.se/tester/a/BrJ7yv/traningshorlurar-bast-i-test"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/aftonbladet_logo.svg",
+       "altText": ""
+      }
+     },
+     {
       "awardLanguage": "Dansk",
       "link": {
        "title": "Tweak.dk (8)",
@@ -310,42 +322,70 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "WAV4AERO sidder behageligt og sikkert under løb og almindelig bevægelse, samtidig med at omgivende lyde stadig kan høres. Lyden er generelt klar og behagelig, især mellemtonerne gengives detaljeret, selv om bassen er mindre stram end i in-ear-modeller, og cykling kan give vindstøj. Batteritiden får som regel ros, men én anmeldelse beskriver ujævn opladning mellem ørepropperne.",
+   "summary": "WAV4AERO leverer en varm, klar og fyldig lyd med særligt tydelige vokaler og instrumenter, samtidig med at omgivelserne kan høres. Det lette open-ear-design sidder sikkert og behageligt under løb, træning og daglig brug uden at give øresmerter. Batteritiden er generelt god, men vindstøj under cykling, svagere bas end i in-ear-modeller, begrænset samtalekvalitet og ustabil opladning er bemærkelsesværdige ulemper.",
    "headlines": {
-    "clear, detailed and enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som god generelt, med særligt klare vokaler og instrumenter i mellemtonen.",
-     "simpleTitle": "Klar, detaljeret og behagelig lyd",
+    "clear, detailed audio": {
+     "sentimentAnalysis": "Anmelderne roser den generelt gode lyd, især de klare og veldefinerede vokaler og instrumenter.",
+     "simpleTitle": "Klar og detaljeret lyd",
      "bias": "positive",
-     "key": "sound-clear",
-     "groupId": "2d852a4d-72a6-48a7-a0ed-6ecb00b0d922"
+     "key": "sound",
+     "groupId": "de3ba37b-d95c-490f-bd4d-78bf69b6f493"
     },
-    "comfortable and secure for active use": {
-     "sentimentAnalysis": "Flere anmeldelser roser den lette komfort og sikre pasform under løb, træning og kraftige bevægelser.",
-     "simpleTitle": "Komfortable og sikre ved aktiv brug",
+    "comfortable for long wear": {
+     "sentimentAnalysis": "Det lette design beskrives gentagne gange som behageligt, næsten umærkeligt og mere skånsomt for ørerne end in-ear-øretelefoner.",
+     "simpleTitle": "Behagelige ved længere tids brug",
      "bias": "positive",
-     "key": "comfort-secure",
-     "groupId": "bf4ed4e4-fd97-48e2-ae02-88f190606b49"
+     "key": "comfort",
+     "groupId": "c0f0e161-46f9-4883-abe2-17be408d9a57"
     },
     "surroundings remain audible": {
-     "sentimentAnalysis": "Det åbne design værdsættes, fordi det gør normal kontakt og opmærksomhed på omgivelserne mulig.",
+     "sentimentAnalysis": "Open-ear-designet værdsættes for at bevare opmærksomheden på normale omgivelseslyde og samtaler.",
      "simpleTitle": "Omgivelserne forbliver hørbare",
      "bias": "positive",
-     "key": "ambient-audible",
-     "groupId": "6a3dc8c0-9990-4806-b3fc-eef13f97c566"
+     "key": "awareness",
+     "groupId": "9bbf6634-ec4e-418e-b733-8542b7437dc9"
     },
-    "long battery life": {
-     "sentimentAnalysis": "Batterikapacitet og driftstid lever ifølge anmeldelserne op til forventningerne og varer længere end ved sammenlignelige trådløse in-ear-ørepropper.",
-     "simpleTitle": "Lang batteritid",
+    "secure during exercise": {
+     "sentimentAnalysis": "Ifølge anmeldelserne bliver øretelefonerne siddende sikkert under løb og kraftige bevægelser.",
+     "simpleTitle": "Sidder sikkert under træning",
      "bias": "positive",
-     "key": "battery-long",
-     "groupId": "323dbe65-5691-4bd9-9293-eae25b4c9983"
+     "key": "fit",
+     "groupId": "d134a60e-4235-44ab-9838-dbc0d5403e52"
+    },
+    "strong battery life": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver batterikapaciteten eller batteritiden som god og længere end hos trådløse in-ear-øretelefoner.",
+     "simpleTitle": "God batteritid",
+     "bias": "positive",
+     "key": "battery",
+     "groupId": "f4fbdc79-245b-4ead-b849-90f25eeea3ae"
+    },
+    "bass is less forceful than with in-ear models": {
+     "sentimentAnalysis": "Open-ear-lyden opleves som mindre basfyldig end hos tilsvarende in-ear-øretelefoner.",
+     "simpleTitle": "Bassen er mindre fyldig end i in-ear-modeller",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "de3ba37b-d95c-490f-bd4d-78bf69b6f493"
     }
    },
    "grouping": {
-    "2d852a4d-72a6-48a7-a0ed-6ecb00b0d922": {
+    "de3ba37b-d95c-490f-bd4d-78bf69b6f493": {
      "title": "Lydkvalitet",
-     "id": "2d852a4d-72a6-48a7-a0ed-6ecb00b0d922",
+     "id": "de3ba37b-d95c-490f-bd4d-78bf69b6f493",
      "references": [
+      "57161ca4-198f-4000-98d0-62af81ea7188",
+      "740704a2-1331-4ac9-8ff8-3bd9c25bec43",
+      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
+      "f2197591-3f7d-443f-9d4f-4bff344e4b09",
+      "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
+      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5",
+      "fe434b86-d9ea-4527-ad38-aead0ae06112"
+     ]
+    },
+    "c0f0e161-46f9-4883-abe2-17be408d9a57": {
+     "title": "Komfort",
+     "id": "c0f0e161-46f9-4883-abe2-17be408d9a57",
+     "references": [
+      "57161ca4-198f-4000-98d0-62af81ea7188",
       "740704a2-1331-4ac9-8ff8-3bd9c25bec43",
       "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
       "f2197591-3f7d-443f-9d4f-4bff344e4b09",
@@ -353,48 +393,45 @@
       "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
      ]
     },
-    "bf4ed4e4-fd97-48e2-ae02-88f190606b49": {
-     "title": "Komfort og pasform",
-     "id": "bf4ed4e4-fd97-48e2-ae02-88f190606b49",
-     "references": [
-      "740704a2-1331-4ac9-8ff8-3bd9c25bec43",
-      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
-      "32082b96-9d37-415-be8a-b555f990fd96",
-      "f2197591-3f7d-443f-9d4f-4bff344e4b09",
-      "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
-      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
-     ]
-    },
-    "6a3dc8c0-9990-4806-b3fc-eef13f97c566": {
-     "title": "Opmærksomhed på omgivelserne",
-     "id": "6a3dc8c0-9990-4806-b3fc-eef13f97c566",
-     "references": [
-      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
-      "f2197591-3f7d-443f-9d4f-4bff344e4b09",
-      "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
-      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
-     ]
-    },
-    "323dbe65-5691-4bd9-9293-eae25b4c9983": {
+    "f4fbdc79-245b-4ead-b849-90f25eeea3ae": {
      "title": "Batteritid og opladning",
-     "id": "323dbe65-5691-4bd9-9293-eae25b4c9983",
+     "id": "f4fbdc79-245b-4ead-b849-90f25eeea3ae",
      "references": [
       "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
       "f2197591-3f7d-443f-9d4f-4bff344e4b09",
       "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5",
       "226b8c2f-72c7-4bbc-b8dc-7d1af3c43de2"
      ]
+    },
+    "9bbf6634-ec4e-418e-b733-8542b7437dc9": {
+     "title": "Opmærksomhed på omgivelserne",
+     "id": "9bbf6634-ec4e-418e-b733-8542b7437dc9",
+     "references": [
+      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
+      "f2197591-3f7d-443f-9d4f-4bff344e4b09",
+      "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
+      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
+     ]
+    },
+    "d134a60e-4235-44ab-9838-dbc0d5403e52": {
+     "title": "Pasform og stabilitet",
+     "id": "d134a60e-4235-44ab-9838-dbc0d5403e52",
+     "references": [
+      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
+      "32082b96-9d37-415b-be8a-b555f990fd96",
+      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
+     ]
     }
    },
-   "rating": 4.53333333333333,
-   "count": 15,
-   "reviewCount": 9,
+   "rating": 4.58823529411765,
+   "count": 17,
+   "reviewCount": 10,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 3,
-    "5": 10
+    "5": 12
    }
   },
   "boxContent": [

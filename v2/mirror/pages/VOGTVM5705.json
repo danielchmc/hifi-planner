@@ -24,7 +24,7 @@
    "b3c9db77-1543-4091-a32f-4943ddded943",
    "eb4f22d3-fca6-43be-b057-468721b10400"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 279082,
@@ -148,11 +148,12 @@
      "productCode": "VOGTVM5705BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 4,
+     "availableQuantity": 48,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -196,14 +197,14 @@
   "displayBookDemo": true,
   "reviews": {
    "rating": 5,
-   "count": 7,
-   "reviewCount": 4,
+   "count": 8,
+   "reviewCount": 5,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 7
+    "5": 8
    }
   },
   "boxContent": [

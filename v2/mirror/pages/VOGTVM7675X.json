@@ -22,7 +22,7 @@
    "a8a1a68c-9216-424c-8b44-4a4b2089b201",
    "476c4b49-fd21-432d-88e1-ce6aa34e5e11"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 210733,
@@ -159,10 +159,11 @@
      "productCode": "VOGTVM7675BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

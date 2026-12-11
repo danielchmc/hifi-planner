@@ -214,10 +214,11 @@
         "productCode": "CANVAS75FRONTBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager tirsdag den 08. december",
-        "deliveryDate": "2026-12-08T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.649,-",
        "priceRaw": 1649,
@@ -316,7 +317,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 7,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "23.499,-",

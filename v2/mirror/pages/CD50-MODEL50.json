@@ -225,10 +225,11 @@
         "productCode": "MARAMODEL50SI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager tirsdag den 22. december",
-        "deliveryDate": "2026-12-22T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.490,-",
        "priceRaw": 13490,
@@ -250,7 +251,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 3,
+        "availableQuantity": 10,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.490,-",
@@ -279,8 +280,8 @@
         "productCode": "MARACD50NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "description": "Forventes på lager søndag den 20. december",
+        "deliveryDate": "2026-12-20T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -301,10 +302,10 @@
         "productCode": "MARACD50NBK"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager søndag den 20. december",
+        "deliveryDate": "2026-12-20T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "13.500,-",
        "priceRaw": 13500,
@@ -313,79 +314,13 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MARACD50N",
-     "reviews": {
-      "summary": "MARACD50N leverer en varm, rummelig, kraftfuld og meget detaljeret lyd, som især gør CD-afspilning fornøjelig og fungerer godt i forskellige anlæg. Netværks- og streamingfunktionerne giver alsidighed, men HEOS-opsætning, app-betjening og visse tjenester kan føles langsomme, kryptiske eller ustabile. Den elegante afspiller er et fremragende valg for lydfokuserede lyttere, selv om det enkle display og de begrænsede komfortfunktioner virker gammeldags.",
-      "headlines": {
-       "warm, detailed and spacious sound": {
-        "sentimentAnalysis": "Lyden roses for at være varm, kraftfuld, balanceret, rummelig, detaljeret og musikalsk med tydelige stemmer og et åbent stereoperspektiv.",
-        "simpleTitle": "Varm, detaljeret og rummelig lyd",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "4da454e1-3879-4d4f-b488-0b1af02b8e41"
-       },
-       "network and streaming features can be unreliable": {
-        "sentimentAnalysis": "Opsætning og betjening af HEOS kan være langsom eller vanskelig, mens Qobuz, Spotify Connect og internetradio kan gå i stå, svigte eller kræve flere forsøg.",
-        "simpleTitle": "Netværks- og streamingfunktioner kan være ustabile",
-        "bias": "negative",
-        "key": "network",
-        "groupId": "a2998dc7-70b2-4eff-bb9a-650bd91be44d"
-       },
-       "enjoyable CD playback": {
-        "sentimentAnalysis": "CD-afspilningen opleves som god og meget fornøjelig, samtidig med at afspilleren har moderne netværksfunktioner.",
-        "simpleTitle": "Behagelig CD-afspilning",
-        "bias": "positive",
-        "key": "cd",
-        "groupId": "7114647b-fca2-45a5-a3c9-4e37c522accc"
-       }
-      },
-      "grouping": {
-       "4da454e1-3879-4d4f-b488-0b1af02b8e41": {
-        "title": "Lydkvalitet",
-        "id": "4da454e1-3879-4d4f-b488-0b1af02b8e41",
-        "references": [
-         "38279a47-8590-4893-8c42-02e3afe147ec",
-         "2cec66c8-9b51-49a4-b90a-432580307700",
-         "69633139-3796-49c9-9a80-5d3a3615e045",
-         "272a5238-01af-4bb0-89d6-f0ed95b37869"
-        ]
-       },
-       "a2998dc7-70b2-4eff-bb9a-650bd91be44d": {
-        "title": "Netværk og streaming",
-        "id": "a2998dc7-70b2-4eff-bb9a-650bd91be44d",
-        "references": [
-         "38279a47-8590-4893-8c42-02e3afe147ec",
-         "965a1648-8170-49f3-b0ba-ec39e80744ea",
-         "d6af41df-5baa-4b71-9995-6947edd778f5",
-         "abfc22bf-428d-4d7a-9a00-67fb22a32ecc"
-        ]
-       },
-       "7114647b-fca2-45a5-a3c9-4e37c522accc": {
-        "title": "CD-afspilning",
-        "id": "7114647b-fca2-45a5-a3c9-4e37c522accc",
-        "references": [
-         "1bdbbf69-f142-471b-90f4-2db041302843",
-         "69633139-3796-49c9-9a80-5d3a3615e045"
-        ]
-       }
-      },
-      "rating": 4.71428571428571,
-      "count": 14,
-      "reviewCount": 9,
-      "distribution": {
-       "1": 0,
-       "2": 0,
-       "3": 1,
-       "4": 2,
-       "5": 11
-      }
-     }
+     "parentProductCode": "MARACD50N"
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 26. december",
-    "deliveryDate": "2026-12-26T00:00:00Z",
+    "description": "Forventes på lager søndag den 20. december",
+    "deliveryDate": "2026-12-20T00:00:00Z",
     "canBuyOnline": true
    }
   },

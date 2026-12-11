@@ -26,7 +26,7 @@
    "0c72a456-75ce-46db-8c20-3fd8da514c8a",
    "c48f90cd-27f3-43fb-b995-8e2a5eee97f3"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 178800,
@@ -160,11 +160,12 @@
      "productCode": "VOGTVM5645BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 28,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -303,41 +304,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "VOGTVM5645X er en varm, punchy og medrivende opgradering til vægmonterede TV’er og kombinerer fremragende stabilitet med smidig bevægelighed. Monteringen virker enkel takket være skabeloner, app og alsidigt tilbehør, mens det slanke og attraktive design holder TV’et tæt på væggen. Den solide kvalitet og stærke støtte til store, tunge skærme giver en særdeles tryg og raffineret oplevelse.",
+   "summary": "VOGTVM5645X er et robust TV-vægbeslag i høj kvalitet, der kombinerer nem montering med imponerende stabilitet. Den smidige fuldbevægelse, den slanke profil mod væggen og det elegante udseende får selv store, tunge TV til at fremstå sikkert integreret i rummet. Den solide konstruktion og det gennemtænkte monteringstilbehør giver en tryg, fleksibel og gennemført TV-oplevelse.",
    "headlines": {
     "exceptionally stable for heavy TVs": {
-     "sentimentAnalysis": "Anmeldelserne roser den robuste konstruktion, som blandt andet understøtter TV’er på op til 35 kg pålideligt.",
-     "simpleTitle": "Enestående stabilt til tunge TV’er",
+     "sentimentAnalysis": "Anmeldelserne fremhæver den robuste og kraftige konstruktion, som sikkert understøtter TV på op til 35 kg.",
+     "simpleTitle": "Ekstremt stabilt til tunge TV",
      "bias": "positive",
      "key": "stability",
-     "groupId": "691ea3ad-4ac8-4f33-bbec-613e985ea531"
+     "groupId": "3a4a0070-c1d3-4c2b-a7b0-1e0efad788c3"
     },
-    "easy installation with helpful accessories": {
-     "sentimentAnalysis": "Beslaget beskrives som nemt og ligetil at montere, mens skabeloner, app, skruer og afstandsstykker gør monteringen mere bekvem.",
-     "simpleTitle": "Nem montering med nyttigt tilbehør",
-     "bias": "positive",
-     "key": "installation",
-     "groupId": "5ebe915d-4367-4183-9c86-0c4740051fb2"
-    },
-    "smooth movement and flexible viewing angles": {
-     "sentimentAnalysis": "Full-Motion-designet gør det nemt at justere, trække ud og vinkle TV’et fra forskellige siddepositioner.",
-     "simpleTitle": "Smidig bevægelse og fleksible betragtningsvinkler",
-     "bias": "positive",
-     "key": "adjustability",
-     "groupId": "84ae1dc4-23ea-4f91-9732-dc2b04c44048"
-    },
-    "slim, discreet appearance close to the wall": {
-     "sentimentAnalysis": "Det smalle og attraktive beslag virker diskret, når TV’et vinkles, og bringer det meget tæt på væggen, når det skubbes ind.",
-     "simpleTitle": "Slankt og diskret design tæt på væggen",
+    "slim, attractive wall-hugging design": {
+     "sentimentAnalysis": "Det slanke, smalle og stilrene design roses for at være diskret og sidde meget tæt på væggen.",
+     "simpleTitle": "Slankt og flot design tæt på væggen",
      "bias": "positive",
      "key": "design",
-     "groupId": "840f494c-cb86-4d3f-adb8-3f29eec4350b"
+     "groupId": "aafd65d0-01a0-4160-b7de-0d58c5fe79fd"
+    },
+    "easy and precise installation": {
+     "sentimentAnalysis": "Beslaget er nemt at montere, og skabeloner samt app hjælper med en præcis placering.",
+     "simpleTitle": "Nem og præcis montering",
+     "bias": "positive",
+     "key": "installation",
+     "groupId": "a921171b-e488-4dca-aa4d-28b5ee1080e9"
+    },
+    "flexible full-motion viewing": {
+     "sentimentAnalysis": "Beslaget kan nemt bevæges og vinkles, hvilket giver stor frihed til at justere synsvinklen og få adgang til tilslutninger.",
+     "simpleTitle": "Fleksibel fuld bevægelighed",
+     "bias": "positive",
+     "key": "adjustability",
+     "groupId": "5e608701-acfe-421c-8ee2-fb3f85301c89"
     }
    },
    "grouping": {
-    "691ea3ad-4ac8-4f33-bbec-613e985ea531": {
-     "title": "Stabilitet og styrke",
-     "id": "691ea3ad-4ac8-4f33-bbec-613e985ea531",
+    "3a4a0070-c1d3-4c2b-a7b0-1e0efad788c3": {
+     "title": "Stabilitet og byggekvalitet",
+     "id": "3a4a0070-c1d3-4c2b-a7b0-1e0efad788c3",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "9da4e06f-27a9-43dd-9616-ccbd452e6f3f",
@@ -346,27 +347,27 @@
       "880be15e-c7a4-4e9a-a841-f5d07647042a"
      ]
     },
-    "5ebe915d-4367-4183-9c86-0c4740051fb2": {
+    "a921171b-e488-4dca-aa4d-28b5ee1080e9": {
      "title": "Montering",
-     "id": "5ebe915d-4367-4183-9c86-0c4740051fb2",
+     "id": "a921171b-e488-4dca-aa4d-28b5ee1080e9",
      "references": [
       "3b258b89-5dfc-4be4-bea8-413be2c39bf1",
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "9da4e06f-27a9-43dd-9616-ccbd452e6f3f"
      ]
     },
-    "840f494c-cb86-4d3f-adb8-3f29eec4350b": {
-     "title": "Design og afstand til væggen",
-     "id": "840f494c-cb86-4d3f-adb8-3f29eec4350b",
+    "aafd65d0-01a0-4160-b7de-0d58c5fe79fd": {
+     "title": "Design og vægprofil",
+     "id": "aafd65d0-01a0-4160-b7de-0d58c5fe79fd",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "49337088-ec34-4980-9b43-da8e81fde62f",
       "880be15e-c7a4-4e9a-a841-f5d07647042a"
      ]
     },
-    "84ae1dc4-23ea-4f91-9732-dc2b04c44048": {
-     "title": "Justerbarhed og bevægelse",
-     "id": "84ae1dc4-23ea-4f91-9732-dc2b04c44048",
+    "5e608701-acfe-421c-8ee2-fb3f85301c89": {
+     "title": "Justerbarhed",
+     "id": "5e608701-acfe-421c-8ee2-fb3f85301c89",
      "references": [
       "250826f7-4385-49c7-a524-ce5f3882ecae",
       "bc5a2682-3f30-424c-88ac-06e16b7e9fba"
