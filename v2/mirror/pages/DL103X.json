@@ -21,7 +21,7 @@
   "gallery": [
    "23e3c462-d1e5-47f8-b256-5e808e518326"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 89,
@@ -105,7 +105,7 @@
     "productCode": "DL103",
     "ean": "4988001706144",
     "priceDetails": {
-     "priceValueId": 1002941,
+     "priceValueId": 1297734,
      "price": 2599,
      "priceFormatted": "2.599,-",
      "salesUnit": "stk",
@@ -147,11 +147,12 @@
      "productCode": "DL103"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -220,34 +221,27 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DL103X roses bredt for sin varme, naturlige og meget detaljerede MC-lyd med fyldig bas og en medrivende musikalsk præsentation. Det fremragende forhold mellem pris og ydelse samt den solide konstruktion gør den særligt attraktiv i prisklassen under 10.000 kr. Det fulde potentiale kræver en tilstrækkeligt tung tonearm og en kvalitetsfonoforstærker med passende belastning.",
+   "summary": "DL103X får stor ros som en varm, naturlig og meget detaljeret MC-pickup med punchy bas og en opslugende, musikalsk gengivelse. Det fremragende forhold mellem pris og ydelse, den solide konstruktion og den alsidige musikalitet gør pickup'en særligt attraktiv. Omhyggelig matching med en kraftig tonearm og et kvalitets-RIAA-trin er vigtigt for at få den fulde, transparente og engagerende ydelse.",
    "headlines": {
-    "warm, detailed and natural sound": {
-     "sentimentAnalysis": "Pickuppen beskrives gentagne gange som varm, naturlig, detaljeret og musikalsk uden skarphed.",
-     "simpleTitle": "Varm, detaljeret og naturlig lyd",
-     "bias": "positive",
-     "key": "warm_detailed_sound",
-     "groupId": "4641bb62-e915-46f8-b690-338ee0c13b6d"
-    },
-    "outstanding value for the price": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer pickuppen som usædvanligt velbygget og vellydende i forhold til prisen.",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver DL103X som usædvanligt prisvenlig med en ydelse og konstruktion, der overgår forventningerne til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "outstanding_value",
-     "groupId": "5af91ec2-5d83-4870-815f-5ee1dbb4095d"
+     "key": "excellent-value",
+     "groupId": "09b4b4d8-349e-4646-9450-1a1db8b9aad4"
     },
-    "powerful, full-bodied bass": {
-     "sentimentAnalysis": "Basområdet roses for usædvanligt meget kraft, fylde og rigdom.",
-     "simpleTitle": "Kraftfuld og fyldig bas",
+    "warm, natural and highly detailed sound": {
+     "sentimentAnalysis": "Pickup'en roses for at kombinere varme og naturlig musikalitet med høj detaljegrad uden at lyde skarpt.",
+     "simpleTitle": "Varm, naturlig og meget detaljeret lyd",
      "bias": "positive",
-     "key": "powerful_bass",
-     "groupId": "4641bb62-e915-46f8-b690-338ee0c13b6d"
+     "key": "warm-natural-detail",
+     "groupId": "0a1ebda9-597d-412c-afde-4cbe1314d000"
     }
    },
    "grouping": {
-    "4641bb62-e915-46f8-b690-338ee0c13b6d": {
+    "0a1ebda9-597d-412c-afde-4cbe1314d000": {
      "title": "Lydkvalitet",
-     "id": "4641bb62-e915-46f8-b690-338ee0c13b6d",
+     "id": "0a1ebda9-597d-412c-afde-4cbe1314d000",
      "references": [
       "2a1b90eb-f438-4ca5-8116-5025da0b875b",
       "18837a3a-cdb2-4ae1-86f0-cb1d5135d53a",
@@ -258,9 +252,9 @@
       "c635ff65-85ca-4117-93da-1951f0894f04"
      ]
     },
-    "5af91ec2-5d83-4870-815f-5ee1dbb4095d": {
-     "title": "Værdi for pengene",
-     "id": "5af91ec2-5d83-4870-815f-5ee1dbb4095d",
+    "09b4b4d8-349e-4646-9450-1a1db8b9aad4": {
+     "title": "Pris-ydelse",
+     "id": "09b4b4d8-349e-4646-9450-1a1db8b9aad4",
      "references": [
       "2a1b90eb-f438-4ca5-8116-5025da0b875b",
       "04bfe907-cb63-41ce-8c42-b1c1c5ea3d5f",

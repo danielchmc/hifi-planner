@@ -105,7 +105,7 @@
     "productCode": "ESSCL1SCPRO",
     "ean": "5706957018673",
     "priceDetails": {
-     "priceValueId": 1085827,
+     "priceValueId": 1300249,
      "price": 65,
      "priceFormatted": "65,-",
      "salesUnit": "Meter",
@@ -157,7 +157,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 12668,
+     "availableQuantity": 11584,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -182,64 +182,85 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1SCPROX er et praktisk og velbygget højttalerkabel, der leverer pålidelig ydelse til en rimelig pris. Den enkle installation, fleksible placering og kompatibilitet med bananstik gør opsætning nem til surround- og udendørshøjttalere. Klar, fyldig lyd og solid konstruktion gør kablet til et stærkt valg til ukomplicerede lydsystemer.",
+   "summary": "Et pålideligt og ukompliceret højttalerkabel, der fungerer som tiltænkt og tilbyder god kvalitet til prisen. Installationen er nem, bananstik kan monteres bekvemt, og kablet fungerer godt til surround- og udendørshøjttalere. Lyden beskrives positivt med en varm, klar og slagkraftig gengivelse, selv om kablets specifikke bidrag er svært at vurdere; den hvide farve er den eneste tydelige kritik.",
    "headlines": {
-    "reliable performance": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som velfungerende, egnet til formålet og pålideligt i hverdagen.",
-     "simpleTitle": "Pålidelig ydelse",
+    "works reliably as intended": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som pålideligt og velfungerende i normal brug.",
+     "simpleTitle": "Fungerer pålideligt som tiltænkt",
      "bias": "positive",
-     "key": "reliable-performance",
-     "groupId": "af192d23-7ae9-48ae-9403-4665d1c90dd9"
+     "key": "works-reliably",
+     "groupId": "6ca22932-7e71-4e8b-9fc1-48a3a664d225"
     },
-    "solid cable quality": {
-     "sentimentAnalysis": "Anmeldelserne beskriver kablet som godt, af høj kvalitet og velegnet til højttalerinstallationer.",
-     "simpleTitle": "Solid kabelkvalitet",
+    "good cable quality": {
+     "sentimentAnalysis": "Kablets gode overordnede kvalitet bliver fremhævet positivt.",
+     "simpleTitle": "God kabelkvalitet",
      "bias": "positive",
-     "key": "solid-quality",
-     "groupId": "af192d23-7ae9-48ae-9403-4665d1c90dd9"
+     "key": "good-quality",
+     "groupId": "8384ed54-a24e-4350-9d07-da3a9316b338"
     },
-    "easy installation and concealment": {
-     "sentimentAnalysis": "Kablet er nemt at klargøre og montere, og det egner sig også til skjult føring i et rør.",
-     "simpleTitle": "Nem installation og skjult føring",
+    "easy to install and use": {
+     "sentimentAnalysis": "Den enkle klargøring og betjening gør kablet nemt at installere og bruge.",
+     "simpleTitle": "Nem at installere og bruge",
      "bias": "positive",
      "key": "easy-installation",
-     "groupId": "872e346a-c03a-4e98-8f44-042c6658780c"
+     "groupId": "52cd754f-861d-4250-8d93-148aea201c34"
+    },
+    "suitable for different speaker setups": {
+     "sentimentAnalysis": "Kablet vurderes som velegnet til både surround- og udendørshøjttalere.",
+     "simpleTitle": "Velegnet til forskellige højttaleropsætninger",
+     "bias": "positive",
+     "key": "speaker-suitability",
+     "groupId": "38b4f61c-4848-4479-85de-4f01fa97c288"
     }
    },
    "grouping": {
-    "af192d23-7ae9-48ae-9403-4665d1c90dd9": {
-     "title": "Ydelse og kvalitet",
-     "id": "af192d23-7ae9-48ae-9403-4665d1c90dd9",
+    "6ca22932-7e71-4e8b-9fc1-48a3a664d225": {
+     "title": "Funktionalitet",
+     "id": "6ca22932-7e71-4e8b-9fc1-48a3a664d225",
      "references": [
-      "5f1168d2-9128-430d-a177-31242a9d2837",
-      "4ae435c1-ca30-46f2-b50d-d55109a286f3",
-      "52166893-8f83-45df-83f0-e121b3ccb202",
+      "83cc9f7e-2e50-4eef-9bd3-ba86c81e69a1",
       "f732c1ed-6a13-47f7-9ba1-0a9b7f1e509b",
       "7cc2f5d3-a0c8-443a-8b06-b09674dd4564",
       "126ba765-f724-46a6-a82f-f150c919af47",
       "e8460d1e-cfe2-400e-bbc8-4b9c08a7d4c6",
-      "78af4912-d8f0-4b6c-8ab0-c9fdd13788d9",
-      "5c944fb8-386e-43ff-a1fc-9674a711e1c6"
+      "78af4912-d8f0-4b6c-8ab0-c9fdd13788d9"
      ]
     },
-    "872e346a-c03a-4e98-8f44-042c6658780c": {
+    "8384ed54-a24e-4350-9d07-da3a9316b338": {
+     "title": "Byggekvalitet",
+     "id": "8384ed54-a24e-4350-9d07-da3a9316b338",
+     "references": [
+      "5f1168d2-9128-430d-a177-31242a9d2837",
+      "126ba765-f724-46a6-a82f-f150c919af47",
+      "78af4912-d8f0-4b6c-8ab0-c9fdd13788d9"
+     ]
+    },
+    "52cd754f-861d-4250-8d93-148aea201c34": {
      "title": "Installation og brug",
-     "id": "872e346a-c03a-4e98-8f44-042c6658780c",
+     "id": "52cd754f-861d-4250-8d93-148aea201c34",
      "references": [
       "356353c5-28c1-4a09-9fb7-331b909f3075",
+      "7cc2f5d3-a0c8-443a-8b06-b09674dd4564"
+     ]
+    },
+    "38b4f61c-4848-4479-85de-4f01fa97c288": {
+     "title": "Kompatibilitet med højttalere",
+     "id": "38b4f61c-4848-4479-85de-4f01fa97c288",
+     "references": [
+      "52166893-8f83-45df-83f0-e121b3ccb202",
       "5c944fb8-386e-43ff-a1fc-9674a711e1c6"
      ]
     }
    },
-   "rating": 4.71428571428571,
-   "count": 35,
-   "reviewCount": 14,
+   "rating": 4.72222222222222,
+   "count": 36,
+   "reviewCount": 15,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 8,
-    "5": 26
+    "5": 27
    }
   },
   "brandName": "Essentials",

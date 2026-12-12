@@ -66,7 +66,7 @@
     "productCode": "ESSCLEANKITINEAR",
     "ean": "5706957019762",
     "priceDetails": {
-     "priceValueId": 976782,
+     "priceValueId": 1300387,
      "price": 69,
      "priceFormatted": "69,-",
      "salesUnit": "stk",
@@ -108,7 +108,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 563,
+     "availableQuantity": 514,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -138,20 +138,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCLEANKITINEARX leverer en varm og kraftfuld rengøring, som efterlader in-ear-udstyr friskt og velplejet. Effektive resultater og enkel håndtering giver en særdeles tilfredsstillende oplevelse. En mindre udfordring med pasformen og flere endnu uafprøvede køb dæmper kun en ellers meget begejstret vurdering.",
+   "summary": "ESSCLEANKITINEARX får stor ros som et praktisk og effektivt rengøringssæt til in-ear-høretelefoner. Rengøringsevnen beskrives gennemgående som nyttig og grundig og giver en varm følelse af tryghed ved den daglige vedligeholdelse. En kompakt, slagkraftig og omfattende løsning, selv om kompatibiliteten kan variere, og flere købere endnu ikke har testet sættet.",
    "headlines": {
-    "effective cleaning for in-ear equipment": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent sættet som nyttigt og effektivt til rengøring af in-ear-udstyr, og flere generelle anbefalinger bekræfter, at det fungerer godt.",
-     "simpleTitle": "Effektiv rengøring af in-ear-udstyr",
+    "effective in-ear cleaning": {
+     "sentimentAnalysis": "Sættet roses gentagne gange for at udføre sin opgave og rengøre in-ear-høretelefoner effektivt.",
+     "simpleTitle": "Effektiv rengøring af in-ear",
      "bias": "positive",
-     "key": "cleaning_effectiveness",
-     "groupId": "ad4cc799-d564-4c7b-b616-39aab1d44644"
+     "key": "cleaning",
+     "groupId": "016038dc-1700-4719-8069-3b98f6e406e5"
+    },
+    "strong overall product approval": {
+     "sentimentAnalysis": "Den brede tilfredshed og anbefaling understøtter indtrykket af et værdifuldt rengøringssæt.",
+     "simpleTitle": "Stor generel tilfredshed med produktet",
+     "bias": "positive",
+     "key": "overall-quality",
+     "groupId": "9eb869f1-977f-45f9-9d7b-bad0cb257c83"
+    },
+    "not yet tested by some buyers": {
+     "sentimentAnalysis": "Nogle købere har endnu ikke brugt sættet, så den praktiske ydeevne er ubekræftet for disse køb.",
+     "simpleTitle": "Endnu ikke testet af nogle købere",
+     "bias": "meh",
+     "key": "testing-status",
+     "groupId": "16d0231d-7ff4-42fe-b07e-f8943cc99582"
     }
    },
    "grouping": {
-    "ad4cc799-d564-4c7b-b616-39aab1d44644": {
+    "016038dc-1700-4719-8069-3b98f6e406e5": {
      "title": "Rengøringseffekt",
-     "id": "ad4cc799-d564-4c7b-b616-39aab1d44644",
+     "id": "016038dc-1700-4719-8069-3b98f6e406e5",
      "references": [
       "24c0299d-25d0-429a-83c6-b9ee13f3f8fc",
       "c7b47a54-7689-47ca-9229-4c7811339cc8",
@@ -159,6 +173,22 @@
       "31beb8f8-6309-4012-93ee-04c2adf1ad1f",
       "304490a2-d12a-4a7c-9d41-4c28c0ba0f62",
       "401e2024-b7e1-4fda-abeb-c0572f747056"
+     ]
+    },
+    "9eb869f1-977f-45f9-9d7b-bad0cb257c83": {
+     "title": "Produktkvalitet generelt",
+     "id": "9eb869f1-977f-45f9-9d7b-bad0cb257c83",
+     "references": [
+      "80811fa0-5a24-43bc-ab9c-d51582948a1e",
+      "304490a2-d12a-4a7c-9d41-4c28c0ba0f62"
+     ]
+    },
+    "16d0231d-7ff4-42fe-b07e-f8943cc99582": {
+     "title": "Teststatus",
+     "id": "16d0231d-7ff4-42fe-b07e-f8943cc99582",
+     "references": [
+      "8848beaa-477f-4357-b09f-734317785f2f",
+      "aca0ee34-5c3e-420b-9db5-97120c3fa3e5"
      ]
     }
    },
