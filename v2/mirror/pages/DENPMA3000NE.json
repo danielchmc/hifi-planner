@@ -75,7 +75,6 @@
     "AQFORESTOPT",
     "ESSPR1INX",
     "AQFORESTUSBAB",
-    "AQGGBKHOLE",
     "ESSEX1SCCOMSX",
     "AQREDRIVERIN",
     "ESSBA1BANBFASIX",
@@ -85,7 +84,8 @@
     "ESSCL2SCX",
     "ESSBA2BANGOX",
     "AQROCKET22SC",
-    "AQROCKET33SCX"
+    "AQROCKET33SCX",
+    "AQGGBKHOLE"
    ],
    "isOutlet": "false"
   },
@@ -226,7 +226,7 @@
     "productCode": "DENPMA3000NEBK",
     "ean": "0747192143183",
     "priceDetails": {
-     "priceValueId": 1088075,
+     "priceValueId": 1296666,
      "price": 29999,
      "priceFormatted": "29.999,-",
      "salesUnit": "stk",
@@ -315,7 +315,7 @@
     "productCode": "DENPMA3000NEPS",
     "ean": "0747192143220",
     "priceDetails": {
-     "priceValueId": 1088078,
+     "priceValueId": 1296671,
      "price": 29999,
      "priceFormatted": "29.999,-",
      "salesUnit": "stk",
@@ -494,62 +494,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon PMA-3000NE er en fremragende forstærker i førsteklasses kvalitet med en varm, silkeblød og meget detaljeret lyd. Den kraftfulde og stabile forstærkning leverer punchy bas, transparente mellemtoner, klare diskanttoner og et stort, omsluttende stereoperspektiv fra både analoge og digitale kilder. Det solide kabinet og den høje pris er lette at forsvare med præstationer på flagskibsniveau, selv om den store fysiske størrelse og enkelte manglende funktioner bør overvejes.",
+   "summary": "Denon PMA-3000NE roses bredt som en kraftfuld og raffineret forstærker med varm, silkeblød og meget detaljeret lyd, et stort tredimensionelt stereobillede og fremragende kontrol over krævende højttalere. Både analog og digital gengivelse imponerer, især riaa-trinnet og DAC'en, mens den japanske kvalitetsbygning føles robust og luksuriøs. Den betydelige størrelse og vægt, manglen på direkte Bluetooth-indgang og den automatiske standby-funktion er mindre ulemper ved siden af den ellers særdeles tilfredsstillende lydoplevelse på flagskibsniveau.",
    "headlines": {
-    "exceptional power and speaker control": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende store effektreserver, høj strømkapacitet og ubesværet styring af krævende højttalere ved både lave og høje niveauer.",
-     "simpleTitle": "Exceptionel effekt og højttalerstyring",
+    "powerful control and deep bass": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver store reserver, stærk spidseffekt, stabil ydelse over hele frekvensområdet og præcis kontrol over krævende højttalere.",
+     "simpleTitle": "Kraftfuld kontrol og dyb bas",
      "bias": "positive",
-     "key": "powerful-speaker-control",
-     "groupId": "6d7c9f7a-0490-4514-9627-778326bc4ddb"
+     "key": "power-control",
+     "groupId": "eff672d6-f798-4b3d-affd-59d735845803"
+    },
+    "warm, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en silkeblød, varm, transparent og meget detaljeret gengivelse med et bredt eller tredimensionelt stereobillede.",
+     "simpleTitle": "Varm, detaljeret og rummelig lyd",
+     "bias": "positive",
+     "key": "sound-warm-detailed",
+     "groupId": "c718bbe8-e098-4368-a9fb-71c9bae1acec"
     },
     "premium, robust construction": {
-     "sentimentAnalysis": "Kabinet, finish og design opfattes bredt som luksuriøse, robuste og passende for en flagskibsforstærker.",
-     "simpleTitle": "Førsteklasses, robust konstruktion",
+     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som flot udført, robust og på flagskibsniveau, mens produktionen i Japan understreger kvalitetsindtrykket.",
+     "simpleTitle": "Eksklusiv og robust konstruktion",
      "bias": "positive",
-     "key": "premium-construction",
-     "groupId": "4399b081-ea21-4a0c-8f63-4dbefd7ce25e"
+     "key": "premium-build",
+     "groupId": "a5638f7d-6bb7-4513-972d-65a585f8be67"
     },
-    "warm, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver en silkeblød, varm eller neutral gengivelse med høj opløsning, transparens og et bredt tredimensionelt stereoperspektiv.",
-     "simpleTitle": "Varm, detaljeret og omsluttende lyd",
+    "strong analog and digital sections": {
+     "sentimentAnalysis": "Anmeldelserne roser den lige overbevisende analoge og digitale gengivelse og fremhæver især riaa-trinnet og DAC'en.",
+     "simpleTitle": "Stærke analoge og digitale sektioner",
      "bias": "positive",
-     "key": "warm-detailed-immersive",
-     "groupId": "85a1da95-3641-4eae-afef-f1f53a6de745"
+     "key": "analog-digital",
+     "groupId": "b89562d1-530c-4d8c-9e4f-0e24d2402d2b"
     },
-    "large and heavy footprint": {
-     "sentimentAnalysis": "Flere anmeldelser bemærker, at forstærkeren trods den førsteklasses konstruktion er usædvanligt stor og tung og kræver god plads.",
-     "simpleTitle": "Stor og tung størrelse",
+    "large and heavy chassis": {
+     "sentimentAnalysis": "Det kraftige kabinet virker eksklusivt og solidt, men kræver god plads og kan se større ud end forventet.",
+     "simpleTitle": "Stort og tungt kabinet",
+     "bias": "meh",
+     "key": "large-heavy",
+     "groupId": "a5638f7d-6bb7-4513-972d-65a585f8be67"
+    },
+    "bluetooth input is missing": {
+     "sentimentAnalysis": "Manglen på en direkte Bluetooth-indgang nævnes som en mindre komfortmæssig ulempe.",
+     "simpleTitle": "Bluetooth-indgang mangler",
      "bias": "negative",
-     "key": "large-heavy-footprint",
-     "groupId": "4399b081-ea21-4a0c-8f63-4dbefd7ce25e"
-    },
-    "helpful and reliable purchasing support": {
-     "sentimentAnalysis": "Købsoplevelserne roses for kompetent rådgivning, opmærksom service, konkurrencedygtige priser og pålidelig levering.",
-     "simpleTitle": "Hjælpsom og pålidelig købsservice",
-     "bias": "positive",
-     "key": "helpful-purchasing-support",
-     "groupId": "8ef4881e-7788-4d1d-8907-d78e44793771"
-    },
-    "strong analogue and digital capabilities": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter den lige imponerende analoge og digitale ydelse, herunder riaa-trin og DAC.",
-     "simpleTitle": "Stærke analoge og digitale funktioner",
-     "bias": "positive",
-     "key": "analogue-digital-capabilities",
-     "groupId": "39625f91-5837-4a25-9193-cb2fda9c3d07"
-    },
-    "deep bass and lively tonal balance": {
-     "sentimentAnalysis": "Forstærkeren roses for dyb bas, levende mellemtoner og diskant samt sikker kontrol over hele frekvensområdet.",
-     "simpleTitle": "Dyb bas og levende klangbalance",
-     "bias": "positive",
-     "key": "deep-bass-tonal-balance",
-     "groupId": "85a1da95-3641-4eae-afef-f1f53a6de745"
+     "key": "missing-bluetooth",
+     "groupId": "b89562d1-530c-4d8c-9e4f-0e24d2402d2b"
     }
    },
    "grouping": {
-    "85a1da95-3641-4eae-afef-f1f53a6de745": {
+    "c718bbe8-e098-4368-a9fb-71c9bae1acec": {
      "title": "Lydkvalitet",
-     "id": "85a1da95-3641-4eae-afef-f1f53a6de745",
+     "id": "c718bbe8-e098-4368-a9fb-71c9bae1acec",
      "references": [
       "eaf2bb85-45d3-496f-bda6-651ff71bd0c5",
       "fc47f631-5619-4c07-adfc-013c9585c02c",
@@ -567,9 +560,9 @@
       "90ed23de-d03f-47f3-810e-f90550ae97eb"
      ]
     },
-    "4399b081-ea21-4a0c-8f63-4dbefd7ce25e": {
-     "title": "Konstruktion og design",
-     "id": "4399b081-ea21-4a0c-8f63-4dbefd7ce25e",
+    "a5638f7d-6bb7-4513-972d-65a585f8be67": {
+     "title": "Byggekvalitet og design",
+     "id": "a5638f7d-6bb7-4513-972d-65a585f8be67",
      "references": [
       "eaf2bb85-45d3-496f-bda6-651ff71bd0c5",
       "fc47f631-5619-4c07-adfc-013c9585c02c",
@@ -580,9 +573,9 @@
       "8f94937f-82c0-4c39-aaa3-870c10168d18"
      ]
     },
-    "6d7c9f7a-0490-4514-9627-778326bc4ddb": {
-     "title": "Effekt og højttalerstyring",
-     "id": "6d7c9f7a-0490-4514-9627-778326bc4ddb",
+    "eff672d6-f798-4b3d-affd-59d735845803": {
+     "title": "Effekt og højttalerkontrol",
+     "id": "eff672d6-f798-4b3d-affd-59d735845803",
      "references": [
       "eebb0100-92f3-40ed-bc36-15c1756600f9",
       "4aef33f0-60a3-4cc3-912b-3f3b89c0d118",
@@ -592,22 +585,13 @@
       "90ed23de-d03f-47f3-810e-f90550ae97eb"
      ]
     },
-    "8ef4881e-7788-4d1d-8907-d78e44793771": {
-     "title": "Service og købsoplevelse",
-     "id": "8ef4881e-7788-4d1d-8907-d78e44793771",
+    "b89562d1-530c-4d8c-9e4f-0e24d2402d2b": {
+     "title": "Indgange og funktioner",
+     "id": "b89562d1-530c-4d8c-9e4f-0e24d2402d2b",
      "references": [
-      "97683d8b-bc68-43de-9868-9e8161c41aa1",
+      "eaf2bb85-45d3-496f-bda6-651ff71bd0c5",
       "eebb0100-92f3-40ed-bc36-15c1756600f9",
-      "f173b1db-a28b-42c6-8d67-77c4f8733208",
-      "3ba4dc7d-64f0-4d3a-be6f-b7761bddc80c"
-     ]
-    },
-    "39625f91-5837-4a25-9193-cb2fda9c3d07": {
-     "title": "Analoge og digitale tilslutninger",
-     "id": "39625f91-5837-4a25-9193-cb2fda9c3d07",
-     "references": [
-      "fc47f631-5619-4c07-adfc-013c9585c02c",
-      "eebb0100-92f3-40ed-bc36-15c1756600f9",
+      "863da520-36aa-4700-aa3c-6df1ce6dfab2",
       "e35394af-28e8-4bd6-bd34-09030cd4b873"
      ]
     }

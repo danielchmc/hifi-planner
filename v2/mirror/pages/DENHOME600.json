@@ -40,7 +40,8 @@
     "DENHOME200",
     "DENHOME400",
     "DALISUBE9F",
-    "DENHOME150"
+    "DENHOME150",
+    "DENHOME150NV"
    ],
    "isOutlet": "false"
   },
@@ -202,30 +203,15 @@
     "productCode": "DENHOME600BK",
     "ean": "747192145811",
     "priceDetails": {
-     "priceValueId": 1210889,
-     "price": 4999,
-     "priceFormatted": "4.999,-",
-     "priceBefore": 5499,
-     "priceBeforeFormatted": "5.499,-",
-     "priceSavingsFormatted": "500,-",
+     "priceValueId": 1348873,
+     "price": 5499,
+     "priceFormatted": "5.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-06T22:59:00Z",
-     "unitPrice": 4999,
-     "unitPriceBefore": 5499
+     "unitPrice": 5499,
+     "unitPriceBefore": 4999
     },
-    "ribbons": [
-     {
-      "text": "Spar 9%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -263,8 +249,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 37,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 55,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -301,30 +287,15 @@
     "productCode": "DENHOME600SI",
     "ean": "747192145835",
     "priceDetails": {
-     "priceValueId": 1210895,
-     "price": 4999,
-     "priceFormatted": "4.999,-",
-     "priceBefore": 5499,
-     "priceBeforeFormatted": "5.499,-",
-     "priceSavingsFormatted": "500,-",
+     "priceValueId": 1296490,
+     "price": 5499,
+     "priceFormatted": "5.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-06T22:59:00Z",
-     "unitPrice": 4999,
-     "unitPriceBefore": 5499
+     "unitPrice": 5499,
+     "unitPriceBefore": 4999
     },
-    "ribbons": [
-     {
-      "text": "Spar 9%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -359,8 +330,8 @@
      "productCode": "DENHOME600SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "description": "Forventes på lager lørdag den 19. december",
+     "deliveryDate": "2026-12-19T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
      "inventoryStatusType": "notInStockAtpDate"
@@ -511,118 +482,103 @@
    {
     "modelType": "Trådløs højtaler",
     "price": {
-     "price": 9998,
-     "priceFormatted": "9.998,-",
-     "priceBefore": 10998,
-     "priceBeforeFormatted": "10.998,-",
-     "priceSavingsFormatted": "1.000,-",
+     "price": 10998,
+     "priceFormatted": "10.998,-",
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "unitPrice": 9998,
+     "unitPrice": 10998,
      "unitPriceBefore": 10998
     },
     "image": "https://images.hifiklubben.com/image/a731898e-32eb-4c19-8266-1150239526a5",
-    "ribbons": [
-     {
-      "text": "Spar 9%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "title": "Denon Home 600 X2",
     "url": "/x2-denon-home-600/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOME600 leverer en varm, kraftfuld og omsluttende lyd med imponerende dybde og et bredt lydbillede, selv som enkeltstående højttaler. Streaming er praktisk, og det elegante design understøtter den stærke lydoplevelse. Problemer med app og forbindelser påvirker dog lejlighedsvis oplevelsen, mens vurderingerne af bassen varierer fra tilfredsstillende fyldig til lidt tilbageholdende.",
+   "summary": "DENHOME600 leverer varm, kraftfuld og medrivende lyd med imponerende klarhed, dybde og bredde i rummet. Streaming giver bekvem musikglæde i hverdagen, mens et stereosæt kan skabe en endnu bredere og mindre trættende gengivelse. Appen og den trådløse software virker mindre gennemarbejdet end den fremragende lyd, med lejlighedsvise forbindelsesproblemer og en upålidelig equalizer.",
    "headlines": {
-    "excellent, immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den fremragende, fyldige og omsluttende lyd med god dybde og bred rumlig gengivelse.",
-     "simpleTitle": "Fremragende, omsluttende lyd",
+    "rich, spacious and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den fremragende, basrige lyd, den brede rumgengivelse og den ekstra dybde.",
+     "simpleTitle": "Fyldig, rummelig og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
+     "key": "sound_quality",
+     "groupId": "696d6407-4d47-4fff-9cbd-158523875593"
     },
-    "wide soundstage and strong stereo pairing": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den brede lydscene fra én højttaler, en mere rummelig og mindre trættende stereogengivelse med to højttalere samt forbedret dybde.",
-     "simpleTitle": "Bredt lydbillede og stærk stereoparring",
+    "app and wireless connections can be unreliable": {
+     "sentimentAnalysis": "Flere anmeldelser nævner en besværlig app, forbindelsesudfald, ustabil Bluetooth og en equalizer, der ikke virker.",
+     "simpleTitle": "App og trådløse forbindelser kan være ustabile",
+     "bias": "negative",
+     "key": "app_connectivity",
+     "groupId": "53100979-cbec-45f1-9d96-db26e9c779ef"
+    },
+    "stereo pairing broadens the sound": {
+     "sentimentAnalysis": "To højttalere giver ifølge anmeldelserne fyldigere, bredere stereolyd og mere afslappet lytning.",
+     "simpleTitle": "Stereopar giver bredere lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
+     "key": "sound_quality",
+     "groupId": "696d6407-4d47-4fff-9cbd-158523875593"
     },
-    "app and connections are not always reliable": {
-     "sentimentAnalysis": "Anmeldelserne beskriver besværlig appkontakt, en equalizer der ikke virker, forbindelsesafbrydelser, ustabil Bluetooth og en mindre intuitiv brugerflade.",
-     "simpleTitle": "App og forbindelser er ikke altid pålidelige",
-     "bias": "negative",
-     "key": "app",
-     "groupId": "64d7b829-bc03-4741-a8d4-8e598aa47d3b"
+    "streaming is convenient": {
+     "sentimentAnalysis": "Anmeldelserne beskriver streaming via HEOS og AirPlay som problemfri og bekvem.",
+     "simpleTitle": "Streaming er bekvemt",
+     "bias": "positive",
+     "key": "app_connectivity",
+     "groupId": "53100979-cbec-45f1-9d96-db26e9c779ef"
     },
-    "bass can feel limited": {
-     "sentimentAnalysis": "Nogle anmeldelser bemærker, at bassen kan mangle kraft i visse musiknumre, eller at ikke alle numre lyder lige behageligt.",
-     "simpleTitle": "Bassen kan virke begrænset",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "b555634d-4250-41bf-ae88-8c6c754516fc"
-    },
-    "elegant design": {
-     "sentimentAnalysis": "Anmeldelserne beskriver højttalerens udseende som attraktivt og veldesignet.",
-     "simpleTitle": "Elegant design",
+    "attractive design": {
+     "sentimentAnalysis": "Anmeldelserne roser det flotte udseende og design.",
+     "simpleTitle": "Flot design",
      "bias": "positive",
      "key": "design",
-     "groupId": "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b"
+     "groupId": "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e"
     }
    },
    "grouping": {
-    "b555634d-4250-41bf-ae88-8c6c754516fc": {
+    "696d6407-4d47-4fff-9cbd-158523875593": {
      "title": "Lydkvalitet",
-     "id": "b555634d-4250-41bf-ae88-8c6c754516fc",
+     "id": "696d6407-4d47-4fff-9cbd-158523875593",
      "references": [
       "6ad3b4aa-c947-480e-9b34-8ea6d9238dde",
       "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
-      "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "68647763-a191-4efd-bd77-9a244d01c305",
       "00d8a7ac-c25f-4695-8fe9-6054adf1db79",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
-      "d73e2396-e208-4034-bc79-d584f0f0565c",
       "44fe5ce7-b39c-486f-a647-74025e3e1a52"
      ]
     },
-    "64d7b829-bc03-4741-a8d4-8e598aa47d3b": {
+    "53100979-cbec-45f1-9d96-db26e9c779ef": {
      "title": "App og forbindelse",
-     "id": "64d7b829-bc03-4741-a8d4-8e598aa47d3b",
+     "id": "53100979-cbec-45f1-9d96-db26e9c779ef",
      "references": [
+      "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
       "d73e2396-e208-4034-bc79-d584f0f0565c"
      ]
     },
-    "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b": {
+    "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e": {
      "title": "Design",
-     "id": "bd4a6945-d385-4ecc-9616-35ffeb5f8a7b",
+     "id": "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e",
      "references": [
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61"
      ]
     }
    },
-   "rating": 4.60869565217391,
-   "count": 23,
-   "reviewCount": 13,
+   "rating": 4.65384615384615,
+   "count": 26,
+   "reviewCount": 14,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 5,
-    "5": 16
+    "5": 19
    }
   },
   "brandName": "Denon",

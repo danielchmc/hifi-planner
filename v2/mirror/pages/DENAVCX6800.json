@@ -276,7 +276,7 @@
     "productCode": "DENAVCX6800HBK",
     "ean": "0747192140366",
     "priceDetails": {
-     "priceValueId": 1087996,
+     "priceValueId": 1293236,
      "price": 28999,
      "priceFormatted": "28.999,-",
      "salesUnit": "stk",
@@ -318,7 +318,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 5,
+     "availableQuantity": 15,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -382,7 +382,7 @@
     "productCode": "DENAVCX6800HPS",
     "ean": "0747192140373",
     "priceDetails": {
-     "priceValueId": 1087999,
+     "priceValueId": 1293245,
      "price": 28999,
      "priceFormatted": "28.999,-",
      "salesUnit": "stk",
@@ -509,41 +509,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENAVCX6800 roses bredt som en kraftfuld og fleksibel hjemmebiografreceiver med medrivende, slagkraftig lyd og nok kanaler til avancerede surroundopsætninger. Opsætningen er generelt enkel, intuitiv og driftssikker, mens HDMI-funktion og billedbehandling får særlig ros. Stereo- og basgengivelsen kan i højere grad afhænge af det øvrige system, og den valgfri Dirac-opgradering samt den indbyggede phono-forforstærker er mærkbare svagheder.",
+   "summary": "DENAVCX6800 bliver generelt betragtet som en kraftfuld og fleksibel hjemmebiografreceiver med omsluttende surroundlyd, omfattende funktioner og nem opsætning. Stereogengivelsen kan være varm, detaljeret og engagerende, især med passende højttalere og korrekt kalibrering, mens receiveren leverer rigelig effekt til krævende multikanalsystemer. Basintegration og den indbyggede phonoforstærker får kritik, og den valgfrie Dirac-opgradering medfører ekstra omkostninger, men samlet set leverer receiveren en imponerende og meget konfigurerbar biografoplevelse.",
    "headlines": {
-    "immersive, powerful surround sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver høj effekt, biografisk indlevelse og god lyd i krævende flerkanalsopsætninger.",
-     "simpleTitle": "Medrivende, kraftfuld surroundlyd",
+    "immersive multichannel cinema sound": {
+     "sentimentAnalysis": "Receiveren skaber kraftfuld, rummelig og meget omsluttende surroundlyd til krævende hjemmebiografer.",
+     "simpleTitle": "Omsluttende flerkanals biograflyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "10cadc3b-bab4-4874-8b87-4672282b2ab8"
+     "key": "immersive-multichannel-sound",
+     "groupId": "1884d6c3-7091-4b25-960d-5a32c22f4d3c"
     },
-    "simple and reliable setup": {
-     "sentimentAnalysis": "Opsætningen beskrives som intuitiv, godt guidet og ligetil, og den pålidelige HDMI- og videodrift fremhæves også.",
-     "simpleTitle": "Enkel og driftssikker opsætning",
+    "warm and engaging stereo playback": {
+     "sentimentAnalysis": "Stereolyden beskrives som musikalsk, varm og hi-fi-egnet med god detaljering ud over hjemmebiograffunktionerne.",
+     "simpleTitle": "Varm og engagerende stereogengivelse",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "1c1a0ed7-8eac-43c7-b4b8-98241b126307"
+     "key": "stereo-playback",
+     "groupId": "1884d6c3-7091-4b25-960d-5a32c22f4d3c"
     },
-    "flexible advanced configuration": {
-     "sentimentAnalysis": "Receiveren værdsættes for den omfattende udstyrsliste, fleksible kanalopsætning og understøttelse af avancerede biografformater.",
-     "simpleTitle": "Fleksibel avanceret konfiguration",
+    "powerful output for large systems": {
+     "sentimentAnalysis": "Receiveren leverer mærkbart kraftigere forstærkning og rigelig effekt til krævende flerkanals højttalerkonfigurationer.",
+     "simpleTitle": "Kraftig effekt til store systemer",
      "bias": "positive",
-     "key": "features",
-     "groupId": "e6d7faf4-b2d7-4be6-8640-ba8d9d2aaabc"
+     "key": "high-power-output",
+     "groupId": "35eb813a-7ba4-41a1-adb1-436b46b9010a"
     },
-    "bass performance can require extra correction": {
-     "sentimentAnalysis": "En anmeldelse rapporterer om oppustet og forvrænget bas efter Audyssey, mens en anden bruger omfattende ekstern kalibrering for at opnå det ønskede resultat.",
-     "simpleTitle": "Basgengivelsen kan kræve ekstra korrektion",
+    "easy and intuitive setup": {
+     "sentimentAnalysis": "Installationen opfattes som enkel, intuitiv og godt understøttet af vejledninger.",
+     "simpleTitle": "Nem og intuitiv opsætning",
+     "bias": "positive",
+     "key": "easy-setup",
+     "groupId": "1cb5b879-3da2-4451-8d83-67f29f7166cc"
+    },
+    "bass calibration can be problematic": {
+     "sentimentAnalysis": "Basresultaterne er ikke konsekvent tilfredsstillende; Audyssey kan give en bumlet eller hård bas, hvilket gør yderligere kalibrering attraktiv.",
+     "simpleTitle": "Baskalibrering kan være problematisk",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "10cadc3b-bab4-4874-8b87-4672282b2ab8"
+     "key": "bass-calibration",
+     "groupId": "1884d6c3-7091-4b25-960d-5a32c22f4d3c"
+    },
+    "optional Dirac and weak phono stage add drawbacks": {
+     "sentimentAnalysis": "Manglende Dirac-kalibrering i pakken øger de samlede omkostninger, mens det indbyggede phonotrin vurderes som uegnet i en detaljeret opsætning.",
+     "simpleTitle": "Valgfri Dirac og svagt phonotrin giver ulemper",
+     "bias": "negative",
+     "key": "optional-dirac-phono",
+     "groupId": "31e387e0-a515-4a30-9a36-feaa15e3b904"
     }
    },
    "grouping": {
-    "10cadc3b-bab4-4874-8b87-4672282b2ab8": {
+    "1884d6c3-7091-4b25-960d-5a32c22f4d3c": {
      "title": "Lydkvalitet",
-     "id": "10cadc3b-bab4-4874-8b87-4672282b2ab8",
+     "id": "1884d6c3-7091-4b25-960d-5a32c22f4d3c",
      "references": [
       "535447f9-049b-4545-b512-23ea69270c4e",
       "ac6f463a-919a-4199-8b36-95de34e60d4f",
@@ -553,22 +567,32 @@
       "8c75f5c6-1807-4c1a-b6c2-adf2a0ed420d"
      ]
     },
-    "1c1a0ed7-8eac-43c7-b4b8-98241b126307": {
+    "31e387e0-a515-4a30-9a36-feaa15e3b904": {
+     "title": "Funktioner og konfiguration",
+     "id": "31e387e0-a515-4a30-9a36-feaa15e3b904",
+     "references": [
+      "5a035bae-dd16-4164-b4cf-1a890ce397e9",
+      "0375f479-2b8a-48b9-b2c2-eceedb4cd529",
+      "8f24401e-d5df-4e6b-aa9f-88aff538dfaf",
+      "d0984dac-2685-4811-a89f-8a2cabbf8b2b"
+     ]
+    },
+    "1cb5b879-3da2-4451-8d83-67f29f7166cc": {
      "title": "Opsætning og installation",
-     "id": "1c1a0ed7-8eac-43c7-b4b8-98241b126307",
+     "id": "1cb5b879-3da2-4451-8d83-67f29f7166cc",
      "references": [
       "535447f9-049b-4545-b512-23ea69270c4e",
       "8f24401e-d5df-4e6b-aa9f-88aff538dfaf",
       "8c75f5c6-1807-4c1a-b6c2-adf2a0ed420d"
      ]
     },
-    "e6d7faf4-b2d7-4be6-8640-ba8d9d2aaabc": {
-     "title": "Funktioner og fleksibilitet",
-     "id": "e6d7faf4-b2d7-4be6-8640-ba8d9d2aaabc",
+    "35eb813a-7ba4-41a1-adb1-436b46b9010a": {
+     "title": "Effekt og ydeevne",
+     "id": "35eb813a-7ba4-41a1-adb1-436b46b9010a",
      "references": [
-      "5a035bae-dd16-4164-b4cf-1a890ce397e9",
-      "0375f479-2b8a-48b9-b2c2-eceedb4cd529",
-      "8f24401e-d5df-4e6b-aa9f-88aff538dfaf"
+      "ac6f463a-919a-4199-8b36-95de34e60d4f",
+      "8f24401e-d5df-4e6b-aa9f-88aff538dfaf",
+      "d0984dac-2685-4811-a89f-8a2cabbf8b2b"
      ]
     }
    },

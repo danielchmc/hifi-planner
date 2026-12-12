@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "source": "mirror/ (hifiklubben.dk) + tools/taxonomy.js",
  "categories": [
   {
@@ -26,7 +26,7 @@
    "parent": null,
    "website": true,
    "products": 0,
-   "all": 270,
+   "all": 269,
    "bundles": 0
   },
   {
@@ -250,8 +250,8 @@
    "title": "Kompakt højtaler",
    "parent": "/hojtalere/",
    "website": true,
-   "products": 46,
-   "all": 46,
+   "products": 45,
+   "all": 45,
    "bundles": 6
   },
   {
@@ -516,21 +516,21 @@
    "bundles": 2
   },
   {
-   "id": "/tv/tv/qled/",
-   "title": "QLED",
-   "parent": "/tv/tv/",
-   "website": true,
-   "products": 3,
-   "all": 3,
-   "bundles": 0
-  },
-  {
    "id": "/tv/tv/oled/",
    "title": "OLED",
    "parent": "/tv/tv/",
    "website": true,
    "products": 5,
    "all": 5,
+   "bundles": 0
+  },
+  {
+   "id": "/tv/tv/qled/",
+   "title": "QLED",
+   "parent": "/tv/tv/",
+   "website": true,
+   "products": 3,
+   "all": 3,
    "bundles": 0
   },
   {
@@ -33336,84 +33336,6 @@
    "read": "2026-12-11"
   },
   {
-   "sku": "DALIOBERONONWALLC",
-   "brand": "DALI",
-   "model": "OBERON ON-WALL C",
-   "type": {
-    "key": "CompactSpeakerActive",
-    "da": "Kompakt højtaler – Aktive"
-   },
-   "cat": "/hojtalere/kompakt-hojtaler/",
-   "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwh/",
-   "kind": "speaker",
-   "scope": "diagram",
-   "facets": {
-    "active": true,
-    "mount": "stand",
-    "axis": "colour"
-   },
-   "variants": [
-    {
-     "sku": "DALIOBERONONWALLCWH",
-     "label": "Hvid mat",
-     "price": 4999,
-     "colorKey": "White",
-     "ean": "5703120110868",
-     "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwh/",
-     "img": "hk:044e57ff-1fc1-4515-a023-d05fb98a07e0",
-     "stock": "warehouseInStock",
-     "specs": {
-      "Vægt (kg)": "5",
-      "Vægt emballage (kg)": "6,1",
-      "Mål (emballage)": "32,5 x 20,5 x 52 cm (bredde x højde x dybde)"
-     }
-    },
-    {
-     "sku": "DALIOBERONONWALLCWA",
-     "label": "Mørk valnød",
-     "price": 4999,
-     "colorKey": "Wood",
-     "hex": "#836855",
-     "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwa/",
-     "img": "hk:ec458058-5f3b-4eb9-a7bb-938768f2db6d"
-    }
-   ],
-   "specs": {
-    "Frekvensområde (-3dB)": "51 - 26000 Hz",
-    "Kabinet type": "Basrefleks",
-    "Delefrekvens": "2700",
-    "Diskant": "29mm Diamond Dome",
-    "Bas": "1x 5.25\" Low-loss med træfiber-membran (SMC)",
-    "Højtaler type": "Aktive HiFi højtalere",
-    "Spikes inkluderet": "Ja (også gummifødder)"
-   },
-   "rel": {
-    "acc": [
-     "DALISOUNDHUBCOMP",
-     "DALISOUNDHUB",
-     "DALIWSR"
-    ],
-    "alt": [
-     "DALIOBERON1C",
-     "DALIOBERON7C",
-     "ARGFORTEA5MK2",
-     "ARGFORTEA4MK2",
-     "KEFLSX2LT",
-     "KEFLSX2",
-     "KEFLS50W2"
-    ],
-    "rec": [
-     "DALISUBE9F",
-     "DALISUBE12F",
-     "DALISUBC8D",
-     "ARGMALMOSUB10X",
-     "DALIOBERONVOKALC",
-     "DALIBASUBC8D"
-    ]
-   },
-   "read": "2026-12-08"
-  },
-  {
    "sku": "DALIOPTICON1MK2",
    "brand": "DALI",
    "model": "Opticon 1 MK2",
@@ -38897,7 +38819,7 @@
      "ean": "5703120110673",
      "url": "/dali-the-velvet-blues-lp-plade/dalilpthevelvetblues/",
      "img": "hk:6bfa1936-1c00-4a19-bb46-466a12a4209b",
-     "stock": "notInStockNonStockedItem",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,1",
       "Vægt emballage (kg)": "0,2",
@@ -38912,7 +38834,7 @@
      "DALILPLETTHEHARDTIMX"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DALIVEGA",
@@ -38968,10 +38890,6 @@
     }
    ],
    "specs": {
-    "Lydudgang": "Subwoofer-out",
-    "Lydindgang": "HDMI, Optisk",
-    "Indgang (andet)": "USB A, Ethernet",
-    "Trådløs overførsel": "Bluetooth-indgang, Wi-Fi, Airplay 2, Spotify Connect, TIDAL Connect, BluOS Multiroom",
     "Højtaler type": "Trådløs højtaler",
     "Frekvensområde (-3dB)": "32-22.700 Hz",
     "Delefrekvens": "2.400 Hz",
@@ -38981,6 +38899,10 @@
     "Bas størrelse": "4.5\"",
     "Antal basenheder": "4x",
     "Streaming": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect",
+    "Lydudgang": "Subwoofer-out",
+    "Lydindgang": "HDMI, Optisk",
+    "Indgang (andet)": "USB A, Ethernet",
+    "Trådløs overførsel": "Bluetooth-indgang, Wi-Fi, Airplay 2, Spotify Connect, TIDAL Connect, BluOS Multiroom",
     "Streaming services, musik": "Spotify, Tidal, Qobuz, Deezer",
     "Kabinet type": "Passive Radiator",
     "Fjernbetjening": "Ja",
@@ -39020,7 +38942,7 @@
      "BLSN331"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DALIWBLUX",
@@ -39062,7 +38984,7 @@
      "DALIOBERON3"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHC10PL",
@@ -39162,7 +39084,7 @@
      "SONYWF1000XM6"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHC15PL",
@@ -39260,7 +39182,7 @@
      "SENBTD700"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHC500W",
@@ -39354,7 +39276,7 @@
      "BWPI6"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHC840NCW",
@@ -39434,9 +39356,9 @@
      "ESSPSUSBACX",
      "ESSCLEANKITINEARX",
      "ESSCL1USBCCX",
-     "COMTGTW300B",
      "ESSPSUSBAC65WX",
-     "SENBTD700"
+     "SENBTD700",
+     "COMTGTW300B"
     ],
     "alt": [
      "DENAHC500W",
@@ -39450,7 +39372,7 @@
      "KEFMU3"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHD5200",
@@ -39531,7 +39453,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHD7200",
@@ -39609,7 +39531,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAHD9200",
@@ -39685,7 +39607,7 @@
      "SENHDV820"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCA10H",
@@ -39824,7 +39746,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCA1H",
@@ -39963,7 +39885,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCX2850H",
@@ -40085,7 +40007,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCX3900H",
@@ -40115,7 +40037,7 @@
      "ean": "747192148058",
      "url": "/denon-avc-x3900h-hjemmebio-receiver/denavcx3900hbk/",
      "img": "hk:873b69c0-8c5c-4b97-b065-0be54459cb4f",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "12,5",
       "Vægt emballage (kg)": "15",
@@ -40211,7 +40133,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCX4800H",
@@ -40355,7 +40277,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVCX6800",
@@ -40492,7 +40414,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVRX1800H",
@@ -40607,7 +40529,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVRX1800HDAB",
@@ -40725,7 +40647,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVRX2900HDAB",
@@ -40850,7 +40772,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENAVRX580BT",
@@ -40955,7 +40877,7 @@
      "DALIALTECOC1"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDCD1700NE",
@@ -41008,7 +40930,16 @@
    "specs": {
     "Lydudgang": "Coaxial, Optisk, Analog RCA",
     "Udgang (andet)": "IR",
-    "Indgang (andet)": "IR"
+    "Indgang (andet)": "IR",
+    "Fjernbetjening": "Ja",
+    "Timer": "Nej",
+    "D/A konvertering audio": "32-bit / 192 kHz",
+    "Stemmestyring": "Nej",
+    "Standby strømforbrug": "0,1 watt",
+    "Typisk energiforbrug, normal brug": "24 watt",
+    "Audio formater": "SACD, CD, CD-R, CD-RW, DVD-R, DVD-RW, WAV, FLAC, AIFF, ALAC , AAC, MP3, WMA",
+    "Signal/støjforhold": "117 dB",
+    "Forvrængning": "0,0016%"
    },
    "rel": {
     "acc": [
@@ -41028,11 +40959,11 @@
      "LYNGCD2",
      "NADC569",
      "NADC589",
-     "MARACD60X",
      "MARASACD30N",
      "MARASACD10",
      "DENDCD900NE",
-     "NADC538"
+     "NADC538",
+     "MARACD60"
     ],
     "rec": [
      "DENPMA1700NE",
@@ -41042,7 +40973,7 @@
      "HEGELH150"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDCD3000NE",
@@ -41085,7 +41016,7 @@
      "ean": "0747192143428",
      "url": "/denon-dcd-3000ne-cd-afspiller/dendcd3000nebk/",
      "img": "hk:a7820ba6-fb7d-4467-b838-c87c8463ab2f",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "17",
       "Vægt emballage (kg)": "19,4",
@@ -41135,7 +41066,7 @@
      "HEGELH190V"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDCD600NE",
@@ -41220,7 +41151,7 @@
      "DENPMA1700NE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDCD900NE",
@@ -41263,7 +41194,7 @@
      "ean": "0747192136758",
      "url": "/denon-dcd-900ne-cd-afspiller/dendcd900nebk/",
      "img": "hk:02331f5d-f4d6-4e94-83aa-73116b6fd82b",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "4,9",
       "Vægt emballage (kg)": "6,9",
@@ -41296,12 +41227,12 @@
     "alt": [
      "DENDCD600NE",
      "MARACD70",
-     "MARACD60X",
      "NADC538",
      "ARGCD1",
      "MARASACD10",
      "DENDCD1700NE",
-     "NADC589"
+     "NADC589",
+     "MARACD60"
     ],
     "rec": [
      "DENPMA900HNE",
@@ -41310,7 +41241,7 @@
      "DENPMA1700NE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDHTS218",
@@ -41379,7 +41310,7 @@
      "SONYKXR75M2"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDL103RX",
@@ -41439,7 +41370,7 @@
      "DENDP3000NE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDNP2000NE",
@@ -41469,7 +41400,7 @@
      "ean": "0747192137694",
      "url": "/denon-dnp-2000ne-musikstreamer/dendnp2000neps/",
      "img": "hk:83674c8c-6608-4cf6-bd35-fd9eab7830ba",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "11",
       "Vægt emballage (kg)": "12",
@@ -41533,7 +41464,7 @@
      "MARAMODEL50"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDP3000NE",
@@ -41613,11 +41544,11 @@
      "MOFIULTRATRACKER",
      "ORTCADENZARE",
      "ORTCADENZABC",
-     "ORTCADENZABR",
-     "ORTCADENZABK"
+     "ORTCADENZABK",
+     "ORTCADENZABR"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDP300F",
@@ -41644,7 +41575,7 @@
      "ean": "4560119536112",
      "url": "/denon-dp-300f-pladespiller/dendp300fbk/",
      "img": "hk:d2a1a164-a067-4fd6-af85-a1cc58278a42",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "6",
       "Vægt emballage (kg)": "7",
@@ -41711,7 +41642,7 @@
      "NADPP4"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDP400",
@@ -41738,7 +41669,7 @@
      "ean": "4951035065532",
      "url": "/denon-dp-400-pladespiller/dendp400bk/",
      "img": "hk:b6aeada6-7aa2-49e7-8ba8-1df4b34717a5",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "5,8",
       "Vægt emballage (kg)": "7,6",
@@ -41754,7 +41685,7 @@
      "ean": "4951035067789",
      "url": "/denon-dp-400-pladespiller/dendp400wh/",
      "img": "hk:d95a4333-a0ed-4302-a3da-52eb7995a20c",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "5,8",
       "Vægt emballage (kg)": "7,6",
@@ -41811,7 +41742,7 @@
      "DL110X"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDP450",
@@ -41838,7 +41769,7 @@
      "ean": "4951035067796",
      "url": "/denon-dp-450usb-pladespiller/dendp450wh/",
      "img": "hk:b1d8ba2e-0198-45ad-acae-dd4609530222",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "5,8",
       "Vægt emballage (kg)": "7,6",
@@ -41907,7 +41838,7 @@
      "DL110X"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDP500BT",
@@ -41923,7 +41854,9 @@
    "scope": "diagram",
    "facets": {
     "role": "turntable",
-    "axis": "colour"
+    "axis": "colour",
+    "bt": true,
+    "wifi": false
    },
    "variants": [
     {
@@ -41937,9 +41870,20 @@
      "stock": "warehouseInStock"
     }
    ],
-   "specs": {},
+   "specs": {
+    "Lydudgang": "Analog RCA",
+    "Trådløs overførsel": "Bluetooth-udgang",
+    "Automatik": "Ja",
+    "Drev type": "Remdrift",
+    "Hastighed": "33, 45, 78",
+    "Pickup type": "Moving Magnet",
+    "Pickup": "Denon DSN-85",
+    "RIAA-forstærker": "Ja",
+    "Effektiv tonearmslængde": "8,7\"",
+    "Typisk energiforbrug, normal brug": "<10 watt"
+   },
    "rel": {},
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENDRA900H",
@@ -42053,7 +41997,7 @@
      "DALIOPTICON6MK2"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOME150",
@@ -42114,48 +42058,36 @@
      "label": "Hvid - uden stemmestyring",
      "price": 1599,
      "colorKey": "White",
-     "ean": "0747192143558",
      "url": "/denon-home-150-traadloes-hoejtaler/denhome150nvwh/",
-     "img": "hk:68156d0c-b776-471e-82a4-3849fddab7e5",
-     "stock": "warehouseInStock",
-     "specs": {
-      "Vægt (kg)": "1,7",
-      "Vægt emballage (kg)": "2,4",
-      "Mål (emballage)": "16 x 29 x 18 cm (bredde x højde x dybde)"
-     }
+     "img": "hk:68156d0c-b776-471e-82a4-3849fddab7e5"
     },
     {
      "sku": "DENHOME150NVBK",
      "label": "Sort - uden stemmestyring",
      "price": 1599,
      "colorKey": "Black",
-     "ean": "0747192143541",
      "url": "/denon-home-150-traadloes-hoejtaler/denhome150nvbk/",
-     "img": "hk:80a46c8f-046d-4fa8-81e5-25eadd77f9da",
-     "stock": "warehouseInStock",
-     "specs": {
-      "Vægt (kg)": "1,7",
-      "Vægt emballage (kg)": "2,4",
-      "Mål (emballage)": "16 x 29 x 18 cm (bredde x højde x dybde)"
-     }
+     "img": "hk:80a46c8f-046d-4fa8-81e5-25eadd77f9da"
     }
    ],
    "specs": {
+    "Højtaler type": "Trådløs højtaler",
+    "Diskant størrelse": "0,75\"",
+    "Bas størrelse": "3.5\"",
+    "Streaming": "Bluetooth, Wi-Fi, Airplay 2, Google Cast",
     "Lydindgang": "Minijack/AUX",
     "Indgang (andet)": "Ethernet",
-    "Trådløs overførsel": "Bluetooth-indgang, Wi-Fi, Airplay 2, Spotify Connect, TIDAL Connect, HEOS Multiroom",
+    "Trådløs overførsel": "Bluetooth-udgang, Wi-Fi, Airplay 2, Spotify Connect, TIDAL Connect, HEOS Multiroom",
     "Fjernbetjening": "Nej",
     "Radio type": "Internet radio",
     "Integreret vægbeslag": "Nej",
     "Stereo parring": "Ja",
     "Bordstandere": "Ja",
     "Spikes inkluderet": "Nej",
+    "Multirum": "Ja",
     "Teknologier": "Alexa, Google Assistant, HEOS, Hi-Res",
-    "Streamingtjenester": "Spotify, Tidal",
     "Stemmestyring": "Indbygget",
-    "Højtaler type": "Trådløs højtaler",
-    "Diskant størrelse": "0,75\"",
-    "Bas størrelse": "3.5\"",
+    "Streamingtjenester": "Spotify, Tidal",
     "Standby strømforbrug": "2,2 watt"
    },
    "rel": {
@@ -42165,6 +42097,7 @@
      "ESSCL1MJX"
     ],
     "alt": [
+     "DENHOME150NV",
      "DENHOME200",
      "DENHOME400",
      "BLSP130",
@@ -42181,7 +42114,7 @@
      "DENPMA900HNE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOME150NV",
@@ -42368,7 +42301,8 @@
      "DENHOME600",
      "BLSP230",
      "BLSPULSEMINI2I",
-     "BLSP130"
+     "BLSP130",
+     "DENHOME150NV"
     ],
     "rec": [
      "DENHOME400",
@@ -42376,10 +42310,11 @@
      "DENRCDN12DAB",
      "DENHOME600",
      "DENHOMESOUNDBAR550",
-     "DENHOMESUB"
+     "DENHOMESUB",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOME400",
@@ -42471,17 +42406,19 @@
      "BLSPULSE2I",
      "BLSP130",
      "BLSP230",
-     "BWZEPPELING5"
+     "BWZEPPELING5",
+     "DENHOME150NV"
     ],
     "rec": [
      "DENHOME200",
      "DENHOME150",
      "DENHOMESOUNDBAR550",
      "DENHOME600",
-     "DENHOMESUB"
+     "DENHOMESUB",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOME600",
@@ -42578,10 +42515,11 @@
      "DENHOME200",
      "DENHOME400",
      "DALISUBE9F",
-     "DENHOME150"
+     "DENHOME150",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOMEAMP",
@@ -42687,7 +42625,7 @@
      "BWASW610M"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOMESOUNDBAR550",
@@ -42771,10 +42709,11 @@
      "DENHOMEAMP",
      "DENRCDN12DAB",
      "HEOSLINKHS2",
-     "MARAMODELM1"
+     "MARAMODELM1",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENHOMESUB",
@@ -42833,10 +42772,11 @@
      "DENHOME400",
      "DENRCDN12DAB",
      "DENHOMESOUNDBAR550",
-     "DENHOMEAMP"
+     "DENHOMEAMP",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENPMA1700NE",
@@ -42948,7 +42888,7 @@
      "DENDNP2000NE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENPMA3000NE",
@@ -43025,7 +42965,6 @@
      "AQFORESTOPT",
      "ESSPR1INX",
      "AQFORESTUSBAB",
-     "AQGGBKHOLE",
      "ESSEX1SCCOMSX",
      "AQREDRIVERIN",
      "ESSBA1BANBFASIX",
@@ -43035,7 +42974,8 @@
      "ESSCL2SCX",
      "ESSBA2BANGOX",
      "AQROCKET22SC",
-     "AQROCKET33SCX"
+     "AQROCKET33SCX",
+     "AQGGBKHOLE"
     ],
     "alt": [
      "DENPMA1700NE",
@@ -43071,7 +43011,7 @@
      "DENDNP2000NE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-12"
   },
   {
    "sku": "DENPMA600NE",
@@ -62177,7 +62117,7 @@
     {
      "sku": "MARAMODEL40NSI",
      "label": "Sølv",
-     "price": 17990,
+     "price": 18000,
      "colorKey": "Silver",
      "ean": "0747192135980",
      "url": "/marantz-model-40n-integreret-forstaerker/maramodel40nsi/",
@@ -62318,7 +62258,7 @@
     {
      "sku": "MARAMODEL50SI",
      "label": "Sølv",
-     "price": 13490,
+     "price": 13495,
      "colorKey": "Silver",
      "ean": "0747192141141",
      "url": "/marantz-model-50-integreret-forstaerker/maramodel50si/",
@@ -73968,13 +73908,13 @@
     ],
     "rec": [
      "SONYKXR75M2",
+     "PHIOLED911",
      "SAMTMRR85H",
      "SONYKA65PB",
-     "SAMTUM72H",
-     "PHIOLED911"
+     "SAMTUM72H"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "PEDMOONTRAYSHELF",
@@ -74093,7 +74033,7 @@
      "PEDMAGCABTIES"
     ]
    },
-   "read": "2026-12-05"
+   "read": "2026-12-12"
   },
   {
    "sku": "PEDPBAR2M",
@@ -76234,53 +76174,6 @@
      }
     },
     {
-     "sku": "SAMTMR75R95H",
-     "label": "75\"",
-     "price": 34999,
-     "colorKey": "Black",
-     "ean": "8806097981671",
-     "url": "/samsung-r95h-micro-rgb-tv/samtmr75r95h/",
-     "img": "hk:774e2330-02a9-4cf6-83b1-987cf273bdc5",
-     "stock": "dropshippingInStock",
-     "specs": {
-      "Bluetooth ": "Ja",
-      "Bluetooth version": "5.3",
-      "Vægt (kg)": "43,4",
-      "Vægt emballage (kg)": "45,1",
-      "Skærmstørrelse": "75\"",
-      "Design": "Metalfinish",
-      "VESA": "400x400",
-      "Vægt inkl. bordstativ, kg": "31,8",
-      "Mål inkl. stander, cm (BxHxD)": "165,9 x 101,9 x 34,9",
-      "Vægt ekskl. bordstativ, kg": "30,1",
-      "Mål ekskl. stander, cm (BxHxD)": "165,9 x 95,2 x 3",
-      "Mål (emballage)": "19,8 x 113,7 x 181,6 cm (bredde x højde x dybde)",
-      "Total HDMI Inputs": "4x",
-      "HDMI": "2.1",
-      "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120), Variable Refresh Rate",
-      "HDMI ARC/eARC": "eARC (Port 1)",
-      "Antal USB-porte": "2x",
-      "DVB-tuners": "DVB-T (x2), DVB-C (x2), DVB-S (x2)",
-      "Wi-Fi version": "Wi-Fi 6E (802.11ax)",
-      "Styresystem": "Tizen",
-      "Mikrofon": "Ja",
-      "USB Recording": "Ja",
-      "Stemmestyring": "Indbygget",
-      "Stemmeassistenter": "Samsung Bixby",
-      "Elektronisk Programguide (EPG)": "Ja",
-      "EPREL Code": "2591441",
-      "Opløsning": "4K Ultra HD",
-      "Skærmteknologi": "Micro RGB",
-      "HDR-formater": "HDR10",
-      "Billedprocessor": "Micro RGB AI Engine Pro",
-      "Game mode": "Ja",
-      "FreeSync": "FreeSync Premium Pro",
-      "Full / edge backlight": "Mini LED",
-      "Skærmopdatering (Hz)": "165Hz",
-      "Energy Efficiency": "E"
-     }
-    },
-    {
      "sku": "SAMTMR85R95H",
      "label": "85\"",
      "price": 49999,
@@ -76325,6 +76218,53 @@
       "Billedprocessor": "Micro RGB AI Engine Pro",
       "Game mode": "Ja",
       "FreeSync": "FreeSync Premium Pro",
+      "Skærmopdatering (Hz)": "165Hz",
+      "Energy Efficiency": "E"
+     }
+    },
+    {
+     "sku": "SAMTMR75R95H",
+     "label": "75\"",
+     "price": 34999,
+     "colorKey": "Black",
+     "ean": "8806097981671",
+     "url": "/samsung-r95h-micro-rgb-tv/samtmr75r95h/",
+     "img": "hk:774e2330-02a9-4cf6-83b1-987cf273bdc5",
+     "stock": "dropshippingInStock",
+     "specs": {
+      "Bluetooth ": "Ja",
+      "Bluetooth version": "5.3",
+      "Vægt (kg)": "43,4",
+      "Vægt emballage (kg)": "45,1",
+      "Skærmstørrelse": "75\"",
+      "Design": "Metalfinish",
+      "VESA": "400x400",
+      "Vægt inkl. bordstativ, kg": "31,8",
+      "Mål inkl. stander, cm (BxHxD)": "165,9 x 101,9 x 34,9",
+      "Vægt ekskl. bordstativ, kg": "30,1",
+      "Mål ekskl. stander, cm (BxHxD)": "165,9 x 95,2 x 3",
+      "Mål (emballage)": "19,8 x 113,7 x 181,6 cm (bredde x højde x dybde)",
+      "Total HDMI Inputs": "4x",
+      "HDMI": "2.1",
+      "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120), Variable Refresh Rate",
+      "HDMI ARC/eARC": "eARC (Port 1)",
+      "Antal USB-porte": "2x",
+      "DVB-tuners": "DVB-T (x2), DVB-C (x2), DVB-S (x2)",
+      "Wi-Fi version": "Wi-Fi 6E (802.11ax)",
+      "Styresystem": "Tizen",
+      "Mikrofon": "Ja",
+      "USB Recording": "Ja",
+      "Stemmestyring": "Indbygget",
+      "Stemmeassistenter": "Samsung Bixby",
+      "Elektronisk Programguide (EPG)": "Ja",
+      "EPREL Code": "2591441",
+      "Opløsning": "4K Ultra HD",
+      "Skærmteknologi": "Micro RGB",
+      "HDR-formater": "HDR10",
+      "Billedprocessor": "Micro RGB AI Engine Pro",
+      "Game mode": "Ja",
+      "FreeSync": "FreeSync Premium Pro",
+      "Full / edge backlight": "Mini LED",
       "Skærmopdatering (Hz)": "165Hz",
       "Energy Efficiency": "E"
      }
@@ -96456,8 +96396,8 @@
    },
    "cat": "/stereo/mini-anlag/",
    "url": "/denavrx2900hdab-denhome150/",
-   "price": 8098,
-   "was": 9098,
+   "price": 7898,
+   "was": 9598,
    "img": "hk:b631d4dd-c409-4e7f-9b38-c03220d2d2ed",
    "parts": [
     {
@@ -96466,9 +96406,7 @@
      "label": "Denon Home 150",
      "qty": 1,
      "variants": [
-      "DENHOME150NVBK",
       "DENHOME150BK",
-      "DENHOME150NVWH",
       "DENHOME150WH"
      ]
     },
@@ -96527,8 +96465,8 @@
    },
    "cat": "/stereo/mini-anlag/",
    "url": "/denhomeamp-denhome150/",
-   "price": 7848,
-   "was": 0,
+   "price": 7648,
+   "was": 8348,
    "img": "hk:fc0f571f-1f73-4fc5-a233-7255cd363a3f",
    "parts": [
     {
@@ -96537,9 +96475,7 @@
      "label": "Denon Home 150",
      "qty": 1,
      "variants": [
-      "DENHOME150NVBK",
       "DENHOME150BK",
-      "DENHOME150NVWH",
       "DENHOME150WH"
      ]
     },
@@ -96564,8 +96500,8 @@
    },
    "cat": "/tv/soundbar-hojtaler-tv-lyd/",
    "url": "/denhomesb550-denhome150/",
-   "price": 7497,
-   "was": 0,
+   "price": 7097,
+   "was": 8497,
    "img": "hk:e398bed1-6d56-4a28-8e7c-3f3288535a87",
    "parts": [
     {
@@ -96574,9 +96510,7 @@
      "label": "Denon Home 150",
      "qty": 2,
      "variants": [
-      "DENHOME150NVBK",
       "DENHOME150BK",
-      "DENHOME150NVWH",
       "DENHOME150WH"
      ]
     },
@@ -96601,8 +96535,8 @@
    },
    "cat": "/tv/soundbar-hojtaler-tv-lyd/",
    "url": "/denon-home-surround/",
-   "price": 11396,
-   "was": 0,
+   "price": 10996,
+   "was": 12396,
    "img": "hk:55fd8217-8791-42ec-abad-23d31b2da618",
    "parts": [
     {
@@ -96611,9 +96545,7 @@
      "label": "Denon Home 150",
      "qty": 2,
      "variants": [
-      "DENHOME150NVBK",
       "DENHOME150BK",
-      "DENHOME150NVWH",
       "DENHOME150WH"
      ]
     },

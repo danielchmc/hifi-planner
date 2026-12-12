@@ -38,7 +38,7 @@
    "a856bc9f-a7e2-4309-a3ca-6252fabb0931",
    "981a0e71-d470-4f50-a1a9-06d296710ad0"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 287521,
@@ -308,14 +308,13 @@
     "productCode": "DENAVCX3900HBK",
     "ean": "747192148058",
     "priceDetails": {
-     "priceValueId": 1224248,
+     "priceValueId": 1354647,
      "price": 11190,
      "priceFormatted": "11.190,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 11190,
-     "unitPriceBefore": 11499
+     "unitPrice": 11190
     },
     "techSpecs": [
      {
@@ -351,12 +350,11 @@
      "productCode": "DENAVCX3900HBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 20. december",
+     "deliveryDate": "2026-12-20T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 22,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -465,36 +463,42 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En kraftfuld og meget alsidig receiver, der giver en markant lydforbedring med varm, klar og omsluttende surround, dyb kontrolleret bas og stærk dynamik. Dirac Live-kalibreringen er især effektiv til baskontrol, timing og tydeligere dialog, mens de mange processeringsmuligheder og Auro-3D giver ekstra fleksibilitet til musik og film. Opsætningen kan være krævende, og enkelte brugere savner funktioner eller bedre vejledning, men den samlede vurdering er meget begejstret.",
+   "summary": "DENAVCX3900H roses bredt for varm, klar og medrivende hjemmebiograflyd med dyb bas, stærk dynamik og fremragende surrounddetaljer. Dirac Live og de nyere behandlingsmuligheder kan give strammere bas, tydeligere dialog og mere præcise effekter, mens forstærkeren leverer rigelig effekt til krævende opsætninger. Opsætning og kalibrering kan være omfattende, og enkelte vejledninger og komfortfunktioner er begrænsede, men helhedsindtrykket er meget positivt.",
    "headlines": {
-    "clear, immersive and dynamic surround sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, harmoniske og omsluttende surroundgengivelse med fremragende dynamik og bedre detaljer.",
-     "simpleTitle": "Klar, omsluttende og dynamisk surroundlyd",
+    "clear, warm and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klarere, mere detaljerede og harmoniske gengivelse med dyb bas, bløde diskanttoner, stærk dynamik og overbevisende surroundoplevelse.",
+     "simpleTitle": "Klar, varm og medrivende lyd",
      "bias": "positive",
-     "key": "sound_clarity",
-     "groupId": "d16e7bb7-dd91-446d-971a-64bcb3864e80"
+     "key": "sound-quality",
+     "groupId": "aa27795e-4cbf-4a79-acf7-f875c4ea8183"
     },
-    "deep, well-controlled bass and clearer dialogue": {
-     "sentimentAnalysis": "Receiveren forbindes gentagne gange med dybere bas, stærk musikalitet og bedre dialogforståelse, især efter rumkorrektion.",
-     "simpleTitle": "Dyb, velkontrolleret bas og tydeligere dialog",
+    "extensive sound modes and processing": {
+     "sentimentAnalysis": "Receiveren værdsættes for moderne lydbehandling, mange lydtilstande og Auro-3D, som tilfører musikken en ekstra dimension.",
+     "simpleTitle": "Omfattende lydtilstande og behandling",
      "bias": "positive",
-     "key": "bass_dialogue",
-     "groupId": "d16e7bb7-dd91-446d-971a-64bcb3864e80"
+     "key": "features-processing",
+     "groupId": "640a74ae-15b1-40b4-ad76-c191e97e0948"
     },
-    "setup can be difficult and under-documented": {
-     "sentimentAnalysis": "Nogle anmeldelser beskriver en krævende opsætning, behovet for omfattende kalibrering og utilstrækkelig vejledning til at opnå korrekt TV-lyd.",
-     "simpleTitle": "Opsætningen kan være vanskelig og mangelfuldt beskrevet",
+    "dirac improves bass, timing and dialogue": {
+     "sentimentAnalysis": "Dirac får æren for bedre baskontrol, timing af effekter og tydeligere dialog, især i komplekse flerkanalssystemer.",
+     "simpleTitle": "Dirac forbedrer bas, timing og dialog",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "aa27795e-4cbf-4a79-acf7-f875c4ea8183"
+    },
+    "setup can be demanding": {
+     "sentimentAnalysis": "Opsætning af TV-lyd og den nødvendige kalibrering beskrives som vanskelig, og nogle brugere savner bedre vejledning.",
+     "simpleTitle": "Opsætningen kan være krævende",
      "bias": "negative",
-     "key": "setup_difficulty",
-     "groupId": "74f5af0a-bc70-4701-83be-757e961963f7"
+     "key": "setup-calibration",
+     "groupId": "b475dcfa-a023-4ba2-83fd-cb8aecedfeaf"
     }
    },
    "grouping": {
-    "d16e7bb7-dd91-446d-971a-64bcb3864e80": {
+    "aa27795e-4cbf-4a79-acf7-f875c4ea8183": {
      "title": "Lydkvalitet",
-     "id": "d16e7bb7-dd91-446d-971a-64bcb3864e80",
+     "id": "aa27795e-4cbf-4a79-acf7-f875c4ea8183",
      "references": [
-      "204dfc13-ca7d-4d3c-a8db-3c6b16bff220",
       "957805f8-c92c-4eb7-aec3-63ae836d8373",
       "06ca9205-d72b-4da3-80af-4bd971f0b9c9",
       "1ca29f9a-7750-48f9-9bb9-41acee176ec9",
@@ -504,26 +508,35 @@
       "41f33456-165c-4664-9cd2-db3cb0010e91"
      ]
     },
-    "74f5af0a-bc70-4701-83be-757e961963f7": {
+    "b475dcfa-a023-4ba2-83fd-cb8aecedfeaf": {
      "title": "Opsætning og kalibrering",
-     "id": "74f5af0a-bc70-4701-83be-757e961963f7",
+     "id": "b475dcfa-a023-4ba2-83fd-cb8aecedfeaf",
      "references": [
       "93cf2ae8-994c-4af4-8f9d-9c956c6c6aac",
       "3d0cdff9-ad1f-444c-a097-29df753f4f60",
       "79e04b0c-06d4-4e09-8fc4-2bc8e0ee1455",
       "41f33456-165c-4664-9cd2-db3cb0010e91"
      ]
+    },
+    "640a74ae-15b1-40b4-ad76-c191e97e0948": {
+     "title": "Funktioner og lydbehandling",
+     "id": "640a74ae-15b1-40b4-ad76-c191e97e0948",
+     "references": [
+      "957805f8-c92c-4eb7-aec3-63ae836d8373",
+      "29aac145-a113-497e-a2a7-c1621bd4cde2",
+      "0dde59db-4d78-4499-bacf-e905cc082a14"
+     ]
     }
    },
-   "rating": 4.80952380952381,
-   "count": 21,
+   "rating": 4.81818181818182,
+   "count": 22,
    "reviewCount": 12,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 18
+    "5": 19
    }
   },
   "brandName": "Denon",

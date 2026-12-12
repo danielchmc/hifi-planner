@@ -20,7 +20,7 @@
    "9fa5d87f-540c-4ad2-9f64-34b914c056a8",
    "f1e06b8c-c2a8-46f1-8499-f5eb6711d532"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 132545,
@@ -50,7 +50,7 @@
     "productCode": "DALILPTHEVELVETBLUES",
     "ean": "5703120110673",
     "priceDetails": {
-     "priceValueId": 1198667,
+     "priceValueId": 1345663,
      "price": 259,
      "priceFormatted": "259,-",
      "salesUnit": "stk",
@@ -88,11 +88,12 @@
      "productCode": "DALILPTHEVELVETBLUES"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
