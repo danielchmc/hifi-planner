@@ -63,12 +63,6 @@
    "url": "/pladespiller/vedligeholdelse/",
    "id": 166138
   },
-  "stockItemAlternative": {
-   "save": "100,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=ESSTTVINYLKIT10X",
-   "availableQuantity": 1,
-   "lowestPrice": "199,-"
-  },
   "variants": [
    {
     "id": 240933,
@@ -77,7 +71,7 @@
     "productCode": "ESSTTVINYLKIT10",
     "ean": "5706957017218",
     "priceDetails": {
-     "priceValueId": 1189421,
+     "priceValueId": 1301297,
      "price": 299,
      "priceFormatted": "299,-",
      "salesUnit": "stk",
@@ -117,7 +111,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
+     "numberOfStoresExperience": 14,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -148,111 +142,150 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTVINYLKIT10X betragtes generelt som et praktisk og effektivt startsæt til vinylpleje, der rengør plader og nåle godt og indeholder de vigtigste værktøjer til regelmæssig vedligeholdelse. Børsterne og den tørre nålerenser får især ros, mens sættet generelt er let at bruge og giver god værdi for begyndere. Nogle anmeldelser kritiserer den manglende vejledning, holdbarheden eller håndteringen af enkelte dele og anbefaler forsigtighed med den våde nålerenser på grund af mulig skade på pickupcementen.",
+   "summary": "ESSTTVINYLKIT10X betragtes generelt som et praktisk og effektivt plejesæt til vinylplader og nåle. Børsterne og rengøringsværktøjerne fjerner støv og snavs godt, giver renere lyd og beskytter udstyret. Sættet er normalt nemt at bruge og velegnet til begyndere, men flere anmeldelser bemærker, at der mangler en vejledning, og at især den våde nålerenser, kluden og børstens konstruktion kan forbedres.",
    "headlines": {
-    "the kit cleans records and styli effectively": {
-     "sentimentAnalysis": "Anmeldelserne beskriver rene plader og nåle, mindre støv og bedre afspilningsresultater.",
-     "simpleTitle": "Sættet rengør plader og nåle effektivt",
+    "effective dust and dirt removal": {
+     "sentimentAnalysis": "Børsterne og rensevæskerne fjerner effektivt støv, snavs og rester, og flere anmeldelser beskriver renere plader og bedre lytteoplevelse.",
+     "simpleTitle": "Effektiv fjernelse af støv og snavs",
      "bias": "positive",
      "key": "cleaning",
-     "groupId": "30c80f11-2123-4836-b1ff-7936fae5b9b7"
+     "groupId": "08a78e83-267e-4984-9f60-9c4ecd88db22"
     },
-    "the kit covers the essentials for vinyl care": {
-     "sentimentAnalysis": "Produktet ses som et komplet eller veludstyret udgangspunkt for vedligeholdelse af plader og afspilningsudstyr.",
-     "simpleTitle": "Sættet dækker det vigtigste inden for vinylpleje",
+    "useful all-in-one maintenance set": {
+     "sentimentAnalysis": "Sættet beskrives gentagne gange som en nyttig start- eller kompletpakke med de grundlæggende værktøjer til pleje af plader og nåle.",
+     "simpleTitle": "Nyttigt komplet vedligeholdelsessæt",
      "bias": "positive",
-     "key": "kit_contents",
-     "groupId": "14902d3b-36c0-4c47-bfac-65dc65a3f6c3"
+     "key": "completeness",
+     "groupId": "a9d896f1-c868-406a-9f14-ff55d3d6e3f6"
     },
-    "the kit is easy to use": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den enkle håndtering og den praktiske brug i hverdagen.",
-     "simpleTitle": "Sættet er let at bruge",
-     "bias": "positive",
-     "key": "ease_of_use",
-     "groupId": "189d801e-67de-4069-a34a-d0637b3cb9cf"
+    "missing instructions": {
+     "sentimentAnalysis": "Flere brugere finder sættet anvendeligt, men efterlyser en tydelig vejledning om værktøjernes funktion og den korrekte rengøringsmetode.",
+     "simpleTitle": "Manglende vejledning",
+     "bias": "negative",
+     "key": "usability",
+     "groupId": "aaceb533-6b63-450d-81f9-9dd8c3052ec7"
     },
-    "the brushes are especially useful": {
-     "sentimentAnalysis": "Børsterne roses for hurtigt at fjerne støv og vedligeholde både plader og nåle.",
-     "simpleTitle": "Børsterne er særligt nyttige",
-     "bias": "positive",
+    "some components could be sturdier": {
+     "sentimentAnalysis": "Kritikken retter sig mod en børste, der vipper eller er skrøbelig, en middelmådig klud og vådrengøringsdele, som kan give problemer eller kræver ekstra forsigtighed.",
+     "simpleTitle": "Nogle komponenter kunne være mere robuste",
+     "bias": "negative",
      "key": "cleaning",
-     "groupId": "30c80f11-2123-4836-b1ff-7936fae5b9b7"
+     "groupId": "08a78e83-267e-4984-9f60-9c4ecd88db22"
+    },
+    "good value for a starter kit": {
+     "sentimentAnalysis": "Produktet anses generelt for rimeligt prissat i forhold til antallet af medfølgende rengøringsværktøjer og rollen som begyndersæt.",
+     "simpleTitle": "God værdi for et startsæt",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "bcd9309c-abb1-4c50-a285-00ee9ba8349a"
     }
    },
    "grouping": {
-    "30c80f11-2123-4836-b1ff-7936fae5b9b7": {
+    "08a78e83-267e-4984-9f60-9c4ecd88db22": {
      "title": "Rengøringsevne",
-     "id": "30c80f11-2123-4836-b1ff-7936fae5b9b7",
+     "id": "08a78e83-267e-4984-9f60-9c4ecd88db22",
      "references": [
       "837381bf-cab9-4a86-9a1d-b1e6650809ea",
       "466c26b6-1ac3-4293-ac7a-5c0bb65bcc4d",
-      "a236b14f-8087-4bfd-8c36-7c7b89081697",
+      "20ef4097-9220-47e2-b1bb-73c76722410e",
       "bec3dae4-bfe7-405d-a36f-093c8800a19e",
       "948d27c0-6a4b-4fbf-ae0a-d3e9e4b068ed",
       "0d5c8f56-861e-4a39-905b-8cadd2913160",
-      "13daa67f-62f5-4407-ab65-3d7a7553c8a2",
-      "2d521a12-cc0f-4dac-b761-23a347537d1f",
+      "66d15df5-a2ee-4b91-99c1-01ed60bc3b1c",
       "ed23daf5-9efc-4a62-9fae-51c5fcacd75f",
       "8902e344-c4f1-4b29-9f76-251c7b474f0a",
-      "3a15eb4a-8520-415d-b0af-e9f461b43c22",
+      "e947a4cf-87aa-485b-8d6d-c8a58f85e176",
+      "197871d8-da1c-4ab0-8027-0400134d7507",
       "e19e59e1-fc05-4478-ae6d-b1addee1e5a0",
+      "8c6dbf97-4ea3-431f-9df2-ddd60bcbdee4",
+      "ece2d413-8e85-49bf-8db9-874e634dd823",
       "44afcc5e-f1d2-4de5-b6ca-2548190f2afc",
       "6bacb2e1-622e-491c-8863-6f542b77313a",
+      "410172d9-8c16-4a95-a144-198b5d0089f8",
+      "7847e962-9a8b-4f04-a84f-47820e612228",
       "3b32b1ae-9191-4230-bcc3-e87937d55f27",
-      "445d0d22-c662-4979-a3c8-ac6354f75459",
+      "71da31d1-ab8a-410c-ad13-4c5096a3dce5",
+      "de490ad4-0596-4933-91d1-2354a6a5b676",
+      "160af569-93e7-4fa6-8e24-a614de88d082",
+      "3a8a8b52-5182-4f2d-946e-2212f1b7df17",
+      "42c46727-d845-4492-9690-d704c83a94ab",
+      "dce3dbf0-6e25-460d-8015-cb3bbaf388f7",
       "1c2c37b9-87e0-469e-a704-d3d821b79402",
       "4880657e-f4f4-4a9a-875f-eea8336498ed",
-      "dce3dbf0-6e25-460d-8015-cb3bbaf388f7",
       "61228207-b6c9-4677-95b2-3d4f21fe2f25",
-      "7ebe833c-acc7-4212-b2eb-75ec1a2f5dfc"
+      "4448ad9c-8a82-475b-9b10-8679e703ab1b"
      ]
     },
-    "14902d3b-36c0-4c47-bfac-65dc65a3f6c3": {
+    "a9d896f1-c868-406a-9f14-ff55d3d6e3f6": {
      "title": "Sættets indhold",
-     "id": "14902d3b-36c0-4c47-bfac-65dc65a3f6c3",
+     "id": "a9d896f1-c868-406a-9f14-ff55d3d6e3f6",
      "references": [
-      "948d27c0-6a4b-4fbf-ae0a-d3e9e4b068ed",
+      "a236b14f-8087-4bfd-8c36-7c7b89081697",
+      "ed23daf5-9efc-4a62-9fae-51c5fcacd75f",
+      "2d521a12-cc0f-4dac-b761-23a347537d1f",
+      "8e0201db-b26c-44ba-aa16-e315d29148ae",
+      "2ba74363-92f3-49a1-8f9f-ea49d28b2886",
+      "4ed0d6d6-e4f7-448c-9ae8-53aac035fd27",
+      "92ec0eed-6946-4c0e-93a3-579acda86c5a",
+      "6eee716e-ac7c-496c-ba7c-c986e962264c",
       "63d0c316-b099-450b-b13f-427859084769",
-      "b2d05ebd-4419-4d8e-aa58-837f8bc31b4b",
-      "5bf3a05b-44ef-44c9-aa0f-e4f192e2d0a4",
-      "3d8f201c-da34-4e80-83e2-b59375586e56",
+      "8dcd7264-a044-4a54-bfa9-d0bd68beb4b0",
+      "e1bb6ade-77cd-431e-a1ff-92ba91ae8f16",
       "65f7d343-f84f-4208-812c-2f95e0271329",
-      "8dcd7264-a044-4a54-bfa9-d0bd68beb4b",
-      "4ef3f7ed-e933-4fbb-85d6-25b988ace870",
-      "160af569-93e7-4fa6-8e24-a614de88d082",
-      "61228207-b6c9-4677-95b2-3d4f21fe2f25",
-      "4e5bfec2-25a0-4ba1-8d49-a6db60e43803",
-      "7548b010-93d3-4caa-9c5f-862cf6f6dad2"
+      "5bf3a05b-44ef-44c9-aa0f-e4f192e2d0a4",
+      "bff08558-e091-43c6-82b1-a27098766168",
+      "3d8f201c-da34-4e80-83e2-b59375586e56",
+      "ceb1a649-e002-430e-9b9a-822e651fd57f",
+      "46ddf3b3-808a-4e18-83eb-1854c2ea1ed8",
+      "7ebe833c-acc7-4212-b2eb-75ec1a2f5dfc",
+      "c83fff7c-6011-48ae-b9af-aa7700571539",
+      "1c547e8e-b9e6-454d-bbef-c76385430ac7"
      ]
     },
-    "189d801e-67de-4069-a34a-d0637b3cb9cf": {
+    "aaceb533-6b63-450d-81f9-9dd8c3052ec7": {
      "title": "Brugervenlighed",
-     "id": "189d801e-67de-4069-a34a-d0637b3cb9cf",
+     "id": "aaceb533-6b63-450d-81f9-9dd8c3052ec7",
      "references": [
       "d9af73da-d7d7-492a-8c3d-f8e93d729f2c",
-      "a236b14f-8087-4bfd-8c36-7c7b89081697",
       "5ebdd147-93dd-487a-9f9d-443218203ca5",
-      "0d5c8f56-861e-4a39-905b-8cadd2913160",
+      "01d2508b-3e03-48fe-941e-a96c5fb5bace",
       "c26be96a-df28-40ed-bbd0-5cd931908e9a",
       "17299de0-37d1-478b-a776-cfb4c89cdf18",
-      "4f?",
       "34032251-0080-4b22-b08e-1b77f5b4c908",
-      "6bacb2e1-622e-491c-8863-6f542b77313a",
-      "410172d9-8c16-4a95-a144-198b5d0089f8",
       "4e5bfec2-25a0-4ba1-8d49-a6db60e43803",
-      "71da31d1-ab8a-410c-ad13-4c5096a3dce5"
+      "7548b010-93d3-4caa-9c5f-862cf6f6dad2",
+      "9f6acd24-371a-48f5-97a2-aa3d7ae1cebe",
+      "f8e770d5-087d-44f0-b214-49675f0d0769",
+      "28f53bcc-3f17-45c1-b130-0313f867a3fd",
+      "3d8f201c-da34-4e80-83e2-b59375586e56",
+      "855a4faa-7769-4565-a123-ca2139a82766",
+      "4ef3f7ed-e933-4fbb-85d6-25b988ace870"
+     ]
+    },
+    "bcd9309c-abb1-4c50-a285-00ee9ba8349a": {
+     "title": "Værdi for pengene",
+     "id": "bcd9309c-abb1-4c50-a285-00ee9ba8349a",
+     "references": [
+      "eb6de59c-3fff-4c77-adb1-7ae9f9add8c1",
+      "62c2b9cd-17ca-4624-9c4e-616a7180ee8f",
+      "7899219c-4a8e-47f1-9e4a-eea81c252c39",
+      "5277f4f1-a4b2-4db3-8851-54e9d104d243",
+      "a86895fa-5185-4a34-8522-b58e76a6772d",
+      "dcd338b1-f0f5-4124-8255-fc0a6b981fd1",
+      "63d0c316-b099-450b-b13f-427859084769",
+      "5bf3a05b-44ef-44c9-aa0f-e4f192e2d0a4"
      ]
     }
    },
-   "rating": 4.57662835249042,
-   "count": 522,
-   "reviewCount": 156,
+   "rating": 4.57714285714286,
+   "count": 525,
+   "reviewCount": 158,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 55,
-    "4": 107,
-    "5": 359
+    "4": 108,
+    "5": 361
    }
   },
   "brandName": "Essentials",

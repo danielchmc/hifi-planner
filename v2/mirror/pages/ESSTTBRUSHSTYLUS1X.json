@@ -85,7 +85,7 @@
     "productCode": "ESSTTBRUSHSTYLUS1BK",
     "ean": "5706957017140",
     "priceDetails": {
-     "priceValueId": 845132,
+     "priceValueId": 1301170,
      "price": 99,
      "priceFormatted": "99,-",
      "salesUnit": "stk",
@@ -125,7 +125,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
+     "numberOfStoresExperience": 15,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -170,27 +170,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denne kompakte pickupbørste anses for at være effektiv, nem at bruge og prisvenlig til at fjerne støv fra en pladespillernål. Det lille, praktiske design bliver værdsat, selv om det tynde skaft kan føles mindre behageligt for større hænder, og der mangler et opbevaringsetui. En renere nålekontakt hjælper med at bevare en varm, fyldig og omsluttende pladeafspilning.",
+   "summary": "En lille, varm og punchy nålebørste, der gør pleje af pickupnålen hurtig og ubesværet. Effektiv støvfjernelse, enkel håndtering og et kompakt format gør tilbehøret til et sikkert valg for ren og immersiv lyd. Det slanke skaft og manglen på opbevaring kan begrænse komforten for nogle brugere, men den samlede tilfredshed er tydeligt høj.",
    "headlines": {
-    "effectively removes stylus dust": {
-     "sentimentAnalysis": "Børsten roses gentagne gange for at gøre rengøring af pickupnålen nem og effektiv.",
+    "removes stylus dust effectively": {
+     "sentimentAnalysis": "Børsten roses konsekvent for at fjerne støv og holde pickupnålen ren.",
      "simpleTitle": "Fjerner effektivt støv fra pickupnålen",
      "bias": "positive",
-     "key": "cleaning",
-     "groupId": "5e8e306f-d62a-42d7-a901-c382a7a458d8"
+     "key": "cleaning-effectiveness",
+     "groupId": "255a2462-1670-4096-ad67-61ac3aeb9fed"
     },
-    "compact and handy design": {
-     "sentimentAnalysis": "Den lille størrelse opfattes positivt, fordi den er nem at håndtere.",
-     "simpleTitle": "Kompakt og praktisk design",
+    "simple and easy to use": {
+     "sentimentAnalysis": "Det enkle design gør rengøring af pickupnålen nem og bekvem.",
+     "simpleTitle": "Enkel og nem at bruge",
      "bias": "positive",
-     "key": "design",
-     "groupId": "cc634fd5-b675-48a9-984a-beb33a557b6d"
+     "key": "simple-use",
+     "groupId": "21b782a5-04f7-461d-ad5a-8712b5b0b9f2"
+    },
+    "compact and handy": {
+     "sentimentAnalysis": "Det lille format opleves som praktisk og nemt at håndtere.",
+     "simpleTitle": "Kompakt og handy",
+     "bias": "positive",
+     "key": "compact",
+     "groupId": "6f7b7d02-bdd2-430f-9a6d-735b748e44dd"
     }
    },
    "grouping": {
-    "5e8e306f-d62a-42d7-a901-c382a7a458d8": {
-     "title": "Rengøring af pickupnål",
-     "id": "5e8e306f-d62a-42d7-a901-c382a7a458d8",
+    "255a2462-1670-4096-ad67-61ac3aeb9fed": {
+     "title": "Rengøringseffektivitet",
+     "id": "255a2462-1670-4096-ad67-61ac3aeb9fed",
      "references": [
       "c8e9bba4-1ae9-4b4e-b183-534eed2fae02",
       "054243f7-3a0a-4cb1-b528-5ac757446ecb",
@@ -199,13 +206,21 @@
       "3cffe42e-4ea3-4e6c-8658-e50318a56986"
      ]
     },
-    "cc634fd5-b675-48a9-984a-beb33a557b6d": {
+    "6f7b7d02-bdd2-430f-9a6d-735b748e44dd": {
      "title": "Størrelse og håndtering",
-     "id": "cc634fd5-b675-48a9-984a-beb33a557b6d",
+     "id": "6f7b7d02-bdd2-430f-9a6d-735b748e44dd",
      "references": [
       "66830ac9-9441-47bd-8db5-6a136b54b294",
       "1dbfc9ac-b562-4160-85f9-0a5e8050b833",
       "33dc398a-0f2b-4064-9de5-1b8ab067100a"
+     ]
+    },
+    "21b782a5-04f7-461d-ad5a-8712b5b0b9f2": {
+     "title": "Brugervenlighed",
+     "id": "21b782a5-04f7-461d-ad5a-8712b5b0b9f2",
+     "references": [
+      "054243f7-3a0a-4cb1-b528-5ac757446ecb",
+      "ac201637-5fbe-4634-8e02-80171f62d845"
      ]
     }
    },

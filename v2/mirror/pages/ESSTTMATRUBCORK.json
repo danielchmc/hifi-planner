@@ -80,7 +80,7 @@
     "productCode": "ESSTTMATRUBCORKBK",
     "ean": "5706957021710",
     "priceDetails": {
-     "priceValueId": 1049534,
+     "priceValueId": 1301215,
      "price": 199,
      "priceFormatted": "199,-",
      "salesUnit": "stk",
@@ -133,8 +133,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
-     "availableQuantity": 233,
+     "numberOfStoresExperience": 18,
+     "availableQuantity": 144,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -157,17 +157,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -183,51 +179,73 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denne slipmat fungerer godt som en opgradering til pladespilleren og giver effektiv dæmpning samt en mere solid og punchy lyd. Måtten kan reducere statisk støj og give en varmere, tungere gengivelse. Den antistatiske ydeevne er dog blandet, da nogle plader bliver mærkbart statiske ved første afspilning.",
+   "summary": "ESSTTMATRUBCORK betragtes generelt som en effektiv og veludført plademåtte, der forbedrer dæmpningen og kan reducere statisk støj. Måtten kan give lyden mere tyngde og fylde, men den antistatiske effekt er ikke helt konsekvent, og nye plader kan nogle gange blive mere statiske, indtil de er rengjort. Samlet set anbefales måtten varmt til forbedring af et pladespiller-setup.",
    "headlines": {
     "effective damping": {
-     "sentimentAnalysis": "Slipmatten roses for effektiv dæmpning af vibrationer og uønsket resonans.",
+     "sentimentAnalysis": "Måtten roses for effektivt at dæmpe vibrationer.",
      "simpleTitle": "Effektiv dæmpning",
      "bias": "positive",
      "key": "damping",
-     "groupId": "7fcabc1a-5b6d-4b15-8780-276482bc11e0"
+     "groupId": "f6a2dba6-700e-47df-8808-7d25be3e34e5"
     },
-    "incomplete antistatic protection": {
-     "sentimentAnalysis": "Den antistatiske ydeevne kritiseres for at være ufuldstændig, da statisk elektricitet bliver tilbage eller opstår ved første afspilning.",
-     "simpleTitle": "Ufuldstændig antistatisk beskyttelse",
+    "heavier, fuller sound": {
+     "sentimentAnalysis": "Måtten forbindes med en mere fyldig og tung lydgengivelse.",
+     "simpleTitle": "Tungere og fyldigere lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "ad2ea279-ec1d-4897-85d6-fd8ba4065526"
+    },
+    "reduced static noise": {
+     "sentimentAnalysis": "Måtten kan reducere statisk støj, selv om effekten varierer efter plade og rengøring.",
+     "simpleTitle": "Mindre statisk støj",
+     "bias": "positive",
+     "key": "static-noise",
+     "groupId": "3f048cf1-9221-4e70-8606-b94414ebfb8d"
+    },
+    "antistatic performance is inconsistent": {
+     "sentimentAnalysis": "Den antistatiske effekt er ikke helt pålidelig, og nogle plader bliver mere statiske før rengøring.",
+     "simpleTitle": "Ujævn antistatisk effekt",
      "bias": "negative",
-     "key": "antistatic",
-     "groupId": "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d"
+     "key": "static-noise",
+     "groupId": "3f048cf1-9221-4e70-8606-b94414ebfb8d"
     }
    },
    "grouping": {
-    "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d": {
-     "title": "Antistatisk ydeevne",
-     "id": "7b6cd851-69b2-4653-bcb0-e5dd2acaaf9d",
+    "3f048cf1-9221-4e70-8606-b94414ebfb8d": {
+     "title": "Statisk støj",
+     "id": "3f048cf1-9221-4e70-8606-b94414ebfb8d",
      "references": [
       "0eeec714-cdbf-49ea-9344-762695673a6e",
       "400e7e21-7537-4861-ac5a-96bd081a5012",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
     },
-    "7fcabc1a-5b6d-4b15-8780-276482bc11e0": {
+    "f6a2dba6-700e-47df-8808-7d25be3e34e5": {
      "title": "Dæmpning",
-     "id": "7fcabc1a-5b6d-4b15-8780-276482bc11e0",
+     "id": "f6a2dba6-700e-47df-8808-7d25be3e34e5",
      "references": [
       "c8b7f004-8281-4817-8b31-d5e30237526e",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
+    },
+    "ad2ea279-ec1d-4897-85d6-fd8ba4065526": {
+     "title": "Lydkvalitet",
+     "id": "ad2ea279-ec1d-4897-85d6-fd8ba4065526",
+     "references": [
+      "0eeec714-cdbf-49ea-9344-762695673a6e",
+      "400e7e21-7537-4861-ac5a-96bd081a5012"
+     ]
     }
    },
-   "rating": 4.8,
-   "count": 30,
+   "rating": 4.80645161290323,
+   "count": 31,
    "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 6,
-    "5": 24
+    "5": 25
    }
   },
   "brandName": "Essentials",

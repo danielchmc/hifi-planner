@@ -19,7 +19,7 @@
    "4cb90bf2-86db-4cf7-9fc1-10288fb1df3d",
    "e59e2fbc-408d-4575-b617-55c70c023d78"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 236770,
@@ -74,11 +74,10 @@
     "id": 240928,
     "displayName": "Sort",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
     "productCode": "ESSTTBRUSH2BK",
     "ean": "5706957017126",
     "priceDetails": {
-     "priceValueId": 831246,
+     "priceValueId": 1301122,
      "price": 149,
      "priceFormatted": "149,-",
      "salesUnit": "stk",
@@ -116,12 +115,11 @@
      "productCode": "ESSTTBRUSH2BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "availableQuantity": 17,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 22,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -144,61 +142,74 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSH2X er en praktisk og effektiv pladebørste, der hurtigt fjerner støv og hjælper med at holde vinyl ren før afspilning. De fine børster og fløjlsstriben virker skånsomme og passer også til ældre pladesamlinger, så en varm og knitre-fattig lytteoplevelse kan begynde. Enkelte detaljer i design og håndtering kan forbedres, men den samlede funktion og værdi er meget overbevisende.",
+   "summary": "ESSTTBRUSH2X er en særdeles effektiv vinylbørste med varm, betryggende funktionalitet og stærk støvfjernelse. Børsten er enkel at bruge, pålidelig og sikker til regelmæssig pladepleje, mens det gennemtænkte design med to rækker børster og en fløjlsstribe roses til ældre samlinger. Enkelte bekymringer handler om den uhåndterlige form, metallåget til vægmontering, vanskelig rengøring og enkelte meldinger om ridser, men den samlede vurdering er energisk, positiv og begejstret.",
    "headlines": {
-    "quickly removes dust from records": {
-     "sentimentAnalysis": "Børsten roses for at fjerne støv direkte og grundigt fra plader.",
-     "simpleTitle": "Fjerner hurtigt støv fra plader",
+    "removes dust effectively": {
+     "sentimentAnalysis": "Børsten fjerner støv hurtigt og grundigt og gør regelmæssig pladepleje nem.",
+     "simpleTitle": "Fjerner støv effektivt",
      "bias": "positive",
-     "key": "dust-removal",
-     "groupId": "fbe1df06-4cfe-4188-a686-11402680142a"
+     "key": "cleaning",
+     "groupId": "0a1de63c-4f8c-498c-ac25-ec1abc107007"
     },
-    "gentle and suitable for vinyl care": {
-     "sentimentAnalysis": "Børsten anses for sikker til vinyl og nyttig til regelmæssig pladepleje.",
-     "simpleTitle": "Skånsom og velegnet til vinylpleje",
+    "simple and functional to use": {
+     "sentimentAnalysis": "Det enkle design udfører opgaven uden unødvendig kompleksitet.",
+     "simpleTitle": "Enkel og funktionel at bruge",
      "bias": "positive",
-     "key": "vinyl-care",
-     "groupId": "fbe1df06-4cfe-4188-a686-11402680142a"
+     "key": "usability",
+     "groupId": "70448756-3752-41b2-94af-2abbe9cba87a"
     },
-    "two-row bristles and velvet strip work well": {
-     "sentimentAnalysis": "Børstens konstruktion vurderes som effektiv, fordi børsterne og fløjlen udfører deres rengøringsopgave.",
-     "simpleTitle": "To rækker børster og fløjlsstribe fungerer godt",
+    "useful for regular vinyl maintenance": {
+     "sentimentAnalysis": "Børsten opfattes som en pålidelig del af den daglige vinylpleje, også til ældre samlinger.",
+     "simpleTitle": "God til regelmæssig vinylpleje",
      "bias": "positive",
-     "key": "brush-effectiveness",
-     "groupId": "5d99970b-ee35-4c0a-afce-381912883ec7"
+     "key": "cleaning",
+     "groupId": "0a1de63c-4f8c-498c-ac25-ec1abc107007"
+    },
+    "handling and lid design can be awkward": {
+     "sentimentAnalysis": "Nogle tilbagemeldinger finder børsten eller metallågets konstruktion uhåndterlig trods acceptabel funktion.",
+     "simpleTitle": "Håndtering og lågdesign kan være uhåndterligt",
+     "bias": "negative",
+     "key": "usability",
+     "groupId": "70448756-3752-41b2-94af-2abbe9cba87a"
     }
    },
    "grouping": {
-    "fbe1df06-4cfe-4188-a686-11402680142a": {
-     "title": "Støvfjernelse og rengøring",
-     "id": "fbe1df06-4cfe-4188-a686-11402680142a",
+    "0a1de63c-4f8c-498c-ac25-ec1abc107007": {
+     "title": "Rengøringseffekt",
+     "id": "0a1de63c-4f8c-498c-ac25-ec1abc107007",
      "references": [
       "6a7f460a-5b49-47ce-9b6e-fce3ddefc874",
       "f7fd5359-cbac-44bc-bf36-978da594c3bd",
-      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0",
       "3e6cb399-db00-4ff5-976e-7c7d005d438b",
       "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
       "093f9726-d462-43da-8535-54172da5b42a",
-      "eabec193-0600-41d5-9881-d1772cf28e62"
+      "eabec193-0600-41d5-9881-d1772cf28e62",
+      "a753d7c3-7979-4c1c-93cc-d5168f82ce87",
+      "2c454316-9556-45bc-bfb1-e9b4a127364c",
+      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0"
      ]
     },
-    "5d99970b-ee35-4c0a-afce-381912883ec7": {
-     "title": "Børstedesign og konstruktion",
-     "id": "5d99970b-ee35-4c0a-afce-381912883ec7",
+    "70448756-3752-41b2-94af-2abbe9cba87a": {
+     "title": "Brugervenlighed",
+     "id": "70448756-3752-41b2-94af-2abbe9cba87a",
      "references": [
-      "f7fd5359-cbac-44bc-bf36-978da594c3bd",
-      "6108745d-c44f-4f45-b3e4-01379ba7bc0c"
+      "43445785-face-4539-aa78-da9eae0c662b",
+      "07535321-69b3-420d-9f41-1df70556e77f",
+      "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
+      "d512d611-f7bc-4e45-87b1-0a9a853121f6",
+      "61dbe3fc-fba9-410d-9761-2226d8067ee3",
+      "7ab86473-8560-4d3f-bee7-10a443e2b3e9"
      ]
     }
    },
-   "rating": 4.44444444444444,
-   "count": 99,
+   "rating": 4.44,
+   "count": 100,
    "reviewCount": 36,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 12,
-    "4": 23,
+    "4": 24,
     "5": 62
    }
   },

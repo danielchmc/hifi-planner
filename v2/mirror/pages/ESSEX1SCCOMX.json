@@ -119,13 +119,14 @@
     "productCode": "ESSEX1SCCOM250",
     "ean": "5706957016563",
     "priceDetails": {
-     "priceValueId": 1168466,
+     "priceValueId": 1300555,
      "price": 2799,
      "priceFormatted": "2.799,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 2799
+     "unitPrice": 2799,
+     "unitPriceBefore": 2239
     },
     "techSpecs": [
      {
@@ -174,8 +175,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
-     "availableQuantity": 225,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 223,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -200,13 +201,14 @@
     "productCode": "ESSEX1SCCOM350",
     "ean": "5706957016570",
     "priceDetails": {
-     "priceValueId": 1168467,
+     "priceValueId": 1300566,
      "price": 3199,
      "priceFormatted": "3.199,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 3199
+     "unitPrice": 3199,
+     "unitPriceBefore": 2559
     },
     "techSpecs": [
      {
@@ -255,8 +257,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
-     "availableQuantity": 110,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 104,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -280,48 +282,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse højttalerkabler roses bredt for en varmere, renere, mere detaljeret og mere medrivende lyd, som ofte får anlægget til at føles som en markant opgradering. Den solide konstruktion, det flotte design og den nemme tilslutning gør dem endnu mere attraktive, mens prisen generelt anses for rimelig i gode anlæg. Enkelte anmeldelser nævner dog, at kablerne kan være overdimensionerede til visse anlæg, kræver en kort tilspilningsperiode eller har ujævn finish på bananstikkene.",
+   "summary": "ESSEX1SCCOMX leverer en varm, fyldig og medrivende opgradering med tydeligere detaljer, kraftigere bas og et mere åbent lydbillede i mange højttalersystemer. Solid konstruktion, flot finish og nem tilslutning understøtter den eksklusive oplevelse, selv om enkelte synes, at kablet er overdimensioneret til mere beskedne anlæg. En kort tilspilningsperiode kan være nødvendig, før bas og detaljer når deres fulde niveau, og en anmeldelse kritiserer bananstikkenes udførelse.",
    "headlines": {
     "warmer, clearer and more detailed sound": {
-     "sentimentAnalysis": "Kablerne forbindes gentagne gange med varmere klang, renere diskant, kraftigere bas og flere detaljer.",
+     "sentimentAnalysis": "Kablet roses bredt for at tilføre varme, klarhed, detaljer og en mere åben gengivelse.",
      "simpleTitle": "Varmere, klarere og mere detaljeret lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "3300a1d5-b855-4f96-abb7-8f4b2f9a506c"
-    },
-    "a major upgrade over standard cables": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver kablerne som en forvandling af anlægget, der afslører mere af højttalernes potentiale og næsten giver indtryk af et nyt anlæg.",
-     "simpleTitle": "En markant opgradering i forhold til standardkabler",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "3300a1d5-b855-4f96-abb7-8f4b2f9a506c"
+     "groupId": "dfb9829c-c4cd-47b1-b3b7-970eca84a68e"
     },
     "robust and attractive construction": {
-     "sentimentAnalysis": "Det fysiske design opfattes generelt som solidt, holdbart og flot.",
-     "simpleTitle": "Robust og attraktiv konstruktion",
+     "sentimentAnalysis": "Anmeldelserne beskriver ofte kablerne som solide, velkonstruerede og visuelt flotte.",
+     "simpleTitle": "Robust og flot konstruktion",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "d4c75bd6-f5e7-4fa5-bf19-8fbb5bf3eb3a"
+     "key": "build-design",
+     "groupId": "79896234-7c64-40ed-833d-e2e73a8c5ad6"
     },
-    "may be excessive for modest systems": {
-     "sentimentAnalysis": "To anmeldelser vurderer kablerne som noget overdimensionerede i forhold til det tilhørende udstyr.",
-     "simpleTitle": "Kan være overdimensioneret til mindre anlæg",
-     "bias": "negative",
-     "key": "compatibility",
-     "groupId": "a420e287-c8e3-46ae-8825-8b37f5eb5c66"
+    "excellent value for capable systems": {
+     "sentimentAnalysis": "Kablet betragtes som en god investering, især sammen med en kompetent forstærker og gode højttalere.",
+     "simpleTitle": "Fremragende værdi i gode anlæg",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "9cae28e5-63a2-4478-8ce0-0f6514c6eb7b"
     },
-    "banana-plug finishing can disappoint": {
-     "sentimentAnalysis": "Selvom kablerne generelt anses for velbyggede, er der bekymring over dårlig montering af bananstikkene og begrænset forbedring i forhold til eksisterende kabler.",
-     "simpleTitle": "Finishen på bananstikkene kan skuffe",
+    "more bass after burn-in": {
+     "sentimentAnalysis": "Den indledende basgengivelse kan virke svag, men en fyldigere bas kan komme efter en kort tilspilningsperiode.",
+     "simpleTitle": "Mere bas efter tilspilning",
      "bias": "negative",
-     "key": "build-quality",
-     "groupId": "d4c75bd6-f5e7-4fa5-bf19-8fbb5bf3eb3a"
+     "key": "sound-quality",
+     "groupId": "dfb9829c-c4cd-47b1-b3b7-970eca84a68e"
+    },
+    "banana-plug finish disappoints": {
+     "sentimentAnalysis": "De fleste kommentarer om konstruktionen er positive, men bananstikkene kritiseres for mangelfuld udførelse.",
+     "simpleTitle": "Skuffende udførelse af bananstik",
+     "bias": "negative",
+     "key": "build-design",
+     "groupId": "79896234-7c64-40ed-833d-e2e73a8c5ad6"
+    },
+    "potentially excessive for modest setups": {
+     "sentimentAnalysis": "En mindretalsopfattelse finder kablet mere ambitiøst end nødvendigt til det nuværende udstyr.",
+     "simpleTitle": "Muligvis overdimensioneret til enklere anlæg",
+     "bias": "negative",
+     "key": "value",
+     "groupId": "9cae28e5-63a2-4478-8ce0-0f6514c6eb7b"
     }
    },
    "grouping": {
-    "3300a1d5-b855-4f96-abb7-8f4b2f9a506c": {
+    "dfb9829c-c4cd-47b1-b3b7-970eca84a68e": {
      "title": "Lydkvalitet",
-     "id": "3300a1d5-b855-4f96-abb7-8f4b2f9a506c",
+     "id": "dfb9829c-c4cd-47b1-b3b7-970eca84a68e",
      "references": [
       "f4cf36d9-0141-40f2-864e-87c39018312a",
       "f25152f9-ea00-4e5b-8588-cb1e1da29248",
@@ -329,26 +338,22 @@
       "40015eb1-8570-4537-86df-f9b944d8d8db",
       "8b087a4c-db3d-47a3-a7f8-d1f49995cbad",
       "2dfb54a9-2489-4e65-a977-710656e6747f",
-      "50509927-f8bb-4d7a-a7dd-99486a932d83",
-      "e1184e2e-6733-40f5-b323-a10cc745dd10",
       "c87a56c3-fc82-4985-a5d8-985479081c77",
+      "e1184e2e-6733-40f5-b323-a10cc745dd10",
       "37b08c2c-7e1e-45b9-aa9b-14f66bba1204",
-      "d8fd67e3-d416-4617-a1b7-10da90b9a96c",
-      "d0b15228-64b8-4576-a7d1-17df324ee14f",
-      "b9ec1d09-fd12-4288-b38a-54128dd1c271",
       "9d53d240-807b-4d51-aaee-89ae961e9a8c",
       "65793db2-0e89-4904-9151-0796e986ca39",
       "8bbb7d29-ed40-4182-8ec9-ad850d307a12",
-      "7dfa0108-44a1-4137-9590-74edc5337364",
+      "b9ec1d09-fd12-4288-b38a-54128dd1c271",
       "8ff6434b-9d20-4081-9023-91259d9e6a28"
      ]
     },
-    "d4c75bd6-f5e7-4fa5-bf19-8fbb5bf3eb3a": {
+    "79896234-7c64-40ed-833d-e2e73a8c5ad6": {
      "title": "Byggekvalitet og design",
-     "id": "d4c75bd6-f5e7-4fa5-bf19-8fbb5bf3eb3a",
+     "id": "79896234-7c64-40ed-833d-e2e73a8c5ad6",
      "references": [
-      "e9546dca-fa65-4850-93fb-b206f5464cc0",
       "b2b32798-a802-441f-b7ad-c5db61b0567f",
+      "e9546dca-fa65-4850-93fb-b206f5464cc0",
       "2dfb54a9-2489-4e65-a977-710656e6747f",
       "c87a56c3-fc82-4985-a5d8-985479081c77",
       "d8fd67e3-d416-4617-a1b7-10da90b9a96c",
@@ -358,29 +363,29 @@
       "7dfa0108-44a1-4137-9590-74edc5337364"
      ]
     },
-    "a420e287-c8e3-46ae-8825-8b37f5eb5c66": {
-     "title": "Systemkompatibilitet",
-     "id": "a420e287-c8e3-46ae-8825-8b37f5eb5c66",
+    "9cae28e5-63a2-4478-8ce0-0f6514c6eb7b": {
+     "title": "Værdi for pengene",
+     "id": "9cae28e5-63a2-4478-8ce0-0f6514c6eb7b",
      "references": [
-      "f4cf36d9-0141-40f2-864e-87c39018312a",
-      "8dad05d4-feab-4378-b185-35911d39112a",
       "e9546dca-fa65-4850-93fb-b206f5464cc0",
-      "8c2bf83c-899d-4932-8fd7-2e45106998a5",
-      "8bbb7d29-ed40-4182-8ec9-ad850d307a12",
-      "7dfa0108-44a1-4137-9590-74edc5337364",
-      "5b878e8b-5bc6-45be-b81d-c59b3a97a932"
+      "e1184e2e-6733-40f5-b323-a10cc745dd10",
+      "5b878e8b-5bc6-45be-b81d-c59b3a97a932",
+      "d0b15228-64b8-4576-a7d1-17df324ee14f",
+      "9d53d240-807b-4d51-aaee-89ae961e9a8c",
+      "65793db2-0e89-4904-9151-0796e986ca39",
+      "37b08c2c-7e1e-45b9-aa9b-14f66bba1204"
      ]
     }
    },
-   "rating": 4.82608695652174,
-   "count": 69,
-   "reviewCount": 33,
+   "rating": 4.82857142857143,
+   "count": 70,
+   "reviewCount": 34,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 6,
-    "5": 61
+    "5": 62
    }
   },
   "brandName": "Essentials",

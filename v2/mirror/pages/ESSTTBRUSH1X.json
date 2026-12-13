@@ -80,7 +80,7 @@
     "productCode": "ESSTTBRUSH1BK",
     "ean": "5706957017119",
     "priceDetails": {
-     "priceValueId": 844351,
+     "priceValueId": 1301111,
      "price": 99,
      "priceFormatted": "99,-",
      "salesUnit": "stk",
@@ -120,7 +120,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
+     "numberOfStoresExperience": 11,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -145,39 +145,47 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En praktisk og veldesignet børste, der gør vinylpleje enkel og effektiv. Støvfjernelsen er pålidelig og giver en varm fornemmelse af klassisk pladepleje, mens afspilningen forbliver ren og kontant. Det kompakte format og den enkle betjening gør børsten til et lille, medrivende must-have til velholdte plader.",
+   "summary": "ESSTTBRUSH1X er en enkel og pålidelig børste til vinylpleje, som fjerner støv og hjælper med at aflade statisk elektricitet fra plader. Det kompakte og praktiske design gør den daglige pladepleje nem, mens værdien virker god til den rimelige pris. Vinylafspilningen får en renere, varmere, mere slagkraftig og mere omsluttende gengivelse, selv om forventningerne bør være moderate til så enkelt et tilbehør.",
    "headlines": {
-    "effective dust removal": {
-     "sentimentAnalysis": "Børsten beskrives konsekvent som god til kerneopgaven, nemlig at fjerne støv fra plader og understøtte vinylpleje.",
-     "simpleTitle": "Effektiv støvfjernelse",
-     "bias": "positive",
-     "key": "dust_cleaning",
-     "groupId": "6ceff143-6432-480a-b498-1b85f2ae4dde"
+    "basic function meets expectations": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en pålidelig funktion, men formuleringerne tyder på et enkelt produkt, der blot leverer det forventede grundresultat.",
+     "simpleTitle": "Grundfunktionen lever op til forventningerne",
+     "bias": "meh",
+     "key": "cleaning",
+     "groupId": "74c2145d-df84-4f8d-8e5f-d09887dc2c14"
     },
-    "compact and convenient handling": {
-     "sentimentAnalysis": "Det lille, håndterbare format og det enkle design gør børsten praktisk at bruge.",
-     "simpleTitle": "Kompakt og praktisk håndtering",
+    "effectively removes dust from records": {
+     "sentimentAnalysis": "Børsten roses for at fjerne støv og holde vinylplader rene, og afladning af statisk elektricitet fremhæves også positivt.",
+     "simpleTitle": "Fjerner effektivt støv fra plader",
      "bias": "positive",
-     "key": "ease_of_use",
-     "groupId": "8a47157c-7f39-486a-bae8-4ca097d29e0f"
+     "key": "cleaning",
+     "groupId": "74c2145d-df84-4f8d-8e5f-d09887dc2c14"
+    },
+    "compact and convenient to handle": {
+     "sentimentAnalysis": "Det kompakte format og den enkle håndtering fremhæves gentagne gange som praktisk til den daglige pladepleje.",
+     "simpleTitle": "Kompakt og nem at håndtere",
+     "bias": "positive",
+     "key": "usability",
+     "groupId": "4845da93-b62e-442a-bf9a-18b37b5eab18"
     }
    },
    "grouping": {
-    "6ceff143-6432-480a-b498-1b85f2ae4dde": {
-     "title": "Støvfjernelse",
-     "id": "6ceff143-6432-480a-b498-1b85f2ae4dde",
+    "74c2145d-df84-4f8d-8e5f-d09887dc2c14": {
+     "title": "Rengøringsevne",
+     "id": "74c2145d-df84-4f8d-8e5f-d09887dc2c14",
      "references": [
       "f3983641-2c63-4a0b-8ba4-1341da4cda27",
       "46b4ff88-0bb9-438b-96c0-0ac0915b9edd",
       "01008835-f63b-4e41-a789-b8e05cc3d009",
       "8305551b-aad0-4282-902e-bdd2d0d2f5f6",
-      "010d5574-ae42-4c33-864b-0fd7b882256c",
-      "30258252-0886-448a-9890-8fa44f9a0087"
+      "30258252-0886-448a-9890-8fa44f9a0087",
+      "c1393ff7-580f-4033-b765-b22445837347",
+      "6cb8cba7-adc8-487b-8e6f-31e462626bef"
      ]
     },
-    "8a47157c-7f39-486a-bae8-4ca097d29e0f": {
-     "title": "Brugervenlighed",
-     "id": "8a47157c-7f39-486a-bae8-4ca097d29e0f",
+    "4845da93-b62e-442a-bf9a-18b37b5eab18": {
+     "title": "Brugervenlighed og størrelse",
+     "id": "4845da93-b62e-442a-bf9a-18b37b5eab18",
      "references": [
       "1b454edb-ae55-4aa3-9382-f05c067bd69c",
       "7521af39-d3e5-4faf-9208-46ee0f5984f2",
