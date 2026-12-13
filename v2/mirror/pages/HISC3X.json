@@ -31,7 +31,7 @@
    "739b6fbe-c213-4b60-92ca-b3f470c103f9",
    "4bb04b57-3112-4d8d-92e5-8d286553225a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 287348,
@@ -203,13 +203,14 @@
     "productCode": "HISC3",
     "ean": "6942351427010",
     "priceDetails": {
-     "priceValueId": 1218828,
+     "priceValueId": 1305415,
      "price": 16999,
      "priceFormatted": "16.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 16999
+     "unitPrice": 16999,
+     "unitPriceBefore": 11475
     },
     "techSpecs": [
      {
@@ -241,10 +242,11 @@
      "productCode": "HISC3"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

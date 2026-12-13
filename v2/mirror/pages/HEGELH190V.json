@@ -222,7 +222,7 @@
     "productCode": "HEGELH190VWH",
     "ean": "051497340292",
     "priceDetails": {
-     "priceValueId": 1211962,
+     "priceValueId": 1304585,
      "price": 29999,
      "priceFormatted": "29.999,-",
      "salesUnit": "stk",
@@ -267,7 +267,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
+     "numberOfStoresExperience": 5,
      "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -321,41 +321,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Hegel H190V roses bredt for sin klare, detaljerede og meget musikalske lyd, der kombinerer en neutral, åben gengivelse med en slagkraftig, kontrolleret bas og stærk forstærkereffekt. Instrumentadskillelse, vokaler og krævende højttalere håndteres sikkert, mens indspilninger gengives med imponerende præcision. Forstærkeren anses for at give fremragende værdi trods den høje pris, selv om bassen kan kræve lidt volumen, og én anmeldelse nævner en konflikt med den infrarøde styring.",
+   "summary": "Hegel H190V leverer en imponerende, klar og meget detaljeret lyd med en rummelig og åben præsentation, god instrumentadskillelse og overbevisende gengivelse af sangstemmer. Forstærkeren kombinerer en stram, slagkraftig og præcis bas med rigelig effekt og driver selv krævende højttalere sikkert, samtidig med at indspilningernes karakter træder tydeligt frem. Det fremragende forhold mellem pris og ydelse bliver værdsat, selv om den afslørende gengivelse kan blotlægge dårlige indspilninger, og bassen nogle gange kræver lidt volumen for at komme helt frem.",
    "headlines": {
-    "open, neutral and immersive presentation": {
-     "sentimentAnalysis": "Gengivelsen beskrives som dimensionel, neutral, åben, luftig og bred.",
-     "simpleTitle": "Åben, neutral og medrivende gengivelse",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, detaljerede, neutrale og rummelige gengivelse.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
-     "key": "open-neutral-presentation",
-     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
+     "key": "sound_quality",
+     "groupId": "03c0c60e-06a8-4964-8c0a-d65cb7c4aba9"
     },
-    "clear, detailed and well-separated sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den rene, detaljerede gengivelse, den gode instrumentadskillelse og de klare vokaler.",
-     "simpleTitle": "Klar, detaljeret lyd med god instrumentadskillelse",
+    "tight, punchy bass and ample power": {
+     "sentimentAnalysis": "Forstærkeren beskrives som kraftfuld og slagkraftig og kan drive krævende højttalere med autoritet.",
+     "simpleTitle": "Stram, slagkraftig bas og rigelig effekt",
      "bias": "positive",
-     "key": "clear-detailed-sound",
-     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
+     "key": "power",
+     "groupId": "183204b1-bdad-484d-9393-58c8d0f50c02"
     },
-    "punchy and controlled bass": {
-     "sentimentAnalysis": "Forstærkeren roses for sin fyldige, stramme og slagkraftige bas, også ved lavere lydstyrke.",
-     "simpleTitle": "Slagkraftig og kontrolleret bas",
+    "strong separation and revealing presentation": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver præcis instrumentadskillelse og evnen til at afsløre kvaliteten af indspilninger.",
+     "simpleTitle": "God separation og afslørende gengivelse",
      "bias": "positive",
-     "key": "punchy-bass",
-     "groupId": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba"
+     "key": "sound_quality",
+     "groupId": "03c0c60e-06a8-4964-8c0a-d65cb7c4aba9"
     },
-    "excellent value despite the high price": {
-     "sentimentAnalysis": "Forstærkeren anses for pengene værd trods den relativt høje pris og særligt stærk på pris/ydelse.",
-     "simpleTitle": "Fremragende værdi trods den høje pris",
+    "bass can need some volume to fully emerge": {
+     "sentimentAnalysis": "En anmeldelse bemærker, at bassen kræver lidt volumen, mens en anden roser den kraftige bas selv ved lavere niveauer.",
+     "simpleTitle": "Bassen kan kræve lidt volumen for at komme frem",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "03c0c60e-06a8-4964-8c0a-d65cb7c4aba9"
+    },
+    "excellent value for the performance": {
+     "sentimentAnalysis": "Forstærkeren anses for pengene værd trods den relativt høje pris og udmærker sig især på pris i forhold til ydelse.",
+     "simpleTitle": "Fremragende pris i forhold til ydelse",
      "bias": "positive",
-     "key": "excellent-value",
-     "groupId": "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a"
+     "key": "price_value",
+     "groupId": "e9860817-00ac-4917-8b54-62adc78c0ce3"
     }
    },
    "grouping": {
-    "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba": {
+    "03c0c60e-06a8-4964-8c0a-d65cb7c4aba9": {
      "title": "Lydkvalitet",
-     "id": "77c63c16-0de8-4baa-9f82-22cb9fb0b2ba",
+     "id": "03c0c60e-06a8-4964-8c0a-d65cb7c4aba9",
      "references": [
       "4dbc6f9d-cba3-4874-82b7-3b24e95f8894",
       "c64dd4d9-95e4-4a95-9a81-01eb5cd4101c",
@@ -366,9 +373,19 @@
       "78d82cef-4d9e-4c90-8edd-929f9efdc92e"
      ]
     },
-    "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a": {
-     "title": "Værdi for pengene",
-     "id": "b13efd2a-964d-4dd6-8528-6fd51ff8ea9a",
+    "183204b1-bdad-484d-9393-58c8d0f50c02": {
+     "title": "Effekt og forstærkning",
+     "id": "183204b1-bdad-484d-9393-58c8d0f50c02",
+     "references": [
+      "c64dd4d9-95e4-4a95-9a81-01eb5cd4101c",
+      "4dbc6f9d-cba3-4874-82b7-3b24e95f8894",
+      "6506f82f-9b02-417d-b451-918a50bcfcda",
+      "4b00b6b6-e370-435c-a52d-80f959aef3fd"
+     ]
+    },
+    "e9860817-00ac-4917-8b54-62adc78c0ce3": {
+     "title": "Pris og værdi",
+     "id": "e9860817-00ac-4917-8b54-62adc78c0ce3",
      "references": [
       "7106affe-d767-4d6b-ab17-15504655d95f",
       "0764d389-726f-488d-bd93-98e5eb53a958"

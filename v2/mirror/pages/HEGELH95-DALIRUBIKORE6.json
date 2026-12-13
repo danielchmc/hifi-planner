@@ -21,7 +21,7 @@
    "f33d4822-d497-42ac-92df-2327c320f969",
    "f3cac274-1fb1-4256-892d-03c6b8b43e02"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 270494,
@@ -264,7 +264,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 11,
+        "availableQuantity": 9,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.999,-",
@@ -294,11 +294,10 @@
         "productCode": "DALIRUBIKORE6HGMA"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 2-4 hverdage",
+        "description": "Forventes på lager lørdag den 23. januar",
+        "deliveryDate": "2027-01-23T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 4,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "39.998,-",
        "priceRaw": 19999,
@@ -320,7 +319,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 16,
+        "availableQuantity": 12,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -343,7 +342,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 12,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -366,7 +365,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 4,
+        "availableQuantity": 6,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -381,8 +380,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager lørdag den 23. januar",
+    "deliveryDate": "2027-01-23T00:00:00Z",
     "canBuyOnline": true,
     "numberOfStoresExperiencePartly": 2
    }

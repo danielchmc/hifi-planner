@@ -32,7 +32,7 @@
    "0b97ad46-8672-4b35-b269-8664e0ead765",
    "dcf817ff-81da-4488-9fde-42dabf84e40d"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 287351,
@@ -238,13 +238,14 @@
     "productCode": "HISPT1UST",
     "ean": "6942351423012",
     "priceDetails": {
-     "priceValueId": 1160333,
+     "priceValueId": 1305485,
      "price": 22999,
      "priceFormatted": "22.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 22999
+     "unitPrice": 22999,
+     "unitPriceBefore": 13187
     },
     "techSpecs": [
      {
@@ -276,10 +277,11 @@
      "productCode": "HISPT1UST"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

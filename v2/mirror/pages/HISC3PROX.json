@@ -33,7 +33,7 @@
    "c8ebadc7-567e-4661-a1c5-b62d585128ff",
    "e509a6f9-deb7-49aa-9144-48364985a338"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 293910,
@@ -240,7 +240,7 @@
     "productCode": "HISC3PRO",
     "ean": "6942351441429",
     "priceDetails": {
-     "priceValueId": 1191896,
+     "priceValueId": 1305422,
      "price": 18999,
      "priceFormatted": "18.999,-",
      "salesUnit": "stk",
@@ -248,17 +248,6 @@
      "salesQuantity": 1,
      "unitPrice": 18999
     },
-    "ribbons": [
-     {
-      "text": "Nyhed",
-      "ribbonType": "new",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -283,10 +272,11 @@
      "productCode": "HISC3PRO"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

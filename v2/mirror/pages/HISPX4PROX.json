@@ -34,7 +34,7 @@
    "1137bc16-d5e7-4dca-b990-2cc18c3a0511",
    "a8dcfae2-6042-45e5-a0fa-b57e1e46efb6"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 293908,
@@ -235,7 +235,7 @@
     "productCode": "HISPX4PRO",
     "ean": "6942351440255",
     "priceDetails": {
-     "priceValueId": 1191925,
+     "priceValueId": 1305508,
      "price": 26999,
      "priceFormatted": "26.999,-",
      "salesUnit": "stk",
@@ -243,17 +243,6 @@
      "salesQuantity": 1,
      "unitPrice": 26999
     },
-    "ribbons": [
-     {
-      "text": "Nyhed",
-      "ribbonType": "new",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -278,10 +267,11 @@
      "productCode": "HISPX4PRO"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -30,7 +30,7 @@
    "2f7f6896-3f44-4e58-943e-401f805bf6cd",
    "4a9e41f1-dda3-4061-b1fe-f5495f662eec"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 287350,
@@ -227,13 +227,14 @@
     "productCode": "HISM2PRO",
     "ean": "6942351423036",
     "priceDetails": {
-     "priceValueId": 1160328,
+     "priceValueId": 1305476,
      "price": 10999,
      "priceFormatted": "10.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 10999
+     "unitPrice": 10999,
+     "unitPriceBefore": 6999
     },
     "techSpecs": [
      {
@@ -265,10 +266,11 @@
      "productCode": "HISM2PRO"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
