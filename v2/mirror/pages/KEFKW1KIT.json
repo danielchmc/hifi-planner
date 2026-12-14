@@ -92,13 +92,14 @@
     "productCode": "KEFKW1KITBK",
     "ean": "637203046650",
     "priceDetails": {
-     "priceValueId": 1094763,
+     "priceValueId": 1308277,
      "price": 1995,
      "priceFormatted": "1.995,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 1995
+     "unitPrice": 1995,
+     "unitPriceBefore": 1749
     },
     "techSpecs": [
      {
@@ -134,8 +135,8 @@
      "productCode": "KEFKW1KITBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "description": "Forventes på lager fredag den 15. januar",
+     "deliveryDate": "2027-01-15T00:00:00Z",
      "canBuyOnline": true,
      "inventoryStatusType": "notInStockAtpDate"
     },
@@ -200,34 +201,34 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Det trådløse KEF KW1-adaptersæt giver en varm, immersiv og ubesværet kabelfri subwooferopsætning. Installationen er enkel, forbindelsen er stabil, og systemet fungerer som forventet med kompatible KEF-subwoofere og højttalere. Bekvemmeligheden bliver værdsat højt, selv om prisen og én rapporteret leveringsforsinkelse dæmper den ellers begejstrede vurdering en smule.",
+   "summary": "KEF KW1KIT leverer en stabil trådløs forbindelse, enkel installation og pålidelig ydeevne. Kabelfri placering af subwooferen giver et ryddeligt setup og bevarer en kraftfuld, omsluttende bas. Den lidt høje pris opvejes af bekvemmeligheden og friheden i denne gennemtænkte løsning.",
    "headlines": {
-    "simple installation": {
+    "simple, fast installation": {
      "sentimentAnalysis": "Installationen beskrives gentagne gange som enkel, hurtig og problemfri.",
-     "simpleTitle": "Enkel installation",
+     "simpleTitle": "Enkel og hurtig installation",
      "bias": "positive",
-     "key": "simple-installation",
-     "groupId": "3095e0b1-9cd8-4da9-8530-87ec2ce7cdaf"
+     "key": "simple_installation",
+     "groupId": "4f41303b-bc4a-44d0-8ca8-513dc1cfd5ff"
     },
-    "reliable wireless connection": {
-     "sentimentAnalysis": "Adapteren beskrives konsekvent som velforbindende og driftssikker.",
-     "simpleTitle": "Stabil trådløs forbindelse",
+    "reliable wireless performance": {
+     "sentimentAnalysis": "Adapteren beskrives konsekvent som velfungerende med god forbindelse og pålidelig drift.",
+     "simpleTitle": "Pålidelig trådløs ydeevne",
      "bias": "positive",
-     "key": "reliable-wireless-connection",
-     "groupId": "47ad66d1-d947-47b3-83e3-e349bbbdd2b1"
+     "key": "reliable_wireless_performance",
+     "groupId": "4c0251da-be75-4f34-ac1e-5bc5e478d655"
     },
-    "flexible cable-free subwoofer placement": {
-     "sentimentAnalysis": "Trådløs drift gør det lettere at placere subwooferen frit uden forstyrrende kabler.",
-     "simpleTitle": "Fleksibel kabelfri subwooferplacering",
+    "clean, cable-free subwoofer placement": {
+     "sentimentAnalysis": "Den trådløse funktion værdsættes, fordi den fjerner unødvendige eller forstyrrende kabler og giver fleksibel placering af subwooferen.",
+     "simpleTitle": "Ren placering af subwoofer uden kabler",
      "bias": "positive",
-     "key": "flexible-cable-free-placement",
-     "groupId": "75101529-0db3-438f-a6e3-fc1e8a315b45"
+     "key": "cable_free_placement",
+     "groupId": "4c0251da-be75-4f34-ac1e-5bc5e478d655"
     }
    },
    "grouping": {
-    "3095e0b1-9cd8-4da9-8530-87ec2ce7cdaf": {
-     "title": "Installation og opsætning",
-     "id": "3095e0b1-9cd8-4da9-8530-87ec2ce7cdaf",
+    "4f41303b-bc4a-44d0-8ca8-513dc1cfd5ff": {
+     "title": "Installation",
+     "id": "4f41303b-bc4a-44d0-8ca8-513dc1cfd5ff",
      "references": [
       "2ee1ab35-dea9-47e5-ae22-6b1fa530c385",
       "b58e3536-d248-45e0-95b6-00ea0b8c65b7",
@@ -237,24 +238,15 @@
       "6c0d518f-d1d2-4150-b949-ccdc90430d9d"
      ]
     },
-    "47ad66d1-d947-47b3-83e3-e349bbbdd2b1": {
+    "4c0251da-be75-4f34-ac1e-5bc5e478d655": {
      "title": "Trådløs forbindelse",
-     "id": "47ad66d1-d947-47b3-83e3-e349bbbdd2b1",
+     "id": "4c0251da-be75-4f34-ac1e-5bc5e478d655",
      "references": [
       "b58e3536-d248-45e0-95b6-00ea0b8c65b7",
       "325378e8-cba6-42dc-b04c-710984eab3e0",
       "a270a5f7-a641-4f02-942b-ba709fb29fac",
       "6c0d518f-d1d2-4150-b949-ccdc90430d9d",
       "2e5868c2-5071-4703-8449-68a4193ec25f"
-     ]
-    },
-    "75101529-0db3-438f-a6e3-fc1e8a315b45": {
-     "title": "Kabelfri placering",
-     "id": "75101529-0db3-438f-a6e3-fc1e8a315b45",
-     "references": [
-      "325378e8-cba6-42dc-b04c-710984eab3e0",
-      "a270a5f7-a641-4f02-942b-ba709fb29fac",
-      "44652a3c-ed06-44e6-84a3-b5364a5ff598"
      ]
     }
    },

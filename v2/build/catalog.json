@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "source": "mirror/ (hifiklubben.dk) + tools/taxonomy.js",
  "categories": [
   {
@@ -31193,7 +31193,7 @@
     "da": "Gulvhøjtaler"
    },
    "cat": "/hojtalere/gulvhojtaler/",
-   "url": "/dali-epikore-11-gulvhoejtaler/daliepikore11hgma/",
+   "url": "/dali-epikore-11-gulvhoejtaler/daliepikore11hgwa/",
    "kind": "speaker",
    "scope": "diagram",
    "facets": {
@@ -52733,7 +52733,7 @@
      "SONYVPLXW5100ES"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "HITH231",
@@ -52783,7 +52783,7 @@
      "UNNUCM1"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "HSL9QX",
@@ -52890,7 +52890,7 @@
      "HISC3ULTRAMAXX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "IMGDM1100X",
@@ -52931,7 +52931,7 @@
      "IMGDM710S"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "IMGDM710S",
@@ -52975,7 +52975,7 @@
      "IMGDM1100X"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "IMGPAST164SWX",
@@ -53016,7 +53016,7 @@
      "SOUNDBOKS4BB4"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLBAR1000M2",
@@ -53085,7 +53085,7 @@
      "SENAMBEOSBPLUS"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLBAR1300M2",
@@ -53155,7 +53155,7 @@
      "SENAMBEOSOUNDBAR1"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLBAR500M2",
@@ -53223,7 +53223,7 @@
      "SENAMBEOSBMINI"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLBAR800M2",
@@ -53292,7 +53292,7 @@
      "SENAMBEOSBMINI"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLCOVEM1",
@@ -53353,10 +53353,11 @@
      "MARACTON3",
      "DENHOME150",
      "SONERA100SLBUNDLE",
-     "SONERA100SL"
+     "SONERA100SL",
+     "DENHOME150NV"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLCOVEP1",
@@ -53424,7 +53425,7 @@
      "BOA1G3"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLCOVEX1",
@@ -53441,7 +53442,9 @@
    "facets": {
     "active": true,
     "wireless": true,
-    "axis": "colour"
+    "axis": "colour",
+    "bt": true,
+    "wifi": true
    },
    "variants": [
     {
@@ -53475,18 +53478,43 @@
      }
     }
    ],
-   "specs": {},
+   "specs": {
+    "Højtaler type": "Trådløs højtaler",
+    "Frekvensområde (-6dB)": "45-20.000 Hz",
+    "Diskant størrelse": "1,25\"",
+    "Antal diskantenheder": "4x",
+    "Bas størrelse": "4,75\"",
+    "Antal basenheder": "2x",
+    "Vandtæt": "Nej",
+    "Streaming": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast",
+    "Indgang (andet)": "USB A",
+    "Trådløs overførsel": "Bluetooth-udgang, Wi-Fi",
+    "Kabinet type": "Passive Radiator",
+    "Fjernbetjening": "Nej",
+    "Radio type": "Internet radio",
+    "Integreret vægbeslag": "Nej",
+    "Stereo parring": "Ja",
+    "Bordstandere": "Nej",
+    "Spikes inkluderet": "Nej",
+    "Multirum": "Ja",
+    "Aftageligt strømkabel": "Ja",
+    "Bluetooth type": "5.3",
+    "Teknologier": "Roon Ready",
+    "Bluetooth technologi": "Auracast",
+    "Streaming services, musik": "Spotify, Tidal, Qobuz",
+    "Standby strømforbrug": "<2 watt"
+   },
    "rel": {
     "alt": [
+     "JBLCOVEM1",
      "DENHOME600",
      "BLSPULSE2I",
      "BLSP130",
      "SONERA300",
-     "SONFIVE",
-     "JBLCOVEM1"
+     "SONFIVE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVE680",
@@ -53530,7 +53558,7 @@
      "ean": "1200130033186",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680bk/",
      "img": "hk:07c0764e-8beb-4c5b-b315-2e4b3f67ebe7",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53545,7 +53573,7 @@
      "ean": "1200130033216",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680ch/",
      "img": "hk:08318650-f8a6-459f-8f52-d9af4e01f044",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53560,7 +53588,7 @@
      "ean": "1200130033193",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680bl/",
      "img": "hk:a79c1635-2e10-4f0c-b6a1-5d6ddec31d71",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53575,7 +53603,7 @@
      "ean": "1200130039829",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680or/",
      "img": "hk:d8c034c3-45da-4bed-9a5f-53676e746c55",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53590,7 +53618,7 @@
      "ean": "1200130039812",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680pur/",
      "img": "hk:81cd3ed7-ebfd-43ce-b4d9-1360afae584b",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53605,7 +53633,7 @@
      "ean": "1200130033209",
      "url": "/jbl-live-680nc-traadloest-headset/jbllive680wh/",
      "img": "hk:1da9d54f-f77c-401e-bd75-5d8b72ebc751",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,24",
       "Vægt emballage (kg)": "0,45",
@@ -53650,7 +53678,7 @@
      "MARMONITOR3ANC"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVE780",
@@ -53694,7 +53722,7 @@
      "ean": "1200130033469",
      "url": "/jbl-live-780nc-traadloest-headset/jbllive780bk/",
      "img": "hk:b28215e9-094d-4a32-b202-951ac5bb87bc",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,26",
       "Vægt emballage (kg)": "0,48",
@@ -53709,7 +53737,7 @@
      "ean": "1200130033483",
      "url": "/jbl-live-780nc-traadloest-headset/jbllive780bl/",
      "img": "hk:dccf6b7f-80c1-4c9b-b76a-58cbf9b874db",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,26",
       "Vægt emballage (kg)": "0,48",
@@ -53769,7 +53797,7 @@
      "ean": "1200130039119",
      "url": "/jbl-live-780nc-traadloest-headset/jbllive780pur/",
      "img": "hk:1be4ea5a-9384-46fc-8551-9d26b7b8dab8",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,26",
       "Vægt emballage (kg)": "0,48",
@@ -53815,7 +53843,7 @@
      "MARMONITOR3ANC"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVEBEAM4",
@@ -53890,7 +53918,7 @@
      "ean": "1200130035685",
      "url": "/jbl-live-beam-4-traadloese-in-ear-hoeretelefoner/jbllivebeam4si/",
      "img": "hk:3ce67c75-ab57-49bd-8714-618fa8174bda",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,09",
       "Vægt emballage (kg)": "0,24",
@@ -53920,7 +53948,7 @@
      "ean": "1200130040733",
      "url": "/jbl-live-beam-4-traadloese-in-ear-hoeretelefoner/jbllivebeam4gr/",
      "img": "hk:073c43ea-f131-4774-9c69-264d04c158df",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,09",
       "Vægt emballage (kg)": "0,24",
@@ -53982,7 +54010,7 @@
      "DENAHC10PL"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVEBUDS4",
@@ -54107,7 +54135,7 @@
      "DENAHC840NCW"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVEFLEX3",
@@ -54234,7 +54262,7 @@
      "SONYWF1000XM6"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLLIVEFLEX4",
@@ -54402,7 +54430,7 @@
      "SONYWFLC900"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLTOM3AVI",
@@ -54522,7 +54550,7 @@
      "BOHX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLTOURONEM3",
@@ -54643,7 +54671,7 @@
      "BOHX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "JBLTOURPRO3",
@@ -54756,7 +54784,7 @@
      "BO11X"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFB1WM",
@@ -54819,7 +54847,7 @@
      "ESSSTATIVWX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFCLINK800",
@@ -54864,7 +54892,7 @@
      "KEFCODAW"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFCODAW",
@@ -55029,7 +55057,7 @@
      "KEFKUBE12MIE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKC62",
@@ -55143,7 +55171,7 @@
      "KEFKW1RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKC92",
@@ -55240,7 +55268,7 @@
      "KEFKW2RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKUBE10MIE",
@@ -55324,7 +55352,7 @@
      "KEFKW2RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKUBE12MIE",
@@ -55409,7 +55437,7 @@
      "DENAVCX4800H"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKUBE15MIE",
@@ -55490,7 +55518,7 @@
      "KEFKW1RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKUBE8MIE",
@@ -55570,7 +55598,7 @@
      "KEFKW2RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKW1KIT",
@@ -55635,7 +55663,7 @@
      "KEFKW1RXBOX"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKW1RXBOX",
@@ -55691,7 +55719,7 @@
      "KEFKUBE15MIE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFKW2RXBOX",
@@ -55740,7 +55768,7 @@
      "KEFKUBE15MIE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLS50W2",
@@ -55880,7 +55908,7 @@
      "KEFKUBE15MIE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLS60W",
@@ -56009,7 +56037,7 @@
      "BWDB4"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLSLUXE",
@@ -56089,9 +56117,9 @@
    },
    "rel": {
     "acc": [
+     "KEFLSLUXESTAND",
      "AQPEARL48HDMI",
-     "ESSCL1HDMI8KX",
-     "KEFLSLUXESTAND"
+     "ESSCL1HDMI8KX"
     ],
     "alt": [
      "KEFLS50W2",
@@ -56105,7 +56133,7 @@
      "KEFKUBE12MIE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLSLUXESTAND",
@@ -56146,7 +56174,7 @@
      "KEFLSLUXE"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLSX2",
@@ -56224,7 +56252,7 @@
      "ean": "637203052378",
      "url": "/kef-lsx-ii-kompakt-hoejtaler--aktive/keflsx2amberhaze/",
      "img": "hk:e58ced03-05c9-4290-9e7f-d3edb41ff44a",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "7,2",
       "Vægt emballage (kg)": "10",
@@ -56292,7 +56320,7 @@
      "BWASW610M"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFLSX2LT",
@@ -56322,7 +56350,7 @@
      "ean": "637203050473",
      "url": "/kef-lsx-ii-lt-kompakt-hoejtaler--aktive/keflsx2ltstwh/",
      "img": "hk:9699c242-d553-4964-a200-f7935ae358f0",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "6,8",
       "Vægt emballage (kg)": "9",
@@ -56427,7 +56455,7 @@
      "BWASW608M"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFMU7",
@@ -56506,7 +56534,7 @@
      "AQDRAGONFLYC"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFMUO",
@@ -56622,7 +56650,7 @@
      "BOLEVEL"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFP1DESKPAD",
@@ -56649,7 +56677,7 @@
      "ean": "637203046025",
      "url": "/kef-p1-desk-pad-bordstander/kefp1deskpadbk/",
      "img": "hk:1459e992-f4d6-4fb6-9f66-326cc44fb54f",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "0,75",
       "Vægt emballage (kg)": "0,75",
@@ -56685,7 +56713,7 @@
      "ESSTABLESTAND1X"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFS1FS",
@@ -56713,7 +56741,7 @@
      "ean": "637203048951",
      "url": "/kef-s1-floor-stand-hoejtalerstander/kefs1fsgrey/",
      "img": "hk:853ecbdd-98bc-4e7f-ab01-9d8015659ef3",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "3",
       "Vægt emballage (kg)": "3,7",
@@ -56762,7 +56790,7 @@
      "KEFLSX2"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFS2FS",
@@ -56820,7 +56848,7 @@
      "KEFLS50W2"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFSQ1",
@@ -56872,7 +56900,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "KEFXIO",
@@ -56975,7 +57003,7 @@
      "BWASW610M"
     ]
    },
-   "read": "2026-12-06"
+   "read": "2026-12-14"
   },
   {
    "sku": "LEM1200DOOR",
@@ -75859,6 +75887,49 @@
      }
     },
     {
+     "sku": "SAMTMR75R85H",
+     "label": "75\"",
+     "price": 21499,
+     "colorKey": "Black",
+     "ean": "8806099113636",
+     "url": "/samsung-r85h-micro-rgb-tv/samtmr75r85h/",
+     "img": "hk:80dd5d0e-538d-4164-96a3-4d6b56767e89",
+     "stock": "dropshippingInStock",
+     "specs": {
+      "Bluetooth ": "Ja",
+      "Understøttede lydformater": "Dolby Atmos",
+      "Vægt (kg)": "33,8",
+      "Vægt emballage (kg)": "34,3",
+      "Vægt inkl. bordstativ, kg": "25,9",
+      "Mål inkl. stander, cm (BxHxD)": "166,7 x 99,4 x 32",
+      "Vægt ekskl. bordstativ, kg": "25,4",
+      "Mål ekskl. stander, cm (BxHxD)": "166,7 x 95,8 x 5,2",
+      "Mål (emballage)": "16,4 x 107,5 x 183 cm (bredde x højde x dybde)",
+      "Total HDMI Inputs": "4x",
+      "HDMI": "2.1",
+      "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120), Variable Refresh Rate",
+      "Antal USB-porte": "2x",
+      "DVB-tuners": "DVB-T (x2), DVB-C (x2), DVB-S (x2)",
+      "Wi-Fi version": "Wi-Fi 6E (802.11ax)",
+      "Styresystem": "Tizen",
+      "Mikrofon": "Ja",
+      "USB Recording": "Ja",
+      "Stemmestyring": "Indbygget",
+      "Stemmeassistenter": "Samsung Bixby",
+      "Elektronisk Programguide (EPG)": "Ja",
+      "EPREL Code": "2591466",
+      "Opløsning": "4K Ultra HD",
+      "Skærmteknologi": "Micro RGB",
+      "HDR-formater": "HDR10",
+      "Billedprocessor": "Micro RGB AI Engine",
+      "Game mode": "Ja",
+      "FreeSync": "FreeSync Premium Pro",
+      "Full / edge backlight": "Mini LED",
+      "Skærmopdatering (Hz)": "144Hz",
+      "Energy Efficiency": "E"
+     }
+    },
+    {
      "sku": "SAMTMR85R85H",
      "label": "85\"",
      "price": 31999,
@@ -75894,49 +75965,6 @@
       "Stemmeassistenter": "Samsung Bixby",
       "Elektronisk Programguide (EPG)": "Ja",
       "EPREL Code": "2591468",
-      "Opløsning": "4K Ultra HD",
-      "Skærmteknologi": "Micro RGB",
-      "HDR-formater": "HDR10",
-      "Billedprocessor": "Micro RGB AI Engine",
-      "Game mode": "Ja",
-      "FreeSync": "FreeSync Premium Pro",
-      "Full / edge backlight": "Mini LED",
-      "Skærmopdatering (Hz)": "144Hz",
-      "Energy Efficiency": "E"
-     }
-    },
-    {
-     "sku": "SAMTMR75R85H",
-     "label": "75\"",
-     "price": 21499,
-     "colorKey": "Black",
-     "ean": "8806099113636",
-     "url": "/samsung-r85h-micro-rgb-tv/samtmr75r85h/",
-     "img": "hk:80dd5d0e-538d-4164-96a3-4d6b56767e89",
-     "stock": "dropshippingInStock",
-     "specs": {
-      "Bluetooth ": "Ja",
-      "Understøttede lydformater": "Dolby Atmos",
-      "Vægt (kg)": "33,8",
-      "Vægt emballage (kg)": "34,3",
-      "Vægt inkl. bordstativ, kg": "25,9",
-      "Mål inkl. stander, cm (BxHxD)": "166,7 x 99,4 x 32",
-      "Vægt ekskl. bordstativ, kg": "25,4",
-      "Mål ekskl. stander, cm (BxHxD)": "166,7 x 95,8 x 5,2",
-      "Mål (emballage)": "16,4 x 107,5 x 183 cm (bredde x højde x dybde)",
-      "Total HDMI Inputs": "4x",
-      "HDMI": "2.1",
-      "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120), Variable Refresh Rate",
-      "Antal USB-porte": "2x",
-      "DVB-tuners": "DVB-T (x2), DVB-C (x2), DVB-S (x2)",
-      "Wi-Fi version": "Wi-Fi 6E (802.11ax)",
-      "Styresystem": "Tizen",
-      "Mikrofon": "Ja",
-      "USB Recording": "Ja",
-      "Stemmestyring": "Indbygget",
-      "Stemmeassistenter": "Samsung Bixby",
-      "Elektronisk Programguide (EPG)": "Ja",
-      "EPREL Code": "2591466",
       "Opløsning": "4K Ultra HD",
       "Skærmteknologi": "Micro RGB",
       "HDR-formater": "HDR10",
@@ -97363,8 +97391,8 @@
    },
    "cat": "/tilbehor/mobler/",
    "url": "/hith-dalisonik3-blsn331/",
-   "price": 19693,
-   "was": 20693,
+   "price": 20693,
+   "was": 0,
    "img": "hk:3feccbd8-1cc6-41d8-ba37-d1d6ba9312e4",
    "parts": [
     {
@@ -97410,8 +97438,8 @@
    },
    "cat": "/tilbehor/mobler/",
    "url": "/hith-fenrisa4/",
-   "price": 8197,
-   "was": 8797,
+   "price": 8797,
+   "was": 0,
    "img": "hk:8a554af0-c44c-4f48-8a15-1c188e3683b1",
    "parts": [
     {
@@ -97461,7 +97489,6 @@
      "variants": [
       "ARGFORTEA5WIFIBK",
       "ARGFORTEA5WIFIBL",
-      "ARGFORTEA5WIFIWA",
       "ARGFORTEA5WIFIWH"
      ]
     },
@@ -97558,8 +97585,8 @@
    },
    "cat": "/stereo/systemer/",
    "url": "/keflsx2lt-kefkube8mie/",
-   "price": 10128,
-   "was": 11485,
+   "price": 11485,
+   "was": 0,
    "img": "hk:dfc54499-c409-456a-87ab-046b83a4be89",
    "parts": [
     {

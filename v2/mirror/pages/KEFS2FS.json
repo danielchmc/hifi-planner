@@ -69,13 +69,14 @@
     "productCode": "KEFS2FSBK",
     "ean": "637203046735",
     "priceDetails": {
-     "priceValueId": 1095387,
+     "priceValueId": 1309654,
      "price": 3895,
      "priceFormatted": "3.895,-",
      "salesUnit": "par",
      "rawSalesUnit": "pair",
      "salesQuantity": 2,
-     "unitPrice": 1947.5
+     "unitPrice": 1947.5,
+     "unitPriceBefore": 1750
     },
     "techSpecs": [
      {
@@ -151,13 +152,14 @@
     "productCode": "KEFS2FSWH",
     "ean": "637203046742",
     "priceDetails": {
-     "priceValueId": 1095393,
+     "priceValueId": 1309685,
      "price": 3895,
      "priceFormatted": "3.895,-",
      "salesUnit": "par",
      "rawSalesUnit": "pair",
      "salesQuantity": 2,
-     "unitPrice": 1947.5
+     "unitPrice": 1947.5,
+     "unitPriceBefore": 1750
     },
     "techSpecs": [
      {
@@ -197,7 +199,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 38,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -235,34 +237,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEFS2FS-standerne er elegante, robuste og passer fremragende visuelt til KEF LS50-højttalere. Den solide konstruktion, sikre højttalerplacering, gennemtænkte kabelføring og enkle montering skaber en gennemført og immersiv lytteoplevelse. Prisen vurderes overordnet positivt, selv om én anmeldelse finder standerne dyre, og en enkelt rapport nævner sporadiske problemer med Wi-Fi-forbindelsen.",
+   "summary": "KEFS2FS er et stilfuldt og solidt stativ, der komplimenterer KEF LS50 på smukkeste vis. Den stabile konstruktion, den elegante finish, den diskrete kabelføring og den enkle montering giver en elegant og praktisk løsning. Den fremragende kvalitet og udformning gør stativerne meget anbefalelsesværdige, selv om værdien afhænger af budgettet.",
    "headlines": {
-    "elegant, sturdy design complements the speakers": {
-     "sentimentAnalysis": "Standene roses gentagne gange for eksklusivt design, soliditet, stabilitet og et visuelt match med KEF-højttalerne.",
-     "simpleTitle": "Elegant, robust design passer til højttalerne",
+    "elegant, solid design": {
+     "sentimentAnalysis": "Stativerne roses gentagne gange for det attraktive udseende, den flotte finish, soliditeten og den sikre støtte til højttalerne.",
+     "simpleTitle": "Elegant og solidt design",
      "bias": "positive",
      "key": "design-build",
-     "groupId": "93866751-6b31-44d8-88bd-1af1f454fff7"
+     "groupId": "118435a6-26b2-4c16-8613-e9ca50537134"
     },
-    "quick assembly and discreet cable routing": {
-     "sentimentAnalysis": "Monteringen beskrives som hurtig og gennemtænkt, mens den integrerede kabelføring holder installationen pæn og diskret.",
-     "simpleTitle": "Hurtig montering og diskret kabelføring",
+    "easy assembly and discreet cable routing": {
+     "sentimentAnalysis": "Monteringen beskrives som hurtig og gennemtænkt, mens den integrerede kabelføring holder installationen ryddelig og næsten usynlig.",
+     "simpleTitle": "Nem montering og diskret kabelføring",
      "bias": "positive",
-     "key": "setup-cables",
-     "groupId": "423a1cf1-749a-4a1c-b8fb-47117f157d3e"
+     "key": "setup-cable-management",
+     "groupId": "fe1f2afb-c344-4f85-bc22-9a7fef44004a"
     },
-    "good overall value": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver en attraktiv pris, god kvalitet eller god værdi og understøtter dermed et positivt helhedsindtryk.",
-     "simpleTitle": "God samlet værdi",
+    "good value for the quality": {
+     "sentimentAnalysis": "Flere anmeldelser forbinder produktets kvalitet med en attraktiv pris eller en stærk samlet værdi.",
+     "simpleTitle": "God værdi for kvaliteten",
      "bias": "positive",
      "key": "price-value",
-     "groupId": "26aa8801-f876-4539-9144-b67224effd87"
+     "groupId": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b"
+    },
+    "premium quality can feel expensive": {
+     "sentimentAnalysis": "Stativerne får stor ros for kvaliteten, men nogle finder dem dyre, hvilket giver forskellige opfattelser af værdien.",
+     "simpleTitle": "Premiumkvalitet kan føles dyr",
+     "bias": "negative",
+     "key": "price-value",
+     "groupId": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b"
+    },
+    "mostly prompt delivery": {
+     "sentimentAnalysis": "Leveringen roses nogle steder som hurtig og endda tidligere end lovet, trods én rapport om lang ventetid.",
+     "simpleTitle": "Overvejende hurtig levering",
+     "bias": "positive",
+     "key": "delivery-service",
+     "groupId": "315ca107-6b24-456e-a8ab-69905eba4bcd"
     }
    },
    "grouping": {
-    "93866751-6b31-44d8-88bd-1af1f454fff7": {
+    "118435a6-26b2-4c16-8613-e9ca50537134": {
      "title": "Design og byggekvalitet",
-     "id": "93866751-6b31-44d8-88bd-1af1f454fff7",
+     "id": "118435a6-26b2-4c16-8613-e9ca50537134",
      "references": [
       "615daf9b-f7cf-4c63-b8aa-a3da4e55948f",
       "290a65de-acbe-4d81-978f-871be6995fbf",
@@ -274,21 +290,30 @@
       "3c46b4a1-6501-4725-98d4-86dc0a583ad4"
      ]
     },
-    "423a1cf1-749a-4a1c-b8fb-47117f157d3e": {
+    "fe1f2afb-c344-4f85-bc22-9a7fef44004a": {
      "title": "Montering og kabelføring",
-     "id": "423a1cf1-749a-4a1c-b8fb-47117f157d3e",
+     "id": "fe1f2afb-c344-4f85-bc22-9a7fef44004a",
      "references": [
       "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
       "b100f56b-c830-4d84-91ac-303f457a3b9c",
       "08cd7ef3-2bd6-4660-b789-8c8d7252fa6a"
      ]
     },
-    "26aa8801-f876-4539-9144-b67224effd87": {
+    "8f80c52f-f97a-43a8-8b7c-881fb7ea682b": {
      "title": "Pris og værdi",
-     "id": "26aa8801-f876-4539-9144-b67224effd87",
+     "id": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b",
      "references": [
       "8069a083-9606-440f-9f0d-aa7a275efef7",
       "3bae7f30-bf6d-4ff2-ae28-9dfddf5ae1e4",
+      "aa714de6-d21b-4c03-bc8e-89386b67c50f"
+     ]
+    },
+    "315ca107-6b24-456e-a8ab-69905eba4bcd": {
+     "title": "Levering og service",
+     "id": "315ca107-6b24-456e-a8ab-69905eba4bcd",
+     "references": [
+      "d1e964c7-b2c2-4e34-8c4c-336b5d905a44",
+      "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
       "aa714de6-d21b-4c03-bc8e-89386b67c50f"
      ]
     }

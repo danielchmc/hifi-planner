@@ -14,7 +14,14 @@
   }
  ],
  "hp": {
-  "spec": {},
+  "spec": {
+   "Indgang (andet)": "USB A",
+   "Trådløs overførsel": "Bluetooth-udgang, Wi-Fi",
+   "Højtaler type": "Trådløs højtaler",
+   "Streaming": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast",
+   "Bluetooth type": "5.3",
+   "Bluetooth technologi": "Auracast"
+  },
   "gallery": [
    "1b1e477d-2c6f-45ea-b289-1007449310aa",
    "a3e57912-2c2b-41b3-80c5-89b5a856240c",
@@ -32,22 +39,148 @@
   "skuCode": "JBLCOVEX1",
   "recommendedAlternatives": {
    "productCodes": [
+    "JBLCOVEM1",
     "DENHOME600",
     "BLSPULSE2I",
     "BLSP130",
     "SONERA300",
-    "SONFIVE",
-    "JBLCOVEM1"
+    "SONFIVE"
    ],
    "isOutlet": "false"
   },
   "techSpecs": [
+   {
+    "index": 10,
+    "title": "Ydelse",
+    "content": [
+     {
+      "term": "Højtaler type",
+      "value": "Trådløs højtaler"
+     },
+     {
+      "term": "Frekvensområde (-6dB)",
+      "value": "45-20.000 Hz"
+     },
+     {
+      "term": "Diskant størrelse",
+      "value": "1,25\""
+     },
+     {
+      "term": "Antal diskantenheder",
+      "value": "4x"
+     },
+     {
+      "term": "Bas størrelse",
+      "value": "4,75\""
+     },
+     {
+      "term": "Antal basenheder",
+      "value": "2x"
+     },
+     {
+      "term": "Vandtæt",
+      "value": "Nej"
+     },
+     {
+      "term": "Streaming",
+      "value": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast"
+     }
+    ]
+   },
+   {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Indgang (andet)",
+      "value": "USB A"
+     },
+     {
+      "term": "Trådløs overførsel",
+      "value": "Bluetooth-udgang, Wi-Fi"
+     }
+    ]
+   },
+   {
+    "index": 10,
+    "title": "Produktdata",
+    "content": [
+     {
+      "term": "Kabinet type",
+      "value": "Passive Radiator"
+     },
+     {
+      "term": "Fjernbetjening",
+      "value": "Nej"
+     },
+     {
+      "term": "Radio type",
+      "value": "Internet radio"
+     },
+     {
+      "term": "Integreret vægbeslag",
+      "value": "Nej"
+     },
+     {
+      "term": "Stereo parring",
+      "value": "Ja"
+     },
+     {
+      "term": "Bordstandere",
+      "value": "Nej"
+     },
+     {
+      "term": "Spikes inkluderet",
+      "value": "Nej"
+     },
+     {
+      "term": "Multirum",
+      "value": "Ja"
+     },
+     {
+      "term": "Aftageligt strømkabel",
+      "value": "Ja"
+     },
+     {
+      "term": "Bluetooth type",
+      "value": "5.3"
+     },
+     {
+      "term": "Teknologier",
+      "value": "Roon Ready"
+     },
+     {
+      "term": "Bluetooth technologi",
+      "value": "Auracast"
+     }
+    ]
+   },
    {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
      {
       "value": "Trådløs wi-fi-højtaler med multirum og Dolby Atmos Music\nLydsystem: 3.0.1 kanaler\nAirPlay 2, Google Cast, Spotify Connect, TIDAL Connect, Qobuz Connect, Roon Ready og internetradio (via JBL One-app)\nBetjening på toppen til afspilning og lydstyrke \nMoment-knap (hjerteknap) til personligt favoritindhold samt Music Follows Me til musik fra rum til rum\nValgmuligheder via Moment-knap: playliste/musiknummer, internetradio, podcast, ambient-lyd, Spotify Tap og forvalgt lydindstilling\nMultirum med JBL COVE og kompatible JBL BAR MK2-enheder\nTo styk X1 kan konfigureres til højre/venstre stereo\nAutomatisk rumtilpasning, Constant Sound Field med upmix af stereo til tre kanaler og AI SoundBoost\nDiskant: 30 mm softdome med neodymium-magnet (x4)\nBas/mellemtone: 90 x 120 mm (x2) \nPassive bass radiator: 136 x 96 mm (x2)\nSamlet udgangseffekt: 200 watt RMS ved 1% THD\nHi-res-streaming over wi-fi\nWi-Fi 6 / IEEE 802.11a/b/g/n/ac/ax, dual-band 2,4 / 5 GHz\nBluetooth 5.3 m/Auracast til kompatible JBL-højtalere\nMulighed for stemmestyring via ekstern Alexa-enhed (sprog og understøttede funktioner i stemmestyringen afhænger af din nationale udbyder)"
+     }
+    ]
+   },
+   {
+    "index": 12,
+    "title": "Streaming",
+    "content": [
+     {
+      "term": "Streaming services, musik",
+      "value": "Spotify, Tidal, Qobuz"
+     }
+    ]
+   },
+   {
+    "index": 35,
+    "title": "Energi",
+    "content": [
+     {
+      "term": "Standby strømforbrug",
+      "value": "<2 watt"
      }
     ]
    }
@@ -68,14 +201,13 @@
     "productCode": "JBLCOVEX1BK",
     "ean": "1200130038761",
     "priceDetails": {
-     "priceValueId": 1225186,
+     "priceValueId": 1354762,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2999,
-     "unitPriceBefore": 2999
+     "unitPrice": 2999
     },
     "ribbons": [
      {
@@ -171,14 +303,13 @@
     "productCode": "JBLCOVEX1WH",
     "ean": "1200130045790",
     "priceDetails": {
-     "priceValueId": 1225187,
+     "priceValueId": 1354763,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2999,
-     "unitPriceBefore": 2999
+     "unitPrice": 2999
     },
     "ribbons": [
      {
@@ -267,7 +398,40 @@
     "addOns": []
    }
   ],
-  "featureLogos": [],
+  "featureLogos": [
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/feature_logo_airplay2.png?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/feature_logo_qobuz.png?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/feature_logo_spotify2.png?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/feature_logo_tidal_2.png?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/feature_logo_tidal_connect.png?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/google_cast_png_bk.jpg?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/roon_ready_feature.jpg?width=150",
+    "altText": ""
+   },
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/spotify-connect.png?width=150",
+    "altText": ""
+   }
+  ],
   "testGroups": [],
   "bundleRelations": [],
   "displayBookDemo": true,

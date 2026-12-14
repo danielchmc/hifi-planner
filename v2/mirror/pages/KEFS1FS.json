@@ -21,7 +21,7 @@
    "cf4d3695-3c40-478e-b8e6-2f9e449daa06",
    "05b0b2e8-9b00-4f98-8981-baa92d572fc8"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 222076,
@@ -68,7 +68,7 @@
     "productCode": "KEFS1FSGREY",
     "ean": "637203048951",
     "priceDetails": {
-     "priceValueId": 1215277,
+     "priceValueId": 1353818,
      "price": 2575,
      "priceFormatted": "2.575,-",
      "salesUnit": "sæt",
@@ -111,12 +111,11 @@
      "productCode": "KEFS1FSGREY"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 18. december",
+     "deliveryDate": "2026-12-18T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -156,7 +155,7 @@
     "productCode": "KEFS1FSMINWH",
     "ean": "637203048982",
     "priceDetails": {
-     "priceValueId": 1225437,
+     "priceValueId": 1353819,
      "price": 2601.26,
      "priceFormatted": "2.601,26",
      "salesUnit": "sæt",
@@ -237,13 +236,14 @@
     "productCode": "KEFS1FSRED",
     "ean": "637203048975",
     "priceDetails": {
-     "priceValueId": 765225,
+     "priceValueId": 1309643,
      "price": 2590,
      "priceFormatted": "2.590,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 2,
-     "unitPrice": 1295
+     "unitPrice": 1295,
+     "unitPriceBefore": 1287.5
     },
     "techSpecs": [
      {
@@ -314,56 +314,57 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEFS1FS-stativerne er et stilfuldt match i høj kvalitet til KEF LSX II-højttalerne og giver en ren og elegant opsætning. Det solide design komplimenterer højttalerne smukt og skaber en medrivende lytteoplevelse med varm og slagkraftig lyd. Den største indvending er den høje pris, men den fremragende pasform og raffinerede fremtoning gør stativerne pengene værd.",
+   "summary": "KEFS1FS-stativerne er en smuk, førsteklasses og yderst passende ledsager til LSX II-højttalerne. De giver et rent, kabelfrit udtryk og en medrivende lytteoplevelse. Den eneste tilbagevendende indvending er den høje pris, mens designet og den praktiske placering af højttalerne får stor ros. Den varme, slagkraftige lyd fra de hævede højttalere går hånd i hånd med et elegant og raffineret udtryk.",
    "headlines": {
-    "elegant, speaker-matching design": {
-     "sentimentAnalysis": "Stativerne roses gentagne gange for at være smukke, elegante og visuelt passende til højttalerne.",
-     "simpleTitle": "Elegant design, der matcher højttalerne",
+    "elegant, refined design": {
+     "sentimentAnalysis": "Stativerne får gentagne gange ros for deres smukke, stilrene udseende og ryddelige, kabelfrie præsentation.",
+     "simpleTitle": "Elegant, raffineret design",
      "bias": "positive",
      "key": "design",
-     "groupId": "71af2190-8f33-4750-a369-706ba2de09a5"
+     "groupId": "e96411c8-c2ef-487e-9a64-c0bb44f888d9"
     },
-    "perfect fit for KEF LSX II speakers": {
-     "sentimentAnalysis": "Stativerne betragtes som en ideel og specialtilpasset placeringsløsning til KEF LSX II.",
-     "simpleTitle": "Perfekt pasform til KEF LSX II-højttalere",
+    "perfect match for LSX II speakers": {
+     "sentimentAnalysis": "Stativerne opfattes som en ideel og specialtilpasset løsning til placering af LSX II-højttalerne.",
+     "simpleTitle": "Perfekt match til LSX II-højttalerne",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "d070c57d-f0ab-4736-a6c0-240dc720dc17"
+     "groupId": "22db1f42-cb84-4508-97c7-0d79deaf0d19"
     },
     "premium price": {
-     "sentimentAnalysis": "Den primære kritik er den høje pris på trods af kvaliteten og det attraktive design.",
-     "simpleTitle": "Høj premiumpris",
+     "sentimentAnalysis": "Den primære kritik er den høje pris på trods af den gode kvalitet og det attraktive udseende.",
+     "simpleTitle": "Høj pris",
      "bias": "negative",
      "key": "price",
-     "groupId": "71414ce2-998e-4582-a482-351d7921efc3"
+     "groupId": "371de4f6-0647-45ec-a956-3bb9dc6d67e5"
     }
    },
    "grouping": {
-    "71af2190-8f33-4750-a369-706ba2de09a5": {
+    "e96411c8-c2ef-487e-9a64-c0bb44f888d9": {
      "title": "Design",
-     "id": "71af2190-8f33-4750-a369-706ba2de09a5",
+     "id": "e96411c8-c2ef-487e-9a64-c0bb44f888d9",
      "references": [
       "29c8648c-eb2d-4105-985c-177511c514bb",
+      "615c24ed-24ee-4d21-a7c0-31ddfdd206bf",
       "87033561-359f-48d5-b4b8-fb4447f993ba",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
      ]
     },
-    "71414ce2-998e-4582-a482-351d7921efc3": {
-     "title": "Pris",
-     "id": "71414ce2-998e-4582-a482-351d7921efc3",
-     "references": [
-      "20d2864d-ea72-4502-9e2b-6c398dc51260",
-      "29c8648c-eb2d-4105-985c-177511c514bb",
-      "87033561-359f-48d5-b4b8-fb4447f993ba"
-     ]
-    },
-    "d070c57d-f0ab-4736-a6c0-240dc720dc17": {
-     "title": "Kompatibilitet og pasform",
-     "id": "d070c57d-f0ab-4736-a6c0-240dc720dc17",
+    "22db1f42-cb84-4508-97c7-0d79deaf0d19": {
+     "title": "Højttalerkompatibilitet",
+     "id": "22db1f42-cb84-4508-97c7-0d79deaf0d19",
      "references": [
       "11ba6fd1-037c-4093-9d21-826d97822d4b",
       "615c24ed-24ee-4d21-a7c0-31ddfdd206bf",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
+     ]
+    },
+    "371de4f6-0647-45ec-a956-3bb9dc6d67e5": {
+     "title": "Pris",
+     "id": "371de4f6-0647-45ec-a956-3bb9dc6d67e5",
+     "references": [
+      "20d2864d-ea72-4502-9e2b-6c398dc51260",
+      "29c8648c-eb2d-4105-985c-177511c514bb",
+      "87033561-359f-48d5-b4b8-fb4447f993ba"
      ]
     }
    },
