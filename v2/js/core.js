@@ -345,10 +345,10 @@
   HP.DRAFT_KEY = window.HP_NEXT ? 'draft-next' : 'draft';
   /* ---------- how old the prices are ----------
      pricesAt: when the website's prices were read (build/app-products.js, from the mirror's listing). When they are older than
-     STALE_HOURS, campaign prices are not shown anywhere: every price that has a before-price (was) shows the before-price instead,
-     with no discount. An ended campaign must never be promised to a customer from old data; a campaign that started since the last
-     read only shows up later, and the till gives the customer the lower price anyway. Open tabs load a newer catalogue by
-     themselves (HP.checkCatalogue, every 5 minutes). */
+     STALE_HOURS, the seller is warned (the "Priser … gamle" chip in the top bar, a note under the price list and in Send til
+     kunden): a campaign may have ended (or started) since. 2026-12-12: campaign prices stay as they are; they used to be switched
+     off (every product at its before-price) once the prices were old. Open tabs load a newer catalogue by themselves
+     (HP.checkCatalogue, every 5 minutes). */
   HP.STALE_HOURS = 3;
   const WEB_KEYS = ['price', 'was', 'vars', 'lens', 'url', 'sku', 'gone', 'goneWhy', 'live'];
   HP.pricesAt = () => { const s = DATA.pricesAt || (DATA.priceSync && DATA.priceSync.date); const d = s ? new Date(s) : null; return d && !isNaN(d) ? d : null; };
@@ -359,12 +359,9 @@
   // campaign prices off: the before-price becomes the price (the campaign price is kept aside, not enumerable, so never saved)
   const unsale = (o) => { if (o && o.was > o.price && !o._sale) { Object.defineProperty(o, '_sale', { value: { price: o.price, was: o.was }, configurable: true }); o.price = o.was; delete o.was; } };
   let guarded = false;
-  function guardPrices() {
-    guarded = HP.pricesStale();
-    if (!guarded) return;
-    cat.list.forEach((p) => { unsale(p); (p.vars || []).forEach(unsale); (p.lens || []).forEach(unsale); });
-    (DATA.bundles || []).forEach(unsale);
-  }
+  // old prices only flag the warnings now (HP.pricesGuarded); unsale is not applied any more (2026-12-12), kept for reference
+  function guardPrices() { guarded = HP.pricesStale(); }
+  void unsale;
   HP.pricesGuarded = () => guarded;
   const cat = (HP.catalog = { list: [], byId: {}, templates: [], draft: Object.assign(emptyDraft(), LS.get(HP.DRAFT_KEY, {})), version: 0 });
   cat.rebuild = () => {

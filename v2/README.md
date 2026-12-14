@@ -666,3 +666,7 @@ In the app (`HP.eansOf(p)`), every EAN is in the search text, counts as an exact
 
 - **Ctrl+Z in a text field** (the sidebar search, a text box on the canvas, a price field…) undoes the typing in that field, as text fields do, but only while there is typing to undo: once the field holds what it held when it was clicked into, Ctrl+Z (Ctrl+Shift+Z) is the drawing's Undo (Redo) again. A text box on the canvas is left first. A dropdown always passes Ctrl+Z on. Inside a window (the Editor) Ctrl+Z stays the field's own (`js/main.js`).
 - **The Editor** no longer scrolls sideways: a port row needs about 540 px, so Inputs and Outputs sit side by side only when the form has room for both, otherwise Outputs go under Inputs. On a screen wider than 1024 px the Editor (and Statistik) is up to 1560 px wide, so on a 1920 px screen they sit side by side again.
+
+## Old prices keep their campaign prices (2026-12-12)
+
+Prices older than `HP.STALE_HOURS` (3 hours) no longer switch campaign prices off: every product keeps the website's price and FØR price as they were read. The warnings stay, so the seller knows to check the till: the "Priser … gamle" chip in the top bar (with its window), a note under the price list ("en kampagnepris kan være udløbet siden. Tjek kassen.") and a note in Send til kunden. The proposal itself no longer says "Kampagnepriser er ikke vist". `HP.pricesGuarded()` now only means "the prices are old"; `unsale` in `js/core.js` is no longer applied.

@@ -435,9 +435,9 @@
         tdisc ? h('.prices-disc', null, h('span', null, t('Discount', 'Rabat') + (tpct ? ' ' + String(tpct).replace('.', ',') + ' %' : '')), h('span', null, '−' + HP.money(tdisc))) : null,
         h('.prices-total', null, h('span', null, t('Total', 'Total')), h('span', null, HP.money(total))),
         saving > 0 && h('.prices-saving', null, h('span', null, t('You save', 'Du sparer')), h('span', null, HP.money(saving))),
-        h('.prices-note', null, t('Prices from hifiklubben.dk on ', 'Priser fra hifiklubben.dk pr. ') + HP.pricesStamp() + (HP.pricesGuarded() ? t('. Campaign prices are not shown.', '. Kampagnepriser er ikke vist.') : '')),
-        // on screen only: the prices are too old to trust a campaign price (HP.STALE_HOURS)
-        HP.pricesGuarded() ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, t('Prices are {} old: campaign prices are not shown. Check the till.', 'Priserne er {} gamle: kampagnepriser vises ikke. Tjek kassen.').replace('{}', HP.pricesAgeText()))) : null,
+        h('.prices-note', null, t('Prices from hifiklubben.dk on ', 'Priser fra hifiklubben.dk pr. ') + HP.pricesStamp()),
+        // on screen only: the prices are old (HP.STALE_HOURS), so a campaign price may have ended since
+        HP.pricesGuarded() ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, t('Prices are {} old: a campaign price may have ended since. Check the till.', 'Priserne er {} gamle: en kampagnepris kan være udløbet siden. Tjek kassen.').replace('{}', HP.pricesAgeText()))) : null,
         noPrice ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, noPrice + t(' item(s) without a price are not in the total. Check the till.', ' vare(r) uden pris er ikke med i totalen. Tjek kassen.'))) : null,
         // a system in another variant than its default combination (cat.sysPrice): no price on purpose, for now
         list.some((r) => r.varNoPrice) ? h('.pl-stale.no-print', null, icon('warn', 13), h('span', null, t('HiFi Planner cannot price a system in other variants than its default yet: each combination has its own price on hifiklubben.dk. Look it up there and set it in Price adjustments.', 'HiFi Planner kan endnu ikke prissætte et system i andre varianter end standard: hver kombination har sin egen pris på hifiklubben.dk. Slå den op der, og sæt den i Prisjusteringer.'))) : null,

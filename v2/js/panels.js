@@ -677,9 +677,9 @@
       else { if (at) savedLbl.textContent = t('Saved', 'Gemt') + ' ' + Pn.ago(at); unsavedDot.title = Pn.neverSaved() ? t('Not saved as a project yet (Ctrl+S)', 'Ikke gemt som projekt endnu (Ctrl+S)') : t('Changes not saved in the project (Ctrl+S)', 'Ændringer ikke gemt i projektet (Ctrl+S)'); }
     };
     setInterval(drawSaved, 30000);
-    // old prices (more than HP.STALE_HOURS): a warning chip; campaign prices are off until a newer catalogue is loaded
+    // old prices (more than HP.STALE_HOURS): a warning chip (campaign prices stay, but may have ended since)
     const staleTxt = h('span'), staleChip = h('button.tb-stale', { type: 'button', hidden: true, onclick: () => Pn.priceAge() }, icon('warn', 13), staleTxt);
-    const drawStale = () => { const on = HP.pricesGuarded(); staleChip.hidden = !on; if (on) { staleTxt.textContent = t('Prices {} old', 'Priser {} gamle').replace('{}', HP.pricesAgeText()); staleChip.title = t('Read from hifiklubben.dk {}. Campaign prices are not shown until newer prices are loaded. Click for more.', 'Hentet fra hifiklubben.dk {}. Kampagnepriser vises ikke, før nyere priser er hentet. Klik for mere.').replace('{}', HP.pricesStamp()); } };
+    const drawStale = () => { const on = HP.pricesGuarded(); staleChip.hidden = !on; if (on) { staleTxt.textContent = t('Prices {} old', 'Priser {} gamle').replace('{}', HP.pricesAgeText()); staleChip.title = t('Read from hifiklubben.dk {}. A campaign price may have ended since. Click for more.', 'Hentet fra hifiklubben.dk {}. En kampagnepris kan være udløbet siden. Klik for mere.').replace('{}', HP.pricesStamp()); } };
     HP.on('prices', drawStale);
     const bar = h('header#topbar', null,
       h('.tb-left', null,
@@ -1996,7 +1996,7 @@
     const status = h('p.muted');
     const close = HP.modal({ title: t('Prices are {} old', 'Priserne er {} gamle').replace('{}', HP.pricesAgeText()), size: 'sm',
       body: [h('p', null, t('HiFi Planner read the prices from hifiklubben.dk {}. They are normally read every hour.', 'HiFi Planner hentede priserne fra hifiklubben.dk {}. De hentes normalt hver time.').replace('{}', HP.pricesStamp())),
-        h('p', null, t('Until newer prices are in, campaign prices are not shown: every product shows its normal price, so no ended campaign is promised to a customer. Always check the price in the till before you promise it.', 'Indtil nyere priser er hentet, vises kampagnepriser ikke: alle varer står til normalpris, så en udløbet kampagne aldrig bliver lovet til en kunde. Tjek altid prisen i kassen, før du lover den.')),
+        h('p', null, t('Campaign prices are still shown, but a campaign may have ended (or a new one started) since. Always check the price in the till before you promise it.', 'Kampagnepriser vises stadig, men en kampagne kan være udløbet (eller en ny startet) siden. Tjek altid prisen i kassen, før du lover den.')),
         status],
       foot: [HP.isAdmin() && HP.editor && HP.editor.runPriceSync ? h('button.btn', { onclick: async () => { status.textContent = '…'; status.textContent = await HP.editor.runPriceSync(); } }, icon('rotate', 14), t('Read the prices now', 'Hent priserne nu')) : null,
         h('button.btn', { onclick: async () => { status.textContent = '…'; const got = await HP.checkCatalogue(); status.textContent = got ? '' : t('No newer prices yet.', 'Ingen nyere priser endnu.'); if (got) close(); } }, t('Check again', 'Tjek igen')),

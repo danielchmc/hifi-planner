@@ -17,8 +17,7 @@
   const firstName = (s) => String(s || '').trim().split(/\s+/)[0] || '';
 
   // when the prices were read from the website (not today's date: the prices may be older than the printout)
-  const priceNote = () => t('Prices from hifiklubben.dk on ', 'Priser fra hifiklubben.dk pr. ') + HP.pricesStamp() + t('. Subject to misprints and stock.', '. Med forbehold for trykfejl og udsolgte varer.')
-    + (HP.pricesGuarded() ? t(' Campaign prices are not shown.', ' Kampagnepriser er ikke vist.') : '');
+  const priceNote = () => t('Prices from hifiklubben.dk on ', 'Priser fra hifiklubben.dk pr. ') + HP.pricesStamp() + t('. Subject to misprints and stock.', '. Med forbehold for trykfejl og udsolgte varer.');
   // the cover itself: also used, without the QR code, at the top of the customer view ({ view: true })
   function build(o) {
     const d = store.doc, cv = d.cv || {}, sh = cv.sh || [], { list, total, saving, sub, tdisc, tpct } = C().priceRows();
@@ -163,8 +162,8 @@
       h('.share-who.customer', null, icon('user', 15), h('b', null, t('For the customer', 'Til kunden')), h('span', null, t('read only, on any phone, no login', 'kun visning, på enhver mobil, uden login')), langSeg),
       h('label', null, t('Customer', 'Kunde'), name),
       h('.togs', { role: 'group', 'aria-label': t('Include', 'Medtag') }, withCover, withRel),
-      // old prices: campaign prices are off, and the seller should check the till
-      HP.pricesGuarded() ? h('.note-box.warn', null, icon('warn', 15), h('span', null, t('The prices are {} old (read {}), so campaign prices are not shown. Check the prices in the till before you promise them.', 'Priserne er {} gamle (hentet {}), så kampagnepriser vises ikke. Tjek priserne i kassen, før du lover dem.').replace('{}', HP.pricesAgeText()).replace('{}', HP.pricesStamp()))) : null,
+      // old prices: a campaign may have ended (or started) since, so the seller should check the till
+      HP.pricesGuarded() ? h('.note-box.warn', null, icon('warn', 15), h('span', null, t('The prices are {} old (read {}): a campaign price may have ended since. Check the prices in the till before you promise them.', 'Priserne er {} gamle (hentet {}): en kampagnepris kan være udløbet siden. Tjek priserne i kassen, før du lover dem.').replace('{}', HP.pricesAgeText()).replace('{}', HP.pricesStamp()))) : null,
       // a reminder: the proposal has price adjustments (e.g. a colleague's link or an older proposal)
       (() => { const ps = HP.panels.priceState(); return ps && ps.active ? h('.pp-note', null, icon('tag', 14), h('span', null, t('This proposal has price adjustments: ', 'Tilbuddet har prisjusteringer: '), h('b', null, ps.text), t(' in all', ' i alt')),
         h('button.linkbtn', { onclick: () => { close(); HP.panels.projectPrices(); } }, t('Edit', 'Rediger'))) : null; })(),
