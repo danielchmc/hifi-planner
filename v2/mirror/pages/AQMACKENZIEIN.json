@@ -88,7 +88,7 @@
     "productCode": "AQMACKENZIEIN0,5",
     "ean": "092592081451",
     "priceDetails": {
-     "priceValueId": 1013501,
+     "priceValueId": 1300554,
      "price": 2599,
      "priceFormatted": "2.599,-",
      "salesUnit": "sæt",
@@ -165,7 +165,7 @@
     "productCode": "AQMACKENZIEIN0,75",
     "ean": "092592081468",
     "priceDetails": {
-     "priceValueId": 1013507,
+     "priceValueId": 1300569,
      "price": 2699,
      "priceFormatted": "2.699,-",
      "salesUnit": "sæt",
@@ -217,11 +217,11 @@
      "productCode": "AQMACKENZIEIN0,75"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager søndag den 20. december",
+     "deliveryDate": "2026-12-20T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -242,7 +242,7 @@
     "productCode": "AQMACKENZIEIN1,0",
     "ean": "092592081475",
     "priceDetails": {
-     "priceValueId": 1013519,
+     "priceValueId": 1300599,
      "price": 2799,
      "priceFormatted": "2.799,-",
      "salesUnit": "sæt",
@@ -298,7 +298,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 5,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -320,7 +320,7 @@
     "productCode": "AQMACKENZIEIN1,5",
     "ean": "092592081482",
     "priceDetails": {
-     "priceValueId": 1013531,
+     "priceValueId": 1300611,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "sæt",
@@ -397,7 +397,7 @@
     "productCode": "AQMACKENZIEIN2,0",
     "ean": "092592081499",
     "priceDetails": {
-     "priceValueId": 1013543,
+     "priceValueId": 1300623,
      "price": 3299,
      "priceFormatted": "3.299,-",
      "salesUnit": "sæt",
@@ -474,7 +474,7 @@
     "productCode": "AQMACKENZIEIN3,0",
     "ean": "092592081505",
     "priceDetails": {
-     "priceValueId": 1013555,
+     "priceValueId": 1300652,
      "price": 3699,
      "priceFormatted": "3.699,-",
      "salesUnit": "sæt",
@@ -551,7 +551,7 @@
     "productCode": "AQMACKENZIEIN5,0",
     "ean": "092592087835",
     "priceDetails": {
-     "priceValueId": 1013567,
+     "priceValueId": 1300673,
      "price": 4599,
      "priceFormatted": "4.599,-",
      "salesUnit": "sæt",
@@ -628,7 +628,7 @@
     "productCode": "AQMACKENZIEIN050X",
     "ean": "092592081512",
     "priceDetails": {
-     "priceValueId": 1219201,
+     "priceValueId": 1300593,
      "price": 3299,
      "priceFormatted": "3.299,-",
      "salesUnit": "sæt",
@@ -691,34 +691,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEIN roses bredt som et RCA-kabel i høj kvalitet, der giver en tydeligt hørbar forbedring af et hi-fi-anlæg. Gengivelsen er varm, fyldig og medrivende, med dybere bas, større præcision, mere fyldige stemmer og instrumenter samt et mere tredimensionelt lydbillede. Den førsteklasses konstruktion og ydelse får prisen til at føles rimelig, trods et indledende mørkere og lavere indtryk i ét system.",
+   "summary": "AQMACKENZIEIN leverer en varm, slagkraftig og meget detaljeret lyd med dybere bas, større præcision og et mere omsluttende tredimensionelt lydbillede. RCA-kablet roses bredt som en klar opgradering i forhold til standardalternativer og tilfører stemmer og instrumenter mere krop, kontur og stabilitet. Den solide konstruktion og eksklusive fremtoning understøtter indtrykket af et kabel i høj kvalitet, der er pengene værd.",
    "headlines": {
-    "high-quality, satisfying sound": {
-     "sentimentAnalysis": "Lyden beskrives konsekvent som fremragende, meget god eller blandt det bedste, man kan få fra et RCA-kabel.",
-     "simpleTitle": "Lyd i høj kvalitet",
+    "clear improvement over standard cables": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som en hørbar opgradering, der optimerer anlægget og overgår standardalternativer.",
+     "simpleTitle": "Klar forbedring i forhold til standardkabler",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905"
+     "key": "sound-upgrade",
+     "groupId": "1f9e9b02-88f0-4f67-8eae-0fc63b85695d"
     },
-    "clearly audible improvement": {
-     "sentimentAnalysis": "Kablet opleves som en markant og tydeligt hørbar forbedring i forhold til standard- eller tidligere RCA-kabler.",
-     "simpleTitle": "Tydeligt hørbar forbedring",
+    "deep, spacious and immersive presentation": {
+     "sentimentAnalysis": "Lydbilledet roses for dybere bas, tredimensionel placering og større instrumentnærvær.",
+     "simpleTitle": "Dyb, rummelig og omsluttende gengivelse",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905"
+     "key": "spacious-detailed-sound",
+     "groupId": "1f9e9b02-88f0-4f67-8eae-0fc63b85695d"
     },
-    "well-made cable": {
-     "sentimentAnalysis": "Kablet får positive kommentarer for sit flotte udseende og sin fremragende forarbejdning.",
-     "simpleTitle": "Velkonstrueret kabel",
+    "precise, body-rich and well-defined detail": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver større præcision, krop og kontur i stemmer og instrumenter samt en generelt perfekt eller fantastisk lyd.",
+     "simpleTitle": "Præcise, fyldige og veldefinerede detaljer",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "e3e5a9bb-ce8f-4792-9d82-3da976e2514c"
+     "key": "precision-and-detail",
+     "groupId": "1f9e9b02-88f0-4f67-8eae-0fc63b85695d"
+    },
+    "strong, premium construction": {
+     "sentimentAnalysis": "Kablet opfattes konsekvent som flot og særdeles godt forarbejdet.",
+     "simpleTitle": "Solid konstruktion i høj kvalitet",
+     "bias": "positive",
+     "key": "durable-construction",
+     "groupId": "9cf16a46-58da-4a0e-b188-c20b22ef8a80"
     }
    },
    "grouping": {
-    "cec0d24a-3d8a-43de-bb0f-9684fb1c5905": {
+    "1f9e9b02-88f0-4f67-8eae-0fc63b85695d": {
      "title": "Lydkvalitet",
-     "id": "cec0d24a-3d8a-43de-bb0f-9684fb1c5905",
+     "id": "1f9e9b02-88f0-4f67-8eae-0fc63b85695d",
      "references": [
       "3a6ced73-7431-49fa-a2df-4cd306f07f2f",
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
@@ -730,9 +737,9 @@
       "e227fd76-7521-414a-9c74-a28df3216811"
      ]
     },
-    "e3e5a9bb-ce8f-4792-9d82-3da976e2514c": {
+    "9cf16a46-58da-4a0e-b188-c20b22ef8a80": {
      "title": "Byggekvalitet",
-     "id": "e3e5a9bb-ce8f-4792-9d82-3da976e2514c",
+     "id": "9cf16a46-58da-4a0e-b188-c20b22ef8a80",
      "references": [
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "43a1ae99-12bf-470b-8d81-9d101c825250"

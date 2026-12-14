@@ -81,7 +81,7 @@
     "productCode": "AQMACKENZIEIN0,75X",
     "ean": "092592081529",
     "priceDetails": {
-     "priceValueId": 1013513,
+     "priceValueId": 1300578,
      "price": 3299,
      "priceFormatted": "3.299,-",
      "salesUnit": "sæt",
@@ -159,7 +159,7 @@
     "productCode": "AQMACKENZIEIN1,0X",
     "ean": "092592081536",
     "priceDetails": {
-     "priceValueId": 1013525,
+     "priceValueId": 1300606,
      "price": 3399,
      "priceFormatted": "3.399,-",
      "salesUnit": "sæt",
@@ -215,7 +215,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 11,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -237,7 +237,7 @@
     "productCode": "AQMACKENZIEIN1,5X",
     "ean": "092592081543",
     "priceDetails": {
-     "priceValueId": 1013537,
+     "priceValueId": 1300618,
      "price": 3699,
      "priceFormatted": "3.699,-",
      "salesUnit": "sæt",
@@ -289,11 +289,11 @@
      "productCode": "AQMACKENZIEIN1,5X"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager søndag den 20. december",
+     "deliveryDate": "2026-12-20T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -314,7 +314,7 @@
     "productCode": "AQMACKENZIEIN2,0X",
     "ean": "092592081550",
     "priceDetails": {
-     "priceValueId": 1013549,
+     "priceValueId": 1300640,
      "price": 3999,
      "priceFormatted": "3.999,-",
      "salesUnit": "sæt",
@@ -391,7 +391,7 @@
     "productCode": "AQMACKENZIEIN3,0X",
     "ean": "092592081574",
     "priceDetails": {
-     "priceValueId": 1013561,
+     "priceValueId": 1300665,
      "price": 4599,
      "priceFormatted": "4.599,-",
      "salesUnit": "sæt",
@@ -467,34 +467,27 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEINX er et smukt udført og solidt bygget kabel med varm, detaljeret og punchy lyd. Kablet giver et tydeligt løft i forhold til RCA-forbindelser, mens balanceret drift tilfører strammere bas, et bredere lydbillede og ekstra niveau. Den gennemførte konstruktion og medrivende gengivelse gør kablet til en overbevisende opgradering af et seriøst musikanlæg.",
+   "summary": "AQMACKENZIEINX fremstår som et smukt forarbejdet, solidt og robust signalkabel med tydelige lydmæssige fordele. Anmeldelserne fremhæver en varm, punchy og immersiv lyd, mens den balancerede XLR-forbindelse giver strammere bas, et bredere lydbillede og højere niveau end RCA. Kablet fuldender et hi-fi-anlæg med en imponerende gennemført præsentation.",
    "headlines": {
-    "premium construction and finish": {
-     "sentimentAnalysis": "Kablet roses gentagne gange for at være solidt, smukt udført og pænt færdiggjort.",
-     "simpleTitle": "Førsteklasses konstruktion og finish",
+    "solid, polished construction": {
+     "sentimentAnalysis": "Anmelderne roser gennemgående kablets solide konstruktion, flotte finish og evne til at fuldende et hi-fi-anlæg.",
+     "simpleTitle": "Solid og gennemført konstruktion",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "d539b97f-bc43-4218-9bfe-8aa8ef34ad49"
+     "key": "build",
+     "groupId": "40d24236-44dd-4ebb-b230-c9b6630ec19b"
     },
-    "warm, punchy and engaging sound": {
-     "sentimentAnalysis": "Lyden beskrives konsekvent som fremragende, mens balanceret drift tilfører strammere bas og et bredere lydbillede.",
-     "simpleTitle": "Varm, punchy og engagerende lyd",
+    "clearer, punchier sound than RCA": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som vellydende; én sammenligning rapporterer specifikt en stor forbedring i forhold til RCA, mens en anden nævner strammere bas og et bredere lydbillede.",
+     "simpleTitle": "Klarere og mere punchy lyd end RCA",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd"
-    },
-    "clear improvement over RCA": {
-     "sentimentAnalysis": "Den balancerede forbindelse beskrives som en tydeligt hørbar opgradering i forhold til RCA med ekstra niveau og forbedret gengivelse.",
-     "simpleTitle": "Tydelig forbedring i forhold til RCA",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd"
+     "key": "sound",
+     "groupId": "82581ffc-0d7c-4a87-be84-d967e80672f5"
     }
    },
    "grouping": {
-    "d539b97f-bc43-4218-9bfe-8aa8ef34ad49": {
+    "40d24236-44dd-4ebb-b230-c9b6630ec19b": {
      "title": "Byggekvalitet",
-     "id": "d539b97f-bc43-4218-9bfe-8aa8ef34ad49",
+     "id": "40d24236-44dd-4ebb-b230-c9b6630ec19b",
      "references": [
       "962c5b68-d9f1-4c83-962c-ec0d5c521c3d",
       "9d92615e-fa7b-4854-b9cc-705728d2590d",
@@ -502,9 +495,9 @@
       "40abcfef-5a5d-4aeb-8181-286ef29cc0f1"
      ]
     },
-    "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd": {
+    "82581ffc-0d7c-4a87-be84-d967e80672f5": {
      "title": "Lydkvalitet",
-     "id": "2d0d5f71-fc6a-4c27-88a7-aaafb25ad7fd",
+     "id": "82581ffc-0d7c-4a87-be84-d967e80672f5",
      "references": [
       "d7626d95-b101-467f-9841-0836f64aae2a",
       "9791e812-9cdf-4f41-a363-d60e9497a0de",
