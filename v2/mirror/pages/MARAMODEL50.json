@@ -43,7 +43,6 @@
    "productCodes": [
     "MARACD50N",
     "BW707S3",
-    "MARACD60X",
     "ARGTT4MK2",
     "DALIOPTICON6MK2",
     "BW603S3",
@@ -53,7 +52,8 @@
     "BWASW610M",
     "DALISUBK14",
     "BW704S3",
-    "DENHOME350"
+    "DENHOME350",
+    "MARACD60"
    ],
    "isOutlet": "false"
   },
@@ -207,14 +207,13 @@
     "productCode": "MARAMODEL50BK",
     "ean": "0747192141134",
     "priceDetails": {
-     "priceValueId": 1224428,
+     "priceValueId": 1354697,
      "price": 13490,
      "priceFormatted": "13.490,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 13490,
-     "unitPriceBefore": 13490
+     "unitPrice": 13490
     },
     "techSpecs": [
      {
@@ -253,8 +252,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "availableQuantity": 3,
+     "numberOfStoresExperience": 3,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -313,13 +312,14 @@
     "productCode": "MARAMODEL50SI",
     "ean": "0747192141141",
     "priceDetails": {
-     "priceValueId": 1207950,
+     "priceValueId": 1356296,
      "price": 13490,
      "priceFormatted": "13.490,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 13490
+     "unitPrice": 13490,
+     "unitPriceBefore": 13490
     },
     "techSpecs": [
      {
@@ -355,11 +355,12 @@
      "productCode": "MARAMODEL50SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 47-48 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -469,54 +470,53 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marantz Model 50 leverer varm, punchy og meget detaljeret lyd med et stort og medrivende lydbillede. Stærke effektreserver, raffineret musikalitet og en fremragende phono-forforstærker gør forstærkeren til et overbevisende centrum for både stereo og hjemmebiograf. Førsteklasses byggekvalitet, enkel betjening og stor begejstring giver en yderst positiv samlet vurdering.",
+   "summary": "Marantz Model 50 bliver modtaget med stor begejstring som en stereoforstærker med varm, detaljeret og omsluttende lyd, kraftfuld bas og rigelig effekt. Den raffinerede musikalitet, den brede scene samt den overbevisende gengivelse af stemmer og instrumenter bliver gentagne gange fremhævet, ligesom phono-trinnet, byggekvaliteten og den enkle betjening. Det samlede indtryk er en flot konstrueret og meget engagerende forstærker med fremragende værdi, som fungerer lige godt til stereo og hjemmebiograf.",
    "headlines": {
+    "wide, spacious soundstage": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som bred, rummelig og meget omsluttende med stærk stereoadskillelse.",
+     "simpleTitle": "Bred og rummelig lydscene",
+     "bias": "positive",
+     "key": "wide-soundstage",
+     "groupId": "aafa8c5c-e1d0-4ace-ac79-27ced079d0d9"
+    },
     "warm, detailed and immersive sound": {
-     "sentimentAnalysis": "Forstærkeren roses gentagne gange for varm klang, høj detaljegrad og en engagerende gengivelse.",
-     "simpleTitle": "Varm, detaljeret og medrivende lyd",
+     "sentimentAnalysis": "Anmeldelserne roser den varme klangbalance, de fine detaljer og den følelsesmæssigt engagerende gengivelse.",
+     "simpleTitle": "Varm, detaljeret og omsluttende lyd",
      "bias": "positive",
      "key": "warm-detailed-sound",
-     "groupId": "9f62a30a-cbc4-4dae-804e-9c33b081b5ef"
+     "groupId": "aafa8c5c-e1d0-4ace-ac79-27ced079d0d9"
     },
-    "broad, spacious stereo image": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver en bredere, dybere og mere medrivende scene, hvor stemmer og instrumenter placeres overbevisende i rummet.",
-     "simpleTitle": "Bredt og rummeligt stereoperspektiv",
+    "punchy bass and ample power": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den markante bas og den tilstrækkelige effekt til sikker kontrol over højttalerne i lytterummet.",
+     "simpleTitle": "Kontant bas og rigelig effekt",
      "bias": "positive",
-     "key": "spacious-soundstage",
-     "groupId": "9f62a30a-cbc4-4dae-804e-9c33b081b5ef"
+     "key": "bass-and-power",
+     "groupId": "777edcf6-8288-45b7-a2d0-6f1fb53b9e9b"
     },
-    "premium construction and easy operation": {
-     "sentimentAnalysis": "Forstærkeren beskrives konsekvent som velbygget, lækker i betjeningen og nem at bruge.",
-     "simpleTitle": "Førsteklasses kvalitet og enkel betjening",
+    "solid, premium construction": {
+     "sentimentAnalysis": "Anmeldelserne forbinder konsekvent forstærkeren med høj kvalitet og solid Marantz-konstruktion.",
+     "simpleTitle": "Solid konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "quality-and-operation",
-     "groupId": "2526ec95-7531-4210-a5bb-e3b685f92338"
+     "key": "solid-construction",
+     "groupId": "179a064f-1199-4f3f-a8c4-ecc4a9094562"
     },
-    "powerful drive for speakers": {
-     "sentimentAnalysis": "Anmeldelserne beskriver rigelig effekt og kraftfuld, dynamisk kontrol over højttalerne.",
-     "simpleTitle": "Kraftfuld højttalerdrift",
+    "highly regarded phono stage": {
+     "sentimentAnalysis": "Begge relevante anmeldelser roser specifikt det integrerede phono-trin.",
+     "simpleTitle": "Højt værdsat phono-trin",
      "bias": "positive",
-     "key": "speaker-drive",
-     "groupId": "c7fe08bd-becc-4ffa-b974-3df2e2df1579"
-    },
-    "excellent phono performance": {
-     "sentimentAnalysis": "Begge anmeldelser om phono-funktionen roser specifikt det integrerede phonotrin.",
-     "simpleTitle": "Fremragende phono-gengivelse",
-     "bias": "positive",
-     "key": "phono-performance",
-     "groupId": "a1c807ea-d190-4a47-bc49-7260b856a44a"
+     "key": "phono-quality",
+     "groupId": "c8bf6965-b668-4273-87a4-40bb5f2fb902"
     }
    },
    "grouping": {
-    "9f62a30a-cbc4-4dae-804e-9c33b081b5ef": {
+    "aafa8c5c-e1d0-4ace-ac79-27ced079d0d9": {
      "title": "Lydkvalitet",
-     "id": "9f62a30a-cbc4-4dae-804e-9c33b081b5ef",
+     "id": "aafa8c5c-e1d0-4ace-ac79-27ced079d0d9",
      "references": [
       "61348eb8-5549-4b75-984e-4baab4b1970d",
       "b11ddc0c-d522-4c59-b75a-ab95c969093e",
       "13c70e06-62f6-4148-9fe7-82961f84004c",
       "ec67203e-6f9b-41e1-991b-34eaba66548a",
-      "285fe79e-e425-46d6-93e4-7fe82b593811",
       "ff44dab5-e9c2-42be-9023-8d85e1d51cfa",
       "4defe28f-c488-446a-a102-39b6c01e431c",
       "891f2f6b-c4e3-49af-bdcb-b1d2eabae2bf",
@@ -525,26 +525,26 @@
       "1ef7fee7-af5f-409e-89d3-c227bb94bcb2"
      ]
     },
-    "2526ec95-7531-4210-a5bb-e3b685f92338": {
-     "title": "Byggekvalitet og betjening",
-     "id": "2526ec95-7531-4210-a5bb-e3b685f92338",
+    "179a064f-1199-4f3f-a8c4-ecc4a9094562": {
+     "title": "Byggekvalitet",
+     "id": "179a064f-1199-4f3f-a8c4-ecc4a9094562",
      "references": [
-      "b11ddc0c-d522-4c59-b75a-ab95c969093e",
       "285fe79e-e425-46d6-93e4-7fe82b593811",
-      "891f2f6b-c4e3-49af-bdcb-b1d2eabae2bf"
+      "891f2f6b-c4e3-49af-bdcb-b1d2eabae2bf",
+      "5f67de2c-f030-4e02-bff4-fe4e061a60f7"
      ]
     },
-    "c7fe08bd-becc-4ffa-b974-3df2e2df1579": {
+    "777edcf6-8288-45b7-a2d0-6f1fb53b9e9b": {
      "title": "Effekt",
-     "id": "c7fe08bd-becc-4ffa-b974-3df2e2df1579",
+     "id": "777edcf6-8288-45b7-a2d0-6f1fb53b9e9b",
      "references": [
       "e19d1ffe-7b85-4c18-a3cc-98e004ea0636",
       "ff44dab5-e9c2-42be-9023-8d85e1d51cfa"
      ]
     },
-    "a1c807ea-d190-4a47-bc49-7260b856a44a": {
-     "title": "Phonotrin",
-     "id": "a1c807ea-d190-4a47-bc49-7260b856a44a",
+    "c8bf6965-b668-4273-87a4-40bb5f2fb902": {
+     "title": "Phono-trin",
+     "id": "c8bf6965-b668-4273-87a4-40bb5f2fb902",
      "references": [
       "13c70e06-62f6-4148-9fe7-82961f84004c",
       "a1c7a751-b0af-4849-950c-15bf87ffbba5"

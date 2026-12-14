@@ -175,7 +175,7 @@
     "productCode": "MARACTON4BK",
     "ean": "7340055416931",
     "priceDetails": {
-     "priceValueId": 1222969,
+     "priceValueId": 1352994,
      "price": 2139,
      "priceFormatted": "2.139,-",
      "salesUnit": "stk",
@@ -218,10 +218,10 @@
     },
     "inventoryStatus": {
      "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 1,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 348,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -261,6 +261,7 @@
     "energySpecifications": {},
     "url": "/marshall-acton-iv-traadloes-hoejtaler/maracton4bk/",
     "canonicalUrl": "/marshall-acton-iv-traadloes-hoejtaler/maracton4bk/",
+    "lowestShippingPriceRaw": 299,
     "addOns": []
    }
   ],
@@ -274,14 +275,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 5,
-   "count": 5,
-   "reviewCount": 5,
+   "summary": "MARACTON4 leverer varm, fyldig og engagerende lyd i et kompakt og attraktivt format med en overraskende tung gengivelse. Den enkle betjening og pålidelige AUX-brug gør den daglige lytning ubesværet uden behov for app eller equalizer. Den stærke værdi gør højttaleren endnu mere attraktiv, selv om bassen kan virke en smule begrænset for lyttere, der ønsker meget dyb bas.",
+   "headlines": {
+    "warm, engaging and surprisingly weighty sound": {
+     "sentimentAnalysis": "Lyden roses konsekvent som engagerende, god og mere fyldig end forventet.",
+     "simpleTitle": "Varm, engagerende og overraskende fyldig lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "2e97ca60-d02e-4410-88c5-f73898cac08c"
+    },
+    "straightforward controls and AUX listening": {
+     "sentimentAnalysis": "Højttaleren anses for nem at betjene, og de fysiske knapper samt AUX-brug kræver kun få justeringer.",
+     "simpleTitle": "Enkel betjening og AUX-lytning",
+     "bias": "positive",
+     "key": "usability",
+     "groupId": "7a815341-30c0-4c38-8cd7-ade5c6db53ff"
+    },
+    "strong value for the price": {
+     "sentimentAnalysis": "Produktet opfattes som et attraktivt køb til prisen med stærk ydeevne for pengene.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "8ba16ee1-4f85-4206-84bb-6a1d9fe0f23b"
+    }
+   },
+   "grouping": {
+    "2e97ca60-d02e-4410-88c5-f73898cac08c": {
+     "title": "Lydkvalitet",
+     "id": "2e97ca60-d02e-4410-88c5-f73898cac08c",
+     "references": [
+      "4716cc0c-e0e4-4c6c-9c64-979a03dffcf5",
+      "dc23e609-5003-48b1-b50a-f37cc037694c",
+      "c8bc1629-7d6c-4369-a3bc-b035b682e172",
+      "3b2c317e-811c-4898-a174-9a6453aa89d1",
+      "2776108a-9a8f-40a7-882c-933f505c4fa9"
+     ]
+    },
+    "7a815341-30c0-4c38-8cd7-ade5c6db53ff": {
+     "title": "Brugervenlighed",
+     "id": "7a815341-30c0-4c38-8cd7-ade5c6db53ff",
+     "references": [
+      "dc23e609-5003-48b1-b50a-f37cc037694c",
+      "3b2c317e-811c-4898-a174-9a6453aa89d1"
+     ]
+    },
+    "8ba16ee1-4f85-4206-84bb-6a1d9fe0f23b": {
+     "title": "Pris og værdi",
+     "id": "8ba16ee1-4f85-4206-84bb-6a1d9fe0f23b",
+     "references": [
+      "4716cc0c-e0e4-4c6c-9c64-979a03dffcf5",
+      "c8bc1629-7d6c-4369-a3bc-b035b682e172"
+     ]
+    }
+   },
+   "rating": 4.83333333333333,
+   "count": 6,
+   "reviewCount": 6,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
-    "4": 0,
+    "4": 1,
     "5": 5
    }
   },

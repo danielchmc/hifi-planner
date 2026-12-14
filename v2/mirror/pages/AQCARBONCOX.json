@@ -61,7 +61,7 @@
     "productCode": "AQCARBONCOX0,75",
     "ean": "092592081154",
     "priceDetails": {
-     "priceValueId": 1012445,
+     "priceValueId": 1293805,
      "price": 2099,
      "priceFormatted": "2.099,-",
      "salesUnit": "stk",
@@ -117,7 +117,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 8,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -139,7 +139,7 @@
     "productCode": "AQCARBONCOX1,0",
     "ean": "092592083691",
     "priceDetails": {
-     "priceValueId": 1012451,
+     "priceValueId": 1293814,
      "price": 2299,
      "priceFormatted": "2.299,-",
      "salesUnit": "stk",
@@ -217,7 +217,7 @@
     "productCode": "AQCARBONCOX1,5",
     "ean": "092592081161",
     "priceDetails": {
-     "priceValueId": 1012457,
+     "priceValueId": 1293829,
      "price": 2599,
      "priceFormatted": "2.599,-",
      "salesUnit": "stk",
@@ -269,12 +269,11 @@
      "productCode": "AQCARBONCOX1,5"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -295,7 +294,7 @@
     "productCode": "AQCARBONCOX2,0",
     "ean": "092592083707",
     "priceDetails": {
-     "priceValueId": 1012463,
+     "priceValueId": 1293845,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -347,11 +346,11 @@
      "productCode": "AQCARBONCOX2,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -372,7 +371,7 @@
     "productCode": "AQCARBONCOX3,0",
     "ean": "092592081178",
     "priceDetails": {
-     "priceValueId": 1012469,
+     "priceValueId": 1293855,
      "price": 3599,
      "priceFormatted": "3.599,-",
      "salesUnit": "stk",
@@ -424,11 +423,11 @@
      "productCode": "AQCARBONCOX3,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -449,7 +448,7 @@
     "productCode": "AQCARBONCOX5,0",
     "ean": "092592081192",
     "priceDetails": {
-     "priceValueId": 1012475,
+     "priceValueId": 1293872,
      "price": 4999,
      "priceFormatted": "4.999,-",
      "salesUnit": "stk",

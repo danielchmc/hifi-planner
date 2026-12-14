@@ -20,7 +20,7 @@
   "gallery": [
    "b14b9f61-7d29-49c4-8d80-bdb6007469ae"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 244601,
@@ -114,7 +114,7 @@
     "productCode": "AQBWTBIRD-A",
     "ean": "092592021075",
     "priceDetails": {
-     "priceValueId": 1012368,
+     "priceValueId": 1293602,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -192,7 +192,7 @@
     "productCode": "AQBWTBIRD-B",
     "ean": "092592021136",
     "priceDetails": {
-     "priceValueId": 1012374,
+     "priceValueId": 1293611,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -270,7 +270,7 @@
     "productCode": "AQBWTBIRD-C",
     "ean": "092592021112",
     "priceDetails": {
-     "priceValueId": 1012380,
+     "priceValueId": 1293626,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -351,7 +351,7 @@
     "productCode": "AQBWTBIRD-D",
     "ean": "092592021099",
     "priceDetails": {
-     "priceValueId": 1012386,
+     "priceValueId": 1293634,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -403,12 +403,11 @@
      "productCode": "AQBWTBIRD-D"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

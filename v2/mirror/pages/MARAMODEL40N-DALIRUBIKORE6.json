@@ -199,7 +199,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 17,
+        "availableQuantity": 21,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.990,-",
@@ -219,10 +219,11 @@
         "productCode": "MARAMODEL40NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager tirsdag den 22. december",
-        "deliveryDate": "2026-12-22T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 7,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.990,-",
        "priceRaw": 17990,
@@ -253,7 +254,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 12,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -274,11 +275,10 @@
         "productCode": "DALIRUBIKORE6HGMA"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 2-4 hverdage",
+        "description": "Forventes på lager lørdag den 23. januar",
+        "deliveryDate": "2027-01-23T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 4,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "39.998,-",
        "priceRaw": 19999,
@@ -300,7 +300,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 4,
+        "availableQuantity": 6,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -323,7 +323,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 16,
+        "availableQuantity": 12,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "39.998,-",
@@ -347,15 +347,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.88888888888889,
-   "count": 144,
-   "reviewCount": 78,
+   "rating": 4.88965517241379,
+   "count": 145,
+   "reviewCount": 79,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 4,
     "4": 8,
-    "5": 132
+    "5": 133
    }
   },
   "boxContent": [],

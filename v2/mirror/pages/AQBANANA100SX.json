@@ -80,7 +80,7 @@
     "productCode": "AQBANANA100S",
     "ean": "092592088313",
     "priceDetails": {
-     "priceValueId": 819458,
+     "priceValueId": 1292888,
      "price": 472,
      "priceFormatted": "472,-",
      "salesUnit": "sæt",
@@ -126,7 +126,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 152,
+     "availableQuantity": 112,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -146,84 +146,73 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "Disse bananstik giver en sikker højttalerforbindelse med stor kontaktflade, flot finish og imponerende værdi for pengene. Monteringen er generelt nem og giver en varm, punchy og omsluttende lydforbindelse, selv om de meget små skruer kan være besværlige, og nogle stik rager ud af terminalerne. Solid konstruktion, stabil pasform og god kompatibilitet gør AQBANANA100SX til en klar anbefaling til de fleste højttalersystemer.",
+   "summary": "AQ Banana 100 SX giver en varm, slagkraftig og omsluttende forbindelsesopgradering med solid konstruktion og sikkert greb i terminalerne. Monteringen føles enkel, og kabeltilslutningen bliver mærkbart lettere, mens BFA-designet giver en stor og stabil kontaktflade. Meget små skruer, lejlighedsvis ekstra længde og begrænset plads til meget tykke kabler er de største ulemper, men den samlede værdi er stadig fremragende.",
    "headlines": {
-    "tiny screws are difficult to handle": {
-     "sentimentAnalysis": "De små skruer i en ikke-standard størrelse beskrives gentagne gange som besværlige; de kan falde ud og kræver passende præcisionsværktøj.",
-     "simpleTitle": "Meget små skruer er vanskelige at håndtere",
-     "bias": "negative",
-     "key": "fiddly-screws",
-     "groupId": "6fc288b2-f0a9-4db7-b071-c6edd062570e"
-    },
-    "secure fit and large contact area": {
-     "sentimentAnalysis": "Stikkene roses for en fast forbindelse og et sikkert sæde i højttalerterminalerne, mens BFA-designet giver en stor kontaktflade.",
-     "simpleTitle": "Stabil pasform og stor kontaktflade",
+    "secure, broad-contact fit": {
+     "sentimentAnalysis": "Stikkene roses for sikkert greb i terminalerne, solid fornemmelse og stor BFA-kontakt.",
+     "simpleTitle": "Sikkert greb med stor kontaktflade",
      "bias": "positive",
-     "key": "secure-fit",
-     "groupId": "4405353f-d8f5-4dc3-842e-4d3a811bbf52"
+     "key": "secure-contact",
+     "groupId": "dd9d9280-f995-4309-b5f7-43a7a6bee05a"
     },
-    "simple cable installation": {
-     "sentimentAnalysis": "Bananstikkene gør tilslutning og montering af højttalerkabler enkel og bekvem.",
+    "tiny screws complicate installation": {
+     "sentimentAnalysis": "Meget små låseskruer kræver forsigtighed og passende mikroværktøj, hvilket gør monteringen besværlig.",
+     "simpleTitle": "Meget små skruer besværliggør monteringen",
+     "bias": "negative",
+     "key": "small-screws",
+     "groupId": "90371867-1849-471b-923d-c931cd294b82"
+    },
+    "easy cable mounting": {
+     "sentimentAnalysis": "Kabelmonteringen beskrives som nem og praktisk med god pasform efter montering.",
      "simpleTitle": "Nem kabelmontering",
      "bias": "positive",
-     "key": "easy-installation",
-     "groupId": "5b0698fd-e069-4bba-9e99-ae7342b7be7a"
+     "key": "easy-mounting",
+     "groupId": "90371867-1849-471b-923d-c931cd294b82"
     },
-    "some plugs protrude from terminals": {
-     "sentimentAnalysis": "Stikkene kan rage tydeligt ud af nogle receiver-terminaler, og en anmeldelse nævner også, at de let bøjer.",
-     "simpleTitle": "Nogle stik rager ud af terminalerne",
+    "length and cable clearance can be limiting": {
+     "sentimentAnalysis": "Den ekstra længde kan stikke ud af terminalerne, mens stikkene i nogle installationer hurtigt kan bøje.",
+     "simpleTitle": "Længde og kabelplads kan være begrænsende",
      "bias": "negative",
-     "key": "terminal-protrusion",
-     "groupId": "4405353f-d8f5-4dc3-842e-4d3a811bbf52"
+     "key": "clearance",
+     "groupId": "dd9d9280-f995-4309-b5f7-43a7a6bee05a"
     },
-    "suitable for standard and moderately thick cables": {
-     "sentimentAnalysis": "Stikkene kan tage relativ kraftige højttalerkabler, men meget tykke kabler kan kræve en større model, og kompatibiliteten er ikke universel.",
-     "simpleTitle": "Egnet til standard- og middeltykke kabler",
-     "bias": "meh",
-     "key": "cable-fit",
-     "groupId": "dfe82202-0fe4-4eac-9521-45b047575f34"
+    "good support for thick cables": {
+     "sentimentAnalysis": "Stikkene kan håndtere store kabeltværsnit, men de tykkeste kabler kan kræve en større model.",
+     "simpleTitle": "God understøttelse af tykke kabler",
+     "bias": "positive",
+     "key": "thick-cables",
+     "groupId": "898e755f-5c68-4192-aa8c-f581a809ad9c"
     }
    },
    "grouping": {
-    "4405353f-d8f5-4dc3-842e-4d3a811bbf52": {
-     "title": "Forbindelse og pasform",
-     "id": "4405353f-d8f5-4dc3-842e-4d3a811bbf52",
+    "dd9d9280-f995-4309-b5f7-43a7a6bee05a": {
+     "title": "Pasform og kontakt",
+     "id": "dd9d9280-f995-4309-b5f7-43a7a6bee05a",
      "references": [
       "4839db3a-8c05-42e7-ab89-be3b9ee47d91",
-      "b430d794-983b-4495-8e2c-7938f7c01973",
       "7c90b249-88f3-43ef-a3db-98732f6c94b4",
-      "96eb45bb-97a7-4d84-b974-193c11dc4c6b",
-      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0"
+      "2db6a0ef-fed0-45ca-9f4a-e7acbc083c48",
+      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0",
+      "96eb45bb-97a7-4d84-b974-193c11dc4c6b"
      ]
     },
-    "5b0698fd-e069-4bba-9e99-ae7342b7be7a": {
+    "90371867-1849-471b-923d-c931cd294b82": {
      "title": "Montering",
-     "id": "5b0698fd-e069-4bba-9e99-ae7342b7be7a",
+     "id": "90371867-1849-471b-923d-c931cd294b82",
      "references": [
-      "f63921c6-e2fe-43d7-b191-824563e6d65a",
       "b430d794-983b-4495-8e2c-7938f7c01973",
       "7c90b249-88f3-43ef-a3db-98732f6c94b4",
-      "2cfb5be7-46b0-48d0-9dad-a31ca3bec24c",
-      "f170324b-723e-4f38-8f0a-4d1b5df7d90a"
-     ]
-    },
-    "6fc288b2-f0a9-4db7-b071-c6edd062570e": {
-     "title": "Skruer",
-     "id": "6fc288b2-f0a9-4db7-b071-c6edd062570e",
-     "references": [
-      "3a8af2f3-2dcf-4c18-95ca-de0f60fe46ec",
       "a2a019a2-f321-46dd-9356-0bf516f4080f",
-      "7c90b249-88f3-43ef-a3db-98732f6c94b4",
       "f170324b-723e-4f38-8f0a-4d1b5df7d90a"
      ]
     },
-    "dfe82202-0fe4-4eac-9521-45b047575f34": {
+    "898e755f-5c68-4192-aa8c-f581a809ad9c": {
      "title": "Kabelkompatibilitet",
-     "id": "dfe82202-0fe4-4eac-9521-45b047575f34",
+     "id": "898e755f-5c68-4192-aa8c-f581a809ad9c",
      "references": [
       "a2a019a2-f321-46dd-9356-0bf516f4080f",
-      "ac609ae6-fe00-4c85-ac65-7d08a600a3f3",
-      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0"
+      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0",
+      "ac609ae6-fe00-4c85-ac65-7d08a600a3f3"
      ]
     }
    },

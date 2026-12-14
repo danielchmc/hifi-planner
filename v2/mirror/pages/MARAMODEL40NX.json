@@ -37,7 +37,7 @@
    "20dc6542-ec18-472b-ab83-e06b6e041732",
    "c06d881b-ea85-44b3-8ec7-54c6709ee1b1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 171351,
@@ -48,7 +48,6 @@
    "productCodes": [
     "BW603S3",
     "ARGTT4MK2",
-    "MARACD60X",
     "MOFISOURCEPOINT8",
     "BW706S3",
     "DALIOPTICON6MK2",
@@ -58,7 +57,8 @@
     "DALIOPTICON8MK2",
     "BW704S3",
     "BW703S3",
-    "MARACD70"
+    "MARACD70",
+    "MARACD60"
    ],
    "isOutlet": "false"
   },
@@ -147,32 +147,11 @@
     ]
    },
    {
-    "index": 10,
-    "title": "Ydelse",
+    "index": 125,
+    "title": "Generelle egenskaber",
     "content": [
      {
-      "term": "Udgangseffekt 4 ohm",
-      "value": "100 watt"
-     },
-     {
-      "term": "Udgangseffekt 8 ohm",
-      "value": "70 watt"
-     },
-     {
-      "term": "Forvrængning (THD)",
-      "value": "0,02%"
-     },
-     {
-      "term": "Signal/støjforhold",
-      "value": "113 dB"
-     },
-     {
-      "term": "Dæmpningsfaktor",
-      "value": ">100"
-     },
-     {
-      "term": "Forstærkerteknologi",
-      "value": "Analog"
+      "value": "Front med centerplade i aluminium og ikonisk rundt display \n100% diskret opbygget forstærkerdel \nAnalogt Klasse AB effekttrin\nRingkernetrafo med dobbelt afskærmning\nHDAM-SA3 kredsløb i effektdel\nDedikeret MM-pladespillerindgang \nIndbygget D/A-konverter\nElektronisk volumenkontrol\nMass Storage USB-A (musikafspilning og 5V/1A ladefunktion)\nJustering af delefrekvens på subwoofer-udgang (Bass Management), 40/60/80/100/120Hz\nHøretelefon-udgang på front (6,3 mm, HDAM SA-2)\nDobbelt bundplade\nForgyldte terminaler\nIR-ind/ud\nSystemfjernbetjening medfølger (RC005PM)\n* Understøttelse af stemmestyring på dit lokale sprog afhænger af, hvad den enkelte tjeneste tilbyder. Stemmestyring kræver, at du har en separat stemmestyrings-enhed koblet på dit netværk sammen med MODEL 40n, for eksempel din smartphone eller en separat smarthøjtaler, som kan fås for små penge."
      }
     ]
    },
@@ -207,11 +186,32 @@
     ]
    },
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
+    "index": 10,
+    "title": "Ydelse",
     "content": [
      {
-      "value": "Front med centerplade i aluminium og ikonisk rundt display \n100% diskret opbygget forstærkerdel \nAnalogt Klasse AB effekttrin\nRingkernetrafo med dobbelt afskærmning\nHDAM-SA3 kredsløb i effektdel\nDedikeret MM-pladespillerindgang \nIndbygget D/A-konverter\nElektronisk volumenkontrol\nMass Storage USB-A (musikafspilning og 5V/1A ladefunktion)\nJustering af delefrekvens på subwoofer-udgang (Bass Management), 40/60/80/100/120Hz\nHøretelefon-udgang på front (6,3 mm, HDAM SA-2)\nDobbelt bundplade\nForgyldte terminaler\nIR-ind/ud\nSystemfjernbetjening medfølger (RC005PM)\n* Understøttelse af stemmestyring på dit lokale sprog afhænger af, hvad den enkelte tjeneste tilbyder. Stemmestyring kræver, at du har en separat stemmestyrings-enhed koblet på dit netværk sammen med MODEL 40n, for eksempel din smartphone eller en separat smarthøjtaler, som kan fås for små penge."
+      "term": "Udgangseffekt 4 ohm",
+      "value": "100 watt"
+     },
+     {
+      "term": "Udgangseffekt 8 ohm",
+      "value": "70 watt"
+     },
+     {
+      "term": "Forvrængning (THD)",
+      "value": "0,02%"
+     },
+     {
+      "term": "Signal/støjforhold",
+      "value": "113 dB"
+     },
+     {
+      "term": "Dæmpningsfaktor",
+      "value": ">100"
+     },
+     {
+      "term": "Forstærkerteknologi",
+      "value": "Analog"
      }
     ]
    },
@@ -242,7 +242,7 @@
     "productCode": "MARAMODEL40NBK",
     "ean": "0747192135973",
     "priceDetails": {
-     "priceValueId": 1208027,
+     "priceValueId": 1351172,
      "price": 17990,
      "priceFormatted": "17.990,-",
      "salesUnit": "stk",
@@ -288,7 +288,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 17,
+     "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -350,13 +350,14 @@
     "productCode": "MARAMODEL40NSI",
     "ean": "0747192135980",
     "priceDetails": {
-     "priceValueId": 1207949,
+     "priceValueId": 1356295,
      "price": 17990,
      "priceFormatted": "17.990,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 17990
+     "unitPrice": 17990,
+     "unitPriceBefore": 17990
     },
     "techSpecs": [
      {
@@ -392,11 +393,12 @@
      "productCode": "MARAMODEL40NSI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 7,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -527,55 +529,62 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARAMODEL40NX leverer en varm, detaljeret og kraftfuld lyd med et rummeligt lydbillede og kontant bas. Streaming, tilslutningsmuligheder og den omfattende udstyrspakke gør forstærkeren meget alsidig, mens den førsteklasses konstruktion og det kompakte alt-i-én-design er yderligere styrker. HEOS-betjeningen fungerer generelt godt efter lidt tilvænning, men enkelte anmeldelser kritiserer appen og oplever lyden som for farvet til en helt neutral smag.",
+   "summary": "MARAMODEL40NX roses bredt for sin varme, detaljerede og kraftfulde lyd, stærke tilslutningsmuligheder og elegante alt-i-en-design. Streaming, indgange og forstærkning er generelt nemme at bruge, selv om HEOS-appen får blandede tilbagemeldinger og kan kræve lidt tilvænning. Et lille mindretal synes, at klangbalancen er for farvet, men samlet set betragtes forstærkeren som et særdeles kapabelt valg med høj kvalitet, god værdi og bred systemkompatibilitet.",
    "headlines": {
     "warm, detailed and powerful sound": {
-     "sentimentAnalysis": "Forstærkeren roses gentagne gange for varm, klar, detaljeret og kraftfuld gengivelse.",
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende en varm, klar, detaljeret og slagkraftig gengivelse med overbevisende kraft selv ved lav lydstyrke.",
      "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
+     "groupId": "1ee4a364-2778-41a2-a2cf-3251b439be53"
     },
-    "streaming and connections work very well": {
-     "sentimentAnalysis": "Streamingtjenester, AirPlay og tv-tilslutning beskrives som pålidelige og af høj kvalitet.",
-     "simpleTitle": "Streaming og tilslutninger fungerer rigtig godt",
+    "natural and balanced presentation": {
+     "sentimentAnalysis": "Flere anmeldelser roser den glatte, naturlige og afbalancerede klangkarakter, som samtidig bevarer klarhed og musikalske detaljer.",
+     "simpleTitle": "Naturlig og afbalanceret gengivelse",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "1ee4a364-2778-41a2-a2cf-3251b439be53"
+    },
+    "heos works well after familiarisation": {
+     "sentimentAnalysis": "Flere anmeldelser fortæller, at HEOS-appen bliver nem og effektiv efter kort tilvænning, med mange kilder og nyttig integration.",
+     "simpleTitle": "HEOS fungerer godt efter tilvænning",
      "bias": "positive",
      "key": "streaming",
-     "groupId": "ba69e0ea-aa15-4f88-826f-a73151970b00"
+     "groupId": "dd5fa285-695f-4ed8-8325-f6f38bb4a08f"
     },
-    "heos takes some getting used to": {
-     "sentimentAnalysis": "HEOS er funktionel, men brugerfladen og integrationen af tredjepartsapps opleves som mindre intuitiv end konkurrerende løsninger.",
-     "simpleTitle": "HEOS kræver lidt tilvænning",
-     "bias": "negative",
-     "key": "heos",
-     "groupId": "1ca92e60-0486-4d0d-9459-97555309d445"
-    },
-    "premium, versatile all-in-one design": {
-     "sentimentAnalysis": "Den integrerede DAC, phono-trin, hovedtelefonudgang, tilslutningsmuligheder og kompakte format opleves som meget kompetente og praktiske.",
-     "simpleTitle": "Førsteklasses og alsidigt alt-i-én-design",
+    "broad inputs and streaming options": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter de mange tilslutninger, den fleksible kildesupport og den praktiske brug med TV, USB, AirPlay og større streamingtjenester.",
+     "simpleTitle": "Mange indgange og streamingmuligheder",
      "bias": "positive",
      "key": "features",
-     "groupId": "0bdca201-7b7a-4f2e-8a9a-3e55f197bada"
+     "groupId": "02fe0867-b37d-4f28-a96a-be35570208fd"
     },
-    "clear soundstage and punchy bass": {
-     "sentimentAnalysis": "Anmeldelser fremhæver en rummelig og klar gengivelse, fast bas og god definition.",
-     "simpleTitle": "Klar lydbillede og kontant bas",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
-    },
-    "sound may be too coloured for neutral listening": {
-     "sentimentAnalysis": "En anmeldelse kritiserer den kraftige klangfarvning, mens en anden betragter den varme karakter som et spørgsmål om smag.",
-     "simpleTitle": "Lyden kan være for farvet til neutral gengivelse",
+    "tonal balance can sound too coloured": {
+     "sentimentAnalysis": "En anmeldelse kritiserer en tydelig farvning i mellemtonen og diskanten, mens en anden betragter den varme karakter som et spørgsmål om personlig smag.",
+     "simpleTitle": "Klangbalancen kan virke for farvet",
      "bias": "negative",
      "key": "sound",
-     "groupId": "b3bbaab2-2f7a-4469-9c63-52a786d2247e"
+     "groupId": "1ee4a364-2778-41a2-a2cf-3251b439be53"
+    },
+    "app integration has limitations": {
+     "sentimentAnalysis": "HEOS-appen kritiseres for svagere integration med visse musiktjenester og for at klare sig dårligere end konkurrerende streamingplatforme.",
+     "simpleTitle": "App-integration har begrænsninger",
+     "bias": "negative",
+     "key": "streaming",
+     "groupId": "dd5fa285-695f-4ed8-8325-f6f38bb4a08f"
+    },
+    "premium, elegant construction": {
+     "sentimentAnalysis": "Anmeldelserne beskriver forstærkeren som stilfuld, moderne, velbygget og overbevisende eksklusiv.",
+     "simpleTitle": "Eksklusiv og elegant konstruktion",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "f84005e1-dbdf-4bef-bfb7-21bdc7801139"
     }
    },
    "grouping": {
-    "b3bbaab2-2f7a-4469-9c63-52a786d2247e": {
+    "1ee4a364-2778-41a2-a2cf-3251b439be53": {
      "title": "Lydkvalitet",
-     "id": "b3bbaab2-2f7a-4469-9c63-52a786d2247e",
+     "id": "1ee4a364-2778-41a2-a2cf-3251b439be53",
      "references": [
       "b4080bb2-6e4b-4e62-952c-6d12dbd57044",
       "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
@@ -590,6 +599,7 @@
       "cfd60456-be5f-472e-8d87-f7a590383ab3",
       "ed3b1b9b-723c-412f-a523-e3e321f0c2aa",
       "e8d0a4af-9c5e-4f64-802e-fec4e2e9a086",
+      "aed8983d-3be4-4157-916a-6269b2a0c24b",
       "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
       "bc797b0e-a200-4aa3-805e-c39618f3e44b",
       "4ff1b6ea-93f2-4909-bb33-c8bacb2659c5",
@@ -597,45 +607,41 @@
       "3e0ffdb3-d22c-45ea-b8c8-2ae85151b4cd",
       "a67a92e9-1448-4a99-8c47-426e949600b2",
       "d0e9565b-d05e-4ee8-8495-6139cef149e0",
-      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
       "cb5fca5e-a3cd-4639-9089-ee5b51017918"
      ]
     },
-    "1ca92e60-0486-4d0d-9459-97555309d445": {
-     "title": "HEOS-app og betjening",
-     "id": "1ca92e60-0486-4d0d-9459-97555309d445",
+    "dd5fa285-695f-4ed8-8325-f6f38bb4a08f": {
+     "title": "Streaming og app",
+     "id": "dd5fa285-695f-4ed8-8325-f6f38bb4a08f",
      "references": [
       "b4080bb2-6e4b-4e62-952c-6d12dbd57044",
+      "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
       "92fde8fc-ee40-4e4f-94a4-2a9e48cec840",
       "0a100ce8-dff7-4891-896d-4b0169f843b7",
       "cfd60456-be5f-472e-8d87-f7a590383ab3",
       "aed8983d-3be4-4157-916a-6269b2a0c24b",
       "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
+      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
       "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2"
      ]
     },
-    "ba69e0ea-aa15-4f88-826f-a73151970b00": {
-     "title": "Streaming og tilslutning",
-     "id": "ba69e0ea-aa15-4f88-826f-a73151970b00",
+    "02fe0867-b37d-4f28-a96a-be35570208fd": {
+     "title": "Funktioner og tilslutninger",
+     "id": "02fe0867-b37d-4f28-a96a-be35570208fd",
      "references": [
-      "7f74c9d6-57bc-498b-abae-5a6cfd26324f",
-      "51732cd8-afbd-474e-bfe6-1ccfe2d5bc54",
       "92fde8fc-ee40-4e4f-94a4-2a9e48cec840",
-      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
+      "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
       "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
-      "9e9d0382-c299-47a7-8d0c-23d84c8d3d20"
+      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171"
      ]
     },
-    "0bdca201-7b7a-4f2e-8a9a-3e55f197bada": {
-     "title": "Funktioner og fleksibilitet",
-     "id": "0bdca201-7b7a-4f2e-8a9a-3e55f197bada",
+    "f84005e1-dbdf-4bef-bfb7-21bdc7801139": {
+     "title": "Design og byggekvalitet",
+     "id": "f84005e1-dbdf-4bef-bfb7-21bdc7801139",
      "references": [
-      "7f74c9d6-57bc-498b-abae-5a6cfd26324f",
-      "9e9d0382-c299-47a7-8d0c-23d84c8d3d20",
-      "0acbf7ce-e8eb-42a6-98a5-5db2e9d7c171",
-      "3e0ffdb3-d22c-45ea-b8c8-2ae85151b4cd",
-      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2",
-      "cb5fca5e-a3cd-4639-9089-ee5b51017918"
+      "30a5eabe-8fb9-45cd-9123-5063a1352e6e",
+      "0a231b29-e003-4c3e-8a4a-2d0b86e7c190",
+      "f110a0ac-75df-42a8-a2ea-0c2bcdd5fdc2"
      ]
     }
    },

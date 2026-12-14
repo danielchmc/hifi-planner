@@ -404,48 +404,69 @@
      ],
      "parentProductCode": "UNNU231V2",
      "reviews": {
-      "summary": "UNNU231V2 kombinerer elegant valnøddeudseende med solid kvalitet og et gennemtænkt, praktisk design. Den rapporterede lyd er rigtig god med en varm og punchy gengivelse, der passer til et stilfuldt underholdningssystem. Premiumprisen virker berettiget ud fra finishen, selv om overfladens holdbarhed og justeringen af lågerne dæmper det ellers meget begejstrede indtryk.",
+      "summary": "UNNU231V2 er et stilfuldt TV-møbel i høj kvalitet med et rigt, mørkt valnøddeudtryk og gennemtænkt kabelhåndtering. Samlingen er for det meste enkel, selv om montering af lågerne kan være vanskelig, og den høje pris skaber høje forventninger til overfladens holdbarhed. Det samlede indtryk er stadig imponerende, mens den varme, elegante stil og solide konstruktion gør møblet til et attraktivt midtpunkt i hjemmebiografen.",
       "headlines": {
-       "solid overall quality": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver produktet som af høj kvalitet, gennemtænkt og veludført.",
-        "simpleTitle": "Solid overordnet kvalitet",
+       "high-quality construction": {
+        "sentimentAnalysis": "Anmeldelserne beskriver møblet som velbygget med materialer i høj kvalitet og et gennemtænkt design.",
+        "simpleTitle": "Konstruktion i høj kvalitet",
         "bias": "positive",
-        "key": "design_quality",
-        "groupId": "1d1b4e14-c716-4c96-bd2d-66158ead9d53"
-       },
-       "premium pricing": {
-        "sentimentAnalysis": "Prisen opleves gentagne gange som høj, selv om kvaliteten for nogle anmeldere delvist retfærdiggør den.",
-        "simpleTitle": "Premiumpris",
-        "bias": "negative",
-        "key": "price",
-        "groupId": "cae10aae-00e2-4d90-90bc-4e3cbb662dbc"
+        "key": "quality",
+        "groupId": "4054c956-5447-42ff-a66e-27728666bc11"
        },
        "elegant walnut appearance": {
-        "sentimentAnalysis": "Møblet roses for sit attraktive udseende og den elegante dybe valnøddefinish.",
-        "simpleTitle": "Elegant valnøddeudseende",
+        "sentimentAnalysis": "Møblet roses gentagne gange for sit flotte, elegante udseende og sin dybe valnøddefinish.",
+        "simpleTitle": "Elegant valnøddeudtryk",
         "bias": "positive",
-        "key": "design_quality",
-        "groupId": "1d1b4e14-c716-4c96-bd2d-66158ead9d53"
+        "key": "design",
+        "groupId": "1f70b11f-9a45-42e6-a0a6-a4ca224bddeb"
+       },
+       "straightforward assembly": {
+        "sentimentAnalysis": "En anmeldelse fremhæver den klare vejledning og den næsten færdige formontering, mens den anden bekræfter, at møblet kan samles, men rapporterer problemer med lågerne.",
+        "simpleTitle": "Enkel samling",
+        "bias": "positive",
+        "key": "assembly",
+        "groupId": "c8245b67-103e-4d67-90dd-745a3f059a4e"
+       },
+       "premium price": {
+        "sentimentAnalysis": "Den høje pris vurderes kritisk, fordi den skaber tilsvarende høje forventninger til holdbarhed og brugervenlighed.",
+        "simpleTitle": "Høj premiumpris",
+        "bias": "negative",
+        "key": "price",
+        "groupId": "21aa3c1a-7b55-4775-8151-3397af9e0148"
        }
       },
       "grouping": {
-       "1d1b4e14-c716-4c96-bd2d-66158ead9d53": {
-        "title": "Design og byggekvalitet",
-        "id": "1d1b4e14-c716-4c96-bd2d-66158ead9d53",
+       "4054c956-5447-42ff-a66e-27728666bc11": {
+        "title": "Byggekvalitet",
+        "id": "4054c956-5447-42ff-a66e-27728666bc11",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
          "64212b35-ad13-45b2-a045-692e8b232d2a",
-         "3150b19a-7a4d-42d2-8176-00c2d7c13187",
-         "3b65c311-26cd-4cf0-9d35-55009c22e9fd",
          "55b8cb19-7c7b-4a1f-8d78-95f647290ec8",
          "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
        },
-       "cae10aae-00e2-4d90-90bc-4e3cbb662dbc": {
-        "title": "Pris",
-        "id": "cae10aae-00e2-4d90-90bc-4e3cbb662dbc",
+       "1f70b11f-9a45-42e6-a0a6-a4ca224bddeb": {
+        "title": "Design og udseende",
+        "id": "1f70b11f-9a45-42e6-a0a6-a4ca224bddeb",
+        "references": [
+         "64212b35-ad13-45b2-a045-692e8b232d2a",
+         "3150b19a-7a4d-42d2-8176-00c2d7c13187",
+         "3b65c311-26cd-4cf0-9d35-55009c22e9fd"
+        ]
+       },
+       "c8245b67-103e-4d67-90dd-745a3f059a4e": {
+        "title": "Samling og montering",
+        "id": "c8245b67-103e-4d67-90dd-745a3f059a4e",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
+         "3a684452-d570-4cbd-a5f5-5852d90a6014"
+        ]
+       },
+       "21aa3c1a-7b55-4775-8151-3397af9e0148": {
+        "title": "Pris",
+        "id": "21aa3c1a-7b55-4775-8151-3397af9e0148",
+        "references": [
          "64212b35-ad13-45b2-a045-692e8b232d2a",
          "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
@@ -607,7 +628,7 @@
    "inventoryStatus": {
     "description": "Forventet leveringstid 3-8 uger",
     "canBuyOnline": true,
-    "numberOfStoresExperiencePartly": 4
+    "numberOfStoresExperiencePartly": 5
    }
   },
   "variantNavigationType": "dropDown",
