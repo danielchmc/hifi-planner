@@ -42,7 +42,7 @@
    "47ad0f0e-3abd-437f-94d0-190d192038c9",
    "3964452d-2d64-4c30-b2a5-7efb357c78e1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 229917,
@@ -312,7 +312,7 @@
     "productCode": "MARACINEMA30BK",
     "ean": "0747192140458",
     "priceDetails": {
-     "priceValueId": 1208021,
+     "priceValueId": 1351158,
      "price": 34990,
      "priceFormatted": "34.990,-",
      "salesUnit": "stk",
@@ -354,11 +354,12 @@
      "productCode": "MARACINEMA30BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -442,7 +443,7 @@
     "productCode": "MARACINEMA30SI",
     "ean": "0747192140465",
     "priceDetails": {
-     "priceValueId": 1208022,
+     "priceValueId": 1351159,
      "price": 34990,
      "priceFormatted": "34.990,-",
      "salesUnit": "stk",
@@ -484,12 +485,11 @@
      "productCode": "MARACINEMA30SI"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 25. december",
+     "deliveryDate": "2026-12-25T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -674,58 +674,43 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACINEMA30 leverer en kraftfuld, varm og særdeles musikalsk gengivelse med klar og slagkraftig lyd, der gør både musik og film medrivende. Solid konstruktion, eksklusivt design, stærk multikanaleffekt og gode muligheder for hjemmebiograf gør oplevelsen endnu bedre. Dirac Live kan give en imponerende rumtilpasset finjustering, men ekstra omkostninger, en ustabil app og et svært aflæseligt display trækker lidt ned i en ellers fremragende oplevelse.",
+   "summary": "MARACINEMA30 leverer en varm, ren, dynamisk og meget medrivende lyd til både musik og film samt rigeligt med effekt til krævende flerkanalsopsætninger. Dirac Live-kalibrering kan løfte den allerede imponerende gengivelse til en bemærkelsesværdigt præcis og rumtilpasset oplevelse, selv om de ekstra udgifter til software og mikrofon er skuffende. Den solide konstruktion, det attraktive design og de gode udvidelsesmuligheder gør denne high-end-receiver særdeles tilfredsstillende, mens den ustabile app er den største svaghed.",
    "headlines": {
     "warm, clear and musical sound": {
-     "sentimentAnalysis": "Anmeldelserne roser varme, klarhed, renhed, dynamik og musikalsk smidighed.",
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den varme, rene, dynamiske og kraftfulde musikgengivelse.",
      "simpleTitle": "Varm, klar og musikalsk lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "235760e0-ef3c-4dd7-b024-50ee822daa51"
+     "groupId": "731072a4-3161-4eaa-a18b-369a73536fa8"
     },
-    "outstanding upgrade for music and film": {
-     "sentimentAnalysis": "Receiveren beskrives som et stort løft i forhold til tidligere hi-fi- og hjemmebiografudstyr, især til musik.",
-     "simpleTitle": "Fremragende opgradering til musik og film",
+    "powerful and immersive for films": {
+     "sentimentAnalysis": "Receiveren beskrives som kraftfuld og medrivende til film, også med mange tilsluttede højttalere.",
+     "simpleTitle": "Kraftfuld og medrivende til film",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "235760e0-ef3c-4dd7-b024-50ee822daa51"
+     "groupId": "6a911231-70e3-4dfd-98cd-c9581fd8fa62"
     },
-    "strong power for multichannel systems": {
-     "sentimentAnalysis": "Anmeldelserne beskriver rigelig effekt med mange tilsluttede højttalere og overbevisende kraft i krævende filmscener.",
-     "simpleTitle": "Stærk effekt til multikanalsystemer",
+    "dirac Live unlocks major gains": {
+     "sentimentAnalysis": "Dirac Live vurderes som meget værdifuld til præcis rumtilpasning og en markant lydforbedring.",
+     "simpleTitle": "Dirac Live giver markante forbedringer",
      "bias": "positive",
-     "key": "power",
-     "groupId": "5ba98751-2fa9-414d-9f0a-603c018f8603"
+     "key": "dirac",
+     "groupId": "eff39b95-d0a1-4aca-a17c-f7b717799f02"
     },
-    "premium, solid construction and styling": {
-     "sentimentAnalysis": "Receiveren roses for sin solide fornemmelse, luksuriøse fremtoning og attraktive design.",
-     "simpleTitle": "Eksklusiv, solid konstruktion og design",
-     "bias": "positive",
-     "key": "design-build",
-     "groupId": "dd7afe5f-cf85-4fc3-bdbf-5cf1add5f1c8"
-    },
-    "dirac Live delivers worthwhile room tuning": {
-     "sentimentAnalysis": "Dirac Live skulle sammen med den nødvendige mikrofon og software give markante forbedringer og gøre receiverens muligheder værdifulde.",
-     "simpleTitle": "Dirac Live giver værdifuld rumtilpasning",
-     "bias": "positive",
-     "key": "room-correction",
-     "groupId": "465997f3-fc19-41f2-9304-f1c0113ec423"
-    },
-    "app performance is disappointing": {
-     "sentimentAnalysis": "Appen kritiseres for problemer med stabiliteten, blandt andet hyppig manglende reaktion og en skuffende oplevelse i denne prisklasse.",
-     "simpleTitle": "Appens ydeevne skuffer",
+    "the app is unreliable": {
+     "sentimentAnalysis": "Den hyppige manglende reaktion gør appen skuffende, især for en receiver i denne prisklasse.",
+     "simpleTitle": "Appen er ustabil",
      "bias": "negative",
-     "key": "app-display",
-     "groupId": "d1825b5d-2b68-42bf-bb1a-9fa8916047e1"
+     "key": "app",
+     "groupId": "1bb30f6b-b0b9-4456-8b4d-2e1ac2239cc8"
     }
    },
    "grouping": {
-    "235760e0-ef3c-4dd7-b024-50ee822daa51": {
+    "731072a4-3161-4eaa-a18b-369a73536fa8": {
      "title": "Lydkvalitet",
-     "id": "235760e0-ef3c-4dd7-b024-50ee822daa51",
+     "id": "731072a4-3161-4eaa-a18b-369a73536fa8",
      "references": [
       "b5f55797-ecfd-43e0-bf95-b4eea8a44ce4",
-      "b1ccb1fb-da90-43cf-b272-5e70da8f5101",
       "6f6d10e6-82ae-4ebb-85c4-3e7b93c320bd",
       "324ea745-2b7f-4965-afd3-827ce25dee1a",
       "487afb2c-ef96-4f13-bf79-c89dbd10e8dd",
@@ -739,35 +724,26 @@
       "ae3c987c-56e2-4817-b477-01c296855b11"
      ]
     },
-    "5ba98751-2fa9-414d-9f0a-603c018f8603": {
-     "title": "Effekt",
-     "id": "5ba98751-2fa9-414d-9f0a-603c018f8603",
+    "6a911231-70e3-4dfd-98cd-c9581fd8fa62": {
+     "title": "Effekt og flerkanalsydelse",
+     "id": "6a911231-70e3-4dfd-98cd-c9581fd8fa62",
      "references": [
       "324ea745-2b7f-4965-afd3-827ce25dee1a",
       "dc8ab864-ff43-4d45-ad23-9732876b2d31",
       "ae3c987c-56e2-4817-b477-01c296855b11"
      ]
     },
-    "dd7afe5f-cf85-4fc3-bdbf-5cf1add5f1c8": {
-     "title": "Design og byggekvalitet",
-     "id": "dd7afe5f-cf85-4fc3-bdbf-5cf1add5f1c8",
-     "references": [
-      "b5f55797-ecfd-43e0-bf95-b4eea8a44ce4",
-      "dc8ab864-ff43-4d45-ad23-9732876b2d31",
-      "c90872cf-5d5b-438e-9ce5-a8ff66eb5e96"
-     ]
-    },
-    "d1825b5d-2b68-42bf-bb1a-9fa8916047e1": {
-     "title": "App og display",
-     "id": "d1825b5d-2b68-42bf-bb1a-9fa8916047e1",
+    "1bb30f6b-b0b9-4456-8b4d-2e1ac2239cc8": {
+     "title": "App-brugervenlighed",
+     "id": "1bb30f6b-b0b9-4456-8b4d-2e1ac2239cc8",
      "references": [
       "487afb2c-ef96-4f13-bf79-c89dbd10e8dd",
       "8dcbee3b-9ec4-48f7-a9c1-888b299fc4cf"
      ]
     },
-    "465997f3-fc19-41f2-9304-f1c0113ec423": {
+    "eff39b95-d0a1-4aca-a17c-f7b717799f02": {
      "title": "Rumkorrektion",
-     "id": "465997f3-fc19-41f2-9304-f1c0113ec423",
+     "id": "eff39b95-d0a1-4aca-a17c-f7b717799f02",
      "references": [
       "f39e8004-d722-4ce7-a2dd-44464dbb4113",
       "c90872cf-5d5b-438e-9ce5-a8ff66eb5e96"

@@ -242,7 +242,7 @@
     "productCode": "LYNGTDAI3400BK",
     "ean": "5704505103406",
     "priceDetails": {
-     "priceValueId": 1206302,
+     "priceValueId": 1351298,
      "price": 37999,
      "priceFormatted": "37.999,-",
      "priceBefore": 51999,
@@ -308,7 +308,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 4,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -342,7 +342,7 @@
     "productCode": "LYNGTDAI3400ABK",
     "ean": "5704505103604",
     "priceDetails": {
-     "priceValueId": 1206296,
+     "priceValueId": 1351292,
      "price": 41999,
      "priceFormatted": "41.999,-",
      "priceBefore": 55999,
@@ -404,12 +404,11 @@
      "productCode": "LYNGTDAI3400ABK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -452,7 +451,7 @@
     "productCode": "LYNGTDAI3400H8ABK",
     "ean": "5704505103758",
     "priceDetails": {
-     "priceValueId": 1223653,
+     "priceValueId": 1351304,
      "price": 47999,
      "priceFormatted": "47.999,-",
      "priceBefore": 61999,
@@ -461,7 +460,7 @@
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-20T23:59:00Z",
+     "offerExpiryDate": "2026-12-20T22:59:00Z",
      "unitPrice": 47999,
      "unitPriceBefore": 61999
     },
@@ -549,7 +548,7 @@
     "productCode": "LYNGTDAI3400H8BK",
     "ean": "5704505103550",
     "priceDetails": {
-     "priceValueId": 1223671,
+     "priceValueId": 1351309,
      "price": 44999,
      "priceFormatted": "44.999,-",
      "priceBefore": 58999,
@@ -558,7 +557,7 @@
      "salesUnit": "System",
      "rawSalesUnit": "system",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-20T23:59:00Z",
+     "offerExpiryDate": "2026-12-20T22:59:00Z",
      "unitPrice": 44999,
      "unitPriceBefore": 58999
     },
@@ -615,7 +614,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 4,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -671,67 +670,56 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGDORF TDAI3400 roses bredt som en kraftfuld og meget transparent forstærker med detaljeret, dynamisk og omsluttende lyd. RoomPerfect beskrives gentagne gange som særdeles effektiv og let at bruge, især i vanskelige rum, mens forstærkeren uden problemer driver krævende højttalere. Appen, streaming og de mange funktioner giver stor bekvemmelighed, men den høje pris, de begrænsede analoge og valgfri phono-tilslutninger samt lejlighedsvise streamingproblemer er ulemper.",
+   "summary": "LYNGDORF TDAI3400 roses bredt som en kraftfuld, exceptionelt klar og meget alsidig forstærker med medrivende og detaljeret lyd. RoomPerfect er den store styrke, fordi rumtilpasningen er enkel og giver strammere bas, bedre fokus og mere naturlig musikalsk præcision. Appen og de mange funktioner gør produktet endnu mere attraktivt, selv om den høje pris samt enkelte bekymringer om streaming, fjernbetjening og phono-tilslutning trækker ned.",
    "headlines": {
-    "roomPerfect transforms difficult room acoustics": {
-     "sentimentAnalysis": "RoomPerfect betragtes som en stor styrke og leverer hørbare forbedringer, især effektiv baskontrol med minimal opsætningsindsats.",
-     "simpleTitle": "RoomPerfect forbedrer vanskelig rumakustik markant",
-     "bias": "positive",
-     "key": "roomperfect",
-     "groupId": "cbe6989b-7bfa-4b29-afba-8a88b4483114"
-    },
-    "highly detailed and transparent sound": {
-     "sentimentAnalysis": "Forstærkeren roses for en usædvanligt ren, transparent og afslørende gengivelse med stærkt fokus, dybde og dynamik.",
-     "simpleTitle": "Meget detaljeret og transparent lyd",
+    "clear, detailed and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver transparent, præcis og meget detaljeret gengivelse med stærkt fokus, dybde og dynamik.",
+     "simpleTitle": "Klar, detaljeret og medrivende lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "67a9a2a4-cbf1-4230-ad82-cb6aceffa0b6"
+     "groupId": "16b9b2a3-4894-48bc-bafa-2b5c96865c62"
     },
-    "easy setup and excellent app": {
-     "sentimentAnalysis": "Opsætningen og den tilhørende app beskrives som intuitiv og praktisk og kan erstatte en stor del af brugen af fjernbetjeningen.",
-     "simpleTitle": "Nem opsætning og fremragende app",
+    "roomPerfect transforms difficult rooms": {
+     "sentimentAnalysis": "RoomPerfect beskrives som let at bruge og særligt effektivt til at forbedre bas, fokus og den samlede balance i vanskelig akustik.",
+     "simpleTitle": "RoomPerfect forvandler vanskelige rum",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "63603a13-ba72-4182-8665-ac61387080eb"
+     "key": "roomperfect",
+     "groupId": "035aaa03-8df1-4e66-8f13-c5c8ee54b1b9"
     },
-    "drives demanding speakers with ease": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den høje effekt, brede højttalerkompatibilitet og en ydelse, der kan måle sig med langt dyrere forstærkere.",
-     "simpleTitle": "Driver krævende højttalere uden problemer",
+    "easy setup and flexible features": {
+     "sentimentAnalysis": "Den intuitive app, den enkle konfiguration og de mange funktioner gør forstærkeren let at integrere og betjene.",
+     "simpleTitle": "Nem opsætning og fleksible funktioner",
+     "bias": "positive",
+     "key": "features",
+     "groupId": "56e397b7-e6a3-4100-887f-c77f07d402b3"
+    },
+    "ample power for demanding speakers": {
+     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som kraftfuld nok til ubesværet at drive krævende højttalere og skabe stærke systemkombinationer.",
+     "simpleTitle": "Rigelig effekt til krævende højttalere",
      "bias": "positive",
      "key": "power",
-     "groupId": "1916eb29-a30e-4ac5-a856-0d844e0fd6ef"
-    },
-    "analog and phono options are limited": {
-     "sentimentAnalysis": "Det valgfri analogmodul anses for dyrt, og phono-indgangen understøtter ikke MC-systemer direkte, hvilket begrænser fleksibiliteten i nogle vinylanlæg.",
-     "simpleTitle": "Analoge og phono-muligheder er begrænsede",
-     "bias": "negative",
-     "key": "connectivity",
-     "groupId": "82b063ed-f977-496d-a906-85971efec1ad"
+     "groupId": "cc24edf6-664b-4ff6-9f10-2ac42f1b7e0f"
     }
    },
    "grouping": {
-    "67a9a2a4-cbf1-4230-ad82-cb6aceffa0b6": {
+    "16b9b2a3-4894-48bc-bafa-2b5c96865c62": {
      "title": "Lydkvalitet",
-     "id": "67a9a2a4-cbf1-4230-ad82-cb6aceffa0b6",
+     "id": "16b9b2a3-4894-48bc-bafa-2b5c96865c62",
      "references": [
       "41ceb302-3890-426a-8940-c8b48731a9be",
       "2473dc7d-967f-49ed-a41b-2f683cd97f4b",
       "b72031b8-d189-48a5-b010-b39e3216af7d",
-      "5a427d33-cf3f-48af-a3b7-73f517ac2147",
       "6c5431c4-27ba-4de1-8184-9fdf5d5f49ef",
       "92009565-9a63-4107-b095-8921bcd07be8",
-      "35704c7a-58af-45fa-8e01-043679d5a8d1",
       "a0724953-f2ed-44db-9200-755bdba04de6",
-      "6952c43d-db88-4f78-a7d3-aaecb63fae63",
       "356b4397-e8a6-4dc8-b545-0bc3900609c6",
-      "a0e819a3-a95c-4566-973b-a58bf9d3c124",
       "a63c22cb-7a62-43d0-819a-d620c7864bc0",
       "e1e8e127-21f8-4bdc-92cc-69c7e1a8b2aa"
      ]
     },
-    "cbe6989b-7bfa-4b29-afba-8a88b4483114": {
+    "035aaa03-8df1-4e66-8f13-c5c8ee54b1b9": {
      "title": "Rumkorrektion",
-     "id": "cbe6989b-7bfa-4b29-afba-8a88b4483114",
+     "id": "035aaa03-8df1-4e66-8f13-c5c8ee54b1b9",
      "references": [
       "41ceb302-3890-426a-8940-c8b48731a9be",
       "2473dc7d-967f-49ed-a41b-2f683cd97f4b",
@@ -743,32 +731,25 @@
       "e1e8e127-21f8-4bdc-92cc-69c7e1a8b2aa"
      ]
     },
-    "63603a13-ba72-4182-8665-ac61387080eb": {
-     "title": "Opsætning og app",
-     "id": "63603a13-ba72-4182-8665-ac61387080eb",
+    "56e397b7-e6a3-4100-887f-c77f07d402b3": {
+     "title": "Funktioner og brugervenlighed",
+     "id": "56e397b7-e6a3-4100-887f-c77f07d402b3",
      "references": [
       "41ceb302-3890-426a-8940-c8b48731a9be",
-      "2473dc7d-967f-49ed-a41b-2f683cd97f4b",
-      "5a427d33-cf3f-48af-a3b7-73f517ac2147",
-      "35704c7a-58af-45fa-8e01-043679d5a8d1"
+      "374d6e93-83a4-4ffa-8c9e-dba9309b0b74",
+      "35704c7a-58af-45fa-8e01-043679d5a8d1",
+      "6952c43d-db88-4f78-a7d3-aaecb63fae63",
+      "a0e819a3-a95c-4566-973b-a58bf9d3c124"
      ]
     },
-    "1916eb29-a30e-4ac5-a856-0d844e0fd6ef": {
+    "cc24edf6-664b-4ff6-9f10-2ac42f1b7e0f": {
      "title": "Effekt og højttalerkompatibilitet",
-     "id": "1916eb29-a30e-4ac5-a856-0d844e0fd6ef",
+     "id": "cc24edf6-664b-4ff6-9f10-2ac42f1b7e0f",
      "references": [
+      "41ceb302-3890-426a-8940-c8b48731a9be",
       "35704c7a-58af-45fa-8e01-043679d5a8d1",
       "a0724953-f2ed-44db-9200-755bdba04de6",
-      "6952c43d-db88-4f78-a7d3-aaecb63fae63",
       "356b4397-e8a6-4dc8-b545-0bc3900609c6"
-     ]
-    },
-    "82b063ed-f977-496d-a906-85971efec1ad": {
-     "title": "Indgange og tilslutning",
-     "id": "82b063ed-f977-496d-a906-85971efec1ad",
-     "references": [
-      "41ceb302-3890-426a-8940-c8b48731a9be",
-      "a63c22cb-7a62-43d0-819a-d620c7864bc0"
      ]
     }
    },

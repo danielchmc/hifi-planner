@@ -92,7 +92,7 @@
     "productCode": "LUXX8BK",
     "ean": "6977843850014",
     "priceDetails": {
-     "priceValueId": 1095543,
+     "priceValueId": 1313079,
      "price": 5495,
      "priceFormatted": "5.495,-",
      "salesUnit": "stk",
@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 29,
+     "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -216,52 +216,75 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LUXX8 leverer en varm, kraftfuld og omsluttende lyd med stærk hovedtelefonforstærkning og omfattende EQ-muligheder. Hardware i høj kvalitet, gennemført software og AI-baseret tuning gør det spændende at eksperimentere med mange hovedtelefoner. Den gode værdi, det attraktive design og de fleksible funktioner gør LUXX8 til en begejstrende anbefaling for hovedtelefonentusiaster.",
+   "summary": "LUXX8 roses som en DAC af høj kvalitet og med stor alsidighed, der leverer varm, detaljeret og overbevisende lyd med forskellige hovedtelefoner. Omfattende EQ-muligheder, hovedtelefonprofiler og KI-baseret tuning gør lydbilledet dynamisk, immersivt og let at tilpasse. Førsteklasses hardware, løbende vedligeholdt software og god værdi gør produktet stærkt anbefalelsesværdigt trods begrænset dokumentation og mulige netværksproblemer.",
    "headlines": {
-    "warm and convincing sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent som smuk, overbevisende og forbedret gennem enheden.",
-     "simpleTitle": "Varm og overbevisende lyd",
+    "solid, premium hardware with attractive styling": {
+     "sentimentAnalysis": "Enheden vurderes som solidt bygget, tung og visuelt tiltalende.",
+     "simpleTitle": "Solid hardware i høj kvalitet med flot design",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "7cf0e5f9-faea-4ba6-bceb-fb6931a2d00e"
+     "key": "build_design",
+     "groupId": "9306afff-0f14-4fd4-b495-1cef67a94c0e"
     },
-    "extensive EQ and AI tuning": {
-     "sentimentAnalysis": "Fleksible EQ-kontroller, en stor hovedtelefondatabase og AI-hjælp muliggør effektiv personlig tuning.",
-     "simpleTitle": "Omfattende EQ og AI-tuning",
+    "clear, convincing sound across demanding headphones": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som fremragende, smuk og overbevisende, også med krævende planarmagnetiske hovedtelefoner.",
+     "simpleTitle": "Klar og overbevisende lyd med krævende hovedtelefoner",
      "bias": "positive",
-     "key": "eq",
-     "groupId": "8dfe0a47-c987-4aa9-a80f-4e156be0f1bd"
+     "key": "sound_quality",
+     "groupId": "8cb36eaa-36a5-4c70-86bc-44f4d10e46df"
     },
-    "premium build and attractive appearance": {
-     "sentimentAnalysis": "Den solide, tunge konstruktion og det attraktive design giver et førsteklasses indtryk.",
-     "simpleTitle": "Førsteklasses konstruktion og attraktivt udseende",
+    "eq and profiles reveal more from headphones": {
+     "sentimentAnalysis": "Individuel EQ, en stor hovedtelefondatabase og KI-baserede profiler forbedrer eller tilpasser lyden til forskellige lyttere og hovedtelefoner.",
+     "simpleTitle": "EQ og profiler får mere ud af hovedtelefonerne",
      "bias": "positive",
-     "key": "build",
-     "groupId": "c4f70187-96f7-49b6-9c1c-a651a003756c"
+     "key": "eq_tuning",
+     "groupId": "2ea5dc26-1659-45df-b88c-4a505110b0e9"
     },
-    "strong value for money": {
-     "sentimentAnalysis": "Produktet anses for rimeligt prissat og som en fornuftig investering for hovedtelefonentusiaster.",
-     "simpleTitle": "God værdi for pengene",
+    "ai features and software add useful flexibility": {
+     "sentimentAnalysis": "Anmeldelserne roser den gode softwareoplevelse, den effektive KI-applikation og den løbende softwarevedligeholdelse.",
+     "simpleTitle": "KI-funktioner og software giver nyttig fleksibilitet",
      "bias": "positive",
-     "key": "value",
-     "groupId": "c1a51eb5-e7b7-4b7b-8de6-6cdd865f8495"
+     "key": "software_ai",
+     "groupId": "1a0a6f18-eb00-4e4e-9237-de978f6f0050"
+    },
+    "strong value for headphone enthusiasts": {
+     "sentimentAnalysis": "Produktet vurderes som rimeligt prissat og som et fornuftigt køb uden en stor investering.",
+     "simpleTitle": "God værdi for hovedtelefonentusiaster",
+     "bias": "positive",
+     "key": "value_for_money",
+     "groupId": "4de40fdc-7d8e-429c-805a-b197f4701048"
+    },
+    "documentation is limited for some users": {
+     "sentimentAnalysis": "En anmeldelse kritiserer manglen på en komplet manual på det lokale sprog, mens en anden beskriver problemer med netværksopsætningen; begge peger på unødvendige opsætningsbarrierer.",
+     "simpleTitle": "Dokumentationen er begrænset for nogle brugere",
+     "bias": "negative",
+     "key": "documentation",
+     "groupId": "1a0a6f18-eb00-4e4e-9237-de978f6f0050"
     }
    },
    "grouping": {
-    "8dfe0a47-c987-4aa9-a80f-4e156be0f1bd": {
-     "title": "EQ og tilpasning",
-     "id": "8dfe0a47-c987-4aa9-a80f-4e156be0f1bd",
+    "8cb36eaa-36a5-4c70-86bc-44f4d10e46df": {
+     "title": "Lydkvalitet",
+     "id": "8cb36eaa-36a5-4c70-86bc-44f4d10e46df",
+     "references": [
+      "1a4ff1f8-bf4f-4b52-a919-ce04dc548e72",
+      "a2205a5d-252c-4807-8d21-65bd05831e85",
+      "7c307c2f-da55-4ef1-95c2-a7c797850a9e",
+      "bed7d289-577d-4bc4-b033-6edd7b616d39"
+     ]
+    },
+    "2ea5dc26-1659-45df-b88c-4a505110b0e9": {
+     "title": "EQ og indstillinger",
+     "id": "2ea5dc26-1659-45df-b88c-4a505110b0e9",
      "references": [
       "1a4ff1f8-bf4f-4b52-a919-ce04dc548e72",
       "9dff381c-4f12-4376-bb6d-5dd6bd556e17",
       "a2205a5d-252c-4807-8d21-65bd05831e85",
-      "bed7d289-577d-4bc4-b033-6edd7b616d39",
-      "3d67efae-9d2f-4527-85c5-465782498435"
+      "bed7d289-577d-4bc4-b033-6edd7b616d39"
      ]
     },
-    "7cf0e5f9-faea-4ba6-bceb-fb6931a2d00e": {
-     "title": "Lydkvalitet",
-     "id": "7cf0e5f9-faea-4ba6-bceb-fb6931a2d00e",
+    "9306afff-0f14-4fd4-b495-1cef67a94c0e": {
+     "title": "Byggekvalitet og design",
+     "id": "9306afff-0f14-4fd4-b495-1cef67a94c0e",
      "references": [
       "1a4ff1f8-bf4f-4b52-a919-ce04dc548e72",
       "a2205a5d-252c-4807-8d21-65bd05831e85",
@@ -269,19 +292,18 @@
       "bed7d289-577d-4bc4-b033-6edd7b616d39"
      ]
     },
-    "c4f70187-96f7-49b6-9c1c-a651a003756c": {
-     "title": "Konstruktion og design",
-     "id": "c4f70187-96f7-49b6-9c1c-a651a003756c",
+    "1a0a6f18-eb00-4e4e-9237-de978f6f0050": {
+     "title": "Software og KI",
+     "id": "1a0a6f18-eb00-4e4e-9237-de978f6f0050",
      "references": [
-      "1a4ff1f8-bf4f-4b52-a919-ce04dc548e72",
-      "a2205a5d-252c-4807-8d21-65bd05831e85",
-      "7c307c2f-da55-4ef1-95c2-a7c797850a9e",
+      "0011d0a1-bf5a-4214-98cf-4ca6248bb1fe",
+      "3d67efae-9d2f-4527-85c5-465782498435",
       "bed7d289-577d-4bc4-b033-6edd7b616d39"
      ]
     },
-    "c1a51eb5-e7b7-4b7b-8de6-6cdd865f8495": {
+    "4de40fdc-7d8e-429c-805a-b197f4701048": {
      "title": "Værdi for pengene",
-     "id": "c1a51eb5-e7b7-4b7b-8de6-6cdd865f8495",
+     "id": "4de40fdc-7d8e-429c-805a-b197f4701048",
      "references": [
       "e183c3de-2de1-4aca-b1c6-9cb745ccc3b1",
       "bed7d289-577d-4bc4-b033-6edd7b616d39"

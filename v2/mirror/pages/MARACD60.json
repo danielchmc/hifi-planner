@@ -14,7 +14,13 @@
   }
  ],
  "hp": {
-  "spec": {},
+  "spec": {
+   "Lydudgang": "Coaxial, Optisk, Analog RCA",
+   "Udgang (andet)": "IR",
+   "Indgang (andet)": "USB A",
+   "Tilslutninger (kablet)": "HDMI",
+   "Fra beskrivelsen": "USB-A indgang på front (Mass Storage, 5V/1A) (192/24), ALAC (96/24), WAV/AIFF (192/24), MP3, WMA, AAC · IR-ud til kontrol af kompatible Marantz-forstærkere m.m."
+  },
   "gallery": [
    "761a60ce-00c5-4523-8af9-f385612b9709",
    "991b7904-ea7c-42f9-8255-b591e13aced4",
@@ -30,6 +36,142 @@
   "skuCode": "MARACD60",
   "brandLogo": "https://static.hifiklubben.com/globalassets/brands-images/marantz/marantz_x1000.png?height=50",
   "brandPage": "/marker/marantz/",
+  "recommendedProducts": {
+   "productCodes": [
+    "HEGELH95",
+    "NADC389",
+    "NADC399",
+    "MARAMODEL40NX",
+    "MARAMODEL50",
+    "MARAMODEL60N",
+    "MARASTEREO70S",
+    "HEGELH150"
+   ],
+   "isOutlet": "false"
+  },
+  "recommendedAccessories": {
+   "productCodes": [
+    "AQREDRIVERIN",
+    "AQMACKENZIEIN",
+    "AQGOLDENGATEIN",
+    "AQCINNCOX",
+    "AQCARBONOPT",
+    "AQFORESTCOX",
+    "AQFORESTOPT",
+    "AQCARBONCOX",
+    "AQCINNOPT",
+    "ESSCL1INX",
+    "ESSCL1OPTX",
+    "ESSPR1INX"
+   ],
+   "isOutlet": "false"
+  },
+  "recommendedAlternatives": {
+   "productCodes": [
+    "NADC538",
+    "DENDCD900NE",
+    "DENDCD1700NE",
+    "MARACD50N",
+    "MARASACD10",
+    "NADC589",
+    "NADC569",
+    "MARACD70"
+   ],
+   "isOutlet": "false"
+  },
+  "techSpecs": [
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "CD-afspiller \nHDAM SA-2 teknologi \nSolidt og stabilt kabinet \n3-linjers OLED-display (kan dæmpes/slukkes) \nAudiofil diskret opbygget høretelefon-forstærker med egen volumenkontrol (HDAM-SA2, Low/Mid/High gain, 6,3mm jack)\nApp-fjernbetjening via HEOS App \nDiskformater: CD, CD-R/RW \nUSB-A indgang på front (Mass Storage, 5V/1A) (192/24), ALAC (96/24), WAV/AIFF (192/24), MP3, WMA, AAC \nLydformater via USB: DSD (<5,6MHz), FLAC/FLAC HD \nÆgte DSD-konvertering \nIR-ud til kontrol af kompatible Marantz-forstærkere m.m.\nForgyldte terminaler\nKan firmware-opdateres via USB\nSystemfjernbetjening medfølger (RC005PMCD)"
+     }
+    ]
+   },
+   {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "Coaxial, Optisk, Analog RCA"
+     },
+     {
+      "term": "Udgang (andet)",
+      "value": "IR"
+     },
+     {
+      "term": "Indgang (andet)",
+      "value": "USB A"
+     },
+     {
+      "term": "Tilslutninger (kablet)",
+      "value": "HDMI"
+     }
+    ]
+   },
+   {
+    "index": 10,
+    "title": "Produktdata",
+    "content": [
+     {
+      "term": "Fjernbetjening",
+      "value": "Ja"
+     },
+     {
+      "term": "Timer",
+      "value": "Nej"
+     },
+     {
+      "term": "D/A konvertering audio",
+      "value": "ES9016K2M"
+     },
+     {
+      "term": "Teknologier",
+      "value": "Hi-Res"
+     }
+    ]
+   },
+   {
+    "index": 35,
+    "title": "Energi",
+    "content": [
+     {
+      "term": "Standby strømforbrug",
+      "value": "0,3 watt"
+     },
+     {
+      "term": "Typisk energiforbrug, normal brug",
+      "value": "38 watt"
+     }
+    ]
+   },
+   {
+    "index": 98,
+    "title": "Formater",
+    "content": [
+     {
+      "term": "Audio formater",
+      "value": "MP3, WMA, AAC, FLAC, Apple Lossless, FLAC HD, CD, CD-R, CD-RW, AIFF, DSD, WAV"
+     }
+    ]
+   },
+   {
+    "index": 10,
+    "title": "Ydelse",
+    "content": [
+     {
+      "term": "Signal/støjforhold",
+      "value": "118 dB"
+     },
+     {
+      "term": "Forvrængning",
+      "value": "0,0015%"
+     }
+    ]
+   }
+  ],
   "category": "CD afspiller",
   "modelTypeLink": {
    "productFilterPageName": "CD afspiller",
@@ -45,14 +187,14 @@
   },
   "variants": [
    {
-    "id": 177612,
+    "id": 302286,
     "displayName": "Sort",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "productCode": "MARACD60BK",
     "ean": "0747192136499",
     "priceDetails": {
-     "priceValueId": 1214010,
+     "priceValueId": 1355226,
      "price": 6490,
      "priceFormatted": "6.490,-",
      "salesUnit": "stk",
@@ -60,6 +202,17 @@
      "salesQuantity": 1,
      "unitPrice": 6490
     },
+    "ribbons": [
+     {
+      "text": "Nyhed",
+      "ribbonType": "new",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -98,7 +251,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 10,
+     "availableQuantity": 24,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -153,21 +306,36 @@
     "addOns": []
    },
    {
-    "id": 177625,
+    "id": 302287,
     "displayName": "Sølv",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "productCode": "MARACD60SI",
     "ean": "0747192136505",
     "priceDetails": {
-     "priceValueId": 1002989,
-     "price": 8000,
-     "priceFormatted": "8.000,-",
+     "priceValueId": 1356294,
+     "price": 6490,
+     "priceFormatted": "6.490,-",
+     "priceBefore": 8000,
+     "priceBeforeFormatted": "8.000,-",
+     "priceSavingsFormatted": "1.510,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 8000
+     "unitPrice": 6490,
+     "unitPriceBefore": 8000
     },
+    "ribbons": [
+     {
+      "text": "Spar 19%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -206,7 +374,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 23,
+     "availableQuantity": 26,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -255,8 +423,52 @@
     "addOns": []
    }
   ],
-  "featureLogos": [],
-  "testGroups": [],
+  "featureLogos": [
+   {
+    "url": "https://static.hifiklubben.com/globalassets/product-images/featurelogos/hi-res_audio_100x100px2.jpg?width=150",
+    "altText": ""
+   }
+  ],
+  "testGroups": [
+   {
+    "title": "Marantz CD 60 CD-afspiller",
+    "tests": [
+     {
+      "awardLanguage": "Tysk",
+      "link": {
+       "title": "CD60 Fidelity",
+       "url": "https://www.fidelity-online.de/marantz-cd-60/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/cd60-fidelity.jpg",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Tysk",
+      "link": {
+       "title": "CD60 likehifi",
+       "url": "https://www.likehifi.de/test/test-marantz-model-40n-cd-60-streaming-vollverstaerker-cd-player/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/cd60-likehifi.jpg",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Tysk",
+      "link": {
+       "title": "CD60 Audio Test",
+       "url": "https://www.likehifi.de/news/neuer-marantz-cd-player-cd60-im-edlen-industrie-design-high-end-2022/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/cd60-audio-test.jpg",
+       "altText": ""
+      }
+     }
+    ]
+   }
+  ],
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {},

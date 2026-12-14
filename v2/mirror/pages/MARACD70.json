@@ -37,7 +37,7 @@
    "b610197c-fc7a-43e7-9301-06ac3d99369f",
    "c9f73a2e-2947-438f-9c21-95b10777ad9a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 290563,
@@ -71,7 +71,6 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "MARACD60X",
     "MARACD50N",
     "NADC569",
     "NADC538",
@@ -80,7 +79,8 @@
     "DENDCD900NE",
     "DENDCD600NE",
     "DENDCD1700NE",
-    "NADC589"
+    "NADC589",
+    "MARACD60"
    ],
    "isOutlet": "false"
   },
@@ -206,12 +206,6 @@
    "url": "/stereo/cd-afspiller/",
    "id": 56169
   },
-  "stockItemAlternative": {
-   "save": "491,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=MARACD70",
-   "availableQuantity": 1,
-   "lowestPrice": "3.999,-"
-  },
   "variants": [
    {
     "id": 290567,
@@ -221,7 +215,7 @@
     "productCode": "MARACD70BK",
     "ean": "747192148676",
     "priceDetails": {
-     "priceValueId": 1209590,
+     "priceValueId": 1351156,
      "price": 4490,
      "priceFormatted": "4.490,-",
      "salesUnit": "stk",
@@ -259,12 +253,11 @@
      "productCode": "MARACD70BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 20. december",
+     "deliveryDate": "2026-12-20T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 16,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -319,7 +312,7 @@
     "productCode": "MARACD70SI",
     "ean": "747192148683",
     "priceDetails": {
-     "priceValueId": 1209591,
+     "priceValueId": 1351157,
      "price": 4490,
      "priceFormatted": "4.490,-",
      "salesUnit": "stk",
@@ -361,7 +354,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 18,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -417,50 +410,53 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACD70 leverer varm, detaljeret og imponerende musikalsk CD-gengivelse med en klar og fyldig lyd, der gør musikken mere engagerende end fra mindre specialiserede kilder. Gode funktioner, en kompetent hovedtelefonforstærker, et attraktivt design og fremragende værdi gør afspilleren til et oplagt match med et Stereo 70-system. Byggekvaliteten er generelt god, selv om CD-skuffen føles mindre solid end resten af komponenten.",
+   "summary": "MARACD70 leverer varm, detaljeret og fyldig CD-gengivelse med en engagerende musikalsk præsentation og stærk værdi for pengene. Det rene design, de nyttige funktioner, den kapable hovedtelefonforstærker og den tilfredsstillende byggekvalitet øger appellen, mens CD-skuffen og enkelte konstruktionsdetaljer virker lidt budgetprægede. Samlet set tilbyder afspilleren en medrivende, alsidig og meget fornøjelig løsning til dedikeret CD-lytning.",
    "headlines": {
-    "clear, engaging and musical sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent som klar, fyldig og behagelig og vurderes som markant bedre end afspilning fra mindre specialiserede kilder.",
-     "simpleTitle": "Klar, engagerende og musikalsk lyd",
+    "warm, musical and highly enjoyable sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent en klar, musikalsk og meget fornøjelig lyd, der overgår forventningerne i klassen.",
+     "simpleTitle": "Varm, musikalsk og meget fornøjelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "1203fb0d-ecc7-45e2-a6ef-37ab70b84d94"
+     "groupId": "f9056ef1-f8ed-4147-b2e1-5345e2ee84bb"
     },
-    "excellent value for the price": {
-     "sentimentAnalysis": "Afspilleren vurderes som meget konkurrencedygtig og særligt attraktiv i sin prisklasse.",
-     "simpleTitle": "Fremragende værdi for pengene",
+    "excellent value at the price": {
+     "sentimentAnalysis": "Afspilleren roses gentagne gange som meget overkommelig og særdeles god værdi i kategorien.",
+     "simpleTitle": "Fremragende værdi til prisen",
      "bias": "positive",
      "key": "value",
-     "groupId": "dd0fda02-5ac6-4828-b356-91f5ed8ecf37"
+     "groupId": "e490bff3-0e86-4b79-98e9-9fe0106c4b78"
     },
-    "attractive design and good construction": {
-     "sentimentAnalysis": "Udseendet roses, mens den samlede konstruktion vurderes som god og passende eksklusiv for kategorien.",
-     "simpleTitle": "Flot design og god konstruktion",
+    "elegant design and solid construction": {
+     "sentimentAnalysis": "Det rene udseende og den generelt gode byggekvalitet bidrager positivt til produktets appel.",
+     "simpleTitle": "Elegant design og solid konstruktion",
      "bias": "positive",
-     "key": "design-build",
-     "groupId": "a2f0b5ef-5c5d-48dc-8143-71f71386ade6"
+     "key": "design_build",
+     "groupId": "cf353876-a8c7-4fe6-97e2-5eb2c3721a64"
     },
-    "the CD tray could feel sturdier": {
-     "sentimentAnalysis": "Trods det generelt positive indtryk beskrives konstruktionen som lidt budgetpræget, og skuffen virker mindre solid end forventet.",
-     "simpleTitle": "CD-skuffen kunne være mere solid",
+    "useful features and capable headphone amplification": {
+     "sentimentAnalysis": "Funktionaliteten vurderes positivt med alsidige muligheder og især en stærk hovedtelefonudgang.",
+     "simpleTitle": "Nyttige funktioner og kapabel hovedtelefonforstærker",
+     "bias": "positive",
+     "key": "features",
+     "groupId": "dc0d680b-f7a8-412a-8f36-b688bdd873f2"
+    },
+    "cd tray feels less robust": {
+     "sentimentAnalysis": "Trods de overordnet positive indtryk beskrives konstruktionen som lidt budgetpræget, og skuffen får den tydeligste kritik.",
+     "simpleTitle": "CD-skuffen føles mindre robust",
      "bias": "negative",
-     "key": "design-build",
-     "groupId": "a2f0b5ef-5c5d-48dc-8143-71f71386ade6"
-    },
-    "a strong match for Stereo 70 systems": {
-     "sentimentAnalysis": "Sammenkoblingen med Marantz Stereo 70-udstyr beskrives som særligt vellykket og skaber et sammenhængende og behageligt system.",
-     "simpleTitle": "Et stærkt match til Stereo 70-systemer",
-     "bias": "positive",
-     "key": "system-matching",
-     "groupId": "9412ae09-9114-43cf-86b5-f0c91eca4a76"
+     "key": "design_build",
+     "groupId": "cf353876-a8c7-4fe6-97e2-5eb2c3721a64"
     }
    },
    "grouping": {
-    "1203fb0d-ecc7-45e2-a6ef-37ab70b84d94": {
+    "f9056ef1-f8ed-4147-b2e1-5345e2ee84bb": {
      "title": "Lydkvalitet",
-     "id": "1203fb0d-ecc7-45e2-a6ef-37ab70b84d94",
+     "id": "f9056ef1-f8ed-4147-b2e1-5345e2ee84bb",
      "references": [
+      "6ddf52b6-6408-4ad0-8818-0ca87ba145e9",
+      "7f649eb9-7451-4e93-a148-dca173b6f34e",
       "db0d23b9-2586-4e14-967f-5de47f79f93d",
+      "5dafbacb-870d-4742-8297-1d517c5068d0",
       "7e225265-3880-4cd5-8f0d-6b869d54a0f4",
       "48561060-f9d5-46a9-a48d-2ef66cc8169e",
       "2c106cc6-291f-4b0d-8b33-0e91b224c46a",
@@ -472,9 +468,9 @@
       "7f216b47-5bea-48b2-b328-4243e567a11c"
      ]
     },
-    "dd0fda02-5ac6-4828-b356-91f5ed8ecf37": {
+    "e490bff3-0e86-4b79-98e9-9fe0106c4b78": {
      "title": "Værdi for pengene",
-     "id": "dd0fda02-5ac6-4828-b356-91f5ed8ecf37",
+     "id": "e490bff3-0e86-4b79-98e9-9fe0106c4b78",
      "references": [
       "48561060-f9d5-46a9-a48d-2ef66cc8169e",
       "d3631b2f-a9f8-4709-b1b7-866f5abb8d1d",
@@ -482,33 +478,33 @@
       "b69a2d4d-f608-4872-9eb9-fc16d018171e"
      ]
     },
-    "a2f0b5ef-5c5d-48dc-8143-71f71386ade6": {
+    "cf353876-a8c7-4fe6-97e2-5eb2c3721a64": {
      "title": "Design og byggekvalitet",
-     "id": "a2f0b5ef-5c5d-48dc-8143-71f71386ade6",
+     "id": "cf353876-a8c7-4fe6-97e2-5eb2c3721a64",
      "references": [
       "7e225265-3880-4cd5-8f0d-6b869d54a0f4",
       "48561060-f9d5-46a9-a48d-2ef66cc8169e",
       "2c106cc6-291f-4b0d-8b33-0e91b224c46a"
      ]
     },
-    "9412ae09-9114-43cf-86b5-f0c91eca4a76": {
-     "title": "Systemmatchning",
-     "id": "9412ae09-9114-43cf-86b5-f0c91eca4a76",
+    "dc0d680b-f7a8-412a-8f36-b688bdd873f2": {
+     "title": "Funktioner og betjening",
+     "id": "dc0d680b-f7a8-412a-8f36-b688bdd873f2",
      "references": [
-      "5dafbacb-870d-4742-8297-1d517c5068d0",
-      "2c106cc6-291f-4b0d-8b33-0e91b224c46a"
+      "48561060-f9d5-46a9-a48d-2ef66cc8169e",
+      "7f216b47-5bea-48b2-b328-4243e567a11c"
      ]
     }
    },
-   "rating": 4.82608695652174,
-   "count": 23,
-   "reviewCount": 14,
+   "rating": 4.84615384615385,
+   "count": 26,
+   "reviewCount": 15,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 19
+    "5": 22
    }
   },
   "boxContent": [

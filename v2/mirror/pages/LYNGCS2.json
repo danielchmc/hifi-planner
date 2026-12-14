@@ -21,7 +21,7 @@
    "012209f3-5a4a-4e36-9813-82321847c6cc",
    "8757ac43-c6d3-4180-bbe9-a9dcb2604e4e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 214274,
@@ -154,7 +154,7 @@
     "productCode": "LYNGCS2BK",
     "ean": "5704505301529",
     "priceDetails": {
-     "priceValueId": 1088162,
+     "priceValueId": 1313588,
      "price": 10998,
      "priceFormatted": "10.998,-",
      "salesUnit": "par",
@@ -196,11 +196,12 @@
      "productCode": "LYNGCS2BK"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -270,34 +271,34 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGCS2 leverer varm, klar og omsluttende lyd med en solid og attraktiv konstruktion. Højttalerne passer fremragende sammen med kompetente lydsystemer og kan ved omhyggelig installation placeres diskret i møbler. Basgengivelsen kan føles lidt tilbageholdende for lyttere, der søger en ekstra kraftfuld bund.",
+   "summary": "LYNGCS2 leverer en varm og kraftfuld lyd med en raffineret, omsluttende gengivelse og solid byggekvalitet. Højttalerne fungerer fremragende sammen med passende forstærkere og kan endda levere overbevisende lyd bag tilpassede skabslåger. Lidt mere basdybde ville gøre den i forvejen meget tilfredsstillende gengivelse endnu fyldigere.",
    "headlines": {
-    "clear, attractive sound": {
-     "sentimentAnalysis": "Lyden roses generelt som smuk, behagelig og velegnet til komplette lydsystemer.",
-     "simpleTitle": "Klar og attraktiv lyd",
+    "rich, satisfying sound": {
+     "sentimentAnalysis": "Lyden roses som smuk, fremragende og meget tilfredsstillende med en stærk samlet gengivelse.",
+     "simpleTitle": "Fyldig og tilfredsstillende lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "8974cdec-3f99-48ff-b332-a75b48657479"
+     "groupId": "532a859b-67ae-41fa-a685-b08c92f6c6d8"
     },
-    "strong system pairing": {
-     "sentimentAnalysis": "Højttalerne anses for at være særdeles kompatible med NAD og andre nævnte lydkomponenter.",
-     "simpleTitle": "God kombination med lydsystemer",
+    "works well with audio systems": {
+     "sentimentAnalysis": "Højttalerne fungerer ifølge anmeldelserne godt sammen med flere forstærkere og lydkomponenter.",
+     "simpleTitle": "Fungerer godt med lydsystemer",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "8dff0bee-ae94-4935-9858-56ffa0833c36"
+     "groupId": "d9aaa754-6092-4ae4-a0c8-b2adee9d51f1"
     },
-    "flexible discreet placement": {
-     "sentimentAnalysis": "Både professionel opsætning og tilpasset placering i møbler giver tilfredsstillende resultater og fremhæver installationsfleksibiliteten.",
-     "simpleTitle": "Fleksibel og diskret placering",
+    "flexible cabinet installation": {
+     "sentimentAnalysis": "Produktet får positiv feedback for udseendet, den professionelle opsætning og evnen til at fungere bag tilpassede skabslåger.",
+     "simpleTitle": "Fleksibel installation i skab",
      "bias": "positive",
-     "key": "installation-placement",
-     "groupId": "64d4f384-bc72-416a-918f-347f42ac8423"
+     "key": "installation-design",
+     "groupId": "be130733-bd67-4f3d-bf5c-5cc133f46efb"
     }
    },
    "grouping": {
-    "8974cdec-3f99-48ff-b332-a75b48657479": {
+    "532a859b-67ae-41fa-a685-b08c92f6c6d8": {
      "title": "Lydkvalitet",
-     "id": "8974cdec-3f99-48ff-b332-a75b48657479",
+     "id": "532a859b-67ae-41fa-a685-b08c92f6c6d8",
      "references": [
       "ebe48188-7cfd-434b-9f2f-33a28fc36a78",
       "e4621a4f-a6ec-4659-acfe-80ec565f3c08",
@@ -306,17 +307,17 @@
       "be28fa76-7bab-4039-a767-7582d6a6d874"
      ]
     },
-    "8dff0bee-ae94-4935-9858-56ffa0833c36": {
+    "d9aaa754-6092-4ae4-a0c8-b2adee9d51f1": {
      "title": "Systemkompatibilitet",
-     "id": "8dff0bee-ae94-4935-9858-56ffa0833c36",
+     "id": "d9aaa754-6092-4ae4-a0c8-b2adee9d51f1",
      "references": [
       "eacd7828-2dd4-4fa4-9c18-c7ba49300d4c",
       "be28fa76-7bab-4039-a767-7582d6a6d874"
      ]
     },
-    "64d4f384-bc72-416a-918f-347f42ac8423": {
-     "title": "Installation og placering",
-     "id": "64d4f384-bc72-416a-918f-347f42ac8423",
+    "be130733-bd67-4f3d-bf5c-5cc133f46efb": {
+     "title": "Installation og design",
+     "id": "be130733-bd67-4f3d-bf5c-5cc133f46efb",
      "references": [
       "e4621a4f-a6ec-4659-acfe-80ec565f3c08",
       "be28fa76-7bab-4039-a767-7582d6a6d874"
