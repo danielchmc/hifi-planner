@@ -187,13 +187,14 @@
     "productCode": "MARHESTON60BK",
     "ean": "7340055406956",
     "priceDetails": {
-     "priceValueId": 1009091,
+     "priceValueId": 1316765,
      "price": 4699,
      "priceFormatted": "4.699,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 4699
+     "unitPrice": 4699,
+     "unitPriceBefore": 3399
     },
     "techSpecs": [
      {
@@ -233,7 +234,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 14,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -317,66 +318,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARSHALL Heston 60 leverer en varm, fyldig og kraftfuld lyd i et attraktivt design og gør film særligt medrivende og fornøjelige uden behov for en subwoofer. Dolby Atmos- og surroundeffekterne er overbevisende til almindeligt tv-kiggeri, mens musik lyder behageligt, men mangler dynamikken og detaljerne fra et dedikeret high-end-stereoanlæg. Appen er det største svage punkt med meldinger om langsom ydeevne og vanskelig parring, men den samlede tilfredshed er stadig høj.",
+   "summary": "MARHESTON60 leverer en varm, fyldig og imponerende kraftfuld lyd for sin størrelse, hvilket gør film medrivende og daglig lytning fornøjelig uden behov for en subwoofer. Dolby Surround og Atmos giver en tilfredsstillende biografoplevelse, selv om musik mangler dybde, dynamik og separation sammenlignet med et dedikeret stereoanlæg. Appen er en klar svaghed, fordi parring og reaktionstid kan være upålidelige, mens brugervenlighed og lydkvalitet samlet set er meget attraktive.",
    "headlines": {
-    "full, powerful sound without a subwoofer": {
-     "sentimentAnalysis": "Lyden roses generelt som fyldig, kraftfuld og tilfredsstillende i forhold til soundbarens størrelse, uden umiddelbart behov for en ekstra subwoofer.",
-     "simpleTitle": "Fyldig og kraftfuld lyd uden subwoofer",
+    "full, powerful sound": {
+     "sentimentAnalysis": "Lyden roses som fyldig, god og kraftfuld, især i forhold til soundbarens størrelse.",
+     "simpleTitle": "Fyldig, kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "a6371eb6-d503-4db5-a26a-839aaaf97632"
+     "key": "sound-quality",
+     "groupId": "90235cf4-7b17-4bda-9f2e-b5f1578fb3e2"
     },
-    "immersive surround for films": {
-     "sentimentAnalysis": "Filmafspilning anses for mere end tilstrækkelig, og Dolby Atmos eller surroundeffekter tilfører en behageligt medrivende dimension.",
-     "simpleTitle": "Medrivende surroundlyd til film",
+    "strong for films and surround sound": {
+     "sentimentAnalysis": "Dolby Atmos og surroundlyd vurderes som mere end tilstrækkeligt og giver en god biografoplevelse.",
+     "simpleTitle": "Stærk til film og surroundlyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "a6371eb6-d503-4db5-a26a-839aaaf97632"
+     "key": "sound-quality",
+     "groupId": "90235cf4-7b17-4bda-9f2e-b5f1578fb3e2"
     },
-    "music lacks high-end stereo dynamics": {
-     "sentimentAnalysis": "Musik fungerer fint til afslappet lytning, men opleves som mindre dynamisk og mindre kompetent end med en separat forstærker og high-end-højttalere.",
-     "simpleTitle": "Musik mangler dynamikken fra high-end-stereo",
+    "music lacks dedicated-speaker dynamics": {
+     "sentimentAnalysis": "Musikgengivelsen vurderes som svagere end med separat forstærker og højttalere, især ved komplekse arrangementer.",
+     "simpleTitle": "Musik mangler separate højttaleres dynamik",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "a6371eb6-d503-4db5-a26a-839aaaf97632"
+     "key": "sound-quality",
+     "groupId": "90235cf4-7b17-4bda-9f2e-b5f1578fb3e2"
     },
-    "app pairing and performance are frustrating": {
-     "sentimentAnalysis": "Appen kritiseres for vanskelig parring på tværs af telefoner samt langsom eller generelt dårlig ydeevne.",
-     "simpleTitle": "Appens parring og ydeevne er frustrerende",
+    "app pairing and speed are unreliable": {
+     "sentimentAnalysis": "Appen kritiseres for vanskelig parring og langsom ydeevne på forskellige telefoner.",
+     "simpleTitle": "Appens parring og hastighed er upålidelig",
      "bias": "negative",
      "key": "app",
-     "groupId": "be834b73-c7f9-419b-afd4-35074fa78cec"
+     "groupId": "9ed2240a-33d7-476b-9349-03e5107fc35a"
     }
    },
    "grouping": {
-    "a6371eb6-d503-4db5-a26a-839aaaf97632": {
+    "90235cf4-7b17-4bda-9f2e-b5f1578fb3e2": {
      "title": "Lydkvalitet",
-     "id": "a6371eb6-d503-4db5-a26a-839aaaf97632",
+     "id": "90235cf4-7b17-4bda-9f2e-b5f1578fb3e2",
      "references": [
       "c1a72dd9-8130-4cc9-ba55-7b9c1a13c743",
       "96d8d7b3-579e-4eac-bced-6699216037f2",
       "6859e56c-6aab-4768-bd9f-7309073c304f",
-      "ffc819dd-d025-44ca-bca3-886bdcdb1aef"
+      "ffc819dd-d025-44ca-bca3-886bdcdb1aef",
+      "07dd4650-6585-4f5e-b825-ed0d3a7237f0"
      ]
     },
-    "be834b73-c7f9-419b-afd4-35074fa78cec": {
+    "9ed2240a-33d7-476b-9349-03e5107fc35a": {
      "title": "App",
-     "id": "be834b73-c7f9-419b-afd4-35074fa78cec",
+     "id": "9ed2240a-33d7-476b-9349-03e5107fc35a",
      "references": [
       "96d8d7b3-579e-4eac-bced-6699216037f2",
       "07dd4650-6585-4f5e-b825-ed0d3a7237f0"
      ]
     }
    },
-   "rating": 4.77777777777778,
-   "count": 9,
-   "reviewCount": 6,
+   "rating": 4.8,
+   "count": 10,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 7
+    "5": 8
    }
   },
   "brandName": "Marshall",

@@ -22,7 +22,7 @@
    "95cef9f2-f40d-469b-920a-7fa76f56fa62",
    "a7d002f9-39de-4b6f-9fdd-89f4107075cd"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 283787,
@@ -167,10 +167,11 @@
         "productCode": "MARMAJOR5BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 13. december",
-        "deliveryDate": "2026-12-13T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 73,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.090,-",
        "priceRaw": 1090,
@@ -189,10 +190,11 @@
         "productCode": "MARMAJOR5BROWN"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 13. december",
-        "deliveryDate": "2026-12-13T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 45,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.090,-",
        "priceRaw": 1090,
@@ -211,10 +213,11 @@
         "productCode": "MARMAJOR5CREAM"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 13. december",
-        "deliveryDate": "2026-12-13T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 12,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.090,-",
        "priceRaw": 1090,
@@ -236,7 +239,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 52,
+        "availableQuantity": 41,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.090,-",
@@ -246,134 +249,7 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MARMAJOR5",
-     "reviews": {
-      "summary": "MARMAJOR5 leverer en varm, fyldig og klar lyd med tilfredsstillende bas, som giver en medrivende oplevelse på tværs af mange musikgenrer. Den lange batteritid, behagelige pasform og stilfulde retrodesign gør hovedtelefonerne meget praktiske til hverdagsbrug, rejser og sport. Samlet set får man rigtig meget for pengene, selv om den løse pasform for nogle, manglen på ANC og den manglende vandtæthed er værd at bemærke.",
-      "headlines": {
-       "warm, clear and powerful sound": {
-        "sentimentAnalysis": "Lyden roses bredt som fyldig, klar, kraftfuld og basrig, især med stærk appel til rock og metal.",
-        "simpleTitle": "Varm, klar og kraftfuld lyd",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
-       },
-       "comfortable and easy to wear": {
-        "sentimentAnalysis": "Komforten roses ofte for bløde ørepuder, lav vægt og god pasform ved længere tids brug.",
-        "simpleTitle": "Behagelige og lette at have på",
-        "bias": "positive",
-        "key": "comfort",
-        "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
-       },
-       "stylish retro design": {
-        "sentimentAnalysis": "Marshall-designet roses konsekvent for sit attraktive, seje og karakteristiske retrolook.",
-        "simpleTitle": "Stilfuldt retrodesign",
-        "bias": "positive",
-        "key": "design",
-        "groupId": "95869265-72bb-4b3b-bf79-005c62536001"
-       },
-       "extremely long battery life": {
-        "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende med omkring 100 timer eller lang brug mellem opladninger.",
-        "simpleTitle": "Ekstremt lang batteritid",
-        "bias": "positive",
-        "key": "battery",
-        "groupId": "c76f72c1-ac22-4ec9-9878-e8a525bf700c"
-       },
-       "bass can be modest for some tastes": {
-        "sentimentAnalysis": "De fleste indtryk er positive, men nogle sammenligninger beskriver lyden som mere afbalanceret eller mindre kraftfuld end ønsket.",
-        "simpleTitle": "Bassen kan være for afdæmpet for nogle",
-        "bias": "negative",
-        "key": "sound",
-        "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
-       },
-       "fit can feel too loose": {
-        "sentimentAnalysis": "Nogle brugere ville foretrække en strammere pasform, især når de læner sig frem eller bevæger sig.",
-        "simpleTitle": "Pasformen kan føles for løs",
-        "bias": "negative",
-        "key": "comfort",
-        "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
-       }
-      },
-      "grouping": {
-       "d9b3a919-9273-4ba8-b2d5-06077d53c0ed": {
-        "title": "Lydkvalitet",
-        "id": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed",
-        "references": [
-         "3958b069-0698-41e7-a63c-aac6575a2dad",
-         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
-         "fe3013d6-9137-4c55-81c6-332f8a374aef",
-         "69453459-9e66-46f0-8b51-50575decdbe0",
-         "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
-         "b03e742f-b881-4c06-9b49-9cbdd86047c0",
-         "f24f64f9-0e24-437f-82a7-7dfc7341adeb",
-         "7e736043-f78c-4395-bdf2-7041fc4b240e",
-         "e3fb2ccd-f986-4358-b3a3-fe1046185ee3",
-         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
-         "8a5a2dca-cde0-4de0-a4bd-a4d83f7d1b81",
-         "3c97bd73-05aa-41a0-ad97-d51b4ac5c2f9",
-         "8f14d782-6ecf-418c-98e1-d34c5ca45e75",
-         "76c6eceb-5cdd-4fbd-a983-bebf60607a14",
-         "ba9dfd69-bcdc-4b7c-82a6-b3e5945603de",
-         "440306b2-681f-4530-a77a-7622723f9252",
-         "056515c3-9139-4757-acef-337d68a57ec6",
-         "c2655de5-7324-491e-9577-efe44ddcb78e",
-         "98719a69-27ce-4284-94bd-bb2ed8b9b107",
-         "587724bf-a773-4689-ab53-0d4679add696",
-         "76fb1b48-2bc1-401e-9243-335381ea6364"
-        ]
-       },
-       "0c44d57c-60ba-4f39-8bc3-922a7a0ce728": {
-        "title": "Komfort og pasform",
-        "id": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728",
-        "references": [
-         "3958b069-0698-41e7-a63c-aac6575a2dad",
-         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
-         "276106b0-97e5-4e74-9768-46bf44936803",
-         "e3fb2ccd-f986-4358-b3a3-fe1046185ee3",
-         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
-         "8a5a2dca-cde0-4de0-a4bd-a4d83f7d1b81",
-         "440306b2-681f-4530-a77a-7622723f9252",
-         "c2655de5-7324-491e-9577-efe44ddcb78e",
-         "76fb1b48-2bc1-401e-9243-335381ea6364"
-        ]
-       },
-       "c76f72c1-ac22-4ec9-9878-e8a525bf700c": {
-        "title": "Batteritid",
-        "id": "c76f72c1-ac22-4ec9-9878-e8a525bf700c",
-        "references": [
-         "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
-         "f24f64f9-0e24-437f-82a7-7dfc7341adeb",
-         "7e736043-f78c-4395-bdf2-7041fc4b240e",
-         "61c9f4df-5280-4dbb-9e7c-caaa2f7d0fed",
-         "8f14d782-6ecf-418c-98e1-d34c5ca45e75",
-         "056515c3-9139-4757-acef-337d68a57ec6",
-         "c2655de5-7324-491e-9577-efe44ddcb78e",
-         "76fb1b48-2bc1-401e-9243-335381ea6364"
-        ]
-       },
-       "95869265-72bb-4b3b-bf79-005c62536001": {
-        "title": "Design",
-        "id": "95869265-72bb-4b3b-bf79-005c62536001",
-        "references": [
-         "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
-         "69453459-9e66-46f0-8b51-50575decdbe0",
-         "7e736043-f78c-4395-bdf2-7041fc4b240e",
-         "eaf6621a-d74c-4e1b-8564-3683acc46401",
-         "4f15bd51-0510-4c59-8333-2e74233ef1ee",
-         "98719a69-27ce-4284-94bd-bb2ed8b9b107"
-        ]
-       }
-      },
-      "rating": 4.80582524271845,
-      "count": 103,
-      "reviewCount": 37,
-      "distribution": {
-       "1": 0,
-       "2": 1,
-       "3": 2,
-       "4": 13,
-       "5": 87
-      }
-     }
+     "parentProductCode": "MARMAJOR5"
     },
     {
      "brand": "Marshall",
@@ -395,7 +271,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 9,
+        "availableQuantity": 37,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.290,-",
@@ -405,28 +281,135 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "MARMIDDLETON2"
+     "parentProductCode": "MARMIDDLETON2",
+     "reviews": {
+      "summary": "Marshall Middleton II leverer varm, punchy og imponerende detaljeret lyd fra en kompakt Bluetooth-højttaler med særligt engagerende bas og klar gengivelse ved høj lydstyrke. Den robuste konstruktion, det stilfulde retrodesign, den justerbare EQ og den praktiske 360-graders lyd gør højttaleren alsidig til hjemmet, selskaber og daglig lytning. Batteritid og opladning er generelt stærke, selv om den reelle spilletid kan være kortere end den oplyste, og højttaleren egner sig bedre til mindre rum end til store udendørs fester.",
+      "headlines": {
+       "detailed, powerful sound": {
+        "sentimentAnalysis": "Anmeldelserne roser den klare, detaljerede og kraftfulde lyd, også ved høj lydstyrke.",
+        "simpleTitle": "Detaljeret og kraftfuld lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
+       },
+       "deep, engaging bass": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver især den kraftige, dybe og begejstrende bas.",
+        "simpleTitle": "Dyb og engagerende bas",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
+       },
+       "stylish, robust design": {
+        "sentimentAnalysis": "Anmeldelserne værdsætter det attraktive retrodesign, de rene linjer og den solide konstruktion.",
+        "simpleTitle": "Stilfuldt og robust design",
+        "bias": "positive",
+        "key": "design",
+        "groupId": "2a80cd41-f33a-4f8d-883f-6821a8d6f727"
+       },
+       "limited soundstage and depth": {
+        "sentimentAnalysis": "Nogle anmeldelser savner dybde i lyden eller et bredt lydbillede sammenlignet med alternativer.",
+        "simpleTitle": "Begrænset lydbillede og dybde",
+        "bias": "negative",
+        "key": "sound",
+        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
+       },
+       "long-lasting battery": {
+        "sentimentAnalysis": "Anmeldelserne beskriver batteriet som langtidsholdbart med en hel uges eller lange lytteperioder uden opladning.",
+        "simpleTitle": "Lang batteritid",
+        "bias": "positive",
+        "key": "battery",
+        "groupId": "1b2949da-f078-47b4-a829-1613d2782ba0"
+       },
+       "convenient EQ and connection options": {
+        "sentimentAnalysis": "Anmeldelserne værdsætter direkte justering af bas og diskant samt fleksibel tilslutning via kabel eller Bluetooth.",
+        "simpleTitle": "Praktiske EQ- og tilslutningsmuligheder",
+        "bias": "positive",
+        "key": "controls",
+        "groupId": "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c"
+       }
+      },
+      "grouping": {
+       "9931f46e-fee9-4a58-9b85-4ce70095abd7": {
+        "title": "Lydkvalitet",
+        "id": "9931f46e-fee9-4a58-9b85-4ce70095abd7",
+        "references": [
+         "66be59b3-242e-40ea-b93c-368693a82428",
+         "12d7d672-6d15-4c0c-980a-199a26ad63a3",
+         "5819f025-a403-44b2-97e6-0c7683fa937f",
+         "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
+         "9f3a7ae2-86f4-4a9d-9109-87a5d92d88c3",
+         "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
+         "399f5e32-6945-4834-9d36-7ae58f857263",
+         "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
+         "55fa8b41-5fe6-4a49-8e8e-d1e026af5a80",
+         "598c694a-017b-4abd-90f4-c43f643a1904",
+         "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
+         "1720b15a-7b36-43e0-9ab6-27e637d744be",
+         "a4e22a5b-59f0-4200-b2dd-b0e288546980"
+        ]
+       },
+       "2a80cd41-f33a-4f8d-883f-6821a8d6f727": {
+        "title": "Design og konstruktion",
+        "id": "2a80cd41-f33a-4f8d-883f-6821a8d6f727",
+        "references": [
+         "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
+         "9f3a7ae2-86f4-4a9d-9109-87a5d92d88c3",
+         "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
+         "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
+         "db0b5321-9a8f-4dc9-9329-8eb5893d2c72"
+        ]
+       },
+       "1b2949da-f078-47b4-a829-1613d2782ba0": {
+        "title": "Batteritid",
+        "id": "1b2949da-f078-47b4-a829-1613d2782ba0",
+        "references": [
+         "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
+         "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
+         "1720b15a-7b36-43e0-9ab6-27e637d744be"
+        ]
+       },
+       "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c": {
+        "title": "Betjening og tilslutning",
+        "id": "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c",
+        "references": [
+         "5819f025-a403-44b2-97e6-0c7683fa937f",
+         "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
+         "1720b15a-7b36-43e0-9ab6-27e637d744be"
+        ]
+       }
+      },
+      "rating": 4.74074074074074,
+      "count": 27,
+      "reviewCount": 16,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 1,
+       "4": 5,
+       "5": 21
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager søndag den 13. december",
-    "deliveryDate": "2026-12-13T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
     "numberOfStoresExperience": 1
    }
   },
   "variantNavigationType": "dropDown",
   "reviews": {
-   "rating": 4.7906976744186,
-   "count": 129,
-   "reviewCount": 52,
+   "rating": 4.79230769230769,
+   "count": 130,
+   "reviewCount": 53,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 3,
     "4": 18,
-    "5": 107
+    "5": 108
    }
   },
   "boxContent": [],

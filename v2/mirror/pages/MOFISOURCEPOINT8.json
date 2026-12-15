@@ -35,21 +35,21 @@
   "brandPage": "/marker/mofi/",
   "recommendedProducts": {
    "productCodes": [
-    "MARAMODEL40NX",
     "ARGBERLINSUB12",
     "LYNGTDAI1120",
     "DALISUBK14",
     "NADC399",
-    "ARGBERLINSUB10",
-    "DENPMA1700NE",
-    "KEFKUBE12MIE",
     "NADM10V3",
-    "KEFKUBE15MIE",
     "HEGELH95",
     "NADC3050",
     "NADC389",
-    "HEGELH150",
-    "LYNGTDAI2210"
+    "LYNGTDAI2210",
+    "MARAMODEL40NX",
+    "ARGBERLINSUB10",
+    "DENPMA1700NE",
+    "KEFKUBE12MIE",
+    "KEFKUBE15MIE",
+    "HEGELH150"
    ],
    "isOutlet": "false"
   },
@@ -76,17 +76,17 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "MOFISOURCEPOINT10M",
     "MOFISOURCEPOINT888",
     "DALIRUBIKORE2",
+    "DALIOPTICON2MK2",
+    "BW707S3",
+    "BW706S3",
+    "MOFISOURCEPOINT10M",
     "BW705S3",
     "BW707S3PRE",
-    "DALIOPTICON2MK2",
     "RACLARITY62",
-    "BW707S3",
     "DALIMENUETSE",
-    "RACLARITY42",
-    "BW706S3"
+    "RACLARITY42"
    ],
    "isOutlet": "false"
   },
@@ -167,7 +167,7 @@
     "productCode": "MOFISOURCEPOINT8WA",
     "ean": "810062490585",
     "priceDetails": {
-     "priceValueId": 1040100,
+     "priceValueId": 1318818,
      "price": 16998,
      "priceFormatted": "16.998,-",
      "salesUnit": "par",
@@ -256,51 +256,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MOFI SourcePoint 8 leverer en varm, klar og meget detaljeret gengivelse med fyldig bas, et stort stereoperspektiv og medrivende musikalitet. Den solide byggekvalitet, den flotte valnøddefinish og det imponerende format fra et monitorlignende kabinet gør højttaleren særdeles attraktiv. En subwoofer kan være en fordel til den dybeste bas, mens omhyggelig placering og passende udstyr kan være vigtigt for en mere balanceret mellemtone og et bredt lytteområde.",
+   "summary": "MOFI SOURCEPOINT8 leverer en usædvanligt fyldig, klar og detaljeret gengivelse med varm klang, punchy bas, stort stereoperspektiv og et medrivende lydbillede. Højttaleren afslører fine musikalske detaljer og fungerer især godt ved høj lydstyrke, mens en subwoofer kan tilføre den dybeste bas. Det store kabinet, omhyggelig placering og det rette rum har betydning, og nogle lyttere finder mellemtonen og vokalbalancen mindre overbevisende på visse indspilninger.",
    "headlines": {
-    "clear, detailed and richly musical sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, fyldig, detaljeret, fantastisk og usædvanligt stor i forhold til kabinettet.",
-     "simpleTitle": "Klar, detaljeret og musikalsk lyd",
+    "clear, detailed and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klar, fyldig, detaljeret og meget fornøjelig gengivelse, og flere kalder lyden fremragende.",
+     "simpleTitle": "Klar, detaljeret og medrivende lyd",
      "bias": "positive",
-     "key": "clear-detailed-sound",
-     "groupId": "1c55c12e-4278-4249-acdd-ea3909482ab8"
+     "key": "sound_clear",
+     "groupId": "cd510943-5ece-41b2-afff-fd463607855a"
     },
-    "powerful bass, but the deepest bass may need a subwoofer": {
-     "sentimentAnalysis": "Bassen roses som fyldig og fremragende, mens dybere basgengivelse nævnes som en grund til at tilføje en subwoofer.",
-     "simpleTitle": "Kraftig bas, men den dybeste bas kan kræve en subwoofer",
+    "warm tonality and expansive imaging": {
+     "sentimentAnalysis": "Anmeldelserne roser den varme klang, et stort fokuseret stereoperspektiv, præcis placering af instrumenter og ensartet klangbalance fra forskellige lyttepositioner.",
+     "simpleTitle": "Varm klang og stort stereoperspektiv",
      "bias": "positive",
-     "key": "bass-response",
-     "groupId": "59fe8fa3-4724-4594-8859-01b7313f9307"
+     "key": "sound_imaging",
+     "groupId": "cd510943-5ece-41b2-afff-fd463607855a"
     },
-    "wide, immersive and focused stereo image": {
-     "sentimentAnalysis": "Det koaksiale design forbindes med et bredt, medrivende og fokuseret stereoperspektiv, selv om en anmeldelse finder den vandrette spredning begrænset og placeringen kritisk.",
-     "simpleTitle": "Bredt, medrivende og fokuseret stereoperspektiv",
+    "deep, powerful bass with subwoofer support": {
+     "sentimentAnalysis": "Bassen beskrives som fyldig, fremragende og fænomenal, især med støtte fra en separat subwoofer.",
+     "simpleTitle": "Dyb og kraftfuld bas med subwoofer",
      "bias": "positive",
-     "key": "wide-stereo-image",
-     "groupId": "843255e2-9497-48fd-a9c2-53dce709f0bb"
+     "key": "bass_power",
+     "groupId": "8c873fe3-5239-4558-be6f-40d5227c3eec"
     },
-    "solid construction and attractive finish": {
-     "sentimentAnalysis": "Anmeldelserne roser valnøddefineren, den generelle produktionskvalitet, de førsteklasses terminaler og det diskrete udtryk trods kabinettets størrelse.",
-     "simpleTitle": "Solid konstruktion og flot finish",
+    "premium finish in a substantial but manageable cabinet": {
+     "sentimentAnalysis": "Anmeldelserne roser valnøddefineren, byggekvaliteten og udseendet i stuen, samtidig med at de betydelige dimensioner anerkendes.",
+     "simpleTitle": "Flot finish i et stort, men håndterbart kabinet",
      "bias": "positive",
-     "key": "premium-construction",
-     "groupId": "5b5b1c35-7cd0-4ad8-aac4-421869523e7c"
+     "key": "design_finish",
+     "groupId": "5f503f4b-ed75-4bc2-825d-e3f2ab4b2abc"
     },
-    "midrange balance can vary with recordings and setup": {
-     "sentimentAnalysis": "En anmeldelse bemærker, at nogle indspilninger lyder mindre overbevisende, mens en anden kritiserer tilbagetrukne mellemtoner og vokaler og anbefaler grundig lytning samt passende udstyr.",
-     "simpleTitle": "Mellemtonebalancen kan variere med indspilninger og opsætning",
+    "placement requires care and suitable room size": {
+     "sentimentAnalysis": "Højttalerne kan fungere tættere på væggen og med vægbeslag, men anmeldelserne fremhæver også omhyggelig placering, rummets størrelse og den begrænsede vandrette spredning.",
+     "simpleTitle": "Placering kræver omhu og et passende rum",
+     "bias": "meh",
+     "key": "placement_care",
+     "groupId": "9a76596c-45a7-47b9-9131-91486e5a6463"
+    },
+    "deepest bass can be lacking": {
+     "sentimentAnalysis": "En anmeldelse savner udtrykkeligt den dybeste bas, mens en anden roser bassen generelt, men beskriver højttaleren som følsom over for rum og lytteforhold.",
+     "simpleTitle": "Den dybeste bas kan mangle",
      "bias": "negative",
-     "key": "midrange-balance",
-     "groupId": "1c55c12e-4278-4249-acdd-ea3909482ab8"
+     "key": "bass_depth",
+     "groupId": "8c873fe3-5239-4558-be6f-40d5227c3eec"
+    },
+    "midrange and vocals can sound recessed": {
+     "sentimentAnalysis": "En detaljeret kritik beskriver tilbagetrukne mellemtoner og vokaler på mange indspilninger, mens en anden anmeldelse nævner en begrænsning i den dybeste bas sammenlignet med langt større basenheder.",
+     "simpleTitle": "Mellemtoner og vokaler kan virke tilbagetrukne",
+     "bias": "negative",
+     "key": "sound_midrange",
+     "groupId": "cd510943-5ece-41b2-afff-fd463607855a"
     }
    },
    "grouping": {
-    "1c55c12e-4278-4249-acdd-ea3909482ab8": {
+    "cd510943-5ece-41b2-afff-fd463607855a": {
      "title": "Lydkvalitet",
-     "id": "1c55c12e-4278-4249-acdd-ea3909482ab8",
+     "id": "cd510943-5ece-41b2-afff-fd463607855a",
      "references": [
+      "7ac1b74d-a341-4f40-9527-8016a6b5a4ee",
       "805b26df-cbf5-463d-85c5-6a199f16479a",
       "059fee90-4b57-448f-88cf-b75fcfd6f26f",
+      "94764a48-2cc9-416f-8f9d-f33b8f37e0cc",
       "493b3f23-4d04-4ce7-b2a7-6ea213711c7a",
       "a8dd27c5-a029-4c48-a54a-a8d853d72b90",
       "562abc86-6cef-46ef-bd94-dc8171f514fa",
@@ -314,9 +330,9 @@
       "69e6d4ee-e426-428f-a5aa-08331e8c2b7d"
      ]
     },
-    "59fe8fa3-4724-4594-8859-01b7313f9307": {
-     "title": "Bas",
-     "id": "59fe8fa3-4724-4594-8859-01b7313f9307",
+    "8c873fe3-5239-4558-be6f-40d5227c3eec": {
+     "title": "Basgengivelse",
+     "id": "8c873fe3-5239-4558-be6f-40d5227c3eec",
      "references": [
       "059fee90-4b57-448f-88cf-b75fcfd6f26f",
       "a8dd27c5-a029-4c48-a54a-a8d853d72b90",
@@ -324,21 +340,23 @@
       "a094c16f-0c20-4fff-b658-42bfcb49859b"
      ]
     },
-    "843255e2-9497-48fd-a9c2-53dce709f0bb": {
-     "title": "Stereoperspektiv",
-     "id": "843255e2-9497-48fd-a9c2-53dce709f0bb",
-     "references": [
-      "4a5dd6de-b286-42b9-b1a4-bb25c7e5e600",
-      "1a8b5d3b-ce13-48b3-a2b5-a68ce355e736",
-      "562abc86-6cef-46ef-bd94-dc8171f514fa"
-     ]
-    },
-    "5b5b1c35-7cd0-4ad8-aac4-421869523e7c": {
-     "title": "Byggekvalitet og design",
-     "id": "5b5b1c35-7cd0-4ad8-aac4-421869523e7c",
+    "5f503f4b-ed75-4bc2-825d-e3f2ab4b2abc": {
+     "title": "Design og konstruktion",
+     "id": "5f503f4b-ed75-4bc2-825d-e3f2ab4b2abc",
      "references": [
       "a8dd27c5-a029-4c48-a54a-a8d853d72b90",
       "562abc86-6cef-46ef-bd94-dc8171f514fa",
+      "1a8b5d3b-ce13-48b3-a2b5-a68ce355e736",
+      "8becc16d-67ae-43b1-8f3b-ffbbe80a1228"
+     ]
+    },
+    "9a76596c-45a7-47b9-9131-91486e5a6463": {
+     "title": "Placering og rum",
+     "id": "9a76596c-45a7-47b9-9131-91486e5a6463",
+     "references": [
+      "059fee90-4b57-448f-88cf-b75fcfd6f26f",
+      "562abc86-6cef-46ef-bd94-dc8171f514fa",
+      "4a5dd6de-b286-42b9-b1a4-bb25c7e5e600",
       "1a8b5d3b-ce13-48b3-a2b5-a68ce355e736"
      ]
     }

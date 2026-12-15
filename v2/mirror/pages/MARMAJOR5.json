@@ -28,7 +28,7 @@
    "28050fb3-e179-4a67-b846-a47b5b08aef2",
    "6e28f8be-4ca3-423d-a511-3c69e15a47ab"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 229860,
@@ -177,13 +177,14 @@
     "productCode": "MARMAJOR5BK",
     "ean": "7340055401104",
     "priceDetails": {
-     "priceValueId": 1038985,
+     "priceValueId": 1316915,
      "price": 1090,
      "priceFormatted": "1.090,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1090
+     "unitPrice": 1090,
+     "unitPriceBefore": 549
     },
     "techSpecs": [
      {
@@ -215,11 +216,12 @@
      "productCode": "MARMAJOR5BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 73,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -299,13 +301,14 @@
     "productCode": "MARMAJOR5BROWN",
     "ean": "7340055401128",
     "priceDetails": {
-     "priceValueId": 1000254,
+     "priceValueId": 1316937,
      "price": 1090,
      "priceFormatted": "1.090,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1090
+     "unitPrice": 1090,
+     "unitPriceBefore": 599
     },
     "techSpecs": [
      {
@@ -337,11 +340,12 @@
      "productCode": "MARMAJOR5BROWN"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 45,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -424,13 +428,14 @@
     "productCode": "MARMAJOR5CREAM",
     "ean": "7340055401111",
     "priceDetails": {
-     "priceValueId": 1000259,
+     "priceValueId": 1316951,
      "price": 1090,
      "priceFormatted": "1.090,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1090
+     "unitPrice": 1090,
+     "unitPriceBefore": 599
     },
     "techSpecs": [
      {
@@ -462,11 +467,12 @@
      "productCode": "MARMAJOR5CREAM"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -549,13 +555,14 @@
     "productCode": "MARMAJOR5BLUE",
     "ean": "7340055408479",
     "priceDetails": {
-     "priceValueId": 1000245,
+     "priceValueId": 1316928,
      "price": 1090,
      "priceFormatted": "1.090,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1090
+     "unitPrice": 1090,
+     "unitPriceBefore": 599
     },
     "techSpecs": [
      {
@@ -595,7 +602,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 52,
+     "availableQuantity": 41,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -750,55 +757,76 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMAJOR5 leverer en varm, fyldig og klar lyd med tilfredsstillende bas, som giver en medrivende oplevelse på tværs af mange musikgenrer. Den lange batteritid, behagelige pasform og stilfulde retrodesign gør hovedtelefonerne meget praktiske til hverdagsbrug, rejser og sport. Samlet set får man rigtig meget for pengene, selv om den løse pasform for nogle, manglen på ANC og den manglende vandtæthed er værd at bemærke.",
+   "summary": "MARMAJOR5 leverer varm, punchy og bemærkelsesværdigt klar lyd med tilfredsstillende bas, fremragende komfort og en imponerende lang batteritid. Det retroinspirerede design, den transportvenlige konstruktion og praktiske funktioner som EQ og Spotify-adgang giver stor værdi i hverdagen. Enkelte oplever pasformen som lidt løs, bassen som mindre kraftfuld end på specialiserede modeller og manglen på ANC eller vandresistens som begrænsende, men den samlede værdi er fremragende.",
    "headlines": {
-    "warm, clear and powerful sound": {
-     "sentimentAnalysis": "Lyden roses bredt som fyldig, klar, kraftfuld og basrig, især med stærk appel til rock og metal.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd",
+    "warm, clear and punchy sound": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den fyldige, klare og energiske lyd med kraftig bas, især til rock og metal.",
+     "simpleTitle": "Varm, klar og punchy lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
+     "groupId": "48fdea0a-db4d-495c-a11f-1a8a63d929ac"
     },
-    "comfortable and easy to wear": {
-     "sentimentAnalysis": "Komforten roses ofte for bløde ørepuder, lav vægt og god pasform ved længere tids brug.",
-     "simpleTitle": "Behagelige og lette at have på",
+    "comfortable for long listening": {
+     "sentimentAnalysis": "De fleste kommentarer fremhæver bløde ørepuder, god pasform og egnethed til længere tids brug.",
+     "simpleTitle": "Behagelige ved lang tids brug",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
+     "groupId": "b5b5e12d-0618-4b2f-8395-796596552728"
     },
-    "stylish retro design": {
-     "sentimentAnalysis": "Marshall-designet roses konsekvent for sit attraktive, seje og karakteristiske retrolook.",
-     "simpleTitle": "Stilfuldt retrodesign",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "95869265-72bb-4b3b-bf79-005c62536001"
-    },
-    "extremely long battery life": {
-     "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende med omkring 100 timer eller lang brug mellem opladninger.",
-     "simpleTitle": "Ekstremt lang batteritid",
+    "exceptional battery endurance": {
+     "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende, og flere kommentarer fremhæver specifikt omkring 100 timer eller meget sjælden opladning.",
+     "simpleTitle": "Ekstrem batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "c76f72c1-ac22-4ec9-9878-e8a525bf700c"
+     "groupId": "1e470f4a-47f9-4457-9c00-be0097f2115c"
     },
-    "bass can be modest for some tastes": {
-     "sentimentAnalysis": "De fleste indtryk er positive, men nogle sammenligninger beskriver lyden som mere afbalanceret eller mindre kraftfuld end ønsket.",
-     "simpleTitle": "Bassen kan være for afdæmpet for nogle",
+    "stylish retro design and easy portability": {
+     "sentimentAnalysis": "Udseendet værdsættes bredt for den attraktive Marshall-stil, retrokarakteren og den praktiske transportvenlighed.",
+     "simpleTitle": "Stilfuldt retrodesign og nem transport",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "22e8ec66-3c11-4870-b78c-6787cd8a3779"
+    },
+    "excellent value at the price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kombinationen af lyd, batteritid og funktioner som meget konkurrencedygtig til prisen.",
+     "simpleTitle": "Fremragende værdi til prisen",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "0a29b43a-65d2-4fa6-98f4-5c7a8ec5c771"
+    },
+    "useful controls and wireless charging": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter den intuitive multifunktionsknap, app-baserede EQ-muligheder, kablede forbindelse og trådløse opladning.",
+     "simpleTitle": "Praktiske betjeningselementer og trådløs opladning",
+     "bias": "positive",
+     "key": "features",
+     "groupId": "0c4af2e5-f795-429c-bb05-b8145874fc8c"
+    },
+    "bass can be modest for bass enthusiasts": {
+     "sentimentAnalysis": "To anmeldelser beskriver lyden som afbalanceret eller klar, men antyder, at lyttere på jagt efter tungere bas måske bør vælge en anden model.",
+     "simpleTitle": "Bassen kan være beskeden for basentusiaster",
      "bias": "negative",
      "key": "sound",
-     "groupId": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed"
+     "groupId": "48fdea0a-db4d-495c-a11f-1a8a63d929ac"
     },
-    "fit can feel too loose": {
-     "sentimentAnalysis": "Nogle brugere ville foretrække en strammere pasform, især når de læner sig frem eller bevæger sig.",
-     "simpleTitle": "Pasformen kan føles for løs",
+    "fit can feel loose during movement": {
+     "sentimentAnalysis": "To anmeldelser bemærker, at hovedtelefonerne sidder mindre stramt end ønsket og kan flytte sig ved foroverbøjning.",
+     "simpleTitle": "Pasformen kan føles løs under bevægelse",
      "bias": "negative",
      "key": "comfort",
-     "groupId": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728"
+     "groupId": "b5b5e12d-0618-4b2f-8395-796596552728"
+    },
+    "no water resistance": {
+     "sentimentAnalysis": "To anmeldelser peger på manglende vandresistens som en begrænsning, især til sport eller udendørs brug.",
+     "simpleTitle": "Ingen vandresistens",
+     "bias": "negative",
+     "key": "features",
+     "groupId": "0c4af2e5-f795-429c-bb05-b8145874fc8c"
     }
    },
    "grouping": {
-    "d9b3a919-9273-4ba8-b2d5-06077d53c0ed": {
+    "48fdea0a-db4d-495c-a11f-1a8a63d929ac": {
      "title": "Lydkvalitet",
-     "id": "d9b3a919-9273-4ba8-b2d5-06077d53c0ed",
+     "id": "48fdea0a-db4d-495c-a11f-1a8a63d929ac",
      "references": [
       "3958b069-0698-41e7-a63c-aac6575a2dad",
       "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
@@ -823,9 +851,9 @@
       "76fb1b48-2bc1-401e-9243-335381ea6364"
      ]
     },
-    "0c44d57c-60ba-4f39-8bc3-922a7a0ce728": {
+    "b5b5e12d-0618-4b2f-8395-796596552728": {
      "title": "Komfort og pasform",
-     "id": "0c44d57c-60ba-4f39-8bc3-922a7a0ce728",
+     "id": "b5b5e12d-0618-4b2f-8395-796596552728",
      "references": [
       "3958b069-0698-41e7-a63c-aac6575a2dad",
       "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
@@ -833,14 +861,14 @@
       "e3fb2ccd-f986-4358-b3a3-fe1046185ee3",
       "4f15bd51-0510-4c59-8333-2e74233ef1ee",
       "8a5a2dca-cde0-4de0-a4bd-a4d83f7d1b81",
-      "440306b2-681f-4530-a77a-7622723f9252",
       "c2655de5-7324-491e-9577-efe44ddcb78e",
+      "440306b2-681f-4530-a77a-7622723f9252",
       "76fb1b48-2bc1-401e-9243-335381ea6364"
      ]
     },
-    "c76f72c1-ac22-4ec9-9878-e8a525bf700c": {
+    "1e470f4a-47f9-4457-9c00-be0097f2115c": {
      "title": "Batteritid",
-     "id": "c76f72c1-ac22-4ec9-9878-e8a525bf700c",
+     "id": "1e470f4a-47f9-4457-9c00-be0097f2115c",
      "references": [
       "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
       "f24f64f9-0e24-437f-82a7-7dfc7341adeb",
@@ -852,16 +880,41 @@
       "76fb1b48-2bc1-401e-9243-335381ea6364"
      ]
     },
-    "95869265-72bb-4b3b-bf79-005c62536001": {
-     "title": "Design",
-     "id": "95869265-72bb-4b3b-bf79-005c62536001",
+    "22e8ec66-3c11-4870-b78c-6787cd8a3779": {
+     "title": "Design og transport",
+     "id": "22e8ec66-3c11-4870-b78c-6787cd8a3779",
      "references": [
       "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
       "69453459-9e66-46f0-8b51-50575decdbe0",
       "7e736043-f78c-4395-bdf2-7041fc4b240e",
       "eaf6621a-d74c-4e1b-8564-3683acc46401",
       "4f15bd51-0510-4c59-8333-2e74233ef1ee",
-      "98719a69-27ce-4284-94bd-bb2ed8b9b107"
+      "98719a69-27ce-4284-94bd-bb2ed8b9b107",
+      "587724bf-a773-4689-ab53-0d4679add696",
+      "76fb1b48-2bc1-401e-9243-335381ea6364"
+     ]
+    },
+    "0a29b43a-65d2-4fa6-98f4-5c7a8ec5c771": {
+     "title": "Værdi for pengene",
+     "id": "0a29b43a-65d2-4fa6-98f4-5c7a8ec5c771",
+     "references": [
+      "6c6b07af-0363-4bb6-9a41-13acb91c87fa",
+      "ff0ba8b6-f43a-46e3-9de2-8abbb0d6df15",
+      "4f8af80d-4e1a-42d8-a990-1c7513aa0396",
+      "58afa78e-aaf8-4e03-955b-d96a9371c753",
+      "61c9f4df-5280-4dbb-9e7c-caaa2f7d0fed",
+      "d55a7888-1318-4ce4-9c7e-e6ab4404a33d"
+     ]
+    },
+    "0c4af2e5-f795-429c-bb05-b8145874fc8c": {
+     "title": "Funktioner og holdbarhed",
+     "id": "0c4af2e5-f795-429c-bb05-b8145874fc8c",
+     "references": [
+      "4f15bd51-0510-4c59-8333-2e74233ef1ee",
+      "d55a7888-1318-4ce4-9c7e-e6ab4404a33d",
+      "9d534b7e-7586-426a-aa33-d82d64a39a26",
+      "056515c3-9139-4757-acef-337d68a57ec6",
+      "76fb1b48-2bc1-401e-9243-335381ea6364"
      ]
     }
    },

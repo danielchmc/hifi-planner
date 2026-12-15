@@ -179,13 +179,14 @@
     "productCode": "MARBROMLEY450BK",
     "ean": "7340055409384",
     "priceDetails": {
-     "priceValueId": 1084592,
+     "priceValueId": 1316653,
      "price": 4999,
      "priceFormatted": "4.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 4999
+     "unitPrice": 4999,
+     "unitPriceBefore": 3999
     },
     "techSpecs": [
      {
@@ -225,7 +226,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 47,
+     "availableQuantity": 57,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -286,59 +287,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARBROMLEY450 leverer varm, fyldig og rumfyldende lyd med dyb bas ved både lav og høj lydstyrke. Lang batteritid og underholdende lyseffekter giver ekstra værdi i hverdagen. En alsidig højttaler med et eksklusivt indtryk, der prioriterer musikglæde frem for strikt hi-fi-korrekthed.",
+   "summary": "MARBROMLEY450 er en begejstrende og alsidig højttaler med varm, slagkraftig lyd, dyb bas og god ydelse ved forskellige lydstyrker. Den lange batteritid og underholdende lyseffekter giver praktisk værdi og en livlig atmosfære. Lyden prioriterer musikglæde og stor lyd i rummet frem for streng hi-fi-korrekthed, mens kvalitet og samlet værdi roses trods den forholdsvis høje pris.",
    "headlines": {
+    "warm, room-filling sound": {
+     "sentimentAnalysis": "Højttaleren leverer behagelig og kraftfuld lyd med god ydelse i hele rummet og ved både lav og høj lydstyrke.",
+     "simpleTitle": "Varm, rumfyldende lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "56e27d0e-ec68-470f-a204-3d7b7d4ca901"
+    },
     "deep, punchy bass": {
-     "sentimentAnalysis": "Højttaleren leverer kraftig og dyb bas med tilfredsstillende tryk.",
+     "sentimentAnalysis": "Basgengivelsen roses konsekvent for dybde, fylde og livligt tryk.",
      "simpleTitle": "Dyb og fyldig bas",
      "bias": "positive",
      "key": "sound",
-     "groupId": "2aab0564-0658-4f1f-9a02-d1bb37aab003"
+     "groupId": "56e27d0e-ec68-470f-a204-3d7b7d4ca901"
     },
-    "enjoyable, room-filling sound": {
-     "sentimentAnalysis": "Lyden roses for at fylde rummet og skabe stor musikglæde.",
-     "simpleTitle": "Behagelig, rumfyldende lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "2aab0564-0658-4f1f-9a02-d1bb37aab003"
-    },
-    "long-lasting battery": {
-     "sentimentAnalysis": "Den lange batteritid opfattes som en praktisk fordel ved længere tids lytning.",
+    "long battery life": {
+     "sentimentAnalysis": "Den lange batteritid fremhæves som en nyttig styrke til langvarig lytning.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "2a4bfb41-2c92-4694-a2fd-be00eb4b6176"
+     "groupId": "8b69fef0-e143-40cf-b541-51b5ace84cca"
     },
     "fun light effects": {
-     "sentimentAnalysis": "Belysningen opfattes som en underholdende ekstra funktion.",
+     "sentimentAnalysis": "Den farverige belysning værdsættes som en legende funktion, der forbedrer lytteoplevelsen.",
      "simpleTitle": "Sjove lyseffekter",
      "bias": "positive",
-     "key": "lighting",
-     "groupId": "583ab74f-4ab2-4985-85c0-b4d05e91bb39"
+     "key": "lights",
+     "groupId": "9cbdc158-1fdf-4ca1-a48b-cf312cc550bf"
     }
    },
    "grouping": {
-    "2aab0564-0658-4f1f-9a02-d1bb37aab003": {
+    "56e27d0e-ec68-470f-a204-3d7b7d4ca901": {
      "title": "Lydkvalitet",
-     "id": "2aab0564-0658-4f1f-9a02-d1bb37aab003",
+     "id": "56e27d0e-ec68-470f-a204-3d7b7d4ca901",
      "references": [
       "af43ac9c-b67a-492e-9c17-0d777b73d5dd",
       "6d54859b-f902-4b85-bc28-e6dff4dfd59b",
       "35c32e6e-6413-46dc-a473-4b86b1576880",
-      "fb4e06b2-75aa-4d73-ae1d-0d5f9fafd96e"
+      "fb4e06b2-75aa-4d73-ae1d-0d5f9fafd96e",
+      "1e027c05-9850-4c96-ba59-5801864a1b2b"
      ]
     },
-    "2a4bfb41-2c92-4694-a2fd-be00eb4b6176": {
+    "8b69fef0-e143-40cf-b541-51b5ace84cca": {
      "title": "Batteritid",
-     "id": "2a4bfb41-2c92-4694-a2fd-be00eb4b6176",
+     "id": "8b69fef0-e143-40cf-b541-51b5ace84cca",
      "references": [
       "6d54859b-f902-4b85-bc28-e6dff4dfd59b",
       "35c32e6e-6413-46dc-a473-4b86b1576880"
      ]
     },
-    "583ab74f-4ab2-4985-85c0-b4d05e91bb39": {
+    "9cbdc158-1fdf-4ca1-a48b-cf312cc550bf": {
      "title": "Lyseffekter",
-     "id": "583ab74f-4ab2-4985-85c0-b4d05e91bb39",
+     "id": "9cbdc158-1fdf-4ca1-a48b-cf312cc550bf",
      "references": [
       "6d54859b-f902-4b85-bc28-e6dff4dfd59b",
       "35c32e6e-6413-46dc-a473-4b86b1576880"

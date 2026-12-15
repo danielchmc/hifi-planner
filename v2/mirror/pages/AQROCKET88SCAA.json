@@ -18,7 +18,7 @@
   "gallery": [
    "5088671e-3be7-488e-9e9e-f559d61a6e10"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 129404,
@@ -87,7 +87,7 @@
     "productCode": "AQROCKET88SC1,5AA",
     "ean": "092592050525",
     "priceDetails": {
-     "priceValueId": 958577,
+     "priceValueId": 1305463,
      "price": 8099,
      "priceFormatted": "8.099,-",
      "salesUnit": "sæt",
@@ -139,12 +139,11 @@
      "productCode": "AQROCKET88SC1,5AA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -165,7 +164,7 @@
     "productCode": "AQROCKET88SC2,0AA",
     "ean": "092592039254",
     "priceDetails": {
-     "priceValueId": 901991,
+     "priceValueId": 1305531,
      "price": 9099,
      "priceFormatted": "9.099,-",
      "salesUnit": "sæt",
@@ -242,13 +241,14 @@
     "productCode": "AQROCKET88SC2,5AA",
     "ean": "092592039858",
     "priceDetails": {
-     "priceValueId": 974661,
-     "price": 9799,
-     "priceFormatted": "9.799,-",
+     "priceValueId": 1305569,
+     "price": 10099,
+     "priceFormatted": "10.099,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 9799
+     "unitPrice": 10099,
+     "unitPriceBefore": 9799
     },
     "techSpecs": [
      {
@@ -319,7 +319,7 @@
     "productCode": "AQROCKET88SC3,0AA",
     "ean": "092592039872",
     "priceDetails": {
-     "priceValueId": 961927,
+     "priceValueId": 1305597,
      "price": 11099,
      "priceFormatted": "11.099,-",
      "salesUnit": "sæt",
@@ -397,7 +397,7 @@
     "productCode": "AQROCKET88SC4,0AA",
     "ean": "092592012578",
     "priceDetails": {
-     "priceValueId": 961935,
+     "priceValueId": 1305649,
      "price": 12999,
      "priceFormatted": "12.999,-",
      "salesUnit": "sæt",
@@ -474,7 +474,7 @@
     "productCode": "AQROCKET88SC5,0AA",
     "ean": "092592039957",
     "priceDetails": {
-     "priceValueId": 900666,
+     "priceValueId": 1305701,
      "price": 14899,
      "priceFormatted": "14.899,-",
      "salesUnit": "sæt",
@@ -551,7 +551,7 @@
     "productCode": "AQROCKET88SC8,0AA",
     "ean": "092592040014",
     "priceDetails": {
-     "priceValueId": 900702,
+     "priceValueId": 1305779,
      "price": 20699,
      "priceFormatted": "20.699,-",
      "salesUnit": "sæt",

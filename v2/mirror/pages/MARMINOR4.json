@@ -32,7 +32,7 @@
    "dc0b140e-b975-460c-9113-66591fcd81eb",
    "47bf101a-8586-4031-8585-694358936bb8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 236052,
@@ -177,13 +177,14 @@
     "productCode": "MARMINOR4BK",
     "ean": "7340055398251",
     "priceDetails": {
-     "priceValueId": 1038990,
+     "priceValueId": 1317076,
      "price": 995,
      "priceFormatted": "995,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 995
+     "unitPrice": 995,
+     "unitPriceBefore": 549
     },
     "techSpecs": [
      {
@@ -215,11 +216,12 @@
      "productCode": "MARMINOR4BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 117,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -318,13 +320,14 @@
     "productCode": "MARMINOR4CREAM",
     "ean": "7340055405249",
     "priceDetails": {
-     "priceValueId": 1000278,
+     "priceValueId": 1317090,
      "price": 995,
      "priceFormatted": "995,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 995
+     "unitPrice": 995,
+     "unitPriceBefore": 599
     },
     "techSpecs": [
      {
@@ -476,55 +479,48 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMINOR4 leverer for det meste varm, fyldig og behagelig lyd samt et attraktivt design, god batteritid og nyttige betjeningselementer. Komfort og pasform er de største svagheder: Flere anmeldelser roser pasformen, mens mange andre oplever, at øretelefonerne er for store, ukomfortable eller let falder ud. Den samlede kvalitet virker god til prisen, selv om lyd og værdi ikke overbeviser alle.",
+   "summary": "MARMINOR4 leverer en varm, kraftfuld og ofte omsluttende lyd i et stilfuldt og solidt design med nyttige appfunktioner og lang batteritid. Komfort og pasform er de største svagheder: Øretelefonerne beskrives ofte som for store eller lette at få til at falde ud, mens lydkvaliteten generelt roses, men ikke overbeviser alle. Til den rigtige pris er MARMINOR4 et attraktivt og alsidigt valg for lyttere, der opnår en sikker pasform.",
    "headlines": {
-    "earbuds often fall out": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver dårlig stabilitet, ubehag eller øretelefoner, der falder ud under normal brug.",
-     "simpleTitle": "Øretelefonerne falder ofte ud",
+    "rich, powerful sound": {
+     "sentimentAnalysis": "Lyden roses gentagne gange som klar, behagelig og kraftfuld, og flere anmeldelser fremhæver den særligt gode lytteoplevelse.",
+     "simpleTitle": "Fyldig, kraftfuld lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c"
+    },
+    "earbuds are too large and fall out": {
+     "sentimentAnalysis": "En betydelig del af anmeldelserne beskriver ubehag, en for stor del i øret eller øretelefoner, der let falder ud, hvilket nogle gange gør træning umulig.",
+     "simpleTitle": "Øretelefonerne er for store og falder ud",
      "bias": "negative",
-     "key": "fit",
-     "groupId": "5240ec65-479c-483a-9658-f8bb3dd4ddbc"
+     "key": "fit-comfort",
+     "groupId": "db0b8e0e-ee57-4037-b4ea-961af564c36f"
     },
-    "warm, powerful sound": {
-     "sentimentAnalysis": "Lyden roses bredt som klar, behagelig og kraftfuld.",
-     "simpleTitle": "Varm og kraftfuld lyd",
+    "secure and comfortable fit": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en behagelig og sikker pasform, der sidder godt i ørerne under brug.",
+     "simpleTitle": "Sikker og behagelig pasform",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48"
-    },
-    "useful controls and app adjustments": {
-     "sentimentAnalysis": "Betjeningen anses generelt for nem, og app-tilpasningen giver ekstra værdi.",
-     "simpleTitle": "Nyttig betjening og app-justeringer",
-     "bias": "positive",
-     "key": "controls",
-     "groupId": "13f61bc2-be9c-4f28-b9dd-a6359afc4693"
-    },
-    "secure fit for some ears": {
-     "sentimentAnalysis": "Flere ejere oplever, at øretelefonerne er komfortable og sidder stabilt.",
-     "simpleTitle": "God pasform til nogle ører",
-     "bias": "positive",
-     "key": "fit",
-     "groupId": "5240ec65-479c-483a-9658-f8bb3dd4ddbc"
+     "key": "fit-comfort",
+     "groupId": "db0b8e0e-ee57-4037-b4ea-961af564c36f"
     },
     "sound quality is inconsistent": {
-     "sentimentAnalysis": "Et mindretal rapporterer om meget dårlig lyd, herunder skuffende samtalekvalitet.",
-     "simpleTitle": "Uensartet lydkvalitet",
+     "sentimentAnalysis": "Selvom de fleste lydvurderinger er positive, beskriver nogle lyden som blot acceptabel eller direkte dårlig, inklusive kritik af samtalekvaliteten.",
+     "simpleTitle": "Ujævn lydkvalitet",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48"
+     "key": "sound-quality",
+     "groupId": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c"
     },
     "long-lasting battery": {
-     "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk egenskab.",
+     "sentimentAnalysis": "Alle anmeldelser, der nævner batteritiden, er positive og fremhæver den gode holdbarhed og lange lyttetid.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "85c827b9-ae53-45af-ba25-fdddb59783b0"
+     "key": "battery-life",
+     "groupId": "bfc1fe2e-a692-40a2-987c-036454f41e9e"
     }
    },
    "grouping": {
-    "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48": {
+    "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c": {
      "title": "Lydkvalitet",
-     "id": "18b2ff69-5ee4-432a-8b38-9dd6a7fcba48",
+     "id": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c",
      "references": [
       "27361363-113e-4cfc-b738-dc860111c4f7",
       "7cf9b986-304d-479e-bd97-ca845068f47b",
@@ -553,9 +549,9 @@
       "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
      ]
     },
-    "5240ec65-479c-483a-9658-f8bb3dd4ddbc": {
-     "title": "Komfort og pasform",
-     "id": "5240ec65-479c-483a-9658-f8bb3dd4ddbc",
+    "db0b8e0e-ee57-4037-b4ea-961af564c36f": {
+     "title": "Pasform og komfort",
+     "id": "db0b8e0e-ee57-4037-b4ea-961af564c36f",
      "references": [
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
       "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
@@ -564,7 +560,6 @@
       "cd989342-513b-4991-bb7a-2c607e5760c9",
       "840ba9f3-6d82-4bb6-a9c5-5156120c1ce3",
       "ea55516a-a10e-441c-9ca0-8f6193eaa5b8",
-      "f480b4b0-c713-412d-9f02-6cccfb96fe41",
       "d2a76d7c-9828-477d-90ac-9ee113d9a829",
       "506fb4d3-39c9-4589-8a2f-04ed9b5cdca8",
       "5391880e-658f-4fab-803a-9157a6d9a4cd",
@@ -575,23 +570,9 @@
       "de8ba144-c957-4f08-9c09-c49db33aba6e"
      ]
     },
-    "13f61bc2-be9c-4f28-b9dd-a6359afc4693": {
-     "title": "Betjening og app",
-     "id": "13f61bc2-be9c-4f28-b9dd-a6359afc4693",
-     "references": [
-      "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
-      "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
-      "34410a8f-52e7-478c-b014-7dc2f9375955",
-      "f480b4b0-c713-412d-9f02-6cccfb96fe41",
-      "d2a76d7c-9828-477d-90ac-9ee113d9a829",
-      "a634baad-2d0d-4674-bad9-eafe35d30008",
-      "c1c5ebc8-d02d-41bf-893a-a7a320ef2420",
-      "840ba9f3-6d82-4bb6-a9c5-5156120c1ce3"
-     ]
-    },
-    "85c827b9-ae53-45af-ba25-fdddb59783b0": {
+    "bfc1fe2e-a692-40a2-987c-036454f41e9e": {
      "title": "Batteritid",
-     "id": "85c827b9-ae53-45af-ba25-fdddb59783b0",
+     "id": "bfc1fe2e-a692-40a2-987c-036454f41e9e",
      "references": [
       "f480b4b0-c713-412d-9f02-6cccfb96fe41",
       "de8ba144-c957-4f08-9c09-c49db33aba6e",

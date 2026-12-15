@@ -87,7 +87,7 @@
     "productCode": "AQROCKET88SC1,5BA",
     "ean": "092592053977",
     "priceDetails": {
-     "priceValueId": 958567,
+     "priceValueId": 1305439,
      "price": 8099,
      "priceFormatted": "8.099,-",
      "salesUnit": "sæt",
@@ -164,7 +164,7 @@
     "productCode": "AQROCKET88SC2,0BA",
     "ean": "092592039247",
     "priceDetails": {
-     "priceValueId": 901963,
+     "priceValueId": 1305503,
      "price": 9099,
      "priceFormatted": "9.099,-",
      "salesUnit": "sæt",
@@ -241,7 +241,7 @@
     "productCode": "AQROCKET88SC2,5BA",
     "ean": "092592039841",
     "priceDetails": {
-     "priceValueId": 961918,
+     "priceValueId": 1305543,
      "price": 10099,
      "priceFormatted": "10.099,-",
      "salesUnit": "sæt",
@@ -293,12 +293,11 @@
      "productCode": "AQROCKET88SC2,5BA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -319,7 +318,7 @@
     "productCode": "AQROCKET88SC3,0BA",
     "ean": "092592039865",
     "priceDetails": {
-     "priceValueId": 961924,
+     "priceValueId": 1305575,
      "price": 11099,
      "priceFormatted": "11.099,-",
      "salesUnit": "sæt",
@@ -375,7 +374,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -397,7 +396,7 @@
     "productCode": "AQROCKET88SC3,5BA",
     "ean": "092592039889",
     "priceDetails": {
-     "priceValueId": 900627,
+     "priceValueId": 1305612,
      "price": 11999,
      "priceFormatted": "11.999,-",
      "salesUnit": "sæt",
@@ -474,7 +473,7 @@
     "productCode": "AQROCKET88SC4,0BA",
     "ean": "092592039902",
     "priceDetails": {
-     "priceValueId": 961932,
+     "priceValueId": 1305635,
      "price": 12999,
      "priceFormatted": "12.999,-",
      "salesUnit": "sæt",
@@ -551,7 +550,7 @@
     "productCode": "AQROCKET88SC5,0BA",
     "ean": "092592039940",
     "priceDetails": {
-     "priceValueId": 900661,
+     "priceValueId": 1305691,
      "price": 14899,
      "priceFormatted": "14.899,-",
      "salesUnit": "sæt",
@@ -628,7 +627,7 @@
     "productCode": "AQROCKET88SC6,0BA",
     "ean": "092592039964",
     "priceDetails": {
-     "priceValueId": 958926,
+     "priceValueId": 1305713,
      "price": 16899,
      "priceFormatted": "16.899,-",
      "salesUnit": "sæt",
@@ -705,7 +704,7 @@
     "productCode": "AQROCKET88SC7,0BA",
     "ean": "092592039988",
     "priceDetails": {
-     "priceValueId": 961942,
+     "priceValueId": 1305737,
      "price": 18799,
      "priceFormatted": "18.799,-",
      "salesUnit": "sæt",
@@ -781,7 +780,7 @@
     "productCode": "AQROCKET88SC8,0BA",
     "ean": "092592040007",
     "priceDetails": {
-     "priceValueId": 900693,
+     "priceValueId": 1305770,
      "price": 20699,
      "priceFormatted": "20.699,-",
      "salesUnit": "sæt",
@@ -857,34 +856,34 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET88SCBA leverer en varm, åben og veldefineret lyd med punchy nærvær samt en omsluttende fornemmelse af bredde og dybde. Den solide konstruktion og gode systemtilpasning gør kablet til et sikkert valg til kvalitetsbevidste hi-fi-anlæg. Det samlede indtryk er meget begejstret, selv om premiumprisen kan få nogle købere til at tøve.",
+   "summary": "AQROCKET88SCBA leverer en varm, fyldig og veldefineret lyd med en mere åben, rummelig og medrivende gengivelse. Kablet giver overbevisende bredde, dybde og nærvær og spiller ubesværet sammen med krævende hi-fi-systemer. Den solide konstruktion og stærke ydelse gør kablet til et godt premiumkøb, selv om prisen kan virke høj.",
    "headlines": {
-    "clearer, fuller sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en fyldig, veldefineret og overbevisende lyd.",
-     "simpleTitle": "Klarere og fyldigere lyd",
+    "full, well-defined sound": {
+     "sentimentAnalysis": "Kablet roses for sin fyldige, klare og tilfredsstillende lyd.",
+     "simpleTitle": "Fyldig, veldefineret lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "2a645b19-5b8e-4710-b9f2-2127b8589292"
+     "groupId": "175c16f5-5f62-4f24-a568-50a4b7772be2"
     },
-    "greater width, depth and openness": {
-     "sentimentAnalysis": "Kablet roses for at udvide lydbilledet og gøre gengivelsen mere åben, ubesværet og nærværende.",
-     "simpleTitle": "Større bredde, dybde og åbenhed",
+    "wider, deeper and more present sound": {
+     "sentimentAnalysis": "Gengivelsen beskrives som bredere, dybere, mere nærværende, åben og ubesværet.",
+     "simpleTitle": "Bredere, dybere og mere nærværende lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "2a645b19-5b8e-4710-b9f2-2127b8589292"
+     "groupId": "175c16f5-5f62-4f24-a568-50a4b7772be2"
     },
-    "a strong match for Hegel-based systems": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den vellykkede kombination med Hegel-udstyr og et Epicon-baseret setup.",
-     "simpleTitle": "Et stærkt match til Hegel-systemer",
+    "good match for Hegel-based systems": {
+     "sentimentAnalysis": "Kablet vurderes som et godt match til Hegel-udstyr og en Hegel/Epicon-kombination.",
+     "simpleTitle": "Godt match til Hegel-systemer",
      "bias": "positive",
      "key": "system-compatibility",
-     "groupId": "edb90254-2b60-422f-bbf2-6fa26375c70c"
+     "groupId": "31528492-31e5-425c-9a4e-026eeb30448a"
     }
    },
    "grouping": {
-    "2a645b19-5b8e-4710-b9f2-2127b8589292": {
+    "175c16f5-5f62-4f24-a568-50a4b7772be2": {
      "title": "Lydkvalitet",
-     "id": "2a645b19-5b8e-4710-b9f2-2127b8589292",
+     "id": "175c16f5-5f62-4f24-a568-50a4b7772be2",
      "references": [
       "1faff2b3-6687-4a91-9243-763fb7429807",
       "f57f8527-5e09-4ebd-81b9-dcceaa93f541",
@@ -892,9 +891,9 @@
       "a04ed380-dc44-464a-815c-07dfb8b82d79"
      ]
     },
-    "edb90254-2b60-422f-bbf2-6fa26375c70c": {
+    "31528492-31e5-425c-9a4e-026eeb30448a": {
      "title": "Systemkompatibilitet",
-     "id": "edb90254-2b60-422f-bbf2-6fa26375c70c",
+     "id": "31528492-31e5-425c-9a4e-026eeb30448a",
      "references": [
       "5b02e2d1-a275-46d1-8df5-5fe748464f36",
       "a04ed380-dc44-464a-815c-07dfb8b82d79"

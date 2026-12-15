@@ -178,13 +178,14 @@
     "productCode": "MARMONITOR3ANCBK",
     "ean": "7340055401777",
     "priceDetails": {
-     "priceValueId": 1038995,
+     "priceValueId": 1317180,
      "price": 2490,
      "priceFormatted": "2.490,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2490
+     "unitPrice": 2490,
+     "unitPriceBefore": 1499
     },
     "techSpecs": [
      {
@@ -219,8 +220,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "availableQuantity": 121,
+     "numberOfStoresExperience": 16,
+     "availableQuantity": 146,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -313,13 +314,14 @@
     "productCode": "MARMONITOR3ANCCREAM",
     "ean": "7340055411479",
     "priceDetails": {
-     "priceValueId": 1191237,
+     "priceValueId": 1317192,
      "price": 2499,
      "priceFormatted": "2.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2499
+     "unitPrice": 2499,
+     "unitPriceBefore": 1499
     },
     "techSpecs": [
      {
@@ -355,11 +357,11 @@
      "productCode": "MARMONITOR3ANCCREAM"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -532,55 +534,62 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMONITOR3ANC leverer en varm, klar og omsluttende Marshall-lyd med stærk hverdagsydelse, behagelige ørepuder og fremragende batteritid. Støjreduktionen er generelt effektiv og til tider imponerende kraftig, selv om Bose og Sony stadig kan være lidt bedre, og ydelsen kan variere ved bevægelse eller brug af briller. Det flotte design, den kompakte foldning og den pålidelige forbindelse giver stor værdi, mens enkelte bekymringer gælder løs pasform, knirken og materialernes holdbarhed.",
+   "summary": "MARMONITOR3ANC leverer en varm, klar og omsluttende Marshall-lyd med behagelige ørepuder, pålidelig ANC og fremragende batteritid. Den kompakte foldning, nemme tilslutning og markante klassiske design giver stor værdi i hverdagen, især til rock og metal. ANC er effektiv, men ikke konsekvent i topklasse, mens enkelte brugere nævner knirken, en løs pasform og for få lydstyrketrin.",
    "headlines": {
-    "clear, balanced and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, afbalancerede, naturlige og brede gengivelse, især til rock og metal.",
-     "simpleTitle": "Klar, balanceret og omsluttende lyd",
+    "clear, balanced sound with a wide, natural presentation": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, afbalancerede og omsluttende gengivelse, især til rock og metal.",
+     "simpleTitle": "Klar og afbalanceret lyd med en bred, naturlig gengivelse",
      "bias": "positive",
      "key": "sound",
-     "groupId": "935226b0-d477-48b1-b06a-e8e6709470c2"
+     "groupId": "42a3bcc5-a131-498f-b48a-362c90caea94"
     },
-    "comfortable cushions and fit": {
-     "sentimentAnalysis": "Bløde ørepuder, lav vægt og behagelig pasform ved lang tids brug fremhæves gentagne gange.",
-     "simpleTitle": "Behagelige puder og god pasform",
+    "soft cushions and comfortable long-wearing fit": {
+     "sentimentAnalysis": "Komfort, bløde ørepuder og god pasform roses ofte til længere tids lytning.",
+     "simpleTitle": "Bløde puder og behagelig pasform til lang tids brug",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "e46082e1-50e5-48af-8f86-447b2266efb7"
+     "groupId": "3a4a2c7f-feda-4ca7-ba92-4e0e6def820d"
     },
-    "compact folding and distinctive design": {
-     "sentimentAnalysis": "Det klassiske Marshall-design, det lille etui og den nemme foldning værdsættes ofte.",
-     "simpleTitle": "Kompakt foldning og karakteristisk design",
+    "compact folding and classic Marshall styling": {
+     "sentimentAnalysis": "Det klassiske udseende og den meget kompakte foldemekanisme værdsættes gentagne gange for stil og transport.",
+     "simpleTitle": "Kompakt foldning og klassisk Marshall-design",
      "bias": "positive",
      "key": "design",
-     "groupId": "df44108b-4211-4934-8850-ca822c8c8331"
+     "groupId": "1b7f5e48-35d6-41bd-b706-7052e2d86984"
     },
-    "long-lasting battery": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den fremragende eller lange batteritid som en stor praktisk fordel.",
-     "simpleTitle": "Lang batteritid",
+    "effective noise cancellation, though not always class-leading": {
+     "sentimentAnalysis": "ANC beskrives gentagne gange som effektiv i fly, på arbejde og i hverdagen, og opdateringer forbedrer ydeevnen.",
+     "simpleTitle": "Effektiv støjreduktion, men ikke altid i topklasse",
+     "bias": "positive",
+     "key": "anc",
+     "groupId": "9f5ad072-efce-430e-ad43-cd1fc8982b0d"
+    },
+    "long battery life supports extended use": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent batteritiden som lang og velegnet til rejser og daglig lytning.",
+     "simpleTitle": "Lang batteritid understøtter langvarig brug",
      "bias": "positive",
      "key": "battery",
-     "groupId": "89c83166-4603-493e-9395-9311d0029c12"
+     "groupId": "c3604a9a-6cf7-4a2a-ab83-0891f601d6b7"
     },
-    "noise cancellation is effective but not class-leading": {
-     "sentimentAnalysis": "ANC beskrives som solid og nyttig, men nogle sammenligninger finder Bose eller Sony bedre, og baggrundsstøj kan stadig høres.",
-     "simpleTitle": "Støjreduktionen er effektiv, men ikke bedst i klassen",
+    "bass is controlled rather than especially warm or powerful": {
+     "sentimentAnalysis": "Nogle anmeldelser nævner mindre bas end Bose eller et mindre varmt lav-mellemtonefundament; klassisk musik kan passe bedre til en anden tuning.",
+     "simpleTitle": "Bassen er kontrolleret frem for særligt varm eller kraftig",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "42a3bcc5-a131-498f-b48a-362c90caea94"
+    },
+    "noise cancellation can leak or vary with movement and glasses": {
+     "sentimentAnalysis": "Nogle anmeldelser rapporterer mere udefrakommende eller kontaktstøj end konkurrerende modeller samt en ustabil tætning ved bevægelse eller brug af briller.",
+     "simpleTitle": "Støjreduktionen kan svigte ved bevægelse og briller",
      "bias": "negative",
      "key": "anc",
-     "groupId": "f22e672f-adfe-4c71-a916-dc825156d3e7"
-    },
-    "fit can feel loose": {
-     "sentimentAnalysis": "Nogle anmeldelser nævner en løs pasform eller mindre spændstighed i hovedbøjlen.",
-     "simpleTitle": "Pasformen kan føles løs",
-     "bias": "negative",
-     "key": "comfort",
-     "groupId": "e46082e1-50e5-48af-8f86-447b2266efb7"
+     "groupId": "9f5ad072-efce-430e-ad43-cd1fc8982b0d"
     }
    },
    "grouping": {
-    "935226b0-d477-48b1-b06a-e8e6709470c2": {
+    "42a3bcc5-a131-498f-b48a-362c90caea94": {
      "title": "Lydkvalitet",
-     "id": "935226b0-d477-48b1-b06a-e8e6709470c2",
+     "id": "42a3bcc5-a131-498f-b48a-362c90caea94",
      "references": [
       "5f2977f0-10cf-4ca9-ad8d-7e9e955d0efb",
       "03891034-f86d-44d4-b37b-b00374e4c2af",
@@ -595,14 +604,14 @@
       "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
       "c2536fc7-37d2-437b-ba76-ca442903c038",
       "939b983f-4eb8-4a2d-a66c-e867868b62a7",
-      "c893cfca-00d9-4762-b293-4970d8f6bf9d",
       "3ef2a259-a149-4240-a228-759a7144f889",
       "b342e86f-01f2-499a-8686-f7735f009d7a",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
-      "390bac93-d365-440f-b934-a2e60271288f",
       "30a40560-0287-428a-ad73-755aed121fe7",
+      "390bac93-d365-440f-b934-a2e60271288f",
       "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
+      "47f5a3fa-0ad6-4284-817d-fdfa359e98aa",
       "78d9ae26-517f-425f-8bad-7f7481aed5e8",
       "d2f00278-91a6-47f0-b23e-79c585f08cd1",
       "f83ddf6c-41f2-42a3-b965-2faf9cb23f06",
@@ -610,9 +619,9 @@
       "04167f12-4046-40e7-863e-b35efd24e8fb"
      ]
     },
-    "f22e672f-adfe-4c71-a916-dc825156d3e7": {
+    "9f5ad072-efce-430e-ad43-cd1fc8982b0d": {
      "title": "Støjreduktion",
-     "id": "f22e672f-adfe-4c71-a916-dc825156d3e7",
+     "id": "9f5ad072-efce-430e-ad43-cd1fc8982b0d",
      "references": [
       "5f2977f0-10cf-4ca9-ad8d-7e9e955d0efb",
       "2cd14133-324f-4e79-9033-9e6a977a2c3a",
@@ -621,7 +630,6 @@
       "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
       "6399b1b3-a11e-4ff3-92c4-7e4ea898ac61",
       "c2536fc7-37d2-437b-ba76-ca442903c038",
-      "b342e86f-01f2-499a-8686-f7735f009d7a",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
       "5ddd081b-fc76-427f-8642-02aefa721bc5",
       "30a40560-0287-428a-ad73-755aed121fe7",
@@ -633,9 +641,9 @@
       "782ac2d2-4eac-462a-a304-6eb34ed9756e"
      ]
     },
-    "e46082e1-50e5-48af-8f86-447b2266efb7": {
+    "3a4a2c7f-feda-4ca7-ba92-4e0e6def820d": {
      "title": "Komfort og pasform",
-     "id": "e46082e1-50e5-48af-8f86-447b2266efb7",
+     "id": "3a4a2c7f-feda-4ca7-ba92-4e0e6def820d",
      "references": [
       "684b9071-3205-4f85-8461-8c9792f85170",
       "69280f1d-c004-4cf3-9b02-306af923cbb9",
@@ -646,36 +654,37 @@
       "c893cfca-00d9-4762-b293-4970d8f6bf9d",
       "d3289ff2-b11f-44be-8118-a9582cfa444a",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
-      "30d6c7bf-7fc3-4a9b-9ae6-0fdc451f64e3",
+      "390bac93-d365-440f-b934-a2e60271288f",
       "626ac89d-6bc8-42ef-b53f-a5d5fc25242e",
-      "72b390cb-335e-4148-86cc-7b44576f7d47"
+      "72b390cb-335e-4148-86cc-7b44576f7d47",
+      "5ddd081b-fc76-427f-8642-02aefa721bc5",
+      "30a40560-0287-428a-ad73-755aed121fe7"
      ]
     },
-    "df44108b-4211-4934-8850-ca822c8c8331": {
-     "title": "Design og brugervenlighed",
-     "id": "df44108b-4211-4934-8850-ca822c8c8331",
+    "1b7f5e48-35d6-41bd-b706-7052e2d86984": {
+     "title": "Design og transport",
+     "id": "1b7f5e48-35d6-41bd-b706-7052e2d86984",
      "references": [
       "6be86363-3241-473d-b44d-27985040b330",
       "ab870350-d63d-42a3-99b0-601d70d2c2cc",
       "4a927f16-3b9c-4cf9-aa69-6474e47b6c86",
       "c2536fc7-37d2-437b-ba76-ca442903c038",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
-      "390bac93-d365-440f-b934-a2e60271288f",
       "5ddd081b-fc76-427f-8642-02aefa721bc5",
       "30a40560-0287-428a-ad73-755aed121fe7",
-      "dfe3f606-2879-4f18-87c2-431a17cf477f"
+      "78d9ae26-517f-425f-8bad-7f7481aed5e8"
      ]
     },
-    "89c83166-4603-493e-9395-9311d0029c12": {
+    "c3604a9a-6cf7-4a2a-ab83-0891f601d6b7": {
      "title": "Batteritid",
-     "id": "89c83166-4603-493e-9395-9311d0029c12",
+     "id": "c3604a9a-6cf7-4a2a-ab83-0891f601d6b7",
      "references": [
       "2cd14133-324f-4e79-9033-9e6a977a2c3a",
+      "6be86363-3241-473d-b44d-27985040b330",
       "e09b64e5-6c41-495b-96a1-c8c0c04778fa",
       "fb68f193-7625-438c-b4a7-52bc094c94a6",
       "7222c6b8-d967-4817-abd8-84aa2241c76a",
-      "30a40560-0287-428a-ad73-755aed121fe7",
-      "6be86363-3241-473d-b44d-27985040b330"
+      "30a40560-0287-428a-ad73-755aed121fe7"
      ]
     }
    },
