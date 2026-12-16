@@ -27,7 +27,7 @@
    "c96f660c-3500-4fa4-8836-c23c773df917",
    "0cd75fc7-be7c-419c-b2a0-ae6135da555e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 258070,
@@ -127,7 +127,7 @@
     "productCode": "ORTCONCOM5E",
     "ean": "5705796031836",
     "priceDetails": {
-     "priceValueId": 974607,
+     "priceValueId": 1325115,
      "price": 599,
      "priceFormatted": "599,-",
      "salesUnit": "stk",
@@ -165,11 +165,12 @@
      "productCode": "ORTCONCOM5E"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 3,
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -206,17 +207,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -232,13 +229,13 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.5,
-   "count": 6,
+   "rating": 4.28571428571429,
+   "count": 7,
    "reviewCount": 1,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
+    "3": 1,
     "4": 3,
     "5": 3
    }

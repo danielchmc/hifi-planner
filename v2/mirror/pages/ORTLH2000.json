@@ -18,7 +18,7 @@
   "gallery": [
    "0fb514cb-32d2-4c10-8295-2917562b0529"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 147204,
@@ -36,6 +36,7 @@
    "productCodes": [
     "ORT2MRE",
     "ORT2MRRE",
+    "ORT2MREDVERSO",
     "ORT2MBL",
     "ORT2MRBLU",
     "ORT2MBR",
@@ -45,8 +46,7 @@
     "ORT2MBLACKLVB250X",
     "ORT2MRBLACKLVB25",
     "ORT2M78X",
-    "ORT2MR7",
-    "ORT2MREDVERSO"
+    "ORT2MR7"
    ],
    "isOutlet": "false"
   },
@@ -66,7 +66,7 @@
     "productCode": "ORTLH2000BK",
     "ean": "4571106660949",
     "priceDetails": {
-     "priceValueId": 899898,
+     "priceValueId": 1325285,
      "price": 599,
      "priceFormatted": "599,-",
      "salesUnit": "stk",
@@ -104,11 +104,12 @@
      "productCode": "ORTLH2000BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

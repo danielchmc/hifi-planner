@@ -156,7 +156,7 @@
     "productCode": "NOONADEPT7BK",
     "ean": "5706957022496",
     "priceDetails": {
-     "priceValueId": 1212453,
+     "priceValueId": 1352037,
      "price": 699,
      "priceFormatted": "699,-",
      "priceBefore": 899,
@@ -213,8 +213,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 2555,
+     "numberOfStoresExperience": 26,
+     "availableQuantity": 2504,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -271,14 +271,45 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.2,
-   "count": 5,
-   "reviewCount": 5,
+   "summary": "NOONADEPT7 leverer en varm, klar og behagelig lyd med en overbevisende omsluttende fornemmelse. Det intuitive design og det transportable format gør høretelefonerne til praktiske ledsagere i hverdagen. Bassen kan virke lidt tilbageholdende, og batteritiden lever muligvis ikke op til forventningerne.",
+   "headlines": {
+    "clear and enjoyable sound": {
+     "sentimentAnalysis": "Lyden roses generelt som god, behagelig og klar.",
+     "simpleTitle": "Klar og behagelig lyd",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "d89b77dd-8bdc-42e4-986d-68211148de40"
+    },
+    "bass lacks fullness": {
+     "sentimentAnalysis": "Basgengivelsen opleves som lidt svag med utilstrækkelig fylde.",
+     "simpleTitle": "Bassen mangler fylde",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "d89b77dd-8bdc-42e4-986d-68211148de40"
+    }
+   },
+   "grouping": {
+    "d89b77dd-8bdc-42e4-986d-68211148de40": {
+     "title": "Lydkvalitet",
+     "id": "d89b77dd-8bdc-42e4-986d-68211148de40",
+     "references": [
+      "26187d67-afee-4f6c-be20-e595b6f41f27",
+      "68c0487c-a4e2-4692-984b-76efcf3a9689",
+      "dea744b8-ca89-4474-8ea7-1150d699052e",
+      "696cc019-4cc4-4b30-96e4-0fb28b01ccb6",
+      "1225146b-ebaf-4bb9-a3e5-2b375fa8429e",
+      "549f8e87-3dcb-4550-9fc5-eabfd52c1ab0"
+     ]
+    }
+   },
+   "rating": 4.14285714285714,
+   "count": 7,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 0,
-    "4": 1,
+    "4": 3,
     "5": 3
    }
   },

@@ -164,7 +164,7 @@
     "productCode": "NOONWISPORT3WH",
     "ean": "5706957019533",
     "priceDetails": {
-     "priceValueId": 1212495,
+     "priceValueId": 1352086,
      "price": 479,
      "priceFormatted": "479,-",
      "priceBefore": 599,
@@ -225,8 +225,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 22,
-     "availableQuantity": 428,
+     "numberOfStoresExperience": 21,
+     "availableQuantity": 376,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -290,62 +290,69 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONWISPORT3X leverer en varm, klar og overraskende fyldig lyd med en behagelig, sikker pasform og rigtig god værdi for pengene. Den medrivende lytteoplevelse er især imponerende til prisen, men støjreduktion, touch-betjening, samtalekvalitet og skift mellem enheder er ikke helt overbevisende. Samlet set er produktet et stærkt budgetvalg til musik og træning, hvis man ikke forventer premium-funktioner.",
+   "summary": "NOONWISPORT3X leverer varm, klar og ofte overraskende fyldig lyd til en attraktiv pris og sidder sikkert og behageligt for mange brugere, også under træning. Betjening og parring er som regel enkel, men meget følsomme touchkontroller, besværligt skift mellem enheder og lejlighedsvise forbindelsesproblemer trækker ned. Støjreduktion og mikrofonkvalitet ved samtaler får blandede vurderinger, mens værdien stadig er stærk for brugere med moderate krav.",
    "headlines": {
-    "warm, clear sound with impressive value": {
-     "sentimentAnalysis": "Lyden roses bredt som klar, fyldig og usædvanligt god til prisen, blandt andet med kraftig bas og en kvalitet, der kan sammenlignes med dyrere konkurrenter.",
-     "simpleTitle": "Varm og klar lyd med imponerende værdi",
+    "warm, clear sound with strong value": {
+     "sentimentAnalysis": "Lyden roses bredt som klar, behagelig og usædvanligt god til prisen, og nogle fremhæver især den kraftige bas.",
+     "simpleTitle": "Varm og klar lyd med stærk værdi",
      "bias": "positive",
      "key": "sound",
-     "groupId": "387a3fa9-e5a0-4a03-a36c-59b691212d25"
+     "groupId": "7ac831d2-d637-461d-ac7b-16c51edf3666"
     },
-    "overly sensitive touch controls": {
-     "sentimentAnalysis": "Touch-betjeningen kritiseres gentagne gange for at reagere på utilsigtede berøringer og udløse uønskede volumenændringer, pauser eller afbrudte samtaler.",
-     "simpleTitle": "For følsom touch-betjening",
-     "bias": "negative",
-     "key": "controls",
-     "groupId": "836c449c-b20d-498a-8bbf-b4340827fc45"
-    },
-    "sound quality falls short for demanding listeners": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som kun acceptabel eller dårlig, især sammenlignet med premium-alternativer eller for krævende lyttere.",
-     "simpleTitle": "Lydkvaliteten skuffer krævende lyttere",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "387a3fa9-e5a0-4a03-a36c-59b691212d25"
-    },
-    "comfortable and secure for exercise": {
-     "sentimentAnalysis": "Øretelefonerne beskrives ofte som behagelige og sikre ved løb, cykling og anden træning.",
-     "simpleTitle": "Behagelig og sikker under træning",
+    "secure fit supports exercise": {
+     "sentimentAnalysis": "Mange brugere oplever en behagelig og sikker pasform, der holder under løb, cykling og anden træning.",
+     "simpleTitle": "Sikker pasform egner sig til træning",
      "bias": "positive",
      "key": "fit",
-     "groupId": "6e2f9b14-c245-446f-a769-ecc05f000635"
+     "groupId": "4bb8fd27-a665-4845-860c-a869db582aa2"
     },
-    "noise cancellation is inconsistent": {
-     "sentimentAnalysis": "Støjreduktionen får blandede vurderinger: Nogle finder den nyttig, mens andre oplever den som svag, upræcis eller dårlig i vind.",
-     "simpleTitle": "Støjreduktionen er ujævn",
+    "touch controls are too sensitive": {
+     "sentimentAnalysis": "Utilsigtede berøringer udløser ofte ændringer i lydstyrke, pauser, skift af nummer eller afbrudte samtaler, hvilket gør betjeningen frustrerende i hverdagen.",
+     "simpleTitle": "Touchkontrollerne er for følsomme",
      "bias": "negative",
-     "key": "anc",
-     "groupId": "e7804f10-0886-48d4-b0d0-1cf0842d3a04"
+     "key": "controls",
+     "groupId": "61266b6b-22a1-4a8d-808b-e33ffb7ed2ed"
     },
-    "weak microphone performance on calls": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at samtalepartnere har svært ved at høre brugeren tydeligt, og vindstøj forringer mikrofonens ydeevne yderligere.",
-     "simpleTitle": "Svag mikrofonydeevne ved samtaler",
+    "sound quality is inconsistent for demanding listeners": {
+     "sentimentAnalysis": "Flere lyttere beskriver lyden som middelmådig eller skuffende sammenlignet med dyrere alternativer, og én kalder den direkte dårlig.",
+     "simpleTitle": "Lydkvaliteten er blandet for kræsne lyttere",
      "bias": "negative",
+     "key": "sound",
+     "groupId": "7ac831d2-d637-461d-ac7b-16c51edf3666"
+    },
+    "call microphones receive mixed feedback": {
+     "sentimentAnalysis": "Samtalekvaliteten spænder fra klar og problemfri til dårlig forståelighed, især i støj eller vind.",
+     "simpleTitle": "Samtalemikrofonerne får blandede vurderinger",
+     "bias": "meh",
      "key": "calls",
-     "groupId": "5eecb6a4-680d-4b3c-9148-814663bd4866"
+     "groupId": "b72a0e01-a51f-4733-b1f9-57f65ae92e7a"
     },
-    "device switching and reconnection can be troublesome": {
-     "sentimentAnalysis": "Flere brugere oplever mistede forbindelser, forsinket parring eller besværligt skift mellem telefon og computer, ofte med behov for at parre igen.",
-     "simpleTitle": "Skift mellem enheder og genforbindelse kan være besværligt",
+    "noise cancellation is limited and inconsistent": {
+     "sentimentAnalysis": "Flere brugere oplever ANC som svag, vanskelig at styre eller ineffektiv mod udefrakommende lyd og vindstøj.",
+     "simpleTitle": "Støjreduktionen er begrænset og svingende",
      "bias": "negative",
-     "key": "pairing",
-     "groupId": "59aadb98-998d-4777-a49b-e5f6da146978"
+     "key": "noise",
+     "groupId": "e24b9fb0-060c-4cce-9a35-03f3abfe6fc3"
+    },
+    "pairing and setup are usually straightforward": {
+     "sentimentAnalysis": "Flere brugere beskriver den første opsætning og parring som enkel og intuitiv.",
+     "simpleTitle": "Parring og opsætning er som regel enkel",
+     "bias": "positive",
+     "key": "connectivity",
+     "groupId": "34b4105a-64fe-4533-afaa-b9bd54d3487c"
+    },
+    "switching devices and maintaining connections can be troublesome": {
+     "sentimentAnalysis": "Nogle brugere oplever mistede forbindelser, gentagen parring og besværligt skift mellem telefon og computer.",
+     "simpleTitle": "Skift mellem enheder og forbindelser kan give problemer",
+     "bias": "negative",
+     "key": "connectivity",
+     "groupId": "34b4105a-64fe-4533-afaa-b9bd54d3487c"
     }
    },
    "grouping": {
-    "387a3fa9-e5a0-4a03-a36c-59b691212d25": {
+    "7ac831d2-d637-461d-ac7b-16c51edf3666": {
      "title": "Lydkvalitet",
-     "id": "387a3fa9-e5a0-4a03-a36c-59b691212d25",
+     "id": "7ac831d2-d637-461d-ac7b-16c51edf3666",
      "references": [
       "a1b65333-eff9-488b-810a-d4ffb4179be5",
       "c09dd60c-5d75-4885-a794-877da061b595",
@@ -360,7 +367,6 @@
       "fdffd185-29e5-4b20-b930-e122857c5e7e",
       "073e7b25-4151-4326-9d9d-3d5e0a0b55e7",
       "79770789-2b24-432b-a042-6b3e8fd32abd",
-      "6de9a2e1-6cc9-41e5-a5c0-5d4c9dd940ad",
       "f356422f-bcda-4433-9699-0607b59448fd",
       "496d49af-d403-4cea-aa06-c7fc98c76e5b",
       "240d75d3-5d61-408f-920e-0ffebc0e213c",
@@ -386,9 +392,9 @@
       "2cacf6f0-796e-491e-a674-313e04317223"
      ]
     },
-    "6e2f9b14-c245-446f-a769-ecc05f000635": {
+    "4bb8fd27-a665-4845-860c-a869db582aa2": {
      "title": "Pasform og komfort",
-     "id": "6e2f9b14-c245-446f-a769-ecc05f000635",
+     "id": "4bb8fd27-a665-4845-860c-a869db582aa2",
      "references": [
       "c09dd60c-5d75-4885-a794-877da061b595",
       "8e31867d-8f0c-4e7c-9a13-7fdc973acb8d",
@@ -396,6 +402,7 @@
       "08fd1ab8-2648-40bd-b4d9-ab9e2f3d3d93",
       "392d9e70-0b85-4727-a81a-289fbbafd224",
       "6de9a2e1-6cc9-41e5-a5c0-5d4c9dd940ad",
+      "8add2938-0b61-4937-97a2-c93e28c4876c",
       "f356422f-bcda-4433-9699-0607b59448fd",
       "496d49af-d403-4cea-aa06-c7fc98c76e5b",
       "ed50b758-a2d8-4253-b6b4-2fd81c822326",
@@ -407,32 +414,34 @@
       "dd56a59a-786d-4b13-995c-3cec0f755bd1",
       "ee25dd5f-bde2-4b65-a1a0-5023d8ba5645",
       "c3d81a48-1289-4f22-be86-0c9f697e5f30",
-      "f66c80e5-5d30-46d3-80f4-2a3933cc0b44",
       "1b701d19-874f-456c-8371-bdd60bf3e45a"
      ]
     },
-    "836c449c-b20d-498a-8bbf-b4340827fc45": {
-     "title": "Betjening",
-     "id": "836c449c-b20d-498a-8bbf-b4340827fc45",
+    "61266b6b-22a1-4a8d-808b-e33ffb7ed2ed": {
+     "title": "Betjening og brugervenlighed",
+     "id": "61266b6b-22a1-4a8d-808b-e33ffb7ed2ed",
      "references": [
       "2e29ac5c-e75d-4117-b147-436afac218eb",
+      "392d9e70-0b85-4727-a81a-289fbbafd224",
       "056c1662-031c-4dd0-85cf-d46a25bc03cb",
       "9ca76d0a-cb6a-42eb-9b2b-9f2e9f03526a",
-      "e4b6e280-647b-46ab-a363-48f16d980ceb",
+      "0d06d7eb-a9d5-4e28-9789-92c5e2967761",
       "ed50b758-a2d8-4253-b6b4-2fd81c822326",
+      "cc6d0751-a25b-4cf1-aade-d2d04f54e5e9",
       "e9200556-a447-4b4e-b1d6-8df58be43b1f",
       "16495436-802a-4f47-80da-8b893043c544",
       "3bd26d66-8889-430c-8dab-e3c421a49bf4",
       "e35998ea-61b9-40da-b976-7c8250ab3a49",
-      "ee25dd5f-bde2-4b65-a1a0-5023d8ba5645",
       "f66c80e5-5d30-46d3-80f4-2a3933cc0b44",
       "66575c67-5344-4ddb-8be4-459096e582b4",
+      "eeabdce7-fef8-4130-864e-46299b91b332",
+      "ee25dd5f-bde2-4b65-a1a0-5023d8ba5645",
       "48ab6ee9-7f0b-40ec-969d-9569a09871d6"
      ]
     },
-    "e7804f10-0886-48d4-b0d0-1cf0842d3a04": {
+    "e24b9fb0-060c-4cce-9a35-03f3abfe6fc3": {
      "title": "Støjreduktion",
-     "id": "e7804f10-0886-48d4-b0d0-1cf0842d3a04",
+     "id": "e24b9fb0-060c-4cce-9a35-03f3abfe6fc3",
      "references": [
       "c09dd60c-5d75-4885-a794-877da061b595",
       "e4b6e280-647b-46ab-a363-48f16d980ceb",
@@ -442,27 +451,27 @@
       "8add2938-0b61-4937-97a2-c93e28c4876c",
       "e43d373b-433f-452a-8e96-fa2c97b7d254",
       "3bd26d66-8889-430c-8dab-e3c421a49bf4",
-      "eeabdce7-fef8-4130-864e-46299b91b332",
-      "8c5dc71e-f08b-4e96-8f72-7b508d4e8953"
+      "8c5dc71e-f08b-4e96-8f72-7b508d4e8953",
+      "eeabdce7-fef8-4130-864e-46299b91b332"
      ]
     },
-    "5eecb6a4-680d-4b3c-9148-814663bd4866": {
+    "b72a0e01-a51f-4733-b1f9-57f65ae92e7a": {
      "title": "Samtalekvalitet",
-     "id": "5eecb6a4-680d-4b3c-9148-814663bd4866",
+     "id": "b72a0e01-a51f-4733-b1f9-57f65ae92e7a",
      "references": [
       "a5c00d79-c45d-4fd6-ac22-027089af88cb",
       "79770789-2b24-432b-a042-6b3e8fd32abd",
-      "11f1bd40-8616-4937-899c-99f06f4f07a5",
       "240d75d3-5d61-408f-920e-0ffebc0e213c",
+      "11f1bd40-8616-4937-899c-99f06f4f07a5",
       "e9200556-a447-4b4e-b1d6-8df58be43b1f",
       "f492bd83-00bb-4ee6-98e4-7e4daad9bac5",
       "1b701d19-874f-456c-8371-bdd60bf3e45a",
       "eeabdce7-fef8-4130-864e-46299b91b332"
      ]
     },
-    "59aadb98-998d-4777-a49b-e5f6da146978": {
-     "title": "Parring og forbindelse",
-     "id": "59aadb98-998d-4777-a49b-e5f6da146978",
+    "34b4105a-64fe-4533-afaa-b9bd54d3487c": {
+     "title": "Forbindelse og parring",
+     "id": "34b4105a-64fe-4533-afaa-b9bd54d3487c",
      "references": [
       "db7a444f-aa5b-4baa-9030-85ad8eae9f26",
       "2e29ac5c-e75d-4117-b147-436afac218eb",
@@ -470,8 +479,7 @@
       "c7b7a378-ff65-48cf-973a-4745ed94235c",
       "79770789-2b24-432b-a042-6b3e8fd32abd",
       "64f9db43-9546-4abc-8271-03128d3c0099",
-      "f492bd83-00bb-4ee6-98e4-7e4daad9bac5",
-      "294e4958-e07b-4f4f-bfcb-b7cdb51f1049"
+      "f492bd83-00bb-4ee6-98e4-7e4daad9bac5"
      ]
     }
    },

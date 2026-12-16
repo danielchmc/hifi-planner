@@ -21,7 +21,7 @@
    "e53ab7bc-53a3-4ccb-965d-004e3e58f955",
    "7c1848fa-af20-4bae-bd10-c4909e3d5dfd"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 217901,
@@ -77,7 +77,7 @@
     "productCode": "ORT2MRRED",
     "ean": "5705796080506",
     "priceDetails": {
-     "priceValueId": 832758,
+     "priceValueId": 1324963,
      "price": 749,
      "priceFormatted": "749,-",
      "salesUnit": "stk",
@@ -115,11 +115,12 @@
      "productCode": "ORT2MRRED"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 8,
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -148,17 +149,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -174,34 +171,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MRRE leverer en varm, slagkraftig og medrivende opgradering med tydeligt forbedret lyd, flere detaljer og stor musikalitet. Pickup'en giver pladesamlingen nyt liv og gengiver instrumenter samt dybe frekvenser med større klarhed. Fremragende værdi kombineres med enkel og overbevisende ydelse, hvilket gør opgraderingen stærkt anbefalelsesværdig.",
+   "summary": "ORT2MRRE leverer en varm, slagkraftig og medrivende opgradering med klarere lyd og flere musikalske detaljer ved vinylafspilning. Pickupen kan afsløre instrumenter, der tidligere ikke blev hørt, og give en tydeligere basgengivelse. Den fremragende værdi gør opgraderingen særligt attraktiv, mens enkel montering og stabil ydeevne fuldender det begejstrede indtryk.",
    "headlines": {
-    "clearly improved sound": {
-     "sentimentAnalysis": "Pickup'en roses bredt som en markant og tydeligt hørbar forbedring i forhold til den tidligere lyd.",
-     "simpleTitle": "Tydeligt forbedret lyd",
+    "clearer, significantly improved sound": {
+     "sentimentAnalysis": "Pickupen roses gentagne gange som en markant hørbar forbedring i forhold til den tidligere gengivelse.",
+     "simpleTitle": "Klarere og markant forbedret lyd",
      "bias": "positive",
-     "key": "sound-upgrade",
-     "groupId": "66befdfd-59e2-4c2e-b596-25c8d42b8c76"
+     "key": "sound",
+     "groupId": "70e5798f-3acb-4fa0-9a04-f8ed491946c7"
     },
-    "clean, enjoyable sound": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver den samlede lyd som fremragende, flot og meget god.",
-     "simpleTitle": "Ren og behagelig lyd",
+    "rich, enjoyable overall sound": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver den resulterende lyd som fremragende, flot eller super.",
+     "simpleTitle": "Fyldig og behagelig lyd",
      "bias": "positive",
-     "key": "enjoyable-sound",
-     "groupId": "66befdfd-59e2-4c2e-b596-25c8d42b8c76"
+     "key": "sound",
+     "groupId": "70e5798f-3acb-4fa0-9a04-f8ed491946c7"
     },
-    "excellent value": {
-     "sentimentAnalysis": "Anmeldelserne fremstiller pickup'en som et stærkt køb til en lav eller meget rimelig pris.",
-     "simpleTitle": "Fremragende værdi",
+    "excellent value at a low price": {
+     "sentimentAnalysis": "Pickupen vurderes som meget god værdi og høj kvalitet trods den lave pris.",
+     "simpleTitle": "Fremragende værdi til en lav pris",
      "bias": "positive",
-     "key": "excellent-value",
-     "groupId": "5a361069-6845-44bc-b7c7-6fc8f0953291"
+     "key": "value",
+     "groupId": "be2b424e-902c-4ce0-822a-151a93ed0fdc"
     }
    },
    "grouping": {
-    "66befdfd-59e2-4c2e-b596-25c8d42b8c76": {
+    "70e5798f-3acb-4fa0-9a04-f8ed491946c7": {
      "title": "Lydkvalitet",
-     "id": "66befdfd-59e2-4c2e-b596-25c8d42b8c76",
+     "id": "70e5798f-3acb-4fa0-9a04-f8ed491946c7",
      "references": [
       "e6ba51f5-e18c-4613-8853-cd6ad570ff9a",
       "eda0acfa-2ae5-4ae7-a863-840455ae82e9",
@@ -215,9 +212,9 @@
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"
      ]
     },
-    "5a361069-6845-44bc-b7c7-6fc8f0953291": {
+    "be2b424e-902c-4ce0-822a-151a93ed0fdc": {
      "title": "Værdi for pengene",
-     "id": "5a361069-6845-44bc-b7c7-6fc8f0953291",
+     "id": "be2b424e-902c-4ce0-822a-151a93ed0fdc",
      "references": [
       "9d948991-5cd4-4dff-b3d1-ec64300f9019",
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"

@@ -21,7 +21,7 @@
   "gallery": [
    "2a39e4de-a29c-468d-aabe-9200323e9e9a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 147203,
@@ -37,8 +37,8 @@
   },
   "recommendedAccessories": {
    "productCodes": [
-    "ORTSTYLUS2M78X",
-    "ESSTTSTYLUSGAUGEX"
+    "ESSTTSTYLUSGAUGEX",
+    "ORTSTYLUS2M78X"
    ],
    "isOutlet": "false"
   },
@@ -119,7 +119,7 @@
     "productCode": "ORT2M78",
     "ean": "5705796080063",
     "priceDetails": {
-     "priceValueId": 899869,
+     "priceValueId": 1324818,
      "price": 1199,
      "priceFormatted": "1.199,-",
      "salesUnit": "stk",
@@ -157,10 +157,11 @@
      "productCode": "ORT2M78"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -182,17 +183,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",

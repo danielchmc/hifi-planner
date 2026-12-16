@@ -21,7 +21,7 @@
    "f7b4c27f-bb1f-4b92-8507-e93f96882446",
    "a427d8ae-5ab5-4821-b45c-a15f86c03040"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 217903,
@@ -76,7 +76,7 @@
     "productCode": "ORT2MRBLUE",
     "ean": "5705796080513",
     "priceDetails": {
-     "priceValueId": 832739,
+     "priceValueId": 1324912,
      "price": 1499,
      "priceFormatted": "1.499,-",
      "salesUnit": "stk",
@@ -114,12 +114,11 @@
      "productCode": "ORT2MRBLUE"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 21. december",
+     "deliveryDate": "2026-12-21T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 1,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -143,17 +142,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -169,59 +164,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MRBLU roses bredt som en pickup med et stærkt forhold mellem pris og kvalitet samt en klar, behagelig og mærkbart forbedret lyd. Installation og opgradering af pladespillere beskrives som nemt og givende, mens det lidt brede hus er den eneste nævnte ulempe.",
+   "summary": "ORT2MRBLU roses bredt som en pickup med fremragende værdi for pengene og en klar, medrivende og mærkbart forbedret lyd. Den varme og fyldige musikalitet gør pladerne mere fornøjelige, mens den enkle montering og den gode kompatibilitet med Rega-pladespillere giver ekstra praktiske fordele. Det lidt brede hus er den eneste nævnte ulempe, men den samlede ydelse føles særdeles overbevisende til prisen.",
    "headlines": {
-    "excellent value": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer pickup'en som et fremragende og fordelagtigt køb til prisen.",
-     "simpleTitle": "Fremragende værdi",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Pickuppen betragtes gentagne gange som et godt køb, der leverer stærk ydelse og kvalitet til en attraktiv pris.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "excellent-value",
-     "groupId": "42356721-4d07-4df9-80ae-d2806d7b8d83"
+     "key": "value",
+     "groupId": "92c823be-9de7-4bc3-8b7a-c75905887d5d"
     },
-    "clear, enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lydkvaliteten som meget god og fornøjelig til prisen.",
-     "simpleTitle": "Klar og behagelig lyd",
+    "clear, engaging sound with a noticeable improvement": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som fremragende, tilfredsstillende og mærkbart bedre end før med en medrivende musikalsk gengivelse.",
+     "simpleTitle": "Klar og medrivende lyd med en tydelig forbedring",
      "bias": "positive",
-     "key": "clear-enjoyable-sound",
-     "groupId": "cc33405a-bdfb-447c-940d-d860b658468b"
+     "key": "sound_quality",
+     "groupId": "d0326c87-9490-4a90-b562-79540fb93c80"
     },
-    "noticeably improved soundstage": {
-     "sentimentAnalysis": "Pickup'en får ros for at gøre forskellen i lydbilledet tydelig med det samme og give en fantastisk lytteoplevelse.",
-     "simpleTitle": "Mærkbart forbedret lydbillede",
+    "easy and well-supported installation": {
+     "sentimentAnalysis": "Monteringen beskrives som problemfri, hurtig og omhyggelig, inklusive opmærksom montering i butikken.",
+     "simpleTitle": "Nem montering med god hjælp",
      "bias": "positive",
-     "key": "improved-soundstage",
-     "groupId": "cc33405a-bdfb-447c-940d-d860b658468b"
-    },
-    "easy, rewarding upgrades": {
-     "sentimentAnalysis": "Pickup'en beskrives som en fantastisk opgradering til Rega-pladespillere, herunder en ældre Planar 3.",
-     "simpleTitle": "Nem og givende opgradering",
-     "bias": "positive",
-     "key": "easy-rewarding-upgrades",
-     "groupId": "2de03e78-fb47-4f3a-9b71-2588d95772e0"
-    },
-    "smooth installation": {
-     "sentimentAnalysis": "Montering og butikstilpasning beskrives som fremragende og omhyggeligt udført.",
-     "simpleTitle": "Problemfri montering",
-     "bias": "positive",
-     "key": "smooth-installation",
-     "groupId": "b489c27b-dd96-4bbe-a565-5c6dbb125081"
+     "key": "installation",
+     "groupId": "b980b52c-27cb-4b9f-bc8c-3ac85b833801"
     }
    },
    "grouping": {
-    "cc33405a-bdfb-447c-940d-d860b658468b": {
-     "title": "Lydkvalitet",
-     "id": "cc33405a-bdfb-447c-940d-d860b658468b",
-     "references": [
-      "4e5319e5-9951-444d-92c2-0f66a5aa8e72",
-      "40fb824e-3118-43e2-89af-004ead318c84",
-      "b12c6cc5-bae7-4156-8596-b61c3c14ca4b",
-      "02b309b9-f70f-4d60-817d-c9e0eac90642",
-      "d3d12cee-71bc-47c7-9764-2c5c8c22e6b8"
-     ]
-    },
-    "42356721-4d07-4df9-80ae-d2806d7b8d83": {
+    "92c823be-9de7-4bc3-8b7a-c75905887d5d": {
      "title": "Værdi for pengene",
-     "id": "42356721-4d07-4df9-80ae-d2806d7b8d83",
+     "id": "92c823be-9de7-4bc3-8b7a-c75905887d5d",
      "references": [
       "4e5319e5-9951-444d-92c2-0f66a5aa8e72",
       "40fb824e-3118-43e2-89af-004ead318c84",
@@ -230,20 +200,22 @@
       "d7eb8a45-e771-4af6-bfcf-5524e2547f53"
      ]
     },
-    "b489c27b-dd96-4bbe-a565-5c6dbb125081": {
-     "title": "Montering",
-     "id": "b489c27b-dd96-4bbe-a565-5c6dbb125081",
+    "d0326c87-9490-4a90-b562-79540fb93c80": {
+     "title": "Lydkvalitet",
+     "id": "d0326c87-9490-4a90-b562-79540fb93c80",
+     "references": [
+      "4e5319e5-9951-444d-92c2-0f66a5aa8e72",
+      "40fb824e-3118-43e2-89af-004ead318c84",
+      "b12c6cc5-bae7-4156-8596-b61c3c14ca4b",
+      "02b309b9-f70f-4d60-817d-c9e0eac90642"
+     ]
+    },
+    "b980b52c-27cb-4b9f-bc8c-3ac85b833801": {
+     "title": "Montering og installation",
+     "id": "b980b52c-27cb-4b9f-bc8c-3ac85b833801",
      "references": [
       "e34dd64f-3b5b-47fe-9b4b-a0f48246a19f",
       "d7eb8a45-e771-4af6-bfcf-5524e2547f53"
-     ]
-    },
-    "2de03e78-fb47-4f3a-9b71-2588d95772e0": {
-     "title": "Opgradering af pladespiller",
-     "id": "2de03e78-fb47-4f3a-9b71-2588d95772e0",
-     "references": [
-      "d3d12cee-71bc-47c7-9764-2c5c8c22e6b8",
-      "de2885ed-53dc-4f65-8fba-0638af6e884a"
      ]
     }
    },
