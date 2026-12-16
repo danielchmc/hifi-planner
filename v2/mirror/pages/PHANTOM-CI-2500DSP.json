@@ -21,7 +21,7 @@
    "0c328c36-12a2-45b4-81b1-1ce666dc13e5",
    "8ecec061-a960-465f-98b4-bd009d6035fa"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 224977,
@@ -94,10 +94,11 @@
         "productCode": "DALIPHANTOMAMP2500BK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 23. januar",
-        "deliveryDate": "2027-01-23T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 3,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.499,-",
        "priceRaw": 17499,
@@ -154,8 +155,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 23. januar",
-    "deliveryDate": "2027-01-23T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true
    }
   },
