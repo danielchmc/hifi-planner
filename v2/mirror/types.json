@@ -27,13 +27,13 @@
    "cats": {
     "Højtaler > Trådløs / Bluetooth højtaler": 38
    },
-   "count": 38,
+   "count": 39,
    "bundles": 9,
-   "outlet": 0,
+   "outlet": 1,
    "products": 29,
    "inCatalogue": 29,
    "variantAxes": {
-    "colorOptions": 27,
+    "colorOptions": 28,
     "none": 10,
     "dropDown": 1
    },
@@ -491,25 +491,6 @@
    ]
   },
   {
-   "type": "Pladespiller vedligeholdelse",
-   "keys": {
-    "TurntableMaintenance": 15
-   },
-   "cats": {
-    "Pladespiller > Pladespiller vedligeholdelse": 15
-   },
-   "count": 16,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 15,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 16
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "Videoprojektor",
    "keys": {
     "VideoProjector": 16
@@ -612,6 +593,25 @@
    "hifiPlanner": [
     "Streamers"
    ]
+  },
+  {
+   "type": "Pladespiller vedligeholdelse",
+   "keys": {
+    "TurntableMaintenance": 14
+   },
+   "cats": {
+    "Pladespiller > Pladespiller vedligeholdelse": 14
+   },
+   "count": 15,
+   "bundles": 0,
+   "outlet": 1,
+   "products": 14,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 15
+   },
+   "mapped": null,
+   "hifiPlanner": []
   },
   {
    "type": "Vægbeslag for højtalere",
@@ -833,25 +833,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "TV-beslag",
-   "keys": {
-    "TvBracket": 11
-   },
-   "cats": {
-    "Tilbehør > TV tilbehør": 11
-   },
-   "count": 11,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 11,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 11
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
    "type": "Vægbeslag",
    "keys": {
     "WallBracket": 10
@@ -990,6 +971,46 @@
    "hifiPlanner": []
   },
   {
+   "type": "TV-beslag",
+   "keys": {
+    "TvBracket": 10
+   },
+   "cats": {
+    "Tilbehør > TV tilbehør": 10
+   },
+   "count": 10,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 10,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 10
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "HDMI-kabel",
+   "keys": {
+    "HDMIcable": 9
+   },
+   "cats": {
+    "Kabler > HDMI kabel": 9
+   },
+   "count": 9,
+   "bundles": 0,
+   "outlet": 1,
+   "products": 8,
+   "inCatalogue": 8,
+   "variantAxes": {
+    "sizeSelector": 9
+   },
+   "mapped": "cable",
+   "hifiPlanner": [
+    "Cable: hdmi"
+   ]
+  },
+  {
    "type": "Højtalertilbehør",
    "keys": {
     "LoudSpeakersAccessories": 7
@@ -1073,6 +1094,28 @@
    ]
   },
   {
+   "type": "OLED TV",
+   "keys": {
+    "OLEDTV": 8
+   },
+   "cats": {
+    "TV > TV > OLED": 8
+   },
+   "count": 9,
+   "bundles": 0,
+   "outlet": 4,
+   "products": 5,
+   "inCatalogue": 4,
+   "variantAxes": {
+    "sizeSelector": 9
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV",
+    "OLED"
+   ]
+  },
+  {
    "type": "Passiv subwoofer",
    "keys": {
     "PassiveSubwoofer": 9
@@ -1112,27 +1155,6 @@
    },
    "mapped": null,
    "hifiPlanner": []
-  },
-  {
-   "type": "HDMI-kabel",
-   "keys": {
-    "HDMIcable": 8
-   },
-   "cats": {
-    "Kabler > HDMI kabel": 8
-   },
-   "count": 8,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 8,
-   "inCatalogue": 8,
-   "variantAxes": {
-    "sizeSelector": 8
-   },
-   "mapped": "cable",
-   "hifiPlanner": [
-    "Cable: hdmi"
-   ]
   },
   {
    "type": "Kabel",
@@ -1196,28 +1218,6 @@
    ]
   },
   {
-   "type": "OLED TV",
-   "keys": {
-    "OLEDTV": 6
-   },
-   "cats": {
-    "TV > TV > OLED": 6
-   },
-   "count": 8,
-   "bundles": 0,
-   "outlet": 4,
-   "products": 4,
-   "inCatalogue": 4,
-   "variantAxes": {
-    "sizeSelector": 8
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV",
-    "OLED"
-   ]
-  },
-  {
    "type": "Stofdør",
    "keys": {
     "Fabricdoor": 8
@@ -1252,6 +1252,25 @@
    "variantAxes": {
     "colorOptions": 6,
     "dropDown": 1
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "Justérbart TV vægbeslag",
+   "keys": {
+    "AdjustableWallmount": 6
+   },
+   "cats": {
+    "Tilbehør > TV tilbehør": 6
+   },
+   "count": 7,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 7,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 7
    },
    "mapped": null,
    "hifiPlanner": []
@@ -1398,25 +1417,6 @@
    "variantAxes": {
     "colorOptions": 4,
     "none": 2
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
-   "type": "Justérbart TV vægbeslag",
-   "keys": {
-    "AdjustableWallmount": 6
-   },
-   "cats": {
-    "Tilbehør > TV tilbehør": 6
-   },
-   "count": 6,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 6,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 6
    },
    "mapped": null,
    "hifiPlanner": []
@@ -1825,28 +1825,6 @@
    "hifiPlanner": []
   },
   {
-   "type": "Micro RGB TV",
-   "keys": {
-    "MicroRGB": 4
-   },
-   "cats": {
-    "TV > TV": 4
-   },
-   "count": 4,
-   "bundles": 2,
-   "outlet": 0,
-   "products": 2,
-   "inCatalogue": 2,
-   "variantAxes": {
-    "none": 2,
-    "sizeSelector": 2
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV"
-   ]
-  },
-  {
    "type": "Multirumsforstærker",
    "keys": {
     "MultiRoomAmplifier": 4
@@ -1906,29 +1884,6 @@
    },
    "mapped": null,
    "hifiPlanner": []
-  },
-  {
-   "type": "QLED TV",
-   "keys": {
-    "QLEDTV": 3
-   },
-   "cats": {
-    "TV > TV > QLED": 3
-   },
-   "count": 4,
-   "bundles": 0,
-   "outlet": 1,
-   "products": 3,
-   "inCatalogue": 3,
-   "variantAxes": {
-    "colorOptions": 1,
-    "sizeSelector": 3
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV",
-    "QLED"
-   ]
   },
   {
    "type": "Spadestik",
@@ -2188,24 +2143,26 @@
    "hifiPlanner": []
   },
   {
-   "type": "Radio",
+   "type": "QLED TV",
    "keys": {
-    "Radio": 2
+    "QLEDTV": 3
    },
    "cats": {
-    "HiFi > DAB radio / FM / internet": 2
+    "TV > TV > QLED": 3
    },
    "count": 3,
    "bundles": 0,
-   "outlet": 1,
-   "products": 2,
-   "inCatalogue": 2,
+   "outlet": 0,
+   "products": 3,
+   "inCatalogue": 3,
    "variantAxes": {
-    "colorOptions": 3
+    "colorOptions": 1,
+    "sizeSelector": 2
    },
    "mapped": "cats",
    "hifiPlanner": [
-    "Radios"
+    "TV",
+    "QLED"
    ]
   },
   {
@@ -2253,25 +2210,6 @@
    },
    "cats": {
     "Tilbehør > Andet tilbehør": 2
-   },
-   "count": 2,
-   "bundles": 0,
-   "outlet": 0,
-   "products": 2,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 2
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
-   "type": "Beslag",
-   "keys": {
-    "MountingBracket": 2
-   },
-   "cats": {
-    "Tilbehør > Møbel tilbehør": 2
    },
    "count": 2,
    "bundles": 0,
@@ -2385,6 +2323,48 @@
    ]
   },
   {
+   "type": "Micro RGB TV",
+   "keys": {
+    "MicroRGB": 2
+   },
+   "cats": {
+    "TV > TV": 2
+   },
+   "count": 2,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 2,
+   "inCatalogue": 2,
+   "variantAxes": {
+    "sizeSelector": 2
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV"
+   ]
+  },
+  {
+   "type": "Radio",
+   "keys": {
+    "Radio": 2
+   },
+   "cats": {
+    "HiFi > DAB radio / FM / internet": 2
+   },
+   "count": 2,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 2,
+   "inCatalogue": 2,
+   "variantAxes": {
+    "colorOptions": 2
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "Radios"
+   ]
+  },
+  {
    "type": "Receiver",
    "keys": {
     "Receiver": 2
@@ -2488,6 +2468,25 @@
    },
    "cats": {
     "Kabler > Antennekabel & stik": 1
+   },
+   "count": 1,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 1,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 1
+   },
+   "mapped": null,
+   "hifiPlanner": []
+  },
+  {
+   "type": "Beslag",
+   "keys": {
+    "MountingBracket": 1
+   },
+   "cats": {
+    "Tilbehør > Møbel tilbehør": 1
    },
    "count": 1,
    "bundles": 0,

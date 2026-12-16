@@ -24,7 +24,7 @@
    "138e9a71-3862-42bb-a3a2-e1027e55d58a",
    "5c3c98ec-a5b0-4e2e-8406-12cdd54c2c83"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 270804,
@@ -173,7 +173,7 @@
     "productCode": "NADCI16-60DSPV2BK",
     "ean": "786357003085",
     "priceDetails": {
-     "priceValueId": 1142920,
+     "priceValueId": 1321006,
      "price": 25999,
      "priceFormatted": "25.999,-",
      "salesUnit": "stk",
@@ -215,10 +215,11 @@
      "productCode": "NADCI16-60DSPV2BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 58,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -242,7 +243,17 @@
   "testGroups": [],
   "bundleRelations": [],
   "displayBookDemo": true,
-  "reviews": {},
+  "reviews": {
+   "rating": 5,
+   "count": 1,
+   "distribution": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   }
+  },
   "brandName": "NAD",
   "modelName": "CI 16-60 DSP V2",
   "modelType": "Effektforstærker til installation",

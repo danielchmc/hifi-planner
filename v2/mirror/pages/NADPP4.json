@@ -24,7 +24,7 @@
    "c5d78a54-0dba-4ef9-88cf-bcb1fd1e8379",
    "9f53df8a-a001-498a-955f-9ad193d663a1"
   ],
-  "avail": "InStock"
+  "avail": "Discontinued"
  },
  "product": {
   "id": 1408,
@@ -135,13 +135,14 @@
   "variants": [
    {
     "id": 3143,
+    "discontinued": true,
     "displayName": "Grafit",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
+    "disableCollectAtStore": true,
     "productCode": "NADPP4GR",
     "ean": "5703120211169",
     "priceDetails": {
-     "priceValueId": 1143008,
+     "priceValueId": 1322334,
      "price": 2299,
      "priceFormatted": "2.299,-",
      "salesUnit": "stk",
@@ -187,12 +188,11 @@
      "productCode": "NADPP4GR"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 5,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -229,50 +229,45 @@
   "featureLogos": [],
   "testGroups": [],
   "bundleRelations": [],
+  "variantNavigationType": "none",
   "displayBookDemo": true,
+  "discontinued": true,
   "reviews": {
-   "summary": "NAD PP4 leverer en varm, klar og slagkraftig lyd og giver meget for pengene til pladeafspilning og digitalisering. Enkel betjening, bred kompatibilitet med pladespillere og en tydelig forbedring i forhold til indbyggede phono-forforstærkere gør enheden særdeles attraktiv. Softwareunderstøttelsen er den største svaghed, med manglende eller begrænset gratis software og lejlighedsvise optageproblemer, mens installationen kan være mindre enkel uden en manual.",
+   "summary": "NADPP4 leverer en varm, klar og fyldig lyd og giver god værdi for pengene. Afspilning af vinyl og digitalisering fungerer effektivt, og ydelsen kan måle sig med dyrere lydkilder. Den medfølgende VinylStudio-software er det svage punkt, mens manglende dokumentation og opsætningsproblemer kan udfordre mindre erfarne brugere.",
    "headlines": {
-    "warm, clear and highly detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den varme, klare og meget gode lyd, som klarer sig godt mod CD og streaming i høj opløsning.",
+    "warm, clear and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, varm og meget god samt konkurrencedygtig med cd'er og streaming i høj opløsning.",
      "simpleTitle": "Varm, klar og detaljeret lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "db0190b1-2eff-4ebc-affb-fde6518cf0bc"
+     "groupId": "07b59fbb-58cc-4748-99e2-c4c57c938f06"
     },
-    "strong value for money": {
-     "sentimentAnalysis": "Produktet beskrives gentagne gange som prisvenligt, godt til prisen og med et fordelagtigt forhold mellem pris og kvalitet.",
-     "simpleTitle": "God værdi for pengene",
+    "excellent value for money": {
+     "sentimentAnalysis": "Produktet anses for billigt, effektivt og passende prissat.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "52b1e8c4-e59c-4ea6-8d3d-53840e60bc9d"
+     "groupId": "919d2fbf-212f-4f79-950f-cf2cbbd48800"
     },
-    "effective vinyl and audio digitisation": {
-     "sentimentAnalysis": "Enheden vurderes som velegnet til digitalisering af LP'er, singler og andre analoge lydkilder.",
-     "simpleTitle": "Effektiv digitalisering af vinyl og lyd",
+    "effective vinyl digitization": {
+     "sentimentAnalysis": "Hardwaren egner sig til digitalisering af lp'er og singler og kan også gøre digitalisering fra kassettebåndoptagere lettere.",
+     "simpleTitle": "Effektiv digitalisering af vinyl",
      "bias": "positive",
-     "key": "digitisation",
-     "groupId": "6e348e25-c58f-4d01-a40d-cf31778c0a5b"
+     "key": "vinyl-digitization",
+     "groupId": "92eb982d-9893-465f-a7fe-3f87299840dd"
     },
-    "free software is limited or unreliable": {
-     "sentimentAnalysis": "Den medfølgende VinylStudio-software kritiseres for at være utilgængelig, begrænset i praksis og tilbøjelig til at afbryde optagelser.",
-     "simpleTitle": "Den gratis software er begrænset eller upålidelig",
+    "vinylStudio software is disappointing": {
+     "sentimentAnalysis": "VinylStudio kritiseres for begrænsede funktioner, manglende annonceret software og afbrudte optagelser; Audacity bruges som alternativ.",
+     "simpleTitle": "VinylStudio-softwaren skuffer",
      "bias": "negative",
      "key": "software",
-     "groupId": "4e4531c3-91c0-4913-accf-4af3d024d53f"
-    },
-    "installation lacks beginner-friendly guidance": {
-     "sentimentAnalysis": "Installationen kan være vanskelig for uerfarne brugere, selv om tydelig teknisk hjælp er tilgængelig pr. telefon.",
-     "simpleTitle": "Installationen mangler brugervenlig vejledning",
-     "bias": "negative",
-     "key": "installation",
-     "groupId": "67fdfe2f-99af-4bf2-9c21-bfdda53a6bc9"
+     "groupId": "46604a84-55e0-4cbf-8c78-6ce98edba1fb"
     }
    },
    "grouping": {
-    "db0190b1-2eff-4ebc-affb-fde6518cf0bc": {
+    "07b59fbb-58cc-4748-99e2-c4c57c938f06": {
      "title": "Lydkvalitet",
-     "id": "db0190b1-2eff-4ebc-affb-fde6518cf0bc",
+     "id": "07b59fbb-58cc-4748-99e2-c4c57c938f06",
      "references": [
       "cad2995e-5e96-41ed-89bd-a97317368638",
       "65361059-b556-4639-9808-ef379696ed6d",
@@ -282,38 +277,29 @@
       "7d58d07b-9970-483a-ac3c-48140ebd95c8"
      ]
     },
-    "52b1e8c4-e59c-4ea6-8d3d-53840e60bc9d": {
+    "919d2fbf-212f-4f79-950f-cf2cbbd48800": {
      "title": "Pris og værdi",
-     "id": "52b1e8c4-e59c-4ea6-8d3d-53840e60bc9d",
+     "id": "919d2fbf-212f-4f79-950f-cf2cbbd48800",
      "references": [
       "cad2995e-5e96-41ed-89bd-a97317368638",
       "e53fe8db-5b77-49c4-9c4f-40f2b5225d97",
-      "467b99c4-ab2a-4d81-9a07-0c57b5df3b35",
       "ef812334-823c-4862-b481-f3179c0e5c5e"
      ]
     },
-    "6e348e25-c58f-4d01-a40d-cf31778c0a5b": {
-     "title": "Digitalisering",
-     "id": "6e348e25-c58f-4d01-a40d-cf31778c0a5b",
+    "92eb982d-9893-465f-a7fe-3f87299840dd": {
+     "title": "Digitalisering af vinyl",
+     "id": "92eb982d-9893-465f-a7fe-3f87299840dd",
      "references": [
       "102eed01-24d3-44e5-bffd-884c4fc6fd5e",
       "e53fe8db-5b77-49c4-9c4f-40f2b5225d97"
      ]
     },
-    "4e4531c3-91c0-4913-accf-4af3d024d53f": {
-     "title": "Software",
-     "id": "4e4531c3-91c0-4913-accf-4af3d024d53f",
+    "46604a84-55e0-4cbf-8c78-6ce98edba1fb": {
+     "title": "Optagesoftware",
+     "id": "46604a84-55e0-4cbf-8c78-6ce98edba1fb",
      "references": [
       "102eed01-24d3-44e5-bffd-884c4fc6fd5e",
       "467b99c4-ab2a-4d81-9a07-0c57b5df3b35"
-     ]
-    },
-    "67fdfe2f-99af-4bf2-9c21-bfdda53a6bc9": {
-     "title": "Installation og dokumentation",
-     "id": "67fdfe2f-99af-4bf2-9c21-bfdda53a6bc9",
-     "references": [
-      "b6dff4a4-4170-4013-96f6-981fdce67147",
-      "e016c410-8819-4457-9b61-52402bc63339"
      ]
     }
    },
@@ -328,6 +314,7 @@
     "5": 15
    }
   },
+  "replacedBy": [],
   "brandName": "NAD",
   "modelName": "PP4",
   "modelType": "RIAA-forstærker",

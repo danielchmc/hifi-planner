@@ -41,7 +41,7 @@
     "productCode": "NADHTR10GR",
     "ean": "786357002132",
     "priceDetails": {
-     "priceValueId": 1088348,
+     "priceValueId": 1321538,
      "price": 1099,
      "priceFormatted": "1.099,-",
      "salesUnit": "stk",
@@ -83,7 +83,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 27,
+     "availableQuantity": 21,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -103,34 +103,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "En alsidig NAD-fjernbetjening med varm, praktisk appel, bred enhedskompatibilitet og smarte funktioner med én knap. Programmeringen kan være nem, men opsætningen kan føles besværlig, og kompatibiliteten med bestemte NAD-komponenter er ujævn. Den immersive bekvemmelighed svækkes af hårde, langsomt reagerende knapper, manglende dokumentation og alvorlige problemer med langtidsstabiliteten.",
+   "summary": "NADHTR10 er en alsidig universal fjernbetjening med god NAD-kompatibilitet og praktisk styring af flere enheder med én knap. Programmeringen er som regel nem, men nogle brugere finder opsætningen vanskelig og oplever begrænset funktion med bestemte DAC'er og CD-afspillere. De faste, langsomt reagerende knapper, det manglende display og tilbagevendende kontaktproblemer svækker den ellers kontante og praktiske oplevelse.",
    "headlines": {
-    "works across many devices": {
-     "sentimentAnalysis": "Fjernbetjeningen virker med mindst én NAD-komponent og kan styre mange andre enheder, herunder tændingssekvenser for flere enheder.",
-     "simpleTitle": "Virker med mange enheder",
+    "easy to program": {
+     "sentimentAnalysis": "Programmeringen beskrives som enkel, og fjernbetjeningen kan lære eller efterligne andre fjernbetjeninger.",
+     "simpleTitle": "Nem at programmere",
+     "bias": "positive",
+     "key": "programming",
+     "groupId": "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6"
+    },
+    "controls multiple devices with useful combined commands": {
+     "sentimentAnalysis": "NAD-kompatibilitet bekræftes, mens universel indlæring og sammenkædede tændkommandoer gør styring af flere enheder praktisk.",
+     "simpleTitle": "Styrer flere enheder med praktiske kombikommandoer",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "504cc00f-e86a-48d2-83af-6be57cb85161"
+     "groupId": "3bebecfb-28fb-4125-9cc4-d9485016e6a5"
     },
-    "limited control with some NAD components": {
-     "sentimentAnalysis": "Kompatibiliteten er ujævn: En anmeldelse rapporterer kun volumenkontrol på forstærkeren, mens en anden ikke kunne få den til at styre en CD-afspiller.",
-     "simpleTitle": "Begrænset styring af visse NAD-komponenter",
+    "limited control with some audio components": {
+     "sentimentAnalysis": "Funktionen kan være begrænset til forstærkerens lydstyrke, mens betjening af DAC og CD-afspiller tilsyneladende ikke virker som forventet.",
+     "simpleTitle": "Begrænset betjening af visse lydkomponenter",
      "bias": "negative",
      "key": "compatibility",
-     "groupId": "504cc00f-e86a-48d2-83af-6be57cb85161"
+     "groupId": "3bebecfb-28fb-4125-9cc4-d9485016e6a5"
     },
-    "buttons require firm, prolonged presses": {
-     "sentimentAnalysis": "Knapdesignet kritiseres for at kræve mere kraft og længere tryk, og der rapporteres gentagne kontaktproblemer over tid.",
-     "simpleTitle": "Knapper kræver hårde, lange tryk",
+    "firm buttons need extra pressure": {
+     "sentimentAnalysis": "Knapdesignet kritiseres for at kræve hårdere eller længere tryk, og der rapporteres om kontaktproblemer over tid.",
+     "simpleTitle": "Faste knapper kræver ekstra tryk",
      "bias": "negative",
-     "key": "buttons",
-     "groupId": "fd96522f-19a1-43f6-8fae-1f16265d4019"
+     "key": "button_design",
+     "groupId": "5bebd5d6-0b24-4839-aa72-45363fd3a64d"
     }
    },
    "grouping": {
-    "504cc00f-e86a-48d2-83af-6be57cb85161": {
-     "title": "Enhedskompatibilitet",
-     "id": "504cc00f-e86a-48d2-83af-6be57cb85161",
+    "3bebecfb-28fb-4125-9cc4-d9485016e6a5": {
+     "title": "Kompatibilitet og betjening",
+     "id": "3bebecfb-28fb-4125-9cc4-d9485016e6a5",
      "references": [
       "8ce8ed47-90a6-4233-b2a1-a559b5c50aa4",
       "807e2167-fad5-470a-ae2d-baa860a9ed78",
@@ -138,24 +145,32 @@
       "34ee516b-3394-4aea-a712-0e507550fb8a"
      ]
     },
-    "fd96522f-19a1-43f6-8fae-1f16265d4019": {
-     "title": "Knapper",
-     "id": "fd96522f-19a1-43f6-8fae-1f16265d4019",
+    "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6": {
+     "title": "Programmering",
+     "id": "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6",
+     "references": [
+      "753c9e12-4f47-4f9e-9ba9-cc131588f87e",
+      "f78a0365-5ea1-4ba8-8e01-071e3f7864a2"
+     ]
+    },
+    "5bebd5d6-0b24-4839-aa72-45363fd3a64d": {
+     "title": "Knapper og holdbarhed",
+     "id": "5bebd5d6-0b24-4839-aa72-45363fd3a64d",
      "references": [
       "c1a68c19-e362-41d8-9418-5b35cdb0b002",
       "d2c5e459-9b8a-47dd-80b1-fcd512098b95"
      ]
     }
    },
-   "rating": 4.38461538461538,
-   "count": 13,
+   "rating": 4.42857142857143,
+   "count": 14,
    "reviewCount": 10,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 1,
     "4": 3,
-    "5": 8
+    "5": 9
    }
   },
   "brandName": "NAD",
