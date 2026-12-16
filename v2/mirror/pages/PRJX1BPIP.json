@@ -14,7 +14,7 @@
    "17b2656b-000b-4c6b-97ce-156c932460d9",
    "0925bfce-f384-497d-896f-56cb2e2ae475"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 300858,
@@ -37,7 +37,7 @@
     "productCode": "PRJX1BEUCAPIP",
     "ean": "9120129869355",
     "priceDetails": {
-     "priceValueId": 1219154,
+     "priceValueId": 1331617,
      "price": 8599,
      "priceFormatted": "8.599,-",
      "salesUnit": "stk",
@@ -86,11 +86,10 @@
      "productCode": "PRJX1BEUCAPIP"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 18. januar",
+     "deliveryDate": "2027-01-18T00:00:00Z",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -124,7 +123,7 @@
     "productCode": "PRJX1BHGWHPIP",
     "ean": "9120129862882",
     "priceDetails": {
-     "priceValueId": 1219161,
+     "priceValueId": 1331644,
      "price": 8599,
      "priceFormatted": "8.599,-",
      "salesUnit": "stk",
@@ -173,11 +172,11 @@
      "productCode": "PRJX1BHGWHPIP"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 18. januar",
+     "deliveryDate": "2027-01-18T00:00:00Z",
      "canBuyOnline": true,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 1,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -205,7 +204,7 @@
     "productCode": "PRJX1BMABKPIP",
     "ean": "9120137908862",
     "priceDetails": {
-     "priceValueId": 1219168,
+     "priceValueId": 1331679,
      "price": 8599,
      "priceFormatted": "8.599,-",
      "salesUnit": "stk",
@@ -257,7 +256,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 15,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -289,7 +288,7 @@
     "productCode": "PRJX1BWAPIP",
     "ean": "9120129862868",
     "priceDetails": {
-     "priceValueId": 1219180,
+     "priceValueId": 1331701,
      "price": 8599,
      "priceFormatted": "8.599,-",
      "salesUnit": "stk",
@@ -338,8 +337,8 @@
      "productCode": "PRJX1BWAPIP"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 25. december",
-     "deliveryDate": "2026-12-25T00:00:00Z",
+     "description": "Forventes på lager mandag den 18. januar",
+     "deliveryDate": "2027-01-18T00:00:00Z",
      "canBuyOnline": true,
      "inventoryStatusType": "notInStockAtpDate"
     },

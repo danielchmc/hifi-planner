@@ -32,7 +32,7 @@
    "5ed73989-008f-4729-ad7b-5bc12728d11a",
    "d7394459-1d4e-405d-8bee-8fec862e83a7"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 256906,
@@ -116,10 +116,11 @@
     "displayName": "65\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
+    "collectOnly": true,
     "productCode": "SAMTQ65QN900F",
     "ean": "8806097068396",
     "priceDetails": {
-     "priceValueId": 1083873,
+     "priceValueId": 1340754,
      "price": 24999,
      "priceFormatted": "24.999,-",
      "salesUnit": "stk",
@@ -377,9 +378,11 @@
      "productCode": "SAMTQ65QN900F"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inStock": true,
+     "description": "På lager. Levering om 5–6 hverdage",
+     "canBuyOnline": true,
+     "availableQuantity": 1,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {
@@ -416,6 +419,7 @@
     },
     "url": "/samsung-qn900f-neo-qled-tv/samtq65qn900f/",
     "canonicalUrl": "/samsung-qn900f-neo-qled-tv/samtq65qn900f/",
+    "lowestShippingPriceRaw": 599,
     "dropshippingBrand": "Samsung",
     "recommendedAccessories": {
      "productCodes": [

@@ -29,7 +29,7 @@
    "6028bdb1-411a-4b68-a71b-9aa4400c8622",
    "67ea5754-c810-4a78-94c4-ac89692c3382"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 256905,
@@ -65,15 +65,6 @@
   },
   "techSpecs": [
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Trådløs TV-soundbar med trådløs subwoofer og trådløse baghøjtalere\nTrådløs Dolby Atmos afspilning (med kompatible Samsung TV fra 2022 og fremefter)*\nIndbygget Bluetooth (SBC), AirPlay, Chromecast, Spotify Connect, TIDAL Connect, Roon Ready\nKontrol via Samsung SmartThings App\nDual-band trådløst wi-fi 802.11 a/b/g/n (2,4GHz / 5GHz)\nHDMI 2.1 (eARC, 4K/120, HDR10+, HDCP 2.2)\nVideo Pass Through med 4K/120Hz\nAuto-tænd/sluk inkl. Bluetooth\n23 indbyggede højtalere\nLydformater: Dolby Atmos (11.1.4), Dolby True HD/Dolby Digital/Dolby Digital Plus/ DTS:X/DTS-HD Master Audio/DTS, MP3, AAC, ALAC, WAV, FLAC, OGG, AIFF, Atmos Music m.fl.\nActive Voice Amplifier Pro\nQ-symphony 3.0 / SpaceFit Sound Pro (med kompatible Samsung TV)*\nMaksimal opløsning: 24-bit/192 kHz \nAutomatisk Game Mode\nNight Mode / Voice Enhance / Private Rear Sound / Sound Grouping\nStandby strømforbrug (soundbar/subwoofer/baghøjtaler): 0,5 watt / 0,5 watt / 0,5 watt   \nMedfølgende tilbehør: HDMI-kabel, One Remote fjernbetjening, monteringsskabelon, vægbeslag \nMål: 123,2 x 7,0 x 13,8 cm (soundbar), 24,9 x 25,2 x 24,9 cm (subwoofer), 13,0 x 20,1 x 14,0 cm (baghøjtaler) (BxHxD)\nVægt: 7,3 kg (soundbar), 8,3 kg (subwoofer), 3,4 kg (baghøjtaler)\n* På ikke-matchende TV skal HW-Q995F tilsluttes med HDMI-kabel for optimal betjening, fuld lydkvalitet og afspilning af Dolby Atmos."
-     }
-    ]
-   },
-   {
     "index": 9,
     "title": "Tilslutninger",
     "content": [
@@ -92,6 +83,15 @@
      {
       "term": "Trådløs overførsel",
       "value": "Bluetooth-indgang, Wi-Fi"
+     }
+    ]
+   },
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Trådløs TV-soundbar med trådløs subwoofer og trådløse baghøjtalere\nTrådløs Dolby Atmos afspilning (med kompatible Samsung TV fra 2022 og fremefter)*\nIndbygget Bluetooth (SBC), AirPlay, Chromecast, Spotify Connect, TIDAL Connect, Roon Ready\nKontrol via Samsung SmartThings App\nDual-band trådløst wi-fi 802.11 a/b/g/n (2,4GHz / 5GHz)\nHDMI 2.1 (eARC, 4K/120, HDR10+, HDCP 2.2)\nVideo Pass Through med 4K/120Hz\nAuto-tænd/sluk inkl. Bluetooth\n23 indbyggede højtalere\nLydformater: Dolby Atmos (11.1.4), Dolby True HD/Dolby Digital/Dolby Digital Plus/ DTS:X/DTS-HD Master Audio/DTS, MP3, AAC, ALAC, WAV, FLAC, OGG, AIFF, Atmos Music m.fl.\nActive Voice Amplifier Pro\nQ-symphony 3.0 / SpaceFit Sound Pro (med kompatible Samsung TV)*\nMaksimal opløsning: 24-bit/192 kHz \nAutomatisk Game Mode\nNight Mode / Voice Enhance / Private Rear Sound / Sound Grouping\nStandby strømforbrug (soundbar/subwoofer/baghøjtaler): 0,5 watt / 0,5 watt / 0,5 watt   \nMedfølgende tilbehør: HDMI-kabel, One Remote fjernbetjening, monteringsskabelon, vægbeslag \nMål: 123,2 x 7,0 x 13,8 cm (soundbar), 24,9 x 25,2 x 24,9 cm (subwoofer), 13,0 x 20,1 x 14,0 cm (baghøjtaler) (BxHxD)\nVægt: 7,3 kg (soundbar), 8,3 kg (subwoofer), 3,4 kg (baghøjtaler)\n* På ikke-matchende TV skal HW-Q995F tilsluttes med HDMI-kabel for optimal betjening, fuld lydkvalitet og afspilning af Dolby Atmos."
      }
     ]
    },
@@ -164,7 +164,7 @@
     "productCode": "SAMHWQ995F",
     "ean": "8806097092933",
     "priceDetails": {
-     "priceValueId": 1226892,
+     "priceValueId": 1354999,
      "price": 6666,
      "priceFormatted": "6.666,-",
      "priceBefore": 11499,
@@ -259,12 +259,11 @@
      "productCode": "SAMHWQ995F"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 86,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -338,104 +337,53 @@
     ]
    }
   ],
-  "bundleRelations": [
-   {
-    "modelType": "Micro RGB TV",
-    "price": {
-     "price": 20999,
-     "priceFormatted": "20.999,-",
-     "priceBefore": 41498,
-     "priceBeforeFormatted": "41.498,-",
-     "priceSavingsFormatted": "20.499,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 20999,
-     "unitPriceBefore": 41498
-    },
-    "image": "https://images.hifiklubben.com/image/372828da-abef-47d7-9871-27f18d82c16a",
-    "ribbons": [
-     {
-      "text": "Spar 49%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "R95H + HWQ995F",
-    "url": "/samtmr65r95h-samhwq995f/"
-   },
-   {
-    "modelType": "Micro RGB TV",
-    "price": {
-     "price": 12999,
-     "priceFormatted": "12.999,-",
-     "priceBefore": 24498,
-     "priceBeforeFormatted": "24.498,-",
-     "priceSavingsFormatted": "11.499,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 12999,
-     "unitPriceBefore": 24498
-    },
-    "image": "https://images.hifiklubben.com/image/8b03c286-20e8-4e92-a1a4-1f2334c08576",
-    "ribbons": [
-     {
-      "text": "Spar 47%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "R85H + HWQ995F",
-    "url": "/samtmrr85h-samhwq995f/"
-   }
-  ],
+  "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SAMHWQ995 leverer varm, slagkraftig og medrivende lyd til film og musik med kraftig bas og en overbevisende hjemmebiograffornemmelse. Opsætning og daglig betjening er meget nem, med en nyttig app og problemfri integration med Samsung-tv. Det fremragende forhold mellem pris og kvalitet skiller sig ud, selv om tale kan være mindre tydelig end lydeffekter, og det skjulte display er meget lille.",
+   "summary": "Samsung SAMHWQ995 leverer varm, slagkraftig og meget omsluttende lyd til både film og musik med kraftfuld bas, der skaber ægte hjemmebiografstemning. Opsætning og daglig betjening er bemærkelsesværdigt nem med en nyttig app og problemfri integration med Samsung-tv. Den stærke værdi for pengene og fleksibiliteten imponerer, selv om tale til tider drukner i lydeffekter, og højttalerne kræver strøm.",
    "headlines": {
-    "warm, powerful sound creates a cinematic experience": {
-     "sentimentAnalysis": "Film- og musikgengivelsen roses for afbalanceret bas, kraftfuldt tryk og en medrivende hjemmebiografkarakter.",
-     "simpleTitle": "Varm og kraftfuld lyd skaber en biografoplevelse",
+    "immersive, powerful sound": {
+     "sentimentAnalysis": "Lyden beskrives som fantastisk, kraftfuld og omsluttende med stærk bas og en overbevisende hjemmebiografeffekt.",
+     "simpleTitle": "Omsluttende, kraftfuld lyd",
      "bias": "positive",
-     "key": "cinematic-sound",
-     "groupId": "1c3a6a01-9cda-466b-ac31-492236475569"
+     "key": "immersive-sound",
+     "groupId": "8266a8b5-6c61-48d9-85f5-feee0bc480f5"
+    },
+    "excellent sound for the price": {
+     "sentimentAnalysis": "Produktet roses for meget god og behagelig lyd til en rimelig pris.",
+     "simpleTitle": "Fantastisk lyd til prisen",
+     "bias": "positive",
+     "key": "sound-value",
+     "groupId": "8266a8b5-6c61-48d9-85f5-feee0bc480f5"
     },
     "simple setup and operation": {
-     "sentimentAnalysis": "Enkel betjening, hurtig opsætning, en nyttig mobilapp og stabil kommunikation med Samsung-tv gør den daglige brug nem.",
+     "sentimentAnalysis": "Systemet opleves som nemt at opsætte og betjene med en nyttig app og stabil kommunikation med Samsung-tv.",
      "simpleTitle": "Nem opsætning og betjening",
      "bias": "positive",
-     "key": "simple-operation",
-     "groupId": "bf3193bd-e375-469c-9360-130a9421bff2"
+     "key": "easy-operation",
+     "groupId": "7e02ff89-3f7e-4468-92b7-fa20bd80ab6b"
     }
    },
    "grouping": {
-    "1c3a6a01-9cda-466b-ac31-492236475569": {
+    "8266a8b5-6c61-48d9-85f5-feee0bc480f5": {
      "title": "Lydkvalitet",
-     "id": "1c3a6a01-9cda-466b-ac31-492236475569",
+     "id": "8266a8b5-6c61-48d9-85f5-feee0bc480f5",
      "references": [
       "7b314b21-4945-40aa-bebb-da44c1e8f066",
       "02f21d22-af18-4170-94c3-4a5a3220dbd1",
       "773dc747-01ab-4fa1-8742-777d638d669d",
       "f82bf9a6-79f3-41d2-94eb-921ae58903c0",
       "6eedc495-9777-46e5-9660-9fa099c9aff1",
+      "28434d61-d554-48bc-b8a3-ce0bd5997f22",
       "d222ddc1-a79a-4f3a-b708-f77bf4d0b26d",
       "f35d9c09-b7a4-4b2e-ac73-28d9bd8dd2fc",
       "56b0b7cb-609b-4808-a7bc-5e683fe25676"
      ]
     },
-    "bf3193bd-e375-469c-9360-130a9421bff2": {
+    "7e02ff89-3f7e-4468-92b7-fa20bd80ab6b": {
      "title": "Brugervenlighed",
-     "id": "bf3193bd-e375-469c-9360-130a9421bff2",
+     "id": "7e02ff89-3f7e-4468-92b7-fa20bd80ab6b",
      "references": [
       "f82bf9a6-79f3-41d2-94eb-921ae58903c0",
       "56b0b7cb-609b-4808-a7bc-5e683fe25676"

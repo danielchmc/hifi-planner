@@ -188,7 +188,7 @@
     "productCode": "RACLARITY62BK",
     "ean": "5706957017058",
     "priceDetails": {
-     "priceValueId": 833133,
+     "priceValueId": 1335575,
      "price": 29998,
      "priceFormatted": "29.998,-",
      "salesUnit": "par",
@@ -234,7 +234,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 23,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -314,7 +314,7 @@
     "productCode": "RACLARITY62WA",
     "ean": "5706957017065",
     "priceDetails": {
-     "priceValueId": 833138,
+     "priceValueId": 1335599,
      "price": 29998,
      "priceFormatted": "29.998,-",
      "salesUnit": "par",
@@ -360,12 +360,11 @@
      "productCode": "RACLARITY62WA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -441,7 +440,7 @@
     "productCode": "RACLARITY62WH",
     "ean": "5706957017072",
     "priceDetails": {
-     "priceValueId": 833143,
+     "priceValueId": 1335608,
      "price": 29998,
      "priceFormatted": "29.998,-",
      "salesUnit": "par",
@@ -487,7 +486,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 24,
+     "availableQuantity": 22,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -569,7 +568,7 @@
     "productCode": "RACLARITY62OAK",
     "ean": "5706957021758",
     "priceDetails": {
-     "priceValueId": 1083406,
+     "priceValueId": 1335586,
      "price": 29998,
      "priceFormatted": "29.998,-",
      "salesUnit": "par",
@@ -619,7 +618,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 28,
+     "availableQuantity": 24,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -806,48 +805,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "RACLARITY62 roses bredt for en usædvanligt klar, detaljeret og rummelig lyd fra et kompakt kabinet. Den dybe, stramme og rumfyldende bas gør ofte en subwoofer overflødig. Stemmer, klarhed i mellemtonen, rumgengivelse og fine detaljer er særlige styrker, mens passende elektronik og rumkorrektion kan give en varm og naturlig gengivelse. Et mindre antal oplever diskanten som tilbageholdende eller lyden som lidt kølig, og højttalerne har godt af en kraftig forstærker. Varm, slagkraftig bas, krystalklar diskant og et omsluttende, meget detaljeret lydbillede giver en begejstrende musikoplevelse.",
+   "summary": "Radiant Clarity 6.2 leverer en usædvanligt klar, detaljeret og omsluttende lyd fra et kompakt kabinet med varm musikalitet, slagkraftig dynamik og imponerende dyb bas. Stemmer, akustiske instrumenter og fine detaljer forbliver naturlige og tydelige, mens lyden kan fylde store rum uden behov for en subwoofer. Den eksklusive konstruktion, de kompakte mål og den stærke værdi gør højttalerne særdeles overbevisende, selv om nogle anlæg kræver kraftig forstærkning, og enkelte lyttere oplever diskanten som afdæmpet eller bassen som rumafhængig.",
    "headlines": {
-    "clear, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gentagne gange en klar, neutral eller varm gengivelse med mange detaljer, rene stemmer, overbevisende rumfornemmelse og en omsluttende scene.",
-     "simpleTitle": "Klar, detaljeret og omsluttende lyd",
+    "deep, powerful bass without a subwoofer": {
+     "sentimentAnalysis": "Mange anmeldelser beskriver en usædvanligt dyb, ren og rumfyldende bas med overbevisende slagkraft, som ofte gør en subwoofer overflødig.",
+     "simpleTitle": "Dyb og kraftfuld bas uden subwoofer",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "bda69e43-a165-4b6c-86db-b20904a5be1b"
+     "key": "deep_powerful_bass",
+     "groupId": "b10a20ac-068b-4b59-b2e6-3deff4ba3570"
     },
-    "deep, tight bass from a compact cabinet": {
-     "sentimentAnalysis": "Bassen roses konsekvent for at gå usædvanligt dybt, forblive kontrolleret og fylde store rum; flere anmeldelser siger, at en subwoofer ikke er nødvendig.",
-     "simpleTitle": "Dybt og stramt basfundament fra et kompakt kabinet",
+    "clear, detailed and natural sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt klare, præcise og naturlige gengivelse med mange detaljer og tydelige stemmer selv ved lav lydstyrke.",
+     "simpleTitle": "Klar, detaljeret og naturlig lyd",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "847e54ec-5fa9-4fda-881d-6f74e8c0d52a"
+     "key": "clear_detailed_sound",
+     "groupId": "62f01796-79d3-4247-a73c-a3bb31047a97"
     },
-    "bass balance can depend on room and music": {
-     "sentimentAnalysis": "Under bestemte forhold træder bassen for meget frem, og basmængden kan variere tydeligt mellem elektronisk musik samt rock og metal.",
-     "simpleTitle": "Basbalancen afhænger af rum og musik",
+    "strong value for the size and performance": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den usædvanligt store lyd fra et kompakt kabinet og vurderer ydelsen som fremragende værdi, også sammenlignet med dyrere alternativer.",
+     "simpleTitle": "Stærk værdi i forhold til størrelse og ydelse",
+     "bias": "positive",
+     "key": "size_value",
+     "groupId": "e057b48c-45f6-43f7-a505-f6251200c143"
+    },
+    "premium compact construction and appearance": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående det attraktive design, den høje finish og de usædvanligt kompakte mål i forhold til lydens størrelse.",
+     "simpleTitle": "Eksklusiv kompakt konstruktion og udformning",
+     "bias": "positive",
+     "key": "premium_compact_design",
+     "groupId": "10790150-82a5-4a9d-9186-5bcdce082f7c"
+    },
+    "bass can become prominent or genre-dependent": {
+     "sentimentAnalysis": "Bestemte rum eller musikgenrer kan få bassen til at virke for fremtrædende, mens rock og metal kan lyde tyndere end elektronisk musik.",
+     "simpleTitle": "Bassen kan blive fremtrædende eller genreafhængig",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "847e54ec-5fa9-4fda-881d-6f74e8c0d52a"
-    },
-    "high frequencies can sound restrained or cool": {
-     "sentimentAnalysis": "Et mindretal oplever diskanten som mindre sprudlende eller mindre fremtrædende end forventet, hvilket giver en lidt kølig gengivelse.",
-     "simpleTitle": "Diskanten kan virke tilbageholdende eller kølig",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "bda69e43-a165-4b6c-86db-b20904a5be1b"
-    },
-    "powerful amplification improves performance": {
-     "sentimentAnalysis": "Højttalerne overbeviser også ved lave niveauer, men viser mere autoritet og spilleglæde med kraftig forstærkning.",
-     "simpleTitle": "Kraftig forstærkning forbedrer ydelsen",
-     "bias": "meh",
-     "key": "setup",
-     "groupId": "01a4878f-c589-4ea7-a987-f511ec70b3dd"
+     "key": "bass_room_dependency",
+     "groupId": "b10a20ac-068b-4b59-b2e6-3deff4ba3570"
     }
    },
    "grouping": {
-    "bda69e43-a165-4b6c-86db-b20904a5be1b": {
+    "62f01796-79d3-4247-a73c-a3bb31047a97": {
      "title": "Lydkvalitet",
-     "id": "bda69e43-a165-4b6c-86db-b20904a5be1b",
+     "id": "62f01796-79d3-4247-a73c-a3bb31047a97",
      "references": [
       "f3a5056e-58aa-4fcb-ba5f-0e131737959f",
       "2957d13b-6d5d-4672-8599-623201bf4bb7",
@@ -856,10 +855,8 @@
       "00f26e8a-e998-4765-99a5-3455a16c03d5",
       "d1bb29db-fc50-4703-a117-98ee382b43c0",
       "ff0fb45c-25bc-4623-b597-95f07ee37397",
-      "1987e2a6-1cb3-403b-8163-673728b6942a",
       "9ae25f4a-43b0-4fb8-9860-0cf88df8e781",
       "795c6782-bd96-41c0-a147-adcb8a55ee10",
-      "c8c31919-afcd-4a01-acd9-d362e44e2f19",
       "1376580a-26a7-4d71-acc3-766525ae0e90",
       "110ce182-97d0-4ada-95e3-bd35791ec753",
       "1b3ada37-4423-4a39-821e-3f3bbdabed56",
@@ -873,7 +870,6 @@
       "cd5b82b4-66f5-4e5d-9a7b-1a29022ffb74",
       "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
       "d81098ee-a68f-4e28-9599-65cc8cc991ad",
-      "9cdd9f9f-60c5-4f6a-86d4-6444c207680f",
       "1cef8de2-32cb-4cbb-a617-ce970d34e811",
       "b437e268-c0aa-48b9-806f-5c250208ab1a",
       "051f81e7-2ce1-48ee-8e24-e4c625b80451",
@@ -881,50 +877,71 @@
       "8bc9949e-87e3-410d-a477-901bbdb1f744"
      ]
     },
-    "847e54ec-5fa9-4fda-881d-6f74e8c0d52a": {
-     "title": "Bas",
-     "id": "847e54ec-5fa9-4fda-881d-6f74e8c0d52a",
+    "b10a20ac-068b-4b59-b2e6-3deff4ba3570": {
+     "title": "Basgengivelse",
+     "id": "b10a20ac-068b-4b59-b2e6-3deff4ba3570",
      "references": [
       "2957d13b-6d5d-4672-8599-623201bf4bb7",
       "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
       "8d851eaf-e900-495a-8d59-7040092203df",
       "00f26e8a-e998-4765-99a5-3455a16c03d5",
-      "795c6782-bd96-41c0-a147-adcb8a55ee10",
       "9ae25f4a-43b0-4fb8-9860-0cf88df8e781",
+      "795c6782-bd96-41c0-a147-adcb8a55ee10",
       "a5c3b5fb-8967-454e-857b-a5b55d4e7731",
       "3bd22772-0b09-4ab5-9d99-2a5387d72fc4",
       "d87f45f3-2feb-4f22-bf8b-4ac0d0bd4cdc",
-      "d4300f72-f8e5-4e55-9b9a-1678753399c9",
       "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
       "1cef8de2-32cb-4cbb-a617-ce970d34e811",
       "b437e268-c0aa-48b9-806f-5c250208ab1a",
-      "051f81e7-2ce1-48ee-8e24-e4c625b80451"
+      "051f81e7-2ce1-48ee-8e24-e4c625b80451",
+      "d4300f72-f8e5-4e55-9b9a-1678753399c9"
      ]
     },
-    "01a4878f-c589-4ea7-a987-f511ec70b3dd": {
-     "title": "Forstærkning og rumopsætning",
-     "id": "01a4878f-c589-4ea7-a987-f511ec70b3dd",
+    "e057b48c-45f6-43f7-a505-f6251200c143": {
+     "title": "Størrelse og værdi",
+     "id": "e057b48c-45f6-43f7-a505-f6251200c143",
      "references": [
-      "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
-      "d1bb29db-fc50-4703-a117-98ee382b43c0",
-      "1987e2a6-1cb3-403b-8163-673728b6942a",
-      "a5c3b5fb-8967-454e-857b-a5b55d4e7731",
-      "3bd22772-0b09-4ab5-9d99-2a5387d72fc4",
+      "00f26e8a-e998-4765-99a5-3455a16c03d5",
+      "c8c31919-afcd-4a01-acd9-d362e44e2f19",
+      "cf50b822-4752-4785-bc68-87e1c062eb5c",
+      "110ce182-97d0-4ada-95e3-bd35791ec753",
+      "f3c6eba0-77f1-4c97-87b4-8369ef54e4d1",
       "d4300f72-f8e5-4e55-9b9a-1678753399c9",
       "cd5b82b4-66f5-4e5d-9a7b-1a29022ffb74",
-      "d81098ee-a68f-4e28-9599-65cc8cc991ad"
+      "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
+      "d81098ee-a68f-4e28-9599-65cc8cc991ad",
+      "1cef8de2-32cb-4cbb-a617-ce970d34e811",
+      "b437e268-c0aa-48b9-806f-5c250208ab1a",
+      "8bc9949e-87e3-410d-a477-901bbdb1f744"
+     ]
+    },
+    "10790150-82a5-4a9d-9186-5bcdce082f7c": {
+     "title": "Design og byggekvalitet",
+     "id": "10790150-82a5-4a9d-9186-5bcdce082f7c",
+     "references": [
+      "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
+      "1376580a-26a7-4d71-acc3-766525ae0e90",
+      "c8c31919-afcd-4a01-acd9-d362e44e2f19",
+      "cf50b822-4752-4785-bc68-87e1c062eb5c",
+      "d87f45f3-2feb-4f22-bf8b-4ac0d0bd4cdc",
+      "d4300f72-f8e5-4e55-9b9a-1678753399c9",
+      "d81098ee-a68f-4e28-9599-65cc8cc991ad",
+      "9cdd9f9f-60c5-4f6a-86d4-6444c207680f",
+      "1cef8de2-32cb-4cbb-a617-ce970d34e811",
+      "8d0a2d41-4024-4896-98ed-161d57457c1b",
+      "8bc9949e-87e3-410d-a477-901bbdb1f744"
      ]
     }
    },
-   "rating": 4.90909090909091,
-   "count": 66,
-   "reviewCount": 37,
+   "rating": 4.91176470588235,
+   "count": 68,
+   "reviewCount": 38,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 2,
-    "5": 62
+    "5": 64
    }
   },
   "displayDecadeWarranty": true,

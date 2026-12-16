@@ -111,13 +111,14 @@
     "productCode": "SAMTMR65R95H",
     "ean": "8806097981664",
     "priceDetails": {
-     "priceValueId": 1150324,
+     "priceValueId": 1340003,
      "price": 29999,
      "priceFormatted": "29.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 29999
+     "unitPrice": 29999,
+     "unitPriceBefore": 16999
     },
     "techSpecs": [
      {
@@ -329,7 +330,7 @@
      "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 32,
+     "availableQuantity": 28,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -403,16 +404,18 @@
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "variantTextHeader": "Køb sammen med Samsung Soundbar, og spar stort!",
+    "collectOnly": true,
     "productCode": "SAMTMR75R95H",
     "ean": "8806097981671",
     "priceDetails": {
-     "priceValueId": 1219499,
+     "priceValueId": 1340024,
      "price": 34999,
      "priceFormatted": "34.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 34999
+     "unitPrice": 34999,
+     "unitPriceBefore": 19999
     },
     "techSpecs": [
      {
@@ -616,7 +619,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 9,
+     "availableQuantity": 6,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -656,6 +659,7 @@
     },
     "url": "/samsung-r95h-micro-rgb/samtmr75r95h/",
     "canonicalUrl": "/samsung-r95h-micro-rgb/samtmr75r95h/",
+    "lowestShippingPriceRaw": 599,
     "dropshippingBrand": "Samsung",
     "recommendedAccessories": {
      "productCodes": [
@@ -691,16 +695,18 @@
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "variantTextHeader": "Køb sammen med Samsung Soundbar, og spar stort!",
+    "collectOnly": true,
     "productCode": "SAMTMR85R95H",
     "ean": "8806097981688",
     "priceDetails": {
-     "priceValueId": 1218186,
+     "priceValueId": 1340039,
      "price": 49999,
      "priceFormatted": "49.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 49999
+     "unitPrice": 49999,
+     "unitPriceBefore": 27999
     },
     "techSpecs": [
      {
@@ -912,7 +918,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 7,
+     "availableQuantity": 3,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -952,6 +958,7 @@
     },
     "url": "/samsung-r95h-micro-rgb/samtmr85r95h/",
     "canonicalUrl": "/samsung-r95h-micro-rgb/samtmr85r95h/",
+    "lowestShippingPriceRaw": 599,
     "dropshippingBrand": "Samsung",
     "recommendedAccessories": {
      "productCodes": [
@@ -1012,37 +1019,7 @@
     ]
    }
   ],
-  "bundleRelations": [
-   {
-    "modelType": "Micro RGB TV",
-    "price": {
-     "price": 20999,
-     "priceFormatted": "20.999,-",
-     "priceBefore": 41498,
-     "priceBeforeFormatted": "41.498,-",
-     "priceSavingsFormatted": "20.499,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 20999,
-     "unitPriceBefore": 41498
-    },
-    "image": "https://images.hifiklubben.com/image/372828da-abef-47d7-9871-27f18d82c16a",
-    "ribbons": [
-     {
-      "text": "Spar 49%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "R95H + HWQ995F",
-    "url": "/samtmr65r95h-samhwq995f/"
-   }
-  ],
+  "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,

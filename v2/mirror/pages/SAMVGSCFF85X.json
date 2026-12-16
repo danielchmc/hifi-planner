@@ -21,7 +21,7 @@
    "4ed462d7-e28b-47cf-9d8f-dc1a9306fcff",
    "5aeaa4f6-69a5-4c2f-927b-2f3febc029e8"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 256978,
@@ -61,7 +61,7 @@
     "productCode": "SAMVGSCFF85TKB",
     "ean": "8806097237587",
     "priceDetails": {
-     "priceValueId": 969802,
+     "priceValueId": 1343467,
      "price": 799,
      "priceFormatted": "799,-",
      "salesUnit": "stk",
@@ -103,11 +103,9 @@
      "productCode": "SAMVGSCFF85TKB"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 2–5 hverdage",
-     "canBuyOnline": true,
-     "availableQuantity": 2,
-     "inventoryStatusType": "dropshippingInStock"
+     "description": "Ukendt leveringstid",
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -145,7 +143,7 @@
     "productCode": "SAMVGSCFF85WTB",
     "ean": "8806097238133",
     "priceDetails": {
-     "priceValueId": 969805,
+     "priceValueId": 1343475,
      "price": 799,
      "priceFormatted": "799,-",
      "salesUnit": "stk",
@@ -229,7 +227,7 @@
     "productCode": "SAMVGSCFF85BWB",
     "ean": "8806097238126",
     "priceDetails": {
-     "priceValueId": 969833,
+     "priceValueId": 1343453,
      "price": 799,
      "priceFormatted": "799,-",
      "salesUnit": "stk",
@@ -274,7 +272,7 @@
      "inStock": true,
      "description": "På lager. Levering om 2–5 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 6,
+     "availableQuantity": 4,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [

@@ -109,13 +109,14 @@
     "productCode": "SAMTMR55R85H",
     "ean": "8806099113612",
     "priceDetails": {
-     "priceValueId": 1182153,
+     "priceValueId": 1339982,
      "price": 12999,
      "priceFormatted": "12.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 12999
+     "unitPrice": 12999,
+     "unitPriceBefore": 7999
     },
     "techSpecs": [
      {
@@ -319,7 +320,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 4,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -372,13 +373,14 @@
     "productCode": "SAMTMR65R85H",
     "ean": "8806099113629",
     "priceDetails": {
-     "priceValueId": 1150321,
+     "priceValueId": 1339996,
      "price": 16999,
      "priceFormatted": "16.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 16999
+     "unitPrice": 16999,
+     "unitPriceBefore": 9999
     },
     "techSpecs": [
      {
@@ -582,7 +584,7 @@
      "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 12,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -633,16 +635,18 @@
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
     "variantTextHeader": "Køb sammen med Samsung Soundbar, og spar stort!",
+    "collectOnly": true,
     "productCode": "SAMTMR75R85H",
     "ean": "8806099113636",
     "priceDetails": {
-     "priceValueId": 1150327,
+     "priceValueId": 1340010,
      "price": 21499,
      "priceFormatted": "21.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 21499
+     "unitPrice": 21499,
+     "unitPriceBefore": 12666
     },
     "techSpecs": [
      {
@@ -830,7 +834,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 9,
+     "availableQuantity": 7,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -864,6 +868,7 @@
     },
     "url": "/samsung-r85h-micro-rgb/samtmr75r85h/",
     "canonicalUrl": "/samsung-r85h-micro-rgb/samtmr75r85h/",
+    "lowestShippingPriceRaw": 599,
     "dropshippingBrand": "Samsung",
     "recommendedAccessories": {
      "productCodes": [
@@ -885,13 +890,14 @@
     "productCode": "SAMTMR85R85H",
     "ean": "8806099113643",
     "priceDetails": {
-     "priceValueId": 1150338,
+     "priceValueId": 1340030,
      "price": 31999,
      "priceFormatted": "31.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 31999
+     "unitPrice": 31999,
+     "unitPriceBefore": 16666
     },
     "techSpecs": [
      {
@@ -1145,16 +1151,18 @@
     "displayName": "100\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
+    "collectOnly": true,
     "productCode": "SAMTMR100R85H",
     "ean": "8806099226992",
     "priceDetails": {
-     "priceValueId": 1217582,
+     "priceValueId": 1339974,
      "price": 89999,
      "priceFormatted": "89.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 89999
+     "unitPrice": 89999,
+     "unitPriceBefore": 33333
     },
     "ribbons": [
      {
@@ -1232,43 +1240,14 @@
     },
     "url": "/samsung-r85h-micro-rgb-tv/samtmr100r85h/",
     "canonicalUrl": "/samsung-r85h-micro-rgb-tv/samtmr100r85h/",
+    "lowestShippingPriceRaw": 599,
     "dropshippingBrand": "Samsung",
     "addOns": []
    }
   ],
   "featureLogos": [],
   "testGroups": [],
-  "bundleRelations": [
-   {
-    "modelType": "Micro RGB TV",
-    "price": {
-     "price": 12999,
-     "priceFormatted": "12.999,-",
-     "priceBefore": 24498,
-     "priceBeforeFormatted": "24.498,-",
-     "priceSavingsFormatted": "11.499,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 12999,
-     "unitPriceBefore": 24498
-    },
-    "image": "https://images.hifiklubben.com/image/8b03c286-20e8-4e92-a1a4-1f2334c08576",
-    "ribbons": [
-     {
-      "text": "Spar 47%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "R85H + HWQ995F",
-    "url": "/samtmrr85h-samhwq995f/"
-   }
-  ],
+  "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,

@@ -28,7 +28,7 @@
    "8b448bf0-e185-47c5-aa61-384d21349634",
    "2942f222-6188-45ea-b87c-a0f5172f1549"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 280252,
@@ -165,7 +165,7 @@
     "productCode": "RACLARITY66BK",
     "ean": "5706957022021",
     "priceDetails": {
-     "priceValueId": 1094210,
+     "priceValueId": 1335624,
      "price": 59998,
      "priceFormatted": "59.998,-",
      "salesUnit": "par",
@@ -207,11 +207,12 @@
      "productCode": "RACLARITY66BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 16. december",
-     "deliveryDate": "2026-12-16T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -276,7 +277,7 @@
     "productCode": "RACLARITY66OAK",
     "ean": "5706957022045",
     "priceDetails": {
-     "priceValueId": 1094215,
+     "priceValueId": 1335634,
      "price": 59998,
      "priceFormatted": "59.998,-",
      "salesUnit": "par",
@@ -322,8 +323,8 @@
      "productCode": "RACLARITY66OAK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "description": "Forventes på lager torsdag den 21. januar",
+     "deliveryDate": "2027-01-21T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
      "inventoryStatusType": "notInStockAtpDate"
@@ -391,7 +392,7 @@
     "productCode": "RACLARITY66WA",
     "ean": "5706957022038",
     "priceDetails": {
-     "priceValueId": 1094220,
+     "priceValueId": 1335648,
      "price": 59998,
      "priceFormatted": "59.998,-",
      "salesUnit": "par",
@@ -437,11 +438,11 @@
      "productCode": "RACLARITY66WA"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 02. januar",
+     "deliveryDate": "2027-01-02T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -524,6 +525,28 @@
        "url": "https://static.hifiklubben.com/globalassets/product-images/test/eisa-awards-2026-2027-radiant-acoustics-clarity-66.png",
        "altText": ""
       }
+     },
+     {
+      "awardLanguage": "Engelsk",
+      "link": {
+       "title": "StereoNET – Applause Award 2026",
+       "url": "https://www.stereonet.com/reviews/radiant-acoustics-clarity-66-loudspeaker-review"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/radiant_acoustics_clarity_66_stereonet_applause_award_2026.png",
+       "altText": ""
+      }
+     },
+     {
+      "awardLanguage": "Engelsk",
+      "link": {
+       "title": "HiFi Pig Magazine 5 Hearts 2026",
+       "url": "https://www.hifipig.com/radiant-acoustics-clarity-66-loudspeakers/"
+      },
+      "image": {
+       "url": "https://static.hifiklubben.com/globalassets/product-images/test/radiant_acoustics_clarity_66_hifi_pig_5_stars_2026.jpg",
+       "altText": ""
+      }
      }
     ]
    }
@@ -532,14 +555,14 @@
   "displayBookDemo": true,
   "reviews": {
    "rating": 5,
-   "count": 9,
+   "count": 10,
    "reviewCount": 5,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 9
+    "5": 10
    }
   },
   "displayDecadeWarranty": true,

@@ -26,7 +26,7 @@
    "d78bfad2-4391-461e-8c3f-3335cc04336a",
    "de4f03ff-3424-48fa-b816-24debe0582d1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 251516,
@@ -35,15 +35,15 @@
   "brandPage": "/marker/samsung/",
   "recommendedAlternatives": {
    "productCodes": [
+    "HISM2",
     "HISC2PROX",
     "HISC2ULTRAX",
     "HISC3PROX",
     "HISC3ULTRAX",
+    "HISC3ULTRAMAXX",
     "HISPX4PROX",
     "HISPX3PROUSTX",
-    "HISXR10X",
-    "HISM2",
-    "HISC3ULTRAMAXX"
+    "HISXR10X"
    ],
    "isOutlet": "false"
   },
@@ -158,7 +158,7 @@
     "productCode": "SAMLFF3C",
     "ean": "8806094951240",
     "priceDetails": {
-     "priceValueId": 1223018,
+     "priceValueId": 1354505,
      "price": 3999,
      "priceFormatted": "3.999,-",
      "salesUnit": "stk",
@@ -210,9 +210,11 @@
      "productCode": "SAMLFF3C"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inStock": true,
+     "description": "På lager. Levering om 2–5 hverdage",
+     "canBuyOnline": true,
+     "availableQuantity": 9,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {

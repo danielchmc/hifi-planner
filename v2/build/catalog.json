@@ -44,7 +44,7 @@
    "parent": null,
    "website": true,
    "products": 0,
-   "all": 63,
+   "all": 64,
    "bundles": 0
   },
   {
@@ -52,8 +52,8 @@
    "title": "Soundbar højtaler / TV-lyd",
    "parent": "/tv/",
    "website": true,
-   "products": 23,
-   "all": 23,
+   "products": 24,
+   "all": 24,
    "bundles": 37
   },
   {
@@ -98,7 +98,7 @@
    "parent": null,
    "website": true,
    "products": 0,
-   "all": 164,
+   "all": 163,
    "bundles": 0
   },
   {
@@ -205,8 +205,8 @@
    "title": "Diverse kabler, stik & adaptere",
    "parent": "/kabler/",
    "website": true,
-   "products": 27,
-   "all": 27,
+   "products": 26,
+   "all": 26,
    "bundles": 1
   },
   {
@@ -412,8 +412,8 @@
    "title": "Møbel tilbehør",
    "parent": "/tilbehor/",
    "website": true,
-   "products": 31,
-   "all": 31,
+   "products": 30,
+   "all": 30,
    "bundles": 0
   },
   {
@@ -531,6 +531,15 @@
    "website": true,
    "products": 3,
    "all": 3,
+   "bundles": 0
+  },
+  {
+   "id": "/tilbehor/tv-adapter/",
+   "title": "TV-adapter",
+   "parent": "/tilbehor/",
+   "website": true,
+   "products": 1,
+   "all": 1,
    "bundles": 0
   },
   {
@@ -30910,7 +30919,7 @@
     "da": "Gulvhøjtaler"
    },
    "cat": "/hojtalere/gulvhojtaler/",
-   "url": "/dali-epikore-11-gulvhoejtaler/daliepikore11hgma/",
+   "url": "/dali-epikore-11-gulvhoejtaler/daliepikore11hgwa/",
    "kind": "speaker",
    "scope": "diagram",
    "facets": {
@@ -47291,7 +47300,7 @@
     {
      "sku": "ESSSTELS57BK",
      "label": "Sort",
-     "price": 1499,
+     "price": 1699,
      "colorKey": "Black",
      "ean": "5706957015665",
      "url": "/essentials-stel-57-hoejtalerstander/essstels57bk/",
@@ -49138,43 +49147,6 @@
     ]
    },
    "read": "2026-12-13"
-  },
-  {
-   "sku": "ESSTVSONE4WHEELX",
-   "brand": "Essentials",
-   "model": "TVS One 4 Wheels",
-   "type": {
-    "key": "Wheel",
-    "da": "Hjul"
-   },
-   "cat": "/tilbehor/mobel-tilbehor/",
-   "url": "/essentials-tvs-one-4-wheels-hjul/esstvsone4wheelbk/",
-   "kind": "other",
-   "scope": "skip",
-   "facets": {
-    "axis": "colour"
-   },
-   "variants": [
-    {
-     "sku": "ESSTVSONE4WHEELBK",
-     "label": "Sort",
-     "price": 199,
-     "colorKey": "Black",
-     "ean": "5706957017249",
-     "url": "/essentials-tvs-one-4-wheels-hjul/esstvsone4wheelbk/",
-     "img": "hk:351f2891-c6ad-4cd5-80f6-80a3ab54a508",
-     "stock": "notInStockNonStockedItem",
-     "specs": {
-      "Vægt (kg)": "0,45",
-      "Vægt emballage (kg)": "0,5",
-      "Mål (emballage)": "8,1 x 15 x 11,5 cm (bredde x højde x dybde)",
-      "Mål (produkt)": "6 x 8,5 x 6 cm (bredde x højde x dybde)"
-     }
-    }
-   ],
-   "specs": {},
-   "rel": {},
-   "read": "2026-12-10"
   },
   {
    "sku": "ESSWBSONARCX",
@@ -74555,7 +74527,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "PRJPHONOBOXDS3B",
@@ -74627,15 +74599,15 @@
    },
    "rel": {
     "acc": [
-     "AQGOLDENGATEIN",
      "PRJX2B",
-     "PRJX1B"
+     "PRJX1B",
+     "AQGOLDENGATEIN"
     ],
     "rec": [
      "PRJPHONOBOXS3B"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "PRJPHONOBOXS3B",
@@ -74662,7 +74634,7 @@
      "ean": "9120097829283",
      "url": "/pro-ject-phono-box-s3-b-riaa-forstaerker/prjphonoboxs3bbk/",
      "img": "hk:996dcd54-9744-440f-bd99-45209bb759b0",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "0,57",
       "Vægt emballage (kg)": "0,57",
@@ -74715,7 +74687,7 @@
      "PRJPHONOBOXDS3B"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "PRJX1BPIP",
@@ -74742,7 +74714,7 @@
      "ean": "9120129862882",
      "url": "/pro-ject-x1-b-pladespiller/prjx1bhgwhpip/",
      "img": "hk:17b2656b-000b-4c6b-97ce-156c932460d9",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "7",
       "Vægt emballage (kg)": "9,5",
@@ -74772,7 +74744,7 @@
      "ean": "9120129869355",
      "url": "/pro-ject-x1-b-pladespiller/prjx1beucapip/",
      "img": "hk:e20dde37-128a-4ee1-ace2-27715f5df8c1",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "7",
       "Vægt emballage (kg)": "9,5",
@@ -74797,7 +74769,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "RACLARITY42",
@@ -74951,7 +74923,7 @@
      "BLSN331"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "RACLARITY62",
@@ -74979,7 +74951,7 @@
      "ean": "5706957017065",
      "url": "/radiant-acoustics-clarity-6.2-kompakt-hoejtaler/raclarity62wa/",
      "img": "hk:95496520-8be1-40ab-a973-d9dbe5dbaede",
-     "stock": "warehouseInStock",
+     "stock": "notInStockNonStockedItem",
      "specs": {
       "Vægt (kg)": "10,8",
       "Vægt emballage (kg)": "12,45",
@@ -75103,7 +75075,7 @@
      "DENPMA1700NE"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "RACLARITY66",
@@ -75131,7 +75103,7 @@
      "ean": "5706957022021",
      "url": "/radiant-acoustics-clarity-66-gulvhoejtaler/raclarity66bk/",
      "img": "hk:ac973ece-9040-435f-93df-9fe56dd87c3a",
-     "stock": "notInStockAtpDate",
+     "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "40",
       "Vægt emballage (kg)": "46",
@@ -75163,7 +75135,7 @@
      "ean": "5706957022038",
      "url": "/radiant-acoustics-clarity-66-gulvhoejtaler/raclarity66wa/",
      "img": "hk:e658d236-2834-4146-a83c-4c03e1e618dc",
-     "stock": "notInStockNonStockedItem",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "40",
       "Vægt emballage (kg)": "46",
@@ -75224,7 +75196,7 @@
      "NADC700V2"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "RACLARITYSTANDS",
@@ -75267,7 +75239,7 @@
      "RACLARITY42"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "RACLARITYSTANDTPX",
@@ -75309,7 +75281,7 @@
      "RACLARITY42"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMHWQ995",
@@ -75340,7 +75312,7 @@
      "ean": "8806097092933",
      "url": "/samsung-hw-q995f-soundbar/samhwq995f/",
      "img": "hk:38d8f477-c00a-4cd7-b370-90bc29eb63aa",
-     "stock": "warehouseInStock",
+     "stock": "notInStockNonStockedItem",
      "specs": {
       "Vægt (kg)": "19",
       "Vægt emballage (kg)": "23,8",
@@ -75396,7 +75368,7 @@
      "SAMTQQN72H"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMHWQH",
@@ -75469,7 +75441,7 @@
      "JBLBAR1300M2"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMLFF3",
@@ -75495,7 +75467,7 @@
      "ean": "8806094951240",
      "url": "/samsung-the-freestyle-2nd-gen.-videoprojektor/samlff3c/",
      "img": "hk:e8d2b9d8-62ed-463e-a71b-1141f4606c12",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "stock": "dropshippingInStock",
      "specs": {
       "Vægt (kg)": "1,2",
       "Vægt emballage (kg)": "1,4",
@@ -75524,18 +75496,18 @@
    },
    "rel": {
     "alt": [
+     "HISM2",
      "HISC2PROX",
      "HISC2ULTRAX",
      "HISC3PROX",
      "HISC3ULTRAX",
+     "HISC3ULTRAMAXX",
      "HISPX4PROX",
      "HISPX3PROUSTX",
-     "HISXR10X",
-     "HISM2",
-     "HISC3ULTRAMAXX"
+     "HISXR10X"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTM1240AX",
@@ -75571,7 +75543,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTMRR85H",
@@ -75826,7 +75798,7 @@
      "BLSP530"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTMRR95H",
@@ -76029,7 +76001,7 @@
      "BLSP431"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQ32LS03CX",
@@ -76098,7 +76070,7 @@
     "Vægbeslag inkluderet": "Ja"
    },
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQLS03H",
@@ -76298,7 +76270,7 @@
      "BLSP530"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQLS03HW",
@@ -76558,7 +76530,7 @@
      "BLSP530"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQQN72H",
@@ -76678,8 +76650,48 @@
      "label": "55\"",
      "price": 5111,
      "colorKey": "Black",
+     "ean": "8806099124298",
      "url": "/samsung-qn72h-neo-qled-tv/samtq55qn72h/",
-     "img": "hk:06a172d4-124f-4538-89c0-463a1c6b9939"
+     "img": "hk:06a172d4-124f-4538-89c0-463a1c6b9939",
+     "stock": "notInStockNonStockedItem",
+     "specs": {
+      "Vægt (kg)": "18,1",
+      "Vægt emballage (kg)": "18,5",
+      "Skærmstørrelse": "55\"",
+      "VESA": "200x200",
+      "Vægt inkl. bordstativ, kg": "14,2",
+      "Mål inkl. stander, cm (BxHxD)": "123,2 x 76,8 x 23,9",
+      "Vægt ekskl. bordstativ, kg": "13,8",
+      "Mål ekskl. stander, cm (BxHxD)": "123,2 x 70,9 x 2,6",
+      "Slim Fit Wallmount kompatibel": "Nej",
+      "Full-motion Slim Wallmount kompatibel": "Nej",
+      "Auto Rotating Wallmount kompatibel": "Nej",
+      "Mål (emballage)": "12,7 x 74,3 x 122,8 cm (bredde x højde x dybde)",
+      "Bluetooth ": "Ja",
+      "Bluetooth version": "5.3",
+      "Total HDMI Inputs": "3x",
+      "HDMI 2.1 funktioner": "Auto Game Mode (ALLM)",
+      "HDMI ARC/eARC": "eARC (Port 1)",
+      "Antal USB-porte": "2x",
+      "DVB-tuners": "DVB-T (x2), DVB-C (x2), DVB-S (x2)",
+      "Wi-Fi version": "Wi-Fi 5 (802.11ac)",
+      "Styresystem": "Tizen",
+      "Mikrofon": "Ja",
+      "USB Recording": "Ja",
+      "Stemmestyring": "Indbygget",
+      "Stemmeassistenter": "Samsung Bixby",
+      "Elektronisk Programguide (EPG)": "Ja",
+      "Pausefunktion": "Nej",
+      "EPREL Code": "2571556",
+      "Opløsning": "4K Ultra HD",
+      "Skærmteknologi": "Neo QLED, Mini LED",
+      "HDR-formater": "HDR10",
+      "Billedprocessor": "NQ4 AI Processor",
+      "Game mode": "Ja",
+      "Full / edge backlight": "Mini LED",
+      "Skærmopdatering (Hz)": "60Hz",
+      "Energy Efficiency": "E"
+     }
     },
     {
      "sku": "SAMTQ65QN72H",
@@ -76860,7 +76872,7 @@
      "BW607S3"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQQN80H",
@@ -76930,7 +76942,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQQN82H",
@@ -76957,7 +76969,7 @@
      "ean": "8806099127732",
      "url": "/samsung-qn82h-neo-qled-tv/samtq55qn82h/",
      "img": "hk:f2d7192d-5fe3-4e51-bcc0-af15a25a52a5",
-     "stock": "notInStockAtpDate",
+     "stock": "dropshippingInStock",
      "specs": {
       "Bluetooth ": "Ja",
       "Bluetooth version": "5.3",
@@ -77003,7 +77015,7 @@
      "ean": "8806099127763",
      "url": "/samsung-qn82h-neo-qled-tv/samtq65qn82h/",
      "img": "hk:2da65a3f-632e-418e-aec6-9ab36efc2567",
-     "stock": "notInStockAtpDate",
+     "stock": "dropshippingInStock",
      "specs": {
       "Bluetooth ": "Ja",
       "Bluetooth version": "5.3",
@@ -77095,7 +77107,7 @@
      "ean": "8806099127688",
      "url": "/samsung-qn82h-neo-qled-tv/samtq50qn82h/",
      "img": "hk:d5d50bf4-e9c3-4126-b08d-080791ba84c6",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "stock": "dropshippingInStock",
      "specs": {
       "Bluetooth ": "Ja",
       "Bluetooth version": "5.3",
@@ -77141,7 +77153,7 @@
      "ean": "8806099127800",
      "url": "/samsung-qn82h-neo-qled-tv/samtq85qn82h/",
      "img": "hk:eb53be07-261a-46f4-819a-645374d2eb4f",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "stock": "dropshippingInStock",
      "specs": {
       "Vægt (kg)": "45,6",
       "Vægt emballage (kg)": "46,3",
@@ -77221,7 +77233,7 @@
      "BLSP530"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQQN900F",
@@ -77248,7 +77260,7 @@
      "ean": "8806097068396",
      "url": "/samsung-qn900f-neo-qled-tv/samtq65qn900f/",
      "img": "hk:f1e5a902-6d7e-4085-b5ec-f63db32a52db",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "stock": "dropshippingInStock",
      "specs": {
       "HDMI": "2.1",
       "Antal HDMI 2.1 Indgange": "4x",
@@ -77336,7 +77348,7 @@
      "BW705S3"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQQN90F",
@@ -77451,7 +77463,7 @@
      "DALIRUBIKORE6"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQS90H",
@@ -77789,7 +77801,7 @@
      "BLSP431"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQS95H",
@@ -78038,7 +78050,7 @@
      "BLSP530"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQS99H",
@@ -78262,7 +78274,8 @@
      "AQFOREST48HDMI",
      "AQCINN48HDMI",
      "ESSCL1OPTX",
-     "AQFORESTOPT"
+     "AQFORESTOPT",
+     "SAMVGSWCH6"
     ],
     "alt": [
      "SAMTQS90H",
@@ -78291,7 +78304,7 @@
      "BLSPULSESUBPLUS"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTQXQ5F",
@@ -78376,7 +78389,7 @@
      "ARGFENRISA5"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTUM72H",
@@ -78403,7 +78416,7 @@
      "ean": "8806099126858",
      "url": "/samsung-m72h-mini-led-tv/samtu43m72h/",
      "img": "hk:6c274ec7-350f-4f39-a2f3-e49b79e429ea",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "stock": "dropshippingInStock",
      "specs": {
       "Vægt (kg)": "9,2",
       "Vægt emballage (kg)": "9,4",
@@ -78497,7 +78510,7 @@
      "ean": "8806099126896",
      "url": "/samsung-m72h-mini-led-tv/samtu55m72h/",
      "img": "hk:9e7026d3-3943-4a54-a087-0a56fcdc194a",
-     "stock": "warehouseInStock",
+     "stock": "dropshippingInStock",
      "specs": {
       "Vægt (kg)": "14,2",
       "Vægt emballage (kg)": "14,5",
@@ -78712,7 +78725,7 @@
      "DENHOMESOUNDBAR550"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTUM80H",
@@ -78958,7 +78971,7 @@
      "BLSP431"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMTUM90H",
@@ -79062,7 +79075,7 @@
      "DALISUBK14"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFA43X",
@@ -79129,7 +79142,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFA50X",
@@ -79196,7 +79209,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFF75X",
@@ -79266,7 +79279,7 @@
      "SAMTQLS03FW"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFF85X",
@@ -79292,7 +79305,7 @@
      "ean": "8806097237587",
      "url": "/samsung-the-frame-2025---frame-85-tv-ramme/samvgscff85tkb/",
      "img": "hk:0dff86c9-55d0-4a5d-afb1-4289edd16baa",
-     "stock": "dropshippingInStock",
+     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
      "specs": {
       "Vægt (kg)": "0,73",
       "Vægt emballage (kg)": "1,51",
@@ -79336,7 +79349,7 @@
      "SAMTQLS03FW"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFH",
@@ -79553,7 +79566,7 @@
      "SAMTQLS03H"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSCFM43",
@@ -79591,7 +79604,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSOCA5X",
@@ -79632,7 +79645,7 @@
      "SAMVGSOCR15X"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSOCR15X",
@@ -79658,7 +79671,7 @@
      "ean": "8801643929961",
      "url": "/samsung-the-frame-one-connect-cable-kabel/samvgsocr15/",
      "img": "hk:3cf5d835-25a3-4cc6-919f-1c9e07ca4013",
-     "stock": "dropshippingInStock",
+     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
      "specs": {
       "Vægt (kg)": "0,5",
       "Vægt emballage (kg)": "0,58",
@@ -79672,20 +79685,20 @@
      "SAMTQLS03H"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMVGSWCH6",
    "brand": "Samsung",
    "model": "Wireless One Connect Box (R95H - S99H)",
    "type": {
-    "key": "Adapter",
+    "key": "TvAdapter",
     "da": "TV-adapter"
    },
-   "cat": "/kabler/diverse-kabel-stik-adapter/",
+   "cat": "/tilbehor/tv-adapter/",
    "url": "/samsung-wireless-one-connect-box-r95h---s99h-tv-adapter/samvgswch6tk/",
-   "kind": "connector",
-   "scope": "pricelist",
+   "kind": "other",
+   "scope": "skip",
    "facets": {
     "axis": "colour"
    },
@@ -79708,7 +79721,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMWMNBX30FBX",
@@ -79767,7 +79780,7 @@
      "SAMWMNBX16FBX"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMWMND90",
@@ -79813,7 +79826,7 @@
      "VOGTVM5705"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SAMWMNH50",
@@ -79861,7 +79874,7 @@
      "SAMWMND90"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SELCTV1522X",
@@ -79897,7 +79910,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SELCTV4800X",
@@ -79940,7 +79953,7 @@
      "SELCTV1522X"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SELSOA3008BX",
@@ -79976,7 +79989,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-16"
   },
   {
    "sku": "SELSOC4016X",
@@ -84038,6 +84051,78 @@
     ]
    },
    "read": "2026-12-09"
+  },
+  {
+   "sku": "SONRAY",
+   "brand": "Sonos",
+   "model": "Ray",
+   "type": {
+    "key": "Soundbar",
+    "da": "Soundbar"
+   },
+   "cat": "/tv/soundbar-hojtaler-tv-lyd/",
+   "url": "/sonos-ray-soundbar/sonraywh/",
+   "kind": "speaker",
+   "scope": "diagram",
+   "facets": {
+    "active": true,
+    "role": "soundbar",
+    "axis": "colour",
+    "bt": false,
+    "wifi": true
+   },
+   "variants": [
+    {
+     "sku": "SONRAYWH",
+     "label": "Hvid",
+     "price": 1329,
+     "colorKey": "White",
+     "ean": "8717755778505",
+     "url": "/sonos-ray-soundbar/sonraywh/",
+     "img": "hk:5fdff746-dae2-4de9-b505-f73ba53d303b",
+     "stock": "warehouseInStock",
+     "specs": {
+      "Vægt (kg)": "1,9",
+      "Vægt emballage (kg)": "3,15",
+      "Mål (emballage)": "16,1 x 15,6 x 70 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "55,7 x 7 x 9,3 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Lydindgang": "Optisk",
+    "Indgang (andet)": "Ethernet",
+    "Trådløs overførsel": "Wi-Fi, NFC, SonosNet, Airplay 2, TIDAL Connect, Sonos Multiroom",
+    "Kabinet type": "Lukket",
+    "Fjernbetjening": "Nej",
+    "Integreret vægbeslag": "Nej",
+    "Stereo parring": "Nej",
+    "Multirum": "Ja",
+    "Aftageligt strømkabel": "Ja",
+    "Teknologier": "Alexa, SonosNet, Google Assistant, TruePlay",
+    "Streamingtjenester": "Spotify, Tidal, Soundcloud, Apple Music, Deezer, Tunein, Telmore Musik"
+   },
+   "rel": {
+    "acc": [
+     "SONRAYWM",
+     "ESSCL1OPTX"
+    ],
+    "alt": [
+     "SONBEAMG2",
+     "SONBEAMULTRA",
+     "SONARCULTRA"
+    ],
+    "rec": [
+     "SONERA100SL",
+     "SONSUBMINI",
+     "SONERA100",
+     "SONSUBG4",
+     "SONFIVE",
+     "SONAMP",
+     "SONPORT"
+    ]
+   },
+   "read": "2026-12-16"
   },
   {
    "sku": "SONRAYWM",
@@ -91937,7 +92022,7 @@
    "model": "FORTE A4 + MALMÖ SUB 10",
    "type": {
     "key": "LoudSpeakerSystem",
-    "da": "Højtalersystem"
+    "da": "Kompakt højtaler – Aktive"
    },
    "cat": "/hojtalere/systemer/",
    "url": "/argfortea4-argmalmosub10/",
@@ -91974,7 +92059,7 @@
    "model": "FORTE A4 Mk2 + MALMÖ SUB 6",
    "type": {
     "key": "LoudSpeakerSystem",
-    "da": "Højtalersystem"
+    "da": "Kompakt højtaler – Aktive"
    },
    "cat": "/hojtalere/systemer/",
    "url": "/argfortea4mk2-argmalmosub6/",
@@ -92124,7 +92209,7 @@
    "model": "FORTE A55 MK2 + MALMÖ SUB 6",
    "type": {
     "key": "LoudSpeakerSystem",
-    "da": "Højtalersystem"
+    "da": "Gulvhøjtaler – Aktive"
    },
    "cat": "/hojtalere/systemer/",
    "url": "/argfortea55mk2-argmalmosub6/",
@@ -92161,7 +92246,7 @@
    "model": "FORTE A55 MK2 + MALMÖ SUB 8",
    "type": {
     "key": "LoudSpeakerSystem",
-    "da": "Højtalersystem"
+    "da": "Gulvhøjtaler – Aktive"
    },
    "cat": "/hojtalere/systemer/",
    "url": "/argfortea55mk2-argmalmosub8/",
@@ -98190,7 +98275,7 @@
    },
    "cat": "/stereo/systemer/",
    "url": "/powernode-forus5/",
-   "price": 6997,
+   "price": 7697,
    "was": 0,
    "img": "hk:3d73cd89-0405-407c-88e8-424c293c33e4",
    "parts": [
@@ -98228,7 +98313,7 @@
    "cat": "/stereo/systemer/",
    "url": "/rcd-m41-dab-forus4/",
    "price": 3997,
-   "was": 4997,
+   "was": 0,
    "img": "hk:f51e6403-fc61-4a84-b51e-0d98e45b9693",
    "parts": [
     {
@@ -98302,7 +98387,7 @@
    "cat": "/hojtalere/kompakt-hojtaler/",
    "url": "/rubicon2c-soundhub/",
    "price": 22999,
-   "was": 41296,
+   "was": 0,
    "img": "hk:c8d7966c-4ee5-4d11-aada-2e96a013a331",
    "parts": [
     {
@@ -98320,8 +98405,7 @@
      "label": "DALI RUBICON 2 C",
      "qty": 1,
      "variants": [
-      "DALIRUBICON2CHGBK",
-      "DALIRUBICON2CHGWH"
+      "DALIRUBICON2CHGBK"
      ]
     },
     {
@@ -98346,7 +98430,7 @@
    "cat": "/hojtalere/gulvhojtaler/",
    "url": "/rubicon6c-soundhub/",
    "price": 37999,
-   "was": 60496,
+   "was": 0,
    "img": "hk:5336e3e2-2f02-4b3d-bda4-f364aa8273b1",
    "parts": [
     {

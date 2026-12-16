@@ -14,7 +14,7 @@
    "3cf5d835-25a3-4cc6-919f-1c9e07ca4013",
    "5b80acd0-c1ca-4b9a-86d0-bca686244b28"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 190217,
@@ -54,7 +54,7 @@
     "productCode": "SAMVGSOCR15",
     "ean": "8801643929961",
     "priceDetails": {
-     "priceValueId": 1222597,
+     "priceValueId": 1344026,
      "price": 1899,
      "priceFormatted": "1.899,-",
      "salesUnit": "stk",
@@ -92,11 +92,9 @@
      "productCode": "SAMVGSOCR15"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 2–5 hverdage",
-     "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "dropshippingInStock"
+     "description": "Ukendt leveringstid",
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
