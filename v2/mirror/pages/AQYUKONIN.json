@@ -139,11 +139,11 @@
      "productCode": "AQYUKONIN0,5"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -216,11 +216,12 @@
      "productCode": "AQYUKONIN0,75"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -297,7 +298,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -626,15 +627,15 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.91666666666667,
-   "count": 12,
+   "rating": 4.92307692307692,
+   "count": 13,
    "reviewCount": 5,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 11
+    "5": 12
    }
   },
   "brandName": "AudioQuest",

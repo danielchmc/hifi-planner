@@ -18,7 +18,7 @@
   "gallery": [
    "64978678-7bcf-41d9-b287-0c6ac8031c96"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 297632,
@@ -115,10 +115,11 @@
      "productCode": "SONBEAMULTRAWMBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 12. december",
-     "deliveryDate": "2026-12-12T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 65,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
