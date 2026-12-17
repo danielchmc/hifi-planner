@@ -131,10 +131,10 @@
    "id": 69688
   },
   "stockItemAlternative": {
-   "save": "200,-",
+   "save": "150,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=AUDMAXWELL2",
-   "availableQuantity": 1,
-   "lowestPrice": "2.650,-"
+   "availableQuantity": 2,
+   "lowestPrice": "2.499,-"
   },
   "variants": [
    {
@@ -191,7 +191,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 113,
+     "availableQuantity": 101,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -296,8 +296,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "availableQuantity": 60,
+     "numberOfStoresExperience": 5,
+     "availableQuantity": 67,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -359,49 +359,43 @@
   "variantNavigationTypeHeader": "Type",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AUDMAXWELL2 leverer enestående klar, varm og medrivende lyd til musik, film og gaming med stærk appel til PlayStation og Xbox, nyttige EQ-muligheder og imponerende komfort under lange sessioner. Opsætning og software kan være krævende, mens surroundplacering, musikgengivelse og den tunge konstruktion ikke overbeviser alle. Samlet føles headsettet eksklusivt og kraftfuldt, især til konsolgaming og filmisk lytning, men værdien afhænger af brugerens prioriteter.",
+   "summary": "AUDMAXWELL2 leverer en varm, krystalklar og omsluttende lyd med særligt stærk ydeevne til musik, film og gaming. Komforten er fremragende til lange sessioner, og batteritiden er imponerende, mens opsætning og software kan kræve tålmodighed. Headsettet føles eksklusivt og yderst kompetent, selv om vægten, den begrænsede surround-spredning og lejlighedsvis knitren i stilhed forhindrer en helt fejlfri oplevelse.",
    "headlines": {
-    "clear, powerful sound for music and films": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som klar, fremragende og meget medrivende til musik og film.",
-     "simpleTitle": "Klar og kraftfuld lyd til musik og film",
+    "rich, clear sound for music and films": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som krystalklar, fænomenal, fremragende og særligt omsluttende til musik og film.",
+     "simpleTitle": "Fyldig, klar lyd til musik og film",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "7b13325f-27b2-4d0e-b654-95bb21847199"
+     "key": "sound_music_films",
+     "groupId": "105bd0aa-0fc0-4f27-bef1-fa962de61400"
     },
-    "excellent choice for console gaming": {
-     "sentimentAnalysis": "Begejstringen for konsolgaming er usædvanligt stor, og kompatibiliteten med PlayStation og Xbox roses kraftigt.",
-     "simpleTitle": "Fremragende valg til konsolgaming",
-     "bias": "positive",
-     "key": "gaming",
-     "groupId": "b1fae390-8f05-4135-ac66-4f8034aba45d"
-    },
-    "surround sound and music tuning disappoint": {
-     "sentimentAnalysis": "Surroundspredning og musikgengivelse kritiseres som svagere end forventet, især i forhold til prisen.",
-     "simpleTitle": "Surroundlyd og musikgengivelse skuffer",
+    "surround sound lacks spaciousness": {
+     "sentimentAnalysis": "Den trådløse surroundgengivelse kritiseres for begrænset spredning og mindre overbevisende musikgengivelse, især set i forhold til prisen.",
+     "simpleTitle": "Surroundlyden mangler rumlighed",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "7b13325f-27b2-4d0e-b654-95bb21847199"
+     "key": "sound_surround",
+     "groupId": "105bd0aa-0fc0-4f27-bef1-fa962de61400"
     },
-    "useful EQ and improved gaming sound": {
-     "sentimentAnalysis": "Gaminglyden roses for en tydelig forbedring og fleksible EQ-profiler mellem spil.",
-     "simpleTitle": "Nyttig EQ og forbedret gaminglyd",
+    "comfortable for long sessions": {
+     "sentimentAnalysis": "Headsettet forbliver komfortabelt selv ved lang tids brug, fordi den gode pasform i høj grad opvejer vægten.",
+     "simpleTitle": "Komfortabelt under lange sessioner",
      "bias": "positive",
-     "key": "gaming",
-     "groupId": "b1fae390-8f05-4135-ac66-4f8034aba45d"
+     "key": "comfort_long_sessions",
+     "groupId": "17c8495e-697b-4cd9-8db5-781248a116ba"
     },
-    "comfortable during long sessions": {
-     "sentimentAnalysis": "Komfort ved lang tids brug roses, selv om den solide konstruktion gør headsettet tungere.",
-     "simpleTitle": "Komfortabel under lange sessioner",
+    "impressive battery life": {
+     "sentimentAnalysis": "Batteritiden fremhæves konsekvent som en stor praktisk fordel.",
+     "simpleTitle": "Imponerende batteritid",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "16352f7b-c3cc-49c4-add9-e8c75f2b0f90"
+     "key": "battery_runtime",
+     "groupId": "57e290d6-bf3a-445c-afbd-314192af53b0"
     }
    },
    "grouping": {
-    "7b13325f-27b2-4d0e-b654-95bb21847199": {
+    "105bd0aa-0fc0-4f27-bef1-fa962de61400": {
      "title": "Lydkvalitet",
-     "id": "7b13325f-27b2-4d0e-b654-95bb21847199",
+     "id": "105bd0aa-0fc0-4f27-bef1-fa962de61400",
      "references": [
+      "57adec0e-3b76-47f0-882e-cc5e82a2329e",
       "2e467ea6-b211-4289-afb7-a3d07b27842a",
       "2d1e284f-acd5-4a9c-b21e-a3c78b4719a7",
       "f1e334c9-246e-48ea-9a99-ac1a8b9315f7",
@@ -411,36 +405,33 @@
       "cab39b30-8ea9-42ea-9ee9-c24f9c921ddc"
      ]
     },
-    "b1fae390-8f05-4135-ac66-4f8034aba45d": {
-     "title": "Gamingydelse",
-     "id": "b1fae390-8f05-4135-ac66-4f8034aba45d",
+    "17c8495e-697b-4cd9-8db5-781248a116ba": {
+     "title": "Komfort",
+     "id": "17c8495e-697b-4cd9-8db5-781248a116ba",
      "references": [
-      "2e467ea6-b211-4289-afb7-a3d07b27842a",
-      "f1e334c9-246e-48ea-9a99-ac1a8b9315f7",
-      "4d1d49a6-aff9-425e-a375-4da5943dd6da",
-      "cab39b30-8ea9-42ea-9ee9-c24f9c921ddc",
-      "b41e1027-b66d-47ab-ad6d-24bdd06fe4f6",
-      "6629b447-9f28-444f-a220-de7d86428256"
+      "cd25d9c7-c56f-4ce4-9948-65658408ef2f",
+      "2d1e284f-acd5-4a9c-b21e-a3c78b4719a7",
+      "0960e9e9-5558-4bae-99ab-af177df92614"
      ]
     },
-    "16352f7b-c3cc-49c4-add9-e8c75f2b0f90": {
-     "title": "Komfort",
-     "id": "16352f7b-c3cc-49c4-add9-e8c75f2b0f90",
+    "57e290d6-bf3a-445c-afbd-314192af53b0": {
+     "title": "Batteritid",
+     "id": "57e290d6-bf3a-445c-afbd-314192af53b0",
      "references": [
-      "2d1e284f-acd5-4a9c-b21e-a3c78b4719a7",
+      "57adec0e-3b76-47f0-882e-cc5e82a2329e",
       "0960e9e9-5558-4bae-99ab-af177df92614"
      ]
     }
    },
-   "rating": 4.72727272727273,
-   "count": 22,
-   "reviewCount": 11,
+   "rating": 4.75,
+   "count": 24,
+   "reviewCount": 13,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 2,
-    "5": 18
+    "5": 20
    }
   },
   "boxContent": [

@@ -27,7 +27,7 @@
    "cc0cc1d4-de7f-400e-a886-53d167844d82",
    "16b9dbde-93d7-49e3-9488-5489bba4bbd8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 293037,
@@ -69,7 +69,7 @@
     "productCode": "SONYSARS9BK",
     "ean": "4548736158771",
     "priceDetails": {
-     "priceValueId": 1224258,
+     "priceValueId": 1354657,
      "price": 3999,
      "priceFormatted": "3.999,-",
      "salesUnit": "sæt",
@@ -111,10 +111,11 @@
      "productCode": "SONYSARS9BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

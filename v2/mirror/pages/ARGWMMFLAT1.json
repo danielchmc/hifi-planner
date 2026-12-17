@@ -36,8 +36,8 @@
    "productCodes": [
     "ESSTVBSLIM18X",
     "ESSTVBMICROGAP09X",
-    "ESSBASICWMSFLATX",
-    "VOGTVM3215X"
+    "VOGTVM3215X",
+    "ESSBASICWMSFLATX"
    ],
    "isOutlet": "false"
   },
@@ -163,8 +163,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
-     "availableQuantity": 21,
+     "numberOfStoresExperience": 18,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -216,59 +216,70 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et fremragende prisbilligt vægbeslag, der giver en ren, slank og stabil TV-montering med imponerende enkel opsætning. Det vægnære design holder skærmen elegant og diskret, mens den gennemtænkte kabeladgang bevarer funktionaliteten. Klarere og mere omsluttende lyd kan fuldende den forbedrede TV-oplevelse, selv om justerings- og monteringsmulighederne ikke passer til alle installationer.",
+   "summary": "Et elegant og stabilt vægbeslag giver en ren og velafbalanceret opsætning med stærk værdi og en imponerende, vægnær finish. Monteringen er generelt enkel, hurtig og sikker, mens den praktiske kabeladgang gør løsningen endnu mere anvendelig. Den brede kompatibilitet og det slanke design gør beslaget til et fremragende valg, selv om justering eller ophængning lejlighedsvis kan være vanskelig.",
    "headlines": {
-    "very easy to install": {
-     "sentimentAnalysis": "Monteringen beskrives gentagne gange som enkel, hurtig og problemfri.",
-     "simpleTitle": "Meget nem at montere",
+    "easy installation": {
+     "sentimentAnalysis": "Beslaget beskrives gentagne gange som enkelt, hurtigt og praktisk at montere.",
+     "simpleTitle": "Nem montering",
      "bias": "positive",
-     "key": "easy-installation",
-     "groupId": "6a4d088b-d2de-4c79-aa6e-ca9d9d2600fb"
+     "key": "easy_installation",
+     "groupId": "94ff8344-7512-469b-8f3b-4c77481269b4"
     },
-    "slim, close-to-wall fit": {
-     "sentimentAnalysis": "Den slanke profil holder TV’et flot tæt på væggen og giver et pænt udtryk.",
-     "simpleTitle": "Slank pasform tæt på væggen",
+    "close-to-wall profile": {
+     "sentimentAnalysis": "Den slanke konstruktion holder tv'et flot tæt på væggen.",
+     "simpleTitle": "Vægnær profil",
      "bias": "positive",
-     "key": "slim-close-fit",
-     "groupId": "e77c4811-ac33-44a1-a587-7389866f8711"
+     "key": "close_to_wall",
+     "groupId": "88e02f14-54db-4ae2-b752-703b89d962bd"
     },
-    "stable and reliable construction": {
-     "sentimentAnalysis": "Beslaget opleves som solidt, funktionelt og pålideligt i brug.",
-     "simpleTitle": "Stabil og pålidelig konstruktion",
+    "convenient cable access": {
+     "sentimentAnalysis": "Designet giver praktisk adgang til kablerne bag tv'et.",
+     "simpleTitle": "Praktisk kabeladgang",
      "bias": "positive",
-     "key": "stable-reliable",
-     "groupId": "59d1d7dd-6112-4ff5-8332-523b8d376f8c"
+     "key": "convenient_cables",
+     "groupId": "e1b30545-04c5-4842-b9f8-c0a93d05bcc3"
     },
-    "convenient access to rear cables": {
-     "sentimentAnalysis": "Designet giver god plads til at tilslutte og nå kabler bag TV’et.",
-     "simpleTitle": "Nem adgang til kabler på bagsiden",
+    "solid and reliable construction": {
+     "sentimentAnalysis": "Beslaget roses for at være stabilt, solidt og pålideligt i brug.",
+     "simpleTitle": "Solid og pålidelig konstruktion",
      "bias": "positive",
-     "key": "rear-cable-access",
-     "groupId": "5f3441de-ec61-4f73-9f61-2a1f9e21a4d8"
+     "key": "solid_construction",
+     "groupId": "9f39959c-4726-4d46-90c0-728b4b50984e"
+    },
+    "good value for money": {
+     "sentimentAnalysis": "Produktet vurderes som prisbilligt og passende prissat i forhold til kvaliteten.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "good_value",
+     "groupId": "67fab3a7-41c4-4ab3-9319-26296dd7e350"
     }
    },
    "grouping": {
-    "6a4d088b-d2de-4c79-aa6e-ca9d9d2600fb": {
+    "94ff8344-7512-469b-8f3b-4c77481269b4": {
      "title": "Montering",
-     "id": "6a4d088b-d2de-4c79-aa6e-ca9d9d2600fb",
+     "id": "94ff8344-7512-469b-8f3b-4c77481269b4",
      "references": [
+      "41eff209-66df-48da-bb19-aa6d22837be7",
       "ea5267f6-7917-4cc4-8c83-90dd3fc3cb5e",
       "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
       "a4f56404-50ef-42f2-a1ba-2f9f3ca49968",
+      "1acc86d4-726e-491e-8c58-7cd34affa731",
       "340238aa-d94b-41d7-8faa-c9057d998c54",
       "f48015dd-af73-4af3-b206-da46d9fba823",
       "26220b1f-a351-4094-8cbf-26a5d76fc212",
       "a6882e37-1b75-4a14-b1c4-6cc2b35b23a9",
       "a42c4c08-6405-4957-97e2-c3561d7ff815",
       "107dcafb-02a8-4c27-828c-b2707379be34",
+      "594e5ce0-70a0-48aa-9fd0-3eb041c75ee7",
       "65b25b05-65cd-4530-8442-af281e0571bf",
+      "5ccd0c8f-bacb-4e68-900c-1c85f81cce40",
       "0fcb5979-4fdf-479c-b57e-2c7cfd89f566",
       "fb7f4e26-0608-4dba-98ce-686bf86e5f5c"
      ]
     },
-    "e77c4811-ac33-44a1-a587-7389866f8711": {
-     "title": "Slankt design og pasform",
-     "id": "e77c4811-ac33-44a1-a587-7389866f8711",
+    "88e02f14-54db-4ae2-b752-703b89d962bd": {
+     "title": "Slankt design",
+     "id": "88e02f14-54db-4ae2-b752-703b89d962bd",
      "references": [
       "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
       "a4f56404-50ef-42f2-a1ba-2f9f3ca49968",
@@ -278,23 +289,30 @@
       "5ccd0c8f-bacb-4e68-900c-1c85f81cce40"
      ]
     },
-    "59d1d7dd-6112-4ff5-8332-523b8d376f8c": {
+    "9f39959c-4726-4d46-90c0-728b4b50984e": {
      "title": "Kvalitet og stabilitet",
-     "id": "59d1d7dd-6112-4ff5-8332-523b8d376f8c",
+     "id": "9f39959c-4726-4d46-90c0-728b4b50984e",
      "references": [
       "62226a02-e4f5-4916-a59b-959c55c37ee0",
       "cd742e3d-8db4-4903-9cb7-b68e66f9156b",
       "f2984f59-88e3-40c4-bd32-d0bb71aeb911",
-      "f69bbb75-57ef-433e-91b1-4186ff8e716c",
       "0fcb5979-4fdf-479c-b57e-2c7cfd89f566"
      ]
     },
-    "5f3441de-ec61-4f73-9f61-2a1f9e21a4d8": {
+    "e1b30545-04c5-4842-b9f8-c0a93d05bcc3": {
      "title": "Kabeladgang",
-     "id": "5f3441de-ec61-4f73-9f61-2a1f9e21a4d8",
+     "id": "e1b30545-04c5-4842-b9f8-c0a93d05bcc3",
      "references": [
       "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
       "dfe2e273-e06e-48da-99e3-228abccb7bda"
+     ]
+    },
+    "67fab3a7-41c4-4ab3-9319-26296dd7e350": {
+     "title": "Pris og værdi",
+     "id": "67fab3a7-41c4-4ab3-9319-26296dd7e350",
+     "references": [
+      "41eff209-66df-48da-bb19-aa6d22837be7",
+      "f2984f59-88e3-40c4-bd32-d0bb71aeb911"
      ]
     }
    },

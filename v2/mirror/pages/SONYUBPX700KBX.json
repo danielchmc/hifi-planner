@@ -27,7 +27,7 @@
    "33a7cf65-eeba-48a1-af3d-c5fcd59e242a",
    "37837bee-c6c3-450c-ba1c-b1595bd1d54e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 260651,
@@ -53,6 +53,15 @@
   },
   "techSpecs": [
    {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Dolby Vision\nHDR10 inkl. avanceret 4K-opskalering\n2 x HDMI-ud (inkl. audio-only)\nDolby Vision / HLG / HDR10 / BT.2020 / 4K-opskalering (60p) / Deep Colour (12-bit)\n24p True Cinema\n4K-opskalering (60p)\nUSB indgang på front\nEnergiforbrug i standby: 0,4 watt \nMedfølgende tilbehør: Fjernbetjening (RMT-VB500E), 2 x AAA-batteri\n* UBPX700KB understøtter flere video-, lyd- og diskformater end de her nævnte. Se producentens hjemmeside eller spørg i Hi-Fi Klubben, hvis du er i tvivl. "
+     }
+    ]
+   },
+   {
     "index": 9,
     "title": "Tilslutninger",
     "content": [
@@ -63,15 +72,6 @@
      {
       "term": "Indgang (andet)",
       "value": "USB B"
-     }
-    ]
-   },
-   {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Dolby Vision\nHDR10 inkl. avanceret 4K-opskalering\n2 x HDMI-ud (inkl. audio-only)\nDolby Vision / HLG / HDR10 / BT.2020 / 4K-opskalering (60p) / Deep Colour (12-bit)\n24p True Cinema\n4K-opskalering (60p)\nUSB indgang på front\nEnergiforbrug i standby: 0,4 watt \nMedfølgende tilbehør: Fjernbetjening (RMT-VB500E), 2 x AAA-batteri\n* UBPX700KB understøtter flere video-, lyd- og diskformater end de her nævnte. Se producentens hjemmeside eller spørg i Hi-Fi Klubben, hvis du er i tvivl. "
      }
     ]
    },
@@ -152,7 +152,7 @@
     "productCode": "SONYUBPX700KB",
     "ean": "4548736144132",
     "priceDetails": {
-     "priceValueId": 1094176,
+     "priceValueId": 1348817,
      "price": 2999,
      "priceFormatted": "2.999,-",
      "salesUnit": "stk",
@@ -236,12 +236,11 @@
      "productCode": "SONYUBPX700KB"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 12,
-     "availableQuantity": 7,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 11,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -292,36 +291,36 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SONYUBPX700KBX leverer varm, kraftfuld og medrivende afspilning af Blu-ray, 4K Blu-ray, DVD, CD og SACD med effektiv opskalering og overbevisende lyd- og billedkvalitet. Det kompakte og lette format samt den enkle betjening gør afspilleren nem at integrere i mange opsætninger. Byggekvaliteten virker lidt plastikagtig, og kompatibilitet med enhver forstærker eller ethvert system kan ikke forudsættes.",
+   "summary": "SONYUBPX700KBX leverer alsidig og pålidelig afspilning af CD, DVD, Blu-ray, 4K Blu-ray og SACD med effektiv opskalering samt flot billede og lyd. Det kompakte, lette design og den enkle betjening gør afspilleren nem at integrere i hjemmet. En smule plast i konstruktionen og et rapporteret forbindelsesproblem dæmper en ellers varm, punchy og medrivende helhedsoplevelse.",
    "headlines": {
-    "plays a wide range of discs with strong audio and video": {
-     "sentimentAnalysis": "Afspilleren roses for pålideligt at håndtere mange diskformater og levere god lyd- og billedkvalitet.",
-     "simpleTitle": "Afspiller mange diskformater med stærk lyd og billedkvalitet",
+    "versatile playback with strong picture and sound": {
+     "sentimentAnalysis": "Afspilleren roses for pålideligt at håndtere flere diskformater og levere god lyd- og billedkvalitet.",
+     "simpleTitle": "Alsidig afspilning med flot billede og lyd",
      "bias": "positive",
      "key": "playback",
-     "groupId": "82dc1ceb-e50c-409c-8eca-c8c011905d99"
+     "groupId": "f4163675-a61a-49bb-aa72-da6c5fba5e9b"
     },
-    "compact and lightweight format": {
-     "sentimentAnalysis": "Den lille størrelse og lette konstruktion opfattes gennemgående som praktisk og bekvem.",
-     "simpleTitle": "Kompakt og let format",
+    "compact and easy to use": {
+     "sentimentAnalysis": "Det kompakte format og den nemme betjening fremhæves som praktiske fordele i hverdagen.",
+     "simpleTitle": "Kompakt og nem at bruge",
      "bias": "positive",
      "key": "design",
-     "groupId": "ba81b680-9f21-4461-832d-4a4befbe39fe"
+     "groupId": "c2008582-cf6c-4584-afac-2c41010026f9"
     }
    },
    "grouping": {
-    "82dc1ceb-e50c-409c-8eca-c8c011905d99": {
+    "f4163675-a61a-49bb-aa72-da6c5fba5e9b": {
      "title": "Afspilningskvalitet",
-     "id": "82dc1ceb-e50c-409c-8eca-c8c011905d99",
+     "id": "f4163675-a61a-49bb-aa72-da6c5fba5e9b",
      "references": [
       "0d65d8cf-14e7-49d7-a454-193a4110f85e",
       "53e3724d-fcd3-429b-9e6f-ea1dc4d0990c",
       "63096d6a-e45f-4564-b9d4-b2f1c5354411"
      ]
     },
-    "ba81b680-9f21-4461-832d-4a4befbe39fe": {
-     "title": "Størrelse og design",
-     "id": "ba81b680-9f21-4461-832d-4a4befbe39fe",
+    "c2008582-cf6c-4584-afac-2c41010026f9": {
+     "title": "Design og størrelse",
+     "id": "c2008582-cf6c-4584-afac-2c41010026f9",
      "references": [
       "ddf99974-2c51-463e-b67d-5d78212c30f4",
       "28de0b43-4742-4039-9767-6a30a201da75",
@@ -329,15 +328,15 @@
      ]
     }
    },
-   "rating": 4.52941176470588,
-   "count": 17,
+   "rating": 4.57894736842105,
+   "count": 19,
    "reviewCount": 8,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 13
+    "5": 15
    }
   },
   "brandName": "Sony",

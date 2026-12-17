@@ -329,11 +329,12 @@
      "productCode": "SONYK50XR75M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 14. december",
-     "deliveryDate": "2026-12-14T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -614,11 +615,12 @@
      "productCode": "SONYK55XR75M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 11. december",
-     "deliveryDate": "2026-12-11T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -902,7 +904,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -1187,11 +1189,12 @@
      "productCode": "SONYK75XR75M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 16. januar",
-     "deliveryDate": "2027-01-16T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -1253,13 +1256,14 @@
     "productCode": "SONYK85XR75M2",
     "ean": "4548736178250",
     "priceDetails": {
-     "priceValueId": 1152083,
+     "priceValueId": 1348744,
      "price": 29999,
      "priceFormatted": "29.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 29999
+     "unitPrice": 29999,
+     "unitPriceBefore": 21999
     },
     "techSpecs": [
      {
@@ -1475,11 +1479,12 @@
      "productCode": "SONYK85XR75M2"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 5,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -1762,8 +1767,8 @@
      "productCode": "SONYK98XR75M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 14. december",
-     "deliveryDate": "2026-12-14T00:00:00Z",
+     "description": "Forventes på lager torsdag den 24. december",
+     "deliveryDate": "2026-12-24T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
      "inventoryStatusType": "notInStockAtpDate"
@@ -1853,14 +1858,14 @@
   "displayBookDemo": true,
   "reviews": {
    "rating": 5,
-   "count": 6,
+   "count": 7,
    "reviewCount": 4,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 6
+    "5": 7
    }
   },
   "brandName": "Sony",

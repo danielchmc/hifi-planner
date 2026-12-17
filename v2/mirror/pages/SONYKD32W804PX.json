@@ -27,7 +27,7 @@
    "f4d0adc0-8a18-4059-8d62-11f6c3fc5318",
    "312c593b-328d-4d58-9500-3e60121024fe"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 263910,
@@ -55,12 +55,12 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "SAMTQXQ5F",
     "SONYKXR5B",
     "SONYKXR8B",
-    "SONYKXR82B",
     "SONYKXR9B",
-    "SONYKXR77A"
+    "SONYKXR77A",
+    "SAMTQXQ5F",
+    "SONYKXR82B"
    ],
    "isOutlet": "false"
   },
@@ -315,10 +315,11 @@
      "productCode": "SONYKD32W804P"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 10. december",
-     "deliveryDate": "2026-12-10T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 21,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
