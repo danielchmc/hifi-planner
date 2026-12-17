@@ -77,6 +77,24 @@
   },
   "techSpecs": [
    {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "LFE"
+     },
+     {
+      "term": "Lydindgang",
+      "value": "HDMI, Optisk, Analog RCA, Pladespiller"
+     },
+     {
+      "term": "Trådløs overførsel",
+      "value": "Bluetooth-indgang"
+     }
+    ]
+   },
+   {
     "index": 10,
     "title": "Ydelse",
     "content": [
@@ -119,24 +137,6 @@
      {
       "term": "Brugsscenarier",
       "value": "TV, Pladespiller, Subwoofer"
-     }
-    ]
-   },
-   {
-    "index": 9,
-    "title": "Tilslutninger",
-    "content": [
-     {
-      "term": "Lydudgang",
-      "value": "LFE"
-     },
-     {
-      "term": "Lydindgang",
-      "value": "HDMI, Optisk, Analog RCA, Pladespiller"
-     },
-     {
-      "term": "Trådløs overførsel",
-      "value": "Bluetooth-indgang"
      }
     ]
    },
@@ -251,7 +251,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 59,
+     "availableQuantity": 55,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -368,7 +368,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 51,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -517,7 +517,7 @@
     "url": "/argfortea55mk2-argmalmosub10/"
    },
    {
-    "modelType": "Højtalersystem",
+    "modelType": "Gulvhøjtaler – Aktive",
     "price": {
      "price": 11498,
      "priceFormatted": "11.498,-",
@@ -532,7 +532,7 @@
     "url": "/argfortea55mk2-argmalmosub8/"
    },
    {
-    "modelType": "Højtalersystem",
+    "modelType": "Gulvhøjtaler – Aktive",
     "price": {
      "price": 10498,
      "priceFormatted": "10.498,-",
@@ -549,53 +549,65 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGON FORTE A55 MK2 får stor ros for varm, klar og detaljeret lyd, et stærkt stereoperspektiv, en kontant bas og imponerende lydstyrke uden forvrængning. Det elegante design, den enkle betjening som aktive højttalere og det fremragende pris-ydelsesforhold gør dem til en overbevisende opgradering fra soundbars og traditionelle anlæg. Nogle lyttere ønsker mere dybbas eller tilføjer en subwoofer, mens fjernbetjening, kildeskift, parring og manglende tonekontrol lejlighedsvis begrænser brugervenligheden.",
+   "summary": "Argon FORTE A55 MK2 leverer varm, klar og slagkraftig lyd med imponerende dybde, detaljer og stereoseparation til prisen. Kraftig bas, et stort lydbillede og ren gengivelse gør musik og tv meget medrivende, mens det aktive design gør en separat forstærker overflødig. Det elegante design og den enkle tilslutning øger attraktiviteten, selv om nogle brugere oplever en svag eller langsom fjernbetjening, lejlighedsvise forbindelsesproblemer og savner dybere bas eller tonekontrol.",
    "headlines": {
-    "powerful bass, though some want deeper low end": {
-     "sentimentAnalysis": "Bassen beskrives ofte som kontant, dyb og fyldig, men basorienterede lyttere tilføjer nogle gange en subwoofer eller savner de dybeste frekvenser.",
-     "simpleTitle": "Kraftig bas, men nogle ønsker mere dybbas",
-     "bias": "meh",
-     "key": "sound",
-     "groupId": "40ed4b39-31dc-4b19-9854-0f010712fc51"
-    },
-    "remote and connection issues affect convenience": {
-     "sentimentAnalysis": "Flere anmeldelser nævner langsom eller svag fjernbetjening, lejlighedsvise udfald, ustabil parring eller kildeskift samt ekstra arbejde ved opsætning til tv.",
-     "simpleTitle": "Fjernbetjening og forbindelser begrænser komforten",
+    "remote and connection control can be unreliable": {
+     "sentimentAnalysis": "Flere anmeldelser nævner langsom eller svag fjernbetjening, problemer med parring og lejlighedsvise forbindelsesproblemer med kilder eller tv.",
+     "simpleTitle": "Fjernbetjening og forbindelser kan være ustabile",
      "bias": "negative",
      "key": "usability",
-     "groupId": "e49921e6-ec8e-4ced-a879-2b36a0c0cbd3"
+     "groupId": "a668046e-7484-4e47-bcf5-62046ba6dc94"
     },
-    "clear, detailed and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående den rene, varme, afbalancerede og detaljerede gengivelse med overbevisende stereodybde til musik og tv.",
-     "simpleTitle": "Klar, detaljeret og medrivende lyd",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den rene, detaljerede og afbalancerede gengivelse, den gode separation og det store lydbillede.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "40ed4b39-31dc-4b19-9854-0f010712fc51"
+     "groupId": "abd1a679-927d-430d-a9f3-b52878c2a7eb"
     },
-    "elegant furniture-like design": {
-     "sentimentAnalysis": "Højttalerne roses gentagne gange for et stilfuldt, elegant og møbellignende udtryk, der får omfattende lydudstyr til at passe flot ind i hjemmet.",
-     "simpleTitle": "Elegant møbellignende design",
+    "powerful bass and immersive impact": {
+     "sentimentAnalysis": "Mange anmeldelser beskriver dyb og slagkraftig bas, høj lydstyrke og ren gengivelse uden forvrængning.",
+     "simpleTitle": "Kraftig bas og medrivende lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "abd1a679-927d-430d-a9f3-b52878c2a7eb"
+    },
+    "elegant, furniture-like design": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver gennemgående den elegante finish, det flotte udseende og den naturlige integration i boligen.",
+     "simpleTitle": "Elegant, møbellignende design",
      "bias": "positive",
      "key": "design",
-     "groupId": "b6c3ceb8-dbb8-4145-9c40-71b24ef14008"
+     "groupId": "9d10c734-5f12-46ec-9914-018f1132c046"
     },
-    "simple active-speaker setup": {
-     "sentimentAnalysis": "Den indbyggede forstærkning, de enkle tilslutninger og plug-and-play-betjeningen opleves som store fordele, fordi en separat forstærker ikke er nødvendig.",
-     "simpleTitle": "Enkel opsætning som aktive højttalere",
+    "simple active setup without an amplifier": {
+     "sentimentAnalysis": "Ejerne sætter pris på plug-and-play-betjeningen, de moderne tilslutninger og bekvemmeligheden ved indbygget forstærkning.",
+     "simpleTitle": "Enkel aktiv opsætning uden forstærker",
      "bias": "positive",
      "key": "usability",
-     "groupId": "e49921e6-ec8e-4ced-a879-2b36a0c0cbd3"
+     "groupId": "a668046e-7484-4e47-bcf5-62046ba6dc94"
+    },
+    "exceptional value for the price": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gentagne gange højttalerne som usædvanligt kapable og konkurrencedygtige til prisen.",
+     "simpleTitle": "Fremragende værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "92ce8c7f-f96f-48e6-bbf0-4cb6a732ccf3"
+    },
+    "a subwoofer can add deeper bass": {
+     "sentimentAnalysis": "En del anmeldelser oplever, at den dybeste bas mangler, og anbefaler en subwoofer for en fyldigere bas.",
+     "simpleTitle": "En subwoofer kan give dybere bas",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "abd1a679-927d-430d-a9f3-b52878c2a7eb"
     }
    },
    "grouping": {
-    "40ed4b39-31dc-4b19-9854-0f010712fc51": {
+    "abd1a679-927d-430d-a9f3-b52878c2a7eb": {
      "title": "Lydkvalitet",
-     "id": "40ed4b39-31dc-4b19-9854-0f010712fc51",
+     "id": "abd1a679-927d-430d-a9f3-b52878c2a7eb",
      "references": [
       "35026f55-0b56-4e46-a416-40cd593cbe7a",
-      "57573aab-ff1b-4367-a770-16368b3d49f4",
       "aa9daaba-963d-4db2-80f5-29bb18a23cef",
-      "a360715a-6970-4a51-a5c7-5604fb367752",
       "49a99b7f-82e0-41b0-b603-4196e7861b00",
       "87d71e2a-d86d-4b28-a4e6-4246432074ee",
       "8d82a4ba-1b8d-4a63-bc04-552794daecad",
@@ -615,7 +627,6 @@
       "255b4f6c-ed03-4b86-8ca4-eac544832671",
       "63675eb8-db38-44e4-b55c-030b8f59d24a",
       "0b7c310f-2cea-480d-bc40-675d88b17496",
-      "bbfbd2dd-51b7-4d0d-ac4a-98812c7d1c93",
       "584a2ac3-2270-451c-aacf-967da235a76a",
       "1c09d81c-b27b-4524-a7dc-8f50c2f044f5",
       "e38ed2a8-7e84-48a3-adbe-01e0e1d12496",
@@ -627,7 +638,6 @@
       "58b78d68-0e91-4e80-88c4-975331d96524",
       "6c429659-7493-464a-81a5-fa20ac169c34",
       "ffbabd22-373c-4802-bf40-ee778210eb8e",
-      "bdfd94cd-996f-4e19-aeb9-27eed256eddd",
       "b9e7aaf7-42c6-4b16-aa25-030d90ad91ba",
       "53ade8f3-f81e-474a-882d-d58868bd9883",
       "54d704fd-16ad-4306-b3d5-3bf5e51aa3f5",
@@ -640,7 +650,6 @@
       "5120ba4c-641d-4692-a3d0-7b2004a16db1",
       "c1fa264b-594b-4ee7-8dc4-078c178b4e4a",
       "67c00f89-cace-4e12-9844-ce0f3511e62d",
-      "3cefed34-37ce-43a5-bd48-deb190e1b82b",
       "f2a2d1d8-f368-4785-a4c7-c2f1270c6b61",
       "379bc579-89f0-4212-8ad3-7e1e2c2dee33",
       "cea2205d-c15c-43cb-8471-0279b27fc0b8",
@@ -653,12 +662,8 @@
       "2e2c654a-256b-4df9-bdb5-a35d7ba4c541",
       "c08fc8fc-87ec-4e46-a34a-da451a165251",
       "d68e2c50-45df-4ee8-a35c-8440e8a420cf",
-      "2ff99fd3-8048-4b84-b3b8-69cf7ecfe264",
       "e26ccf33-aadf-4c0f-9913-cf077429f3f1",
-      "0bbbf679-875e-48cb-91e1-7b37ec5b4336",
       "63b5662f-74e3-40f2-819e-2498e4a588c9",
-      "b596d534-79a0-45a5-a3ef-bb4e68e4b6ad",
-      "36c496a5-e25d-4bf9-bf7f-474afecdafbe",
       "7dd582ef-41f5-42ca-9914-86e16d069835",
       "b84b2cb0-672e-4a5d-aaf3-108eeb8b4b94",
       "fc5dbb1d-991f-41d1-af32-b0edba5a851a",
@@ -669,7 +674,6 @@
       "9c27b54a-0017-4a75-bb18-b04397e88894",
       "861cc881-e76a-4487-a24e-4162d7091dbd",
       "324758b6-036b-4fcc-a8ec-df11bb587dee",
-      "aa546168-8246-4f1c-b4a4-83ce1969ded4",
       "06066735-b78c-45c7-b0e7-1705fd67b4e6",
       "414bac91-ea0d-4ac5-a86d-3447920be5d8",
       "ace3bdf1-6a67-44db-b0fc-d2d49c091316",
@@ -677,35 +681,40 @@
       "74a7481d-e082-4239-bc2b-3b2bd3ba7381"
      ]
     },
-    "e49921e6-ec8e-4ced-a879-2b36a0c0cbd3": {
-     "title": "Opsætning og betjening",
-     "id": "e49921e6-ec8e-4ced-a879-2b36a0c0cbd3",
+    "a668046e-7484-4e47-bcf5-62046ba6dc94": {
+     "title": "Opsætning og tilslutning",
+     "id": "a668046e-7484-4e47-bcf5-62046ba6dc94",
      "references": [
       "57573aab-ff1b-4367-a770-16368b3d49f4",
+      "9009050f-361f-4bce-af1a-f0d6407f7059",
+      "e360ee97-2bcc-44c6-918d-8448efbefe30",
       "255b4f6c-ed03-4b86-8ca4-eac544832671",
       "63675eb8-db38-44e4-b55c-030b8f59d24a",
-      "9009050f-361f-4bce-af1a-f0d6407f7059",
-      "b9e7aaf7-42c6-4b16-aa25-030d90ad91ba",
-      "3cefed34-37ce-43a5-bd48-deb190e1b82b",
+      "8dbc24cd-c707-44a2-8bcc-04bd1aa816c4",
       "f2a2d1d8-f368-4785-a4c7-c2f1270c6b61",
-      "53d7298d-d358-4a8f-a149-6fdc3e033987",
+      "b9e7aaf7-42c6-4b16-aa25-030d90ad91ba",
+      "54d704fd-16ad-4306-b3d5-3bf5e51aa3f5",
       "0bbbf679-875e-48cb-91e1-7b37ec5b4336",
-      "b84b2cb0-672e-4a5d-aaf3-108eeb8b4b94",
+      "2ff99fd3-8048-4b84-b3b8-69cf7ecfe264",
+      "53d7298d-d358-4a8f-a149-6fdc3e033987",
+      "aa546168-8246-4f1c-b4a4-83ce1969ded4",
+      "ef3a1eaf-5529-4191-8461-ab24b6560cd4",
       "fc5dbb1d-991f-41d1-af32-b0edba5a851a",
+      "e7637d19-83c9-4af9-8047-9956800d727f",
       "227f0c87-4144-4d18-ad29-96de9b5fc1b9",
       "861cc881-e76a-4487-a24e-4162d7091dbd",
-      "aa546168-8246-4f1c-b4a4-83ce1969ded4",
       "06066735-b78c-45c7-b0e7-1705fd67b4e6",
       "414bac91-ea0d-4ac5-a86d-3447920be5d8"
      ]
     },
-    "b6c3ceb8-dbb8-4145-9c40-71b24ef14008": {
-     "title": "Design og byggekvalitet",
-     "id": "b6c3ceb8-dbb8-4145-9c40-71b24ef14008",
+    "9d10c734-5f12-46ec-9914-018f1132c046": {
+     "title": "Design",
+     "id": "9d10c734-5f12-46ec-9914-018f1132c046",
      "references": [
-      "a360715a-6970-4a51-a5c7-5604fb367752",
       "57573aab-ff1b-4367-a770-16368b3d49f4",
-      "0e8f96b3-e2bb-465a-babf-e1e05c52be70",
+      "a360715a-6970-4a51-a5c7-5604fb367752",
+      "d3804f72-7d02-41bf-ad6d-f8abb3c38f0e",
+      "6b778a3b-4728-48de-8e4c-e7ef6f63b162",
       "3104b234-2de7-4635-b2b5-11b6759b3c77",
       "8dbc24cd-c707-44a2-8bcc-04bd1aa816c4",
       "f2a2d1d8-f368-4785-a4c7-c2f1270c6b61",
@@ -714,22 +723,38 @@
       "0dd1d983-4367-4df3-bd6d-969d39c27c6a",
       "ef3a1eaf-5529-4191-8461-ab24b6560cd4",
       "0bbbf679-875e-48cb-91e1-7b37ec5b4336",
-      "e7637d19-83c9-4af9-8047-9956800d727f",
       "b84b2cb0-672e-4a5d-aaf3-108eeb8b4b94",
+      "e7637d19-83c9-4af9-8047-9956800d727f",
       "9c27b54a-0017-4a75-bb18-b04397e88894",
+      "74a7481d-e082-4239-bc2b-3b2bd3ba7381"
+     ]
+    },
+    "92ce8c7f-f96f-48e6-bbf0-4cb6a732ccf3": {
+     "title": "Værdi for pengene",
+     "id": "92ce8c7f-f96f-48e6-bbf0-4cb6a732ccf3",
+     "references": [
+      "0b7c310f-2cea-480d-bc40-675d88b17496",
+      "63675eb8-db38-44e4-b55c-030b8f59d24a",
+      "c4d0c941-7f83-4b57-afcd-95a1be2501a6",
+      "485a26c7-b7a1-4c3e-8359-d42dd79b38dd",
+      "5120ba4c-641d-4692-a3d0-7b2004a16db1",
+      "67c00f89-cace-4e12-9844-ce0f3511e62d",
+      "ffbabd22-373c-4802-bf40-ee778210eb8e",
+      "36c496a5-e25d-4bf9-bf7f-474afecdafbe",
+      "d893ee4d-f1ca-4c8e-9e34-9be871066305",
       "74a7481d-e082-4239-bc2b-3b2bd3ba7381"
      ]
     }
    },
-   "rating": 4.74025974025974,
-   "count": 154,
-   "reviewCount": 90,
+   "rating": 4.74193548387097,
+   "count": 155,
+   "reviewCount": 91,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 4,
     "4": 25,
-    "5": 123
+    "5": 124
    }
   },
   "brandName": "Argon Audio",

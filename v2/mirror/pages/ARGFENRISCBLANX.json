@@ -112,7 +112,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 99,
+     "availableQuantity": 89,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -191,8 +191,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
-     "availableQuantity": 186,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 120,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -272,7 +272,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 91,
+     "availableQuantity": 76,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -294,82 +294,83 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGFENRISCBLANX får ros for solid kvalitet, klar lyd og pålidelig kabelydelse. Valgfrie kabellængder giver praktisk fleksibilitet, mens hurtig levering og god service styrker helhedsoplevelsen. Varm, fyldig lyd og enkel betjening gør produktet særligt attraktivt til prisen.",
+   "summary": "Et vellavet og praktisk kabel med klar, behagelig lyd, nyttige længdemuligheder samt hurtig levering til en fair pris. Den enkle betjening og pålidelige kvalitet gør produktet til en oplagt anbefaling til hverdagsbrug. Varm, fyldig lyd og fleksible kabellængder kombinerer bekvemmelighed og ydeevne på overbevisende vis.",
    "headlines": {
-    "solid overall quality": {
-     "sentimentAnalysis": "Anmeldelserne beskriver kablet som af høj kvalitet, pålideligt og fuldt ud som forventet.",
-     "simpleTitle": "Solid kvalitet",
-     "bias": "positive",
-     "key": "quality",
-     "groupId": "f5c06576-89bd-4818-bfdc-95bfaca77edc"
-    },
-    "fast, helpful service": {
-     "sentimentAnalysis": "Service og ordrebehandling roses for at være hurtig, professionel og tilfredsstillende.",
-     "simpleTitle": "Hurtig og hjælpsom service",
-     "bias": "positive",
-     "key": "service-delivery",
-     "groupId": "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8"
-    },
-    "flexible cable lengths": {
-     "sentimentAnalysis": "Muligheden for at vælge eller bruge et længere kabel opfattes som praktisk og bekvem.",
-     "simpleTitle": "Fleksible kabellængder",
+    "useful length options": {
+     "sentimentAnalysis": "De tilgængelige lange kabler bliver rost som praktiske, og seks meter fremhæves som særligt nyttige.",
+     "simpleTitle": "Nyttige længdemuligheder",
      "bias": "positive",
      "key": "cable-length",
-     "groupId": "c5ef6337-67da-4e6d-a731-6f733b048be9"
+     "groupId": "46c52b11-f074-4b56-99a4-77b09856e5d7"
+    },
+    "good overall quality": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som værende af god kvalitet, pålideligt og fuldt ud i overensstemmelse med forventningerne.",
+     "simpleTitle": "God samlet kvalitet",
+     "bias": "positive",
+     "key": "build-quality",
+     "groupId": "5aa89b07-2f88-4d11-81c1-9f4dc9542a03"
+    },
+    "fast, well-regarded service": {
+     "sentimentAnalysis": "Service og levering får positiv feedback, herunder hurtig levering, personlig rådgivning og aftalt pris.",
+     "simpleTitle": "Hurtig og værdsat service",
+     "bias": "positive",
+     "key": "delivery-service",
+     "groupId": "49dce765-edf2-4ca6-8bda-f6d402bfb6fe"
     },
     "clear, enjoyable sound": {
-     "sentimentAnalysis": "Lyden vurderes som god til prisen, og højttalerne leverer en behagelig lyd.",
+     "sentimentAnalysis": "Lyden vurderes som god til prisen, og de tilsluttede højttalere beskrives også som vellydende.",
      "simpleTitle": "Klar og behagelig lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "3ee05526-e354-41a4-b18e-72ead58a410a"
+     "key": "sound-operation",
+     "groupId": "13ca351c-491c-4bb9-a4d4-76c199b9e33b"
     }
    },
    "grouping": {
-    "f5c06576-89bd-4818-bfdc-95bfaca77edc": {
+    "46c52b11-f074-4b56-99a4-77b09856e5d7": {
+     "title": "Kabellængde",
+     "id": "46c52b11-f074-4b56-99a4-77b09856e5d7",
+     "references": [
+      "f0688693-d193-4ba8-a99b-1abb8394b246",
+      "09a3f0e3-1626-414d-8af9-946a18c9ffa0",
+      "befc6eab-0e85-4f4a-a2b1-f78a19c01d02"
+     ]
+    },
+    "5aa89b07-2f88-4d11-81c1-9f4dc9542a03": {
      "title": "Byggekvalitet",
-     "id": "f5c06576-89bd-4818-bfdc-95bfaca77edc",
+     "id": "5aa89b07-2f88-4d11-81c1-9f4dc9542a03",
      "references": [
       "d7b04f80-6ea2-45a1-936b-c6f6bdb1563a",
       "bd14ed95-0faf-418e-a4d7-85849e9cd8a6",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
      ]
     },
-    "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8": {
-     "title": "Service og levering",
-     "id": "0b4d8a51-83df-498f-9f2c-bbd8a0706bd8",
+    "49dce765-edf2-4ca6-8bda-f6d402bfb6fe": {
+     "title": "Levering og service",
+     "id": "49dce765-edf2-4ca6-8bda-f6d402bfb6fe",
      "references": [
       "8562431f-f54f-40b5-9834-441a9f5692ba",
       "a664b35c-3141-4e55-bad7-3e662664c855",
       "0345d05f-5be2-41b4-a5c6-9e0048dca510"
      ]
     },
-    "c5ef6337-67da-4e6d-a731-6f733b048be9": {
-     "title": "Kabellængde",
-     "id": "c5ef6337-67da-4e6d-a731-6f733b048be9",
-     "references": [
-      "09a3f0e3-1626-414d-8af9-946a18c9ffa0",
-      "befc6eab-0e85-4f4a-a2b1-f78a19c01d02"
-     ]
-    },
-    "3ee05526-e354-41a4-b18e-72ead58a410a": {
-     "title": "Lydkvalitet",
-     "id": "3ee05526-e354-41a4-b18e-72ead58a410a",
+    "13ca351c-491c-4bb9-a4d4-76c199b9e33b": {
+     "title": "Lyd og betjening",
+     "id": "13ca351c-491c-4bb9-a4d4-76c199b9e33b",
      "references": [
       "9fe20440-8d1f-4dff-b5f8-cfac724335d1",
       "8cdbed69-051a-4467-a37c-6eb55c17b569"
      ]
     }
    },
-   "rating": 4.94444444444444,
-   "count": 36,
-   "reviewCount": 10,
+   "rating": 4.94736842105263,
+   "count": 38,
+   "reviewCount": 11,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 34
+    "5": 36
    }
   },
   "brandName": "Argon Audio",
