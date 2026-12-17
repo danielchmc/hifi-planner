@@ -45,9 +45,9 @@
     "ESSPSUSBAC65WX",
     "ESSCL1USBCCX",
     "IMGPAST164SWX",
-    "SOUNDMIXSTRAPX",
     "ESSPSUSBACX",
-    "SOUNDLIGHTBOKS"
+    "SOUNDLIGHTBOKS",
+    "SOUNDMIXSTRAPX"
    ],
    "isOutlet": "false"
   },
@@ -66,6 +66,15 @@
   },
   "techSpecs": [
    {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Maksimalt lydtryk: 121 dB\nBatteritid mellem/max volumen: op til 40 timer / op til 8 timer\nStøv- og vandafvisende (IP65)\nVolumenknap med LED-lys\nDedikeret Soundboks Companion-app med EQ, personlig lydprofil m.m.\n2 x 72 watt Klasse D forstærkere (målemetode ikke angivet) \nBas/mellemtone: 10” \nDiskant: 1,2” hornladet softdome\nMulighed for trådløs TeamUp-forbindelse (SOUNDBOKS 4 / Go / Mix, op til 5 højtalere i alt)\nMulighed for montering af højtalerstander Ø 3,5 cm\nKabinet i ABS/polykarbonat med stødabsorberende hjørner i silikone \nGenopladeligt USB-C batteri medfølger \nKan oplades samtidig med afspilning \nEkstra batteri og meget andet tilbehør kan købes separat \nBattery Management System (BMS) \nFirmware-opdatering via Soundboks app\nStøv- og vandafvisende \nUdskiftelig frontgrill i metal"
+     }
+    ]
+   },
+   {
     "index": 9,
     "title": "Tilslutninger",
     "content": [
@@ -76,15 +85,6 @@
      {
       "term": "Trådløs overførsel",
       "value": "Bluetooth-udgang"
-     }
-    ]
-   },
-   {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Maksimalt lydtryk: 121 dB\nBatteritid mellem/max volumen: op til 40 timer / op til 8 timer\nStøv- og vandafvisende (IP65)\nVolumenknap med LED-lys\nDedikeret Soundboks Companion-app med EQ, personlig lydprofil m.m.\n2 x 72 watt Klasse D forstærkere (målemetode ikke angivet) \nBas/mellemtone: 10” \nDiskant: 1,2” hornladet softdome\nMulighed for trådløs TeamUp-forbindelse (SOUNDBOKS 4 / Go / Mix, op til 5 højtalere i alt)\nMulighed for montering af højtalerstander Ø 3,5 cm\nKabinet i ABS/polykarbonat med stødabsorberende hjørner i silikone \nGenopladeligt USB-C batteri medfølger \nKan oplades samtidig med afspilning \nEkstra batteri og meget andet tilbehør kan købes separat \nBattery Management System (BMS) \nFirmware-opdatering via Soundboks app\nStøv- og vandafvisende \nUdskiftelig frontgrill i metal"
      }
     ]
    },
@@ -185,13 +185,14 @@
     "productCode": "SOUNDBOKSMIXBK",
     "ean": "5714295005095",
     "priceDetails": {
-     "priceValueId": 1216182,
+     "priceValueId": 1349020,
      "price": 5299,
      "priceFormatted": "5.299,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 5299
+     "unitPrice": 5299,
+     "unitPriceBefore": 3999
     },
     "techSpecs": [
      {
@@ -231,7 +232,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 62,
+     "availableQuantity": 68,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -298,8 +299,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 499,
-       "unitPriceBefore": 399
+       "unitPrice": 499
       },
       "url": "/soundboks-charger-usb-c-stroemforsyning/soundchargerusbc1/",
       "imageUrl": "https://images.hifiklubben.com/image/613fa50c-a8bf-45a1-bd88-73da96da506a",
@@ -428,45 +428,47 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDBOKS MIX leverer varm, slagkraftig og bemærkelsesværdigt balanceret lyd i et kompakt og meget transportabelt format. Kraftig bas, klare høje toner og fleksible EQ-indstillinger skaber en medrivende oplevelse til fester, udendørs brug og forskellige musikgenrer. Den lange batteritid og nemme betjening gør den endnu mere attraktiv, mens manglen på WiFi eller AirPlay er den væsentligste nævnte begrænsning.",
+   "summary": "SOUNDBOKS MIX leverer varm, slagkraftig og imponerende velafbalanceret lyd med en høj lydstyrke i det kompakte format. Kraftig bas, klare diskanter og en medrivende festkarakter gør højttaleren særdeles underholdende, mens det lave vægt og den lange batteritid giver fremragende mobilitet. Det kompakte kabinet kan ikke levere den dybeste bas fra de større Soundboks-modeller, og manglen på WiFi eller AirPlay er en tydelig begrænsning.",
    "headlines": {
     "powerful, balanced sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den kraftfulde gengivelse, klare høje toner, dybe bas og den generelt balancerede lyd.",
-     "simpleTitle": "Kraftfuld, balanceret lyd",
+     "sentimentAnalysis": "Anmeldelserne roser kombinationen af høj effekt samt rene diskanttoner, mellemtoner og bas, som giver en afbalanceret lyd på tværs af genrer og lydindstillinger.",
+     "simpleTitle": "Kraftfuld, afbalanceret lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+     "groupId": "f082bb40-61a4-4cef-8d85-d5b0ce4ae470"
     },
-    "compact and easy to carry": {
-     "sentimentAnalysis": "Det mindre format og den lave vægt gør højttaleren væsentligt lettere at transportere end større Soundboks-modeller.",
-     "simpleTitle": "Kompakt og nem at bære",
+    "easy to carry": {
+     "sentimentAnalysis": "Det lettere og mere kompakte design værdsættes gentagne gange, fordi det gør transport til fester, stranden og andre steder nemmere.",
+     "simpleTitle": "Nem at bære",
      "bias": "positive",
      "key": "portability",
-     "groupId": "99be0aa6-e114-432c-8bea-7ccea0f86253"
+     "groupId": "a68002f2-9cc5-4c7d-81ad-55cb1cfe541a"
     },
-    "customizable sound for different genres": {
-     "sentimentAnalysis": "Equalizer og flere presets gør det muligt at tilpasse lyden til genrer samt indendørs eller udendørs lytning.",
-     "simpleTitle": "Tilpasselig lyd til forskellige genrer",
+    "surprisingly deep, punchy bass": {
+     "sentimentAnalysis": "Den kompakte højttaler roses for sin overraskende dybe og kraftfulde bas, især med Bass+-indstillingen.",
+     "simpleTitle": "Overraskende dyb, slagkraftig bas",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "450ffeb8-381c-4495-ba4b-29a4cb2b105a"
+     "groupId": "f082bb40-61a4-4cef-8d85-d5b0ce4ae470"
     },
-    "long-lasting battery": {
-     "sentimentAnalysis": "Den lange batteritid understøtter langvarig brug og gør højttaleren velegnet til fester og udendørs aktiviteter.",
+    "long battery life": {
+     "sentimentAnalysis": "Højttaleren roses for at holde længe på én opladning, hvilket understøtter lang tids lytning og arrangementer.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery-life",
-     "groupId": "2b47b949-ea28-4259-9abc-6eca9d47ceb4"
+     "groupId": "0179a12a-a3c5-4bc0-9104-6a8f04079b43"
     }
    },
    "grouping": {
-    "450ffeb8-381c-4495-ba4b-29a4cb2b105a": {
+    "f082bb40-61a4-4cef-8d85-d5b0ce4ae470": {
      "title": "Lydkvalitet",
-     "id": "450ffeb8-381c-4495-ba4b-29a4cb2b105a",
+     "id": "f082bb40-61a4-4cef-8d85-d5b0ce4ae470",
      "references": [
       "15f38738-f6f0-4460-9aaa-0d23c8979025",
+      "26f775dc-a1ed-4ac5-979b-b485a7b56d13",
       "6019fa02-9852-430e-bc40-5525fde404fe",
       "eebf791f-1304-4887-9bef-111fbf8ac8c7",
+      "86a6ba9d-6606-4953-99eb-1c8a529075b7",
       "d150432a-b059-4270-9a2a-5ec8ce68f1e9",
       "204600c7-c4b8-43aa-ad0e-f2fb80195202",
       "7efd3c44-c8d1-47b0-b94b-7bca58749586",
@@ -476,18 +478,18 @@
       "bf3532ad-5274-4af1-a1c7-739e604ba60a"
      ]
     },
-    "99be0aa6-e114-432c-8bea-7ccea0f86253": {
-     "title": "Transportabilitet",
-     "id": "99be0aa6-e114-432c-8bea-7ccea0f86253",
+    "a68002f2-9cc5-4c7d-81ad-55cb1cfe541a": {
+     "title": "Mobilitet",
+     "id": "a68002f2-9cc5-4c7d-81ad-55cb1cfe541a",
      "references": [
       "eebf791f-1304-4887-9bef-111fbf8ac8c7",
       "86a6ba9d-6606-4953-99eb-1c8a529075b7",
       "bf3532ad-5274-4af1-a1c7-739e604ba60a"
      ]
     },
-    "2b47b949-ea28-4259-9abc-6eca9d47ceb4": {
+    "0179a12a-a3c5-4bc0-9104-6a8f04079b43": {
      "title": "Batteritid",
-     "id": "2b47b949-ea28-4259-9abc-6eca9d47ceb4",
+     "id": "0179a12a-a3c5-4bc0-9104-6a8f04079b43",
      "references": [
       "86a6ba9d-6606-4953-99eb-1c8a529075b7",
       "82ee8401-f34b-4cc7-9317-84159cb92571"

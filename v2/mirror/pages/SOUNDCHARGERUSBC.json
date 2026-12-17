@@ -70,13 +70,14 @@
     "productCode": "SOUNDCHARGERUSBC1",
     "ean": "5714295004654",
     "priceDetails": {
-     "priceValueId": 1189946,
+     "priceValueId": 1349029,
      "price": 499,
      "priceFormatted": "499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 499
+     "unitPrice": 499,
+     "unitPriceBefore": 399
     },
     "techSpecs": [
      {
@@ -112,7 +113,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 77,
+     "availableQuantity": 232,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -143,8 +144,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 1499,
-       "unitPriceBefore": 1199
+       "unitPrice": 1499
       },
       "url": "/soundboks-battery-usb-c-batteri/soundbatteryboks4/",
       "imageUrl": "https://images.hifiklubben.com/image/82e215d3-d4fd-44ee-ac52-f528e639f285",
@@ -191,56 +191,54 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDCHARGERUSBC leverer varm og kraftfuld opladning, imponerende hurtig batteriopladning og stabil drift i hverdagen. Opladeren føles smidig og effektiv, passer naturligt ind i daglig brug og giver god værdi for pengene. En følsom USB-C-forbindelse og en relativt høj pris giver enkelte forbehold, men den enkle og tilfredsstillende opladningsoplevelse består.",
+   "summary": "SOUNDCHARGERUSBC leverer hurtig og pålidelig opladning og klarer den vigtigste opgave med imponerende effektivitet. Opladeren føles praktisk og driftssikker med en varm og kraftfuld energi, der gør den daglige opladning behageligt ubesværet. Et følsomt USB-C-stik samt spørgsmål om pris og værdi er de største forbehold.",
    "headlines": {
-    "fast charging": {
-     "sentimentAnalysis": "Opladeren roses konsekvent for hurtig opladning, herunder for at kunne lade batteriet helt op på kort tid.",
-     "simpleTitle": "Hurtig opladning",
+    "fast full charging": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående opladeren for hurtigt at nå en fuld opladning.",
+     "simpleTitle": "Hurtig fuld opladning",
      "bias": "positive",
-     "key": "fast-charging",
-     "groupId": "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10"
+     "key": "fast_full_charging",
+     "groupId": "689145b5-9cb4-4dd9-a445-73ed6acd8545"
     },
     "reliable basic operation": {
-     "sentimentAnalysis": "Opladeren opleves som pålidelig og enkel og gør præcis det, en grundlæggende oplader skal gøre.",
+     "sentimentAnalysis": "Anmeldelserne beskriver en enkel og pålidelig funktion, der opfylder opladerens formål.",
      "simpleTitle": "Pålidelig grundfunktion",
      "bias": "positive",
-     "key": "reliable-operation",
-     "groupId": "ec93ca33-9a81-41af-8c44-5994ca0abe5c"
+     "key": "reliable_operation",
+     "groupId": "727d3086-6ea8-4aa4-aa2d-ebcb1226d076"
     }
    },
    "grouping": {
-    "ec93ca33-9a81-41af-8c44-5994ca0abe5c": {
-     "title": "Daglig funktion",
-     "id": "ec93ca33-9a81-41af-8c44-5994ca0abe5c",
-     "references": [
-      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
-      "999754a3-b7a4-4e9a-8bf9-121efabbe6cd",
-      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
-      "b24318b4-9d76-4897-a436-5875bfa571ea",
-      "d2699aba-1bb3-4106-b553-043d7a7c86c6",
-      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
-     ]
-    },
-    "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10": {
+    "689145b5-9cb4-4dd9-a445-73ed6acd8545": {
      "title": "Ladehastighed",
-     "id": "c37e0cc5-1f42-4ac2-b0be-8c3356ea0a10",
+     "id": "689145b5-9cb4-4dd9-a445-73ed6acd8545",
      "references": [
       "8c0307e2-2263-4275-95a3-07b7a4843ced",
       "23e857b3-c0a8-4ff1-991a-373e690e44ba",
       "a264ab92-9ff6-4df8-9b21-916f7026843e",
       "bc0a7f28-02b6-473c-9fb6-081b021a4eb6"
      ]
+    },
+    "727d3086-6ea8-4aa4-aa2d-ebcb1226d076": {
+     "title": "Funktionalitet",
+     "id": "727d3086-6ea8-4aa4-aa2d-ebcb1226d076",
+     "references": [
+      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
+      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
+      "b24318b4-9d76-4897-a436-5875bfa571ea",
+      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
+     ]
     }
    },
-   "rating": 4.76470588235294,
-   "count": 51,
+   "rating": 4.77358490566038,
+   "count": 53,
    "reviewCount": 17,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 46
+    "5": 48
    }
   },
   "brandName": "SOUNDBOKS",
