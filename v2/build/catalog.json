@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "source": "mirror/ (hifiklubben.dk) + tools/taxonomy.js",
  "categories": [
   {
@@ -8,7 +8,7 @@
    "parent": null,
    "website": true,
    "products": 0,
-   "all": 214,
+   "all": 224,
    "bundles": 0
   },
   {
@@ -16,8 +16,8 @@
    "title": "Møbler",
    "parent": "/tilbehor/",
    "website": true,
-   "products": 4,
-   "all": 4,
+   "products": 11,
+   "all": 11,
    "bundles": 17
   },
   {
@@ -26,7 +26,7 @@
    "parent": null,
    "website": true,
    "products": 0,
-   "all": 267,
+   "all": 270,
    "bundles": 0
   },
   {
@@ -232,8 +232,8 @@
    "title": "Subwoofer",
    "parent": "/hojtalere/",
    "website": true,
-   "products": 39,
-   "all": 39,
+   "products": 41,
+   "all": 41,
    "bundles": 2
   },
   {
@@ -250,8 +250,8 @@
    "title": "Kompakt højtaler",
    "parent": "/hojtalere/",
    "website": true,
-   "products": 44,
-   "all": 44,
+   "products": 45,
+   "all": 45,
    "bundles": 6
   },
   {
@@ -412,8 +412,8 @@
    "title": "Møbel tilbehør",
    "parent": "/tilbehor/",
    "website": true,
-   "products": 30,
-   "all": 30,
+   "products": 33,
+   "all": 33,
    "bundles": 0
   },
   {
@@ -26308,6 +26308,43 @@
    "read": "2026-12-10"
   },
   {
+   "sku": "BWDB3D",
+   "brand": "Bowers & Wilkins",
+   "model": "DB3D",
+   "type": {
+    "key": "Subwoofer",
+    "da": "Subwoofer"
+   },
+   "cat": "/hojtalere/subwoofer/",
+   "url": "/bowers--wilkins-db3d-subwoofer/bwdb3dwwh/",
+   "kind": "subwoofer",
+   "scope": "diagram",
+   "facets": {
+    "active": true,
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "BWDB3DWWH",
+     "label": "Hvid",
+     "price": 24900,
+     "colorKey": "White",
+     "ean": "0714346350339",
+     "url": "/bowers--wilkins-db3d-subwoofer/bwdb3dwwh/",
+     "img": "hk:0d058b26-c575-4550-84de-a25d8ff22a90",
+     "stock": "notInStockNonStockedItem",
+     "specs": {
+      "Vægt (kg)": "23",
+      "Vægt emballage (kg)": "28",
+      "Mål (emballage)": "38 x 48 x 47 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {},
+   "rel": {},
+   "read": "2026-12-17"
+  },
+  {
    "sku": "BWDB4",
    "brand": "Bowers & Wilkins",
    "model": "DB4S",
@@ -27340,6 +27377,12 @@
       "Vægt emballage (kg)": "39",
       "Mål (emballage)": "53 x 42,5 x 91,5 cm (bredde x højde x dybde)"
      }
+    },
+    {
+     "sku": "BWHTM81D5DWA",
+     "label": "",
+     "price": 89900,
+     "url": "/bowers--wilkins-htm81-d5-centerhoejtaler/bwhtm81d5dwa/"
     }
    ],
    "specs": {},
@@ -27572,6 +27615,65 @@
     ]
    },
    "read": "2026-12-11"
+  },
+  {
+   "sku": "BWISW6",
+   "brand": "Bowers & Wilkins",
+   "model": "ISW6",
+   "type": {
+    "key": "PassiveSubwoofer",
+    "da": "Passiv subwoofer"
+   },
+   "cat": "/hojtalere/subwoofer/",
+   "url": "/bowers--wilkins-isw6-passiv-subwoofer/bwisw6wh/",
+   "kind": "subwoofer",
+   "scope": "diagram",
+   "facets": {
+    "active": false,
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "BWISW6WH",
+     "label": "Hvid",
+     "price": 12599,
+     "colorKey": "White",
+     "ean": "0714346337552",
+     "url": "/bowers--wilkins-isw6-passiv-subwoofer/bwisw6wh/",
+     "img": "hk:5abffa41-4a6d-4f5f-a882-7af3e3a111b4",
+     "stock": "notInStockAtpDate",
+     "specs": {
+      "Vægt (kg)": "6",
+      "Vægt emballage (kg)": "7",
+      "Mål (emballage)": "46 x 22 x 46 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "35 x 31,4 x 10,3 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Frekvensområde Hz (-3dB)": "30–200",
+    "Forstærker effekt (max)": "250 watt",
+    "Kabinet type": "Lukket"
+   },
+   "rel": {
+    "acc": [
+     "ESSCL1SCX",
+     "ESSCL1SCPROX",
+     "AQSLIPDB14-2SCX",
+     "BWGRILLISW6"
+    ],
+    "alt": [
+     "DALIPHANTOMSUB100",
+     "BWISW3",
+     "BWISW4",
+     "BWISW8"
+    ],
+    "rec": [
+     "BWCDA4D",
+     "BWCDA2HD"
+    ]
+   },
+   "read": "2026-12-17"
   },
   {
    "sku": "BWISW8",
@@ -29953,6 +30055,183 @@
    "specs": {},
    "rel": {},
    "read": "2026-12-11"
+  },
+  {
+   "sku": "CLICSTAND1",
+   "brand": "Clic",
+   "model": "Alu Stands 1",
+   "type": {
+    "key": "Foot",
+    "da": "Fødder"
+   },
+   "cat": "/tilbehor/mobel-tilbehor/",
+   "url": "/clic-alu-stands-1-foedder/clicstand1bk/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "CLICSTAND1BK",
+     "label": "Sort",
+     "price": 1700,
+     "colorKey": "Black",
+     "url": "/clic-alu-stands-1-foedder/clicstand1bk/",
+     "img": "hk:6ae425c0-a15e-4cd2-ba1a-3657afc9515d",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "3 cm (højde)"
+     }
+    },
+    {
+     "sku": "CLICSTAND1SI",
+     "label": "Sølv",
+     "price": 1700,
+     "colorKey": "Silver",
+     "url": "/clic-alu-stands-1-foedder/clicstand1si/",
+     "img": "hk:ad0613c1-aab2-4bfa-af21-553d301fa24b",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "3 cm (højde)"
+     }
+    }
+   ],
+   "specs": {},
+   "rel": {
+    "acc": [
+     "CLIC211",
+     "CLIC221-2",
+     "CLIC212",
+     "CLIC222-2",
+     "CLIC430",
+     "CLIC420",
+     "CLIC410",
+     "CLIC311",
+     "CLIC312",
+     "CLIC231S",
+     "CLIC232S",
+     "CLIC230S"
+    ]
+   },
+   "read": "2026-12-17"
+  },
+  {
+   "sku": "CLICSTAND2",
+   "brand": "Clic",
+   "model": "Alu Stands 2",
+   "type": {
+    "key": "Foot",
+    "da": "Fødder"
+   },
+   "cat": "/tilbehor/mobel-tilbehor/",
+   "url": "/clic-alu-stands-2-foedder/clicstand2bk/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "CLICSTAND2BK",
+     "label": "Sort",
+     "price": 4700,
+     "colorKey": "Black",
+     "url": "/clic-alu-stands-2-foedder/clicstand2bk/",
+     "img": "hk:ac74a2b8-92c7-4b40-bfa9-04c38a2ee965",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "19 cm (højde)"
+     }
+    },
+    {
+     "sku": "CLICSTAND2SI",
+     "label": "Sølv",
+     "price": 4700,
+     "colorKey": "Silver",
+     "url": "/clic-alu-stands-2-foedder/clicstand2si/",
+     "img": "hk:7991f689-6458-411d-a219-568b7b691d0d",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "19 cm (højde)"
+     }
+    }
+   ],
+   "specs": {},
+   "rel": {
+    "acc": [
+     "CLIC211",
+     "CLIC221-2",
+     "CLIC231",
+     "CLIC311",
+     "CLIC212",
+     "CLIC312",
+     "CLIC222-2",
+     "CLIC232",
+     "CLIC230",
+     "CLIC430",
+     "CLIC420",
+     "CLIC410",
+     "CLIC111"
+    ]
+   },
+   "read": "2026-12-17"
+  },
+  {
+   "sku": "CLICSTAND3",
+   "brand": "Clic",
+   "model": "Alu stands 3",
+   "type": {
+    "key": "Foot",
+    "da": "Fødder"
+   },
+   "cat": "/tilbehor/mobel-tilbehor/",
+   "url": "/clic-alu-stands-3-foedder/clicstand355bk/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "CLICSTAND355BK",
+     "label": "Sort 55 cm",
+     "price": 7000,
+     "colorKey": "Black",
+     "url": "/clic-alu-stands-3-foedder/clicstand355bk/",
+     "img": "hk:ec3e816f-9b7d-48fc-9303-dd87024c93b0",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "19 x 55 cm (højde x dybde)"
+     }
+    },
+    {
+     "sku": "CLICSTAND337,5BK",
+     "label": "Sort 37,5 cm",
+     "price": 5400,
+     "colorKey": "Black",
+     "url": "/clic-alu-stands-3-foedder/clicstand337,5bk/",
+     "img": "hk:2e884636-bca7-4332-87e6-2e01611f5130",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Mål (produkt)": "19 x 37,5 cm (højde x dybde)"
+     }
+    }
+   ],
+   "specs": {},
+   "rel": {
+    "acc": [
+     "CLIC111",
+     "CLIC211",
+     "CLIC221-2",
+     "CLIC231",
+     "CLIC311",
+     "CLIC212",
+     "CLIC312",
+     "CLIC232"
+    ]
+   },
+   "read": "2026-12-17"
   },
   {
    "sku": "CLICWALLBRACKET",
@@ -33014,6 +33293,91 @@
     ]
    },
    "read": "2026-12-11"
+  },
+  {
+   "sku": "DALIOBERONONWALLC",
+   "brand": "DALI",
+   "model": "OBERON ON-WALL C",
+   "type": {
+    "key": "CompactSpeakerActive",
+    "da": "Kompakt højtaler – Aktive"
+   },
+   "cat": "/hojtalere/kompakt-hojtaler/",
+   "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwh/",
+   "kind": "speaker",
+   "scope": "diagram",
+   "facets": {
+    "active": true,
+    "mount": "stand",
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "DALIOBERONONWALLCWH",
+     "label": "Hvid mat",
+     "price": 4999,
+     "colorKey": "White",
+     "ean": "5703120110868",
+     "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwh/",
+     "img": "hk:044e57ff-1fc1-4515-a023-d05fb98a07e0",
+     "stock": "warehouseInStock",
+     "specs": {
+      "Vægt (kg)": "5",
+      "Vægt emballage (kg)": "6,1",
+      "Mål (emballage)": "32,5 x 20,5 x 52 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "DALIOBERONONWALLCWA",
+     "label": "Mørk valnød",
+     "price": 4999,
+     "colorKey": "Wood",
+     "hex": "#836855",
+     "ean": "5703120110882",
+     "url": "/dali-oberon-on-wall-c-kompakt-hoejtaler--aktive/dalioberononwallcwa/",
+     "img": "hk:ec458058-5f3b-4eb9-a7bb-938768f2db6d",
+     "stock": "warehouseInStock",
+     "specs": {
+      "Vægt (kg)": "5",
+      "Vægt emballage (kg)": "6,1",
+      "Mål (emballage)": "32,5 x 20,5 x 52 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Frekvensområde (-3dB)": "51 - 26000 Hz",
+    "Kabinet type": "Basrefleks",
+    "Delefrekvens": "2700",
+    "Diskant": "29mm Diamond Dome",
+    "Bas": "1x 5.25\" Low-loss med træfiber-membran (SMC)",
+    "Højtaler type": "Aktive HiFi højtalere",
+    "Spikes inkluderet": "Ja (også gummifødder)"
+   },
+   "rel": {
+    "acc": [
+     "DALISOUNDHUBCOMP",
+     "DALISOUNDHUB",
+     "DALIWSR"
+    ],
+    "alt": [
+     "DALIOBERON1C",
+     "DALIOBERON7C",
+     "ARGFORTEA5MK2",
+     "ARGFORTEA4MK2",
+     "KEFLSX2LT",
+     "KEFLSX2",
+     "KEFLS50W2"
+    ],
+    "rec": [
+     "DALISUBE9F",
+     "DALISUBE12F",
+     "DALISUBC8D",
+     "ARGMALMOSUB10X",
+     "DALIOBERONVOKALC",
+     "DALIBASUBC8D"
+    ]
+   },
+   "read": "2026-12-17"
   },
   {
    "sku": "DALIOPTICON1MK2",
@@ -41677,7 +42041,7 @@
    "facets": {
     "active": true,
     "wireless": true,
-    "axis": "option",
+    "axis": "colour",
     "bt": true,
     "wifi": true
    },
@@ -41794,6 +42158,7 @@
    "facets": {
     "active": true,
     "wireless": true,
+    "axis": "colour",
     "bt": true,
     "wifi": true
    },
@@ -53679,13 +54044,13 @@
      }
     },
     {
-     "sku": "JBLLIVEBUDS4BL",
-     "label": "Blå",
+     "sku": "JBLLIVEBUDS4SI",
+     "label": "Sølv",
      "price": 799,
-     "colorKey": "Blue",
-     "ean": "1200130035418",
-     "url": "/jbl-live-buds-4-traadloese-in-ear-hoeretelefoner/jbllivebuds4bl/",
-     "img": "hk:262226c0-ebaf-4da8-ac8d-01945daf84ef",
+     "colorKey": "Silver",
+     "ean": "1200130035401",
+     "url": "/jbl-live-buds-4-traadloese-in-ear-hoeretelefoner/jbllivebuds4si/",
+     "img": "hk:6628e6cf-2555-45cb-b67e-d436dbdc432a",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,09",
@@ -53694,13 +54059,13 @@
      }
     },
     {
-     "sku": "JBLLIVEBUDS4SI",
-     "label": "Sølv",
+     "sku": "JBLLIVEBUDS4BL",
+     "label": "Blå",
      "price": 799,
-     "colorKey": "Silver",
-     "ean": "1200130035401",
-     "url": "/jbl-live-buds-4-traadloese-in-ear-hoeretelefoner/jbllivebuds4si/",
-     "img": "hk:6628e6cf-2555-45cb-b67e-d436dbdc432a",
+     "colorKey": "Blue",
+     "ean": "1200130035418",
+     "url": "/jbl-live-buds-4-traadloese-in-ear-hoeretelefoner/jbllivebuds4bl/",
+     "img": "hk:262226c0-ebaf-4da8-ac8d-01945daf84ef",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,09",
@@ -73310,13 +73675,13 @@
      }
     },
     {
-     "sku": "PEDMOONSHELFMGR",
-     "label": "Grøn",
+     "sku": "PEDMOONSHELFPRL",
+     "label": "Beige",
      "price": 600,
-     "colorKey": "Green",
-     "ean": "5740027300770",
-     "url": "/pedestal-moon-pipe-shelf-moebeltilbehoer/pedmoonshelfmgr/",
-     "img": "hk:9549820e-3d4c-4dfd-a63a-41ea806cd744",
+     "colorKey": "Beige",
+     "ean": "5745000261680",
+     "url": "/pedestal-moon-pipe-shelf-moebeltilbehoer/pedmoonshelfprl/",
+     "img": "hk:992afc6e-fb16-42c8-a6c6-17a0496a719d",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "4,25",
@@ -73325,13 +73690,13 @@
      }
     },
     {
-     "sku": "PEDMOONSHELFPRL",
-     "label": "Beige",
+     "sku": "PEDMOONSHELFMGR",
+     "label": "Grøn",
      "price": 600,
-     "colorKey": "Beige",
-     "ean": "5745000261680",
-     "url": "/pedestal-moon-pipe-shelf-moebeltilbehoer/pedmoonshelfprl/",
-     "img": "hk:992afc6e-fb16-42c8-a6c6-17a0496a719d",
+     "colorKey": "Green",
+     "ean": "5740027300770",
+     "url": "/pedestal-moon-pipe-shelf-moebeltilbehoer/pedmoonshelfmgr/",
+     "img": "hk:9549820e-3d4c-4dfd-a63a-41ea806cd744",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "4,25",
@@ -73776,13 +74141,13 @@
      }
     },
     {
-     "sku": "PEDPBAR5MMGR",
-     "label": "Grøn",
+     "sku": "PEDPBAR5MOAT",
+     "label": "Grå",
      "price": 450,
-     "colorKey": "Green",
-     "ean": "5740027300039",
-     "url": "/pedestal-power-bar-5m-kabel/pedpbar5mmgr/",
-     "img": "hk:ba39e937-76d9-428b-b83e-c159ab0757ee",
+     "colorKey": "Grey",
+     "ean": "5740027302088",
+     "url": "/pedestal-power-bar-5m-kabel/pedpbar5moat/",
+     "img": "hk:908dd8bf-bc21-4e6b-a8ee-dfc0f8c43446",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,81",
@@ -73791,13 +74156,13 @@
      }
     },
     {
-     "sku": "PEDPBAR5MOAT",
-     "label": "Grå",
+     "sku": "PEDPBAR5MMGR",
+     "label": "Grøn",
      "price": 450,
-     "colorKey": "Grey",
-     "ean": "5740027302088",
-     "url": "/pedestal-power-bar-5m-kabel/pedpbar5moat/",
-     "img": "hk:908dd8bf-bc21-4e6b-a8ee-dfc0f8c43446",
+     "colorKey": "Green",
+     "ean": "5740027300039",
+     "url": "/pedestal-power-bar-5m-kabel/pedpbar5mmgr/",
+     "img": "hk:ba39e937-76d9-428b-b83e-c159ab0757ee",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,81",
@@ -74041,6 +74406,21 @@
      }
     },
     {
+     "sku": "PEDREMOTEBOXMNTPRL",
+     "label": "Beige",
+     "price": 350,
+     "colorKey": "Beige",
+     "ean": "5745000652136",
+     "url": "/pedestal-remote-box-mount-moebeltilbehoer/pedremoteboxmntprl/",
+     "img": "hk:91291ed0-c890-49d5-b647-3cb3dfd9c829",
+     "stock": "warehouseInStock",
+     "specs": {
+      "Vægt (kg)": "0,44",
+      "Vægt emballage (kg)": "0,47",
+      "Mål (emballage)": "4 x 20 x 7 cm (bredde x højde x dybde)"
+     }
+    },
+    {
      "sku": "PEDREMOTEBOXMNTMGR",
      "label": "Grøn",
      "price": 350,
@@ -74063,21 +74443,6 @@
      "ean": "5740027302187",
      "url": "/pedestal-remote-box-mount-moebeltilbehoer/pedremoteboxmntoat/",
      "img": "hk:624489ab-ff90-45db-9e8a-2c0b0f9ab883",
-     "stock": "warehouseInStock",
-     "specs": {
-      "Vægt (kg)": "0,44",
-      "Vægt emballage (kg)": "0,47",
-      "Mål (emballage)": "4 x 20 x 7 cm (bredde x højde x dybde)"
-     }
-    },
-    {
-     "sku": "PEDREMOTEBOXMNTPRL",
-     "label": "Beige",
-     "price": 350,
-     "colorKey": "Beige",
-     "ean": "5745000652136",
-     "url": "/pedestal-remote-box-mount-moebeltilbehoer/pedremoteboxmntprl/",
-     "img": "hk:91291ed0-c890-49d5-b647-3cb3dfd9c829",
      "stock": "warehouseInStock",
      "specs": {
       "Vægt (kg)": "0,44",
@@ -74698,7 +75063,7 @@
     "da": "Pladespiller"
    },
    "cat": "/pladespiller/pladespillere/",
-   "url": "/pro-ject-x1-b-pladespiller/prjx1bhgwhpip/",
+   "url": "/pro-ject-x1-b-pladespiller/prjx1beucapip/",
    "kind": "source",
    "scope": "diagram",
    "facets": {
@@ -74706,6 +75071,21 @@
     "axis": "colour"
    },
    "variants": [
+    {
+     "sku": "PRJX1BEUCAPIP",
+     "label": "Træfarvet",
+     "price": 8599,
+     "colorKey": "Wood",
+     "ean": "9120129869355",
+     "url": "/pro-ject-x1-b-pladespiller/prjx1beucapip/",
+     "img": "hk:e20dde37-128a-4ee1-ace2-27715f5df8c1",
+     "stock": "notInStockAtpDate",
+     "specs": {
+      "Vægt (kg)": "7",
+      "Vægt emballage (kg)": "9,5",
+      "Mål (emballage)": "40 x 25 x 49 cm (bredde x højde x dybde)"
+     }
+    },
     {
      "sku": "PRJX1BHGWHPIP",
      "label": "Hvid",
@@ -74730,21 +75110,6 @@
      "url": "/pro-ject-x1-b-pladespiller/prjx1bmabkpip/",
      "img": "hk:e09011b2-afea-431e-bbf8-cbfee5dd905b",
      "stock": "warehouseInStock",
-     "specs": {
-      "Vægt (kg)": "7",
-      "Vægt emballage (kg)": "9,5",
-      "Mål (emballage)": "40 x 25 x 49 cm (bredde x højde x dybde)"
-     }
-    },
-    {
-     "sku": "PRJX1BEUCAPIP",
-     "label": "Træfarvet",
-     "price": 8599,
-     "colorKey": "Wood",
-     "ean": "9120129869355",
-     "url": "/pro-ject-x1-b-pladespiller/prjx1beucapip/",
-     "img": "hk:e20dde37-128a-4ee1-ace2-27715f5df8c1",
-     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "7",
       "Vægt emballage (kg)": "9,5",
@@ -75307,7 +75672,6 @@
      "sku": "SAMHWQ995F",
      "label": "Sort",
      "price": 6666,
-     "was": 11499,
      "colorKey": "Black",
      "ean": "8806097092933",
      "url": "/samsung-hw-q995f-soundbar/samhwq995f/",
@@ -79480,22 +79844,6 @@
      }
     },
     {
-     "sku": "SAMVGSCFH43SGM",
-     "label": "43\" Sand Gold",
-     "price": 999,
-     "colorKey": "Beige",
-     "ean": "8806099104641",
-     "url": "/samsung-the-frame-2026---frame-tv-ramme/samvgscfh43sgm/",
-     "img": "hk:612543e1-d8c5-4b1d-b18d-338873e495c8",
-     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
-     "specs": {
-      "Vægt (kg)": "0,37",
-      "Vægt emballage (kg)": "1,6",
-      "Mål (emballage)": "9,4 x 9 x 105,8 cm (bredde x højde x dybde)",
-      "Mål (produkt)": "97,46 x 56,28 x 2,8 cm (bredde x højde x dybde)"
-     }
-    },
-    {
      "sku": "SAMVGSCFH65SGM",
      "label": "65\" Sand Gold",
      "price": 999,
@@ -79509,6 +79857,22 @@
       "Vægt emballage (kg)": "2",
       "Mål (emballage)": "155,4 x 9,7 x 9,8 cm (bredde x højde x dybde)",
       "Mål (produkt)": "146 x 83,74 x 1,77 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "SAMVGSCFH43SGM",
+     "label": "43\" Sand Gold",
+     "price": 999,
+     "colorKey": "Beige",
+     "ean": "8806099104641",
+     "url": "/samsung-the-frame-2026---frame-tv-ramme/samvgscfh43sgm/",
+     "img": "hk:612543e1-d8c5-4b1d-b18d-338873e495c8",
+     "stock": "notInStockStockedItemOrDropshippingOrLeftOver",
+     "specs": {
+      "Vægt (kg)": "0,37",
+      "Vægt emballage (kg)": "1,6",
+      "Mål (emballage)": "9,4 x 9 x 105,8 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "97,46 x 56,28 x 2,8 cm (bredde x højde x dybde)"
      }
     },
     {
@@ -80031,7 +80395,7 @@
      "ESSCL1HDMI8KX"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SELSOC4026X",
@@ -80068,7 +80432,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SELSOC4100X",
@@ -80104,7 +80468,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SELSXI2503MFIBX",
@@ -80144,16 +80508,8 @@
      "label": "0,5 meter, hvid",
      "price": 139,
      "colorKey": "White",
-     "ean": "5706808014960",
      "url": "/sinox-sinox-sxi2500mfi-usb-kabel/selsxi2550mfi/",
-     "img": "hk:2ccdac7b-9d6a-4749-a986-894db18a1e14",
-     "stock": "notInStockNonStockedItem",
-     "specs": {
-      "Kabellængde (m)": "0,5",
-      "Vægt (kg)": "0,05",
-      "Vægt emballage (kg)": "0,05",
-      "Mål (emballage)": "8 x 3 x 22 cm (bredde x højde x dybde)"
-     }
+     "img": "hk:2ccdac7b-9d6a-4749-a986-894db18a1e14"
     },
     {
      "sku": "SELSXI2503MFIB",
@@ -80178,7 +80534,7 @@
      "AQCARBONUSBLT"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SELSXI4900X",
@@ -80216,7 +80572,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENAMBEOSBMINI",
@@ -80277,7 +80633,7 @@
      "DENHOMESOUNDBAR550"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENAMBEOSBPLUS",
@@ -80349,7 +80705,7 @@
      "DENHOMESOUNDBAR550"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENAMBEOSBPLUSWM",
@@ -80391,7 +80747,7 @@
      "SENAMBEOSBMINI"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENAMBEOSOUNDBAR1",
@@ -80467,7 +80823,7 @@
      "BWASW610M"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENAMBEOSUB",
@@ -80520,7 +80876,7 @@
      "SENAMBEOSBMINI"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENBTA1",
@@ -80546,7 +80902,7 @@
      "ean": "4260752333290",
      "url": "/sennheiser-bta1-tv-transmitter-adapter/senbta1bk/",
      "img": "hk:271a40d2-4251-4ad1-bc83-dbf1e1b34749",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "0,1",
       "Vægt emballage (kg)": "0,26",
@@ -80556,7 +80912,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENBTD700",
@@ -80603,7 +80959,7 @@
      "DALIIO12"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD550",
@@ -80677,7 +81033,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD560S",
@@ -80749,7 +81105,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD620S",
@@ -80822,7 +81178,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD660S2",
@@ -80900,7 +81256,7 @@
      "LUXX8"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD800S",
@@ -80975,7 +81331,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHD820",
@@ -81053,7 +81409,7 @@
      "TTTI3"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHDB630",
@@ -81151,7 +81507,7 @@
      "AQPERCH1BKX"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENHDV820",
@@ -81233,7 +81589,7 @@
      "AUDLCD5"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENIE200",
@@ -81308,7 +81664,7 @@
      "AQDRAGONFLYC"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENIE600",
@@ -81339,7 +81695,7 @@
      "ean": "4260752330381",
      "url": "/sennheiser-ie-600-head-fi-in-ear-hoeretelefoner/senie600si/",
      "img": "hk:4b2debaa-186e-4fdc-8353-84869b98e2c9",
-     "stock": "warehouseInStock",
+     "stock": "notInStockAtpDate",
      "specs": {
       "Vægt (kg)": "0,4",
       "Vægt emballage (kg)": "0,5",
@@ -81387,7 +81743,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENIE900",
@@ -81455,7 +81811,7 @@
      "LUXX9"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENMOMENTUM5",
@@ -81581,7 +81937,7 @@
      "AQPERCH1BKX"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENMOMENTUMTW5",
@@ -81703,7 +82059,7 @@
      "KEFMU3"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENRS275",
@@ -81776,7 +82132,7 @@
      "SONYWH1000XM6"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SENSB01WMX",
@@ -81817,7 +82173,7 @@
      "SENAMBEOSOUNDBAR1"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONACE",
@@ -81862,7 +82218,7 @@
      "ean": "8720862502635",
      "url": "/sonos-ace-traadloest-headset/sonacewh/",
      "img": "hk:221bd14d-2083-4b56-8e4d-fc523c3284a1",
-     "stock": "notInStockAtpDate",
+     "stock": "notInStockNonStockedItem",
      "specs": {
       "Vægt (kg)": "0,42",
       "Vægt emballage (kg)": "0,69",
@@ -81893,14 +82249,14 @@
      "ESSPSUSBAC65WX"
     ],
     "alt": [
-     "SONACEULTRA",
      "SENHDB630",
      "BWPX8S2",
      "SONYWH1000XM4C",
      "BWPX7S3",
      "SENMOMENTUM5",
      "BWPX8",
-     "BWPX7S2E"
+     "BWPX7S2E",
+     "SONACEULTRA"
     ],
     "rec": [
      "SONARCULTRA",
@@ -81908,7 +82264,7 @@
      "SONBEAMG2"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONACECUSHION",
@@ -81934,7 +82290,7 @@
      "ean": "8720862502277",
      "url": "/sonos-ace-ear-cushions-hoeretelefon-tilbehoer/sonacecushionbk/",
      "img": "hk:99b8551f-53c0-4314-aef8-9b6a60cdfc8e",
-     "stock": "warehouseInStock",
+     "stock": "notInStockNonStockedItem",
      "specs": {
       "Vægt (kg)": "0,05",
       "Vægt emballage (kg)": "0,15",
@@ -81963,7 +82319,7 @@
      "SONACE"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONACEULTRA",
@@ -82052,7 +82408,7 @@
      "SONBEAMG2"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONAMP",
@@ -82143,7 +82499,7 @@
      "SONERA300"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONAMPMULTI",
@@ -82200,7 +82556,7 @@
     "Streamingtjenester": "Spotify, Tidal, youSee musik, Apple Music, Deezer"
    },
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONAMPMULTIRM",
@@ -82236,7 +82592,7 @@
    ],
    "specs": {},
    "rel": {},
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONARCULTRA",
@@ -82341,7 +82697,7 @@
      "SONAMP"
     ]
    },
-   "read": "2026-12-08"
+   "read": "2026-12-17"
   },
   {
    "sku": "SONARCULTRAWM",
@@ -87823,6 +88179,687 @@
    ],
    "specs": {},
    "rel": {},
+   "read": "2026-12-11"
+  },
+  {
+   "sku": "UNNU12SV2",
+   "brand": "unnu",
+   "model": "12S v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-12s-v2-moebel/unnu12sv2wh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU12SV2WH",
+     "label": "Hvid",
+     "price": 3849,
+     "colorKey": "White",
+     "ean": "5700002104656",
+     "url": "/unnu-12s-v2-moebel/unnu12sv2wh/",
+     "img": "hk:5e90db20-96f1-4948-8528-f0204b1c992a",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7,9",
+      "Vægt emballage (kg)": "9,3",
+      "Mål (emballage)": "36 x 32 x 114 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "103,4 x 19,4 x 25,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU12SV2BK",
+     "label": "Sort",
+     "price": 3849,
+     "colorKey": "Black",
+     "ean": "5700002104649",
+     "url": "/unnu-12s-v2-moebel/unnu12sv2bk/",
+     "img": "hk:7bfcc69c-573f-47a9-9798-3a8e62ac8838",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7,9",
+      "Vægt emballage (kg)": "9,3",
+      "Mål (emballage)": "31 x 130 x 36 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "103,4 x 19,4 x 25,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU12SV2WA",
+     "label": "Brun",
+     "price": 5249,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690190",
+     "url": "/unnu-12s-v2-moebel/unnu12sv2wa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt emballage (kg)": "10,1",
+      "Mål (emballage)": "30 x 25 x 113 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU12SV2OA",
+     "label": "Træfarvet",
+     "price": 5249,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690183",
+     "url": "/unnu-12s-v2-moebel/unnu12sv2oa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "9,5",
+      "Vægt emballage (kg)": "10,5",
+      "Mål (emballage)": "3,7 x 30 x 113 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Sektioner": "2",
+    "Indvendig højde (cm)": "16,2 cm",
+    "Indvendig bredde (cm)": "99,9 cm",
+    "Indvendig dybde med bagplade (cm)": "15 cm",
+    "Indvendig dybde uden bagplade (cm)": "23,7 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNU05BX",
+     "UNNUWB",
+     "UNNUC12V2"
+    ]
+   },
+   "read": "2026-12-09"
+  },
+  {
+   "sku": "UNNU13SV2",
+   "brand": "unnu",
+   "model": "13S v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-13s-v2-moebel/unnu13sv2wh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU13SV2WH",
+     "label": "Hvid",
+     "price": 4999,
+     "colorKey": "White",
+     "ean": "5700002104670",
+     "url": "/unnu-13s-v2-moebel/unnu13sv2wh/",
+     "img": "hk:2bb83edf-6210-4bdd-9213-2f5b41801d14",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "11,9",
+      "Vægt emballage (kg)": "12,9",
+      "Mål (emballage)": "36 x 31 x 165 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 19,4 x 25,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU13SV2BK",
+     "label": "Sort",
+     "price": 4999,
+     "colorKey": "Black",
+     "ean": "5700002104663",
+     "url": "/unnu-13s-v2-moebel/unnu13sv2bk/",
+     "img": "hk:4aa834a6-421c-4902-b28d-0b29ad576fcb",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "17,4",
+      "Vægt emballage (kg)": "18,4",
+      "Mål (emballage)": "36 x 30 x 165 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 19,4 x 25,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU13SV2OA",
+     "label": "Træfarvet",
+     "price": 6999,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690206",
+     "url": "/unnu-13s-v2-moebel/unnu13sv2oa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "12,8",
+      "Vægt emballage (kg)": "14,4",
+      "Mål (emballage)": "30 x 36 x 165 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU13SV2WA",
+     "label": "Brun",
+     "price": 6999,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690213",
+     "url": "/unnu-13s-v2-moebel/unnu13sv2wa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt emballage (kg)": "14,3",
+      "Mål (emballage)": "36 x 30 x 164 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Sektioner": "3",
+    "Indvendig højde (cm)": "16,2 cm",
+    "Indvendig bredde (cm)": "151,6 cm",
+    "Indvendig dybde med bagplade (cm)": "15 cm",
+    "Indvendig dybde uden bagplade (cm)": "23,5 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNU05BX",
+     "UNNUWB",
+     "UNNUC13V2"
+    ]
+   },
+   "read": "2026-12-09"
+  },
+  {
+   "sku": "UNNU210V2LP",
+   "brand": "unnu",
+   "model": "210 LP v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-210-lp-v2-moebel/unnu210v2lpwh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU210V2LPWH",
+     "label": "Hvid",
+     "price": 4499,
+     "colorKey": "White",
+     "ean": "5706957011452",
+     "url": "/unnu-210-lp-v2-moebel/unnu210v2lpwh/",
+     "img": "hk:fcaa2897-da65-46a5-ab36-0817d321639f",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7",
+      "Vægt emballage (kg)": "8",
+      "Mål (emballage)": "47 x 46 x 61,5 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "51,7 x 35,4 x 36,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU210V2LPBK",
+     "label": "Sort",
+     "price": 4499,
+     "colorKey": "Black",
+     "ean": "5706957011445",
+     "url": "/unnu-210-lp-v2-moebel/unnu210v2lpbk/",
+     "img": "hk:9b4065fc-c733-486e-9f07-5a16c26fef9d",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7",
+      "Vægt emballage (kg)": "8",
+      "Mål (emballage)": "47 x 45 x 61 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "51,7 x 35,4 x 36,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU210V2LPOA",
+     "label": "Træfarvet",
+     "price": 6349,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690282",
+     "url": "/unnu-210-lp-v2-moebel/unnu210v2lpoa/",
+     "stock": "notInStockNonStockedItem"
+    },
+    {
+     "sku": "UNNU210V2LPWA",
+     "label": "Brun",
+     "price": 6349,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690299",
+     "url": "/unnu-210-lp-v2-moebel/unnu210v2lpwa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "10",
+      "Vægt emballage (kg)": "11,3",
+      "Mål (emballage)": "37 x 46 x 61 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Sektioner": "1",
+    "Hylder inkluderet": "1",
+    "Indvendig højde (cm)": "32,2 cm",
+    "Indvendig bredde (cm)": "48,2 cm",
+    "Indvendig dybde med bagplade (cm)": "29,5 cm",
+    "Indvendig dybde uden bagplade (cm)": "34,7 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNUWB",
+     "UNNUSTAND4",
+     "UNNU05BX",
+     "UNNUC21V2"
+    ],
+    "alt": [
+     "UNNUD21V2"
+    ]
+   },
+   "read": "2026-12-09"
+  },
+  {
+   "sku": "UNNU211V2LP",
+   "brand": "unnu",
+   "model": "211 LP v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-211-lp-v2-moebel/unnu211v2lpwh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU211V2LPWH",
+     "label": "Hvid",
+     "price": 4949,
+     "colorKey": "White",
+     "ean": "5706957011476",
+     "url": "/unnu-211-lp-v2-moebel/unnu211v2lpwh/",
+     "img": "hk:3522ef3f-b772-4b15-b534-4cb87325dc66",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7",
+      "Vægt emballage (kg)": "8",
+      "Mål (emballage)": "56 x 48 x 62 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "51,7 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU211V2LPBK",
+     "label": "Sort",
+     "price": 4949,
+     "colorKey": "Black",
+     "ean": "5706957011469",
+     "url": "/unnu-211-lp-v2-moebel/unnu211v2lpbk/",
+     "img": "hk:8e378d1d-94e0-4ea7-a14c-486918560a30",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "7",
+      "Vægt emballage (kg)": "8",
+      "Mål (emballage)": "56 x 47 x 61 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "51,7 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU211V2LPWA",
+     "label": "Brun",
+     "price": 6849,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690350",
+     "url": "/unnu-211-lp-v2-moebel/unnu211v2lpwa/",
+     "stock": "notInStockNonStockedItem",
+     "specs": {
+      "Vægt emballage (kg)": "13,5",
+      "Mål (emballage)": "56 x 46 x 62 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU211V2LPOA",
+     "label": "Træfarvet",
+     "price": 6849,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690343",
+     "url": "/unnu-211-lp-v2-moebel/unnu211v2lpoa/",
+     "stock": "notInStockNonStockedItem"
+    }
+   ],
+   "specs": {
+    "Sektioner": "1",
+    "Hylder inkluderet": "1",
+    "Indvendig højde (cm)": "32,2 cm",
+    "Indvendig bredde (cm)": "48,2 cm",
+    "Indvendig dybde med bagplade (cm)": "37,8 cm",
+    "Indvendig dybde uden bagplade (cm)": "43 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNU05BX",
+     "UNNUWB",
+     "UNNUSTAND4",
+     "UNNUC21V2",
+     "UNNUD21V2"
+    ]
+   },
+   "read": "2026-12-11"
+  },
+  {
+   "sku": "UNNU221V2",
+   "brand": "unnu",
+   "model": "221 v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-221-v2-moebel/unnu221v2wh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU221V2WH",
+     "label": "Hvid",
+     "price": 5799,
+     "colorKey": "White",
+     "ean": "5706957010660",
+     "url": "/unnu-221-v2-moebel/unnu221v2wh/",
+     "img": "hk:2b78e921-5c91-430a-b895-fa9a40ec9387",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "26,6",
+      "Vægt emballage (kg)": "27,6",
+      "Mål (emballage)": "56 x 47 x 114 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "103,1 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU221V2BK",
+     "label": "Sort",
+     "price": 5799,
+     "colorKey": "Black",
+     "ean": "5706957010653",
+     "url": "/unnu-221-v2-moebel/unnu221v2bk/",
+     "img": "hk:5c8f69da-1a95-4034-bbf2-c290c163d0f4",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "25",
+      "Vægt emballage (kg)": "26",
+      "Mål (emballage)": "55 x 46 x 113 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "103,1 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU221V2WA",
+     "label": "Brun",
+     "price": 7999,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690398",
+     "url": "/unnu-221-v2-moebel/unnu221v2wa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "25",
+      "Vægt emballage (kg)": "26,4",
+      "Mål (emballage)": "55 x 45 x 111,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU221V2OA",
+     "label": "Træfarvet",
+     "price": 7999,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690381",
+     "url": "/unnu-221-v2-moebel/unnu221v2oa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "25",
+      "Vægt emballage (kg)": "26,6",
+      "Mål (emballage)": "46 x 55 x 111,5 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Sektioner": "2",
+    "Hylder inkluderet": "2",
+    "Indvendig højde (cm)": "32,2 cm",
+    "Indvendig bredde (cm)": "48,2 cm",
+    "Indvendig dybde med bagplade (cm)": "37,8 cm",
+    "Indvendig dybde uden bagplade (cm)": "43 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNUWB",
+     "UNNU05BX",
+     "UNNUSTAND4",
+     "UNNUC21V2"
+    ],
+    "alt": [
+     "UNNUS11V2",
+     "UNNUDRAW45V2",
+     "UNNUD21V2"
+    ]
+   },
+   "read": "2026-12-11"
+  },
+  {
+   "sku": "UNNU230V2",
+   "brand": "unnu",
+   "model": "230 v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-230-v2-moebel/unnu230v2wh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU230V2WH",
+     "label": "Hvid",
+     "price": 6899,
+     "colorKey": "White",
+     "ean": "5706957010684",
+     "url": "/unnu-230-v2-moebel/unnu230v2wh/",
+     "img": "hk:dea7b345-266e-4ba8-883d-4da338c8f196",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "33",
+      "Vægt emballage (kg)": "47",
+      "Mål (emballage)": "48 x 47 x 166 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 35,4 x 36,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU230V2BK",
+     "label": "Sort",
+     "price": 6899,
+     "colorKey": "Black",
+     "ean": "5706957010677",
+     "url": "/unnu-230-v2-moebel/unnu230v2bk/",
+     "img": "hk:c9b94f8c-b5ad-438f-9ceb-58cf0314ea18",
+     "stock": "notInStockNonStockedItem",
+     "specs": {
+      "Vægt (kg)": "46",
+      "Vægt emballage (kg)": "47",
+      "Mål (emballage)": "48 x 47 x 166 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 35,4 x 36,5 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU230V2OA",
+     "label": "Træfarvet",
+     "price": 9549,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690404",
+     "url": "/unnu-230-v2-moebel/unnu230v2oa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "46",
+      "Vægt emballage (kg)": "47",
+      "Mål (emballage)": "48 x 47 x 166 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU230V2WA",
+     "label": "Brun",
+     "price": 9549,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690411",
+     "url": "/unnu-230-v2-moebel/unnu230v2wa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "46",
+      "Vægt emballage (kg)": "47",
+      "Mål (emballage)": "48 x 47 x 166 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Integreret vægbeslag": "Nej",
+    "Sektioner": "3",
+    "Hylder inkluderet": "3",
+    "Indvendig højde (cm)": "32,2 cm",
+    "Indvendig bredde (cm)": "48,2 cm",
+    "Indvendig dybde med bagplade (cm)": "29,5 cm",
+    "Indvendig dybde uden bagplade (cm)": "34,7 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNUWB",
+     "UNNUSTAND4",
+     "UNNU05BX"
+    ],
+    "alt": [
+     "UNNUC21V2",
+     "UNNUDRAW36V2",
+     "UNNUD21V2"
+    ]
+   },
+   "read": "2026-12-09"
+  },
+  {
+   "sku": "UNNU231V2",
+   "brand": "unnu",
+   "model": "231 v2",
+   "type": {
+    "key": "Furniture",
+    "da": "Møbel"
+   },
+   "cat": "/tilbehor/mobler/",
+   "url": "/unnu-231-v2-moebel/unnu231v2wh/",
+   "kind": "furniture",
+   "scope": "pricelist",
+   "facets": {
+    "axis": "colour"
+   },
+   "variants": [
+    {
+     "sku": "UNNU231V2WH",
+     "label": "Hvid",
+     "price": 7299,
+     "colorKey": "White",
+     "ean": "5706957010707",
+     "url": "/unnu-231-v2-moebel/unnu231v2wh/",
+     "img": "hk:f676a423-4f64-4121-b03e-edbda29fa593",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "46",
+      "Vægt emballage (kg)": "47",
+      "Mål (emballage)": "56 x 47 x 165 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU231V2BK",
+     "label": "Sort",
+     "price": 7299,
+     "colorKey": "Black",
+     "ean": "5706957010691",
+     "url": "/unnu-231-v2-moebel/unnu231v2bk/",
+     "img": "hk:f4b07d24-c9de-48b0-b951-d0ff830ea065",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "47",
+      "Vægt emballage (kg)": "48",
+      "Mål (emballage)": "56 x 47 x 165 cm (bredde x højde x dybde)",
+      "Mål (produkt)": "155,1 x 35,4 x 45 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU231V2OA",
+     "label": "Træfarvet",
+     "price": 9999,
+     "colorKey": "Wood",
+     "hex": "#C6A27E",
+     "ean": "5744003690428",
+     "url": "/unnu-231-v2-moebel/unnu231v2oa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "39",
+      "Vægt emballage (kg)": "40",
+      "Mål (emballage)": "46 x 55,5 x 166,4 cm (bredde x højde x dybde)"
+     }
+    },
+    {
+     "sku": "UNNU231V2WA",
+     "label": "Brun",
+     "price": 9999,
+     "colorKey": "Brown",
+     "hex": "#773F1A",
+     "ean": "5744003690435",
+     "url": "/unnu-231-v2-moebel/unnu231v2wa/",
+     "stock": "externalPurchaseNotInStock",
+     "specs": {
+      "Vægt (kg)": "39",
+      "Vægt emballage (kg)": "40,1",
+      "Mål (emballage)": "56 x 36 x 165 cm (bredde x højde x dybde)"
+     }
+    }
+   ],
+   "specs": {
+    "Sektioner": "3",
+    "Hylder inkluderet": "3",
+    "Indvendig højde (cm)": "32,2 cm",
+    "Indvendig bredde (cm)": "155,1 cm",
+    "Indvendig dybde med bagplade (cm)": "37,8 cm",
+    "Indvendig dybde uden bagplade (cm)": "43 cm"
+   },
+   "rel": {
+    "acc": [
+     "UNNUWB",
+     "UNNUSTAND4",
+     "UNNU05BX",
+     "UNNUC21V2"
+    ],
+    "alt": [
+     "UNNUDRAW45V2",
+     "UNNUS11V2",
+     "UNNUD21V2"
+    ]
+   },
    "read": "2026-12-11"
   },
   {
@@ -98600,7 +99637,7 @@
    "cat": "/horetelefoner/head-fi/",
    "url": "/sennheiser-hdv820-hd820/",
    "price": 31498,
-   "was": 34498,
+   "was": 0,
    "img": "",
    "parts": [
     {
@@ -98634,7 +99671,7 @@
    "cat": "/horetelefoner/on-ear-over-ear/",
    "url": "/signa4-alca/",
    "price": 1199,
-   "was": 1598,
+   "was": 0,
    "img": "hk:36e5bcac-274e-4ead-ab98-397845d3cba6",
    "parts": [
     {
@@ -98741,7 +99778,7 @@
    },
    "cat": "/tilbehor/hojtaler-tilbehor/",
    "url": "/sonace-sonmoveg2/",
-   "price": 5188,
+   "price": 5189,
    "was": 0,
    "img": "hk:0f80b39b-8b6c-470f-a42d-6fd23b285847",
    "parts": [

@@ -136,7 +136,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 20,
+        "availableQuantity": 7,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.490,-",
@@ -146,7 +146,77 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "SENAMBEOSUB"
+     "parentProductCode": "SENAMBEOSUB",
+     "reviews": {
+      "summary": "SENAMBEOSUB leverer et kraftfuldt, varmt og slagkraftigt basfundament, der gør film og musik mere medrivende. Subwooferen roses generelt som en værdifuld forbedring til kompatible AMBEO-soundbars og giver mere effekt end bas alene, især sammen med AMBEO Plus, Mini og Max. Trådløs opsætning er som regel nem og stabil, mens kablet drift og kompatibilitet med AMBEO Max kan give problemer med forbindelse, kalibrering og standby.",
+      "headlines": {
+       "deep, powerful bass adds cinematic impact": {
+        "sentimentAnalysis": "Subwooferen leverer fyldig, dyb og kraftfuld bas med nok effekt til at gøre film og musik mere medrivende.",
+        "simpleTitle": "Dyb og kraftfuld bas giver biografstemning",
+        "bias": "positive",
+        "key": "deep_bass",
+        "groupId": "df7a4a25-e575-467f-85e9-8ad246d3d29a"
+       },
+       "a valuable upgrade to the AMBEO soundbar": {
+        "sentimentAnalysis": "Subwooferen opfattes som en stærk og værdifuld forbedring af den samlede AMBEO-oplevelse og ikke kun som ekstra bas.",
+        "simpleTitle": "En værdifuld opgradering af AMBEO-soundbaren",
+        "bias": "positive",
+        "key": "soundbar_upgrade",
+        "groupId": "df7a4a25-e575-467f-85e9-8ad246d3d29a"
+       },
+       "wireless setup is easy and seamless": {
+        "sentimentAnalysis": "Trådløs parring beskrives som problemfri med samtidig opstart og korrekt inkludering i rumkalibreringen.",
+        "simpleTitle": "Trådløs opsætning er nem og problemfri",
+        "bias": "positive",
+        "key": "wireless_setup",
+        "groupId": "f38a190d-acce-4f99-971a-4ebcede88ef1"
+       },
+       "wired use can cause connection and standby problems": {
+        "sentimentAnalysis": "Kablet drift kan forhindre korrekt kalibrering, forsinke aktivering og skabe standbyproblemer, mens AMBEO Max ikke understøtter trådløs kompatibilitet.",
+        "simpleTitle": "Kablet brug kan give forbindelses- og standbyproblemer",
+        "bias": "negative",
+        "key": "wired_problems",
+        "groupId": "f38a190d-acce-4f99-971a-4ebcede88ef1"
+       }
+      },
+      "grouping": {
+       "df7a4a25-e575-467f-85e9-8ad246d3d29a": {
+        "title": "Lydkvalitet",
+        "id": "df7a4a25-e575-467f-85e9-8ad246d3d29a",
+        "references": [
+         "a65e8b98-713d-4bcc-8fb3-7be3f1a4cffd",
+         "ab634f66-7e4c-4c6e-bc0d-946736a29c10",
+         "cad0bc27-aecc-475e-96da-254e9c9121b7",
+         "d5e36f77-d778-4a0d-9bd9-0a61ad766333",
+         "a983b921-d8eb-42f7-bbdc-2b44a6c53578",
+         "b035644b-45cc-4873-8c0c-d231fd846b18",
+         "b127c05e-4d48-4173-b224-f10c820bd1fb",
+         "946b650c-6d16-47fd-a655-43531efd1e89",
+         "5585073b-7a79-4c4d-8921-dc89f9c230e0"
+        ]
+       },
+       "f38a190d-acce-4f99-971a-4ebcede88ef1": {
+        "title": "Forbindelse og opsætning",
+        "id": "f38a190d-acce-4f99-971a-4ebcede88ef1",
+        "references": [
+         "a65e8b98-713d-4bcc-8fb3-7be3f1a4cffd",
+         "ab634f66-7e4c-4c6e-bc0d-946736a29c10",
+         "a983b921-d8eb-42f7-bbdc-2b44a6c53578",
+         "1795f296-9af8-4d1e-9126-ce8793b2538b"
+        ]
+       }
+      },
+      "rating": 4.86842105263158,
+      "count": 38,
+      "reviewCount": 19,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 2,
+       "4": 1,
+       "5": 35
+      }
+     }
     },
     {
      "brand": "Sennheiser",
@@ -168,7 +238,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 24,
+        "availableQuantity": 40,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.999,-",
@@ -186,21 +256,21 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperiencePartly": 2
+    "numberOfStoresExperiencePartly": 3
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.67708333333333,
-   "count": 96,
-   "reviewCount": 56,
+   "rating": 4.68367346938776,
+   "count": 98,
+   "reviewCount": 58,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 6,
     "4": 11,
-    "5": 77
+    "5": 79
    }
   },
   "boxContent": [],

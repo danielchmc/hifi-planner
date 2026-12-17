@@ -101,7 +101,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 6,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -122,49 +122,65 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENSB01WMX kombinerer et stabilt og pålideligt vægbeslag med et flot design, enkel montering og hurtig, pålidelig levering. Det medfølgende tilbehør og den gode emballage skaber ekstra tryghed, mens én anmeldelse roser den tilhørende soundbar for varm, kraftfuld, punchy og omsluttende lyd. Samlet set fremstår produktet gennemført og meget tilfredsstillende.",
+   "summary": "SENSB01WMX leverer en sikker og velsiddende vægmonteringsløsning med elegant design og enkel betjening. Emballage, medfølgende tilbehør, vejledning og levering får stor ros. Det færdige soundbar-setup ledsages af en varm, kraftfuld og omsluttende lyd, der overgår tidligere premiumudstyr.",
    "headlines": {
-    "sturdy and reliable wall mounting": {
-     "sentimentAnalysis": "Beslaget beskrives som meget stabilt og opfylder sit formål pålideligt.",
-     "simpleTitle": "Stabil og pålidelig vægmontering",
+    "secure and reliable mounting": {
+     "sentimentAnalysis": "Vægbeslaget beskrives som meget stabilt og opfylder pålideligt sit formål.",
+     "simpleTitle": "Sikker og pålidelig montering",
      "bias": "positive",
-     "key": "sturdy_mounting",
-     "groupId": "d2239c54-1ef2-4651-a999-6a26e269ab6f"
+     "key": "secure-mounting",
+     "groupId": "d1821b97-a16e-434d-9961-d4435b55b851"
     },
-    "easy fit and handling": {
-     "sentimentAnalysis": "Produktet roses for perfekt pasform og nem håndtering.",
-     "simpleTitle": "Nem pasform og håndtering",
+    "good fit and easy handling": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver det elegante design, den enkle håndtering og den perfekte pasform.",
+     "simpleTitle": "God pasform og nem håndtering",
      "bias": "positive",
-     "key": "easy_fit",
-     "groupId": "d2239c54-1ef2-4651-a999-6a26e269ab6f"
+     "key": "fit-handling",
+     "groupId": "d1821b97-a16e-434d-9961-d4435b55b851"
     },
-    "fast and reliable delivery": {
-     "sentimentAnalysis": "Leveringen beskrives konsekvent som hurtig og pålidelig.",
+    "complete packaging and accessories": {
+     "sentimentAnalysis": "Produktet leveres godt pakket med tydelige instruktioner og alt forventet tilbehør inkluderet.",
+     "simpleTitle": "Komplet emballage og tilbehør",
+     "bias": "positive",
+     "key": "complete-packaging",
+     "groupId": "c8e48a00-7d7d-41b6-9091-e4e2ebe1bf86"
+    },
+    "fast, dependable delivery": {
+     "sentimentAnalysis": "Leveringen roses for at være hurtig og pålidelig.",
      "simpleTitle": "Hurtig og pålidelig levering",
      "bias": "positive",
-     "key": "fast_delivery",
-     "groupId": "d8808b75-159d-4592-aba9-64acb9c9c1fd"
+     "key": "fast-delivery",
+     "groupId": "84c84876-3825-4741-a62f-ffdd7a4c84c1"
     }
    },
    "grouping": {
-    "d2239c54-1ef2-4651-a999-6a26e269ab6f": {
+    "d1821b97-a16e-434d-9961-d4435b55b851": {
      "title": "Montering og pasform",
-     "id": "d2239c54-1ef2-4651-a999-6a26e269ab6f",
+     "id": "d1821b97-a16e-434d-9961-d4435b55b851",
      "references": [
       "70fac847-8bfe-47f6-865c-1b4e6f4e783c",
       "09373b3d-5b53-4e8f-b305-ba4e3a0b5063",
-      "fbab87ac-8bfc-4972-967a-6cc68d5b4e99",
+      "cfc1fd9f-8a4d-4164-a80e-d945b3cf9869",
       "9cbb05a6-c6e9-4f59-b67f-2fc12b401016",
       "0f089bd5-1e00-4775-87b2-2bc7dc1ddf61",
       "c1d571c8-1db4-40f8-83b0-acf8ba800e0b"
      ]
     },
-    "d8808b75-159d-4592-aba9-64acb9c9c1fd": {
-     "title": "Levering",
-     "id": "d8808b75-159d-4592-aba9-64acb9c9c1fd",
+    "84c84876-3825-4741-a62f-ffdd7a4c84c1": {
+     "title": "Levering og service",
+     "id": "84c84876-3825-4741-a62f-ffdd7a4c84c1",
      "references": [
       "685cc665-2a91-4a6b-91a5-9ef117808288",
-      "fbab87ac-8bfc-4972-967a-6cc68d5b4e99"
+      "fbab87ac-8bfc-4972-967a-6cc68d5b4e99",
+      "a05b3c00-3429-4919-9cd4-21c62102b4f7"
+     ]
+    },
+    "c8e48a00-7d7d-41b6-9091-e4e2ebe1bf86": {
+     "title": "Emballage og tilbehør",
+     "id": "c8e48a00-7d7d-41b6-9091-e4e2ebe1bf86",
+     "references": [
+      "09373b3d-5b53-4e8f-b305-ba4e3a0b5063",
+      "0f089bd5-1e00-4775-87b2-2bc7dc1ddf61"
      ]
     }
    },

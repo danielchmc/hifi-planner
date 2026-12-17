@@ -21,7 +21,7 @@
    "1b71d39e-5778-4980-913f-62ae02abd1c2",
    "1c4fdfa6-36e1-451c-a887-0c75f69b1674"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 283219,
@@ -61,7 +61,7 @@
     "productCode": "SONACECUSHIONBK",
     "ean": "8720862502277",
     "priceDetails": {
-     "priceValueId": 1208765,
+     "priceValueId": 1350415,
      "price": 359,
      "priceFormatted": "359,-",
      "salesUnit": "par",
@@ -99,11 +99,10 @@
      "productCode": "SONACECUSHIONBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -134,7 +133,7 @@
     "productCode": "SONACECUSHIONWH",
     "ean": "8720862502260",
     "priceDetails": {
-     "priceValueId": 1209040,
+     "priceValueId": 1350416,
      "price": 359,
      "priceFormatted": "359,-",
      "salesUnit": "par",
