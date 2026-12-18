@@ -28,7 +28,7 @@
    "3cb41689-c63a-4513-aaa2-81e5df1f644d",
    "314f977f-764b-4594-9284-76762cbdbb1f"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 201789,
@@ -238,12 +238,11 @@
      "productCode": "BOBEOS2V3BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -328,12 +327,11 @@
      "productCode": "BOBEOS2V3GO"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 31. januar",
+     "deliveryDate": "2027-01-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 5,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -428,7 +426,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 2,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -495,41 +493,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOBEOS2 får stor ros for sin varme, detaljerede og kraftfulde lyd, det elegante design og den kompakte udformning. B&O-appen opleves som rimeligt intuitiv, og opsætningen er nem, mens en anmeldelse nævner lejlighedsvise problemer med Bluetooth-stabiliteten. Samlet set leverer BOBEOS2 en imponerende og tilfredsstillende lytteoplevelse med et eksklusivt præg.",
+   "summary": "BOBEOS2 leverer varm, kraftfuld og omsluttende lyd i et stilfuldt, kompakt design, der imponerer lytterne. Appen og installationen er generelt nemme at bruge, og direkte Spotify-understøttelse er praktisk. Bluetooth-stabiliteten kan lejlighedsvis skuffe, men den samlede oplevelse lever i høj grad op til forventningerne til mærket.",
    "headlines": {
-    "rich, powerful sound": {
-     "sentimentAnalysis": "Lyden beskrives konsekvent som fremragende, fantastisk og kraftfuld med en imponerende gengivelse trods det kompakte format.",
-     "simpleTitle": "Fyldig og kraftfuld lyd",
+    "excellent sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som god, fantastisk eller fremragende og er dermed den tydeligste styrke.",
+     "simpleTitle": "Fremragende lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "6fe9e16c-7cbf-463f-b1d7-058a431af809"
+     "groupId": "c2cdf081-16a4-4f2f-900e-5c39c295ed23"
     },
-    "elegant, premium design": {
-     "sentimentAnalysis": "Udseendet roses gentagne gange som attraktivt, elegant og passende til mærkets eksklusive positionering.",
-     "simpleTitle": "Elegant design i høj kvalitet",
+    "stylish design": {
+     "sentimentAnalysis": "Udseendet roses konsekvent som smukt, stilfuldt og imponerende.",
+     "simpleTitle": "Stilfuldt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "56c014d9-bcf6-4660-90ec-87a7831631fb"
+     "groupId": "5adca661-28bb-41c4-9b4a-8b4706a15a44"
     },
-    "intuitive app and easy setup": {
-     "sentimentAnalysis": "Appen opleves som rimeligt intuitiv, opsætningen er enkel, og direkte Spotify-understøttelse er praktisk.",
-     "simpleTitle": "Intuitiv app og nem opsætning",
+    "easy app and installation": {
+     "sentimentAnalysis": "Appen anses for rimeligt intuitiv, mens installationen beskrives som meget nem; direkte Spotify-afspilning er en ekstra bekvemmelighed.",
+     "simpleTitle": "Nem app og installation",
      "bias": "positive",
-     "key": "app-and-setup",
-     "groupId": "d4cd2b1e-775f-429b-b1fa-ee014e6a2e43"
-    },
-    "bluetooth connection can be unstable": {
-     "sentimentAnalysis": "Bluetooth-stabiliteten nævnes som en mulig svaghed, selv om problemet ikke går igen i alle anmeldelser.",
-     "simpleTitle": "Bluetooth-forbindelsen kan være ustabil",
-     "bias": "negative",
-     "key": "sound-quality",
-     "groupId": "6fe9e16c-7cbf-463f-b1d7-058a431af809"
+     "key": "app-connectivity",
+     "groupId": "7130a11c-e54c-4a9d-ba3f-4e967345ebb5"
     }
    },
    "grouping": {
-    "6fe9e16c-7cbf-463f-b1d7-058a431af809": {
+    "c2cdf081-16a4-4f2f-900e-5c39c295ed23": {
      "title": "Lydkvalitet",
-     "id": "6fe9e16c-7cbf-463f-b1d7-058a431af809",
+     "id": "c2cdf081-16a4-4f2f-900e-5c39c295ed23",
      "references": [
       "82669b65-9b56-4ae0-92d7-d510f1a0f5b9",
       "3718ff7b-323d-49ad-8447-fd9b003715b0",
@@ -539,9 +530,9 @@
       "33910c64-b990-4c95-af62-11515b77cdef"
      ]
     },
-    "56c014d9-bcf6-4660-90ec-87a7831631fb": {
+    "5adca661-28bb-41c4-9b4a-8b4706a15a44": {
      "title": "Design",
-     "id": "56c014d9-bcf6-4660-90ec-87a7831631fb",
+     "id": "5adca661-28bb-41c4-9b4a-8b4706a15a44",
      "references": [
       "82669b65-9b56-4ae0-92d7-d510f1a0f5b9",
       "3718ff7b-323d-49ad-8447-fd9b003715b0",
@@ -550,10 +541,11 @@
       "b836c1d3-b27f-47c7-a553-6cafeccdd7af"
      ]
     },
-    "d4cd2b1e-775f-429b-b1fa-ee014e6a2e43": {
-     "title": "App og opsætning",
-     "id": "d4cd2b1e-775f-429b-b1fa-ee014e6a2e43",
+    "7130a11c-e54c-4a9d-ba3f-4e967345ebb5": {
+     "title": "App og forbindelser",
+     "id": "7130a11c-e54c-4a9d-ba3f-4e967345ebb5",
      "references": [
+      "3718ff7b-323d-49ad-8447-fd9b003715b0",
       "faaac4cd-5514-468f-9170-3d3cf6af9d2c",
       "12f3683b-ffa5-49c2-a8df-6e705a01c5e9"
      ]

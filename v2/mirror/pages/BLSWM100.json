@@ -15,7 +15,7 @@
    "58a6a1da-8778-4b00-bb47-e28d258c531e",
    "7a731b96-d097-48e3-bde8-d8b7e05b3ffc"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 44171,
@@ -103,12 +103,11 @@
      "productCode": "BLSWM100BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 18. marts",
+     "deliveryDate": "2027-03-18T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -134,79 +133,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Produktet leverer en varm, fyldig og omsluttende lydoplevelse og giver samtidig en kompakt og elegant vægmontering. Installationen er generelt hurtig og nem, med en solid konstruktion og fleksibel placering. De største ulemper er den lidt høje pris og den besværlige adgang til spændeskruerne i visse vandrette eller vægnære positioner.",
+   "summary": "BLSWM100 leverer en varm og slagkraftig lyd samt diskret og stabil vægmontering med gode muligheder for placering. Monteringen er generelt nem, og de kompakte beslag falder elegant ind i rummet. Enkelte detaljer virker mindre gennemarbejdede, da efterspænding kan være besværlig i bestemte positioner, og prisen kan føles høj.",
    "headlines": {
-    "solid and stable construction": {
-     "sentimentAnalysis": "Beslagene roses gentagne gange for at være solide, robuste og stabile.",
-     "simpleTitle": "Solid og stabil konstruktion",
+    "stable and discreet construction": {
+     "sentimentAnalysis": "Beslagene opfattes som solide, stabile, robuste og diskrete.",
+     "simpleTitle": "Stabil og diskret konstruktion",
      "bias": "positive",
      "key": "stability",
-     "groupId": "bb6e29c6-c2c3-4494-98ea-bee3b2469475"
+     "groupId": "9015d92f-ec41-4c95-8616-98632e70ed2b"
     },
-    "quick and easy to install": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver, at monteringen er ligetil, enkel og nem.",
-     "simpleTitle": "Hurtig og nem montering",
+    "easy installation": {
+     "sentimentAnalysis": "Monteringen beskrives gentagne gange som nem, enkel og praktisk.",
+     "simpleTitle": "Nem montering",
      "bias": "positive",
      "key": "installation",
-     "groupId": "bd7cd4c8-18a8-4d98-8d86-f693fb335e04"
+     "groupId": "9d2ca8d0-c0b9-4300-a059-19d24916c296"
     },
     "flexible positioning": {
-     "sentimentAnalysis": "Beslagene giver gode justeringsmuligheder og gør det muligt at placere højttalerne efter ønske.",
+     "sentimentAnalysis": "Beslagene giver gode justeringsmuligheder og lader højttalerne placeres efter ønske.",
      "simpleTitle": "Fleksibel placering",
      "bias": "positive",
-     "key": "adjustability",
-     "groupId": "bcfe365e-7a57-4d2b-8f87-c9dc98e37548"
+     "key": "adjustment",
+     "groupId": "ffde75c9-d919-4f4d-89c3-6d008fc473fd"
     },
-    "rich, powerful sound": {
-     "sentimentAnalysis": "Lyden beskrives som meget god og fantastisk og giver et klart positivt indtryk.",
-     "simpleTitle": "Fyldig, kraftfuld lyd",
+    "warm, powerful sound": {
+     "sentimentAnalysis": "Lyden roses som meget god, fantastisk, varm og kraftfuld.",
+     "simpleTitle": "Varm og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "f4a7ca5d-b40f-4dbe-b460-adac43cb1ea6"
+     "groupId": "7454747f-3fdd-475d-8fcf-e875cd6c0793"
     },
-    "discreet wall-mounted appearance": {
-     "sentimentAnalysis": "Det diskrete design falder ubemærket ind i væggen og opfattes som elegant.",
-     "simpleTitle": "Diskret udseende på væggen",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "80e642dc-f36c-4ed7-8d3a-a2e5bf469a7b"
-    },
-    "awkward access to tightening screws": {
-     "sentimentAnalysis": "Vandrette eller vægvendte højttalerpositioner kan gøre den sidste tilspænding besværlig og kræve en skruetrækker eller adskillelse.",
-     "simpleTitle": "Besværlig adgang til spændeskruer",
+    "awkward tightening in some positions": {
+     "sentimentAnalysis": "Ekstra efterspænding kan kræve adskillelse eller en lille skruetrækker, når højttalerne vender mod væggen.",
+     "simpleTitle": "Besværlig efterspænding i visse positioner",
      "bias": "negative",
-     "key": "installation",
-     "groupId": "bd7cd4c8-18a8-4d98-8d86-f693fb335e04"
+     "key": "tightening",
+     "groupId": "de16481e-c3e4-49a1-8257-cf7af715160f"
     }
    },
    "grouping": {
-    "bb6e29c6-c2c3-4494-98ea-bee3b2469475": {
-     "title": "Stabilitet",
-     "id": "bb6e29c6-c2c3-4494-98ea-bee3b2469475",
-     "references": [
-      "ca91600f-ff89-4292-bbc8-6e9db7082d1a",
-      "49fc3c8a-74a9-40f4-907b-1e9fe4396cad",
-      "52ff680c-b51d-4831-ab60-60a455e8e09f",
-      "c4338746-a387-43f9-ad80-fba323cd8088",
-      "d566e898-f4ca-48a9-a285-4f01aae11fe7",
-      "52a00f72-e350-47a4-9fc6-a22f3af6b0c2",
-      "b384ede9-3cf1-4c70-b357-efca0675457a"
-     ]
-    },
-    "bd7cd4c8-18a8-4d98-8d86-f693fb335e04": {
+    "9d2ca8d0-c0b9-4300-a059-19d24916c296": {
      "title": "Montering",
-     "id": "bd7cd4c8-18a8-4d98-8d86-f693fb335e04",
+     "id": "9d2ca8d0-c0b9-4300-a059-19d24916c296",
      "references": [
       "2b8bad19-cba9-42cd-8b88-319e6e85ac30",
       "52ff680c-b51d-4831-ab60-60a455e8e09f",
       "6986bfc6-3098-4b28-809c-bb5d7324ba02",
       "c26bcc73-77d0-40b6-9752-99b189869953",
+      "134e147c-2f8b-4860-bef5-ea34bf9d3fa4",
       "2624af28-d15f-43a3-b140-10d79f9ea7b3"
      ]
     },
-    "bcfe365e-7a57-4d2b-8f87-c9dc98e37548": {
+    "ffde75c9-d919-4f4d-89c3-6d008fc473fd": {
      "title": "Justerbarhed",
-     "id": "bcfe365e-7a57-4d2b-8f87-c9dc98e37548",
+     "id": "ffde75c9-d919-4f4d-89c3-6d008fc473fd",
      "references": [
       "49fc3c8a-74a9-40f4-907b-1e9fe4396cad",
       "169c3f53-0204-4983-9093-6230de0804ce",
@@ -214,21 +194,31 @@
       "6ee6124d-7f78-438a-b0c9-8ec7582ab7b3"
      ]
     },
-    "80e642dc-f36c-4ed7-8d3a-a2e5bf469a7b": {
-     "title": "Design",
-     "id": "80e642dc-f36c-4ed7-8d3a-a2e5bf469a7b",
+    "9015d92f-ec41-4c95-8616-98632e70ed2b": {
+     "title": "Stabilitet",
+     "id": "9015d92f-ec41-4c95-8616-98632e70ed2b",
      "references": [
-      "49fc3c8a-74a9-40f4-907b-1e9fe4396cad",
-      "28a535bf-b1eb-4e7f-a994-1f056492b206",
-      "c3c7e0bf-8e73-40fd-9314-28d8fe228a5b"
+      "52ff680c-b51d-4831-ab60-60a455e8e09f",
+      "4338746-a387-43f9-ad80-fba323cd8088",
+      "d566e898-f4ca-48a9-a285-4f01aae11fe7",
+      "52a00f72-e350-47a4-9fc6-a22f3af6b0c2",
+      "b384ede9-3cf1-4c70-b357-efca0675457a"
      ]
     },
-    "f4a7ca5d-b40f-4dbe-b460-adac43cb1ea6": {
+    "7454747f-3fdd-475d-8fcf-e875cd6c0793": {
      "title": "Lydkvalitet",
-     "id": "f4a7ca5d-b40f-4dbe-b460-adac43cb1ea6",
+     "id": "7454747f-3fdd-475d-8fcf-e875cd6c0793",
      "references": [
       "7e0a8856-87a8-4cdd-bf48-dd64eb189e8d",
       "55f31f90-0491-48c3-b8f5-9c1cb3c634e2"
+     ]
+    },
+    "de16481e-c3e4-49a1-8257-cf7af715160f": {
+     "title": "Efterspænding",
+     "id": "de16481e-c3e4-49a1-8257-cf7af715160f",
+     "references": [
+      "964cea39-116f-4150-bc92-280e498e68ef",
+      "c1990e67-430c-45ab-9555-48b1318f158f"
      ]
     }
    },
