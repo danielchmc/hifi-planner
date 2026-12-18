@@ -91,11 +91,10 @@
         "productCode": "BWCDA4DBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "16.499,-",
        "priceRaw": 16499,
@@ -104,7 +103,8 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BWCDA4D"
+     "parentProductCode": "BWCDA4D",
+     "reviews": {}
     },
     {
      "brand": "Bowers & Wilkins",

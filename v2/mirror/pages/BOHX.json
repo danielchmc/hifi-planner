@@ -270,7 +270,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 37,
+     "availableQuantity": 31,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -401,7 +401,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 37,
+     "availableQuantity": 61,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -529,7 +529,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 63,
+     "availableQuantity": 56,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -627,65 +627,56 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOHX leverer en begejstrende og førsteklasses lytteoplevelse med varm, klar og omsluttende lyd, høj komfort, elegante materialer og nyttige indstillingsmuligheder i appen. Den aktive støjreduktion, batteritiden og transparensfunktionerne får generelt ros, mens touch-betjeningen er den tydeligste svaghed og til tider føles upræcis eller uintuitiv. Samlet set er BOHX en raffineret og meget fornøjelig hovedtelefon, især for lyttere der værdsætter musikalitet, komfort og design.",
+   "summary": "BOHX roses bredt for varm, klar og omsluttende lyd, førsteklasses materialer, attraktivt design og fremragende komfort. Støjreduktion, app-baseret lydtilpasning og batteritid er generelt stærke, mens touch-betjeningen er den tydeligste svaghed og ofte føles følsom, ustabil eller uintuitiv. Samlet set er BOHX en luksuriøs og meget fornøjelig hovedtelefon med alsidig lyd og en overbevisende premiumoplevelse.",
    "headlines": {
-    "touch controls are imprecise and unintuitive": {
-     "sentimentAnalysis": "Gestus til lydstyrke, pause og afspilning kræver ofte for stor præcision eller flere forsøg, hvilket gør touch-betjeningen til den vigtigste tilbagevendende kritik.",
-     "simpleTitle": "Touch-betjeningen er upræcis og uintuitiv",
+    "touch controls can be unreliable": {
+     "sentimentAnalysis": "Bevægelser til lydstyrke, afspilning og pause registreres nogle gange ikke, reagerer for følsomt eller kræver flere forsøg.",
+     "simpleTitle": "Touch-betjeningen kan være ustabil",
      "bias": "negative",
-     "key": "touch-controls",
-     "groupId": "8ce723f4-6221-47f7-b63b-9cf7a36b76f9"
+     "key": "controls-touch",
+     "groupId": "27766881-09df-496c-9cb7-28fc8dfb3314"
+    },
+    "excellent comfort for extended listening": {
+     "sentimentAnalysis": "Den lette pasform, de bløde materialer og det afbalancerede tryk forbliver behagelige i mange timer.",
+     "simpleTitle": "Fremragende komfort ved lang tids brug",
+     "bias": "positive",
+     "key": "comfort-long-use",
+     "groupId": "77da03af-68de-4362-b9f1-6d7c904d6e9f"
+    },
+    "premium design and materials": {
+     "sentimentAnalysis": "Elegant design, læder og raffineret udførelse giver en tydelig eksklusiv fornemmelse.",
+     "simpleTitle": "Eksklusivt design og materialer",
+     "bias": "positive",
+     "key": "design-premium",
+     "groupId": "97d2dd03-3088-47cc-be7c-c6eb1702e632"
+    },
+    "effective, adjustable noise cancellation": {
+     "sentimentAnalysis": "Støjreduktionen fungerer godt i forskellige miljøer og kan justeres, så man stadig kan høre omgivelserne.",
+     "simpleTitle": "Effektiv, justerbar støjreduktion",
+     "bias": "positive",
+     "key": "anc-effective",
+     "groupId": "c94d2afe-aabf-42d2-91f1-910b3b3910e6"
     },
     "warm, clear and highly detailed sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som klar, afbalanceret, varm, kraftfuld og musikalsk med mange detaljer og et stort lydbillede.",
+     "sentimentAnalysis": "Lyden beskrives som varm, klar, velafbalanceret, kraftfuld og omsluttende med mange detaljer og et bredt lydbillede.",
      "simpleTitle": "Varm, klar og meget detaljeret lyd",
      "bias": "positive",
-     "key": "warm-clear-sound",
-     "groupId": "dc2a8a14-154f-4a96-83b4-77a0ed012e73"
+     "key": "sound-warm-clear",
+     "groupId": "c0623ca8-9c11-45c9-a2a0-cd4006dc1508"
     },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Hovedtelefonerne får bred ros for en behagelig pasform, der også fungerer godt uden træthed under lange lytteperioder.",
-     "simpleTitle": "Behagelig ved lang tids brug",
-     "bias": "positive",
-     "key": "long-listening-comfort",
-     "groupId": "6b2aea4f-7e07-4c9d-b118-e3fcaaa7fc99"
-    },
-    "premium materials and striking design": {
-     "sentimentAnalysis": "Byggekvalitet, læder, finish og design giver et tydeligt eksklusivt indtryk, som mange finder attraktivt og pengene værd.",
-     "simpleTitle": "Eksklusive materialer og iøjnefaldende design",
-     "bias": "positive",
-     "key": "premium-design",
-     "groupId": "b2abe82d-716a-4c90-a309-ed1d1e72038f"
-    },
-    "noise cancellation works well in noisy settings": {
-     "sentimentAnalysis": "Støjreduktionen opleves generelt som effektiv, justerbar og nyttig i tog, på stationer og i andre forstyrrende omgivelser.",
-     "simpleTitle": "Støjreduktionen fungerer godt i støjende omgivelser",
-     "bias": "positive",
-     "key": "effective-anc",
-     "groupId": "49f5d9dc-9821-43df-8b5d-ad61b398cfdf"
-    },
-    "long battery life reduces charging frequency": {
-     "sentimentAnalysis": "Batteritiden får ros for at være lang, så der kun sjældent skal oplades, og driftstiden er meget god.",
-     "simpleTitle": "Lang batteritid mindsker behovet for opladning",
-     "bias": "positive",
-     "key": "lasting-battery",
-     "groupId": "c76c59f5-b87c-4229-a0d2-d374c3cd85a3"
-    },
-    "bass can feel light without app tuning": {
-     "sentimentAnalysis": "Nogle lyttere oplever standardlyden som for diskantpræget eller basfattig, selv om balancen kan forbedres i appen.",
-     "simpleTitle": "Bassen kan virke let uden justering i appen",
+    "bass balance may need app adjustment": {
+     "sentimentAnalysis": "Nogle oplever standardindstillingen som lidt basfattig eller for lys, men balancen kan forbedres med equalizeren i appen.",
+     "simpleTitle": "Basbalancen kan kræve justering i appen",
      "bias": "negative",
-     "key": "light-bass",
-     "groupId": "dc2a8a14-154f-4a96-83b4-77a0ed012e73"
+     "key": "sound-bass-tuning",
+     "groupId": "c0623ca8-9c11-45c9-a2a0-cd4006dc1508"
     }
    },
    "grouping": {
-    "dc2a8a14-154f-4a96-83b4-77a0ed012e73": {
+    "c0623ca8-9c11-45c9-a2a0-cd4006dc1508": {
      "title": "Lydkvalitet",
-     "id": "dc2a8a14-154f-4a96-83b4-77a0ed012e73",
+     "id": "c0623ca8-9c11-45c9-a2a0-cd4006dc1508",
      "references": [
-      "af140501-2ab4-4a69-a599-c90a19e5fef9",
-      "4be7996e-5d95-40c4-b59d-2da4a45bb9fa",
       "818ed4a2-e1c4-45c3-ace1-d1e5e8b02426",
       "9b3ba3f9-f6b6-45c5-8578-71d5449c0aa6",
       "6ac65ffe-1a90-44c6-a4c3-10c2e1f5bf41",
@@ -737,15 +728,42 @@
       "d9a15250-8ada-4be2-baba-51725b883bda"
      ]
     },
-    "6b2aea4f-7e07-4c9d-b118-e3fcaaa7fc99": {
-     "title": "Komfort og pasform",
-     "id": "6b2aea4f-7e07-4c9d-b118-e3fcaaa7fc99",
+    "97d2dd03-3088-47cc-be7c-c6eb1702e632": {
+     "title": "Design og byggekvalitet",
+     "id": "97d2dd03-3088-47cc-be7c-c6eb1702e632",
+     "references": [
+      "4be7996e-5d95-40c4-b59d-2da4a45bb9fa",
+      "6ac65ffe-1a90-44c6-a4c3-10c2e1f5bf41",
+      "f87c2f09-21e9-4b83-879b-e1c6bad29e47",
+      "4b8284b9-97f2-491c-8fd2-68c210aa29d5",
+      "20f523aa-4d7a-420d-a79f-bc7b93b71ef1",
+      "fcd030be-cc03-4eef-a4c2-096f41921558",
+      "82100ad7-6915-4a43-b60a-fa3907bc74f9",
+      "3ed12e09-3268-4662-b202-8ed9eb527ac3",
+      "a16b2362-e290-4f15-9b4e-bb0696a5ef53",
+      "4a7dc7d4-9d1a-438a-aa0f-26bb073c5f84",
+      "6b98c0de-3f92-429f-b14c-ffd0cb73af64",
+      "9aee8f2c-8ecf-4b6c-97ae-a08f6021d0f5",
+      "da4d18d2-dbdf-4386-851c-bf6c18bf7a56",
+      "cd4fe86e-49ee-4537-9d8c-5b87af6dbc03",
+      "86ed90d8-117e-429e-947a-c2ae7c5cf1d9",
+      "0566bca2-c770-4f8f-8280-8e97adf668d9",
+      "3bfe324e-b152-47a8-a067-0d934f6c5879",
+      "1b7a29bf-29ce-4385-908a-fdb5bf691ac0",
+      "d3bfe047-3d00-4031-b2a2-e48a06e79296",
+      "699fb688-8e86-460b-b987-f781d7bed78c",
+      "8a139114-926e-4c9e-89a6-27b96f957c14",
+      "b5ddeec5-0d4e-4c0e-9323-182f6dcdc830"
+     ]
+    },
+    "77da03af-68de-4362-b9f1-6d7c904d6e9f": {
+     "title": "Komfort",
+     "id": "77da03af-68de-4362-b9f1-6d7c904d6e9f",
      "references": [
       "818ed4a2-e1c4-45c3-ace1-d1e5e8b02426",
-      "9a0f1001-b709-44a0-9797-c412bcd226d7",
       "9b3ba3f9-f6b6-45c5-8578-71d5449c0aa6",
+      "9a0f1001-b709-44a0-9797-c412bcd226d7",
       "1440544c-5555-4522-9b1a-26179fcd941c",
-      "f76f23ef-f640-4777-b595-ee512575de7f",
       "597255dc-19bd-40ff-8726-36b9bf24f638",
       "9aee8f2c-8ecf-4b6c-97ae-a08f6021d0f5",
       "ae244d64-14d9-4c09-a921-b1d3106922c8",
@@ -754,77 +772,50 @@
       "06077ac5-1809-4859-804b-9a8d193bfb15",
       "3bfe324e-b152-47a8-a067-0d934f6c5879",
       "1b7a29bf-29ce-4385-908a-fdb5bf691ac0",
-      "f33924f3-491e-4533-bfb3-529ab92f811f",
-      "8e2d5df4-119f-4dbc-9a36-924c0e77480f",
+      "18f15ba8-b286-47c7-a9d1-3a9571488a7a",
+      "d3bfe047-3d00-4031-b2a2-e48a06e79296",
       "13ab2e15-f4c0-4588-a638-2dde9fda8d1d",
       "a9e2f7d2-b05d-4aaf-a761-7a5c1a25ba04",
+      "f33924f3-491e-4533-bfb3-529ab92f811f",
+      "8e2d5df4-119f-4dbc-9a36-924c0e77480f",
       "8a139114-926e-4c9e-89a6-27b96f957c14"
      ]
     },
-    "b2abe82d-716a-4c90-a309-ed1d1e72038f": {
-     "title": "Design og byggekvalitet",
-     "id": "b2abe82d-716a-4c90-a309-ed1d1e72038f",
-     "references": [
-      "6ac65ffe-1a90-44c6-a4c3-10c2e1f5bf41",
-      "f87c2f09-21e9-4b83-879b-e1c6bad29e47",
-      "fb888e45-b287-4030-8ed5-ecd88929f822",
-      "4a7dc7d4-9d1a-438a-aa0f-26bb073c5f84",
-      "3ed12e09-3268-4662-b202-8ed9eb527ac3",
-      "a16b2362-e290-4f15-9b4e-bb0696a5ef53",
-      "f98c0ab3-c72e-4c07-bab6-a39614bc0adc",
-      "6b98c0de-3f92-429f-b14c-ffd0cb73af64",
-      "9aee8f2c-8ecf-4b6c-97ae-a08f6021d0f5",
-      "da4d18d2-dbdf-4386-851c-bf6c18bf7a56",
-      "cd4fe86e-49ee-4537-9d8c-5b87af6dbc03",
-      "86ed90d8-117e-429e-947a-c2ae7c5cf1d9",
-      "0566bca2-c770-4f8f-8280-8e97adf668d9",
-      "d3bfe047-3d00-4031-b2a2-e48a06e79296",
-      "699fb688-8e86-460b-b987-f781d7bed78c",
-      "8a139114-926e-4c9e-89a6-27b96f957c14",
-      "04de0161-1f66-42a7-a8ab-3d6cc563e186"
-     ]
-    },
-    "8ce723f4-6221-47f7-b63b-9cf7a36b76f9": {
-     "title": "Betjening",
-     "id": "8ce723f4-6221-47f7-b63b-9cf7a36b76f9",
+    "27766881-09df-496c-9cb7-28fc8dfb3314": {
+     "title": "Betjening og app",
+     "id": "27766881-09df-496c-9cb7-28fc8dfb3314",
      "references": [
       "818ed4a2-e1c4-45c3-ace1-d1e5e8b02426",
       "4b8284b9-97f2-491c-8fd2-68c210aa29d5",
       "fb888e45-b287-4030-8ed5-ecd88929f822",
+      "fcd030be-cc03-4eef-a4c2-096f41921558",
       "a16b2362-e290-4f15-9b4e-bb0696a5ef53",
-      "76ef13c1-8bfe-4f97-8344-329a28233166",
       "cd4fe86e-49ee-4537-9d8c-5b87af6dbc03",
-      "f33924f3-491e-4533-bfb3-529ab92f811f",
+      "86ed90d8-117e-429e-947a-c2ae7c5cf1d9",
+      "612f504f-7eaa-464f-88b4-860c0d4c319e",
+      "06077ac5-1809-4859-804b-9a8d193bfb15",
       "3bfe324e-b152-47a8-a067-0d934f6c5879",
       "d45a4ac4-03da-4272-81d8-0b1028dbd36d",
       "26b5421e-5075-41e2-bbef-3c72bf468466",
-      "06077ac5-1809-4859-804b-9a8d193bfb15",
-      "3235f205-d658-4592-af9f-41a541d20f65"
+      "f33924f3-491e-4533-bfb3-529ab92f811f",
+      "5fad6948-4882-4b15-b821-35f367fd744c",
+      "3235f205-d658-4592-af9f-41a541d20f65",
+      "63ea6afb-8fd6-40e7-92f9-2efdd130b27f"
      ]
     },
-    "49f5d9dc-9821-43df-8b5d-ad61b398cfdf": {
+    "c94d2afe-aabf-42d2-91f1-910b3b3910e6": {
      "title": "Støjreduktion",
-     "id": "49f5d9dc-9821-43df-8b5d-ad61b398cfdf",
+     "id": "c94d2afe-aabf-42d2-91f1-910b3b3910e6",
      "references": [
       "20f523aa-4d7a-420d-a79f-bc7b93b71ef1",
       "fb888e45-b287-4030-8ed5-ecd88929f822",
       "fcd030be-cc03-4eef-a4c2-096f41921558",
       "cd4fe86e-49ee-4537-9d8c-5b87af6dbc03",
       "612f504f-7eaa-464f-88b4-860c0d4c319e",
+      "06077ac5-1809-4859-804b-9a8d193bfb15",
       "3bfe324e-b152-47a8-a067-0d934f6c5879",
       "13ab2e15-f4c0-4588-a638-2dde9fda8d1d",
-      "06077ac5-1809-4859-804b-9a8d193bfb15",
       "b2523bc7-59cf-4b38-a991-6fa97978cc08"
-     ]
-    },
-    "c76c59f5-b87c-4229-a0d2-d374c3cd85a3": {
-     "title": "Batteritid",
-     "id": "c76c59f5-b87c-4229-a0d2-d374c3cd85a3",
-     "references": [
-      "9b3ba3f9-f6b6-45c5-8578-71d5449c0aa6",
-      "fb888e45-b287-4030-8ed5-ecd88929f822",
-      "fcd030be-cc03-4eef-a4c2-096f41921558",
-      "86ed90d8-117e-429e-947a-c2ae7c5cf1d9"
      ]
     }
    },

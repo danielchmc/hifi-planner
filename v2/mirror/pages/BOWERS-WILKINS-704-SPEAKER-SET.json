@@ -18,7 +18,7 @@
   "gallery": [
    "07d7603f-a1ec-4843-94db-d76f541c0521"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 216088,
@@ -161,10 +161,11 @@
         "productCode": "BWDB4WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager søndag den 13. december",
-        "deliveryDate": "2026-12-13T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 13,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.999,-",
        "priceRaw": 17999,
@@ -186,7 +187,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 28,
+        "availableQuantity": 23,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.999,-",
@@ -238,11 +239,10 @@
         "productCode": "BWHTM72S3WH"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager lørdag den 26. december",
+        "deliveryDate": "2026-12-26T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "10.499,-",
        "priceRaw": 10499,
@@ -274,69 +274,7 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BWHTM72S3",
-     "reviews": {
-      "summary": "Bowers & Wilkins HTM72 S3 leverer varm, klar og slagkraftig dialog med imponerende stemmegengivelse og en stærk samlet lyd. Den sømløse klanglige matchning på tværs af 7-serien gør centerhøjttaleren særligt medrivende i hjemmebiografen. De kompakte mål, den flotte finish og den gode pris styrker helhedsindtrykket, selv om én anmelder foretrækker det tidligere frontgitter.",
-      "headlines": {
-       "very good overall sound": {
-        "sentimentAnalysis": "Højttaleren roses gentagne gange for fremragende, meget god eller behagelig lyd.",
-        "simpleTitle": "Meget god samlet lyd",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
-       },
-       "excellent match with other 7 Series speakers": {
-        "sentimentAnalysis": "HTM72 S3 integreres problemfrit i flere Bowers & Wilkins 7-serie-opsætninger.",
-        "simpleTitle": "Fremragende match med andre højttalere i 7-serien",
-        "bias": "positive",
-        "key": "system-match",
-        "groupId": "35b28950-969c-4a13-9b42-822353a3413a"
-       },
-       "clear, powerful dialogue and vocals": {
-        "sentimentAnalysis": "Dialog og stemmer gengives med enestående klarhed og nærvær.",
-        "simpleTitle": "Klar og kraftfuld dialog og stemmegengivelse",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
-       }
-      },
-      "grouping": {
-       "54d6dd88-f7bd-43c3-b241-2b176a76386e": {
-        "title": "Lydkvalitet",
-        "id": "54d6dd88-f7bd-43c3-b241-2b176a76386e",
-        "references": [
-         "1074c727-4969-477c-a336-bc7f4c8c7c63",
-         "e7652a01-87ed-4e3a-8050-2a2182e7c103",
-         "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
-         "26d1fef4-4da4-4777-b419-50b391a6e62f",
-         "dc14974a-877d-409e-8897-5ec5306acef7",
-         "dfdb698e-afb5-4ae1-8a74-5788ff7ac49e",
-         "63cd04ca-606f-4666-83c4-47ea328ba840"
-        ]
-       },
-       "35b28950-969c-4a13-9b42-822353a3413a": {
-        "title": "Systemmatchning",
-        "id": "35b28950-969c-4a13-9b42-822353a3413a",
-        "references": [
-         "1074c727-4969-477c-a336-bc7f4c8c7c63",
-         "e7652a01-87ed-4e3a-8050-2a2182e7c103",
-         "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
-         "a798bb7e-3dc4-4dd0-8e17-9d8edf56d592",
-         "87719f46-8890-4fd6-9480-53af76cec1d4"
-        ]
-       }
-      },
-      "rating": 4.81818181818182,
-      "count": 22,
-      "reviewCount": 11,
-      "distribution": {
-       "1": 0,
-       "2": 0,
-       "3": 0,
-       "4": 4,
-       "5": 18
-      }
-     }
+     "parentProductCode": "BWHTM72S3"
     },
     {
      "brand": "Bowers & Wilkins",
@@ -358,7 +296,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 16,
+        "availableQuantity": 6,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -381,7 +319,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 22,
+        "availableQuantity": 18,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -404,7 +342,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 50,
+        "availableQuantity": 46,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -436,7 +374,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 20,
+        "availableQuantity": 18,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -459,7 +397,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 48,
+        "availableQuantity": 44,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -482,7 +420,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 50,
+        "availableQuantity": 46,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -497,23 +435,23 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager søndag den 13. december",
-    "deliveryDate": "2026-12-13T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.8297213622291,
-   "count": 323,
+   "rating": 4.83128834355828,
+   "count": 326,
    "reviewCount": 155,
    "distribution": {
     "1": 4,
     "2": 1,
     "3": 3,
     "4": 30,
-    "5": 285
+    "5": 288
    }
   },
   "boxContent": [],

@@ -24,7 +24,7 @@
    "27847ea0-c316-4e51-9151-404fdf7cd1e8",
    "cff67529-81c0-43a4-8489-a4b0f44bb8f6"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 228155,
@@ -216,11 +216,10 @@
      "productCode": "BW705S3SIGEBONY"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

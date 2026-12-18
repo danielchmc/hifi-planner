@@ -234,8 +234,8 @@
      "productCode": "BW804D5DWA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 23. december",
-     "deliveryDate": "2026-12-23T00:00:00Z",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
      "inventoryStatusType": "notInStockAtpDate"
@@ -315,12 +315,11 @@
      "productCode": "BW804D5LWA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 2-4 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

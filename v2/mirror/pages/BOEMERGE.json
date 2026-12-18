@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 31,
+     "availableQuantity": 39,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -321,34 +321,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOEMERGE leverer en bemærkelsesværdig varm, slagkraftig og omsluttende lyd fra et kompakt, elegant kabinet med energi nok til at fylde et mellemstort rum. Det raffinerede skandinaviske design, den solide kvalitet og den nemme betjening gør højttaleren til et stilfuldt og pladsbesparende valg. Stereoparring giver en tilfredsstillende fylde, mens den dybeste bas og enkelte kompatibilitetsproblemer i appen er mindre begrænsninger.",
+   "summary": "BOEMERGE leverer en imponerende varm, fyldig og omsluttende lyd fra så kompakt en højttaler, kombineret med elegant design og solid forarbejdning. Højttaleren er nem at betjene, fungerer særligt godt som stereopar og passer naturligt ind i moderne hjem. Appen fungerer generelt godt, men musikafspilning via YouTube Music kan være begrænset.",
    "headlines": {
-    "elegant, space-saving design": {
-     "sentimentAnalysis": "Det kompakte og stilfulde udseende roses gentagne gange for at være attraktivt og nemt at integrere i hjemmet.",
-     "simpleTitle": "Elegant og pladsbesparende design",
+    "elegant, compact design fits modern interiors": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver konsekvent det stilfulde, slanke og veludførte design som en klar fordel i hjem med begrænset plads.",
+     "simpleTitle": "Elegant, kompakt design passer i moderne hjem",
      "bias": "positive",
-     "key": "design",
-     "groupId": "3853026d-d173-4df0-ab29-b8fe6e149a11"
+     "key": "elegant_design",
+     "groupId": "a1b99dc6-2f25-4f9e-b6b6-94d0106b4cd9"
     },
-    "remarkably powerful sound from a small speaker": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmende den uventet fyldige, kraftfulde og detaljerede lyd fra den kompakte højttaler.",
-     "simpleTitle": "Imponerende kraftfuld lyd fra en lille højttaler",
+    "surprisingly powerful sound from a compact speaker": {
+     "sentimentAnalysis": "Anmeldelserne roser den uventet kraftige, velafbalancerede og rumfyldende lyd trods den lille størrelse.",
+     "simpleTitle": "Overraskende kraftig lyd fra en kompakt højttaler",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "4cc7febc-8c02-455e-af84-ff08989f0d7f"
+     "key": "compact_sound",
+     "groupId": "65daafa0-07a4-4fc6-a08c-db914a84f92e"
     },
-    "stereo pairing adds fuller sound": {
-     "sentimentAnalysis": "Stereodrift forbindes med en mere fyldig og tilfredsstillende lytteoplevelse.",
+    "easy app-based control": {
+     "sentimentAnalysis": "Ifølge anmeldelserne fungerer appen godt og giver enkel betjening af højttaleren.",
+     "simpleTitle": "Nem betjening via app",
+     "bias": "positive",
+     "key": "easy_control",
+     "groupId": "1cd1e989-0642-4d99-bab3-b59f3f18d554"
+    },
+    "stereo pairing creates fuller sound": {
+     "sentimentAnalysis": "Stereobrug roses for at give et fyldigere lydbillede og fungere særligt godt med to højttalere.",
      "simpleTitle": "Stereoparring giver fyldigere lyd",
      "bias": "positive",
-     "key": "stereo-pairing",
-     "groupId": "d75ff76f-4d12-4790-958f-882f1b40c9e5"
+     "key": "fuller_stereo",
+     "groupId": "0d0cdfb6-d2c0-466d-9c0f-374c818f2f78"
     }
    },
    "grouping": {
-    "4cc7febc-8c02-455e-af84-ff08989f0d7f": {
+    "65daafa0-07a4-4fc6-a08c-db914a84f92e": {
      "title": "Lydkvalitet",
-     "id": "4cc7febc-8c02-455e-af84-ff08989f0d7f",
+     "id": "65daafa0-07a4-4fc6-a08c-db914a84f92e",
      "references": [
       "f88ceeb6-f2d3-4fae-8d8e-f195cbbd32c0",
       "2450745a-09d5-41dc-a5c6-b47eb2ca4969",
@@ -358,21 +365,28 @@
       "e869262f-92c6-4e4b-8ada-7e409a28d224"
      ]
     },
-    "3853026d-d173-4df0-ab29-b8fe6e149a11": {
-     "title": "Design",
-     "id": "3853026d-d173-4df0-ab29-b8fe6e149a11",
+    "a1b99dc6-2f25-4f9e-b6b6-94d0106b4cd9": {
+     "title": "Design og byggekvalitet",
+     "id": "a1b99dc6-2f25-4f9e-b6b6-94d0106b4cd9",
      "references": [
       "2450745a-09d5-41dc-a5c6-b47eb2ca4969",
       "942abf33-60ce-40a3-8ebb-c3af97017c45",
-      "30baa6c6-601c-42af-95cc-79a6f61b63b6",
+      "785e133c-97d0-4fc0-896b-a183070c5220",
       "337ec457-f454-48a3-9f64-2708e33f1fb6",
-      "e869262f-92c6-4e4b-8ada-7e409a28d224",
-      "785e133c-97d0-4fc0-896b-a183070c5220"
+      "e869262f-92c6-4e4b-8ada-7e409a28d224"
      ]
     },
-    "d75ff76f-4d12-4790-958f-882f1b40c9e5": {
+    "1cd1e989-0642-4d99-bab3-b59f3f18d554": {
+     "title": "App og betjening",
+     "id": "1cd1e989-0642-4d99-bab3-b59f3f18d554",
+     "references": [
+      "2450745a-09d5-41dc-a5c6-b47eb2ca4969",
+      "e869262f-92c6-4e4b-8ada-7e409a28d224"
+     ]
+    },
+    "0d0cdfb6-d2c0-466d-9c0f-374c818f2f78": {
      "title": "Stereoparring",
-     "id": "d75ff76f-4d12-4790-958f-882f1b40c9e5",
+     "id": "0d0cdfb6-d2c0-466d-9c0f-374c818f2f78",
      "references": [
       "30baa6c6-601c-42af-95cc-79a6f61b63b6",
       "b04e8ce8-95fe-4196-8182-139d2b2c292d"
