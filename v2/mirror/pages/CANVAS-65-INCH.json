@@ -193,10 +193,11 @@
         "productCode": "CANVAS65FRONTDABL"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.799,-",
        "priceRaw": 3799,
@@ -238,10 +239,10 @@
         "productCode": "CANVAS65FRONTOAK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "9.599,-",
        "priceRaw": 9599,
@@ -317,7 +318,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 7,
+        "availableQuantity": 5,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "23.499,-",

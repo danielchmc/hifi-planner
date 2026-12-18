@@ -97,8 +97,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 106,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 102,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -167,7 +167,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 21,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -236,7 +236,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 20,
+     "availableQuantity": 19,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -258,84 +258,89 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Comply-skumpropper kan forbedre pasform, komfort, tætning og endda lyd markant, især på Jabra-modeller. Resultaterne varierer dog meget efter øreform og øretelefonmodel, og flere brugere oplever, at propperne glider ud, er ukomfortable eller fungerer dårligere end originalerne. Holdbarhed og manglende rengøringsvejledning er tydelige svagheder, men det rette match giver en sikker, immersiv og kraftfuld lydoplevelse.",
+   "summary": "Comply-skumpropper kan give en varm, kraftfuld og mere omsluttende lydoplevelse, når øreform og enhedskompatibilitet passer sammen. Flere brugere roser den sikre pasform, den forbedrede tætning og den større komfort, især med Jabra-øretelefoner. Resultaterne er blandede blandt brugere af Bowers & Wilkins PI8, mens holdbarhed, rengøring og størrelsesoplysninger også får kritik.",
    "headlines": {
-    "fit varies sharply by ear and model": {
-     "sentimentAnalysis": "Flere brugere oplever, at propperne glider ud eller ikke passer, især med PI8 og bestemte øreformer.",
-     "simpleTitle": "Pasformen varierer meget efter øre og model",
+    "secure fit for many ears": {
+     "sentimentAnalysis": "Mange brugere rapporterer om en sikker og stabil pasform, også under bevægelse, mens nogle øreformer og PI8-kombinationer ikke fungerer godt.",
+     "simpleTitle": "Sikker pasform til mange ører",
+     "bias": "positive",
+     "key": "secure-fit",
+     "groupId": "794799ef-a9ee-47cf-bd57-ba2003b425d7"
+    },
+    "fit problems for some ears and PI8": {
+     "sentimentAnalysis": "Flere brugere oplever, at propperne glider ud eller passer dårligt, især med PI8-øretelefoner og bestemte øreformer.",
+     "simpleTitle": "Pasformproblemer for nogle ører og PI8",
      "bias": "negative",
-     "key": "fit",
-     "groupId": "39edffb9-d105-4ce9-a69c-550880400654"
+     "key": "fit-problems",
+     "groupId": "794799ef-a9ee-47cf-bd57-ba2003b425d7"
     },
-    "a secure fit for many Jabra users": {
-     "sentimentAnalysis": "Propperne holder flere Jabra-øretelefoner sikkert på plads, også under bevægelse.",
-     "simpleTitle": "Sikker pasform for mange Jabra-brugere",
+    "more comfortable for longer wear": {
+     "sentimentAnalysis": "Flere brugere beskriver skumpropperne som komfortable og velegnede til længere tids brug.",
+     "simpleTitle": "Mere komfortable ved længere tids brug",
      "bias": "positive",
-     "key": "fit",
-     "groupId": "39edffb9-d105-4ce9-a69c-550880400654"
+     "key": "long-wear-comfort",
+     "groupId": "2560db1e-6a71-4c13-ad13-f5bef9dc8d48"
     },
-    "sound becomes clearer and more immersive": {
-     "sentimentAnalysis": "Flere brugere roser en markant lydforbedring med en mere overbevisende og kraftfuld gengivelse.",
-     "simpleTitle": "Lyden bliver klarere og mere immersiv",
+    "improved, punchier sound": {
+     "sentimentAnalysis": "En bedre tætning forbindes med en tydelig forbedring af lydkvalitet og kraft.",
+     "simpleTitle": "Forbedret, mere kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "f0a9e948-83d8-4109-b19c-fa4e27304880"
+     "key": "improved-sound",
+     "groupId": "f4850338-b613-4a5e-9cbb-dc9cf27463f1"
     },
-    "better sealing can reduce wind and outside noise": {
-     "sentimentAnalysis": "En bedre tætning forbedrer kontakten og begrænser vind og udefrakommende støj for nogle brugere.",
-     "simpleTitle": "Bedre tætning reducerer vind og omgivende støj",
+    "better seal and noise isolation": {
+     "sentimentAnalysis": "Propperne forbedrer tætningen og kan reducere omgivende støj, især ved brug udendørs.",
+     "simpleTitle": "Bedre tætning og støjisolation",
      "bias": "positive",
-     "key": "seal",
-     "groupId": "d67f3c8c-8736-42ed-ad42-44bce8d5c2ef"
+     "key": "better-seal",
+     "groupId": "899b2852-541e-451b-9bcd-fdb742533ca3"
     },
-    "original tips can seal just as well or better": {
-     "sentimentAnalysis": "For nogle PI8-brugere forbedrer skumpropperne ikke tætningen og kan fungere dårligere end originalerne.",
-     "simpleTitle": "Originalpropper kan tætne lige så godt eller bedre",
+    "short lifespan and difficult cleaning": {
+     "sentimentAnalysis": "Brugere kritiserer tidlige defekter, den begrænsede forventede levetid og utilstrækkelige rengøringsanvisninger.",
+     "simpleTitle": "Kort levetid og vanskelig rengøring",
      "bias": "negative",
-     "key": "seal",
-     "groupId": "d67f3c8c-8736-42ed-ad42-44bce8d5c2ef"
-    },
-    "comfortable for extended wear": {
-     "sentimentAnalysis": "Nogle brugere oplever, at skumpropperne er komfortable, også under lange lytteperioder.",
-     "simpleTitle": "Komfortable ved længere tids brug",
-     "bias": "positive",
-     "key": "comfort",
-     "groupId": "6f507e8b-ee0a-49c7-8383-e0bfd888c5de"
-    },
-    "limited lifespan and difficult cleaning": {
-     "sentimentAnalysis": "Beskadigede propper, kort forventet levetid og mangelfulde rengøringsanvisninger svækker den langsigtede værdi.",
-     "simpleTitle": "Begrænset levetid og vanskelig rengøring",
-     "bias": "negative",
-     "key": "durability",
-     "groupId": "6b18c488-f45e-4bf5-8cc5-a78a66125e05"
+     "key": "durability-issues",
+     "groupId": "af9b6e9e-2ec6-4bd8-b63d-14c6d885433b"
     }
    },
    "grouping": {
-    "39edffb9-d105-4ce9-a69c-550880400654": {
+    "794799ef-a9ee-47cf-bd57-ba2003b425d7": {
      "title": "Pasform",
-     "id": "39edffb9-d105-4ce9-a69c-550880400654",
+     "id": "794799ef-a9ee-47cf-bd57-ba2003b425d7",
      "references": [
       "e4ce84cb-d3cc-4554-8435-52e7966ad329",
       "4bb538b3-af96-44aa-a87b-1036e96ae359",
+      "0064210a-e0be-4038-8552-a485e4c56be4",
       "da2413b1-19c3-44b9-8def-3aa341edaf1e",
       "e1c09293-8ded-446d-bded-caaf1e901ac7",
       "d26db27a-0dc0-4da8-882a-19b1cc86335a",
       "7eb1a18c-5297-4b41-9a76-82b7a6073ccc",
       "53d2d599-2e43-4ed0-8d3c-bc7e217ef425",
       "df92c0a3-82ae-4cb2-97bb-993650c2263d",
-      "ce16178f-33ad-481c-a66c-385c0df24cf9",
       "379d2b28-9d36-4bd9-bcac-1c162e9f6852",
       "9eac6dea-743c-4b00-8564-12c2ad6cad73",
       "4347e7bd-09ee-40f3-a4de-7507694d44f7",
       "bfb8b45d-a8c4-477a-aa71-e90b2bde88ab",
+      "15963f7d-2bae-4804-8aa3-a14ce94075c8",
+      "fccd5451-c749-47c0-a800-227cd6b8849f",
       "b6d1b4fa-81b5-47f5-8560-60ebdfad1d8d",
       "c199e56d-e21a-4168-9ec2-0282e6c472c3",
       "a19ffd12-af0b-4bfe-82ac-b5cc29241ab0"
      ]
     },
-    "d67f3c8c-8736-42ed-ad42-44bce8d5c2ef": {
-     "title": "Tætning og støjisolering",
-     "id": "d67f3c8c-8736-42ed-ad42-44bce8d5c2ef",
+    "2560db1e-6a71-4c13-ad13-f5bef9dc8d48": {
+     "title": "Komfort",
+     "id": "2560db1e-6a71-4c13-ad13-f5bef9dc8d48",
+     "references": [
+      "0064210a-e0be-4038-8552-a485e4c56be4",
+      "379d2b28-9d36-4bd9-bcac-1c162e9f6852",
+      "df92c0a3-82ae-4cb2-97bb-993650c2263d",
+      "bfb8b45d-a8c4-477a-aa71-e90b2bde88ab"
+     ]
+    },
+    "899b2852-541e-451b-9bcd-fdb742533ca3": {
+     "title": "Tætning og støjisolation",
+     "id": "899b2852-541e-451b-9bcd-fdb742533ca3",
      "references": [
       "0064210a-e0be-4038-8552-a485e4c56be4",
       "d26db27a-0dc0-4da8-882a-19b1cc86335a",
@@ -343,28 +348,18 @@
       "bfb8b45d-a8c4-477a-aa71-e90b2bde88ab"
      ]
     },
-    "6f507e8b-ee0a-49c7-8383-e0bfd888c5de": {
-     "title": "Komfort",
-     "id": "6f507e8b-ee0a-49c7-8383-e0bfd888c5de",
-     "references": [
-      "0064210a-e0be-4038-8552-a485e4c56be4",
-      "e1c09293-8ded-446d-bded-caaf1e901ac7",
-      "379d2b28-9d36-4bd9-bcac-1c162e9f6852",
-      "bfb8b45d-a8c4-477a-aa71-e90b2bde88ab"
-     ]
-    },
-    "f0a9e948-83d8-4109-b19c-fa4e27304880": {
+    "f4850338-b613-4a5e-9cbb-dc9cf27463f1": {
      "title": "Lydkvalitet",
-     "id": "f0a9e948-83d8-4109-b19c-fa4e27304880",
+     "id": "f4850338-b613-4a5e-9cbb-dc9cf27463f1",
      "references": [
       "0eda7bed-4eda-4304-84a5-0b6fce691b86",
       "ce16178f-33ad-481c-a66c-385c0df24cf9",
       "4347e7bd-09ee-40f3-a4de-7507694d44f7"
      ]
     },
-    "6b18c488-f45e-4bf5-8cc5-a78a66125e05": {
-     "title": "Holdbarhed og vedligeholdelse",
-     "id": "6b18c488-f45e-4bf5-8cc5-a78a66125e05",
+    "af9b6e9e-2ec6-4bd8-b63d-14c6d885433b": {
+     "title": "Holdbarhed og pleje",
+     "id": "af9b6e9e-2ec6-4bd8-b63d-14c6d885433b",
      "references": [
       "df92c0a3-82ae-4cb2-97bb-993650c2263d",
       "52b3da66-bde2-434c-a3e5-84b3404f2b38"

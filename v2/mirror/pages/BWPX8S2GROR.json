@@ -194,7 +194,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 31,
+     "availableQuantity": 28,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -305,27 +305,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bowers & Wilkins PX8 S2 får stor ros for en varm, detaljeret og medrivende lyd, der får velkendt musik til at føles frisk og engagerende igen. Det eksklusive design, den fremragende finish og den komfortable pasform til lang tids lytning gør oplevelsen endnu bedre, selv om spændet kan føles stramt i begyndelsen. Mindre kritikpunkter er en enkel app, lidt besværlig Multilink-adfærd og automatisk slukning uden lyd, men helhedsindtrykket er fremragende.",
+   "summary": "PX8 S2 leverer en enestående, varm og omsluttende lyd, der får velkendt musik til at føles frisk og engagerende. Det eksklusive design, den flotte finish og den behagelige pasform understreger indtrykket af en førsteklasses hovedtelefon, som er komfortabel selv under lange lyttepas. Samlet set roses PX8 S2 som en fremragende og meget fornøjelig opgradering, trods visse begrænsninger i app og forbindelse.",
    "headlines": {
-    "exceptional, immersive sound": {
-     "sentimentAnalysis": "Anmelderne beskriver lyden som fantastisk, fremragende, førsteklasses og medrivende, så velkendte sange bliver sjove at genopdage.",
-     "simpleTitle": "Fremragende, medrivende lyd",
+    "exceptional, engaging sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som fantastisk, fremragende og i topklasse, så velkendt musik igen bliver spændende at lytte til.",
+     "simpleTitle": "Enestående og engagerende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "6d686928-7203-431f-9d95-c05ca2d4347f"
+     "key": "sound-quality",
+     "groupId": "4881bd5c-66ac-4175-b344-d5eaae2cc5ed"
     },
-    "premium, stylish appearance": {
-     "sentimentAnalysis": "Hovedtelefonerne får gentagne gange ros for det attraktive design, den iøjnefaldende farve og den eksklusive finish.",
-     "simpleTitle": "Eksklusivt og stilfuldt udseende",
+    "premium, eye-catching styling": {
+     "sentimentAnalysis": "Hovedtelefonerne roses konsekvent for deres flotte udseende, markante farver og høje finishkvalitet.",
+     "simpleTitle": "Eksklusivt og iøjnefaldende design",
      "bias": "positive",
-     "key": "design",
-     "groupId": "6301db8d-0b71-4ad9-840f-94d4e0c4b66f"
+     "key": "design-finish",
+     "groupId": "416af45d-a9ac-485f-b15a-9a80e6afaad0"
+    },
+    "comfortable for long listening": {
+     "sentimentAnalysis": "Pasformen vurderes samlet set som god og behagelig ved længere tids lytning, når hovedtelefonerne først er gået til.",
+     "simpleTitle": "Behagelige ved lang tids brug",
+     "bias": "positive",
+     "key": "comfort-fit",
+     "groupId": "8ccd99bc-df66-4855-8aab-138ec76af1b5"
     }
    },
    "grouping": {
-    "6d686928-7203-431f-9d95-c05ca2d4347f": {
+    "4881bd5c-66ac-4175-b344-d5eaae2cc5ed": {
      "title": "Lydkvalitet",
-     "id": "6d686928-7203-431f-9d95-c05ca2d4347f",
+     "id": "4881bd5c-66ac-4175-b344-d5eaae2cc5ed",
      "references": [
       "988a7d7d-2890-4957-9ddb-84bb89f4be01",
       "c14d8bff-76cb-4147-b33d-683335e1204d",
@@ -337,14 +344,22 @@
       "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
      ]
     },
-    "6301db8d-0b71-4ad9-840f-94d4e0c4b66f": {
+    "416af45d-a9ac-485f-b15a-9a80e6afaad0": {
      "title": "Design og finish",
-     "id": "6301db8d-0b71-4ad9-840f-94d4e0c4b66f",
+     "id": "416af45d-a9ac-485f-b15a-9a80e6afaad0",
      "references": [
       "c14d8bff-76cb-4147-b33d-683335e1204d",
       "642530f6-c731-4750-9073-8b0b9ac1f059",
       "a300dbe0-22fa-4397-a19a-cc30b10ae742",
       "398945f8-cc13-4aab-98d0-fc8db0fc3eb8",
+      "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
+     ]
+    },
+    "8ccd99bc-df66-4855-8aab-138ec76af1b5": {
+     "title": "Komfort og pasform",
+     "id": "8ccd99bc-df66-4855-8aab-138ec76af1b5",
+     "references": [
+      "a300dbe0-22fa-4397-a19a-cc30b10ae742",
       "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
      ]
     }

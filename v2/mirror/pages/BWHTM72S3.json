@@ -209,12 +209,11 @@
      "productCode": "BWHTM72S3WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -462,53 +461,67 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bowers & Wilkins HTM72 S3 leverer varm, klar og slagkraftig dialog med imponerende stemmegengivelse og en stærk samlet lyd. Den sømløse klanglige matchning på tværs af 7-serien gør centerhøjttaleren særligt medrivende i hjemmebiografen. De kompakte mål, den flotte finish og den gode pris styrker helhedsindtrykket, selv om én anmelder foretrækker det tidligere frontgitter.",
+   "summary": "Bowers & Wilkins HTM72 S3 roses bredt for klare, fremtrædende dialoger, fremragende lyd og sømløs matching med andre højttalere i 7-serien. Den kompakte centerhøjttaler fungerer især godt sammen med modeller som 704 og 804 og tilbyder samtidig et attraktivt forhold mellem pris og ydelse. En varm, slagkraftig og omsluttende gengivelse gør film medrivende, med tydelige stemmer og en overbevisende integration i hjemmebiografen.",
    "headlines": {
-    "very good overall sound": {
-     "sentimentAnalysis": "Højttaleren roses gentagne gange for fremragende, meget god eller behagelig lyd.",
-     "simpleTitle": "Meget god samlet lyd",
+    "excellent overall sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent højttaleren som meget vellydende og roser den samlede lydpræstation.",
+     "simpleTitle": "Fremragende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
+     "key": "sound-quality",
+     "groupId": "779d82a6-c55f-4f86-b8db-c6541c0ca028"
     },
-    "excellent match with other 7 Series speakers": {
-     "sentimentAnalysis": "HTM72 S3 integreres problemfrit i flere Bowers & Wilkins 7-serie-opsætninger.",
-     "simpleTitle": "Fremragende match med andre højttalere i 7-serien",
+    "seamless match with 7 Series systems": {
+     "sentimentAnalysis": "Centerhøjttaleren roses gentagne gange for at integrere problemfrit med 704, 804 og andre højttalere i 7-serien.",
+     "simpleTitle": "Sømløs matchning med 7-seriens systemer",
      "bias": "positive",
-     "key": "system-match",
-     "groupId": "35b28950-969c-4a13-9b42-822353a3413a"
+     "key": "system-matching",
+     "groupId": "522e13e3-a318-428f-95a5-2dab3ac1a5b6"
     },
-    "clear, powerful dialogue and vocals": {
-     "sentimentAnalysis": "Dialog og stemmer gengives med enestående klarhed og nærvær.",
-     "simpleTitle": "Klar og kraftfuld dialog og stemmegengivelse",
+    "clear and prominent voices": {
+     "sentimentAnalysis": "Stemmer og filmdialog gengives med enestående klarhed og tydelighed.",
+     "simpleTitle": "Klare og fremtrædende stemmer",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "54d6dd88-f7bd-43c3-b241-2b176a76386e"
+     "key": "dialogue-clarity",
+     "groupId": "661feafd-54e9-47d6-a65c-f7889b564798"
+    },
+    "good value for the price": {
+     "sentimentAnalysis": "Højttaleren vurderes til at levere stærk lydkvalitet til en attraktiv pris.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "779d82a6-c55f-4f86-b8db-c6541c0ca028"
     }
    },
    "grouping": {
-    "54d6dd88-f7bd-43c3-b241-2b176a76386e": {
+    "779d82a6-c55f-4f86-b8db-c6541c0ca028": {
      "title": "Lydkvalitet",
-     "id": "54d6dd88-f7bd-43c3-b241-2b176a76386e",
+     "id": "779d82a6-c55f-4f86-b8db-c6541c0ca028",
      "references": [
-      "1074c727-4969-477c-a336-bc7f4c8c7c63",
-      "e7652a01-87ed-4e3a-8050-2a2182e7c103",
       "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
       "26d1fef4-4da4-4777-b419-50b391a6e62f",
       "dc14974a-877d-409e-8897-5ec5306acef7",
       "dfdb698e-afb5-4ae1-8a74-5788ff7ac49e",
-      "63cd04ca-606f-4666-83c4-47ea328ba840"
+      "63cd04ca-606f-4666-83c4-47ea328ba840",
+      "e7652a01-87ed-4e3a-8050-2a2182e7c103"
      ]
     },
-    "35b28950-969c-4a13-9b42-822353a3413a": {
+    "522e13e3-a318-428f-95a5-2dab3ac1a5b6": {
      "title": "Systemmatchning",
-     "id": "35b28950-969c-4a13-9b42-822353a3413a",
+     "id": "522e13e3-a318-428f-95a5-2dab3ac1a5b6",
      "references": [
       "1074c727-4969-477c-a336-bc7f4c8c7c63",
       "e7652a01-87ed-4e3a-8050-2a2182e7c103",
       "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
       "a798bb7e-3dc4-4dd0-8e17-9d8edf56d592",
       "87719f46-8890-4fd6-9480-53af76cec1d4"
+     ]
+    },
+    "661feafd-54e9-47d6-a65c-f7889b564798": {
+     "title": "Dialogklarhed",
+     "id": "661feafd-54e9-47d6-a65c-f7889b564798",
+     "references": [
+      "e7652a01-87ed-4e3a-8050-2a2182e7c103",
+      "63cd04ca-606f-4666-83c4-47ea328ba840"
      ]
     }
    },

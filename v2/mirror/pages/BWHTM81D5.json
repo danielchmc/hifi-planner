@@ -24,7 +24,7 @@
    "fff0c1d4-4514-45d8-a6d2-f1aba317f847",
    "bd350af4-c6e5-4ef9-9cc2-2f3591ebbf17"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 288510,
@@ -142,10 +142,11 @@
      "productCode": "BWHTM81D5SBK"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -253,6 +254,69 @@
     "energySpecifications": {},
     "url": "/bowers--wilkins-htm81-d5-centerhoejtaler/bwhtm81d5wwh/",
     "canonicalUrl": "/bowers--wilkins-htm81-d5-centerhoejtaler/bwhtm81d5wwh/",
+    "addOns": []
+   },
+   {
+    "id": 303007,
+    "displayName": "BWHTM81D5DWA",
+    "condition": "NewNeverUsedAndNotOpened",
+    "sellableOnWeb": true,
+    "productCode": "BWHTM81D5DWA",
+    "ean": "0714346353804",
+    "priceDetails": {
+     "priceValueId": 1357151,
+     "price": 89900,
+     "priceFormatted": "89.900,-",
+     "salesUnit": "stk",
+     "rawSalesUnit": "piece",
+     "salesQuantity": 1,
+     "unitPrice": 89900
+    },
+    "ribbons": [
+     {
+      "text": "Nyhed",
+      "ribbonType": "new",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
+    "techSpecs": [
+     {
+      "index": 37,
+      "title": "Dimensioner og design",
+      "content": [
+       {
+        "term": "Vægt (kg)",
+        "value": "32"
+       },
+       {
+        "term": "Vægt emballage (kg)",
+        "value": "39"
+       },
+       {
+        "term": "Mål (emballage)",
+        "value": "53 x 42,5 x 91,5 cm (bredde x højde x dybde)"
+       }
+      ]
+     }
+    ],
+    "color": {
+     "productCode": "BWHTM81D5DWA"
+    },
+    "inventoryStatus": {
+     "description": "Forventet leveringstid 3-8 uger",
+     "canBuyOnline": true,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "externalPurchaseNotInStock"
+    },
+    "images": [],
+    "lifestyleImages": [],
+    "energySpecifications": {},
+    "url": "/bowers--wilkins-htm81-d5-centerhoejtaler/bwhtm81d5dwa/",
+    "canonicalUrl": "/bowers--wilkins-htm81-d5-centerhoejtaler/bwhtm81d5dwa/",
     "addOns": []
    }
   ],
