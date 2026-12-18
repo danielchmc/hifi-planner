@@ -196,11 +196,12 @@
      "productCode": "BWDB4WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 13. december",
-     "deliveryDate": "2026-12-13T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 13,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -227,7 +228,6 @@
     "energySpecifications": {},
     "url": "/bowers--wilkins-db4s-subwoofer/bwdb4wh/",
     "canonicalUrl": "/bowers--wilkins-db4s-subwoofer/bwdb4wh/",
-    "lowestShippingPriceRaw": 29,
     "addOns": []
    },
    {
@@ -287,8 +287,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 28,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -348,87 +348,79 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BWDB4 leverer varm, dyb og slagkraftig bas med imponerende kontrol og giver både musik og film et medrivende fundament. Den sømløse integration med mange højttalersystemer gør lydbilledet fyldigere, mere åbent og rigere uden at virke påtrængende. Det kompakte design og den kraftfulde ydelse roses højt, mens appen kan kræve tålmodighed at lære.",
+   "summary": "BWDB4 leverer varm, dyb, stram og meget velkontrolleret bas, som giver både musik og film et rigt og omsluttende fundament. Den sømløse integration med Bowers & Wilkins og andre højttalersystemer føles naturlig frem for adskilt, mens de kompakte mål skjuler en imponerende kraft. App-styringen kan kræve tålmodighed, men en omhyggelig opsætning åbner for en raffineret, afbalanceret og særdeles musikalsk gengivelse.",
    "headlines": {
+    "deep, tight and musical bass": {
+     "sentimentAnalysis": "Anmeldelserne roser den dybe rækkevidde, hurtige respons, stramme kontrol og musikalske præcision.",
+     "simpleTitle": "Dyb, stram og musikalsk bas",
+     "bias": "positive",
+     "key": "deep_tight_bass",
+     "groupId": "63750d26-d909-491e-9d9b-895bc2a33cde"
+    },
     "seamless speaker integration": {
-     "sentimentAnalysis": "Subwooferen roses gentagne gange som en naturlig og velafstemt opgradering, der åbner og beriger eksisterende højttalersystemer.",
+     "sentimentAnalysis": "Subwooferen beskrives gentagne gange som en naturlig og sømløs forbedring, der aflaster og supplerer de eksisterende højttalere.",
      "simpleTitle": "Sømløs integration med højttalere",
      "bias": "positive",
-     "key": "seamless-integration",
-     "groupId": "42463c1d-590a-4f5f-9e79-24000ad5d834"
+     "key": "seamless_integration",
+     "groupId": "c0ad5a8d-21ca-4f63-95a9-045d0d2d7288"
     },
-    "deep, fast and controlled bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den dybe gengivelse, hurtige respons, stramme definition og fremragende kontrol.",
-     "simpleTitle": "Dyb, hurtig og kontrolleret bas",
-     "bias": "positive",
-     "key": "deep-fast-controlled-bass",
-     "groupId": "2658500e-1e18-4aa0-bcd9-09813b8951ea"
-    },
-    "warm and immersive musical bass": {
-     "sentimentAnalysis": "Bassen beskrives som varm, fyldig og behagelig og giver mere stemning til musik og film selv ved lav lydstyrke.",
-     "simpleTitle": "Varm og medrivende musikbas",
-     "bias": "positive",
-     "key": "warm-immersive-bass",
-     "groupId": "2658500e-1e18-4aa0-bcd9-09813b8951ea"
-    },
-    "app takes patience to master": {
-     "sentimentAnalysis": "Flere anmeldelser oplever appen som besværlig eller ulogisk i starten, mens opsætning og justering kræver tålmodighed og tilvænning.",
-     "simpleTitle": "Appen kræver tilvænning",
+    "app setup takes patience": {
+     "sentimentAnalysis": "Flere anmeldelser finder appen besværlig eller ulogisk i begyndelsen, og opsætning og kalibrering kræver tålmodighed.",
+     "simpleTitle": "App-opsætningen kræver tålmodighed",
      "bias": "negative",
-     "key": "app-learning-curve",
-     "groupId": "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e"
+     "key": "app_learning_curve",
+     "groupId": "2adb5718-cf03-48fe-9e4d-0d59e21af3a5"
     },
-    "compact design, powerful output": {
-     "sentimentAnalysis": "Anmeldelserne roser det elegante udseende og de kompakte mål samt den overraskende kraftige ydelse i forhold til størrelsen.",
-     "simpleTitle": "Kompakt design, kraftig ydelse",
+    "a compelling home-cinema upgrade": {
+     "sentimentAnalysis": "Subwooferen giver film et rigere, mere spændende og mere omsluttende fundament i bassen.",
+     "simpleTitle": "En overbevisende hjemmebiograf-opgradering",
      "bias": "positive",
-     "key": "compact-powerful-design",
-     "groupId": "992b8286-888f-4473-88b7-b2783d37aa82"
+     "key": "cinema_impact",
+     "groupId": "e8d097f5-04c6-4315-a74d-0982cc1348ce"
     }
    },
    "grouping": {
-    "2658500e-1e18-4aa0-bcd9-09813b8951ea": {
-     "title": "Lydkvalitet",
-     "id": "2658500e-1e18-4aa0-bcd9-09813b8951ea",
+    "63750d26-d909-491e-9d9b-895bc2a33cde": {
+     "title": "Basgengivelse",
+     "id": "63750d26-d909-491e-9d9b-895bc2a33cde",
      "references": [
       "ddd00417-e45b-4ce2-a440-57e1d237a4ff",
       "57d4af57-6609-42d5-8819-163520e9af86",
       "1731cb0e-52a7-4280-98c5-d64a3894d28d",
       "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
       "b1027d9a-cac1-4d47-85a5-64835b782311",
-      "bc7b11d5-d6ac-4195-a0d8-5a4ace85f53b",
       "25a69995-dfbd-4fe9-9423-81aa35d493e9",
-      "decf9817-9499-45a3-8b8e-def55e8011b0",
+      "cbfa586e-5634-4ffd-9952-90e2bf0023cb",
       "92c3928c-257d-4ef2-b3fb-04806953bac3",
       "7f5911b3-8247-424a-b81a-6c9b67947bf7",
       "2361aed8-063c-4c51-bee8-e209cba1b312",
-      "15ad1f0c-d651-4815-aeef-addfad420de1",
+      "3834aefb-5a61-40c9-b409-a6ab45060f51",
+      "cefb8838-74e3-47ac-93eb-0737cda12d33",
+      "1ee81b88-165c-4a0c-8cbf-959dec90b393",
+      "7ce63384-2851-44bf-99f4-9e131501ae8a",
       "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
-      "7ce63384-2851-44bf-99f4-9e131501ae8a"
+      "15ad1f0c-d651-4815-aeef-addfad420de1"
      ]
     },
-    "42463c1d-590a-4f5f-9e79-24000ad5d834": {
+    "c0ad5a8d-21ca-4f63-95a9-045d0d2d7288": {
      "title": "Integration med højttalere",
-     "id": "42463c1d-590a-4f5f-9e79-24000ad5d834",
+     "id": "c0ad5a8d-21ca-4f63-95a9-045d0d2d7288",
      "references": [
       "06f3f59f-f404-402c-88ff-31c1ccf78142",
       "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
       "c9d5ef38-f8fe-4dbc-a9b3-a4cda928066f",
       "19ff199c-3f95-4ebc-b72e-4f7fbc32a447",
-      "9d690563-78f9-4340-8cf2-f74964b3fcb4",
       "a8c29201-f4f3-4da5-b9d5-7ae12801d2ef",
       "cfd2f258-d68d-43f6-9963-4d4350f9453b",
       "a9de1310-a784-47bf-9f95-d53a0491b548",
       "a34306b7-9f47-4d16-a54e-f00fb36f91a2",
-      "e9734064-5bd0-4681-a9b4-56fa37ac6ed9",
       "3834aefb-5a61-40c9-b409-a6ab45060f51",
-      "cefb8838-74e3-47ac-93eb-0737cda12d33",
       "529c097f-9e01-4952-a344-831e066c53ab"
      ]
     },
-    "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e": {
-     "title": "App og opsætning",
-     "id": "cadc6ba5-1cdc-4376-83d0-e7a8bdd9ce8e",
+    "2adb5718-cf03-48fe-9e4d-0d59e21af3a5": {
+     "title": "Appstyring",
+     "id": "2adb5718-cf03-48fe-9e4d-0d59e21af3a5",
      "references": [
       "57d4af57-6609-42d5-8819-163520e9af86",
       "35125d38-ef8d-42fa-acad-4073021045c6",
@@ -438,26 +430,26 @@
       "1ee81b88-165c-4a0c-8cbf-959dec90b393"
      ]
     },
-    "992b8286-888f-4473-88b7-b2783d37aa82": {
-     "title": "Design og størrelse",
-     "id": "992b8286-888f-4473-88b7-b2783d37aa82",
+    "e8d097f5-04c6-4315-a74d-0982cc1348ce": {
+     "title": "Hjemmebiograf",
+     "id": "e8d097f5-04c6-4315-a74d-0982cc1348ce",
      "references": [
-      "fd27431b-45c2-41dc-8eb8-6ee915c0f507",
-      "73531214-88fa-48bb-8e68-9acb6899e3b1",
-      "3834aefb-5a61-40c9-b409-a6ab45060f51",
-      "1ee81b88-165c-4a0c-8cbf-959dec90b393"
+      "d4f6ca0a-72f1-44e9-ab4a-128bfb836025",
+      "7ce63384-2851-44bf-99f4-9e131501ae8a",
+      "3d83b0fc-04a5-40d4-89cd-a75a055d6a8e",
+      "2361aed8-063c-4c51-bee8-e209cba1b312"
      ]
     }
    },
-   "rating": 4.78787878787879,
-   "count": 66,
+   "rating": 4.7910447761194,
+   "count": 67,
    "reviewCount": 37,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 8,
-    "5": 56
+    "5": 57
    }
   },
   "brandName": "Bowers & Wilkins",
