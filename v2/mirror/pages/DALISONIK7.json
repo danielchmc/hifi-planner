@@ -26,7 +26,7 @@
    "74b62603-3e94-4b41-a019-b139c7b3f75e",
    "fdc5f87c-d156-413d-8ce3-f3380b28db5a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 270656,
@@ -229,11 +229,12 @@
      "productCode": "DALISONIK7BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 16. januar",
-     "deliveryDate": "2027-01-16T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 18,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -322,7 +323,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 36,
+     "availableQuantity": 34,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -403,7 +404,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 46,
+     "availableQuantity": 86,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -500,7 +501,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 34,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -547,35 +548,6 @@
    {
     "modelType": "Stereosystem til TV",
     "price": {
-     "price": 19997,
-     "priceFormatted": "19.997,-",
-     "priceBefore": 20997,
-     "priceBeforeFormatted": "20.997,-",
-     "priceSavingsFormatted": "1.000,-",
-     "salesUnit": "System",
-     "rawSalesUnit": "system",
-     "salesQuantity": 1,
-     "unitPrice": 19997,
-     "unitPriceBefore": 20997
-    },
-    "image": "https://images.hifiklubben.com/image/8fd92389-fd16-44a2-8a5e-04bf3718d254",
-    "ribbons": [
-     {
-      "text": "Spar 1.000,-",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
-    "title": "DALI SONIK 7 + Bluesound POWERNODE (N331)",
-    "url": "/dalisonik7-blsn331/"
-   },
-   {
-    "modelType": "Stereosystem til TV",
-    "price": {
      "price": 15797,
      "priceFormatted": "15.797,-",
      "salesUnit": "System",
@@ -587,64 +559,77 @@
     "image": "https://images.hifiklubben.com/image/3a6b168c-820d-46bf-a0fd-c3c278d13fc4",
     "title": "DALI SONIK 7 + ARGON AUDIO SA2",
     "url": "/dalisonik7-argsa2/"
+   },
+   {
+    "modelType": "Stereosystem til TV",
+    "price": {
+     "price": 20997,
+     "priceFormatted": "20.997,-",
+     "salesUnit": "System",
+     "rawSalesUnit": "system",
+     "salesQuantity": 1,
+     "unitPrice": 20997,
+     "unitPriceBefore": 20997
+    },
+    "image": "https://images.hifiklubben.com/image/8fd92389-fd16-44a2-8a5e-04bf3718d254",
+    "title": "DALI SONIK 7 + Bluesound POWERNODE (N331)",
+    "url": "/dalisonik7-blsn331/"
    }
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALISONIK7 leverer en varm, klar og meget detaljeret lyd med fyldig bas, naturlig mellemtone og medrivende rumfornemmelse. Musik, film og tv får glæde af livlig dynamik, præcis placering og overbevisende klarhed, mens højttalerne stadig er behagelige ved både lav og høj lydstyrke. Den stærke værdi for pengene, det flotte design og den alsidige ydeevne gør DALISONIK7 til en begejstrende opgradering, selv om omhyggelig placering kan være nødvendig for at styre bassen, og enkelte lyttere oplever diskanten som lidt lys.",
+   "summary": "DALISONIK7 leverer en varm, klar og detaljeret lyd med punchy, dyb bas, naturlige mellemtoner og sprød diskant. Den rummelige og medrivende gengivelse fungerer fremragende til musik, tv og film og er overbevisende ved både lav og høj lydstyrke. Det attraktive design, den solide byggekvalitet og den stærke værdi gør DALISONIK7 til en fremragende opgradering, selv om placeringen kan være vigtig for at styre bassen, og enkelte oplever diskanten som lidt lys.",
    "headlines": {
-    "clear, detailed and natural sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver fremragende klarhed, detaljer, naturlig klang og rummelig gengivelse til musik, film og tv.",
-     "simpleTitle": "Klar, detaljeret og naturlig lyd",
-     "bias": "positive",
-     "key": "clear_sound",
-     "groupId": "737db79d-ad5b-4297-80b3-dabd6a94eb86"
-    },
-    "deep, powerful bass with no subwoofer needed": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående en dyb, kraftfuld og fyldig bas, som ofte gør en subwoofer unødvendig.",
+    "deep, powerful bass without a subwoofer": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en dyb, fyldig og kraftfuld bas, der ofte gør en subwoofer overflødig.",
      "simpleTitle": "Dyb og kraftfuld bas uden subwoofer",
      "bias": "positive",
-     "key": "powerful_bass",
-     "groupId": "60172241-95eb-4274-a331-2143af2909dc"
+     "key": "bass",
+     "groupId": "d4d3b27c-dce3-420d-a655-6b5b29cdf8a5"
     },
-    "excellent value for the performance": {
-     "sentimentAnalysis": "Mange anmeldelser vurderer lydkvaliteten og ydeevnen som meget konkurrencedygtig i prisklassen.",
+    "excellent value for money": {
+     "sentimentAnalysis": "Mange anmeldelser vurderer lyd og samlet kvalitet som usædvanligt god til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "5ea6ef69-3fda-40a6-a570-cc7010b6142b"
+     "groupId": "da89cb90-5c9e-41fc-935d-22cfbc6384da"
+    },
+    "warm, clear and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne roser klarhed, detaljer, naturlig balance, rumlig gengivelse og en varm, harmonisk lyd.",
+     "simpleTitle": "Varm, klar og detaljeret lyd",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "2b2f65ed-ac7a-4762-a62a-b143659bcf38"
+    },
+    "attractive design and solid build": {
+     "sentimentAnalysis": "Anmeldelserne roser det moderne udseende, den flotte finish, de praktiske proportioner og den gode byggekvalitet.",
+     "simpleTitle": "Attraktivt design og solid konstruktion",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "7c65d5c0-c6e9-4aeb-8299-b11f030ef0c0"
     },
     "bass can become dominant near walls": {
-     "sentimentAnalysis": "Flere anmeldelser bemærker, at den fyldige bas bliver for kraftig tæt på bagvæggen, så afstand eller tonekontrol kan være en fordel.",
+     "sentimentAnalysis": "Flere anmeldelser bemærker, at den fyldige bas kan blive for dominerende tæt på bagvæggen, så mere afstand eller tonejustering er nødvendig.",
      "simpleTitle": "Bassen kan blive dominerende tæt på vægge",
      "bias": "negative",
-     "key": "bass_placement",
-     "groupId": "60172241-95eb-4274-a331-2143af2909dc"
-    },
-    "treble can sound slightly bright": {
-     "sentimentAnalysis": "En mindre del af anmeldelserne oplever diskanten som lidt lys, analytisk eller skarp før eller under tilspilning, især med krævende musik.",
-     "simpleTitle": "Diskanten kan lyde lidt lys",
-     "bias": "negative",
-     "key": "bright_treble",
-     "groupId": "737db79d-ad5b-4297-80b3-dabd6a94eb86"
+     "key": "bass",
+     "groupId": "d4d3b27c-dce3-420d-a655-6b5b29cdf8a5"
     }
    },
    "grouping": {
-    "737db79d-ad5b-4297-80b3-dabd6a94eb86": {
+    "2b2f65ed-ac7a-4762-a62a-b143659bcf38": {
      "title": "Lydkvalitet",
-     "id": "737db79d-ad5b-4297-80b3-dabd6a94eb86",
+     "id": "2b2f65ed-ac7a-4762-a62a-b143659bcf38",
      "references": [
-      "4f38c448-3182-4a28-bc39-dff100995dbb",
-      "32648f68-2dbd-44df-a41d-e0587ea7ba84",
+      "69a9329b-a243-406b-9631-7b5b7ad55637",
+      "4f38c448-3182-4a71-b8c3-9ae4f2ebe7d4",
       "e9bb47c8-bc05-4201-983c-2a0a5116d2e2",
       "52b3cf84-117f-4b7a-ba91-1a20fc9de595",
       "7b05c56d-3b85-4041-b877-9c9f36e7fa55",
       "416e5f07-4341-4dc0-a054-c6b3a76d7600",
       "f10483b9-d2aa-4ce0-b8cd-983419115e7b",
       "4709cdb0-a676-4942-ad22-7a84c9a4e6d0",
-      "d5f57d0b-856f-488a-bcae-3101eae015c6",
       "650c2931-62ed-44f9-8d22-21f7a0116eb7",
-      "a000852b-fc39-479c-8c2c-fc5c77bc453b",
       "0770ed88-1c23-4771-9b00-d0c166658b95",
       "a874a213-bb5c-4846-ba87-2dea10dbb8b1",
       "f3129a0e-fed6-4a71-b8c7-9ae4f2ebe7d4",
@@ -669,8 +654,6 @@
       "bef3dfa1-2bf5-4366-89aa-2279970aae96",
       "5636becc-174c-48bc-899f-a13b9399bf1f",
       "bb864ce1-f88f-41bb-80c3-d77d596128b1",
-      "e4ef5cbb-15a1-4f9f-8c7c-e02aa4646066",
-      "b80df9cf-4734-4ce1-8235-6c0f9c8023e8",
       "71e14910-84a1-4ed9-a547-422f909b266e",
       "61047a95-480d-4423-a2a6-95377854eb34",
       "d1e81d86-6e47-4d75-90a0-2315023468db",
@@ -684,23 +667,24 @@
       "18fc530d-befa-457d-8f75-d9f8aa6f06c0",
       "d8bce351-b1d9-4a7b-9f38-a7a837c516a1",
       "621c23d5-405b-4d2b-87b8-b1a074ba9cd6",
-      "8eccc722-7ac2-4d9f-8cd6-7ec6b4185849",
       "a5c963be-511e-49dd-a3e8-57dd7d406e28",
       "a8cd38a4-3ef6-4ea7-8cbe-6cb04e592b83",
       "bdea83b3-6559-47ed-99b3-e97c5e9c2ccf",
-      "3a99294a-be6e-41cb-897c-ff863d9428b3",
-      "14dae772-f152-4483-89aa-23c7c64d5177",
       "d789c8e2-f8f5-4e6a-8e33-f5721b4c885c"
      ]
     },
-    "60172241-95eb-4274-a331-2143af2909dc": {
-     "title": "Bas og placering",
-     "id": "60172241-95eb-4274-a331-2143af2909dc",
+    "d4d3b27c-dce3-420d-a655-6b5b29cdf8a5": {
+     "title": "Bas",
+     "id": "d4d3b27c-dce3-420d-a655-6b5b29cdf8a5",
      "references": [
+      "4f38c448-3182-4a71-b8c7-9ae4f2ebe7d4",
+      "52b3cf84-117f-4b7a-ba91-1a20fc9de595",
       "7b05c56d-3b85-4041-b877-9c9f36e7fa55",
       "416e5f07-4341-4dc0-a054-c6b3a76d7600",
+      "4709cdb0-a676-4942-ad22-7a84c9a4e6d0",
       "0770ed88-1c23-4771-9b00-d0c166658b95",
       "a874a213-bb5c-4846-ba87-2dea10dbb8b1",
+      "7f2d191f-2d32-4dfd-9333-b14bedbc6b51",
       "64fbaa80-6cbd-47c2-aecf-7d6dfa733060",
       "32137afa-e3db-476a-8ac6-71052f9af0fa",
       "0ac2f92d-bc8d-4661-b31d-04633036937e",
@@ -708,14 +692,15 @@
       "b6ed4ba7-8130-4792-80e4-3c6e74f89679",
       "bb864ce1-f88f-41bb-80c3-d77d596128b1",
       "e4ef5cbb-15a1-4f9f-8c7c-e02aa4646066",
+      "61047a95-480d-4423-a2a6-95377854eb34",
       "8eccc722-7ac2-4d9f-8cd6-7ec6b4185849",
       "5dbb1c68-e4ac-4013-8448-0ebde5a1ca17",
       "d789c8e2-f8f5-4e6a-8e33-f5721b4c885c"
      ]
     },
-    "5ea6ef69-3fda-40a6-a570-cc7010b6142b": {
+    "da89cb90-5c9e-41fc-935d-22cfbc6384da": {
      "title": "Pris og værdi",
-     "id": "5ea6ef69-3fda-40a6-a570-cc7010b6142b",
+     "id": "da89cb90-5c9e-41fc-935d-22cfbc6384da",
      "references": [
       "343bf9ef-98cc-409a-88d4-67f30a96b910",
       "32648f68-2dbd-44df-a41d-e0587ea7ba84",
@@ -724,22 +709,37 @@
       "673d55ee-572a-41dd-aa1a-529b80921371",
       "85910aa5-3a19-442d-8312-f62d50dad57b",
       "06d9f353-0b0d-41e5-a0d4-bfbe304b48cd",
-      "b80df9cf-4734-4ce1-8235-6c0f9c8023e8",
       "0d48e753-c532-4200-9bab-7a8566aba268",
       "3f2b2a6e-240d-4f28-a466-67926f179345",
       "621c23d5-405b-4d2b-87b8-b1a074ba9cd6"
      ]
+    },
+    "7c65d5c0-c6e9-4aeb-8299-b11f030ef0c0": {
+     "title": "Design og konstruktion",
+     "id": "7c65d5c0-c6e9-4aeb-8299-b11f030ef0c0",
+     "references": [
+      "32648f68-2dbd-44df-a41d-e0587ea7ba84",
+      "1b799146-505f-4f0b-bfd6-8cea638807dd",
+      "18fc530d-befa-457d-8f75-d9f8aa6f06c0",
+      "e4ef5cbb-15a1-4f9f-8c7c-e02aa4646066",
+      "14dae772-f152-4483-89aa-23c7c64d5177",
+      "621c23d5-405b-4d2b-87b8-b1a074ba9cd6",
+      "8eccc722-7ac2-4d9f-8cd6-7ec6b4185849",
+      "a5c963be-511e-49dd-a3e8-57dd7d406e28",
+      "3a99294a-be6e-41cb-897c-ff863d9428b3",
+      "d789c8e2-f8f5-4e6a-8e33-f5721b4c885c"
+     ]
     }
    },
-   "rating": 4.88970588235294,
-   "count": 136,
-   "reviewCount": 70,
+   "rating": 4.89130434782609,
+   "count": 138,
+   "reviewCount": 71,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 11,
-    "5": 123
+    "5": 125
    }
   },
   "displayDecadeWarranty": true,

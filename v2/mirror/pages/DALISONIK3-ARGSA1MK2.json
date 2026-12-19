@@ -22,7 +22,7 @@
    "9b6238c2-3ad3-466f-a161-a60c082370eb",
    "6185a437-6761-4301-88ba-7cdaced78da1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 279793,
@@ -183,17 +183,6 @@
   "bundle": {
    "name": "DALI SONIK 3 + ARGON AUDIO SA1 MK2 Stereosystem til TV",
    "code": "DALISONIK3-ARGSA1MK2",
-   "ribbons": [
-    {
-     "text": "Spar 6%",
-     "ribbonType": "discount",
-     "link": {
-      "title": "",
-      "target": "_blank",
-      "kind": "LinkInfo"
-     }
-    }
-   ],
    "images": [
     {
      "url": "https://images.hifiklubben.com/image/01b2ec85-e7fe-43b3-8759-fa4b86b8e6c7"
@@ -222,9 +211,6 @@
    "priceDetails": {
     "price": 7995,
     "priceFormatted": "7.995,-",
-    "priceBefore": 8495,
-    "priceBeforeFormatted": "8.495,-",
-    "priceSavingsFormatted": "500,-",
     "salesUnit": "System",
     "rawSalesUnit": "system",
     "salesQuantity": 1,
@@ -252,7 +238,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 628,
+        "availableQuantity": 590,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.299,-",
@@ -275,7 +261,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 821,
+        "availableQuantity": 648,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.299,-",
@@ -287,49 +273,50 @@
      ],
      "parentProductCode": "ARGSA1MK2X",
      "reviews": {
-      "summary": "ARGSA1MK2X leverer varm, klar og overraskende kraftfuld lyd fra en kompakt forstærker med rigelig effekt til mange reol- og gulvhøjttalere. HDMI ARC, Bluetooth, phono og enkel betjening gør integration af tv, vinyl og streaming særdeles bekvem. Det kompakte design og den stærke værdi for pengene roses især, mens manglende tonekontroller, lejlighedsvise Bluetooth-skift og begrænsede reserver med krævende højttalere er de vigtigste forbehold.",
+      "summary": "ARGON SA1 MK2 er en kompakt, stilfuld og meget alsidig forstærker med varm, klar og kontant lyd, overraskende mange kræfter og fremragende værdi for pengene. HDMI ARC, Bluetooth, phono og enkel betjening gør den særligt velegnet til TV, vinyl og daglig streaming. Manglende tonekontroller, lejlighedsvis automatisk Bluetooth-skift og begrænsninger med krævende højttalere er de væsentligste forbehold, men helhedsindtrykket er meget positivt, og forstærkeren leverer en musikalsk og omsluttende lyd på meget lidt plads.",
       "headlines": {
-       "easy TV, vinyl and streaming integration": {
-        "sentimentAnalysis": "HDMI ARC, Bluetooth, phono og automatisk tv-skift værdsættes ofte, fordi flere kilder er nemme at tilslutte og styre.",
-        "simpleTitle": "Nem integration af tv, vinyl og streaming",
-        "bias": "positive",
-        "key": "connectivity-and-use",
-        "groupId": "62821326-683a-44e1-bf6f-6e76148f275d"
-       },
        "warm, clear and powerful sound": {
-        "sentimentAnalysis": "Anmeldelserne roser ofte den klare, varme, detaljerede og overraskende kraftfulde lyd til både musik og tv.",
+        "sentimentAnalysis": "Lyden beskrives ofte som klar, varm, fyldig, dynamisk og overraskende kraftfuld for det kompakte format.",
         "simpleTitle": "Varm, klar og kraftfuld lyd",
         "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "25974769-e099-41d9-b521-5aca42996b9e"
+        "key": "sound",
+        "groupId": "eecd1e0f-8abe-4cf5-a6ab-a1f28026f37e"
        },
-       "compact size with strong value": {
-        "sentimentAnalysis": "Den lille størrelse, det diskrete udseende og den kraftige lyd på begrænset plads fremhæves gentagne gange som store fordele, især til prisen.",
-        "simpleTitle": "Kompakt størrelse med stærk værdi",
+       "compact and space-saving": {
+        "sentimentAnalysis": "Den lille størrelse, det diskrete udseende og den nemme placering er blandt de mest konsekvent værdsatte egenskaber.",
+        "simpleTitle": "Kompakt og pladsbesparende",
         "bias": "positive",
-        "key": "compact-design",
-        "groupId": "3727b16f-a248-41b8-996e-c7305b537e70"
+        "key": "compact",
+        "groupId": "dc8148fc-8269-41eb-aa7d-a769a79989f1"
        },
-       "limited tone control": {
-        "sentimentAnalysis": "Flere anmeldelser savner bas- og diskantkontroller, og nogle oplever phono-udgangen som for bastung eller systemet som for lidt tilpasningsvenligt.",
-        "simpleTitle": "Begrænset tonekontrol",
+       "excellent TV integration": {
+        "sentimentAnalysis": "HDMI ARC roses gentagne gange for nem TV-tilslutning, automatisk tænding og slukning samt praktisk lydstyrkeregulering via TV-fjernbetjeningen.",
+        "simpleTitle": "Fremragende TV-integration",
+        "bias": "positive",
+        "key": "tv",
+        "groupId": "0669cf2b-fd4a-417e-b687-51d5e3c6b8f1"
+       },
+       "no tone controls": {
+        "sentimentAnalysis": "Flere anmeldelser savner bas- og diskantregulering, og nogle oplever standardbalancen som for bastung eller ufleksibel.",
+        "simpleTitle": "Ingen tonekontroller",
         "bias": "negative",
-        "key": "sound-quality",
-        "groupId": "25974769-e099-41d9-b521-5aca42996b9e"
+        "key": "controls",
+        "groupId": "9181579a-c32c-4529-84e3-ae0467409b89"
        },
        "bluetooth can switch sources unexpectedly": {
-        "sentimentAnalysis": "Et mindretal oplever ustabil Bluetooth-parring eller uønsket automatisk skift fra HDMI og andre indgange, når telefonen registrerer aktivitet.",
-        "simpleTitle": "Bluetooth kan skifte kilde uventet",
+        "sentimentAnalysis": "En mindre del af anmeldelserne rapporterer ustabil Bluetooth-parring eller automatisk skift til Bluetooth, mens en anden kilde er aktiv.",
+        "simpleTitle": "Bluetooth skifter lejlighedsvis uventet kilde",
         "bias": "negative",
-        "key": "connectivity-and-use",
-        "groupId": "62821326-683a-44e1-bf6f-6e76148f275d"
+        "key": "connectivity",
+        "groupId": "8736974b-9eda-412f-aea1-20d4e12614e3"
        }
       },
       "grouping": {
-       "25974769-e099-41d9-b521-5aca42996b9e": {
+       "eecd1e0f-8abe-4cf5-a6ab-a1f28026f37e": {
         "title": "Lydkvalitet",
-        "id": "25974769-e099-41d9-b521-5aca42996b9e",
+        "id": "eecd1e0f-8abe-4cf5-a6ab-a1f28026f37e",
         "references": [
+         "e4e11c89-5877-4e36-8f3a-962d08a3f04c",
          "e6997cd4-f1ef-4de7-a46e-037475e7d057",
          "3e9792f8-1885-49c8-8a3c-c02ece2b8b2e",
          "a07c73b7-86bb-493d-9704-b612f80194be",
@@ -337,24 +324,20 @@
          "379915e0-ae90-4d06-ac70-a431dadd353c",
          "a8279e5e-5c73-42a5-9b81-ce83ed777de3",
          "a5c54267-7a05-4eaf-9bc5-cf40768ec958",
-         "3ec683d0-5f4d-4984-b79c-8baf044b838c",
-         "edba598e-8b2f-4742-943c-aeb30fb44a32",
-         "84b58ae4-ccfb-49a7-ad94-87af734de6b1",
-         "6702ce27-2e5a-49a1-954c-3bf9e51c9529",
-         "30131551-574f-4f94-b113-4e22d8fa546d",
-         "a59a7515-141e-4e83-ad1f-a0684b59cabf",
+         "3ec683d0-5f4d-4984-b79c-8baf044b838e",
          "b4f0d0c5-0194-4b33-9bed-f6444ae1cd5a",
          "83e16fe7-e2b7-4cce-9e54-d293cca28027",
+         "5033d588-ad38-4fc7-9294-d6ebf1475d91",
          "dd927859-98b9-4290-819b-9360a37a159d",
          "ea36ed02-d714-4203-9d8c-7dd472e17d4b",
          "88e1567c-c259-47e9-9a9b-929ad6777436",
+         "28ba87d7-f6b8-4e0b-9573-0c17686e9994",
          "4df72aba-0968-4919-8fa0-20c5981e5da7",
          "937e0e98-0575-47ed-aa93-e1d4fdcb7029",
          "87898e20-0a95-4312-98cf-aa8d046fae5d",
          "b29d6d43-0b1a-4690-9cdc-b54244af400c",
          "bb582816-564f-499f-80d7-9afd20452bdb",
          "850613bd-8d0d-4b18-b4e2-020e9ec7c96a",
-         "84a8765f-e4fb-4418-8bb1-46cb6c57145e",
          "dd8f1a95-66be-4266-98d7-0288f98b7c2d",
          "ff09951a-f54c-4043-8068-b3fff924723a",
          "fe89cc09-704a-4103-979a-d0cf97f8a4d4",
@@ -363,13 +346,13 @@
          "e07495d5-a260-443c-83bc-e492a9571033",
          "cf056659-4dbc-4659-978e-5e99265d8b43",
          "027b600c-6c64-4be3-ac61-729facbafa5b",
-         "e7f3d825-de37-47db-a382-b2bce49f4c6f",
+         "b4b479b6-ba1f-4b56-8dd5-8cca248f7b2d",
          "6e4ee270-9001-4b46-b1b0-5c8f41f83fca",
          "f4c2013c-2e2a-4bd3-9fb6-530afe5c24be",
          "11b2723c-9eca-494a-a231-1201042e3bbc",
          "1c96964d-176c-4172-867e-b8dffb7aa037",
          "e88ead57-c98e-404b-a349-04febefb5954",
-         "1131ee7b-675f-43ff-a43b-58c415cc432e",
+         "422c4a4d-1349-4c3e-ac04-5dd65386e0e2",
          "156a1e0b-0ed8-410c-9ae9-ea6ec15c5589",
          "f04ba611-59d7-4e1f-bdca-f721f8271e1e",
          "2896c3ec-b1c6-4e02-8e23-2e1cff65fef4",
@@ -379,118 +362,151 @@
          "eaeaf4f3-c197-4775-9a1a-c64472fbc8e2",
          "e41b0de0-f7ce-491e-b118-1c2461df16da",
          "e19292e7-f860-4722-9fec-594bcdc5b170",
-         "226ce823-284b-4480-a831-6e774b09a0b4",
-         "eac897dc-c717-49ad-86ca-b01331c8f176",
+         "ebf59f40-5dd5-4de2-949a-81568804c07f",
+         "388f161b-02c4-41a9-bb60-243a782fcd2d",
          "606cc68f-6354-4ca9-8baf-405bab94b877",
          "90ee0e1b-950c-45d4-8a25-2098f7350caa",
-         "293573d9-ce64-4d65-b0a9-db37c4996f88",
-         "04e0c428-3a51-4674-b3b7-cbb95a386283",
-         "5ed7ce88-c742-4060-9208-74b561ca90d8",
-         "a7ed6549-ce24-42c9-a528-581340ca0bca",
+         "93f86230-7a99-437b-b29e-aa0340664c53",
+         "e84554a7-24c2-415c-9b46-6f30dc939f8d",
          "ebb31e66-9c40-4091-b955-dbe17d7bc2c8",
-         "388f161b-02c4-41a9-bb60-243a782fcd2d",
-         "05ed8687-8bd5-4f43-8688-ef5c119d37bd",
-         "91a53876-1771-48b9-b56e-f80a5cf54bf6",
-         "fd0b4404-5930-4dc2-849c-330c74a516c6",
          "abe5c455-7866-4317-8b87-ba460eb09f49",
-         "d98eecc4-48e9-48ef-b40f-43313d2828c3",
-         "93f86230-7a99-437b-b29e-aa0340664c53"
+         "5ed7ce88-c742-4060-9208-74b561ca90d8"
         ]
        },
-       "62821326-683a-44e1-bf6f-6e76148f275d": {
-        "title": "Tilslutninger og betjening",
-        "id": "62821326-683a-44e1-bf6f-6e76148f275d",
+       "8736974b-9eda-412f-aea1-20d4e12614e3": {
+        "title": "Tilslutninger og forbindelser",
+        "id": "8736974b-9eda-412f-aea1-20d4e12614e3",
         "references": [
+         "32cbbae8-549d-42d2-963a-7f356438c3ef",
          "863bb7f4-21d2-4c37-9372-f7f49902ba4e",
          "e6997cd4-f1ef-4de7-a46e-037475e7d057",
          "379915e0-ae90-4d06-ac70-a431dadd353c",
          "a8279e5e-5c73-42a5-9b81-ce83ed777de3",
+         "3ec683d0-5f4d-4984-b79c-8baf044b838e",
          "d0d5d5f2-3ad9-46f2-b68b-84aecacdb714",
          "edba598e-8b2f-4742-943c-aeb30fb44a32",
          "6702ce27-2e5a-49a1-954c-3bf9e51c9529",
          "30131551-574f-4f94-b113-4e22d8fa546d",
+         "a59a7515-141e-4e83-ad1f-a0684b59cabf",
+         "c453c777-b69d-4374-a52f-914cca52a791",
          "e9743d6a-5540-4a7c-9e98-1ec624e3ca81",
-         "93c8f28e-2369-4985-b5d6-89edab79e8c2",
+         "dbf203f5-8bc2-45e1-8384-61d932ab4f72",
          "cf5dbdf3-7cb8-402c-864d-b2609c056262",
          "b1c7d290-692e-4ebd-ba4f-75a63ba36f4d",
          "40e5201b-f69a-45fb-882d-e8687b55d5a4",
          "7ced16f0-8cac-405e-9df4-78173f305790",
-         "937e0e98-0575-47ed-aa93-e1d4fdcb7029",
-         "99dd7d88-56a2-45ae-9357-bc11d3d3c0f6",
-         "e07495d5-a260-443c-83bc-e492a9571033",
-         "6248e2a0-adbd-44b5-bc55-9593dae5a066",
-         "11b2723c-9eca-494a-a231-1201042e3bbc",
-         "1c96964d-176c-4172-867e-b8dffb7aa037",
-         "1131ee7b-675f-43ff-a43b-58c415cc432e",
-         "df947859-7195-4e31-9237-dd7a35c09cf0",
-         "3d5765e3-ae0d-461e-9420-468dad2f3f9c",
-         "45990b84-f53e-447a-bd5b-594d0ae72b55",
+         "b8816d01-bea7-4bf0-9b70-89c363510ac0",
+         "051565b8-a90a-4ce9-af50-c319120ebf3a",
+         "0f0b43a7-4168-41e5-b72a-09d92c63a056",
+         "cd92f3ac-db87-4483-87de-61097c346276",
          "226ce823-284b-4480-a831-6e774b09a0b4",
          "eac897dc-c717-49ad-86ca-b01331c8f176",
+         "388f161b-02c4-41a9-bb60-243a782fcd2d",
+         "606cc68f-6354-4ca9-8baf-405bab94b877",
+         "7329f0e2-50eb-400e-b5cb-b073f6193cd4",
+         "abe5c455-7866-4317-8b87-ba460eb09f49",
          "250c7473-36ca-4dd9-be18-5fec0facfda5",
          "3feac82d-6769-450b-84a0-13a2c4edbade",
-         "97fa601c-9029-4e8c-b497-c5d63f5e54d1",
-         "388f161b-02c4-41a9-bb60-243a782fcd2d",
-         "abe5c455-7866-4317-8b87-ba460eb09f49",
-         "7329f0e2-50eb-400e-b5cb-b073f6193cd4",
-         "ad20483f-dc8f-42af-95a0-c6f669980db6",
-         "05ed8687-8bd5-4f43-8688-ef5c119d37bd",
-         "1d610a40-6d98-4b9a-b3fc-172309578ae2",
-         "b831fa23-b41e-4115-9102-aabe670aae5e",
-         "9df93d11-52f5-4a64-b43c-13b7e9db29a7"
+         "92d7138a-31a6-4877-8356-2c6db3471b2f"
         ]
        },
-       "3727b16f-a248-41b8-996e-c7305b537e70": {
+       "dc8148fc-8269-41eb-aa7d-a769a79989f1": {
         "title": "Kompakt design",
-        "id": "3727b16f-a248-41b8-996e-c7305b537e70",
+        "id": "dc8148fc-8269-41eb-aa7d-a769a79989f1",
         "references": [
          "0987f1ab-62fa-4b71-94aa-171d0e2b15b1",
          "3e9792f8-1885-49c8-8a3c-c02ece2b8b2e",
          "93ab5e4f-59e6-456b-838b-ecc4c04e4b72",
-         "e480e53f-79a0-43e1-b2c0-a4616f83959f",
          "84b58ae4-ccfb-49a7-ad94-87af734de6b1",
-         "a59a7515-141e-4e83-ad1f-a0684b59cabf",
-         "b4f0d0c5-0194-4b33-9bed-f6444ae1cd5a",
          "7a787c2f-3b84-4c3e-9618-6fde680e5ca0",
-         "5033d588-ad38-4fc7-9294-d6ebf1475d91",
          "7ced16f0-8cac-405e-9df4-78173f305790",
          "937e0e98-0575-47ed-aa93-e1d4fdcb7029",
-         "28ba87d7-f6b8-4e0b-9573-0c17686e9994",
          "87898e20-0a95-4312-98cf-aa8d046fae5d",
-         "2750950c-1c1e-44f0-8481-1c878c8d4c03",
-         "850613bd-8d0d-4b18-b4e2-020e9ec7c96a",
-         "fe89cc09-704a-4103-979a-d0cf97f8a4d4",
+         "4df72aba-0968-4919-8fa0-20c5981e5da7",
+         "99dd7d88-56a2-45ae-9357-bc11d3d3c0f6",
          "7c2450c3-e3e6-4a4e-8fbf-5c9311b06953",
          "357ba762-68c1-40eb-b489-bf660d2eab19",
-         "df1c05b8-e76e-475c-b7c5-7fc666849338",
-         "027b600c-6c64-4be3-ac61-729facbafa5b",
-         "f086eb00-21a5-4214-8992-557d7be9deaf",
-         "44a35277-a57b-4568-816f-5ff742af5a9c",
-         "e19292e7-f860-4722-9fec-594bcdc5b170",
-         "226ce823-284b-4480-a831-6e774b09a0b4",
-         "0dfc6f9b-87fe-4a34-ba06-e8645a6d8da0",
+         "7cff986c-7890-4a45-861c-4c2d0c7693db",
+         "5d2c4251-0a8d-482c-853e-3f61ae75beb3",
+         "6cb99420-4777-4962-a3fe-70cec28bddfd",
+         "f4c2013c-2e2a-4bd3-9fb6-530afe5c24be",
+         "11b2723c-9eca-494a-a231-1201042e3bbc",
+         "1c96964d-176c-4172-867e-b8dffb7aa037",
+         "b230fa78-93d1-4772-91a4-9e5e1f0d97a6",
          "d98eecc4-48e9-48ef-b40f-43313d2828c3",
+         "ddcbf686-6b38-41c5-ab85-d3392977c10c",
+         "44a35277-a57b-4568-816f-5ff742af5a9c",
+         "0dfc6f9b-87fe-4a34-ba06-e8645a6d8da0",
+         "91a53876-1771-48b9-b56e-f80a5cf54bf6",
+         "585be1ff-2a24-4f39-a28b-d5d038dd80df",
          "9ad60b84-fbec-48ce-83ac-7d48bd7e4a63",
          "1d5e5726-d745-4b08-9cca-a46a4cfacfaf",
          "92d7138a-31a6-4877-8356-2c6db3471b2f",
-         "a7ed6549-ce24-42c9-a528-581340ca0bca",
-         "250c7473-36ca-4dd9-be18-5fec0facfda5",
-         "93f86230-7a99-437b-b29e-aa0340664c53",
-         "e84554a7-24c2-415c-9b46-6f30dc939f8d",
-         "ebb31e66-9c40-4091-b955-dbe17d7bc2c8",
-         "91a53876-1771-48b9-b56e-f80a5cf54bf6"
+         "682fcf09-c837-4d75-8af3-ac9501815d3c",
+         "a7ed6549-ce24-42c9-a528-581340ca0bca"
+        ]
+       },
+       "0669cf2b-fd4a-417e-b687-51d5e3c6b8f1": {
+        "title": "TV-integration",
+        "id": "0669cf2b-fd4a-417e-b687-51d5e3c6b8f1",
+        "references": [
+         "32cbbae8-549d-42d2-963a-7f356438c3ef",
+         "e6997cd4-f1ef-4de7-a46e-037475e7d057",
+         "379915e0-ae90-4d06-ac70-a431dadd353c",
+         "edba598e-8b2f-4742-943c-aeb30fb44a32",
+         "6702ce27-2e5a-49a1-954c-3bf9e51c9529",
+         "30131551-574f-4f94-b113-4e22d8fa546d",
+         "e9743d6a-5540-4a7c-9e98-1ec624e3ca81",
+         "dbf203f5-8bc2-45e1-8384-61d932ab4f72",
+         "cf5dbdf3-7cb8-402c-864d-b2609c056262",
+         "b1c7d290-692e-4ebd-ba4f-75a63ba36f4d",
+         "40e5201b-f69a-45fb-882d-e8687b55d5a4",
+         "937e0e98-0575-47ed-aa93-e1d4fdcb7029",
+         "b29d6d43-0b1a-4690-9cdc-b54244af400c",
+         "dd8f1a95-66be-4266-98d7-0288f98b7c2d",
+         "7ced16f0-8cac-405e-9df4-78173f305790",
+         "1c96964d-176c-4172-867e-b8dffb7aa037",
+         "1131ee7b-675f-43ff-a43b-58c415cc432e",
+         "eac897dc-c717-49ad-86ca-b01331c8f176",
+         "388f161b-02c4-41a9-bb60-243a782fcd2d",
+         "05ed8687-8bd5-4f43-8688-ef5c119d37bd",
+         "a21f817a-75ea-4997-beae-56fc90bf13d5",
+         "7329f0e2-50eb-400e-b5cb-b073f6193cd4",
+         "abe5c455-7866-4317-8b87-ba460eb09f49",
+         "97fa601c-9029-4e8c-b497-c5d63f5e54d1",
+         "ad20483f-dc8f-42af-95a0-c6f669980db6"
+        ]
+       },
+       "9181579a-c32c-4529-84e3-ae0467409b89": {
+        "title": "Tonekontroller og betjening",
+        "id": "9181579a-c32c-4529-84e3-ae0467409b89",
+        "references": [
+         "da5ee6f5-c9bf-4a1c-81d1-9d545de6e367",
+         "0659ff22-d967-4136-8fc7-7687569c94e1",
+         "276d36d0-35ec-45da-a612-f543ff9e9776",
+         "b1c7d290-692e-4ebd-ba4f-75a63ba36f4d",
+         "dda30b4b-4a95-4861-affe-c900ed80be52",
+         "b29d6d43-0b1a-4690-9cdc-b54244af400c",
+         "096d40cd-6ed4-48fa-a5dd-4f330eb33c68",
+         "f04ba611-59d7-4e1f-bdca-f721f8271e1e",
+         "cf1c0f47-b090-4fac-9430-f150ec1411fd",
+         "b230fa78-93d1-4772-91a4-9e5e1f0d97a6",
+         "e07495d5-a260-443c-83bc-e492a9571033",
+         "75fa19ae-486c-43fa-8d60-8027605df5a8",
+         "ebf59f40-5dd5-4de2-949a-81568804c07f",
+         "7329f0e2-50eb-400e-b5cb-b073f6193cd4"
         ]
        }
       },
-      "rating": 4.6969696969697,
-      "count": 363,
-      "reviewCount": 176,
+      "rating": 4.69836956521739,
+      "count": 368,
+      "reviewCount": 178,
       "distribution": {
        "1": 4,
        "2": 1,
        "3": 14,
-       "4": 63,
-       "5": 281
+       "4": 64,
+       "5": 285
       }
      }
     },
@@ -511,10 +527,11 @@
         "productCode": "DALISONIK3NOA"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager onsdag den 06. januar",
-        "deliveryDate": "2027-01-06T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 14,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
        "priceRaw": 2848,
@@ -536,7 +553,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 82,
+        "availableQuantity": 96,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -559,7 +576,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 102,
+        "availableQuantity": 122,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -582,7 +599,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 62,
+        "availableQuantity": 68,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -592,153 +609,13 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "DALISONIK3",
-     "reviews": {
-      "summary": "DALISONIK3 leverer en varm, klar og imponerende detaljeret lyd med en slagkraftig bas og en omsluttende, rummelig gengivelse. De kompakte mål giver et imponerende lydtryk og musikalsk overskud, mens den afbalancerede tuning fungerer fremragende til musik, tv, film og gaming. Den raffinerede konstruktion, det attraktive design og den stærke værdi gør DALISONIK3 til et særligt overbevisende valg til mindre rum.",
-      "headlines": {
-       "clear, balanced and detailed sound": {
-        "sentimentAnalysis": "Anmeldelserne fremhæver konsekvent den rene, klare, afbalancerede og meget detaljerede gengivelse til musik og andre medier.",
-        "simpleTitle": "Klar, afbalanceret og detaljeret lyd",
-        "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "4d7bfe9f-85cd-4de7-ba3e-862a8dbc6057"
-       },
-       "powerful bass for a compact speaker": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver bassen som dyb, slagkraftig og usædvanligt fyldig for størrelsen, så en subwoofer ofte er valgfri.",
-        "simpleTitle": "Kraftfuld bas fra en kompakt højttaler",
-        "bias": "positive",
-        "key": "bass",
-        "groupId": "519183b7-1694-4b03-b604-8ae429e8f536"
-       },
-       "premium, attractive construction": {
-        "sentimentAnalysis": "Anmeldelserne fremhæver det attraktive design, den høje finish og de praktiske magnetiske frontgitre, der passer godt ind i boligen.",
-        "simpleTitle": "Eksklusiv og attraktiv udførelse",
-        "bias": "positive",
-        "key": "design",
-        "groupId": "92b7fe42-1690-4314-984a-d2e92b13f490"
-       },
-       "exceptional value at the price": {
-        "sentimentAnalysis": "Produktet vurderes gentagne gange til at overgå alternativer i samme eller højere prisklasse og levere stærk hi-fi-ydelse for pengene.",
-        "simpleTitle": "Fremragende værdi til prisen",
-        "bias": "positive",
-        "key": "value",
-        "groupId": "0ac453ca-73d5-4ff6-b95a-1faba9631b70"
-       },
-       "wide and immersive soundstage": {
-        "sentimentAnalysis": "Omhyggelig placering skaber en overbevisende live-lignende gengivelse, en bred lydboble og en tydelig fantomcenter til film, spil og tv.",
-        "simpleTitle": "Bredt og omsluttende lydbillede",
-        "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "4d7bfe9f-85cd-4de7-ba3e-862a8dbc6057"
-       },
-       "limited ultimate bass depth": {
-        "sentimentAnalysis": "Nogle anmeldelser bemærker, at det kompakte kabinet ikke kan matche en dedikeret subwoofer i den dybeste og blødeste bas, især i større rum.",
-        "simpleTitle": "Begrænset dybbas",
-        "bias": "negative",
-        "key": "bass",
-        "groupId": "519183b7-1694-4b03-b604-8ae429e8f536"
-       }
-      },
-      "grouping": {
-       "4d7bfe9f-85cd-4de7-ba3e-862a8dbc6057": {
-        "title": "Lydkvalitet",
-        "id": "4d7bfe9f-85cd-4de7-ba3e-862a8dbc6057",
-        "references": [
-         "f781bc49-6f5d-4056-a96c-65459d1df7de",
-         "8c587f7e-9658-4077-b691-36a68ac12501",
-         "2d21bb93-f542-4ff9-9339-58272bc692df",
-         "c405021f-ed56-4011-b6e7-0e80a5706761",
-         "8db8d633-c476-43ae-b9db-2792d85fdba2",
-         "ea27a89f-5c6c-4b73-87a5-13b643d48eab",
-         "53a34054-2831-4f84-bedb-f78f8a0062fa",
-         "d4813a66-b42d-4623-81d4-40dbb7f55978",
-         "d64105f6-22e3-485e-9b94-1c8b99b81ac4",
-         "4a1e423d-a3cf-4a82-a306-b485e0b9b923",
-         "bb3d4685-77aa-4023-90bf-5a608171afc7",
-         "440733d3-ae06-46c6-848b-43211022efca",
-         "cfef0462-b9ad-47c9-9473-1f6c132e8867",
-         "c2165a40-a5ac-4459-a12d-a67d04336bd3",
-         "e553a4e5-6352-4ec8-afc8-25821792030d",
-         "21c08a09-ec54-40b7-9b9a-143f38832586",
-         "5610b1de-cc20-4a84-a15f-81c1caca31fb",
-         "b87be5af-d83f-427d-9389-21110dfae050",
-         "60facf5a-2146-498a-bb97-924544ffe227",
-         "030f0bbb-164f-44f9-b56c-24235b1f4a7f",
-         "e3915ac6-2da3-4623-a8d2-dd61705096a0",
-         "8112ca6b-5a2e-4c65-aaa9-70612ad66b99",
-         "170bbe36-5ee6-4c04-9cd3-db074a3ac6ba",
-         "00f534b0-abb1-475c-a44a-ad69721e8969",
-         "3f55e07d-d694-424a-a5a8-b684f3271c6b",
-         "eecff8b8-0df9-4d75-991e-b064eaa172a8",
-         "0480c7ee-a33c-4782-bac3-ca7f5c72ae32"
-        ]
-       },
-       "519183b7-1694-4b03-b604-8ae429e8f536": {
-        "title": "Basgengivelse",
-        "id": "519183b7-1694-4b03-b604-8ae429e8f536",
-        "references": [
-         "f781bc49-6f5d-4056-a96c-65459d1df7de",
-         "c405021f-ed56-4011-b6e7-0e80a5706761",
-         "cfef0462-b9ad-47c9-9473-1f6c132e8867",
-         "e553a4e5-6352-4ec8-afc8-25821792030d",
-         "030f0bbb-164f-44f9-b56c-24235b1f4a7f",
-         "e3915ac6-2da3-4623-a8d2-dd61705096a0",
-         "3775f799-4a01-4eca-a267-1c4b23ecd936",
-         "eecff8b8-0df9-4d75-991e-b064eaa172a8",
-         "0480c7ee-a33c-4782-bac3-ca7f5c72ae32",
-         "4ca33373-c1de-4f5b-bfe2-b08e594b06c0",
-         "8944a797-c062-4396-8611-8b3700c99090"
-        ]
-       },
-       "92b7fe42-1690-4314-984a-d2e92b13f490": {
-        "title": "Design og finish",
-        "id": "92b7fe42-1690-4314-984a-d2e92b13f490",
-        "references": [
-         "bb3d4685-77aa-4023-90bf-5a608171afc7",
-         "4e2a6eba-ab6b-4f88-a72a-0f87517188f7",
-         "6239edfe-83ea-4f60-bb98-b43e5f4d2f73",
-         "c2165a40-a5ac-4459-a12d-a67d04336bd3",
-         "e3915ac6-2da3-4623-a8d2-dd61705096a0",
-         "8112ca6b-5a2e-4c65-aaa9-70612ad66b99",
-         "7d0a2ff8-56c3-44db-a952-ac3da6914c07",
-         "eecff8b8-0df9-4d75-991e-b064eaa172a8",
-         "4ca33373-c1de-4f5b-bfe2-b08e594b06c0",
-         "3775f799-4a01-4eca-a267-1c4b23ecd936"
-        ]
-       },
-       "0ac453ca-73d5-4ff6-b95a-1faba9631b70": {
-        "title": "Værdi for pengene",
-        "id": "0ac453ca-73d5-4ff6-b95a-1faba9631b70",
-        "references": [
-         "f4b380cc-3148-46f5-abec-e5104bc950a0",
-         "2ca6abec-029c-400e-a7e8-a601c119ee74",
-         "440733d3-ae06-46c6-848b-43211022efca",
-         "8bf951da-d861-4c5e-9a03-7be679ba2977",
-         "b87be5af-d83f-427d-9389-21110dfae050",
-         "fc40d5d0-3ad1-48f2-bbd8-b29e6b479a0d",
-         "0480c7ee-a33c-4782-bac3-ca7f5c72ae32",
-         "170bbe36-5ee6-4c04-9cd3-db074a3ac6ba",
-         "cafb3617-a6a1-4147-9fa8-184b8f7c3c41"
-        ]
-       }
-      },
-      "rating": 4.89430894308943,
-      "count": 123,
-      "reviewCount": 53,
-      "distribution": {
-       "1": 0,
-       "2": 0,
-       "3": 0,
-       "4": 13,
-       "5": 110
-      }
-     }
+     "parentProductCode": "DALISONIK3"
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager onsdag den 06. januar",
-    "deliveryDate": "2027-01-06T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
     "numberOfStoresExperience": 8
    }
@@ -746,15 +623,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.74691358024691,
-   "count": 486,
-   "reviewCount": 229,
+   "rating": 4.75100401606426,
+   "count": 498,
+   "reviewCount": 236,
    "distribution": {
     "1": 4,
     "2": 1,
     "3": 14,
-    "4": 76,
-    "5": 391
+    "4": 77,
+    "5": 402
    }
   },
   "boxContent": [

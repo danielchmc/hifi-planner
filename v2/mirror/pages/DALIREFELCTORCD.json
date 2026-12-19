@@ -14,7 +14,7 @@
    "cbfc615a-1fbe-41be-b6aa-304b441fd5dd",
    "4d81e63e-f185-4682-8903-952a8ce4a168"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 164755,
@@ -23,9 +23,9 @@
   "brandPage": "/marker/dali/",
   "recommendedAlternatives": {
    "productCodes": [
+    "BRODALIDEMOCDX5",
     "DALICDLETTHEHARDTIMX",
-    "DALICDVOLUME6X",
-    "BRODALIDEMOCDX5"
+    "DALICDVOLUME6X"
    ],
    "isOutlet": "false"
   },
@@ -94,10 +94,11 @@
      "productCode": "DALICDREFELCTOR"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
