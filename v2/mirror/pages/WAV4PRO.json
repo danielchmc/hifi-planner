@@ -23,7 +23,7 @@
    "5741ef74-d03a-4b55-b834-dc1f7a11b075",
    "c99af670-7692-4929-b928-3e1cffce1788"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 285681,
@@ -212,11 +212,12 @@
      "productCode": "WAV4PROBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 14. december",
-     "deliveryDate": "2026-12-14T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 316,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -368,34 +369,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "WAV4PRO leverer en varm, fyldig og slagkraftig lyd til en attraktiv pris. En behagelig pasform i øret og enkel opsætning øger den praktiske anvendelighed. Vindstøj og forstyrrelser fra batteridrevne værktøjer kan forringe musikoplevelsen i krævende omgivelser.",
+   "summary": "WAV4PRO leverer en varm, fyldig og punchy lyd med klare telefonsamtaler og pålidelig funktion i hverdagen. Den komfortable, sikre pasform og den nemme opsætning gør øretelefonerne særligt praktiske for mange lyttere. Der er enkelte bekymringer om komforten ved gummidutterne, vindstøj og forstyrrelser fra elværktøj, men helhedsindtrykket er meget positivt og giver stor værdi for pengene.",
    "headlines": {
-    "warm, full-bodied sound": {
-     "sentimentAnalysis": "Lyden roses som god, fyldig og behagelig med en varm og engagerende lydprofil.",
-     "simpleTitle": "Varm og fyldig lyd",
+    "warm, full-bodied sound and clear calls": {
+     "sentimentAnalysis": "Lyden roses gennemgående som god, fyldig og kraftfuld, og de klare telefonsamtaler fremhæves også.",
+     "simpleTitle": "Varm, fyldig lyd og klare telefonsamtaler",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a5144e36-2790-4d75-af21-72c021609ee7"
+     "key": "sound",
+     "groupId": "0831508f-b8bc-4f4f-9c92-6bda49c49192"
+    },
+    "simple setup and dependable operation": {
+     "sentimentAnalysis": "Øretelefonerne er nemme at tilslutte og indstille, fungerer som beskrevet og har virket perfekt fra starten.",
+     "simpleTitle": "Nem opsætning og pålidelig funktion",
+     "bias": "positive",
+     "key": "usability",
+     "groupId": "ae83bf86-0678-4584-a890-eb052eab8f0d"
+    },
+    "ear-tip comfort can limit wearing time": {
+     "sentimentAnalysis": "De medfølgende gummidutter kan sidde dårligt eller føles ubehagelige, så øretelefonerne kan løsne sig eller brugstiden begrænses.",
+     "simpleTitle": "Komforten ved gummidutterne kan begrænse brugstiden",
+     "bias": "negative",
+     "key": "comfort",
+     "groupId": "fff0ec09-9788-4d01-b2fb-4b064fdbce74"
     }
    },
    "grouping": {
-    "a5144e36-2790-4d75-af21-72c021609ee7": {
+    "0831508f-b8bc-4f4f-9c92-6bda49c49192": {
      "title": "Lydkvalitet",
-     "id": "a5144e36-2790-4d75-af21-72c021609ee7",
+     "id": "0831508f-b8bc-4f4f-9c92-6bda49c49192",
      "references": [
+      "156d9437-ca63-4e03-943d-e37a5881771e",
       "b1a1e6b8-6f1c-4277-a36e-9f7e7661ab68",
       "b97ec164-71fd-45ba-9c6e-f58bd3dc3469"
      ]
+    },
+    "fff0ec09-9788-4d01-b2fb-4b064fdbce74": {
+     "title": "Komfort og pasform",
+     "id": "fff0ec09-9788-4d01-b2fb-4b064fdbce74",
+     "references": [
+      "156d9437-ca63-4e03-943d-e37a5881771e",
+      "b1a1e6b8-6f1c-4277-a36e-9f7e7661ab68",
+      "def8a2a3-d391-4e0f-879d-cf3a094c15cb"
+     ]
+    },
+    "ae83bf86-0678-4584-a890-eb052eab8f0d": {
+     "title": "Brugervenlighed og pålidelighed",
+     "id": "ae83bf86-0678-4584-a890-eb052eab8f0d",
+     "references": [
+      "def8a2a3-d391-4e0f-879d-cf3a094c15cb",
+      "92b0c125-a48d-4b7c-b1ac-5efd77c7eead",
+      "60a3cc73-5222-4535-889e-18e9c0b2b5cc"
+     ]
     }
    },
-   "rating": 4.71428571428571,
-   "count": 21,
-   "reviewCount": 8,
+   "rating": 4.68181818181818,
+   "count": 22,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
-    "4": 2,
+    "4": 3,
     "5": 17
    }
   },

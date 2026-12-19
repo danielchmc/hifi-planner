@@ -19,7 +19,7 @@
    "4d5162f1-58a3-43d1-8b25-3ab24d0e8d04",
    "b1972967-6e73-421b-ae94-6a83a5a0a7d9"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 95720,
@@ -175,12 +175,11 @@
      "productCode": "DENDP450WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -204,17 +203,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -281,7 +276,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 15,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -316,17 +311,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -342,55 +333,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon DENDP450 er en stilfuld og solidt bygget pladespiller med varm, klar og medrivende vinyllyd. Nem opsætning, automatisk løft og stop samt USB-optagelse gør den daglige lytning særligt bekvem. Det særprægede støvlåg og enkelte problemer med betjeningen af tonearmen er de største svagheder ved en ellers fremragende og alsidig pladespiller.",
+   "summary": "DENDP450 er en stilfuld pladespiller med solid forarbejdning, varm og behagelig lyd samt praktiske automatiske funktioner. USB-optagelse gør det især nemt at digitalisere vinyl, mens opsætning og daglig betjening generelt er enkel. Designet på støvlåget, det lave USB-optageniveau og den tæt placerede tonearmslift er de vigtigste forbehold, men kvalitet og alsidighed imponerer samlet set.",
    "headlines": {
-    "warm, clear and enjoyable sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent lyden som god, fantastisk, ren og meget behagelig, også med ældre plader.",
-     "simpleTitle": "Varm, klar og behagelig lyd",
+    "warm, enjoyable sound": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den klare, behagelige og musikalske lyd, som også er tilstrækkeligt tilgivende over for ældre plader.",
+     "simpleTitle": "Varm og behagelig lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "5796b679-5d92-4267-8e2e-621747f83a83"
+     "key": "sound-quality",
+     "groupId": "e3d9fcb1-e4bb-49fe-99e5-888f7fdf2238"
     },
-    "easy to install and use": {
-     "sentimentAnalysis": "Flere anmeldelser finder samling, installation eller daglig betjening nem og praktisk.",
-     "simpleTitle": "Nem at installere og bruge",
+    "usb recording makes digitisation easy": {
+     "sentimentAnalysis": "USB-udgangen fremhæves gentagne gange som en praktisk og bekvem måde at overføre vinylplader til en USB-nøgle på.",
+     "simpleTitle": "USB-optagelse gør digitalisering nem",
      "bias": "positive",
-     "key": "setup",
-     "groupId": "30228bc9-575a-4edc-828d-dc80af9be301"
+     "key": "usb-digitisation",
+     "groupId": "7662b91a-e569-4cf1-8e26-5d23096a608c"
     },
-    "simple USB vinyl digitisation": {
-     "sentimentAnalysis": "USB-porten og direkte optagelse på en USB-nøgle gør det nemt og attraktivt at overføre plader til digitale filer.",
-     "simpleTitle": "Enkel digitalisering af vinyl via USB",
-     "bias": "positive",
-     "key": "usb",
-     "groupId": "fc6920d8-b688-4003-aac8-cd75d1dfc39c"
-    },
-    "dust cover leaves parts exposed": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer det usædvanlige låg for ikke at beskytte hele pladespilleren tilstrækkeligt mod støv.",
-     "simpleTitle": "Støvlåget efterlader dele ubeskyttede",
+    "dust cover does not fully protect the turntable": {
+     "sentimentAnalysis": "Flere anmeldelser finder det flotte støvlåg upraktisk, fordi pladespilleren ikke er helt dækket, og støvbeskyttelsen er begrænset.",
+     "simpleTitle": "Støvlåget beskytter ikke pladespilleren fuldt ud",
      "bias": "negative",
      "key": "dust-cover",
-     "groupId": "730e05ad-7c72-468b-8280-1da98a6bc665"
+     "groupId": "244a78b5-b283-4d8f-9f08-640a3bf9af9b"
+    },
+    "usb recording level is too low": {
+     "sentimentAnalysis": "USB-digitalisering er nyttig, men det digitale udgangsniveau kritiseres for at være for lavt.",
+     "simpleTitle": "USB-optageniveauet er for lavt",
+     "bias": "negative",
+     "key": "usb-digitisation",
+     "groupId": "7662b91a-e569-4cf1-8e26-5d23096a608c"
     },
     "automatic lift and stop are convenient": {
-     "sentimentAnalysis": "Automatisk stop og løft fremhæves specifikt som pålideligt og som en fordel i forhold til helt manuelle alternativer.",
+     "sentimentAnalysis": "Automatisk stop og løft betragtes som værdifulde funktioner, der gør den daglige brug lettere.",
      "simpleTitle": "Automatisk løft og stop er praktisk",
      "bias": "positive",
-     "key": "tonearm",
-     "groupId": "e50c9c78-f032-43ae-9cef-ae0a4d9964a8"
-    },
-    "tonearm controls need more clearance": {
-     "sentimentAnalysis": "Anmeldelserne peger på problemer med tonearmsbetjeningen, blandt andet en uhensigtsmæssig placering af løftearmen og manglende tilbagevenden til udgangspositionen.",
-     "simpleTitle": "Tonearmens betjening kræver mere afstand",
-     "bias": "negative",
-     "key": "tonearm",
-     "groupId": "e50c9c78-f032-43ae-9cef-ae0a4d9964a8"
+     "key": "automatic-functions",
+     "groupId": "884aebe0-8b19-48e2-a7b7-b5d854739f8e"
     }
    },
    "grouping": {
-    "5796b679-5d92-4267-8e2e-621747f83a83": {
+    "e3d9fcb1-e4bb-49fe-99e5-888f7fdf2238": {
      "title": "Lydkvalitet",
-     "id": "5796b679-5d92-4267-8e2e-621747f83a83",
+     "id": "e3d9fcb1-e4bb-49fe-99e5-888f7fdf2238",
      "references": [
       "1945124d-470d-4075-aa0c-b8369d340235",
       "35acfecc-9a30-49a5-909d-1279911f7306",
@@ -399,24 +383,13 @@
       "69272693-36dd-4086-b086-d4f7e5180df6",
       "7c1cbbeb-1149-4b80-91f8-56bdb9528eca",
       "b9de9475-ef2a-4991-b76e-9f224ccf135f",
-      "f288853e-0e8c-4e43-95d6-5ef3b4b70dab"
+      "f288853e-0e8c-4e43-95d6-5ef3b4b70dab",
+      "234ab080-500a-4d1d-b917-0c567902b654"
      ]
     },
-    "30228bc9-575a-4edc-828d-dc80af9be301": {
-     "title": "Opsætning og betjening",
-     "id": "30228bc9-575a-4edc-828d-dc80af9be301",
-     "references": [
-      "15d8a5e9-37f8-4a0c-8cde-1aaa993aa371",
-      "32587394-f128-4469-bf88-73d5bdd3c3db",
-      "35acfecc-9a30-49a5-909d-1279911f7306",
-      "7c1cbbeb-1149-4b80-91f8-56bdb9528eca",
-      "234ab080-500a-4d1d-b917-0c567902b654",
-      "16e4888b-494e-4dd0-b31a-74fbdc9434d7"
-     ]
-    },
-    "fc6920d8-b688-4003-aac8-cd75d1dfc39c": {
-     "title": "USB-optagelse",
-     "id": "fc6920d8-b688-4003-aac8-cd75d1dfc39c",
+    "7662b91a-e569-4cf1-8e26-5d23096a608c": {
+     "title": "USB-digitalisering",
+     "id": "7662b91a-e569-4cf1-8e26-5d23096a608c",
      "references": [
       "32587394-f128-4469-bf88-73d5bdd3c3db",
       "626efafb-491f-44e4-a8c9-706150fba751",
@@ -425,24 +398,21 @@
       "f288853e-0e8c-4e43-95d6-5ef3b4b70dab"
      ]
     },
-    "730e05ad-7c72-468b-8280-1da98a6bc665": {
+    "244a78b5-b283-4d8f-9f08-640a3bf9af9b": {
      "title": "Støvlåg",
-     "id": "730e05ad-7c72-468b-8280-1da98a6bc665",
+     "id": "244a78b5-b283-4d8f-9f08-640a3bf9af9b",
      "references": [
       "1945124d-470d-4075-aa0c-b8369d340235",
       "11a01604-e4dc-4340-aa05-dd34c5a0ad1f",
       "aa2eedad-22fb-4d8c-81e3-8d230e454b58",
-      "b9de9475-ef2a-4991-b76e-9f224ccf135f",
-      "7c1cbbeb-1149-4b80-91f8-56bdb9528eca"
+      "b9de9475-ef2a-4991-b76e-9f224ccf135f"
      ]
     },
-    "e50c9c78-f032-43ae-9cef-ae0a4d9964a8": {
-     "title": "Tonearm og automatik",
-     "id": "e50c9c78-f032-43ae-9cef-ae0a4d9964a8",
+    "884aebe0-8b19-48e2-a7b7-b5d854739f8e": {
+     "title": "Automatiske funktioner",
+     "id": "884aebe0-8b19-48e2-a7b7-b5d854739f8e",
      "references": [
       "1945124d-470d-4075-aa0c-b8369d340235",
-      "35acfecc-9a30-49a5-909d-1279911f7306",
-      "6359c766-f250-4a54-b722-6545bdfe3999",
       "11a01604-e4dc-4340-aa05-dd34c5a0ad1f"
      ]
     }

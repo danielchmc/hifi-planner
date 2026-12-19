@@ -235,7 +235,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 43,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -369,7 +369,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 144,
+     "availableQuantity": 127,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -480,55 +480,69 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon PerL leverer en usædvanligt fyldig, klar og omsluttende lyd, især efter den personlige høreprofil er indstillet. Mange fremhæver den sikre og komfortable pasform, også under træning, mens det større design og øreproppernes pasform ikke passer alle. Støjreduktion, betjening og batteritid er generelt gode, men ANC og samtalekvalitet får også kritik.",
+   "summary": "Denon PerL leverer en varm, kraftfuld og omsluttende lyd, især efter den hørebaserede personlige tilpasning. De sidder behageligt og sikkert for mange brugere, også under træning, mens ANC og Social Mode giver god fleksibilitet i hverdagen. Det større design, en pasform der ikke fungerer for alle, lejlighedsvise problemer med samtaler eller touch-betjening samt begrænset støjreduktion i meget støjende omgivelser trækker dog ned.",
    "headlines": {
-    "large design and inconsistent fit can cause problems": {
-     "sentimentAnalysis": "Nogle brugere synes, øretelefonerne er klodsede eller svære at fastgøre, og de falder af og til ud trods forskellige ørepropper.",
-     "simpleTitle": "Stort design og varierende pasform kan give problemer",
+    "secure and comfortable for many activities": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en behagelig og sikker pasform, der forbliver stabil under løb, træning og længere tids lytning.",
+     "simpleTitle": "Sikker og behagelig pasform til mange aktiviteter",
+     "bias": "positive",
+     "key": "fit",
+     "groupId": "7d896bba-90a9-41fa-9cd4-cfbdff427b00"
+    },
+    "fit can be loose, difficult or bulky": {
+     "sentimentAnalysis": "Nogle brugere har svært ved at finde en stabil og behagelig tætning, oplever at ørepropperne falder ud under aktivitet eller synes, at huset er for stort til smalle ører.",
+     "simpleTitle": "Pasformen kan være løs, vanskelig eller klodset",
      "bias": "negative",
      "key": "fit",
-     "groupId": "4cf8e4b0-862e-404a-8328-5310b1c36932"
+     "groupId": "7d896bba-90a9-41fa-9cd4-cfbdff427b00"
     },
-    "rich, detailed sound with powerful bass": {
-     "sentimentAnalysis": "Lyden roses gentagne gange som fyldig, klar, rummelig og basrig på tværs af forskellige musikgenrer.",
-     "simpleTitle": "Fyldig, detaljeret lyd med kraftig bas",
+    "rich, clear and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den fyldige, rummelige gengivelse, klare detaljer og kraftige bas med en levende og omsluttende karakter.",
+     "simpleTitle": "Fyldig, klar og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "2109fae9-eda2-4292-a9b7-d422b8442d38"
+     "groupId": "f2aa8847-85fd-4936-a0e2-d7c811c0a86c"
     },
-    "personal hearing calibration transforms the experience": {
-     "sentimentAnalysis": "Høretesten og den personlige profil beskrives som en markant forbedring i forhold til den ukalibrerede lyd.",
-     "simpleTitle": "Personlig høretilpasning forvandler lydoplevelsen",
+    "sound improves dramatically after personalization": {
+     "sentimentAnalysis": "Høretesten og den personlige profil beskrives gentagne gange som afgørende, fordi de forvandler en flad eller almindelig lyd til en mere levende, afbalanceret og engagerende gengivelse.",
+     "simpleTitle": "Lyden bliver markant bedre efter personlig tilpasning",
      "bias": "positive",
-     "key": "personalisation",
-     "groupId": "0a0f6a1d-1aa2-4d08-9c38-aea4b88c25a7"
+     "key": "personalization",
+     "groupId": "3b43ecb0-f2e0-4cdf-b076-d28b625b112d"
     },
-    "comfortable and secure during exercise": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en komfortabel og stabil pasform, der bliver siddende under løb og træning.",
-     "simpleTitle": "Komfortabel og sikker under træning",
-     "bias": "positive",
-     "key": "fit",
-     "groupId": "4cf8e4b0-862e-404a-8328-5310b1c36932"
-    },
-    "noise cancellation works well in many environments": {
-     "sentimentAnalysis": "ANC vurderes ofte som effektiv til at dæmpe omgivelserne, mens social mode bevarer omgivelsesbevidstheden efter behov.",
-     "simpleTitle": "Støjreduktionen fungerer godt i mange omgivelser",
+    "anc effectively blocks everyday noise": {
+     "sentimentAnalysis": "Positive anmeldelser beskriver effektiv isolering i fitnesscentre og andre hverdagssituationer, mens Social Mode giver god opmærksomhed på omgivelserne efter behov.",
+     "simpleTitle": "ANC dæmper effektivt hverdagsstøj",
      "bias": "positive",
      "key": "anc",
-     "groupId": "71bfbf65-2cd4-425a-bd48-594031304cbe"
+     "groupId": "26c7faa5-9d5e-4197-8e00-55c3a1de918e"
     },
-    "anc performance is inconsistent with harsh artefacts": {
-     "sentimentAnalysis": "Kritiske anmeldelser beskriver mindre støjreduktion end forventet samt knitren eller skarpe lyde ved høj støj udefra.",
-     "simpleTitle": "ANC-ydeevnen er ujævn og kan give skarpe forstyrrelser",
+    "anc struggles with loud or sharp sounds": {
+     "sentimentAnalysis": "Kritikken fokuserer på svag ydeevne mod meget kraftig omgivelsesstøj, lejlighedsvis knitren eller skarpe artefakter samt støjreduktion, der ikke matcher de bedste konkurrenter.",
+     "simpleTitle": "ANC har problemer med høje eller skarpe lyde",
      "bias": "negative",
      "key": "anc",
-     "groupId": "71bfbf65-2cd4-425a-bd48-594031304cbe"
+     "groupId": "26c7faa5-9d5e-4197-8e00-55c3a1de918e"
+    },
+    "long battery life with convenient case charging": {
+     "sentimentAnalysis": "Anmeldelserne beskriver pålidelig brug i flere dage, tilstrækkelig batteritid og hurtig opladning via etuiet.",
+     "simpleTitle": "God batteritid og praktisk opladning i etuiet",
+     "bias": "positive",
+     "key": "battery",
+     "groupId": "ca25222c-fdb8-4755-b538-e51582054eba"
+    },
+    "touch controls are convenient but inconsistent": {
+     "sentimentAnalysis": "Touch-bevægelser roses som effektive og alsidige, men nogle anmeldelser finder dem mindre pålidelige eller mindre direkte end fysiske knapper.",
+     "simpleTitle": "Touch-betjening er praktisk, men ikke altid pålidelig",
+     "bias": "meh",
+     "key": "controls",
+     "groupId": "f0fa3849-db2e-4af8-be35-a67057293299"
     }
    },
    "grouping": {
-    "2109fae9-eda2-4292-a9b7-d422b8442d38": {
+    "f2aa8847-85fd-4936-a0e2-d7c811c0a86c": {
      "title": "Lydkvalitet",
-     "id": "2109fae9-eda2-4292-a9b7-d422b8442d38",
+     "id": "f2aa8847-85fd-4936-a0e2-d7c811c0a86c",
      "references": [
       "e8026777-0ad9-436d-ad86-5dcfda6069aa",
       "06430bd3-4c48-443f-983e-d6b3eec8ec6d",
@@ -539,7 +553,6 @@
       "c105aee1-0bc7-415a-802d-d769948dcf77",
       "b4378ad1-ccce-4706-9074-58a53e511f1f",
       "6ba06042-26a4-4eff-8464-b125682effa3",
-      "ba78a603-6365-48cb-9c05-4756d5da4a2e",
       "6c448019-213e-47d5-88d8-629553618171",
       "008cef6f-90d6-4638-bcef-0e3760460011",
       "3626d7cf-51bb-4034-9d1e-a7fa2b6e0c7e",
@@ -565,9 +578,7 @@
       "86047cb9-90b0-4e35-ad94-9d3b65087323",
       "04d40ddd-e42d-419f-81d0-c38ed5b9d6b9",
       "ae54367f-2ab8-407f-b212-64fdbeeb35c9",
-      "6d366527-ab91-4327-9e31-e2361c58423c",
       "a30117a0-0f20-424a-b0db-26b3bf103007",
-      "8dc44a92-5d05-4d4d-9095-7ef89aa61ac0",
       "de6da8d9-bc4d-478b-982e-f1215ebb16fb",
       "e508c009-5b3f-478d-88e1-6063a236d15b",
       "2aca5869-dba9-4245-a1a4-327ba2e61aa7",
@@ -590,17 +601,18 @@
       "19339bd8-fd80-40ca-83a3-5cedca0d9db2"
      ]
     },
-    "4cf8e4b0-862e-404a-8328-5310b1c36932": {
+    "7d896bba-90a9-41fa-9cd4-cfbdff427b00": {
      "title": "Pasform og komfort",
-     "id": "4cf8e4b0-862e-404a-8328-5310b1c36932",
+     "id": "7d896bba-90a9-41fa-9cd4-cfbdff427b00",
      "references": [
       "e8026777-0ad9-436d-ad86-5dcfda6069aa",
-      "bf27fb70-c216-4f7e-ba17-e8a222f2ad0b",
+      "364afc3e-f877-4d95-8bf5-430607580de8",
       "b4378ad1-ccce-4706-9074-58a53e511f1f",
       "ba78a603-6365-48cb-9c05-4756d5da4a2e",
+      "6c448019-213e-47d5-88d8-629553618171",
       "3626d7cf-51bb-4034-9d1e-a7fa2b6e0c7e",
       "cc591e58-6a8f-43d0-aace-51e9a2b965d7",
-      "61144972-539f-4cb0-9cd9-86f392f8810a",
+      "06c0f16f-eef4-4ebd-980e-7512e31d0817",
       "6a491c9a-a0bc-4e0d-b276-68e1e738b3ce",
       "3ac57e58-4b75-4178-807a-e4112435e677",
       "291cbee8-109b-4477-95be-24127e3732ba",
@@ -610,7 +622,6 @@
       "ae54367f-2ab8-407f-b212-64fdbeeb35c9",
       "fda896e8-46ae-4f8e-bda5-6cc79b7de9ee",
       "7a85c23e-f4b1-4fb0-b7b7-49cf530ed4a0",
-      "bdf94419-ba61-41ef-8441-da9d22547bdb",
       "8e2b268c-4816-4012-976d-c28eb141d73a",
       "08a7e93c-2f16-4caf-9e8b-c01498a18e27",
       "aef38e96-88bc-47ef-a6d7-cb8192a224ee",
@@ -621,9 +632,9 @@
       "19339bd8-fd80-40ca-83a3-5cedca0d9db2"
      ]
     },
-    "71bfbf65-2cd4-425a-bd48-594031304cbe": {
+    "26c7faa5-9d5e-4197-8e00-55c3a1de918e": {
      "title": "Støjreduktion",
-     "id": "71bfbf65-2cd4-425a-bd48-594031304cbe",
+     "id": "26c7faa5-9d5e-4197-8e00-55c3a1de918e",
      "references": [
       "d0fdc146-36dc-47c9-be0c-e8ea02f88d5b",
       "364afc3e-f877-4d95-8bf5-430607580de8",
@@ -633,30 +644,61 @@
       "f46192d6-4107-4c27-a1b3-e29d576470ba",
       "ae54367f-2ab8-407f-b212-64fdbeeb35c9",
       "8e2b268c-4816-4012-976d-c28eb141d73a",
-      "263d9fac-9a5f-4f59-93c2-a8a74daec98a",
+      "a8cdce8d-ded9-4715-82a6-27a25b681457",
       "0ee2a842-4e5c-4446-af41-56a619f49db4",
       "a0f1b727-cf56-4161-a078-c7ad1cbcae5f",
       "e5dc69a9-90b4-404b-ae4c-4895cf1a98c3",
       "d7d42fcd-bf9a-4e24-9a98-c8f2a95efa33",
-      "08d25e9e-144d-4b95-a552-7ec95357fdf7"
+      "08d25e9e-144d-4b95-a552-7ec95357fdf7",
+      "263d9fac-9a5f-4f59-93c2-a8a74daec98a"
      ]
     },
-    "0a0f6a1d-1aa2-4d08-9c38-aea4b88c25a7": {
-     "title": "Personlig lyd",
-     "id": "0a0f6a1d-1aa2-4d08-9c38-aea4b88c25a7",
+    "3b43ecb0-f2e0-4cdf-b076-d28b625b112d": {
+     "title": "Personlig lydtilpasning",
+     "id": "3b43ecb0-f2e0-4cdf-b076-d28b625b112d",
      "references": [
       "bf27fb70-c216-4f7e-ba17-e8a222f2ad0b",
       "c105aee1-0bc7-415a-802d-d769948dcf77",
       "b4378ad1-ccce-4706-9074-58a53e511f1f",
       "6c448019-213e-47d5-88d8-629553618171",
-      "169dc044-a669-4ec1-8a07-88ea56890a7a",
       "3b5ebbbc-6877-4fc8-91cd-cd536b42dd3d",
       "ae54367f-2ab8-407f-b212-64fdbeeb35c9",
       "a30117a0-0f20-424a-b0db-26b3bf103007",
       "0ee2a842-4e5c-4446-af41-56a619f49db4",
       "263d9fac-9a5f-4f59-93c2-a8a74daec98a",
-      "08d25e9e-144d-4b95-a552-7ec95357fdf7",
+      "438d462d-2e91-43f7-9551-aabeb563e113",
+      "a8cdce8d-ded9-4715-82a6-27a25b681457",
+      "08d25e9e-144d-4b95-a552-7ec95357fdf7"
+     ]
+    },
+    "f0fa3849-db2e-4af8-be35-a67057293299": {
+     "title": "Betjening og forbindelse",
+     "id": "f0fa3849-db2e-4af8-be35-a67057293299",
+     "references": [
+      "ff4b8c6c-27d8-4ead-aecb-92a147c36b07",
+      "6c448019-213e-47d5-88d8-629553618171",
+      "c105aee1-0bc7-415a-802d-d769948dcf77",
+      "169dc044-a669-4ec1-8a07-88ea56890a7a",
+      "a821f000-9d2c-4b87-a9e6-a1c54897120a",
+      "cc591e58-6a8f-43d0-aace-51e9a2b965d7",
+      "05f3cce3-53e2-4df6-add3-1cd64df3c484",
+      "263d9fac-9a5f-4f59-93c2-a8a74daec98a",
+      "c86a08d8-dd1a-4529-b315-064214695846",
+      "d7d42fcd-bf9a-4e24-9a98-c8f2a95efa33",
       "19339bd8-fd80-40ca-83a3-5cedca0d9db2"
+     ]
+    },
+    "ca25222c-fdb8-4755-b538-e51582054eba": {
+     "title": "Batteritid og opladning",
+     "id": "ca25222c-fdb8-4755-b538-e51582054eba",
+     "references": [
+      "5ef71591-f122-41e3-a7ae-588abad76db6",
+      "a8cdce8d-ded9-4715-82a6-27a25b681457",
+      "3acb9f9a-8891-40d5-ae40-9290fee4665c",
+      "c86a08d8-dd1a-4529-b315-064214695846",
+      "e5dc69a9-90b4-404b-ae4c-4895cf1a98c3",
+      "d7d42fcd-bf9a-4e24-9a98-c8f2a95efa33",
+      "08d25e9e-144d-4b95-a552-7ec95357fdf7"
      ]
     }
    },
