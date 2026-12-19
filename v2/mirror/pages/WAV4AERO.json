@@ -203,7 +203,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 44,
+     "availableQuantity": 67,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -322,55 +322,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "WAV4AERO leverer en varm, klar og fyldig lyd med særligt tydelige vokaler og instrumenter, samtidig med at omgivelserne kan høres. Det lette open-ear-design sidder sikkert og behageligt under løb, træning og daglig brug uden at give øresmerter. Batteritiden er generelt god, men vindstøj under cykling, svagere bas end i in-ear-modeller, begrænset samtalekvalitet og ustabil opladning er bemærkelsesværdige ulemper.",
+   "summary": "WAV4AERO leverer en varm, klar og medrivende lyd med særligt tydelig gengivelse af vokaler og mellemtoner, samtidig med at de sidder behageligt og sikkert under sport. Den åbne lyd gør det muligt at høre omgivelserne og gør øretelefonerne praktiske til løb, cykling og hverdagsbrug. Batteritiden er generelt god, men opladningens stabilitet, vindstøj og samtalekvalitet kritiseres, mens bassen er mindre kraftfuld end på in-ear-alternativer.",
    "headlines": {
-    "clear, detailed audio": {
-     "sentimentAnalysis": "Anmelderne roser den generelt gode lyd, især de klare og veldefinerede vokaler og instrumenter.",
-     "simpleTitle": "Klar og detaljeret lyd",
+    "clear, detailed sound with strong vocals and mids": {
+     "sentimentAnalysis": "Lyden roses generelt som god, klar og særligt veldefineret i mellemtoner, vokaler og instrumenter.",
+     "simpleTitle": "Klar og detaljeret lyd med stærke vokaler og mellemtoner",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "de3ba37b-d95c-490f-bd4d-78bf69b6f493"
+     "key": "sound_detail",
+     "groupId": "5e87451d-7e9c-4dda-931d-b38b15e822dd"
     },
-    "comfortable for long wear": {
-     "sentimentAnalysis": "Det lette design beskrives gentagne gange som behageligt, næsten umærkeligt og mere skånsomt for ørerne end in-ear-øretelefoner.",
-     "simpleTitle": "Behagelige ved længere tids brug",
+    "comfortable and secure during exercise": {
+     "sentimentAnalysis": "Øretelefonerne beskrives gentagne gange som behagelige, næsten umærkelige og stabile under løb eller kraftige bevægelser.",
+     "simpleTitle": "Behagelige og sikre under sport",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "c0f0e161-46f9-4883-abe2-17be408d9a57"
+     "key": "sport_fit",
+     "groupId": "063b5ad3-0c5f-4ce1-986e-119a4630423c"
     },
     "surroundings remain audible": {
-     "sentimentAnalysis": "Open-ear-designet værdsættes for at bevare opmærksomheden på normale omgivelseslyde og samtaler.",
+     "sentimentAnalysis": "Åben lytning bevarer den normale opmærksomhed på omgivelserne og gør brugen sikrere og mere social.",
      "simpleTitle": "Omgivelserne forbliver hørbare",
      "bias": "positive",
-     "key": "awareness",
-     "groupId": "9bbf6634-ec4e-418e-b733-8542b7437dc9"
+     "key": "open_listening",
+     "groupId": "aaab5c2b-2d7c-42fd-80f2-340edf8f0ec8"
     },
-    "secure during exercise": {
-     "sentimentAnalysis": "Ifølge anmeldelserne bliver øretelefonerne siddende sikkert under løb og kraftige bevægelser.",
-     "simpleTitle": "Sidder sikkert under træning",
+    "long battery life": {
+     "sentimentAnalysis": "Batterikapacitet og driftstid roses for at leve op til forventningerne og holde længere end mange trådløse in-ear-alternativer.",
+     "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "fit",
-     "groupId": "d134a60e-4235-44ab-9838-dbc0d5403e52"
+     "key": "battery_duration",
+     "groupId": "89671a5c-94b3-4f41-9eb7-0edcfa993ef1"
     },
-    "strong battery life": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver batterikapaciteten eller batteritiden som god og længere end hos trådløse in-ear-øretelefoner.",
-     "simpleTitle": "God batteritid",
-     "bias": "positive",
-     "key": "battery",
-     "groupId": "f4fbdc79-245b-4ead-b849-90f25eeea3ae"
-    },
-    "bass is less forceful than with in-ear models": {
-     "sentimentAnalysis": "Open-ear-lyden opleves som mindre basfyldig end hos tilsvarende in-ear-øretelefoner.",
-     "simpleTitle": "Bassen er mindre fyldig end i in-ear-modeller",
+    "bass is less punchy than with in-ear earbuds": {
+     "sentimentAnalysis": "Open-ear-designet forbindes med en mindre stram eller kraftfuld bas end på in-ear-modeller.",
+     "simpleTitle": "Bassen er mindre kraftfuld end på in-ear-øretelefoner",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "de3ba37b-d95c-490f-bd4d-78bf69b6f493"
+     "key": "bass_limit",
+     "groupId": "5e87451d-7e9c-4dda-931d-b38b15e822dd"
     }
    },
    "grouping": {
-    "de3ba37b-d95c-490f-bd4d-78bf69b6f493": {
+    "5e87451d-7e9c-4dda-931d-b38b15e822dd": {
      "title": "Lydkvalitet",
-     "id": "de3ba37b-d95c-490f-bd4d-78bf69b6f493",
+     "id": "5e87451d-7e9c-4dda-931d-b38b15e822dd",
      "references": [
       "57161ca4-198f-4000-98d0-62af81ea7188",
       "740704a2-1331-4ac9-8ff8-3bd9c25bec43",
@@ -381,21 +374,22 @@
       "fe434b86-d9ea-4527-ad38-aead0ae06112"
      ]
     },
-    "c0f0e161-46f9-4883-abe2-17be408d9a57": {
-     "title": "Komfort",
-     "id": "c0f0e161-46f9-4883-abe2-17be408d9a57",
+    "063b5ad3-0c5f-4ce1-986e-119a4630423c": {
+     "title": "Komfort og pasform",
+     "id": "063b5ad3-0c5f-4ce1-986e-119a4630423c",
      "references": [
       "57161ca4-198f-4000-98d0-62af81ea7188",
       "740704a2-1331-4ac9-8ff8-3bd9c25bec43",
       "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
+      "32082b96-9d37-415b-be8a-b555f990fd96",
       "f2197591-3f7d-443f-9d4f-4bff344e4b09",
       "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
       "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
      ]
     },
-    "f4fbdc79-245b-4ead-b849-90f25eeea3ae": {
+    "89671a5c-94b3-4f41-9eb7-0edcfa993ef1": {
      "title": "Batteritid og opladning",
-     "id": "f4fbdc79-245b-4ead-b849-90f25eeea3ae",
+     "id": "89671a5c-94b3-4f41-9eb7-0edcfa993ef1",
      "references": [
       "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
       "f2197591-3f7d-443f-9d4f-4bff344e4b09",
@@ -403,35 +397,26 @@
       "226b8c2f-72c7-4bbc-b8dc-7d1af3c43de2"
      ]
     },
-    "9bbf6634-ec4e-418e-b733-8542b7437dc9": {
+    "aaab5c2b-2d7c-42fd-80f2-340edf8f0ec8": {
      "title": "Opmærksomhed på omgivelserne",
-     "id": "9bbf6634-ec4e-418e-b733-8542b7437dc9",
+     "id": "aaab5c2b-2d7c-42fd-80f2-340edf8f0ec8",
      "references": [
       "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
       "f2197591-3f7d-443f-9d4f-4bff344e4b09",
       "fbb1206c-3cb7-495e-9999-e5721c4e12d1",
       "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
      ]
-    },
-    "d134a60e-4235-44ab-9838-dbc0d5403e52": {
-     "title": "Pasform og stabilitet",
-     "id": "d134a60e-4235-44ab-9838-dbc0d5403e52",
-     "references": [
-      "2d2fc761-ad12-4288-8422-6dd7f3f200b9",
-      "32082b96-9d37-415b-be8a-b555f990fd96",
-      "8faa8abf-68ba-4bb3-ab2b-dc7dce21c6b5"
-     ]
     }
    },
-   "rating": 4.58823529411765,
-   "count": 17,
+   "rating": 4.61111111111111,
+   "count": 18,
    "reviewCount": 10,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 3,
-    "5": 12
+    "5": 13
    }
   },
   "boxContent": [

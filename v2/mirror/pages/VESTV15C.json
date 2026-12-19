@@ -220,7 +220,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 148,
+     "availableQuantity": 240,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -352,7 +352,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 158,
+     "availableQuantity": 148,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -528,156 +528,120 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "VESTV15C leverer en varm, slagkraftig og meget dynamisk lyd med en medrivende livekoncert-karakter. Den dybe, kontrollerede bas og de klare detaljer fungerer både ved stille baggrundslytning og ved kraftige festniveauer, især med rock, elektronisk musik og koncertoptagelser. De imponerende kabinetter og den energiske klang gør højttalerne til et fremragende valg med stor værdi for lyttere, der vil mærke musikken.",
+   "summary": "VESTV15C leverer en varm, kraftfuld og meget dynamisk lyd med fyldig bas, klare detaljer og en medrivende livefornemmelse. Højttalerne er underholdende ved både lav og meget høj volumen og egner sig især til rock, elektronisk musik, film og fester. De store kabinetter kræver god plads og omhyggelig placering, mens nogle lyttere synes, at diskanten er mindre raffineret, eller at gengivelsen er mindre afbalanceret til akustisk og klassisk musik.",
    "headlines": {
-    "deep, punchy and controlled bass": {
-     "sentimentAnalysis": "Bassen roses bredt for dybde, tyngde og kontrol, både ved lav lydstyrke og under kraftfuld gengivelse.",
-     "simpleTitle": "Dyb, slagkraftig og kontrolleret bas",
+    "powerful, clean bass and party-level volume": {
+     "sentimentAnalysis": "Højttalerne beskrives gentagne gange som kraftfulde, basstærke og rene selv ved meget høje niveauer.",
+     "simpleTitle": "Kraftig, ren bas og festniveau",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "558bd7e2-eae3-41cd-b97a-8c7a0320e686"
+     "key": "powerful_bass",
+     "groupId": "55df3b69-0a96-416c-a2e1-670f1ea042a8"
     },
-    "rich, clear sound with a live-concert feel": {
-     "sentimentAnalysis": "Højttalerne roses gentagne gange for en fyldig, klar, afbalanceret og livepræget gengivelse af mange forskellige musikgenrer.",
-     "simpleTitle": "Fyldig, klar lyd med livekoncertfølelse",
+    "enjoyable and full-bodied at low volume": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver, at højttalerne bevarer varme, fylde og musikalitet ved stille aftenlytning.",
+     "simpleTitle": "Fyldig og fornøjelig ved lav volumen",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "341f2108-dd27-470d-b26e-ced98b865aa0"
+     "key": "low_volume",
+     "groupId": "55df3b69-0a96-416c-a2e1-670f1ea042a8"
     },
-    "powerful, clean playback at high volume": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende stærk dynamik, højt lydtryk og ren, forvrængningsfri gengivelse ved høj lydstyrke.",
-     "simpleTitle": "Kraftfuld og ren gengivelse ved høj lydstyrke",
+    "warm, lively sound with strong detail": {
+     "sentimentAnalysis": "Anmelderne roser den fyldige, klare og detaljerede gengivelse med en engagerende livefornemmelse.",
+     "simpleTitle": "Varm og levende lyd med mange detaljer",
      "bias": "positive",
-     "key": "power-dynamics",
-     "groupId": "e519e40b-5f92-4d47-8491-f1e564dbd94f"
+     "key": "sound_quality",
+     "groupId": "4cadfbb7-3911-404e-9dde-0e4a125b34f6"
     },
-    "some treble and midrange preferences remain": {
-     "sentimentAnalysis": "Et mindretal oplever, at den øvre mellemtone eller diskant er mindre raffineret, og at visse musikgenrer afslører en mindre neutral klang.",
-     "simpleTitle": "Forskellige præferencer for diskant og mellemtoner",
+    "large cabinets require space and careful positioning": {
+     "sentimentAnalysis": "Den imponerende størrelse er en del af charmen for nogle ejere, men god plads samt korrekt højde og placering er vigtigt for det bedste resultat.",
+     "simpleTitle": "Store kabinetter kræver plads og omhyggelig placering",
+     "bias": "meh",
+     "key": "size_positioning",
+     "groupId": "4a241d94-ada9-4372-8f26-212c95f18e6d"
+    },
+    "some listeners find the treble less refined": {
+     "sentimentAnalysis": "En mindre gruppe nævner en mørkere balance, en mindre silkeblød diskant eller fremhævede øvre mellemtoner, især ved mere kritisk lytning.",
+     "simpleTitle": "Nogle lyttere synes, at diskanten er mindre raffineret",
      "bias": "negative",
-     "key": "sound-quality",
-     "groupId": "341f2108-dd27-470d-b26e-ced98b865aa0"
-    },
-    "large cabinets need suitable space": {
-     "sentimentAnalysis": "De betydelige kabinetter kan være en praktisk begrænsning i mindre rum og gøre placering eller flytning vanskelig.",
-     "simpleTitle": "De store kabinetter kræver plads",
-     "bias": "negative",
-     "key": "size-design",
-     "groupId": "e8927d34-2317-4ba9-a35c-a7f9156f6de6"
+     "key": "treble_limits",
+     "groupId": "4cadfbb7-3911-404e-9dde-0e4a125b34f6"
     }
    },
    "grouping": {
-    "341f2108-dd27-470d-b26e-ced98b865aa0": {
+    "4cadfbb7-3911-404e-9dde-0e4a125b34f6": {
      "title": "Lydkvalitet",
-     "id": "341f2108-dd27-470d-b26e-ced98b865aa0",
+     "id": "4cadfbb7-3911-404e-9dde-0e4a125b34f6",
      "references": [
+      "78202ba8-cf5f-470c-acab-6ebad82b5e9f",
       "018c2278-a98e-48e3-b82b-844ad5fb8426",
       "983ba571-58b6-49f2-9757-3b884245c0e9",
       "5b5d5de7-7709-464f-bf62-b02f7533c24c",
       "d327cd7d-ff1d-4227-8ed8-edb972dffdce",
-      "f41bc6a0-2709-4c7e-abb6-2cd34c3adc87",
       "73963aa3-f5ee-43ef-92e0-b8a438de2500",
       "2474d265-436e-48b8-90a9-97cc5c680399",
-      "ad25c2b3-7597-404f-afb0-657212145a42",
       "2f929410-3ba9-4db7-838f-53af66c726c3",
       "136e8c7e-f86f-4ddc-8aad-954624733367",
       "68d043ce-cbeb-48ad-b2ba-820bc46cad9f",
-      "f91a0cf2-eb6a-4fe8-968e-6b8a438f90fe",
-      "b88542f4-c4fd-4a1b-8895-fcfa604739c6",
-      "4b5e4d85-46d4-4bfb-b1a2-f6d61ce4a05a",
       "d7ecea62-e5e4-47fe-91f7-b58c5d32f2cf",
+      "11ecfaa9-e1f7-474c-81ca-07aca9b3b2c6",
       "9fdc4703-be04-495a-af3a-be704ee98cf9",
       "d6b95e88-96aa-4a66-ae0d-f8d3b72e80ee",
-      "4f512706-0141-4afa-8728-1488ad837359",
       "dbb2b832-d07b-4355-87e5-ba797f8d01fd",
       "663c9209-d4a3-46ac-b36b-d128526e6a70",
-      "c4c33f16-d74d-4c55-a494-9668a6bcb80b",
+      "21d4c274-6be8-4cf7-9318-aa26dd0991d5",
       "69076385-58de-4365-a054-5cdc0a0c09ca",
       "d3302b2a-7be2-4a4f-b2d2-cedccf6d1a19",
       "e49e07bb-11b1-4fc9-9575-32c220818772",
-      "8569c02d-b606-4f06-a5f0-9bb7d8b19aa9",
       "14390a7f-a485-4f45-8ee2-6b96bf87bc14",
       "c12cad9d-87e5-4b72-93ed-0f9f003407f8",
-      "9571b6da-d18f-45d0-bdc2-65ef2375597a",
-      "b7e65566-57fc-4640-a62c-14feb7e0e39c",
-      "65335897-5396-4a67-a3dd-7466437d96b2",
       "25fce40a-44a2-4a0f-98a6-46e7796943f4"
      ]
     },
-    "e519e40b-5f92-4d47-8491-f1e564dbd94f": {
-     "title": "Kraft og dynamik",
-     "id": "e519e40b-5f92-4d47-8491-f1e564dbd94f",
+    "55df3b69-0a96-416c-a2e1-670f1ea042a8": {
+     "title": "Lydtryk og bas",
+     "id": "55df3b69-0a96-416c-a2e1-670f1ea042a8",
      "references": [
       "93f5b3de-f261-4894-99c1-151b597804c8",
       "b56c89f6-47ac-4080-9781-d5fc56832ae8",
       "9480ef04-7db6-4201-bc91-e84933f029ee",
       "5fe75ce7-859d-44fc-a7f3-b1dcd8236f84",
       "332bf3b8-ba0b-41e3-85fb-e4884492034f",
-      "19b6fa56-fd94-4144-aa8a-cda46d20c45e",
       "4bbe64a3-cc96-46d1-b27d-6dd9f0624b71",
-      "73963aa3-f5ee-43ef-92e0-b8a438de2500",
-      "2474d265-436e-48b8-90a9-97cc5c680399",
-      "ad25c2b3-7597-404f-afb0-657212145a42",
-      "2f929410-3ba9-4db7-838f-53af66c726c3",
       "a668d813-1426-44ca-b44a-acdb61ee75b5",
-      "68d043ce-cbeb-48ad-b2ba-820bc46cad9f",
-      "f91a0cf2-eb6a-4fe8-968e-6b8a438f90fe",
-      "67bc68da-4fdb-468a-b6e2-ae10cf457aac",
-      "4f512706-0141-4afa-8728-1488ad837359",
-      "dbb2b832-d07b-4355-87e5-ba797f8d01fd",
-      "663c9209-d4a3-46ac-b36b-d128526e6a70",
-      "21d4c274-6be8-4cf7-9318-aa26dd0991d5",
-      "c4c33f16-d74d-4c55-a494-9668a6bcb80b",
-      "69076385-58de-4365-a054-5cdc0a0c09ca",
-      "d3302b2a-7be2-4a4f-b2d2-cedccf6d1a19",
-      "25fce40a-44a2-4a0f-98a6-46e7796943f4"
-     ]
-    },
-    "558bd7e2-eae3-41cd-b97a-8c7a0320e686": {
-     "title": "Bas",
-     "id": "558bd7e2-eae3-41cd-b97a-8c7a0320e686",
-     "references": [
-      "9480ef04-7db6-4201-bc91-e84933f029ee",
-      "f7bb8e4f-d5f1-4348-8288-513cbd8991ee",
-      "d327cd7d-ff1d-4227-8ed8-edb972dffdce",
-      "2f929410-3ba9-4db7-838f-53af66c726c3",
-      "68d043ce-cbeb-48ad-b2ba-820bc46cad9f",
-      "f91a0cf2-eb6a-4fe8-968e-6b8a438f90fe",
+      "ad25c2b3-7597-404f-afb0-657212145a42",
+      "19b6fa56-fd94-4144-aa8a-cda46d20c45e",
       "67bc68da-4fdb-468a-b6e2-ae10cf457aac",
       "54982be9-7404-4bfd-8b53-1e570a7d4162",
-      "dbb2b832-d07b-4355-87e5-ba797f8d01fd",
-      "663c9209-d4a3-46ac-b36b-d128526e6a70",
-      "69076385-58de-4365-a054-5cdc0a0c09ca",
-      "d3302b2a-7be2-4a4f-b2d2-cedccf6d1a19",
-      "e49e07bb-11b1-4fc9-9575-32c220818772",
-      "b7e65566-57fc-4640-a62c-14feb7e0e39c",
-      "c12cad9d-87e5-4b72-93ed-0f9f003407f8",
-      "25fce40a-44a2-4a0f-98a6-46e7796943f4"
+      "4f512706-0141-4afa-8728-1488ad837359",
+      "f9575d26-ac7f-4819-a23d-86b5529a3fd4",
+      "c4c33f16-d74d-4c55-a494-9668a6bcb80b",
+      "8569c02d-b606-4f06-a5f0-9bb7d8b19aa9",
+      "b7e65566-57fc-4640-a62c-14feb7e0e39c"
      ]
     },
-    "e8927d34-2317-4ba9-a35c-a7f9156f6de6": {
-     "title": "Størrelse og design",
-     "id": "e8927d34-2317-4ba9-a35c-a7f9156f6de6",
+    "4a241d94-ada9-4372-8f26-212c95f18e6d": {
+     "title": "Størrelse og placering",
+     "id": "4a241d94-ada9-4372-8f26-212c95f18e6d",
      "references": [
-      "332bf3b8-ba0b-41e3-85fb-e4884492034f",
-      "2f929410-3ba9-4db7-838f-53af66c726c3",
+      "f41bc6a0-2709-4c7e-abb6-2cd34c3adc87",
       "b0f698b3-cefe-451c-bdb8-3c57983618fc",
       "607b3c1e-6aed-47af-980c-b5b26646c379",
       "30ae5aee-72c4-4fc4-86be-468bb9f563e4",
-      "329181a9-9616-449c-9ea4-06a874980b53",
-      "6f4708ea-5003-49f8-ab39-2322caf0f7a8"
+      "6f4708ea-5003-49f8-ab39-2322caf0f7a8",
+      "21d4c274-6be8-4cf7-9318-aa26dd0991d5",
+      "11ecfaa9-e1f7-474c-81ca-07aca9b3b2c6",
+      "052d189a-104c-4879-8ea2-8ce5a2f3581e"
      ]
     }
    },
-   "rating": 4.89247311827957,
-   "count": 93,
-   "reviewCount": 62,
+   "rating": 4.8936170212766,
+   "count": 94,
+   "reviewCount": 63,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 8,
-    "5": 84
+    "5": 85
    }
   },
   "displayDecadeWarranty": true,

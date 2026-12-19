@@ -111,8 +111,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 73,
+     "numberOfStoresExperience": 25,
+     "availableQuantity": 54,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -135,79 +135,74 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "VESTV12CSTAND-højttalerstanderne får især ros for den robuste konstruktion, det flotte udseende, den gode pasform og den forbedrede placering af højttalerne. Standene kan gøre bassen og den samlede lyd mere direkte, fokuseret og omsluttende, samtidig med at højttalerne løftes til en bedre lyttehøjde. Pris og værdi vurderes oftest positivt, men enkelte anmeldelser kritiserer prisen, ujævn finish, tape-baseret montering samt mindre problemer med samling og stabilitet.",
+   "summary": "VESTV12CSTAND roses bredt som en stabil og attraktiv måde at hæve og placere højttalere korrekt på. Flere anmeldelser fremhæver kraftigere bas, bedre lydretning, færre vibrationer og en mere omsluttende lytteoplevelse. De største forbehold gælder den relativt høje pris, enkelte problemer med ujævn eller mangelfuld finish samt brugen af tape i stedet for en mere sikker fastgørelse.",
    "headlines": {
-    "finishing and mounting could be better": {
-     "sentimentAnalysis": "Flere anmeldelser nævner ujævn eller beskadiget finish, vanskelig justering, for korte anlægsflader, problematisk tape eller et ønske om en mere sikker fastgørelse.",
-     "simpleTitle": "Finish og montering kunne være bedre",
-     "bias": "negative",
-     "key": "build",
-     "groupId": "1d2e9f23-d3c3-4a45-895c-f2ae82937d50"
-    },
-    "solid, stable construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver ofte standene som robuste, kraftige og pålidelige med solid støtte til store højttalere.",
+    "solid and stable construction": {
+     "sentimentAnalysis": "Standerne beskrives gentagne gange som robuste, tunge, stabile og egnede til store højttalere.",
      "simpleTitle": "Solid og stabil konstruktion",
      "bias": "positive",
-     "key": "build",
-     "groupId": "1d2e9f23-d3c3-4a45-895c-f2ae82937d50"
+     "key": "build_stability",
+     "groupId": "dbaadf4c-0571-40ea-9fc7-70f15c41347c"
     },
-    "broad compatibility and a precise fit": {
-     "sentimentAnalysis": "Standene passer meget godt til de beregnede højttalere og kan også bruges til flere store højttalere fra andre mærker.",
-     "simpleTitle": "Bred kompatibilitet og præcis pasform",
+    "fits a wide range of speakers securely": {
+     "sentimentAnalysis": "Den brede platform og stabile støtte fungerer godt med Vestlyd-modeller samt flere tungere eller bredere højttalere fra andre producenter.",
+     "simpleTitle": "Passer sikkert til mange højttalere",
      "bias": "positive",
-     "key": "fit",
-     "groupId": "f226a9f4-c493-4554-9833-d1e54c4ef51b"
+     "key": "compatibility_fit",
+     "groupId": "84883d79-5f17-41fb-a933-c3dbcf60f34e"
     },
-    "a clearer, more immersive listening position": {
-     "sentimentAnalysis": "Når højttalerne løftes og vinkles, forbedres basgengivelsen, lydens retning, diskantens placering og den omsluttende rumfornemmelse.",
-     "simpleTitle": "En klarere og mere omsluttende lytteposition",
+    "improves the speaker setup visually": {
+     "sentimentAnalysis": "Standerne får store højttalere til at se mere elegante, afbalancerede og gennemførte ud.",
+     "simpleTitle": "Forbedrer højttaleropsætningens udseende",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "0e09df02-373c-4f18-b76a-1f9edced0a09"
+     "key": "design_appearance",
+     "groupId": "8d9cfd1d-651e-4402-9fda-89cd5e3eb066"
     },
-    "a stylish upgrade for the speakers": {
-     "sentimentAnalysis": "Standene forbedrer højttalernes visuelle udtryk mærkbart og fremstår smarte, stilfulde og raffinerede.",
-     "simpleTitle": "En stilfuld opgradering af højttalerne",
+    "finishing and stability can be improved": {
+     "sentimentAnalysis": "Nogle eksemplarer beskrives som ujævne, vakkelvorne, beskadigede ved levering eller mangelfuldt udførte, og armene kan blive skæve under monteringen.",
+     "simpleTitle": "Finish og stabilitet kan forbedres",
+     "bias": "negative",
+     "key": "build_stability",
+     "groupId": "dbaadf4c-0571-40ea-9fc7-70f15c41347c"
+    },
+    "raises bass and improves sound direction": {
+     "sentimentAnalysis": "Standerne hæver højttalerne og retter lyden mere effektivt, med rapporter om kraftigere bas og bedre fokuserede diskanttoner.",
+     "simpleTitle": "Løfter bassen og forbedrer lydretningen",
      "bias": "positive",
-     "key": "design",
-     "groupId": "0b2bd30b-8cd1-431a-ad79-01d3a2e25a86"
+     "key": "sound_positioning",
+     "groupId": "521d7bd9-76ab-40bf-b8d8-0fd3a1fbaa63"
     },
-    "good value, though not universally cheap": {
-     "sentimentAnalysis": "Vurderingerne af prisen er blandede: Nogle anmeldelser kalder den fremragende eller acceptabel, mens andre synes, at standene er dyre i forhold til finish og montering.",
-     "simpleTitle": "God værdi, men ikke altid billig",
-     "bias": "meh",
-     "key": "value",
-     "groupId": "c23a2a49-ed45-4e38-b170-38446a71f30c"
+    "price feels high for the execution": {
+     "sentimentAnalysis": "Nogle anmeldelser finder standerne dyre i forhold til udførelsen og havde forventet en mere komplet fastgørelsesløsning.",
+     "simpleTitle": "Prisen virker høj i forhold til udførelsen",
+     "bias": "negative",
+     "key": "price_value",
+     "groupId": "b45dbeea-c4ef-42f8-af46-363333368cd8"
+    },
+    "good value despite some price concerns": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer, at standerne er pengene værd og kan anbefales til prisen.",
+     "simpleTitle": "God værdi trods prisbekymringer",
+     "bias": "positive",
+     "key": "price_value",
+     "groupId": "b45dbeea-c4ef-42f8-af46-363333368cd8"
+    },
+    "adhesive tape is the weak point": {
+     "sentimentAnalysis": "Den medfølgende tape kritiseres som besværlig og mindre sikker end skruemontering, især når eksisterende gevind kunne bruges.",
+     "simpleTitle": "Den dobbeltklæbende tape er det svage punkt",
+     "bias": "negative",
+     "key": "build_stability",
+     "groupId": "dbaadf4c-0571-40ea-9fc7-70f15c41347c"
     }
    },
    "grouping": {
-    "1d2e9f23-d3c3-4a45-895c-f2ae82937d50": {
-     "title": "Byggekvalitet og stabilitet",
-     "id": "1d2e9f23-d3c3-4a45-895c-f2ae82937d50",
-     "references": [
-      "fb4f92e7-cb58-471b-ab06-8e61e2a24b70",
-      "9deaa459-64ce-4245-8f79-a89460694897",
-      "7a1890eb-88b1-4407-843b-df573235e94c",
-      "b9a940b5-b1e2-48f0-a895-635ee2708a2d",
-      "88c51ae8-e7f2-4c51-9b33-1d7d4aced551",
-      "f5ee6f49-0fa2-4fe2-9ed9-55137218b0d3",
-      "0eda3948-1def-42d6-92c8-91c88b1e8e6e",
-      "85863df5-b556-4dc3-a85b-089034d2dcaf",
-      "370b0d41-2f2d-402e-99f7-aac6fb68e54c",
-      "2d8233c4-05b9-408f-9cf2-7053c0db3cf4",
-      "ccab117b-3457-45d2-85b7-cd7a23e6fe31",
-      "9d72b6c5-9496-4aa3-bb4f-9d7660140bcb",
-      "bcd36e39-8d8b-48c4-a04b-5f27c149c03e",
-      "d580de94-9542-44dc-a437-de8a291851dc"
-     ]
-    },
-    "f226a9f4-c493-4554-9833-d1e54c4ef51b": {
+    "84883d79-5f17-41fb-a933-c3dbcf60f34e": {
      "title": "Pasform og kompatibilitet",
-     "id": "f226a9f4-c493-4554-9833-d1e54c4ef51b",
+     "id": "84883d79-5f17-41fb-a933-c3dbcf60f34e",
      "references": [
       "22fd2711-52a6-402a-b521-b17a7403c8de",
       "d3624024-75c1-44f9-99e6-b07a522dd914",
       "c3c60bea-245e-4fad-8a63-40f7f4240859",
+      "d111b522-0369-4bc3-9ca9-18ad57fcb26e",
       "2979f6ac-c0ad-4c70-9a6a-26c334d70568",
       "57942c1f-cbd0-4fb7-9a47-2a2a740f6445",
       "d6ad6a29-3117-4500-875e-54e789a586ae",
@@ -219,41 +214,55 @@
       "85cf7f7a-69fe-48ba-833e-160a57c52ed5"
      ]
     },
-    "0b2bd30b-8cd1-431a-ad79-01d3a2e25a86": {
-     "title": "Design og udseende",
-     "id": "0b2bd30b-8cd1-431a-ad79-01d3a2e25a86",
+    "dbaadf4c-0571-40ea-9fc7-70f15c41347c": {
+     "title": "Byggekvalitet og stabilitet",
+     "id": "dbaadf4c-0571-40ea-9fc7-70f15c41347c",
      "references": [
-      "a3a90eec-ef56-4828-9e27-7b791c272c26",
+      "9deaa459-64ce-4245-8f79-a89460694897",
+      "fb4f92e7-cb58-471b-ab06-8e61e2a24b70",
+      "7a1890eb-88b1-4407-843b-df573235e94c",
+      "b9a940b5-b1e2-48f0-a895-635ee2708a2d",
+      "367dc519-eda7-4093-adf1-226f9568d0b2",
+      "88c51ae8-e7f2-4c51-9b33-1d7d4aced551",
+      "f5ee6f49-0fa2-4fe2-9ed9-55137218b0d3",
+      "0eda3948-1def-42d6-92c8-91c88b1e8e6e",
+      "85863df5-b556-4dc3-a85b-089034d2dcaf",
+      "2d8233c4-05b9-408f-9cf2-7053c0db3cf4",
+      "9d72b6c5-9496-4aa3-bb4f-9d7660140bcb",
+      "bcd36e39-8d8b-48c4-a04b-5f27c149c03e",
+      "a8207e6e-d441-414c-8382-a50ef448ae88"
+     ]
+    },
+    "521d7bd9-76ab-40bf-b8d8-0fd3a1fbaa63": {
+     "title": "Lydplacering",
+     "id": "521d7bd9-76ab-40bf-b8d8-0fd3a1fbaa63",
+     "references": [
+      "feb5e1b1-4fa5-4f84-90ef-496cc4073110",
+      "e7b531e0-3964-4ba9-88d5-eacfdb2ac6cb",
+      "49a802b9-f113-4501-a5a9-197023306223",
+      "88c51ae8-e7f2-4c51-9b33-1d7d4aced551",
+      "370b0d41-2f2d-402e-99f7-aac6fb68e54c",
+      "15fa6568-73cf-4969-85a4-6173b6c00131",
+      "d580de94-9542-44dc-a437-de8a291851dc",
+      "660daad1-0783-494a-996e-10f84e2845ea"
+     ]
+    },
+    "8d9cfd1d-651e-4402-9fda-89cd5e3eb066": {
+     "title": "Design og udseende",
+     "id": "8d9cfd1d-651e-4402-9fda-89cd5e3eb066",
+     "references": [
       "39768f51-131e-435c-adb3-b0d07ce85358",
       "76f17952-e5e1-471d-85be-19f02f3e6883",
       "7a1890eb-88b1-4407-843b-df573235e94c",
       "e64c1184-50d6-41be-a7ab-af32fec019b8",
-      "b9a940b5-b1e2-48f0-a895-635ee2708a2d",
       "15fa6568-73cf-4969-85a4-6173b6c00131",
       "d580de94-9542-44dc-a437-de8a291851dc",
-      "85cf7f7a-69fe-48ba-833e-160a57c52ed5",
-      "a8207e6e-d441-414c-8382-a50ef448ae88",
-      "660daad1-0783-494a-996e-10f84e2845ea"
+      "85cf7f7a-69fe-48ba-833e-160a57c52ed5"
      ]
     },
-    "0e09df02-373c-4f18-b76a-1f9edced0a09": {
-     "title": "Lyd og højttalerplacering",
-     "id": "0e09df02-373c-4f18-b76a-1f9edced0a09",
-     "references": [
-      "8cc148dc-d74c-4c8e-a494-e036e6c2ee6e",
-      "feb5e1b1-4fa5-4f84-90ef-496cc4073110",
-      "e7b531e0-3964-4ba9-88d5-eacfdb2ac6cb",
-      "49a802b9-f113-4501-a5a9-197023306223",
-      "370b0d41-2f2d-402e-99f7-aac6fb68e54c",
-      "15fa6568-73cf-4969-85a4-6173b6c00131",
-      "d580de94-9542-44dc-a437-de8a291851dc",
-      "88c51ae8-e7f2-4c51-9b33-1d7d4aced551",
-      "660daad1-0783-494a-996e-10f84e2845ea"
-     ]
-    },
-    "c23a2a49-ed45-4e38-b170-38446a71f30c": {
+    "b45dbeea-c4ef-42f8-af46-363333368cd8": {
      "title": "Pris og værdi",
-     "id": "c23a2a49-ed45-4e38-b170-38446a71f30c",
+     "id": "b45dbeea-c4ef-42f8-af46-363333368cd8",
      "references": [
       "9749e0ee-e849-48e9-9ec7-6b7e3523aca8",
       "7a1890eb-88b1-4407-843b-df573235e94c",

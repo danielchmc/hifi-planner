@@ -33,7 +33,7 @@
    "eed89668-76d5-4fff-aeb6-097905ef4678",
    "41c5cc2f-20ab-4e3b-bf8c-f71eb2f83207"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 268569,
@@ -79,6 +79,15 @@
    "isOutlet": "false"
   },
   "techSpecs": [
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "2-vejs aktivt højtalersystem med indbygget stereoforstærker \nUdgangseffekt: 4 x 75 watt (PWM Klasse D, RMS) \nHDMI/eARC for optimal digital TV-lyd\nBluetooth 5.1 med aptX HD og AAC \nMaks. opløsning: 24-bit/192 kHz\n3 EQ-forvalg på fjernbetjening (Music / Movie / Flat)\nAuto tænd/sluk*\nDedikeret højtalerkabel til indbyrdes forbindelse (5 meter)\nSpecialdesignet gulvstander fås som ekstratilbehør (Vestlyd M-Stands)\nMulighed for montering på PA-højtalerstander eller vægbeslag (standard Ø 3,5cm)\n*Ikke auto-tænd på Bluetooth eller pladespillerindgang \n"
+     }
+    ]
+   },
    {
     "index": 9,
     "title": "Tilslutninger",
@@ -144,15 +153,6 @@
     ]
    },
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "2-vejs aktivt højtalersystem med indbygget stereoforstærker \nUdgangseffekt: 4 x 75 watt (PWM Klasse D, RMS) \nHDMI/eARC for optimal digital TV-lyd\nBluetooth 5.1 med aptX HD og AAC \nMaks. opløsning: 24-bit/192 kHz\n3 EQ-forvalg på fjernbetjening (Music / Movie / Flat)\nAuto tænd/sluk*\nDedikeret højtalerkabel til indbyrdes forbindelse (5 meter)\nSpecialdesignet gulvstander fås som ekstratilbehør (Vestlyd M-Stands)\nMulighed for montering på PA-højtalerstander eller vægbeslag (standard Ø 3,5cm)\n*Ikke auto-tænd på Bluetooth eller pladespillerindgang \n"
-     }
-    ]
-   },
-   {
     "index": 10,
     "title": "Ydelse",
     "content": [
@@ -205,10 +205,10 @@
    "id": 69678
   },
   "stockItemAlternative": {
-   "save": "1.300,-",
+   "save": "700,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=VESTM8CA",
-   "availableQuantity": 5,
-   "lowestPrice": "7.199,-"
+   "availableQuantity": 4,
+   "lowestPrice": "7.799,-"
   },
   "variants": [
    {
@@ -265,7 +265,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 330,
+     "availableQuantity": 318,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -384,12 +384,11 @@
      "productCode": "VESTM8CAOAK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 15. januar",
+     "deliveryDate": "2027-01-15T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 11,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -482,41 +481,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "VESTM8CA leverer en varm, slagkraftig og underholdende lyd med kraftig bas, imponerende lydstyrke og fremragende værdi for pengene. Højttalerne egner sig især godt til vinyl, pop, elektronisk musik, rock og singer-songwriter-optagelser, mens det klassiske design og den enkle opsætning styrker helhedsindtrykket. Opløsning og stereoperspektiv er mindre overbevisende ved kompleks klassisk musik, men den samlede lyd er stadig medrivende, energisk og meget tilfredsstillende til prisen.",
+   "summary": "VESTM8CA leverer en varm, slagkraftig og underholdende lyd med særligt tilfredsstillende bas, høj volumen og stor alsidighed til pop, rock, elektronisk musik og vinyl. Det klassiske, solide design og den enkle opsætning understøtter den fremragende værdi, mens drift uden forstærker gør systemet let at nyde. Opløsning og lydbillede kan være begrænsede ved kompleks klassisk musik, og en lille XLR-inputforsinkelse samt manglende tonekontroller på fjernbetjeningen trækker en smule ned i en ellers meget begejstret vurdering.",
    "headlines": {
-    "strong, room-filling bass": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den behagelige bas og den tilstrækkelige dybde til, at en separat subwoofer bliver overflødig.",
-     "simpleTitle": "Kraftig, rumfyldende bas",
+    "powerful, satisfying bass": {
+     "sentimentAnalysis": "Fyldig og behagelig bas giver stor gennemslagskraft og kan gøre en separat subwoofer overflødig.",
+     "simpleTitle": "Kraftfuld og tilfredsstillende bas",
      "bias": "positive",
-     "key": "strong-bass",
-     "groupId": "d0ab4ef1-0b6c-4cd7-92e8-25b1b10f1afb"
+     "key": "bass",
+     "groupId": "b79a7cc6-04ba-4c6d-a807-cdfc1259eb44"
     },
-    "excellent value for the money": {
-     "sentimentAnalysis": "Lyden opleves som usædvanligt fyldig og kapabel til prisen, med mange muligheder i et kompakt højttalersæt.",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Lyd og funktioner opleves som usædvanligt gode i forhold til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "value-for-money",
-     "groupId": "d0ab4ef1-0b6c-4cd7-92e8-25b1b10f1afb"
+     "key": "value",
+     "groupId": "94e13407-f3a7-48b0-af88-cae91cb0d9d6"
     },
-    "engaging and versatile sound": {
-     "sentimentAnalysis": "Højttalerne roses for at få vinyl og mange forskellige musikgenrer til at lyde levende, underholdende og medrivende.",
-     "simpleTitle": "Medrivende og alsidig lyd",
+    "enjoyable sound across many music styles": {
+     "sentimentAnalysis": "Højttalerne gør vinyl, elektronisk musik, pop, rock og singer-songwriter-optagelser levende og engagerende.",
+     "simpleTitle": "Underholdende lyd til mange musikgenrer",
      "bias": "positive",
-     "key": "engaging-versatile-sound",
-     "groupId": "d0ab4ef1-0b6c-4cd7-92e8-25b1b10f1afb"
+     "key": "versatility",
+     "groupId": "b79a7cc6-04ba-4c6d-a807-cdfc1259eb44"
     },
-    "classic, attractive styling": {
-     "sentimentAnalysis": "Højttalerne værdsættes for deres flotte old-school-udtryk og markante klassiske design.",
-     "simpleTitle": "Klassisk og attraktivt design",
+    "classic, substantial appearance": {
+     "sentimentAnalysis": "Højttalerne tiltaler med et old-school-look og et stort, attraktivt kabinet.",
+     "simpleTitle": "Klassisk og gedigen fremtoning",
      "bias": "positive",
-     "key": "classic-design",
-     "groupId": "807929aa-08fb-48b3-bfec-fbcbf8eeab6c"
+     "key": "design",
+     "groupId": "a24c2194-2e66-4a49-9aad-19ffb4fb9c9a"
     }
    },
    "grouping": {
-    "d0ab4ef1-0b6c-4cd7-92e8-25b1b10f1afb": {
+    "b79a7cc6-04ba-4c6d-a807-cdfc1259eb44": {
      "title": "Lydkvalitet",
-     "id": "d0ab4ef1-0b6c-4cd7-92e8-25b1b10f1afb",
+     "id": "b79a7cc6-04ba-4c6d-a807-cdfc1259eb44",
      "references": [
       "4c202ecc-e630-463d-9244-423c120e647b",
       "83bee201-9faf-4308-9279-986a10ea412b",
@@ -530,24 +529,33 @@
       "4580c5c5-fa26-4fd6-9f62-6a9724354ff6"
      ]
     },
-    "807929aa-08fb-48b3-bfec-fbcbf8eeab6c": {
+    "94e13407-f3a7-48b0-af88-cae91cb0d9d6": {
+     "title": "Værdi for pengene",
+     "id": "94e13407-f3a7-48b0-af88-cae91cb0d9d6",
+     "references": [
+      "256a5253-d144-41fe-8bce-7fa5a80999ad",
+      "c26591b0-a4c7-441b-8667-b515e30239aa",
+      "8a9558d5-5268-4d39-b3d6-d8c61177b852"
+     ]
+    },
+    "a24c2194-2e66-4a49-9aad-19ffb4fb9c9a": {
      "title": "Design",
-     "id": "807929aa-08fb-48b3-bfec-fbcbf8eeab6c",
+     "id": "a24c2194-2e66-4a49-9aad-19ffb4fb9c9a",
      "references": [
       "83bee201-9faf-4308-9279-986a10ea412b",
       "6947e592-01ba-4a95-a917-b27b893058d6"
      ]
     }
    },
-   "rating": 4.8695652173913,
-   "count": 23,
+   "rating": 4.84,
+   "count": 25,
    "reviewCount": 13,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 1,
-    "5": 21
+    "4": 2,
+    "5": 22
    }
   },
   "boxContent": [
