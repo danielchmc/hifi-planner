@@ -117,7 +117,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 22,
+     "numberOfStoresExperience": 19,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -142,75 +142,67 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSH2X er en særdeles effektiv vinylbørste med varm, betryggende funktionalitet og stærk støvfjernelse. Børsten er enkel at bruge, pålidelig og sikker til regelmæssig pladepleje, mens det gennemtænkte design med to rækker børster og en fløjlsstribe roses til ældre samlinger. Enkelte bekymringer handler om den uhåndterlige form, metallåget til vægmontering, vanskelig rengøring og enkelte meldinger om ridser, men den samlede vurdering er energisk, positiv og begejstret.",
+   "summary": "ESSTTBRUSH2X er en pålidelig pladebørste, der effektivt fjerner støv og er nem at bruge før afspilning. Børsten virker praktisk og velegnet til regelmæssig vinylpleje, så en klar, varm, fyldig og omsluttende lyd kan bevares. Enkelte bekymringer gælder det uhåndterlige design, den vanskelige rengøring og risikoen for ridser, men det samlede indtryk er meget positivt.",
    "headlines": {
-    "removes dust effectively": {
-     "sentimentAnalysis": "Børsten fjerner støv hurtigt og grundigt og gør regelmæssig pladepleje nem.",
-     "simpleTitle": "Fjerner støv effektivt",
+    "effectively removes dust from records": {
+     "sentimentAnalysis": "Børsten roses for pålideligt at fjerne støv og holde plader rene.",
+     "simpleTitle": "Fjerner effektivt støv fra plader",
      "bias": "positive",
-     "key": "cleaning",
-     "groupId": "0a1de63c-4f8c-498c-ac25-ec1abc107007"
+     "key": "cleaning-performance",
+     "groupId": "a398acdf-c208-4e25-82b8-3e9f46f056ab"
     },
-    "simple and functional to use": {
-     "sentimentAnalysis": "Det enkle design udfører opgaven uden unødvendig kompleksitet.",
-     "simpleTitle": "Enkel og funktionel at bruge",
-     "bias": "positive",
-     "key": "usability",
-     "groupId": "70448756-3752-41b2-94af-2abbe9cba87a"
-    },
-    "useful for regular vinyl maintenance": {
-     "sentimentAnalysis": "Børsten opfattes som en pålidelig del af den daglige vinylpleje, også til ældre samlinger.",
-     "simpleTitle": "God til regelmæssig vinylpleje",
-     "bias": "positive",
-     "key": "cleaning",
-     "groupId": "0a1de63c-4f8c-498c-ac25-ec1abc107007"
-    },
-    "handling and lid design can be awkward": {
-     "sentimentAnalysis": "Nogle tilbagemeldinger finder børsten eller metallågets konstruktion uhåndterlig trods acceptabel funktion.",
-     "simpleTitle": "Håndtering og lågdesign kan være uhåndterligt",
+    "awkward design and handling": {
+     "sentimentAnalysis": "Børsten udfører sin grundfunktion, men designet vurderes som uhåndterligt og besværligt at bruge.",
+     "simpleTitle": "Uhåndterligt design og besværlig håndtering",
      "bias": "negative",
-     "key": "usability",
-     "groupId": "70448756-3752-41b2-94af-2abbe9cba87a"
+     "key": "design-handling",
+     "groupId": "1249d2ed-afe0-46f4-a142-79ec6743c4b3"
     }
    },
    "grouping": {
-    "0a1de63c-4f8c-498c-ac25-ec1abc107007": {
-     "title": "Rengøringseffekt",
-     "id": "0a1de63c-4f8c-498c-ac25-ec1abc107007",
+    "a398acdf-c208-4e25-82b8-3e9f46f056ab": {
+     "title": "Rengøringsevne",
+     "id": "a398acdf-c208-4e25-82b8-3e9f46f056ab",
      "references": [
       "6a7f460a-5b49-47ce-9b6e-fce3ddefc874",
+      "43445785-face-4539-aa78-da9eae0c662b",
       "f7fd5359-cbac-44bc-bf36-978da594c3bd",
+      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0",
+      "07535321-69b3-420d-9f41-1df70556e77f",
+      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
       "3e6cb399-db00-4ff5-976e-7c7d005d438b",
       "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
+      "ee1619b7-3707-4432-be66-245bfba34346",
+      "2d300419-d18d-42c1-9e6c-aeac1a604e14",
       "093f9726-d462-43da-8535-54172da5b42a",
+      "f5f03f57-8732-454e-ba38-d3d7e408ecb4",
+      "88a8c12d-253b-452a-ac22-c27c13861ea7",
+      "610ee2de-f24e-465c-ac14-d851b1d3d4c8",
+      "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
       "eabec193-0600-41d5-9881-d1772cf28e62",
       "a753d7c3-7979-4c1c-93cc-d5168f82ce87",
-      "2c454316-9556-45bc-bfb1-e9b4a127364c",
-      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0"
+      "ea92ba23-40c5-4891-9820-7d48ee065fa5"
      ]
     },
-    "70448756-3752-41b2-94af-2abbe9cba87a": {
-     "title": "Brugervenlighed",
-     "id": "70448756-3752-41b2-94af-2abbe9cba87a",
+    "1249d2ed-afe0-46f4-a142-79ec6743c4b3": {
+     "title": "Design og håndtering",
+     "id": "1249d2ed-afe0-46f4-a142-79ec6743c4b3",
      "references": [
-      "43445785-face-4539-aa78-da9eae0c662b",
-      "07535321-69b3-420d-9f41-1df70556e77f",
-      "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
-      "d512d611-f7bc-4e45-87b1-0a9a853121f6",
+      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
       "61dbe3fc-fba9-410d-9761-2226d8067ee3",
       "7ab86473-8560-4d3f-bee7-10a443e2b3e9"
      ]
     }
    },
-   "rating": 4.44,
-   "count": 100,
-   "reviewCount": 36,
+   "rating": 4.4368932038835,
+   "count": 103,
+   "reviewCount": 37,
    "distribution": {
     "1": 2,
     "2": 0,
-    "3": 12,
+    "3": 13,
     "4": 24,
-    "5": 62
+    "5": 64
    }
   },
   "brandName": "Essentials",

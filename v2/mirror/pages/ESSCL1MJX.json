@@ -284,8 +284,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 83,
+     "numberOfStoresExperience": 14,
+     "availableQuantity": 71,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -364,7 +364,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 106,
+     "availableQuantity": 103,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -442,8 +442,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 272,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 261,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,47 +465,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1MJX er et alsidigt kabel i solid kvalitet, som giver pålidelige forbindelser til trigger-systemer, hovedtelefoner og line-niveau-opsætninger. Klar og ren lyd, robust konstruktion og forgyldte stik gør kablet til en værdifuld opgradering, selv om kompatibiliteten kan variere mellem forskellige enheder. Samlet set leverer kablet varm sikkerhed, praktisk punch og en imponerende omsluttende lytteforbindelse til en god pris.",
+   "summary": "Dette alsidige kabel roses generelt for pålidelige forbindelser, solid konstruktion, klar lyd og god værdi for pengene. Triggerforbindelser fungerer problemfrit med aktive subwoofere og kompatibelt hi-fi-udstyr, mens den gode længde gør det særligt bekvemt at lytte med hovedtelefoner fra sofaen. Kompatibiliteten er dog ikke universel, da én forbindelse til en Denon Home 150 ikke fungerede.",
    "headlines": {
     "reliable trigger switching": {
-     "sentimentAnalysis": "Kablet tænder og slukker pålideligt for tilsluttet udstyr som ønsket.",
+     "sentimentAnalysis": "Kablet tænder og slukker pålideligt kompatibelt udstyr, herunder en aktiv subwoofer og et NAD-forstærkersystem.",
      "simpleTitle": "Pålidelig triggerstyring",
      "bias": "positive",
      "key": "trigger",
-     "groupId": "63d7983d-1bc9-411c-93b4-7bde49917163"
+     "groupId": "17339eb4-619b-4805-9ebe-86016e150e9b"
     },
-    "convenient remote headphone listening": {
-     "sentimentAnalysis": "Kablet gør det behageligt at bruge hovedtelefoner fra et tv eller en anden kilde, også på afstand.",
-     "simpleTitle": "Bekvem hovedtelefonlytning på afstand",
+    "useful length for sofa listening": {
+     "sentimentAnalysis": "Kablet giver god bevægelsesfrihed ved tilslutning af hovedtelefoner til tv eller radio, så man kan sidde afslappet på afstand af enheden.",
+     "simpleTitle": "Praktisk længde til lytning fra sofaen",
      "bias": "positive",
-     "key": "headphones",
-     "groupId": "c725cf45-7fc0-452f-bf51-65de07e28217"
+     "key": "headphone",
+     "groupId": "9d7536c6-869c-4ade-9f72-cc311785448f"
     },
-    "good-value cable": {
-     "sentimentAnalysis": "Kablet opleves som tilfredsstillende, pålideligt og attraktivt prissat.",
-     "simpleTitle": "Kabel med god værdi",
+    "clearer sound than budget cables": {
+     "sentimentAnalysis": "Kablet forbindes med klarere og forbedret lyd sammenlignet med billige medfølgende kabler samt solid konstruktion og forgyldte stik.",
+     "simpleTitle": "Klarere lyd end med budgetkabler",
      "bias": "positive",
-     "key": "cable-quality",
-     "groupId": "aadb9a28-3250-4494-ba29-9900704e6edb"
+     "key": "build_sound",
+     "groupId": "e5f4646b-4f89-4c0a-a024-72857edc8855"
+    },
+    "secure, corrosion-resistant connection": {
+     "sentimentAnalysis": "Forgyldte stik værdsættes for at bevare sikker kontakt og undgå forbindelsesproblemer på grund af oxidation.",
+     "simpleTitle": "Sikker, korrosionsbestandig forbindelse",
+     "bias": "positive",
+     "key": "build_sound",
+     "groupId": "e5f4646b-4f89-4c0a-a024-72857edc8855"
     }
    },
    "grouping": {
-    "aadb9a28-3250-4494-ba29-9900704e6edb": {
-     "title": "Kabelkvalitet og værdi",
-     "id": "aadb9a28-3250-4494-ba29-9900704e6edb",
-     "references": [
-      "b5226068-2bfb-40ef-9406-c807122d1023",
-      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
-      "a7bb9af6-5473-48fd-9c17-7e6c4a887b86",
-      "b6f21f91-7694-4db5-b93a-fe5160da6e54",
-      "ade4ac28-08d5-4c48-ba8c-1addaa502670",
-      "fe9d21a7-2d96-45fe-8365-ca2075d06429",
-      "d1bfaff2-1428-4df8-94e4-6a6790f57f8a"
-     ]
-    },
-    "63d7983d-1bc9-411c-93b4-7bde49917163": {
-     "title": "Triggerforbindelse",
-     "id": "63d7983d-1bc9-411c-93b4-7bde49917163",
+    "17339eb4-619b-4805-9ebe-86016e150e9b": {
+     "title": "Triggerforbindelser",
+     "id": "17339eb4-619b-4805-9ebe-86016e150e9b",
      "references": [
       "13b89225-e469-40f1-8071-ecffd49d9579",
       "82807d53-1dff-476b-9a60-2d1cc440cb7b",
@@ -513,13 +507,22 @@
       "54a35c32-7d97-426a-9435-58cb51228057"
      ]
     },
-    "c725cf45-7fc0-452f-bf51-65de07e28217": {
-     "title": "Brug med hovedtelefoner",
-     "id": "c725cf45-7fc0-452f-bf51-65de07e28217",
+    "9d7536c6-869c-4ade-9f72-cc311785448f": {
+     "title": "Brug af hovedtelefoner",
+     "id": "9d7536c6-869c-4ade-9f72-cc311785448f",
      "references": [
       "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
       "2d51c547-d871-4b05-b6f0-fe2d926e9c41",
       "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
+     ]
+    },
+    "e5f4646b-4f89-4c0a-a024-72857edc8855": {
+     "title": "Byggekvalitet og lyd",
+     "id": "e5f4646b-4f89-4c0a-a024-72857edc8855",
+     "references": [
+      "b5226068-2bfb-40ef-9406-c807122d1023",
+      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
+      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4"
      ]
     }
    },

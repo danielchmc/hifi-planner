@@ -128,7 +128,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 1194,
+     "availableQuantity": 1034,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -170,49 +170,65 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "ESSPSUSBACX er en pålidelig og kompakt oplader, der leverer hurtig og stabil opladning og fungerer problemfrit med hverdagens enheder. Understøttelse af USB-A og USB-C giver fremragende alsidighed, mens den solide konstruktion og enkle plug-and-play-brug gør adapteren særligt praktisk på rejser og i husholdninger med forskellige enheder. Opladning og bekvemmelighed roses bredt, selv om én anmeldelse synes, prisen er høj, og en anden beskriver lyden som almindelig; samlet set er produktet en kraftfuld og pålidelig ledsager med stor værdi i hverdagen.",
+   "summary": "ESSPSUSBACX er en hurtig, praktisk og pålidelig oplader, der fungerer som forventet med almindelige enheder. Fleksibiliteten med USB-A og USB-C, det kompakte design og den stabile ydelse gør den særligt praktisk på rejser og til opladning af flere enheder. Det samlede indtryk er meget positivt, selv om enkelte kommentarer nævner et almindeligt design, en høj pris eller en uspektakulær lyd i relaterede hovedtelefonoplevelser.",
    "headlines": {
-    "simple, dependable operation": {
-     "sentimentAnalysis": "Adapteren beskrives gentagne gange som velfungerende og enkel at bruge med plug-and-play.",
-     "simpleTitle": "Enkel og pålidelig brug",
+    "fast and effective charging": {
+     "sentimentAnalysis": "Opladningen beskrives gentagne gange som hurtig, effektiv og kraftig, også til helt afladede enheder.",
+     "simpleTitle": "Hurtig og effektiv opladning",
      "bias": "positive",
-     "key": "dependable_operation",
-     "groupId": "a6d79a31-043d-4464-8ab6-3fed312b6be7"
+     "key": "fast-charging",
+     "groupId": "bf55ea1a-6e23-4882-922c-3c584832be6a"
     },
-    "fast and reliable charging": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående den hurtige og stabile opladning, også af enheder med helt afladede batterier.",
-     "simpleTitle": "Hurtig og pålidelig opladning",
+    "convenient USB-A and USB-C support": {
+     "sentimentAnalysis": "Flere tilslutningstyper gør opladeren alsidig, og en anmeldelse fremhæver især muligheden for at oplade to enheder samtidig.",
+     "simpleTitle": "Praktisk understøttelse af USB-A og USB-C",
      "bias": "positive",
-     "key": "fast_charging",
-     "groupId": "13f3c6ef-a49d-4278-bcf5-0ae2214c5ba0"
+     "key": "dual-usb",
+     "groupId": "dd497c2d-8aa0-444a-9697-4c18dab49b6a"
     },
-    "solid construction and quality": {
-     "sentimentAnalysis": "Adapteren opfattes generelt som velbygget med gode materialer, stabil ydelse og overbevisende kvalitet.",
-     "simpleTitle": "Solid konstruktion og kvalitet",
+    "simple plug-and-play operation": {
+     "sentimentAnalysis": "Opladeren værdsættes for enkel og pålidelig betjening uden unødvendig kompleksitet.",
+     "simpleTitle": "Enkel plug-and-play-betjening",
      "bias": "positive",
-     "key": "solid_build",
-     "groupId": "198bf44c-c90f-4490-92f6-cd0e783668ed"
+     "key": "easy-operation",
+     "groupId": "69f37ca0-9a92-4cc2-8fa3-d15d49b29759"
     },
-    "useful USB-A and USB-C versatility": {
-     "sentimentAnalysis": "Flere anmeldelser værdsætter USB-A- og USB-C-portene, især muligheden for samtidig opladning og brug med forskellige kabler.",
-     "simpleTitle": "Praktisk alsidighed med USB-A og USB-C",
+    "solid quality and construction": {
+     "sentimentAnalysis": "Anmeldelserne beskriver ofte produktet som vellavet, af god kvalitet og solidt konstrueret.",
+     "simpleTitle": "Solid kvalitet og konstruktion",
      "bias": "positive",
-     "key": "dual_ports",
-     "groupId": "6de09678-b7d1-4e14-8d3e-d6dfea95f042"
+     "key": "solid-build",
+     "groupId": "1c7b46db-41b7-497e-ac58-b93eae28356a"
     },
-    "sound is ordinary": {
-     "sentimentAnalysis": "Den begrænsede lydfeedback er afdæmpet og beskriver lyden som uspektakulær frem for særpræget.",
-     "simpleTitle": "Lyden er almindelig",
+    "good value for money": {
+     "sentimentAnalysis": "Flere anmeldelser opfatter opladeren som billig eller pengene værd, understøttet af bekvemmelighed og ydeevne.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "good-value",
+     "groupId": "0d502509-d652-4311-8ebe-fdbf971af327"
+    },
+    "warm, punchy and immersive sound": {
+     "sentimentAnalysis": "De positive lydkommentarer fremhæver en luftig gengivelse, kraftig bas og en behagelig, tilfredsstillende lytteoplevelse.",
+     "simpleTitle": "Varm, punchy og medrivende lyd",
+     "bias": "positive",
+     "key": "engaging-sound",
+     "groupId": "a48778c6-2a77-4327-8097-7ba8b6971953"
+    },
+    "sound can feel unremarkable": {
+     "sentimentAnalysis": "En anmeldelse kalder udtrykkeligt lyden uspektakulær. Sammen med den positive generelle lydvurdering giver det et blandet indtryk.",
+     "simpleTitle": "Lyden kan virke uspektakulær",
      "bias": "negative",
-     "key": "ordinary_sound",
-     "groupId": "198bf44c-c90f-4490-92f6-cd0e783668ed"
+     "key": "unremarkable-sound",
+     "groupId": "a48778c6-2a77-4327-8097-7ba8b6971953"
     }
    },
    "grouping": {
-    "a6d79a31-043d-4464-8ab6-3fed312b6be7": {
-     "title": "Funktionalitet",
-     "id": "a6d79a31-043d-4464-8ab6-3fed312b6be7",
+    "69f37ca0-9a92-4cc2-8fa3-d15d49b29759": {
+     "title": "Funktionalitet og bekvemmelighed",
+     "id": "69f37ca0-9a92-4cc2-8fa3-d15d49b29759",
      "references": [
+      "a884cc95-15b4-4384-a8f2-3a20e45f01d4",
+      "1c7ed6d7-fe94-48a0-9636-0cdf648e1604",
       "e6f9b92c-3f3a-4da8-8468-6c9deb5504cd",
       "fab4a77a-caae-4c22-a81c-f93c4973acb1",
       "4342d357-4276-445c-9b27-7c1041b753a9",
@@ -230,27 +246,25 @@
       "e44e6506-b536-4cf5-8856-3346162faa6a"
      ]
     },
-    "13f3c6ef-a49d-4278-bcf5-0ae2214c5ba0": {
-     "title": "Opladningsydelse",
-     "id": "13f3c6ef-a49d-4278-bcf5-0ae2214c5ba0",
+    "bf55ea1a-6e23-4882-922c-3c584832be6a": {
+     "title": "Opladning",
+     "id": "bf55ea1a-6e23-4882-922c-3c584832be6a",
      "references": [
       "fa202bfd-cd48-471c-846c-adcffbcd1be2",
-      "1c7ed6d7-fe94-48a0-9636-0cdf648e1604",
       "70b2229c-695f-4b60-b195-1912e8a2bd5c",
-      "d6de020d-7681-43fa-8856-fcfbeddba457",
-      "096ab222-98e3-42fa-931f-3db7e33408ca",
       "1ff6419c-fb5e-4a66-bcce-b38850e16e80",
       "01e66a88-743e-4ae8-88be-08a13903f895",
-      "1f30a765-43b8-4b5a-8434-720e0572cfd0",
-      "f99fbd70-82bb-42cc-a3cf-375ae479ef8d",
+      "a6bd0a79-b56f-428d-ad2a-ab921a80fa22",
+      "af51b598-b901-4f37-b769-7e9630029bf7",
       "baea097f-54a4-418a-b4d5-4f5495d85ed8",
       "50170f09-9071-43c7-afc0-b2948bbec769",
-      "af51b598-b901-4f37-b769-7e9630029bf7"
+      "d6de020d-7681-43fa-8856-fcfbeddba457",
+      "096ab222-98e3-42fa-931f-3db7e33408ca"
      ]
     },
-    "198bf44c-c90f-4490-92f6-cd0e783668ed": {
+    "1c7b46db-41b7-497e-ac58-b93eae28356a": {
      "title": "Byggekvalitet",
-     "id": "198bf44c-c90f-4490-92f6-cd0e783668ed",
+     "id": "1c7b46db-41b7-497e-ac58-b93eae28356a",
      "references": [
       "e195b36c-af82-46d3-b29a-12b98be2d20c",
       "58ada194-5ab5-4ad5-8274-0f93db07e434",
@@ -260,26 +274,46 @@
       "763cf922-ccb8-4697-b1af-a17195736a73"
      ]
     },
-    "6de09678-b7d1-4e14-8d3e-d6dfea95f042": {
-     "title": "Tilslutninger",
-     "id": "6de09678-b7d1-4e14-8d3e-d6dfea95f042",
+    "dd497c2d-8aa0-444a-9697-4c18dab49b6a": {
+     "title": "USB-tilslutning",
+     "id": "dd497c2d-8aa0-444a-9697-4c18dab49b6a",
      "references": [
       "4fbc9dd6-444b-42ed-a1af-6ee22c8e3c00",
       "fc6c37a0-7222-4a82-94b4-753299a0065d",
       "50170f09-9071-43c7-afc0-b2948bbec769",
+      "241e431f-c3e1-4cfc-bbe1-837659cd6f04",
       "0a9e698d-b893-4a52-b61c-1dfa4c8daadb"
+     ]
+    },
+    "0d502509-d652-4311-8ebe-fdbf971af327": {
+     "title": "Pris og værdi",
+     "id": "0d502509-d652-4311-8ebe-fdbf971af327",
+     "references": [
+      "25d955f2-b78a-47f3-b4e4-ee479ec9ac6f",
+      "136bd415-5a60-431d-9342-703c837fab18",
+      "f99fbd70-82bb-42cc-a3cf-375ae479ef8d",
+      "c86b34b9-5188-47da-b438-af658f6ea21d"
+     ]
+    },
+    "a48778c6-2a77-4327-8097-7ba8b6971953": {
+     "title": "Lydkvalitet",
+     "id": "a48778c6-2a77-4327-8097-7ba8b6971953",
+     "references": [
+      "e1efa9d8-f8c1-4966-bae6-cae48aa406f6",
+      "e1abc3d2-dd24-4aa3-9aaa-589a3e63cc1e",
+      "d1877662-cd86-4071-bbf0-aad068918973"
      ]
     }
    },
-   "rating": 4.7185628742515,
-   "count": 167,
-   "reviewCount": 64,
+   "rating": 4.72189349112426,
+   "count": 169,
+   "reviewCount": 65,
    "distribution": {
     "1": 0,
     "2": 2,
     "3": 8,
     "4": 25,
-    "5": 132
+    "5": 134
    }
   },
   "brandName": "Essentials",

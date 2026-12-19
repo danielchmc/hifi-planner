@@ -18,7 +18,7 @@
   "gallery": [
    "5938d90c-f529-440c-9a0a-a995cf43fa0e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 243000,
@@ -169,12 +169,11 @@
      "productCode": "ESSCL1USBCC100"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager tirsdag den 05. januar",
+     "deliveryDate": "2027-01-05T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -289,8 +288,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 395,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 365,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -334,20 +333,20 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1USBCCX roses generelt som et robust og solidt kabel med en forventet lang levetid. 25 års garanti og en lokal kontaktperson giver ekstra tryghed og værdi. En anmeldelse sætter spørgsmålstegn ved kablets egnethed til musikoverførsel, så enhedskompatibilitet og anvendelsesformål bør undersøges nøje.",
+   "summary": "ESSCL1USBCCX roses især for robust konstruktion og god kvalitet. Den solide opbygning og lange garanti gør kablet til et holdbart alternativ til billigere USB-C-kabler. En anmeldelse rejser tvivl om kabellets egnethed til musikoverførsel, så kompatibiliteten til bestemte lydanvendelser bør kontrolleres.",
    "headlines": {
-    "solid and durable construction": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som robust, solidt og godt fremstillet, og en anmeldelse fremhæver også 25 års garanti og lokal support.",
-     "simpleTitle": "Solid og holdbar konstruktion",
+    "solid, robust construction": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som stærkt, robust og egnet til langvarig brug.",
+     "simpleTitle": "Solid og robust konstruktion",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "0a5b4c58-e072-4f67-9fc3-54390e260465"
+     "key": "durability",
+     "groupId": "bf28baef-6c72-4095-9627-73fd9cd02ccb"
     }
    },
    "grouping": {
-    "0a5b4c58-e072-4f67-9fc3-54390e260465": {
-     "title": "Byggekvalitet",
-     "id": "0a5b4c58-e072-4f67-9fc3-54390e260465",
+    "bf28baef-6c72-4095-9627-73fd9cd02ccb": {
+     "title": "Holdbarhed og byggekvalitet",
+     "id": "bf28baef-6c72-4095-9627-73fd9cd02ccb",
      "references": [
       "5fa5ecb9-b5c2-411a-a850-01a27a3d07a6",
       "5e6fa591-f71a-4ecb-8646-c0bf59b4a00b",

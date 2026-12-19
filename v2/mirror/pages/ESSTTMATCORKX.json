@@ -124,7 +124,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
+     "numberOfStoresExperience": 5,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -173,39 +173,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTMATCORKX er en flot og solid opgradering i forhold til standardfiltmåtter og giver en varm, fyldig og mere omsluttende lyd med bedre dæmpning. Korkkonstruktionen føles eksklusiv og hjælper med at reducere uønsket statisk elektricitet og knitren, selv om den antistatiske effekt ikke er helt ensartet. Et lidt for stort centerhul kan gøre måtten mindre stabil ved pladeskift, men den samlede kvalitet og lydforbedring gør måtten meget attraktiv.",
+   "summary": "ESSTTMATCORKX giver en varm og punchy opgradering i forhold til standardfiltmåtter med klarere, mere omsluttende lyd og bedre dæmpning. Korkkonstruktionen føles tyk, eksklusiv og visuelt flot, samtidig med at den på mange pladespillere reducerer snavs og statiske pops. Det lidt for store centerhul kan påvirke stabiliteten ved pladeskift, og den antistatiske effekt er ikke konsekvent overbevisende.",
    "headlines": {
     "clearer, more immersive sound than felt mats": {
-     "sentimentAnalysis": "Korkmåtten roses bredt for at forbedre klarhed, dæmpning og den samlede musikalske oplevelse sammenlignet med standardfiltmåtter.",
-     "simpleTitle": "Klarere og mere omsluttende lyd end fra filtmåtter",
+     "sentimentAnalysis": "Korkmåtten roses gentagne gange for at forbedre klarhed, detaljer og dæmpning sammenlignet med standardfiltmåtter.",
+     "simpleTitle": "Klarere og mere omsluttende lyd end med filtmåtter",
      "bias": "positive",
-     "key": "sound-improvement",
-     "groupId": "feea5ec3-9b05-4022-bd24-c03d3153c576"
+     "key": "sound-quality",
+     "groupId": "be0a0994-0de8-49e4-b9ec-fe299cd29d56"
     },
-    "premium-looking, thick cork construction": {
-     "sentimentAnalysis": "Måtten opleves som eksklusiv, solid og tydeligt tykkere end filtvarianter.",
-     "simpleTitle": "Eksklusiv og tyk korkkonstruktion",
+    "thick, premium-feeling construction": {
+     "sentimentAnalysis": "Materiale, tykkelse og overordnede kvalitet opleves konsekvent som en væsentlig opgradering i forhold til filt.",
+     "simpleTitle": "Tykt design med eksklusiv kvalitetsfølelse",
      "bias": "positive",
-     "key": "premium-construction",
-     "groupId": "2e54b83b-7a58-4b0d-b32f-5916b31df605"
+     "key": "build-quality",
+     "groupId": "98b00db4-d6c4-434f-bd82-14080900610a"
+    },
+    "stylish visual upgrade": {
+     "sentimentAnalysis": "Korkmåtten opfattes som en attraktiv tilføjelse, der får pladespilleren til at se mere eksklusiv ud.",
+     "simpleTitle": "Stilfuld visuel opgradering",
+     "bias": "positive",
+     "key": "appearance",
+     "groupId": "058a3add-4cde-4275-b5e0-f87705149a8d"
     }
    },
    "grouping": {
-    "feea5ec3-9b05-4022-bd24-c03d3153c576": {
+    "be0a0994-0de8-49e4-b9ec-fe299cd29d56": {
      "title": "Lydkvalitet",
-     "id": "feea5ec3-9b05-4022-bd24-c03d3153c576",
+     "id": "be0a0994-0de8-49e4-b9ec-fe299cd29d56",
      "references": [
       "8e1ec328-afc7-47cb-9bdb-417c3dbc7bd8",
       "dfaea29d-e944-40e6-9c07-36ea38bd5216",
       "c882e2f2-41e6-4cbf-ae0f-648882682bc1"
      ]
     },
-    "2e54b83b-7a58-4b0d-b32f-5916b31df605": {
+    "98b00db4-d6c4-434f-bd82-14080900610a": {
      "title": "Byggekvalitet",
-     "id": "2e54b83b-7a58-4b0d-b32f-5916b31df605",
+     "id": "98b00db4-d6c4-434f-bd82-14080900610a",
      "references": [
+      "2c788914-bc07-4eb4-b74d-9d0483b9ada3",
       "c882e2f2-41e6-4cbf-ae0f-648882682bc1",
       "23eaa0b9-0468-4fbd-bb3d-6d4913a983c7"
+     ]
+    },
+    "058a3add-4cde-4275-b5e0-f87705149a8d": {
+     "title": "Udseende",
+     "id": "058a3add-4cde-4275-b5e0-f87705149a8d",
+     "references": [
+      "8e1ec328-afc7-47cb-9bdb-417c3dbc7bd8",
+      "c882e2f2-41e6-4cbf-ae0f-648882682bc1"
      ]
     }
    },

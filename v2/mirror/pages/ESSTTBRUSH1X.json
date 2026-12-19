@@ -120,7 +120,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
+     "numberOfStoresExperience": 9,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -145,49 +145,66 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSH1X er en enkel og pålidelig børste til vinylpleje, som fjerner støv og hjælper med at aflade statisk elektricitet fra plader. Det kompakte og praktiske design gør den daglige pladepleje nem, mens værdien virker god til den rimelige pris. Vinylafspilningen får en renere, varmere, mere slagkraftig og mere omsluttende gengivelse, selv om forventningerne bør være moderate til så enkelt et tilbehør.",
+   "summary": "Et varmt og punchy lille tilbehør, der pålideligt holder vinylplader rene og støvfri. Børsten er enkel, kompakt og nem at bruge og har en praktisk antistatisk funktion til den daglige pladepleje. Forventningerne bør dog holdes moderate, da designet er enkelt og kun udfører den grundlæggende opgave.",
    "headlines": {
-    "basic function meets expectations": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en pålidelig funktion, men formuleringerne tyder på et enkelt produkt, der blot leverer det forventede grundresultat.",
-     "simpleTitle": "Grundfunktionen lever op til forventningerne",
-     "bias": "meh",
-     "key": "cleaning",
-     "groupId": "74c2145d-df84-4f8d-8e5f-d09887dc2c14"
-    },
-    "effectively removes dust from records": {
-     "sentimentAnalysis": "Børsten roses for at fjerne støv og holde vinylplader rene, og afladning af statisk elektricitet fremhæves også positivt.",
-     "simpleTitle": "Fjerner effektivt støv fra plader",
+    "reliably removes dust from records": {
+     "sentimentAnalysis": "Børsten roses for effektivt at fjerne støv og holde vinylplader rene.",
+     "simpleTitle": "Fjerner pålideligt støv fra plader",
      "bias": "positive",
      "key": "cleaning",
-     "groupId": "74c2145d-df84-4f8d-8e5f-d09887dc2c14"
+     "groupId": "68081c8a-6ebc-40e7-b297-8c3c5c54f4ae"
     },
-    "compact and convenient to handle": {
-     "sentimentAnalysis": "Det kompakte format og den enkle håndtering fremhæves gentagne gange som praktisk til den daglige pladepleje.",
-     "simpleTitle": "Kompakt og nem at håndtere",
+    "simple and easy to use": {
+     "sentimentAnalysis": "Den kompakte børste opfattes som praktisk, enkel og bekvem i daglig brug.",
+     "simpleTitle": "Enkel og nem at bruge",
      "bias": "positive",
      "key": "usability",
-     "groupId": "4845da93-b62e-442a-bf9a-18b37b5eab18"
+     "groupId": "33a2acf2-a798-42b0-827f-26652b4e9796"
+    },
+    "provides useful antistatic care": {
+     "sentimentAnalysis": "Børsten beskrives som et nødvendigt redskab til at fjerne støv og reducere statisk elektricitet.",
+     "simpleTitle": "Giver nyttig antistatisk pleje",
+     "bias": "positive",
+     "key": "cleaning",
+     "groupId": "68081c8a-6ebc-40e7-b297-8c3c5c54f4ae"
+    },
+    "basic performance with limited ambition": {
+     "sentimentAnalysis": "Nogle kommentarer beskriver børsten som akkurat tilstrækkelig og mindre tilfredsstillende end en traditionel antistatisk klud.",
+     "simpleTitle": "Grundlæggende funktion med begrænsede ambitioner",
+     "bias": "negative",
+     "key": "cleaning",
+     "groupId": "68081c8a-6ebc-40e7-b297-8c3c5c54f4ae"
     }
    },
    "grouping": {
-    "74c2145d-df84-4f8d-8e5f-d09887dc2c14": {
+    "68081c8a-6ebc-40e7-b297-8c3c5c54f4ae": {
      "title": "Rengøringsevne",
-     "id": "74c2145d-df84-4f8d-8e5f-d09887dc2c14",
+     "id": "68081c8a-6ebc-40e7-b297-8c3c5c54f4ae",
      "references": [
+      "2eb82c76-c7a6-4be0-bd58-8c7e0ed6ce2b",
       "f3983641-2c63-4a0b-8ba4-1341da4cda27",
+      "5336fa38-e009-41de-8521-1c7d8d55c089",
+      "b539d602-68b1-4e43-99d5-084b36d394e3",
       "46b4ff88-0bb9-438b-96c0-0ac0915b9edd",
+      "074ce040-62e7-46e1-a9a6-f34d2602065e",
+      "5e956c65-6b7a-4767-bbb3-7617e934cbfa",
+      "5500d8e3-f93f-4d85-893e-fa50d00aa2b9",
+      "83e6dfd6-1994-4bde-af21-23c5a9051f10",
+      "63edafa5-71c7-4abb-9d23-87c41e8214ce",
       "01008835-f63b-4e41-a789-b8e05cc3d009",
+      "8c1bec4c-900c-4cf3-a71a-4ff8cab2639f",
+      "711fa5bd-433a-4d1b-8251-5ef1ec6aa081",
       "8305551b-aad0-4282-902e-bdd2d0d2f5f6",
+      "010d5574-ae42-4c33-864b-0fd7b882256c",
       "30258252-0886-448a-9890-8fa44f9a0087",
       "c1393ff7-580f-4033-b765-b22445837347",
       "6cb8cba7-adc8-487b-8e6f-31e462626bef"
      ]
     },
-    "4845da93-b62e-442a-bf9a-18b37b5eab18": {
+    "33a2acf2-a798-42b0-827f-26652b4e9796": {
      "title": "Brugervenlighed og størrelse",
-     "id": "4845da93-b62e-442a-bf9a-18b37b5eab18",
+     "id": "33a2acf2-a798-42b0-827f-26652b4e9796",
      "references": [
-      "1b454edb-ae55-4aa3-9382-f05c067bd69c",
       "7521af39-d3e5-4faf-9208-46ee0f5984f2",
       "63edafa5-71c7-4abb-9d23-87c41e8214ce",
       "217a6b22-e468-4619-b284-5a7f6c7f1254",
@@ -195,15 +212,15 @@
      ]
     }
    },
-   "rating": 4.57142857142857,
-   "count": 105,
-   "reviewCount": 31,
+   "rating": 4.57943925233645,
+   "count": 107,
+   "reviewCount": 32,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 11,
     "4": 23,
-    "5": 71
+    "5": 73
    }
   },
   "brandName": "Essentials",

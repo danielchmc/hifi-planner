@@ -123,8 +123,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 188,
+     "numberOfStoresExperience": 16,
+     "availableQuantity": 164,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -148,27 +148,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSHSTYLUS3X er en meget effektiv børste til rensning af nålen, som pålideligt klarer opgaven. De bløde og skånsomme børstehår gør rengøringen sikker og behagelig, mens det kompakte design er praktisk. Samlet set giver børsten en pålidelig og særdeles behagelig lille opgradering af pladeplejen med imponerende jævne resultater.",
+   "summary": "Denne varme og skånsomme lille børste er en effektiv hjælper, der rengør nåle grundigt og sikkert. De bløde, fine børstehår og det praktiske, kompakte design gør den daglige pleje enkel og ubesværet. Den solide kvalitetsfornemmelse er tydelig, selv om prisen kan virke lidt høj for nogle.",
    "headlines": {
-    "cleans the stylus effectively": {
-     "sentimentAnalysis": "Børsten roses gentagne gange for at fungere pålideligt og rense nålen effektivt.",
-     "simpleTitle": "Renser nålen effektivt",
+    "effective stylus cleaning": {
+     "sentimentAnalysis": "Børsten udfører sin vigtigste rengøringsfunktion pålideligt.",
+     "simpleTitle": "Effektiv nålerengøring",
      "bias": "positive",
-     "key": "cleaning",
-     "groupId": "815d333f-8aef-495d-9d35-2177cf570be8"
+     "key": "effective_cleaning",
+     "groupId": "5a62b2d7-7b2f-4656-a86e-ad1e29967d42"
     },
     "soft and gentle bristles": {
-     "sentimentAnalysis": "Den bløde og skånsomme følelse er en klar styrke, som understøtter sikker og behagelig nålepleje.",
+     "sentimentAnalysis": "De fine børstehår roses gentagne gange for at være meget bløde og skånsomme.",
      "simpleTitle": "Bløde og skånsomme børstehår",
      "bias": "positive",
-     "key": "softness",
-     "groupId": "b3ee0c06-8ecc-4b7e-8182-e65b596beac1"
+     "key": "soft_bristles",
+     "groupId": "a153b9b1-6071-4579-9580-a4f0e513e7cb"
+    },
+    "practical, well-made design": {
+     "sentimentAnalysis": "Trækonstruktionen og den lækre udførelse giver et positivt indtryk af kvalitet.",
+     "simpleTitle": "Praktisk design i god kvalitet",
+     "bias": "positive",
+     "key": "practical_design",
+     "groupId": "c22414c9-e2c4-4676-899c-9513a48f3d27"
+    },
+    "safe and careful handling": {
+     "sentimentAnalysis": "Børsten anses som nyttig til sikker rengøring af nålen, men forsigtig brug anbefales.",
+     "simpleTitle": "Sikker og forsigtig håndtering",
+     "bias": "positive",
+     "key": "safe_handling",
+     "groupId": "ac8634c1-3c00-49e2-93d9-335b687e485d"
     }
    },
    "grouping": {
-    "815d333f-8aef-495d-9d35-2177cf570be8": {
-     "title": "Rengøringseffekt",
-     "id": "815d333f-8aef-495d-9d35-2177cf570be8",
+    "5a62b2d7-7b2f-4656-a86e-ad1e29967d42": {
+     "title": "Rengøringseffektivitet",
+     "id": "5a62b2d7-7b2f-4656-a86e-ad1e29967d42",
      "references": [
       "a9ff62c7-93c0-42ad-8067-6f477a5cdb3a",
       "989a0c06-ad0f-44bb-ac56-7413dbc685fa",
@@ -176,32 +190,46 @@
       "99ca9bc4-a379-4e4c-828a-6c24be489268",
       "f9731385-5946-4070-8e28-6655aaf249a0",
       "8fd0cadb-6240-4318-8151-3be9b410c953",
-      "797a1536-55ab-4601-bbc8-f49395d45ec7",
       "21c81856-5fb3-4b51-b69e-234575dce9ce",
       "f123595d-7f64-4184-8556-996859ddef75"
      ]
     },
-    "b3ee0c06-8ecc-4b7e-8182-e65b596beac1": {
+    "a153b9b1-6071-4579-9580-a4f0e513e7cb": {
      "title": "Blødhed og skånsomhed",
-     "id": "b3ee0c06-8ecc-4b7e-8182-e65b596beac1",
+     "id": "a153b9b1-6071-4579-9580-a4f0e513e7cb",
      "references": [
       "5eeea131-6583-4644-b862-e966a7aa0ec8",
-      "12fffa17-28cd-44ed-8da2-e0b71af16811",
       "43d9b887-2dd3-4936-934b-ccf5951944bd",
       "66abbd99-d1fb-41dc-9747-91674a52eb80",
       "568c1982-b079-4922-a795-b34c5b7574af"
      ]
+    },
+    "c22414c9-e2c4-4676-899c-9513a48f3d27": {
+     "title": "Design og byggekvalitet",
+     "id": "c22414c9-e2c4-4676-899c-9513a48f3d27",
+     "references": [
+      "a6043f8b-0ad6-48fe-95cb-f903310fca20",
+      "f123595d-7f64-4184-8556-996859ddef75"
+     ]
+    },
+    "ac8634c1-3c00-49e2-93d9-335b687e485d": {
+     "title": "Håndtering og sikkerhed",
+     "id": "ac8634c1-3c00-49e2-93d9-335b687e485d",
+     "references": [
+      "a9ff62c7-93c0-42ad-8067-6f477a5cdb3a",
+      "797a1536-55ab-4601-bbc8-f49395d45ec7"
+     ]
     }
    },
-   "rating": 4.84782608695652,
-   "count": 46,
-   "reviewCount": 20,
+   "rating": 4.85106382978723,
+   "count": 47,
+   "reviewCount": 21,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 5,
-    "5": 40
+    "5": 41
    }
   },
   "brandName": "Essentials",

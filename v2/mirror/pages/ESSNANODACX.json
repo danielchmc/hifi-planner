@@ -124,8 +124,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
-     "availableQuantity": 492,
+     "numberOfStoresExperience": 20,
+     "availableQuantity": 456,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -172,34 +172,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSNANODACX er en kompakt og prisvenlig plug-and-play-løsning, der giver ældre analoge forstærkere og surroundanlæg nyt liv sammen med moderne TV. Opsætningen er nem, driften er generelt stabil, og lyden forbliver klar, fyldig og uden mærkbar forsinkelse eller større tab. En anmeldelse beskriver dog alvorlige periodiske udfald, men det samlede indtryk er meget positivt og praktisk.",
+   "summary": "ESSNANODACX er en kompakt og prisvenlig plug-and-play-løsning til at forbinde moderne tv'er med ældre analoge forstærkere og surroundanlæg. Lyden forbliver klar og uden nævneværdigt kvalitetstab, og flere anmeldelser fremhæver specifikt, at der ikke er lydforsinkelse. Én anmeldelse nævner ustabil drift, men det samlede indtryk er meget positivt og praktisk.",
    "headlines": {
-    "clear sound with no noticeable delay": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare lyd, de manglende hørbare kvalitetstab og fraværet af mærkbar lydforsinkelse.",
-     "simpleTitle": "Klar lyd uden mærkbar forsinkelse",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "5d227958-09e2-4455-8af9-df406844efac"
-    },
-    "easy plug-and-play connection": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver tilslutning og installation som meget nem og ligetil.",
-     "simpleTitle": "Nem plug-and-play-tilslutning",
+    "easy plug-and-play installation": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver, at tilslutning og installation er ligetil.",
+     "simpleTitle": "Nem plug-and-play-installation",
      "bias": "positive",
      "key": "setup",
-     "groupId": "09500b0a-89e5-4475-b712-5ff85f49af77"
+     "groupId": "bf955742-3ba2-4b88-a8d0-e9126053ac79"
     },
-    "extends the life of older audio systems": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver produktet som en praktisk måde at forbinde moderne TV til ældre analoge forstærkere og surroundanlæg uden at udskifte dem.",
-     "simpleTitle": "Forlænger levetiden for ældre lydsystemer",
+    "extends the life of older audio equipment": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver produktet som en økonomisk måde at fortsætte med at bruge ældre analogt lydudstyr sammen med nye tv'er.",
+     "simpleTitle": "Forlænger levetiden for ældre lydudstyr",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "4b22433d-0f72-4905-b082-23392bef7986"
+     "groupId": "1e9294e4-bc85-4628-8c5a-4163be452dc4"
+    },
+    "clear sound with no noticeable quality loss": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som god og uden mærkbart kvalitetstab.",
+     "simpleTitle": "Klar lyd uden nævneværdigt kvalitetstab",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "e9585aea-72ef-46ad-a673-0f0cba2d985a"
+    },
+    "no delay between picture and sound": {
+     "sentimentAnalysis": "To anmeldelser bekræfter specifikt synkroniseret lyd uden mærkbar læbesynkroniseringsforsinkelse.",
+     "simpleTitle": "Ingen forsinkelse mellem billede og lyd",
+     "bias": "positive",
+     "key": "delay",
+     "groupId": "bcd94b19-3f5f-48e6-8008-fee54fcfaf1d"
+    },
+    "tiny, discreet form factor": {
+     "sentimentAnalysis": "Anmeldelserne roser den lille størrelse og muligheden for at skjule enheden diskret.",
+     "simpleTitle": "Meget kompakt og diskret format",
+     "bias": "positive",
+     "key": "design",
+     "groupId": "fb2fca8b-6aff-4584-8b28-0bcc19e1f221"
     }
    },
    "grouping": {
-    "4b22433d-0f72-4905-b082-23392bef7986": {
-     "title": "Kompatibilitet med TV og analog lyd",
-     "id": "4b22433d-0f72-4905-b082-23392bef7986",
+    "1e9294e4-bc85-4628-8c5a-4163be452dc4": {
+     "title": "Kompatibilitet",
+     "id": "1e9294e4-bc85-4628-8c5a-4163be452dc4",
      "references": [
       "db6e011f-247f-4e9d-bcd4-b9fb7a3c6210",
       "31fe6b7d-dcc8-4502-a9ee-eb3822ed10a6",
@@ -209,33 +223,49 @@
       "221af4de-c6d8-4b8b-ac2e-d89b5b0be0cf"
      ]
     },
-    "5d227958-09e2-4455-8af9-df406844efac": {
-     "title": "Lydkvalitet",
-     "id": "5d227958-09e2-4455-8af9-df406844efac",
-     "references": [
-      "eb047c71-ca01-45ee-bf05-d4d1baf5b25e",
-      "31fe6b7d-dcc8-4502-a9ee-eb3822ed10a6",
-      "712802ef-ce1f-4625-ad51-73c6f145b72c"
-     ]
-    },
-    "09500b0a-89e5-4475-b712-5ff85f49af77": {
-     "title": "Opsætning og tilslutning",
-     "id": "09500b0a-89e5-4475-b712-5ff85f49af77",
+    "bf955742-3ba2-4b88-a8d0-e9126053ac79": {
+     "title": "Opsætning og installation",
+     "id": "bf955742-3ba2-4b88-a8d0-e9126053ac79",
      "references": [
       "eb047c71-ca01-45ee-bf05-d4d1baf5b25e",
       "31fe6b7d-dcc8-4502-a9ee-eb3822ed10a6",
       "1a53da21-7498-46a2-9c2d-b48d65b635df"
      ]
+    },
+    "e9585aea-72ef-46ad-a673-0f0cba2d985a": {
+     "title": "Lydkvalitet",
+     "id": "e9585aea-72ef-46ad-a673-0f0cba2d985a",
+     "references": [
+      "eb047c71-ca01-45ee-bf05-d4d1baf5b25e",
+      "712802ef-ce1f-4625-ad51-73c6f145b72c",
+      "221af4de-c6d8-4b8b-ac2e-d89b5b0be0cf"
+     ]
+    },
+    "bcd94b19-3f5f-48e6-8008-fee54fcfaf1d": {
+     "title": "Lydforsinkelse",
+     "id": "bcd94b19-3f5f-48e6-8008-fee54fcfaf1d",
+     "references": [
+      "eb047c71-ca01-45ee-bf05-d4d1baf5b25e",
+      "31fe6b7d-dcc8-4502-a9ee-eb3822ed10a6"
+     ]
+    },
+    "fb2fca8b-6aff-4584-8b28-0bcc19e1f221": {
+     "title": "Størrelse og design",
+     "id": "fb2fca8b-6aff-4584-8b28-0bcc19e1f221",
+     "references": [
+      "db6e011f-247f-4e9d-bcd4-b9fb7a3c6210",
+      "712802ef-ce1f-4625-ad51-73c6f145b72c"
+     ]
     }
    },
-   "rating": 4.90909090909091,
-   "count": 22,
+   "rating": 4.8695652173913,
+   "count": 23,
    "reviewCount": 12,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
-    "4": 2,
+    "4": 3,
     "5": 20
    }
   },

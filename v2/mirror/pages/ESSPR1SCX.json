@@ -166,7 +166,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 22537,
+     "availableQuantity": 22004,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -211,41 +211,55 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSENTIALS Prime betragtes generelt som et solidt og vellavet højttalerkabel, der leverer ren, detaljeret og behagelig lyd. Mange fremhæver forbedringer i diskant, bas, detaljer og stereoperspektiv, og kablet er samtidig fleksibelt og nemt at føre og montere. En mindre del af anmeldelserne sætter spørgsmålstegn ved, om den hørbare forbedring retfærdiggør den relativt høje pris, mens enkelte finder polaritetsmarkeringen eller pasformen i terminalerne upraktisk.",
+   "summary": "ESSPR1SCX roses bredt som et velbygget og pålideligt højttalerkabel, der er nemt at montere og føre. Kablet leverer ren, detaljeret, kraftfuld og medrivende lyd, og flere anmeldelser fremhæver klarere diskant, kraftigere bas og et større stereoperspektiv. Pris-kvalitetsforholdet vurderes generelt som godt, selv om nogle lyttere ikke hører forskel fra billigere kabler, og flere synes, at prisen er høj.",
    "headlines": {
-    "clearer, more detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en ren, dynamisk og mere detaljeret gengivelse med forbedringer i diskant, bas, stereoperspektiv og fine musikalske detaljer.",
-     "simpleTitle": "Klarere og mere detaljeret lyd",
+    "clean, detailed and distortion-free sound": {
+     "sentimentAnalysis": "Kablet forbindes gentagne gange med ren, detaljeret, kvalitetspræget og støjfri gengivelse.",
+     "simpleTitle": "Ren, detaljeret og forvrængningsfri lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "55787f2d-07b0-44a7-b446-f715fc1d6dad"
+     "key": "clean-sound",
+     "groupId": "0a817213-bca9-4679-a853-e7df34e70c09"
     },
-    "solid build quality": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som kvalitetsfuldt, robust, flot og pålideligt til hi-fi-anlæg.",
-     "simpleTitle": "Solid byggekvalitet",
+    "flexible and easy to route": {
+     "sentimentAnalysis": "Anmeldelserne roser kablets fleksibilitet, nemme afisolering og praktiske føring omkring møbler og gennem kabelkanaler.",
+     "simpleTitle": "Fleksibelt og nemt at føre",
      "bias": "positive",
-     "key": "quality",
-     "groupId": "b0feeee0-d550-4f4d-8f8b-e05090c34cd3"
+     "key": "easy-installation",
+     "groupId": "13254fde-a533-422f-8002-5775848f0a62"
     },
-    "easy to route and install": {
-     "sentimentAnalysis": "Fleksibilitet, nem afisolering, enkel montering og diskret kabelføring nævnes gentagne gange som praktiske fordele.",
-     "simpleTitle": "Nem at føre og montere",
+    "clearer highs, stronger lows and a larger stereo image": {
+     "sentimentAnalysis": "Anmeldelserne beskriver hørbare forbedringer i diskant, bas, detaljegengivelse og stereoperspektiv.",
+     "simpleTitle": "Klarere diskanttoner, kraftigere bas og et større stereobillede",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "35ce5b0c-ffcb-481b-95d8-cc9ffb74aee5"
+     "key": "sound-detail",
+     "groupId": "0a817213-bca9-4679-a853-e7df34e70c09"
     },
-    "price feels high": {
-     "sentimentAnalysis": "Flere anmeldelser synes, at kablet er dyrt, eller kan ikke høre en tydelig fordel i forhold til billigere alternativer.",
-     "simpleTitle": "Prisen føles høj",
+    "price is good for the performance": {
+     "sentimentAnalysis": "Flere anmeldelser betragter kablet som en værdifuld opgradering med høj ydelse i forhold til prisen.",
+     "simpleTitle": "God pris i forhold til ydelsen",
+     "bias": "positive",
+     "key": "good-value",
+     "groupId": "485a8aed-a354-4332-bef6-c8324261d080"
+    },
+    "some listeners hear little improvement over basic cable": {
+     "sentimentAnalysis": "En tilbagevendende minoritetsopfattelse er, at hørbare fordele i forhold til billigere eller almindelige kabler er usikre eller fraværende.",
+     "simpleTitle": "Nogle lyttere hører kun lille forskel fra standardkabler",
      "bias": "negative",
-     "key": "price",
-     "groupId": "e08e7e69-3d5f-4b7f-9c2b-fc89fe878cc6"
+     "key": "limited-audible-difference",
+     "groupId": "485a8aed-a354-4332-bef6-c8324261d080"
+    },
+    "price can feel high": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver kablet som dyrt, selv om kvalitet eller ydelse anerkendes.",
+     "simpleTitle": "Prisen kan føles høj",
+     "bias": "negative",
+     "key": "expensive",
+     "groupId": "485a8aed-a354-4332-bef6-c8324261d080"
     }
    },
    "grouping": {
-    "55787f2d-07b0-44a7-b446-f715fc1d6dad": {
+    "0a817213-bca9-4679-a853-e7df34e70c09": {
      "title": "Lydkvalitet",
-     "id": "55787f2d-07b0-44a7-b446-f715fc1d6dad",
+     "id": "0a817213-bca9-4679-a853-e7df34e70c09",
      "references": [
       "e0284670-4dc8-4c08-944a-b7e742edfd2d",
       "4b2b04ee-46a6-4d4d-ae7e-490dbead4d76",
@@ -275,99 +289,59 @@
       "3d3fcf9a-8bd8-44d6-99c6-f497005c7eef",
       "87c98fff-54f2-4493-9462-6f91c09e2d8f",
       "c31cce81-b5a9-4e09-a302-1de3b49538e7",
-      "e8d8f89a-3df2-4102-8619-afb45dda7583",
-      "1b6ce997-86cb-4f9c-b932-7b522c78e138"
+      "e8d8f89a-3df2-4102-8619-afb45dda7583"
      ]
     },
-    "b0feeee0-d550-4f4d-8f8b-e05090c34cd3": {
-     "title": "Byggekvalitet og værdi",
-     "id": "b0feeee0-d550-4f4d-8f8b-e05090c34cd3",
-     "references": [
-      "ec431eb8-e88d-467a-bd80-19a5fec2b4ec",
-      "4c84f1c9-a427-4122-aae0-25d2262e650c",
-      "bcac7ab9-b6ac-4deb-af33-88185a75f288",
-      "7941d2d5-c037-4442-976c-c128a7bc6d0d",
-      "7a00f815-f3a4-4e4c-a15b-4c7e4a0070e7",
-      "fa0fea73-565d-4bce-9360-e0e0f591d47a",
-      "7a00f815-f3a4-4e4c-a15b-4c7e4a0070e7",
-      "7171a048-d2e8-4080-a7dd-1b0bb84dab51",
-      "7a00f815-f3a4-4e4c-a15b-4c7e4a0070e7",
-      "fa61ca69-c9fa-48c9-9ce5-78ed8c6a5294",
-      "6a1f636a-4f7f-46e4-bfaf-fd8b42c3fe1b",
-      "2662e532-fd8f-4edd-a6cd-77811fed178f",
-      "1f9abb71-cbaf-4aac-948d-8b962ec0f4f8",
-      "9b26da04-42a3-4e50-940a-450f9b040c14",
-      "f8dce666-dbbb-4066-9947-92d2510f8ef8",
-      "d3bfccb4-d36d-4b38-9b22-fc7ac1b6b55e",
-      "d0347a60-1a5e-4ad1-a072-74c202b7901f",
-      "9e574731-eecd-4308-8f74-ec8ff9ef50aa",
-      "3ef3ff74-f34b-412d-9237-817886c8ce45",
-      "6426a466-c934-4fff-954c-0e58d9c3245e",
-      "9dec44e5-aea0-4ae1-a0b9-5a88fdce93e9",
-      "01e212ac-b5bf-483c-bd1c-506b5b101bf1",
-      "8aa73530-aaa7-4fe0-9288-f015208bad9d",
-      "7a584846-1b85-4102-a7ed-1050c6dff647",
-      "00bc0119-6d61-4de6-a904-39363ad013db",
-      "2a4b3b68-7d40-40dc-8f16-ff9ab086a684",
-      "dcd06ef2-3a33-4639-b234-0a09481ad480"
-     ]
-    },
-    "35ce5b0c-ffcb-481b-95d8-cc9ffb74aee5": {
-     "title": "Montering og håndtering",
-     "id": "35ce5b0c-ffcb-481b-95d8-cc9ffb74aee5",
-     "references": [
-      "eb3eaf14-32d4-450a-880f-deff0a4a1a94",
-      "a7c2645d-ef15-484f-827e-001fc04b2921",
-      "a2978a7d-6ebe-48dd-92a6-278e256cc0ec",
-      "a9f9fe14-446a-491d-8a8b-6873f7f70fa8",
-      "b86387d0-fc93-4d06-a534-d5720063bd69",
-      "f15a2f88-26e8-486d-b57a-9cfaf7dd351d",
-      "bd541d9c-21d3-4c23-9b98-4131a8d3682f",
-      "b732fbf1-cb6e-4528-bfc7-b830e03ca913",
-      "bad32282-312c-46b8-b907-b7a7c9092934",
-      "84ab13da-cdbd-4f13-b2f3-314f6b54945d",
-      "8aecb5aa-2454-4cda-8fe0-1ab0e7782ad0",
-      "c31cce81-b5a9-4e09-a302-1de3b49538e7",
-      "a280fdb5-abd0-4411-831b-e5dfb7fce83c",
-      "d0757c4a-d445-4b89-ab33-c2490852830e",
-      "fcf5bf95-9bff-44ac-9ae6-56ffa5990c66",
-      "29acf049-054b-428e-9267-4eeaedf50dec",
-      "7aa31fae-bc1f-4877-a437-aa0e14c2e2b2",
-      "afa289cc-2d6a-4533-81d9-7439adba4188",
-      "7e539a45-3976-43e3-af91-34fb8f3daaea",
-      "83390649-9af7-4c33-8f9c-c4d110ab48f0",
-      "be748636-5ac3-4982-966b-bc52674400fb"
-     ]
-    },
-    "e08e7e69-3d5f-4b7f-9c2b-fc89fe878cc6": {
-     "title": "Pris",
-     "id": "e08e7e69-3d5f-4b7f-9c2b-fc89fe878cc6",
+    "485a8aed-a354-4332-bef6-c8324261d080": {
+     "title": "Pris og værdi",
+     "id": "485a8aed-a354-4332-bef6-c8324261d080",
      "references": [
       "e935e9b8-6bff-4d66-9da4-c3c3227f84e1",
       "eb3eaf14-32d4-450a-880f-deff0a4a1a94",
-      "76618c37-63f0-4033-8594-679f123233fa",
       "1f9abb71-cbaf-4aac-948d-8b962ec0f4f8",
+      "76618c37-63f0-4033-8594-679f123233fa",
+      "cd860cb8-f0f8-49ca-9dd1-503214766380",
       "9c6f3fc8-de31-460c-b0fd-a84be0892764",
       "326571ee-b59a-42be-bb36-de3309f2b214",
-      "52a20899-571e-45d1-9fda-57d98e8bf9d3",
-      "23a60c4a-2e70-4439-9689-7f8bf37f581d",
       "3ef3ff74-f34b-412d-9237-817886c8ce45",
       "9dec44e5-aea0-4ae1-a0b9-5a88fdce93e9",
+      "23a60c4a-2e70-4439-9689-7f8bf37f581d",
+      "313cc7ef-4821-43e9-b0a3-3459e5b8f6df",
+      "8aecb5aa-2454-4cda-8fe0-1ab0e7782ad0",
       "8aa73530-aaa7-4fe0-9288-f015208bad9d",
       "d0757c4a-d445-4b89-ab33-c2490852830e",
       "be748636-5ac3-4982-966b-bc52674400fb"
      ]
+    },
+    "13254fde-a533-422f-8002-5775848f0a62": {
+     "title": "Montering og håndtering",
+     "id": "13254fde-a533-422f-8002-5775848f0a62",
+     "references": [
+      "eb3eaf14-32d4-450a-880f-deff0a4a1a94",
+      "a2978a7d-6ebe-48dd-92a6-278e256cc0ec",
+      "a9f9fe14-446a-491d-8a8b-6873f7f70fa8",
+      "b732fbf1-cb6e-4528-bfc7-b830e03ca913",
+      "f15a2f88-26e8-486d-b57a-9cfaf7dd351d",
+      "bad32282-312c-46b8-b907-b7a7c9092934",
+      "bd541d9c-21d3-4c23-9b98-4131a8d3682f",
+      "29acf049-054b-428e-9267-4eeaedf50dec",
+      "84ab13da-cdbd-4f13-b2f3-314f6b54945d",
+      "c31cce81-b5a9-4e09-a302-1de3b49538e7",
+      "fcf5bf95-9bff-44ac-9ae6-56ffa5990c66",
+      "a280fdb5-abd0-4411-831b-e5dfb7fce83c",
+      "afa289cc-2d6a-4533-81d9-7439adba4188"
+     ]
     }
    },
-   "rating": 4.75308641975309,
-   "count": 567,
-   "reviewCount": 140,
+   "rating": 4.75130434782609,
+   "count": 575,
+   "reviewCount": 142,
    "distribution": {
     "1": 1,
     "2": 2,
-    "3": 20,
-    "4": 90,
-    "5": 454
+    "3": 21,
+    "4": 91,
+    "5": 460
    }
   },
   "brandName": "Essentials",
