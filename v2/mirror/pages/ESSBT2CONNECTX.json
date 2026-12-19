@@ -16,7 +16,7 @@
  "hp": {
   "spec": {
    "Lydudgang": "Optisk, Analog RCA",
-   "Trådløs overførsel": "Bluetooth-indgang, Bluetooth-udgang",
+   "Trådløs overførsel": "Bluetooth-indgang",
    "Fra beskrivelsen": "Udgange: L/R (forgyldt RCA), optisk digital"
   },
   "gallery": [
@@ -63,7 +63,7 @@
      },
      {
       "term": "Trådløs overførsel",
-      "value": "Bluetooth-indgang, Bluetooth-udgang"
+      "value": "Bluetooth-indgang"
      }
     ]
    },
@@ -154,8 +154,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 1110,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 1027,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -204,34 +204,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSBT2CONNECTX leverer en varm, klar og fyldig lyd og bringer moderne Bluetooth-streaming til ældre forstærkere og stereoanlæg. Installation og daglig betjening føles bemærkelsesværdigt enkel med hurtige, stabile forbindelser og problemfrit skift mellem enheder. En kompakt og særdeles tilfredsstillende opgradering til bekvem og medrivende lytning.",
+   "summary": "ESSBT2CONNECTX leverer varm, klar og fyldig lyd og giver ældre forstærkere og stereoanlæg moderne Bluetooth-streaming. Hurtig parring, enkel installation og stabil drift gør den kompakte receiver særdeles praktisk. Enkelte forbehold gælder lavt output, et kort kabel, begrænset automatisk tilslutning og lejlighedsvise kompatibilitetsudfordringer, men helhedsindtrykket er begejstret og giver fremragende værdi for pengene.",
    "headlines": {
-    "warm, clear and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som god, fremragende og af høj kvalitet samt som en klar forbedring af musikoplevelsen.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd",
+    "clear, detailed and enjoyable sound": {
+     "sentimentAnalysis": "Det dominerende indtryk er varm, klar og behagelig lyd, også med ældre forstærkere og stereoanlæg.",
+     "simpleTitle": "Klar, detaljeret og behagelig lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "537e4425-671a-4f1c-9d3d-e1dc6d022b00"
+     "key": "sound_quality",
+     "groupId": "b69d82f0-a10a-4658-9d62-4c8663de7c53"
     },
-    "easy installation and operation": {
-     "sentimentAnalysis": "Anmeldelserne roser gentagne gange den ligetil opsætning, de enkle betjeningsmuligheder og den hurtige overgang til afspilning.",
-     "simpleTitle": "Nem installation og betjening",
+    "simple installation and operation": {
+     "sentimentAnalysis": "Installation og daglig betjening beskrives gentagne gange som hurtig, enkel og praktisk.",
+     "simpleTitle": "Enkel installation og betjening",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "b71cf65a-dd75-4091-92d4-9b6893f23a09"
+     "key": "setup_ease",
+     "groupId": "4f830208-09c6-4f10-a908-f8e1e1dd972a"
     },
-    "fast and stable connections": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver hurtig parring, stabil drift og problemfrit skift mellem tilsluttede enheder.",
-     "simpleTitle": "Hurtige og stabile forbindelser",
+    "fast, stable connections": {
+     "sentimentAnalysis": "Forbindelserne er generelt hurtige, stabile og nemme at skifte mellem enheder.",
+     "simpleTitle": "Hurtige, stabile forbindelser",
      "bias": "positive",
      "key": "connectivity",
-     "groupId": "81d812bc-a6a8-4208-88f8-83994a718b93"
+     "groupId": "f812f155-8236-4b45-a948-0e4ddf1da764"
+    },
+    "sound depends on the source and setup": {
+     "sentimentAnalysis": "En mindretalsopfattelse forbinder svagere stereobillede eller utilfredsstillende lyd med kilden, eksternt udstyr eller den samlede opsætning.",
+     "simpleTitle": "Lyden afhænger af kilde og opsætning",
+     "bias": "meh",
+     "key": "sound_quality",
+     "groupId": "b69d82f0-a10a-4658-9d62-4c8663de7c53"
+    },
+    "automatic reconnection could be better": {
+     "sentimentAnalysis": "Den automatiske forbindelsesfunktion er ikke helt problemfri, og nogle opsætninger kræver ekstra indsats.",
+     "simpleTitle": "Automatisk genforbindelse kunne være bedre",
+     "bias": "negative",
+     "key": "connectivity",
+     "groupId": "f812f155-8236-4b45-a948-0e4ddf1da764"
     }
    },
    "grouping": {
-    "537e4425-671a-4f1c-9d3d-e1dc6d022b00": {
+    "b69d82f0-a10a-4658-9d62-4c8663de7c53": {
      "title": "Lydkvalitet",
-     "id": "537e4425-671a-4f1c-9d3d-e1dc6d022b00",
+     "id": "b69d82f0-a10a-4658-9d62-4c8663de7c53",
      "references": [
       "411cdd5e-0327-4cb5-91f0-fa9abdf61924",
       "153268dd-dae1-43d3-ab38-c43c1c5a7c0c",
@@ -243,6 +257,7 @@
       "03d19e43-4309-4ea1-be0b-393e5841f764",
       "82ba411c-4fb8-4a0d-bd86-970c64d88fc9",
       "28c7ccb0-f835-46d7-861b-fc84e7f19a3e",
+      "6126b5ab-84ce-40fa-87dc-b102985a1e72",
       "0590a64e-3a07-48a6-80d7-50aa71bc1e37",
       "f8fd6c12-c072-4401-b4ee-7ce374177b8b",
       "9713f326-8c36-4871-be0d-1f74b4b151e3",
@@ -254,9 +269,9 @@
       "6309c196-5e6c-44c4-bf84-9fd23d06e0b2"
      ]
     },
-    "b71cf65a-dd75-4091-92d4-9b6893f23a09": {
+    "4f830208-09c6-4f10-a908-f8e1e1dd972a": {
      "title": "Installation og brugervenlighed",
-     "id": "b71cf65a-dd75-4091-92d4-9b6893f23a09",
+     "id": "4f830208-09c6-4f10-a908-f8e1e1dd972a",
      "references": [
       "3389c47a-c8a5-48fe-8170-c2117568801d",
       "153268dd-dae1-43d3-ab38-c43c1c5a7c0c",
@@ -265,7 +280,6 @@
       "00841fda-5787-46c4-b48a-48796de6e487",
       "37278543-db01-4ea8-acab-f226d1428347",
       "16b3dfcc-cf55-4f5b-951f-4ed3ff3c89ae",
-      "03d19e43-4309-4ea1-be0b-393e5841f764",
       "fcbeeb17-dc92-4799-b79e-1e10977e4a4f",
       "fafcd21a-d07e-4119-bdc4-ab5570d418e9",
       "89e92aea-6b57-4563-92b0-280bffb40722",
@@ -274,29 +288,34 @@
       "f0d98cdf-7d65-4715-8ec4-9d6ec72f50e0"
      ]
     },
-    "81d812bc-a6a8-4208-88f8-83994a718b93": {
-     "title": "Forbindelse",
-     "id": "81d812bc-a6a8-4208-88f8-83994a718b93",
+    "f812f155-8236-4b45-a948-0e4ddf1da764": {
+     "title": "Tilslutning og funktionalitet",
+     "id": "f812f155-8236-4b45-a948-0e4ddf1da764",
      "references": [
       "3389c47a-c8a5-48fe-8170-c2117568801d",
-      "1ea03577-f14b-43a1-bb2c-fbd708b4eece",
-      "2575e485-4262-4464-8b79-cec8ec4f8f7a",
       "2aeb1a3c-62c2-4753-aa8c-d377fc6a2d37",
+      "2efd637d-9839-4a84-98c3-2cf9db94dafe",
+      "82ba411c-4fb8-4a0d-bd86-970c64d88fc9",
+      "16b3dfcc-cf55-4f5b-951f-4ed3ff3c89ae",
       "f8fd6c12-c072-4401-b4ee-7ce374177b8b",
+      "9713f326-8c36-4871-be0d-1f74b4b151e3",
       "d1823e6e-db4a-40fc-9d2a-b3e7d174142b",
-      "8db18a96-da5e-47d7-8555-e7794f3ec605"
+      "8db18a96-da5e-47d7-8555-e7794f3ec605",
+      "ab89da5f-4f31-4b95-9da3-78ea5660cc51",
+      "53ed0b81-3bab-4a1b-9603-8e6c7f8a5573",
+      "f63d329f-dbfe-4557-808e-90aeba7321db"
      ]
     }
    },
-   "rating": 4.76623376623377,
-   "count": 77,
-   "reviewCount": 43,
+   "rating": 4.75609756097561,
+   "count": 82,
+   "reviewCount": 45,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 1,
-    "4": 13,
-    "5": 62
+    "4": 15,
+    "5": 65
    }
   },
   "brandName": "Essentials",

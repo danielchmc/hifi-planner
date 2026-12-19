@@ -142,7 +142,7 @@
      "description": "Forventes på lager onsdag den 06. januar",
      "deliveryDate": "2027-01-06T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
+     "numberOfStoresExperience": 25,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -191,81 +191,86 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "ESSBA2BANGOX-bananstik bliver generelt opfattet som praktiske og nemme at montere, og de fungerer pålideligt i højttaleropsætninger. Solid kontakt, sikkert greb og en overordnet robust konstruktion understøtter en ren, stabil og fyldig lydforbindelse. Designet er kompakt og funktionelt, selv om enkelte hardwaredetaljer og pladsen til stive kabler kunne forbedres.",
+   "summary": "ESSBA2BANGOX leverer en varm og slagkraftig forbindelse med stabil kontakt og pålidelig ydeevne i hverdagen. Den nemme montering, robuste konstruktion og enkle, praktiske design gør tilslutning af højttalerkabler betydeligt mere bekvem. Enkelte detaljer dæmper begejstringen, blandt andet lidt besværlig montering, enkle plastikdæksler og begrænset plads ved stive kabler.",
    "headlines": {
     "easy to install and connect": {
-     "sentimentAnalysis": "Flere anmeldelser roser den enkle montering og bekvemme tilslutning.",
+     "sentimentAnalysis": "Montering og tilslutning beskrives gentagne gange som nemt og bekvemt.",
      "simpleTitle": "Nem at montere og tilslutte",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "310aac8c-716e-4a41-9f8a-a7fc639c9230"
+     "key": "easy-installation",
+     "groupId": "0d693f08-8b46-4617-ad1d-b79999aecc65"
     },
-    "secure contact and good fit": {
-     "sentimentAnalysis": "Anmeldelserne beskriver et solidt greb, pålidelig kontakt i forstærkeren og en god pasform.",
-     "simpleTitle": "Sikker kontakt og god pasform",
+    "secure contact and solid construction": {
+     "sentimentAnalysis": "Anmeldelserne roser kvaliteten, det faste greb, den gode kontakt og det robuste skruedesign.",
+     "simpleTitle": "Stabil kontakt og solid konstruktion",
      "bias": "positive",
-     "key": "contact_fit",
-     "groupId": "55347371-dbb4-4016-9bbf-b623dc18f0a8"
+     "key": "secure-contact",
+     "groupId": "91522d4b-6423-4398-88b8-536f169312ce"
     },
-    "solid, functional construction": {
-     "sentimentAnalysis": "Produktet opfattes som pænt, robust og godt udført til formålet.",
-     "simpleTitle": "Solid, funktionel konstruktion",
+    "works reliably for its purpose": {
+     "sentimentAnalysis": "Stikkene opfattes konsekvent som funktionelle og pålidelige til det tilsigtede formål.",
+     "simpleTitle": "Fungerer pålideligt til formålet",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "affcac53-b242-4a2c-ae43-c6dba8412e49"
+     "key": "reliable-function",
+     "groupId": "cc8ff29f-5b65-4df4-a88c-7231d03488ad"
+    },
+    "mounting can be awkward": {
+     "sentimentAnalysis": "Selvom opsætningen generelt er nem, gør enkelte detaljer monteringen mindre bekvem, blandt andet besværlig samling og et næsten ubrugeligt skruegevind.",
+     "simpleTitle": "Monteringen kan være besværlig",
+     "bias": "negative",
+     "key": "mounting-difficulty",
+     "groupId": "0d693f08-8b46-4617-ad1d-b79999aecc65"
     }
    },
    "grouping": {
-    "310aac8c-716e-4a41-9f8a-a7fc639c9230": {
+    "0d693f08-8b46-4617-ad1d-b79999aecc65": {
      "title": "Montering",
-     "id": "310aac8c-716e-4a41-9f8a-a7fc639c9230",
+     "id": "0d693f08-8b46-4617-ad1d-b79999aecc65",
      "references": [
       "2a578180-9531-496e-8cbc-27c1cd29c8a9",
       "b81f6996-f66d-4e1d-89f2-384b7f5f325e",
-      "4622560a-735b-4f2d-b8b4-2052766307fc",
       "a66d8b2a-c92d-490c-96ec-2bf565f23585",
       "4aa7ec21-301b-45c7-b80b-8306d0bdf1b1",
-      "fe8c345b-5e48-49c8-ad0a-a4d3ce5ab6ac",
-      "42c55bc5-2d98-4a1e-9e72-2c062ebca04b",
       "5a0f488f-cd68-4095-ae18-32172a056bea",
       "0d3571f0-187f-4f37-ab2b-52629e15bdf9",
       "a5219a12-a2d7-4f70-9878-cededd71a5ef",
-      "1d3d2b8f-d7a3-44f9-8f13-28e10e35410f"
+      "1d3d2b8f-d7a3-44f9-8f13-28e10e35410f",
+      "4622560a-735b-4f2d-b8b4-2052766307fc"
      ]
     },
-    "55347371-dbb4-4016-9bbf-b623dc18f0a8": {
-     "title": "Kontakt og pasform",
-     "id": "55347371-dbb4-4016-9bbf-b623dc18f0a8",
+    "91522d4b-6423-4398-88b8-536f169312ce": {
+     "title": "Kvalitet og kontakt",
+     "id": "91522d4b-6423-4398-88b8-536f169312ce",
      "references": [
-      "4622560a-735b-4f2d-b8b4-2052766307fc",
       "ac1a727e-767d-45f7-afbe-7a8fa13c6fcd",
       "a66d8b2a-c92d-490c-96ec-2bf565f23585",
       "d41f5398-d966-4cf1-ba49-758f9d0b33e1",
       "5a0f488f-cd68-4095-ae18-32172a056bea",
-      "dc4deb88-5220-45a6-84fe-853e19bdb625"
+      "b938216d-6420-405f-af0c-2f08c0d75e53",
+      "c4233638-4468-467a-80be-68ab9222ad48",
+      "06fba2bf-4473-4967-b7df-c4c6b125e225"
      ]
     },
-    "affcac53-b242-4a2c-ae43-c6dba8412e49": {
-     "title": "Byggekvalitet",
-     "id": "affcac53-b242-4a2c-ae43-c6dba8412e49",
+    "cc8ff29f-5b65-4df4-a88c-7231d03488ad": {
+     "title": "Funktionalitet",
+     "id": "cc8ff29f-5b65-4df4-a88c-7231d03488ad",
      "references": [
-      "b81f6996-f66d-4e1d-89f2-384b7f5f325e",
-      "a66d8b2a-c92d-490c-96ec-2bf565f23585",
-      "b938216d-6420-405f-af0c-2f08c0d75e53",
-      "06fba2bf-4473-4967-b7df-c4c6b125e225",
-      "c4233638-4468-467a-80be-68ab9222ad48"
+      "e0680cfd-11e1-4857-9ac8-df893f218089",
+      "4f544461-a43d-4650-ab0e-e78489d93af8",
+      "9fdad95e-aa0b-41a1-93d5-be48a47f38bd",
+      "6710e0f3-5c2b-4fcb-939c-20726cb1ee19"
      ]
     }
    },
-   "rating": 4.80769230769231,
-   "count": 78,
-   "reviewCount": 30,
+   "rating": 4.82352941176471,
+   "count": 85,
+   "reviewCount": 32,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 3,
     "4": 9,
-    "5": 66
+    "5": 73
    }
   },
   "brandName": "Essentials",

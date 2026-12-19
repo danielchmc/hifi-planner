@@ -21,7 +21,7 @@
   "gallery": [
    "23e3c462-d1e5-47f8-b256-5e808e518326"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 89,
@@ -147,12 +147,11 @@
      "productCode": "DL103"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 30. januar",
+     "deliveryDate": "2027-01-30T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -167,17 +166,13 @@
      {
       "sku": "ESSTTVINYLKIT100",
       "priceDetails": {
-       "price": 249,
-       "priceFormatted": "249,-",
-       "priceBefore": 299,
-       "priceBeforeFormatted": "299,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 299,
+       "priceFormatted": "299,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-12T22:59:00Z",
-       "unitPrice": 249,
-       "unitPriceBefore": 299
+       "unitPrice": 299,
+       "unitPriceBefore": 249
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -221,40 +216,47 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DL103X får stor ros som en varm, naturlig og meget detaljeret MC-pickup med punchy bas og en opslugende, musikalsk gengivelse. Det fremragende forhold mellem pris og ydelse, den solide konstruktion og den alsidige musikalitet gør pickup'en særligt attraktiv. Omhyggelig matching med en kraftig tonearm og et kvalitets-RIAA-trin er vigtigt for at få den fulde, transparente og engagerende ydelse.",
+   "summary": "DL103X leverer en varm, naturlig og meget detaljeret analog lyd med punchy bas og en medrivende, ikke-trættende gengivelse. Den fremragende konstruktion og stærke pris-ydelsesforhold gør pickuppen til et overbevisende valg til mange musikgenrer. De bedste resultater opnås med en tilstrækkeligt tung tonearm og et kvalitets-RIAA-trin med passende MC-belastning.",
    "headlines": {
-    "excellent value for the price": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver DL103X som usædvanligt prisvenlig med en ydelse og konstruktion, der overgår forventningerne til prisen.",
+    "outstanding value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver pickuppen som usædvanligt velbygget og lydmæssigt stærk til prisen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "excellent-value",
-     "groupId": "09b4b4d8-349e-4646-9450-1a1db8b9aad4"
+     "key": "strong-value",
+     "groupId": "00e643a6-624f-4595-a710-7f2e121e6b22"
     },
-    "warm, natural and highly detailed sound": {
-     "sentimentAnalysis": "Pickup'en roses for at kombinere varme og naturlig musikalitet med høj detaljegrad uden at lyde skarpt.",
-     "simpleTitle": "Varm, naturlig og meget detaljeret lyd",
+    "warm, detailed and natural sound": {
+     "sentimentAnalysis": "Pickuppen kombinerer varme og naturlig musikalitet med høj detaljegengivelse uden skarphed.",
+     "simpleTitle": "Varm, detaljeret og naturlig lyd",
      "bias": "positive",
-     "key": "warm-natural-detail",
-     "groupId": "0a1ebda9-597d-412c-afde-4cbe1314d000"
+     "key": "warm-detailed-sound",
+     "groupId": "94851751-ba49-4f5b-836d-8b56c6f9ecf6"
+    },
+    "excellent sound across music styles": {
+     "sentimentAnalysis": "Gengivelsen beskrives som fremragende, egner sig til forskellig musik og imponerer konsekvent i komplette anlæg.",
+     "simpleTitle": "Fremragende lyd til mange musikgenrer",
+     "bias": "positive",
+     "key": "versatile-sound",
+     "groupId": "94851751-ba49-4f5b-836d-8b56c6f9ecf6"
     }
    },
    "grouping": {
-    "0a1ebda9-597d-412c-afde-4cbe1314d000": {
+    "94851751-ba49-4f5b-836d-8b56c6f9ecf6": {
      "title": "Lydkvalitet",
-     "id": "0a1ebda9-597d-412c-afde-4cbe1314d000",
+     "id": "94851751-ba49-4f5b-836d-8b56c6f9ecf6",
      "references": [
       "2a1b90eb-f438-4ca5-8116-5025da0b875b",
       "18837a3a-cdb2-4ae1-86f0-cb1d5135d53a",
       "04bfe907-cb63-41ce-8c42-b1c1c5ea3d5f",
+      "c635ff65-85ca-4117-93da-1951f0894f04",
       "2e190d24-4030-47f1-be9d-95900c1f9989",
       "e73b7de5-575a-4a7b-9c8e-c4985ba25c43",
-      "a4a689cb-8d71-4175-91e9-970608dfb70c",
-      "c635ff65-85ca-4117-93da-1951f0894f04"
+      "a4a689cb-8d71-4175-91e9-970608dfb70c"
      ]
     },
-    "09b4b4d8-349e-4646-9450-1a1db8b9aad4": {
-     "title": "Pris-ydelse",
-     "id": "09b4b4d8-349e-4646-9450-1a1db8b9aad4",
+    "00e643a6-624f-4595-a710-7f2e121e6b22": {
+     "title": "Pris-ydelsesforhold",
+     "id": "00e643a6-624f-4595-a710-7f2e121e6b22",
      "references": [
       "2a1b90eb-f438-4ca5-8116-5025da0b875b",
       "04bfe907-cb63-41ce-8c42-b1c1c5ea3d5f",

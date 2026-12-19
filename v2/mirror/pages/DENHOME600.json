@@ -28,7 +28,7 @@
    "f0691982-122a-42fb-843d-da1e29f5cedb",
    "da3ac584-3b2e-4103-9954-a4502b37ed0a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 277898,
@@ -65,6 +65,15 @@
    "isOutlet": "false"
   },
   "techSpecs": [
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Trådløs højtaler \nFinish i tekstil med metalfod \n2.1.2 kanals Dolby Atmos signalbehandling med Bass Boost\nSound Master Tuned\nIndbygget HEOS multirum, Bluetooth, AirPlay og Spotify Connect\nFjernkontrol via gratis HEOS app \nTouchknapper til grundlæggende betjening og 3 personlige forvalg (internetradio/lydkilde) \nTonekontroller og EQ til valgt placering via HEOS app\nKlar til stemmestyring via Amazon Alexa og Apple Siri (indbygget mikrofon kan afbrydes)* \n2 styk Home 600 kan parres som højre og venstre kanal i stereo-opsætning\nAuto-tænd (fra netværk-standby) \n8 indbyggede Klasse D-forstærkere, samlet effekt 170 watt (målemetode ikke angivet) \nBestykning: 2 x 6,5” bas, 2 x 2,5” fuldtone (front), 2 x 2,5” fuldtone (opadvendt Dolby Atmos), 2 x 20 mm diskant\nUnderstøtter streaming af musik lagret lokalt på iOS (iTunes) og Android\nLydformater: MP3, AAC, ALAC, WMA,WAV, FLAC/FLAC HD, DSD (2,8/5,6MHz) \nDual-band trådløst wi-fi 802.11 a/b/g/n/ac/ax (2,4GHz / 5GHz / 6GHz)\nMaksimal opløsning: 24-bit/192 kHz \nTilslutninger: analog audio-in (stereo minijack), USB-lagermedier \nValgfri stand-by: 2,3 watt (netværk standby), 0,3 watt (dvale) \n* Understøttelse af stemmestyring på dit lokale sprog afhænger af, hvad den enkelte tjeneste tilbyder. "
+     }
+    ]
+   },
    {
     "index": 9,
     "title": "Tilslutninger",
@@ -138,15 +147,6 @@
     ]
    },
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Trådløs højtaler \nFinish i tekstil med metalfod \n2.1.2 kanals Dolby Atmos signalbehandling med Bass Boost\nSound Master Tuned\nIndbygget HEOS multirum, Bluetooth, AirPlay og Spotify Connect\nFjernkontrol via gratis HEOS app \nTouchknapper til grundlæggende betjening og 3 personlige forvalg (internetradio/lydkilde) \nTonekontroller og EQ til valgt placering via HEOS app\nKlar til stemmestyring via Amazon Alexa og Apple Siri (indbygget mikrofon kan afbrydes)* \n2 styk Home 600 kan parres som højre og venstre kanal i stereo-opsætning\nAuto-tænd (fra netværk-standby) \n8 indbyggede Klasse D-forstærkere, samlet effekt 170 watt (målemetode ikke angivet) \nBestykning: 2 x 6,5” bas, 2 x 2,5” fuldtone (front), 2 x 2,5” fuldtone (opadvendt Dolby Atmos), 2 x 20 mm diskant\nUnderstøtter streaming af musik lagret lokalt på iOS (iTunes) og Android\nLydformater: MP3, AAC, ALAC, WMA,WAV, FLAC/FLAC HD, DSD (2,8/5,6MHz) \nDual-band trådløst wi-fi 802.11 a/b/g/n/ac/ax (2,4GHz / 5GHz / 6GHz)\nMaksimal opløsning: 24-bit/192 kHz \nTilslutninger: analog audio-in (stereo minijack), USB-lagermedier \nValgfri stand-by: 2,3 watt (netværk standby), 0,3 watt (dvale) \n* Understøttelse af stemmestyring på dit lokale sprog afhænger af, hvad den enkelte tjeneste tilbyder. "
-     }
-    ]
-   },
-   {
     "index": 10,
     "title": "Ydelse",
     "content": [
@@ -193,6 +193,12 @@
    "text": "Se alt fra kategorien: Trådløs / Bluetooth højtaler",
    "url": "/hojtalere/bluetooth-tradlos-hojtaler/",
    "id": 69679
+  },
+  "stockItemAlternative": {
+   "save": "400,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=DENHOME600",
+   "availableQuantity": 1,
+   "lowestPrice": "5.099,-"
   },
   "variants": [
    {
@@ -250,7 +256,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 55,
+     "availableQuantity": 46,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -330,11 +336,12 @@
      "productCode": "DENHOME600SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 19. december",
-     "deliveryDate": "2026-12-19T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 12,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -497,73 +504,82 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOME600 leverer varm, kraftfuld og medrivende lyd med imponerende klarhed, dybde og bredde i rummet. Streaming giver bekvem musikglæde i hverdagen, mens et stereosæt kan skabe en endnu bredere og mindre trættende gengivelse. Appen og den trådløse software virker mindre gennemarbejdet end den fremragende lyd, med lejlighedsvise forbindelsesproblemer og en upålidelig equalizer.",
+   "summary": "DENHOME600 leverer en varm, fyldig og medrivende lyd med imponerende rumfornemmelse, dyb bas og stærk ydelse selv som enkelt højttaler. Stereoparring giver en bredere, fyldigere og mindre trættende lytteoplevelse, mens streaming og betjening på selve enheden giver god bekvemmelighed. Det stilfulde design og den nemme udvidelse gør produktet endnu mere attraktivt, selv om appens brugervenlighed, forbindelsesstabilitet og lejlighedsvise lydvariationer ikke er fejlfri.",
    "headlines": {
     "rich, spacious and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den fremragende, basrige lyd, den brede rumgengivelse og den ekstra dybde.",
+     "sentimentAnalysis": "Lyden roses gentagne gange som autentisk, fremragende, basrig, dyb og meget behagelig.",
      "simpleTitle": "Fyldig, rummelig og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "696d6407-4d47-4fff-9cbd-158523875593"
+     "key": "sound",
+     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
     },
-    "app and wireless connections can be unreliable": {
-     "sentimentAnalysis": "Flere anmeldelser nævner en besværlig app, forbindelsesudfald, ustabil Bluetooth og en equalizer, der ikke virker.",
-     "simpleTitle": "App og trådløse forbindelser kan være ustabile",
+    "wide, immersive soundstage": {
+     "sentimentAnalysis": "Stereoparring og enkelt højttaler roses for et bredt, dybt og mindre trættende lyttebillede.",
+     "simpleTitle": "Bredt og medrivende lydbillede",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
+    },
+    "app and connections can be unreliable": {
+     "sentimentAnalysis": "Anmeldelserne nævner vanskelig appkontakt, en equalizer der ikke virker, uklar navigation, udfald og ustabil Bluetooth-søgning.",
+     "simpleTitle": "App og forbindelser kan være ustabile",
      "bias": "negative",
      "key": "app_connectivity",
-     "groupId": "53100979-cbec-45f1-9d96-db26e9c779ef"
+     "groupId": "0dc96783-a2bc-451b-a32d-70aba31d310e"
     },
-    "stereo pairing broadens the sound": {
-     "sentimentAnalysis": "To højttalere giver ifølge anmeldelserne fyldigere, bredere stereolyd og mere afslappet lytning.",
-     "simpleTitle": "Stereopar giver bredere lyd",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "696d6407-4d47-4fff-9cbd-158523875593"
+    "bass can fall short": {
+     "sentimentAnalysis": "I nogle situationer mangler der bastryk, eller enkelte numre lyder ubalancerede.",
+     "simpleTitle": "Bassen kan være for svag",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
     },
-    "streaming is convenient": {
-     "sentimentAnalysis": "Anmeldelserne beskriver streaming via HEOS og AirPlay som problemfri og bekvem.",
-     "simpleTitle": "Streaming er bekvemt",
+    "streaming works conveniently": {
+     "sentimentAnalysis": "HEOS, AirPlay og generel streaming beskrives som problemfri og bekvem.",
+     "simpleTitle": "Streaming fungerer bekvemt",
      "bias": "positive",
      "key": "app_connectivity",
-     "groupId": "53100979-cbec-45f1-9d96-db26e9c779ef"
+     "groupId": "0dc96783-a2bc-451b-a32d-70aba31d310e"
     },
     "attractive design": {
-     "sentimentAnalysis": "Anmeldelserne roser det flotte udseende og design.",
+     "sentimentAnalysis": "Højttalerens udseende roses konsekvent.",
      "simpleTitle": "Flot design",
      "bias": "positive",
      "key": "design",
-     "groupId": "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e"
+     "groupId": "0eafa2db-c68e-4c7c-a853-4efc4eff0095"
     }
    },
    "grouping": {
-    "696d6407-4d47-4fff-9cbd-158523875593": {
+    "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae": {
      "title": "Lydkvalitet",
-     "id": "696d6407-4d47-4fff-9cbd-158523875593",
+     "id": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae",
      "references": [
+      "d200624c-b2bc-49a0-8b34-ea8e9c305364",
       "6ad3b4aa-c947-480e-9b34-8ea6d9238dde",
       "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
+      "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "68647763-a191-4efd-bd77-9a244d01c305",
       "00d8a7ac-c25f-4695-8fe9-6054adf1db79",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
+      "d73e2396-e208-4034-bc79-d584f0f0565c",
       "44fe5ce7-b39c-486f-a647-74025e3e1a52"
      ]
     },
-    "53100979-cbec-45f1-9d96-db26e9c779ef": {
+    "0dc96783-a2bc-451b-a32d-70aba31d310e": {
      "title": "App og forbindelse",
-     "id": "53100979-cbec-45f1-9d96-db26e9c779ef",
+     "id": "0dc96783-a2bc-451b-a32d-70aba31d310e",
      "references": [
-      "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
       "d73e2396-e208-4034-bc79-d584f0f0565c"
      ]
     },
-    "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e": {
+    "0eafa2db-c68e-4c7c-a853-4efc4eff0095": {
      "title": "Design",
-     "id": "ddd1dd7d-bf04-4d18-9ab9-2d857a31969e",
+     "id": "0eafa2db-c68e-4c7c-a853-4efc4eff0095",
      "references": [
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61"

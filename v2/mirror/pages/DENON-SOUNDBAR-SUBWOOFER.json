@@ -150,7 +150,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 69,
+        "availableQuantity": 62,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.899,-",
@@ -182,7 +182,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 31,
+        "availableQuantity": 19,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.299,-",
@@ -192,7 +192,82 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "DENHOMESOUNDBAR550"
+     "parentProductCode": "DENHOMESOUNDBAR550",
+     "reviews": {
+      "summary": "DENHOMESOUNDBAR550 leverer varm, kraftfuld og omsluttende lyd, der tydeligt forbedrer tv-lyden, med særligt klare dialoger og stærk ydelse i forhold til størrelsen. Nem opsætning, fleksible tilslutningsmuligheder og understøttelse af Dolby Atmos og 5.1 gør soundbaren alsidig til tv, computere og musikstreaming. Problemer med netværk og grupper samt lejlighedsvise uforklarlige lydstyrkespring dæmper en ellers meget begejstret vurdering.",
+      "headlines": {
+       "clear, powerful sound that transforms TV audio": {
+        "sentimentAnalysis": "Anmelderne roser den høje, fyldige og markant forbedrede lyd, de klare dialoger og den imponerende ydelse i forhold til soundbarens størrelse.",
+        "simpleTitle": "Klar og kraftfuld lyd forbedrer tv-lyden markant",
+        "bias": "positive",
+        "key": "sound_quality",
+        "groupId": "1f9363d3-604e-4071-90ea-4acab794280d"
+       },
+       "flexible connections and immersive formats": {
+        "sentimentAnalysis": "Soundbaren understøtter vinylafspilning, streaming fra telefon, computerbrug, HDMI, Dolby Atmos og 5.1 og har dermed usædvanligt mange funktioner.",
+        "simpleTitle": "Fleksible tilslutninger og omsluttende lydformater",
+        "bias": "positive",
+        "key": "connectivity_features",
+        "groupId": "097ff0af-54d2-4a70-a4aa-650b27b4a6f0"
+       },
+       "simple setup and operation": {
+        "sentimentAnalysis": "Anmeldelserne beskriver opsætning og daglig betjening som enkel og ukompliceret.",
+        "simpleTitle": "Nem opsætning og betjening",
+        "bias": "positive",
+        "key": "ease_of_use",
+        "groupId": "5a26b362-f6f0-40c7-989d-bc0041513323"
+       },
+       "occasional network and grouping instability": {
+        "sentimentAnalysis": "Nogle anmeldelser nævner periodiske netværksudfald eller, at soundbaren fjernes fra en HEOS-højttalergruppe, når tv'et tændes.",
+        "simpleTitle": "Lejlighedsvise netværks- og gruppeproblemer",
+        "bias": "negative",
+        "key": "connectivity_features",
+        "groupId": "097ff0af-54d2-4a70-a4aa-650b27b4a6f0"
+       }
+      },
+      "grouping": {
+       "1f9363d3-604e-4071-90ea-4acab794280d": {
+        "title": "Lydkvalitet",
+        "id": "1f9363d3-604e-4071-90ea-4acab794280d",
+        "references": [
+         "661b21cc-d6ab-4283-a6e4-02fbaf48cb35",
+         "eb57936f-6acd-47ef-b3ea-f7d1529f8c1b",
+         "863619ab-b1bf-438c-a95f-e4482f3784ee",
+         "d98b5b11-375f-46a3-972d-adf4dc985b2d",
+         "e6c35cd9-3d59-45be-9f05-261c548a4091",
+         "f4a25fbe-7b50-4d9a-a3dd-feb5444d7fda"
+        ]
+       },
+       "097ff0af-54d2-4a70-a4aa-650b27b4a6f0": {
+        "title": "Tilslutningsmuligheder og funktioner",
+        "id": "097ff0af-54d2-4a70-a4aa-650b27b4a6f0",
+        "references": [
+         "661b21cc-d6ab-4283-a6e4-02fbaf48cb35",
+         "863619ab-b1bf-438c-a95f-e4482f3784ee",
+         "e6c35cd9-3d59-45be-9f05-261c548a4091",
+         "f4a25fbe-7b50-4d9a-a3dd-feb5444d7fda"
+        ]
+       },
+       "5a26b362-f6f0-40c7-989d-bc0041513323": {
+        "title": "Brugervenlighed",
+        "id": "5a26b362-f6f0-40c7-989d-bc0041513323",
+        "references": [
+         "50c8c09d-bf8d-4a5b-a23c-5b7d8d5e6ca5",
+         "f4a25fbe-7b50-4d9a-a3dd-feb5444d7fda"
+        ]
+       }
+      },
+      "rating": 4.66666666666667,
+      "count": 12,
+      "reviewCount": 9,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 4,
+       "5": 8
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
