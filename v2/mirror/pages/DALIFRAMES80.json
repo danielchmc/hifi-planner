@@ -27,7 +27,7 @@
    "aa676dbd-8796-4173-8946-06c63cddded5",
    "46761b2a-4de9-4b18-baa6-8eb492c64b56"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 124248,
@@ -109,12 +109,11 @@
      "productCode": "DALIFRAMES80WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

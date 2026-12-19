@@ -104,7 +104,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 102,
+     "availableQuantity": 98,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -241,7 +241,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 3,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -263,54 +263,53 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse ørepropper kan give en sikker og behagelig pasform med bedre forsegling, kraftigere støjisolering og en varmere, mere detaljeret lyd med mere fyldig bas. Pasform og størrelse er dog uensartede, da flere brugere oplever propperne som for store eller svære at placere korrekt. Ydelsen er imponerende, når forseglingen er rigtig, men kompatibilitets- og holdbarhedsproblemer gør oplevelsen blandet.",
+   "summary": "Disse ørepropper kan give en varm, fyldig og medrivende opgradering, hvor en tættere forsegling ofte forbedrer basdetaljer, lydisolering og ANC. Komfort og stabilitet er fremragende for mange ører, mens pasform og størrelse varierer for andre, især ved større øregange eller bestemte øretelefoner. Holdbarheden virker dog skuffende i mindst én oplevelse, men potentialet for rigere lyd og bedre støjblokering er særdeles attraktivt.",
    "headlines": {
-    "comfortable, secure fit": {
-     "sentimentAnalysis": "Flere anmeldelser roser propperne som behagelige, sikre og nemme at bruge, når de først sidder rigtigt.",
-     "simpleTitle": "Behagelig og sikker pasform",
+    "a secure, comfortable fit": {
+     "sentimentAnalysis": "Mange brugere beskriver propperne som komfortable, sikre og stabile, og nogle oplever smertefri brug over længere tid samt en næsten umærkelig pasform.",
+     "simpleTitle": "Sikker og komfortabel pasform",
      "bias": "positive",
-     "key": "fit_comfort",
-     "groupId": "cd575fd9-3c64-4264-9444-de540eecbaba"
+     "key": "fit-comfort",
+     "groupId": "8916922c-bfff-4c3b-bf8c-8bb1f76c304f"
     },
-    "improved seal and noise isolation": {
-     "sentimentAnalysis": "En god forsegling forbindes gentagne gange med mærkbart bedre ANC og passiv støjreduktion.",
-     "simpleTitle": "Bedre forsegling og støjisolering",
-     "bias": "positive",
-     "key": "noise_isolation",
-     "groupId": "252eaf51-067c-4b2b-a016-505b52256341"
-    },
-    "tips can be too large or hard to fit": {
-     "sentimentAnalysis": "Flere brugere oplever, at størrelsen er større end forventet eller svær at tilpasse til ører og øretelefoner.",
-     "simpleTitle": "Propperne kan være for store eller svære at tilpasse",
+    "sizing can be too large or inconsistent": {
+     "sentimentAnalysis": "Flere brugere oplever, at propperne er for store, svære at placere eller passer dårligt til ører eller anbefalede øretelefoner.",
+     "simpleTitle": "Størrelsen kan være for stor eller variere",
      "bias": "negative",
-     "key": "size_compatibility",
-     "groupId": "f2102638-dbf4-47cc-b608-42dda93220cc"
+     "key": "fit-comfort",
+     "groupId": "8916922c-bfff-4c3b-bf8c-8bb1f76c304f"
+    },
+    "stronger isolation and ANC": {
+     "sentimentAnalysis": "Flere brugere roser propperne for at lukke mere lyd ude og gøre ANC markant mere effektiv.",
+     "simpleTitle": "Bedre isolering og ANC",
+     "bias": "positive",
+     "key": "noise-isolation",
+     "groupId": "8abfb8ed-698d-4a42-9d0a-08841b3a2dfd"
     },
     "richer, more detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver hørbare forbedringer i den samlede gengivelse, basdetaljer og den lydkvalitet, som forseglingen giver.",
+     "sentimentAnalysis": "Brugere oplever forbedret lyd, en bedre forsegling og især mere detaljerede lave frekvenser.",
      "simpleTitle": "Fyldigere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "742a221e-a2c9-491a-84fb-d9eaf67cee2b"
+     "key": "sound-quality",
+     "groupId": "5ce42879-4b8f-484f-897e-29da492657ed"
     },
-    "noise cancelling may fail with some setups": {
-     "sentimentAnalysis": "Nogle kombinationer af ørepropper og øretelefoner giver ikke den forventede forbedring af ANC.",
-     "simpleTitle": "Støjreduktionen kan svigte med visse kombinationer",
+    "anc results are inconsistent": {
+     "sentimentAnalysis": "Nogle brugere oplever ingen forbedring af ANC eller endda dårligere isolering, når pasformen ikke er korrekt.",
+     "simpleTitle": "ANC-resultaterne varierer",
      "bias": "negative",
-     "key": "noise_isolation",
-     "groupId": "252eaf51-067c-4b2b-a016-505b52256341"
+     "key": "noise-isolation",
+     "groupId": "8abfb8ed-698d-4a42-9d0a-08841b3a2dfd"
     }
    },
    "grouping": {
-    "cd575fd9-3c64-4264-9444-de540eecbaba": {
+    "8916922c-bfff-4c3b-bf8c-8bb1f76c304f": {
      "title": "Pasform og komfort",
-     "id": "cd575fd9-3c64-4264-9444-de540eecbaba",
+     "id": "8916922c-bfff-4c3b-bf8c-8bb1f76c304f",
      "references": [
       "71ef5166-14c6-4a17-b2cd-df76fc2e21e4",
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
       "a00569d3-a01f-403e-9566-231dd09d6eed",
       "8bb5eefd-83da-4b2e-a4bb-ed1419ca1df5",
-      "7835b381-ef19-4a6d-98f2-d810751d855c",
       "f5fce7ce-a313-4002-9888-035be47818dd",
       "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
       "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
@@ -321,39 +320,26 @@
       "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     },
-    "252eaf51-067c-4b2b-a016-505b52256341": {
-     "title": "Støjisolering",
-     "id": "252eaf51-067c-4b2b-a016-505b52256341",
+    "8abfb8ed-698d-4a42-9d0a-08841b3a2dfd": {
+     "title": "Støjisolering og ANC",
+     "id": "8abfb8ed-698d-4a42-9d0a-08841b3a2dfd",
      "references": [
       "52a02f23-af36-4dea-a95e-8d824e3851b0",
       "64558c3b-fd36-4bcb-b6b7-3a405bd0ea31",
+      "021104f7-b13c-49f4-a17e-7437367c96d7",
       "7835b381-ef19-4a6d-98f2-d810751d855c",
       "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
-      "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
-      "e8ad08fc-6461-43f7-9457-1daf352918bb",
-      "021104f7-b13c-49f4-a17e-7437367c96d7",
       "52e0eccf-a6d0-4e31-a3e4-3191d82202b4"
      ]
     },
-    "742a221e-a2c9-491a-84fb-d9eaf67cee2b": {
+    "5ce42879-4b8f-484f-897e-29da492657ed": {
      "title": "Lydkvalitet",
-     "id": "742a221e-a2c9-491a-84fb-d9eaf67cee2b",
+     "id": "5ce42879-4b8f-484f-897e-29da492657ed",
      "references": [
       "3bbaccc8-ff62-42ba-9620-f3ab497819fb",
       "2960d639-60d6-4f2e-8acd-965c0a5e7e80",
       "ce51dc36-ead0-4c6c-8ff0-8877d47231b5",
       "e8ad08fc-6461-43f7-9457-1daf352918bb",
-      "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
-     ]
-    },
-    "f2102638-dbf4-47cc-b608-42dda93220cc": {
-     "title": "Størrelse og kompatibilitet",
-     "id": "f2102638-dbf4-47cc-b608-42dda93220cc",
-     "references": [
-      "71ef5166-14c6-4a17-b2cd-df76fc2e21e4",
-      "a00569d3-a01f-403e-9566-231dd09d6eed",
-      "85ef45a6-73c1-4a64-bbf5-d5f41fa4a786",
-      "52e0eccf-a6d0-4e31-a3e4-3191d82202b4",
       "b41ee17b-9a9d-46fd-9fd1-2a7cac0798f6"
      ]
     }

@@ -19,7 +19,7 @@
    "18b27644-2787-4fd1-b38e-bc5e02f5b227",
    "dd3bc883-c785-4e81-867c-c0987124751b"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 164784,
@@ -98,11 +98,12 @@
      "productCode": "DALILPLETTHEHARDTIME"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -28,7 +28,7 @@
    "7e82c272-87d0-4068-83ee-c7d90f0eca23",
    "23f5da01-78ed-4a3b-a8d2-e3ea12383306"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 203082,
@@ -62,11 +62,11 @@
   },
   "recommendedAlternatives": {
    "productCodes": [
-    "BWCDA2HD",
-    "NADCI8-120DSP",
-    "NADCI8-150DSP",
     "DALIPHANTOMAMP4750",
-    "BWCDA4D"
+    "BWCDA2HD",
+    "BWCDA4D",
+    "NADCI8-120DSP",
+    "NADCI8-150DSP"
    ],
    "isOutlet": "false"
   },
@@ -207,11 +207,12 @@
      "productCode": "DALIPHANTOMAMP2500BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 23. januar",
-     "deliveryDate": "2027-01-23T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
