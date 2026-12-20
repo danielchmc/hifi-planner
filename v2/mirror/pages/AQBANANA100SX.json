@@ -125,8 +125,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "availableQuantity": 112,
+     "numberOfStoresExperience": 13,
+     "availableQuantity": 80,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -146,73 +146,74 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "AQ Banana 100 SX giver en varm, slagkraftig og omsluttende forbindelsesopgradering med solid konstruktion og sikkert greb i terminalerne. Monteringen føles enkel, og kabeltilslutningen bliver mærkbart lettere, mens BFA-designet giver en stor og stabil kontaktflade. Meget små skruer, lejlighedsvis ekstra længde og begrænset plads til meget tykke kabler er de største ulemper, men den samlede værdi er stadig fremragende.",
+   "summary": "AQ Banana 100 Series-stikkene giver en sikker højttalertilslutning med stor kontaktflade, et rent og solidt design samt fremragende værdi for pengene. Monteringen er som regel enkel, men de meget små skruer kan være besværlige, og de lange stik kan rage ud af nogle terminaler. Solid ydelse og god kompatibilitetsvejledning gør stikkene til en varm anbefaling til de fleste højttaleropsætninger.",
    "headlines": {
-    "secure, broad-contact fit": {
-     "sentimentAnalysis": "Stikkene roses for sikkert greb i terminalerne, solid fornemmelse og stor BFA-kontakt.",
-     "simpleTitle": "Sikkert greb med stor kontaktflade",
-     "bias": "positive",
-     "key": "secure-contact",
-     "groupId": "dd9d9280-f995-4309-b5f7-43a7a6bee05a"
-    },
-    "tiny screws complicate installation": {
-     "sentimentAnalysis": "Meget små låseskruer kræver forsigtighed og passende mikroværktøj, hvilket gør monteringen besværlig.",
-     "simpleTitle": "Meget små skruer besværliggør monteringen",
+    "tiny screws are fiddly": {
+     "sentimentAnalysis": "Flere anmeldelser finder de meget små, ikke-standardiserede eller løse skruer vanskelige at håndtere under monteringen.",
+     "simpleTitle": "Meget små skruer er besværlige",
      "bias": "negative",
-     "key": "small-screws",
-     "groupId": "90371867-1849-471b-923d-c931cd294b82"
+     "key": "tiny_screws",
+     "groupId": "46461e53-1657-4cab-b2a9-ee407f393705"
     },
-    "easy cable mounting": {
-     "sentimentAnalysis": "Kabelmonteringen beskrives som nem og praktisk med god pasform efter montering.",
-     "simpleTitle": "Nem kabelmontering",
+    "secure, high-contact connection": {
+     "sentimentAnalysis": "Stikkene roses for nem kabelmontering, et fast greb og en stor BFA-kontaktflade.",
+     "simpleTitle": "Sikker forbindelse med stor kontaktflade",
      "bias": "positive",
-     "key": "easy-mounting",
-     "groupId": "90371867-1849-471b-923d-c931cd294b82"
+     "key": "secure_connection",
+     "groupId": "672ac840-7291-4ed1-bcfe-4955e9c18be6"
     },
-    "length and cable clearance can be limiting": {
-     "sentimentAnalysis": "Den ekstra længde kan stikke ud af terminalerne, mens stikkene i nogle installationer hurtigt kan bøje.",
-     "simpleTitle": "Længde og kabelplads kan være begrænsende",
+    "easy speaker connection": {
+     "sentimentAnalysis": "Stiktypen opleves som pæn og gør montering af højttalerkabler lettere.",
+     "simpleTitle": "Nem højttalertilslutning",
+     "bias": "positive",
+     "key": "easy_connection",
+     "groupId": "672ac840-7291-4ed1-bcfe-4955e9c18be6"
+    },
+    "long plugs can protrude or bend": {
+     "sentimentAnalysis": "Den store længde giver pladsproblemer på nogle receivere, og en anmeldelse nævner også, at stikkene let bøjer.",
+     "simpleTitle": "Lange stik kan rage ud eller bøje",
      "bias": "negative",
-     "key": "clearance",
-     "groupId": "dd9d9280-f995-4309-b5f7-43a7a6bee05a"
+     "key": "protrusion",
+     "groupId": "672ac840-7291-4ed1-bcfe-4955e9c18be6"
     },
-    "good support for thick cables": {
-     "sentimentAnalysis": "Stikkene kan håndtere store kabeltværsnit, men de tykkeste kabler kan kræve en større model.",
-     "simpleTitle": "God understøttelse af tykke kabler",
+    "suitable for standard and thick cables": {
+     "sentimentAnalysis": "Stikkene kan rumme store kabeltværsnit, men de tykkeste kabler kan kræve en større model.",
+     "simpleTitle": "Egnet til normale og tykke kabler",
      "bias": "positive",
-     "key": "thick-cables",
-     "groupId": "898e755f-5c68-4192-aa8c-f581a809ad9c"
+     "key": "cable_fit",
+     "groupId": "80fca516-3545-45f1-aca7-410d717a3229"
     }
    },
    "grouping": {
-    "dd9d9280-f995-4309-b5f7-43a7a6bee05a": {
-     "title": "Pasform og kontakt",
-     "id": "dd9d9280-f995-4309-b5f7-43a7a6bee05a",
+    "672ac840-7291-4ed1-bcfe-4955e9c18be6": {
+     "title": "Forbindelse og pasform",
+     "id": "672ac840-7291-4ed1-bcfe-4955e9c18be6",
      "references": [
       "4839db3a-8c05-42e7-ab89-be3b9ee47d91",
+      "b430d794-983b-4495-8e2c-7938f7c01973",
       "7c90b249-88f3-43ef-a3db-98732f6c94b4",
       "2db6a0ef-fed0-45ca-9f4a-e7acbc083c48",
       "8d63864b-c7a5-49e1-be80-04b80b4bf1e0",
       "96eb45bb-97a7-4d84-b974-193c11dc4c6b"
      ]
     },
-    "90371867-1849-471b-923d-c931cd294b82": {
-     "title": "Montering",
-     "id": "90371867-1849-471b-923d-c931cd294b82",
+    "46461e53-1657-4cab-b2a9-ee407f393705": {
+     "title": "Montering og skruer",
+     "id": "46461e53-1657-4cab-b2a9-ee407f393705",
      "references": [
-      "b430d794-983b-4495-8e2c-7938f7c01973",
-      "7c90b249-88f3-43ef-a3db-98732f6c94b4",
       "a2a019a2-f321-46dd-9356-0bf516f4080f",
-      "f170324b-723e-4f38-8f0a-4d1b5df7d90a"
+      "7c90b249-88f3-43ef-a3db-98732f6c94b4",
+      "f170324b-723e-4f38-8f0a-4d1b5df7d90a",
+      "3a8af2f3-2dcf-4c18-95ca-de0f60fe46ec"
      ]
     },
-    "898e755f-5c68-4192-aa8c-f581a809ad9c": {
+    "80fca516-3545-45f1-aca7-410d717a3229": {
      "title": "Kabelkompatibilitet",
-     "id": "898e755f-5c68-4192-aa8c-f581a809ad9c",
+     "id": "80fca516-3545-45f1-aca7-410d717a3229",
      "references": [
       "a2a019a2-f321-46dd-9356-0bf516f4080f",
-      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0",
-      "ac609ae6-fe00-4c85-ac65-7d08a600a3f3"
+      "ac609ae6-fe00-4c85-ac65-7d08a600a3f3",
+      "8d63864b-c7a5-49e1-be80-04b80b4bf1e0"
      ]
     }
    },

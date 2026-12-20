@@ -134,7 +134,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
-     "availableQuantity": 88,
+     "availableQuantity": 130,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -213,7 +213,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 111,
+     "availableQuantity": 87,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -292,7 +292,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 31,
+     "availableQuantity": 60,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -367,12 +367,11 @@
      "productCode": "AQBLACKLABSUB8,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 5,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -626,66 +625,82 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQBLACKLABSUB roses bredt som et velbygget og attraktivt subwooferkabel, der leverer ren og stabil signaloverførsel uden uønsket brum eller forstyrrelser. Flere anmeldelser beskriver klarere, dybere, kraftigere eller mere omsluttende bas, mens den fleksible konstruktion og nemme installation giver ekstra praktiske fordele. En tilbagevendende indvending er den høje pris, selv om mange mener, at kvaliteten og ydeevnen er pengene værd.",
+   "summary": "AQBLACKLABSUB roses bredt som et velbygget og fleksibelt subwooferkabel, der leverer ren og stabil signaloverførsel uden brum eller forstyrrelser. Mange anmeldelser beskriver en klar, kontant og dybere bas samt en mere omsluttende lyd end med enklere kabler, mens installationen generelt er enkel. Enkelte synes, at kablet er dyrt, men byggekvalitet, ydeevne og værdi vurderes samlet meget positivt.",
    "headlines": {
-    "clearer, deeper and more powerful bass": {
-     "sentimentAnalysis": "Kablet forbindes med en mere klar, dyb og kraftfuld basgengivelse, og nogle anmeldelser beskriver en markant bedre lytteoplevelse.",
-     "simpleTitle": "Klarere, dybere og kraftigere bas",
+    "reliable, interference-free signal transfer": {
+     "sentimentAnalysis": "Kablet overfører konsekvent subwoofersignalet rent og fjerner eller undgår brum og andre forstyrrelser.",
+     "simpleTitle": "Stabil og forstyrrelsesfri signaloverførsel",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "cc4b7e73-e18d-49b1-bbd7-744de2da3a7a"
-    },
-    "clean signal without hum or interference": {
-     "sentimentAnalysis": "Den pålidelige signaloverførsel er en klar styrke, og kablet får gentagne gange æren for at fjerne brum, jordsløjfer og andre forstyrrelser.",
-     "simpleTitle": "Rent signal uden brum eller forstyrrelser",
-     "bias": "positive",
-     "key": "reliability",
-     "groupId": "2cf6b5bb-bc3e-48cd-8f0d-5029198f8dbe"
+     "key": "functionality",
+     "groupId": "f1d37488-f931-407a-a4ce-7a1727be0a8d"
     },
     "solid, flexible and attractive construction": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den robuste konstruktion, flotte finish og gode fleksibilitet; stikkene kan føles stramme, men sidder til gengæld sikkert.",
+     "sentimentAnalysis": "Anmeldelserne fremhæver flot håndværk, fleksibilitet, pæn finish og sikre stik, mens én anmeldelse bemærker, at nogle terminaler sidder stramt.",
      "simpleTitle": "Solid, fleksibel og flot konstruktion",
      "bias": "positive",
      "key": "build",
-     "groupId": "ba8155ef-7edb-43c0-b05f-dd55e67bac2b"
+     "groupId": "c87b4d57-14fd-4277-a924-54cf3d81b041"
     },
-    "high price divides value perception": {
-     "sentimentAnalysis": "Flere anmeldelser finder kablet dyrt eller for dyrt, mens andre mener, at ydeevnen og kvaliteten er pengene værd.",
-     "simpleTitle": "Den høje pris deler vurderingen af værdien",
+    "clearer, deeper and more powerful bass": {
+     "sentimentAnalysis": "Kablet forbindes med renere, dybere og mere markant bas samt tydelige forbedringer i forhold til simple kabler.",
+     "simpleTitle": "Klarere, dybere og mere kraftfuld bas",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "385557f2-0a01-4aac-b12c-9df7ce637fff"
+    },
+    "some consider the cable expensive": {
+     "sentimentAnalysis": "Flere anmeldelser roser ydeevnen, men vurderer købsprisen som høj sammenlignet med alternative subwooferkabler.",
+     "simpleTitle": "Nogle synes, at kablet er dyrt",
      "bias": "negative",
      "key": "value",
-     "groupId": "7b678a26-5f5c-4266-ad99-5a5bb8a76bbe"
+     "groupId": "60746cbc-8180-449a-938d-0dc1604089ee"
     },
-    "easy installation and secure connections": {
-     "sentimentAnalysis": "Kablet anses for nemt at installere med tydelig mærkning, sikkert fit og ukompliceret forbindelse til kompatibelt udstyr.",
-     "simpleTitle": "Nem installation og sikre forbindelser",
+    "good value for the quality and performance": {
+     "sentimentAnalysis": "Andre anmeldelser vurderer, at kablet er pengene værd på grund af konstruktion, lydkvalitet og stabil ydeevne.",
+     "simpleTitle": "God værdi for kvalitet og ydeevne",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "0d4187fc-ec77-4435-b80d-7bc885089753"
+     "key": "value",
+     "groupId": "60746cbc-8180-449a-938d-0dc1604089ee"
     }
    },
    "grouping": {
-    "2cf6b5bb-bc3e-48cd-8f0d-5029198f8dbe": {
-     "title": "Signalstabilitet",
-     "id": "2cf6b5bb-bc3e-48cd-8f0d-5029198f8dbe",
+    "f1d37488-f931-407a-a4ce-7a1727be0a8d": {
+     "title": "Funktion og tilslutning",
+     "id": "f1d37488-f931-407a-a4ce-7a1727be0a8d",
      "references": [
+      "11ab535a-36e6-4939-9f99-fd7a08fe3ed4",
+      "1ec141d8-f8bb-4c92-b77c-30812376949c",
       "45fb344a-d152-4b92-891f-d5cd24608438",
       "e9f61d8b-5857-4a56-bf35-001ca44d03ce",
       "1fe8fe80-5306-4b15-9a8e-46e2f294a491",
       "3ef8382d-89cf-4dfe-af73-54be01052eed",
       "c2a8736a-6189-4ccc-8453-910a6a10ef63",
+      "f728a17a-bca4-4c71-8ac8-e9b436157ca1",
+      "178fadc1-5e01-4eb0-8da0-2b8a3fae6bfd",
       "60d777e3-dc97-4a55-8902-416e475b4c72",
       "16637dc8-af00-4da9-9c88-89b2e6c49533",
+      "4c2f625d-588b-4850-b681-3d4fc4c72d43",
       "698e738a-3eaf-442e-9784-fc7c44b0655a",
+      "68f93743-38d1-4d55-9877-1374869fbd2d",
       "f1e1415e-8328-4e4b-ae7e-c6c22ce4d16d",
       "09c62603-77de-42c1-966e-53e3eeca5b24",
       "184d1e38-72f0-4612-b200-14d96734e623",
       "6f2731fc-6ac7-46f3-96c4-b9123f5ccb61",
+      "67f0f00b-c2cc-499b-baae-7a70b0833816",
+      "bb330969-7307-4d0a-a749-4f7fd86d35be",
       "3c419ac3-cd5d-4312-b990-40c42ca9d221",
+      "9b1b1412-72e6-4be1-b5de-80c8e75f78a4",
       "4e0dca3f-72b7-4968-bb3f-8d92235377e7",
+      "d296c394-220a-4a11-aa14-cb0db68e5445",
       "9d8ecd71-b06e-45b2-8f40-0688aab5a139",
+      "52f01a6a-852d-4fd7-ac74-933d104e08d4",
       "cd896bb7-dbd1-46f8-b0da-e2942632d5e2",
+      "07772815-1527-42f8-85b6-7ac20857d838",
       "7082d4f5-2b9d-477e-8d71-432fe17adc1e",
+      "f4564f07-04e7-41a0-ae20-af7ab9c0a531",
+      "0944ae4d-840a-4d9f-bcec-6f50b6ff1113",
+      "b6be57dd-73e9-4052-b671-63394e10f2ad",
+      "da64c2cf-7601-4edd-8904-39706c0f2e8f",
       "6a15d824-ff30-408b-9232-766df42f36dc",
       "437b3747-f076-4cf4-b5a8-cee6b0c4fd67",
       "db14706a-273d-4cc4-af66-de43d8ca7947",
@@ -693,20 +708,32 @@
       "b21704f4-b4da-4147-8a33-71ab3516bf81",
       "2fed2cfc-aba1-4cf0-828f-39b6ece9358f",
       "cd0825ed-9bee-4796-ade2-9c31faac20d1",
-      "07772815-1527-42f8-85b6-7ac20857d838",
-      "cc6593e4-3e20-4c76-b7ff-2811697d1db5",
-      "f728a17a-bca4-4c71-8ac8-e9b436157ca1",
-      "178fadc1-5e01-4eb0-8da0-2b8a3fae6bfd",
-      "4c2f625d-588b-4850-b681-3d4fc4c72d43",
-      "f4564f07-04e7-41a0-ae20-af7ab9c0a531",
-      "b6be57dd-73e9-4052-b671-63394e10f2ad",
-      "da64c2cf-7601-4edd-8904-39706c0f2e8f",
       "4fe865c5-aac3-4831-80a8-3c026ab3f9a5"
      ]
     },
-    "cc4b7e73-e18d-49b1-bbd7-744de2da3a7a": {
+    "c87b4d57-14fd-4277-a924-54cf3d81b041": {
+     "title": "Byggekvalitet og design",
+     "id": "c87b4d57-14fd-4277-a924-54cf3d81b041",
+     "references": [
+      "65f53d71-8d2a-4332-a8ca-5db4ef4c692b",
+      "e9f61d8b-5857-4a56-bf35-001ca44d03ce",
+      "16637dc8-af00-4da9-9c88-89b2e6c49533",
+      "85104d96-62c3-4d34-8d42-59efeecfe9eb",
+      "2e5176e4-6b7e-4985-af96-c59b0b06f1b2",
+      "f6b23f45-6f01-4a1e-824a-c234e240e089",
+      "ad802b1b-19a6-4152-93e9-e4ceea21a2e2",
+      "9d8ecd71-b06e-45b2-8f40-0688aab5a139",
+      "4a6e7328-7237-4c20-8a19-60b7c1419d5d",
+      "3aacad25-ca24-4638-a42b-3f169258dfda",
+      "f39c6e04-7ff6-4ac5-937d-93a49cd91fca",
+      "748cfd89-2ca2-4976-8838-a7d6020361b0",
+      "10864257-8c3e-4e08-a5e4-7d64a0c832f1",
+      "4f4d794a-40bc-4ed0-8d9f-0562a86616ae"
+     ]
+    },
+    "385557f2-0a01-4aac-b12c-9df7ce637fff": {
      "title": "Lydkvalitet",
-     "id": "cc4b7e73-e18d-49b1-bbd7-744de2da3a7a",
+     "id": "385557f2-0a01-4aac-b12c-9df7ce637fff",
      "references": [
       "65f53d71-8d2a-4332-a8ca-5db4ef4c692b",
       "d9abb2fd-6116-4bcb-8c18-63b90d547978",
@@ -722,63 +749,30 @@
       "3544dbeb-5e65-4396-9668-885a15821b6a"
      ]
     },
-    "ba8155ef-7edb-43c0-b05f-dd55e67bac2b": {
-     "title": "Konstruktion og design",
-     "id": "ba8155ef-7edb-43c0-b05f-dd55e67bac2b",
-     "references": [
-      "e9f61d8b-5857-4a56-bf35-001ca44d03ce",
-      "16637dc8-af00-4da9-9c88-89b2e6c49533",
-      "85104d96-62c3-4d34-8d42-59efeecfe9eb",
-      "2e5176e4-6b7e-4985-af96-c59b0b06f1b2",
-      "f6b23f45-6f01-4a1e-824a-c234e240e089",
-      "ad802b1b-19a6-4152-93e9-e4ceea21a2e2",
-      "d296c394-220a-4a11-aa14-cb0db68e5445",
-      "4a6e7328-7237-4c20-8a19-60b7c1419d5d",
-      "3aacad25-ca24-4638-a42b-3f169258dfda",
-      "f39c6e04-7ff6-4ac5-937d-93a49cd91fca",
-      "748cfd89-2ca2-4976-8838-a7d6020361b0",
-      "10864257-8c3e-4e08-a5e4-7d64a0c832f1"
-     ]
-    },
-    "0d4187fc-ec77-4435-b80d-7bc885089753": {
-     "title": "Installation og kompatibilitet",
-     "id": "0d4187fc-ec77-4435-b80d-7bc885089753",
-     "references": [
-      "230e964b-96cd-4fb9-b0b7-08cc93f97384",
-      "9b1b1412-72e6-4be1-b5de-80c8e75f78a4",
-      "85104d96-62c3-4d34-8d42-59efeecfe9eb",
-      "10864257-8c3e-4e08-a5e4-7d64a0c832f1",
-      "7e2f8f01-6443-4e24-befb-0010f77c5851",
-      "0944ae4d-840a-4d9f-bcec-6f50b6ff1113",
-      "4f4d794a-40bc-4ed0-8d9f-0562a86616ae",
-      "83dbc9f8-5e0e-4f8b-9491-abf4ac1a38c4",
-      "f39c6e04-7ff6-4ac5-937d-93a49cd91fca"
-     ]
-    },
-    "7b678a26-5f5c-4266-ad99-5a5bb8a76bbe": {
+    "60746cbc-8180-449a-938d-0dc1604089ee": {
      "title": "Pris og værdi",
-     "id": "7b678a26-5f5c-4266-ad99-5a5bb8a76bbe",
+     "id": "60746cbc-8180-449a-938d-0dc1604089ee",
      "references": [
       "2e0d2f41-6309-47a3-8a4b-de6bc7973f2e",
       "d35655a2-e648-48d1-b858-4b1112f38010",
       "10864257-8c3e-4e08-a5e4-7d64a0c832f1",
-      "ad802b1b-19a6-4152-93e9-e4ceea21a2e2",
       "2ad8021b-df45-43d0-a1a5-d5a2d5965988",
+      "ad802b1b-19a6-4152-93e9-e4ceea21a2e2",
       "9f39f8e3-55b8-45a2-8a84-db6ebb14962b",
-      "67d53530-1d32-4577-8e65-cfa35a4b78e2",
-      "4f4d794a-40bc-4ed0-8d9f-0562a86616ae"
+      "4f4d794a-40bc-4ed0-8d9f-0562a86616ae",
+      "67d53530-1d32-4577-8e65-cfa35a4b78e2"
      ]
     }
    },
-   "rating": 4.74212034383954,
-   "count": 349,
-   "reviewCount": 102,
+   "rating": 4.74285714285714,
+   "count": 350,
+   "reviewCount": 103,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 16,
     "4": 48,
-    "5": 282
+    "5": 283
    }
   },
   "brandName": "AudioQuest",

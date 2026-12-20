@@ -194,7 +194,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 18,
+     "availableQuantity": 12,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -246,41 +246,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "HEOS Link HS2 er en stilfuld, kompakt og solidt bygget enhed, der integrerer ældre forstærkere, pladespillere og andet lydudstyr i et HEOS-multiroom-system. Installationen er generelt hurtig og enkel med stabil trådløs forbindelse, problemfri NAS-afspilning samt praktiske Spotify- og rumgruppefunktioner. Den samlede oplevelse er meget positiv, selv om den første opsætning kunne være bedre beskrevet, og afhængigheden af HEOS-appen giver anledning til bekymring.",
+   "summary": "HEOS Link HS2 er en elegant, kompakt og særdeles pålidelig bro til at integrere ældre forstærkere, pladespillere og andre kilder i et HEOS-multiroom-system. Opsætningen er som regel hurtig og enkel med stabile forbindelser, problemfri NAS-afspilning og nem rumkonfiguration, mens appen giver omfattende betjening og Spotify-integration. Den varme, kontante og omsluttende trådløse lydoplevelse svækkes kun lidt af lejlighedsvise problemer med opsætningen, forsinket lyd fra visse enheder og begrænset understøttelse af tabsfri tjenester.",
    "headlines": {
-    "straightforward integration of older equipment": {
-     "sentimentAnalysis": "Enheden integrerer effektivt ældre forstærkere, pladespillere og andet ældre udstyr i et HEOS-system.",
-     "simpleTitle": "Enkel integration af ældre udstyr",
+    "brings older amplifiers and turntables into the HEOS system": {
+     "sentimentAnalysis": "Enheden roses som en effektiv måde at modernisere og forbinde ældre lydudstyr trådløst på.",
+     "simpleTitle": "Integrerer ældre forstærkere og pladespillere i HEOS-systemet",
      "bias": "positive",
-     "key": "integration",
-     "groupId": "adf78c41-f5c2-47c0-ac9b-eb314998df99"
+     "key": "legacy-integration",
+     "groupId": "99c04821-1a5b-4a69-ab4a-ddc508521d7d"
     },
-    "reliable wireless multiroom playback": {
-     "sentimentAnalysis": "Anmeldelserne roser trådløs afspilning til HEOS-højttalere og nem oprettelse af flere rum.",
-     "simpleTitle": "Stabil trådløs multiroom-afspilning",
+    "connections and playback are consistently reliable": {
+     "sentimentAnalysis": "Stabile forbindelser, uafbrudt afspilning og lang levetid giver stor tillid til den daglige drift.",
+     "simpleTitle": "Forbindelser og afspilning er pålidelige",
      "bias": "positive",
-     "key": "multiroom",
-     "groupId": "1e68c8c4-e71b-4021-ab0d-3438c35b48da"
+     "key": "reliability",
+     "groupId": "f26cd96a-a8d0-47b4-908e-4f35ad9416e3"
     },
-    "heos app control is convenient but essential": {
-     "sentimentAnalysis": "Appen roses for nem betjening, mens den fulde afhængighed af fortsat support betragtes som en ulempe.",
-     "simpleTitle": "HEOS-appstyring er praktisk, men nødvendig",
-     "bias": "meh",
-     "key": "app",
-     "groupId": "17d77683-fa91-4406-bdc9-4ff268edbabe"
+    "turntable playback reaches wireless speakers": {
+     "sentimentAnalysis": "Produktet distribuerer med succes pladespillerlyd trådløst i HEOS-systemet.",
+     "simpleTitle": "Pladespillerens lyd når trådløse højttalere",
+     "bias": "positive",
+     "key": "legacy-integration",
+     "groupId": "99c04821-1a5b-4a69-ab4a-ddc508521d7d"
     },
-    "quick and easy installation": {
-     "sentimentAnalysis": "Installationen beskrives som enkel og tog i ét tilfælde kun få minutter.",
-     "simpleTitle": "Hurtig og enkel installation",
+    "installation is quick and generally easy": {
+     "sentimentAnalysis": "Den appbaserede opsætning beskrives gentagne gange som enkel, hurtig og praktisk.",
+     "simpleTitle": "Installationen er hurtig og generelt enkel",
      "bias": "positive",
      "key": "setup",
-     "groupId": "f562eb88-e3d0-454e-bbd4-61f8e97e3a1d"
+     "groupId": "c4b279a0-54d6-4857-88a6-aa8efa0062e1"
+    },
+    "spotify and multiroom control work smoothly": {
+     "sentimentAnalysis": "Spotify-afspilning og oprettelse af flere forbundne rum fremhæves som særligt nemt og effektivt.",
+     "simpleTitle": "Spotify og multiroom-styring fungerer problemfrit",
+     "bias": "positive",
+     "key": "streaming-multiroom",
+     "groupId": "99a73a7b-1388-4f34-834c-4ab4c903732d"
     }
    },
    "grouping": {
-    "adf78c41-f5c2-47c0-ac9b-eb314998df99": {
-     "title": "Integration af udstyr",
-     "id": "adf78c41-f5c2-47c0-ac9b-eb314998df99",
+    "99c04821-1a5b-4a69-ab4a-ddc508521d7d": {
+     "title": "Integration af ældre udstyr",
+     "id": "99c04821-1a5b-4a69-ab4a-ddc508521d7d",
      "references": [
       "2bfdc640-19fd-41e9-9b54-23893eb80d8c",
       "39e5f426-5e92-4208-b13b-3a7d629f9f11",
@@ -288,36 +295,42 @@
       "64e45ac7-7066-4011-bcc1-78e86b9fcd59",
       "5a869548-7d08-4521-a239-1762aaaa9ece",
       "5acdef54-609c-4e6b-b024-f8139c50a576",
-      "25067362-d333-4269-a4c0-f69bde68e542"
-     ]
-    },
-    "1e68c8c4-e71b-4021-ab0d-3438c35b48da": {
-     "title": "Multiroom og trådløs lyd",
-     "id": "1e68c8c4-e71b-4021-ab0d-3438c35b48da",
-     "references": [
-      "39e5f426-5e92-4208-b13b-3a7d629f9f11",
       "25067362-d333-4269-a4c0-f69bde68e542",
-      "64e45ac7-7066-4011-bcc1-78e86b9fcd59",
       "e7391536-b1d3-4dd5-9979-f94bb1e93131"
      ]
     },
-    "f562eb88-e3d0-454e-bbd4-61f8e97e3a1d": {
+    "f26cd96a-a8d0-47b4-908e-4f35ad9416e3": {
+     "title": "Pålidelighed og forbindelse",
+     "id": "f26cd96a-a8d0-47b4-908e-4f35ad9416e3",
+     "references": [
+      "2bfdc640-19fd-41e9-9b54-23893eb80d8c",
+      "bae5312b-4451-4dac-8377-f9e4b27e07d8",
+      "a8a060d6-86f4-433d-8430-7251da59e337",
+      "8ee2906d-83ca-44e3-b494-06c666affd25",
+      "dcee5965-2077-481f-8c28-abc74ebc7463",
+      "e7391536-b1d3-4dd5-9979-f94bb1e93131"
+     ]
+    },
+    "c4b279a0-54d6-4857-88a6-aa8efa0062e1": {
      "title": "Installation og opsætning",
-     "id": "f562eb88-e3d0-454e-bbd4-61f8e97e3a1d",
+     "id": "c4b279a0-54d6-4857-88a6-aa8efa0062e1",
      "references": [
       "2bfdc640-19fd-41e9-9b54-23893eb80d8c",
       "bae5312b-4451-4dac-8377-f9e4b27e07d8",
       "66655275-86b5-4a06-8076-9613fda3ba23",
+      "5a869548-7d08-4521-a239-1762aaaa9ece",
       "e7391536-b1d3-4dd5-9979-f94bb1e93131"
      ]
     },
-    "17d77683-fa91-4406-bdc9-4ff268edbabe": {
-     "title": "Appstyring",
-     "id": "17d77683-fa91-4406-bdc9-4ff268edbabe",
+    "99a73a7b-1388-4f34-834c-4ab4c903732d": {
+     "title": "Streaming og multiroom",
+     "id": "99a73a7b-1388-4f34-834c-4ab4c903732d",
      "references": [
-      "2bfdc640-19fd-41e9-9b54-23893eb80d8c",
+      "bae5312b-4451-4dac-8377-f9e4b27e07d8",
+      "c22b4bf5-fe75-40ab-86a4-8547483e6458",
+      "64e45ac7-7066-4011-bcc1-78e86b9fcd59",
       "e7db8189-e734-45e4-b5da-2e059b3a5422",
-      "5a869548-7d08-4521-a239-1762aaaa9ece"
+      "e7391536-b1d3-4dd5-9979-f94bb1e93131"
      ]
     }
    },

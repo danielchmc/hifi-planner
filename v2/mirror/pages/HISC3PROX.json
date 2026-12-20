@@ -33,7 +33,7 @@
    "c8ebadc7-567e-4661-a1c5-b62d585128ff",
    "e509a6f9-deb7-49aa-9144-48364985a338"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 293910,
@@ -272,11 +272,11 @@
      "productCode": "HISC3PRO"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 1,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

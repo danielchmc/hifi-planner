@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 7,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -216,7 +216,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -290,11 +290,12 @@
      "productCode": "AQBOXERSUB5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -367,11 +368,11 @@
      "productCode": "AQBOXERSUB8,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -622,35 +623,36 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQBOXERSUB roses bredt for ren signaloverførsel i høj kvalitet med punchy, kraftfuld og detaljeret bas. Kablet kan give en tydelig hørbar opgradering i forhold til simple alternativer med varmere, dybere og mere medrivende subwoofergengivelse. Fremragende resultater og pålidelig drift gør kablet særdeles attraktivt, selv om den høje pris er en klar ulempe.",
+   "summary": "AQBOXERSUB leverer ren signaloverførsel i høj kvalitet med en punchy, dyb og kraftfuld bas, som giver en tydelig forbedring i forhold til simple kabler. Kablet tilfører subwoofergengivelsen flere detaljer, mere dynamik og en medrivende følelse af kontrol. De stærke lydmæssige resultater gør kablet særdeles anbefalelsesværdigt, selv om premiumprisen kan føles høj.",
    "headlines": {
-    "deeper, louder and cleaner bass": {
-     "sentimentAnalysis": "Kablet roses for at levere dybere, højere, renere og mere dynamisk bas fra subwooferen.",
-     "simpleTitle": "Dybere, højere og renere bas",
+    "clean, high-quality signal transfer": {
+     "sentimentAnalysis": "Kablet roses for at overføre subwoofersignalet rent og pålideligt med høj kvalitet.",
+     "simpleTitle": "Ren signaloverførsel i høj kvalitet",
      "bias": "positive",
-     "key": "deeper-bass",
-     "groupId": "b6b079bb-f2f9-402a-a5fe-4c93563bf6b3"
+     "key": "clean-high-quality-signal-transfer",
+     "groupId": "c396ba6a-41a2-467e-a668-23be360f7da6"
     },
-    "high-quality signal transmission": {
-     "sentimentAnalysis": "Kablet vurderes som en meget god løsning til signaloverførsel i høj kvalitet til subwooferen.",
-     "simpleTitle": "Signaloverførsel i høj kvalitet",
+    "deeper, punchier and more powerful bass": {
+     "sentimentAnalysis": "Kablet forbindes med kraftigere bas, større dybde og mere dynamik fra subwooferen.",
+     "simpleTitle": "Dybere, mere punchy og kraftfuld bas",
      "bias": "positive",
-     "key": "signal-transmission",
-     "groupId": "b6b079bb-f2f9-402a-a5fe-4c93563bf6b3"
+     "key": "deeper-punchier-powerful-bass",
+     "groupId": "c396ba6a-41a2-467e-a668-23be360f7da6"
     },
-    "clearly audible upgrade over basic cables": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en tydelig forbedring sammenlignet med almindelige eller simple standardkabler.",
-     "simpleTitle": "Tydelig hørbar opgradering i forhold til standardkabler",
+    "clearly better than basic cables": {
+     "sentimentAnalysis": "Ifølge anmeldelserne giver kablet en hørbar og tydelig forbedring i forhold til begynder- eller standardkabler.",
+     "simpleTitle": "Tydeligt bedre end simple kabler",
      "bias": "positive",
-     "key": "audible-upgrade",
-     "groupId": "b6b079bb-f2f9-402a-a5fe-4c93563bf6b3"
+     "key": "better-than-basic-cables",
+     "groupId": "c396ba6a-41a2-467e-a668-23be360f7da6"
     }
    },
    "grouping": {
-    "b6b079bb-f2f9-402a-a5fe-4c93563bf6b3": {
+    "c396ba6a-41a2-467e-a668-23be360f7da6": {
      "title": "Lydkvalitet",
-     "id": "b6b079bb-f2f9-402a-a5fe-4c93563bf6b3",
+     "id": "c396ba6a-41a2-467e-a668-23be360f7da6",
      "references": [
+      "8ea78870-9962-47a5-9925-5209c1126a41",
       "43680c1d-b06c-4182-b7f8-14735eff895e",
       "222bd407-f725-46cc-803f-467eff4d9f6b",
       "53e8fc6b-9ccd-4c8e-902c-f3ab76c8eda0",
