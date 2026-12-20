@@ -137,7 +137,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 719,
+     "availableQuantity": 607,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -203,11 +203,12 @@
      "productCode": "AQROCKET11SCBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 200,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [],
     "lifestyleImages": [],
@@ -224,55 +225,55 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET11SC roses bredt som et robust og flot udført højttalerkabel, der leverer en klar, balanceret og dynamisk lyd med fast bas, bløde diskanttoner og et stort lydbillede. Mange anmeldelser beskriver en tydeligt hørbar opgradering i forhold til simple kabler samt et stærkt forhold mellem pris og kvalitet og gode muligheder for bi-wiring. Installationen er som regel enkel, men den kraftige konstruktion kan være svær at skjule, og terminering med afisolerede ledere kræver lidt omhu.",
+   "summary": "AQROCKET11SC betragtes generelt som et velbygget og robust højttalerkabel, der leverer klar, balanceret og dynamisk lyd med fast bas og bløde diskantområder. Mange anmeldelser beskriver en tydeligt hørbar forbedring i forhold til simple kabler, især ved bi-wiring, samt en fremragende værdi for pengene. Installationen er som regel enkel, især med monterede bananstik, selv om den kraftige konstruktion kan være svær at skjule, og enkelte lyttere stiller spørgsmål ved, om forbedringen retfærdiggør prisen.",
    "headlines": {
-    "strong build and excellent value": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent den holdbare udførelse, det professionelle indtryk og den overbevisende værdi for pengene.",
-     "simpleTitle": "Robust opbygning og fremragende værdi",
+    "a clearly audible upgrade": {
+     "sentimentAnalysis": "Flere lyttere oplever en mærkbar forbedring af klarhed, lydbillede, toneomfang, baskontrol og den samlede musikalske virkning sammenlignet med simple eller ældre kabler.",
+     "simpleTitle": "En tydeligt hørbar opgradering",
      "bias": "positive",
-     "key": "quality-value",
-     "groupId": "3521ca9f-6e84-4080-94ed-7b922037405f"
+     "key": "upgrade",
+     "groupId": "a18f970c-7106-450e-85d8-7f9db3118740"
     },
-    "easy to install and route": {
-     "sentimentAnalysis": "Anmeldelserne beskriver enkel tilslutning, fleksibel kabelføring og nyttig forkonfektionering med bananstik.",
-     "simpleTitle": "Nem at installere og føre",
+    "strong value for the price": {
+     "sentimentAnalysis": "Anmeldelserne vurderer generelt, at kablet er rimeligt eller meget attraktivt prissat i forhold til konstruktion, lydforbedring og bi-wiring-muligheder.",
+     "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "dece53f4-2fc1-4fc8-aa10-d8a1d74a2fce"
+     "key": "value",
+     "groupId": "5da5d4e8-70b1-47b7-aa9c-6b5a804ab517"
+    },
+    "solid and professional construction": {
+     "sentimentAnalysis": "Kablet roses gentagne gange for robuste materialer, flot finish, kompakt styrke og et professionelt indtryk.",
+     "simpleTitle": "Solid og professionel konstruktion",
+     "bias": "positive",
+     "key": "build",
+     "groupId": "51cdf1f0-e5cb-43e6-996e-b45da899ff08"
     },
     "clear, balanced and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, balancerede, varme og dynamiske gengivelse med fast bas og bløde diskanttoner.",
+     "sentimentAnalysis": "Anmeldelserne beskriver en åben, klar og balanceret gengivelse med varm musikalitet, fast bas, bløde diskantområder og stærk dynamik.",
      "simpleTitle": "Klar, balanceret og dynamisk lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a8ffe013-a4fc-4da7-abef-c74b50df3ca2"
+     "key": "sound",
+     "groupId": "a18f970c-7106-450e-85d8-7f9db3118740"
     },
-    "audible upgrade with a wider soundstage": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer en mærkbar forbedring i forhold til tidligere eller simple kabler, især i klarhed, præsentation og lydbillede.",
-     "simpleTitle": "Hørbar opgradering med større lydbillede",
+    "bi-wiring is easy and effective": {
+     "sentimentAnalysis": "Kablet understøtter praktisk bi-wiring med separate ledere og nem opdeling, og anmeldelserne beskriver gode resultater uden ekstra kabelomkostninger.",
+     "simpleTitle": "Bi-wiring er nemt og effektivt",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "a8ffe013-a4fc-4da7-abef-c74b50df3ca2"
+     "key": "biwire",
+     "groupId": "157a0db8-f697-4f0b-bfe5-65af392b9e29"
     },
-    "convenient bi-wiring support": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver de separate ledere og den nemme opdeling til bi-wiring-højttalere, samtidig med at kablet også kan bruges til single-wiring.",
-     "simpleTitle": "Praktisk understøttelse af bi-wiring",
-     "bias": "positive",
-     "key": "bi-wiring",
-     "groupId": "0fc35e72-be6e-460c-a32c-729a754aa6d6"
-    },
-    "thick construction can be difficult to hide": {
-     "sentimentAnalysis": "Det kraftige kabel er sværere at skjule og passer visuelt mindre godt i for store højttalerterminaler.",
-     "simpleTitle": "Den kraftige konstruktion kan være svær at skjule",
+    "thick and difficult to conceal": {
+     "sentimentAnalysis": "Det slanke stikdesign og den betydelige kabeltykkelse kan give visuelle problemer eller udfordringer med føringen i nogle installationer.",
+     "simpleTitle": "Kraftigt og svært at skjule",
      "bias": "negative",
      "key": "installation",
-     "groupId": "dece53f4-2fc1-4fc8-aa10-d8a1d74a2fce"
+     "groupId": "3844238a-4af4-4807-b8e4-ce0e951168f4"
     }
    },
    "grouping": {
-    "a8ffe013-a4fc-4da7-abef-c74b50df3ca2": {
+    "a18f970c-7106-450e-85d8-7f9db3118740": {
      "title": "Lydkvalitet",
-     "id": "a8ffe013-a4fc-4da7-abef-c74b50df3ca2",
+     "id": "a18f970c-7106-450e-85d8-7f9db3118740",
      "references": [
       "fa57d6b7-f207-4e9f-98a2-c97c18ed137e",
       "3bdb01c7-9675-4f20-a908-88ff960da0ae",
@@ -299,38 +300,34 @@
       "d1a12110-8362-45b4-86d6-215816dd37eb"
      ]
     },
-    "3521ca9f-6e84-4080-94ed-7b922037405f": {
-     "title": "Byggekvalitet og værdi",
-     "id": "3521ca9f-6e84-4080-94ed-7b922037405f",
+    "51cdf1f0-e5cb-43e6-996e-b45da899ff08": {
+     "title": "Byggekvalitet",
+     "id": "51cdf1f0-e5cb-43e6-996e-b45da899ff08",
      "references": [
+      "282be986-c2cf-45a9-9b98-711288aeb416",
+      "77a5a0d3-2820-4337-8834-8075d17937e8",
       "4c8eba81-669e-46bc-9d4a-f4e9893de9b9",
       "7685b505-7c12-494c-8ce1-a15cabe465fa",
       "9966094c-4cfe-4c5a-83fa-2547ff1bbecf",
       "99f2fd5f-00cf-4107-8358-783ed70868ed",
-      "d33a5199-db3b-42fc-a91a-83416a219575",
+      "8ef4714c-9988-4671-b434-25a75c1e0b20",
       "238dca30-4c7c-446c-b19a-9719bec4405f",
-      "c9c45ab2-af39-403b-9161-8f6313c144ab",
-      "911e5a44-86ed-4ba7-9866-1a04f3638915",
-      "ec4a3ada-28f4-41f3-9788-67feba761466",
-      "04400b1e-b86b-46fe-b0c4-00c47e17965f",
       "d0f13715-b6c5-4ad4-8a2e-bfe6806e17b1",
       "f0cab3d2-ff8e-457e-9ea3-db1ca05ba09e",
-      "85168237-10d6-4768-b631-7a2f3c541127",
-      "96b2c28c-8ab3-4845-ac2b-29349cffba39",
-      "3f16f201-117e-4c13-854e-95e5e226b79e",
+      "f8fa2a15-a064-44bd-b9c9-861ae0c2e818",
+      "db7f3d75-5bf4-4dcd-866f-e1952603e7cc",
       "133ce000-4504-4466-9d79-ba24f331923d",
-      "c322501f-51a5-42e8-8ce3-246ce225b8a0"
+      "d1a12110-8362-45b4-86d6-215816dd37eb"
      ]
     },
-    "dece53f4-2fc1-4fc8-aa10-d8a1d74a2fce": {
-     "title": "Installation og håndtering",
-     "id": "dece53f4-2fc1-4fc8-aa10-d8a1d74a2fce",
+    "3844238a-4af4-4807-b8e4-ce0e951168f4": {
+     "title": "Installation og fleksibilitet",
+     "id": "3844238a-4af4-4807-b8e4-ce0e951168f4",
      "references": [
       "4c8eba81-669e-46bc-9d4a-f4e9893de9b9",
       "333883c8-7e98-47bf-b39d-a47ea79a9491",
+      "24ac58ff-cf7d-475c-b3f2-f2d525a1bf42",
       "7685b505-7c12-494c-8ce1-a15cabe465fa",
-      "9966094c-4cfe-4c5a-83fa-2547ff1bbecf",
-      "02380ae4-65f3-46f9-aa33-71d775bb4212",
       "8ef4714c-9988-4671-b434-25a75c1e0b20",
       "d0f13715-b6c5-4ad4-8a2e-bfe6806e17b1",
       "ea920f99-c6de-4a7c-95b5-c2b3c8f4d29c",
@@ -339,14 +336,29 @@
       "d1a12110-8362-45b4-86d6-215816dd37eb"
      ]
     },
-    "0fc35e72-be6e-460c-a32c-729a754aa6d6": {
+    "5da5d4e8-70b1-47b7-aa9c-6b5a804ab517": {
+     "title": "Pris og værdi",
+     "id": "5da5d4e8-70b1-47b7-aa9c-6b5a804ab517",
+     "references": [
+      "24ac58ff-cf7d-475c-b3f2-f2d525a1bf42",
+      "9966094c-4cfe-4c5a-83fa-2547ff1bbecf",
+      "d33a5199-db3b-42fc-a91a-83416a219575",
+      "238dca30-4c7c-446c-b19a-9719bec4405f",
+      "911e5a44-86ed-4ba7-9866-1a04f3638915",
+      "ec4a3ada-28f4-41f3-9788-67feba761466",
+      "96b2c28c-8ab3-4845-ac2b-29349cffba39",
+      "3f16f201-117e-4c13-854e-95e5e226b79e",
+      "c322501f-51a5-42e8-8ce3-246ce225b8a0"
+     ]
+    },
+    "157a0db8-f697-4f0b-bfe5-65af392b9e29": {
      "title": "Bi-wiring",
-     "id": "0fc35e72-be6e-460c-a32c-729a754aa6d6",
+     "id": "157a0db8-f697-4f0b-bfe5-65af392b9e29",
      "references": [
       "77a5a0d3-2820-4337-8834-8075d17937e8",
       "24ac58ff-cf7d-475c-b3f2-f2d525a1bf42",
-      "85bbabed-7123-4553-b67c-3228b6148b7a",
       "f5948328-d792-4fd6-b4f4-d5a85a6466e0",
+      "85bbabed-7123-4553-b67c-3228b6148b7a",
       "540d4e60-9448-4f24-bcce-5f38d184399e",
       "96b2c28c-8ab3-4845-ac2b-29349cffba39"
      ]

@@ -143,8 +143,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 11,
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -218,8 +218,8 @@
      "productCode": "AQREDRIVERIN1,5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
      "inventoryStatusType": "notInStockAtpDate"
@@ -295,11 +295,12 @@
      "productCode": "AQREDRIVERIN2,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -601,41 +602,34 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQREDRIVERIN roses bredt for en ren, klar og meget detaljeret lyd, som ofte beskrives som en markant opgradering i forhold til billigere eller ældre kabler. Kablet opfattes som velkonstrueret og transparent, og flere lyttere hører flere nuancer og opnår bedre resultater. Vurderingen er positiv trods den høje pris, selv om direkte sammenligninger i samme prisklasse er begrænsede.",
+   "summary": "AQREDRIVERIN roses bredt som et kabel af høj kvalitet, der leverer en klar, ren og meget detaljeret lyd. Flere anmeldelser beskriver en markant forbedring i forhold til billigere eller ældre kabler med en varm, kraftfuld og omsluttende gengivelse, der afslører musikalske detaljer, som ikke tidligere blev hørt. Kablet betragtes som et fremragende valg trods den relativt høje pris, selv om nogle sammenligninger var begrænsede.",
    "headlines": {
-    "major upgrade over cheaper cables": {
-     "sentimentAnalysis": "Kablet opleves gentagne gange som et markant skridt op fra ældre, billigere eller ringere alternativer.",
-     "simpleTitle": "Markant opgradering i forhold til billigere kabler",
+    "a striking upgrade over cheaper or older cables": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som en markant lydmæssig forbedring i forhold til billigere eller ældre alternativer.",
+     "simpleTitle": "Et markant løft i forhold til billigere eller ældre kabler",
      "bias": "positive",
-     "key": "sound-upgrade",
-     "groupId": "dea86f83-213f-4b18-894b-04cb672b266b"
+     "key": "sound_upgrade",
+     "groupId": "d0b7388e-ec09-4351-a004-a0ea7281fd9f"
     },
-    "clearer and more detailed sound": {
-     "sentimentAnalysis": "Lyttere oplever ren, klar og meget opløst gengivelse, hvor tidligere uhørte musikalske detaljer bliver hørbare.",
-     "simpleTitle": "Klarere og mere detaljeret lyd",
+    "clear, pure and highly detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den rene, transparente gengivelse og de flere musikalske detaljer.",
+     "simpleTitle": "Klar, ren og meget detaljeret lyd",
      "bias": "positive",
-     "key": "sound-clarity-detail",
-     "groupId": "dea86f83-213f-4b18-894b-04cb672b266b"
+     "key": "clear_detailed_sound",
+     "groupId": "d0b7388e-ec09-4351-a004-a0ea7281fd9f"
     },
-    "reliable, transparent signal transfer": {
-     "sentimentAnalysis": "Flere anmeldelser værdsætter den trofaste signaloverførsel og fraværet af en påtrængende klangkarakter.",
-     "simpleTitle": "Pålidelig, transparent signaloverførsel",
+    "premium-quality construction": {
+     "sentimentAnalysis": "Produktet beskrives gentagne gange som velbygget og af høj kvalitet.",
+     "simpleTitle": "Førsteklasses konstruktion",
      "bias": "positive",
-     "key": "signal-transparency",
-     "groupId": "dea86f83-213f-4b18-894b-04cb672b266b"
-    },
-    "high-quality construction": {
-     "sentimentAnalysis": "Kablet får konsekvent ros for den samlede kvalitet og den eksklusive konstruktion.",
-     "simpleTitle": "Høj byggekvalitet",
-     "bias": "positive",
-     "key": "construction-quality",
-     "groupId": "e52f71a4-a941-4670-ab21-0800432195d8"
+     "key": "premium_construction",
+     "groupId": "2e3038b9-5a77-4b44-8e42-28a9a98fd2b7"
     }
    },
    "grouping": {
-    "dea86f83-213f-4b18-894b-04cb672b266b": {
+    "d0b7388e-ec09-4351-a004-a0ea7281fd9f": {
      "title": "Lydkvalitet",
-     "id": "dea86f83-213f-4b18-894b-04cb672b266b",
+     "id": "d0b7388e-ec09-4351-a004-a0ea7281fd9f",
      "references": [
       "e338d8b7-307d-4498-b500-b48afb7ac344",
       "bc13e595-5759-4004-b6a2-c5556665d873",
@@ -649,15 +643,14 @@
       "c459de9d-1a7f-435b-8552-a31573e675b2"
      ]
     },
-    "e52f71a4-a941-4670-ab21-0800432195d8": {
+    "2e3038b9-5a77-4b44-8e42-28a9a98fd2b7": {
      "title": "Byggekvalitet",
-     "id": "e52f71a4-a941-4670-ab21-0800432195d8",
+     "id": "2e3038b9-5a77-4b44-8e42-28a9a98fd2b7",
      "references": [
       "7820b831-1774-43ac-b780-dff49fd1795c",
       "c23f7262-292b-483b-981c-881ae6a00daa",
       "93abc861-0dad-4e88-937d-e2cf9610e892",
-      "a656bd42-c11d-44c4-ad51-73fd7e520866",
-      "210f807a-65f6-41be-a39e-c63e0cb76e10"
+      "a656bd42-c11d-44c4-ad51-73fd7e520866"
      ]
     }
    },

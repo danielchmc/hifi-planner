@@ -136,8 +136,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
-     "availableQuantity": 17,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 15,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -211,12 +211,11 @@
      "productCode": "AQREDRIVERIN1,5X"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -544,41 +543,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQREDRIVERINX får stor ros for solid konstruktion, attraktiv værdi og en tydelig lydmæssig opgradering. Balancerede forbindelser beskrives som krystalklare, transparente, rummelige, kontrollerede og afslappede i lyden. Fremragende kvalitet, hurtig levering og ydelse over prisklassen gør kablerne til en varm anbefaling.",
+   "summary": "AQREDRIVERINX leverer en varm, krystalklar og medrivende lyd, hvor balancerede forbindelser giver større transparens, bredde og kontrol. Byggekvaliteten føles solid og raffineret, mens ydelsen vurderes som overraskende stærk i prisklassen. Den afslappede, men samtidig slagkraftige gengivelse gør kablerne til en overbevisende opgradering fra simple alternativer.",
    "headlines": {
-    "clear, spacious and controlled sound": {
-     "sentimentAnalysis": "Balancerede kabler roses for krystalklare detaljer, større transparens, et bredere lydbillede og kontrolleret gengivelse.",
-     "simpleTitle": "Klar, rummelig og kontrolleret lyd",
+    "solid, refined construction": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver kablerne som pålidelige, af høj kvalitet og godt udført både teknisk og visuelt.",
+     "simpleTitle": "Solid og raffineret konstruktion",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "515961bf-0650-4176-8522-baf789fc4f80"
+     "key": "solid-construction",
+     "groupId": "efd5b906-3c9a-4615-929d-372fc6d7434e"
     },
-    "solid, well-made construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent kablerne som holdbare, teknisk solide og af høj kvalitet.",
-     "simpleTitle": "Solid og veludført konstruktion",
+    "clearer, more open sound": {
+     "sentimentAnalysis": "De balancerede kabler roses for en krystalklar, transparent og rummelig lyd med god kontrol.",
+     "simpleTitle": "Klarere og mere åben lyd",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "6967a56a-07a8-4b7f-8a94-1421ee35bc3d"
+     "key": "clearer-open-sound",
+     "groupId": "31aef46e-c413-4acb-b69e-72a7a350593e"
     },
-    "more relaxed sound than cheaper cables": {
-     "sentimentAnalysis": "Kablerne forbindes med en blødere, mere afslappet gengivelse og en markant forbedring i forhold til almindelige forbindelser.",
-     "simpleTitle": "Mere afslappet lyd end med billigere kabler",
+    "a relaxed upgrade over cheaper cables": {
+     "sentimentAnalysis": "Kablerne ses som en god lydmæssig investering, der giver en mere afslappet og bedre gengivelse end simple alternativer.",
+     "simpleTitle": "En mere afslappet opgradering end billigere kabler",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "515961bf-0650-4176-8522-baf789fc4f80"
+     "key": "relaxed-upgrade",
+     "groupId": "31aef46e-c413-4acb-b69e-72a7a350593e"
     },
-    "excellent value for the price": {
-     "sentimentAnalysis": "Produktet vurderes som overraskende godt til prisen, mens den attraktive pris og problemfri levering øger den samlede værdi.",
-     "simpleTitle": "Fremragende værdi for pengene",
+    "strong value for the price": {
+     "sentimentAnalysis": "Produktet vurderes som overraskende godt til prisen, hvilket understøttes af et positivt prisindtryk.",
+     "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "43005b2c-b6ee-48d5-a127-4ead1102bb77"
+     "key": "strong-value",
+     "groupId": "1ee95b4e-0d1d-48eb-9289-35d524422567"
     }
    },
    "grouping": {
-    "515961bf-0650-4176-8522-baf789fc4f80": {
+    "31aef46e-c413-4acb-b69e-72a7a350593e": {
      "title": "Lydkvalitet",
-     "id": "515961bf-0650-4176-8522-baf789fc4f80",
+     "id": "31aef46e-c413-4acb-b69e-72a7a350593e",
      "references": [
       "8467b76d-b564-4cbb-9368-fd0c046836dc",
       "f5485b16-dfed-42d2-a858-9f21ad6ccd0d",
@@ -586,18 +585,19 @@
       "38670e21-d961-4ca9-b9eb-ac535d83ed34"
      ]
     },
-    "6967a56a-07a8-4b7f-8a94-1421ee35bc3d": {
+    "efd5b906-3c9a-4615-929d-372fc6d7434e": {
      "title": "Byggekvalitet",
-     "id": "6967a56a-07a8-4b7f-8a94-1421ee35bc3d",
+     "id": "efd5b906-3c9a-4615-929d-372fc6d7434e",
      "references": [
       "f36d1ca0-cce2-461e-8985-2248977e873d",
       "dde68325-5e72-42c8-a314-f12805d3a9a7",
+      "351b1c35-4a5f-47ce-90be-47557333f6c1",
       "76f438ab-078f-4fcd-9ab4-d6efc1967b90"
      ]
     },
-    "43005b2c-b6ee-48d5-a127-4ead1102bb77": {
+    "1ee95b4e-0d1d-48eb-9289-35d524422567": {
      "title": "Værdi for pengene",
-     "id": "43005b2c-b6ee-48d5-a127-4ead1102bb77",
+     "id": "1ee95b4e-0d1d-48eb-9289-35d524422567",
      "references": [
       "351b1c35-4a5f-47ce-90be-47557333f6c1",
       "c5512928-6137-42ea-a541-bddcba7bca06"

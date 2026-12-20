@@ -137,7 +137,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 271,
+     "availableQuantity": 267,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -203,12 +203,11 @@
      "productCode": "AQROCKET22SCBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 26. december",
+     "deliveryDate": "2026-12-26T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 50,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [],
     "lifestyleImages": [],
@@ -225,44 +224,43 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET22SC roses bredt for en varm, punchy og omsluttende lyd med forbedret bas, flere detaljer samt større bredde og dybde på flere højttalersystemer. Byggekvalitet og overordnet produktkvalitet vurderes positivt, selv om meningerne om den hørbare forbedring er delte, og nogle synes, at kablet er dyrt eller ikke bedre end billigere alternativer. Samlet set er kablet en begejstrende opgradering for mange systemer, når prisen er acceptabel.",
+   "summary": "AQROCKET22SC leverer en varm, punchy og mere omsluttende gengivelse med tydeligere detaljer, kraftigere bas samt større bredde og dybde. Byggekvaliteten og den generelle kabelkvalitet roses bredt, mens bi-wire-udførelsen giver praktiske fordele. Den høje pris er dog omdiskuteret, da nogle lyttere finder den lydmæssige forbedring imponerende, mens andre mener, at effekten er overvurderet eller ikke kan høres i forhold til billigere kabler.",
    "headlines": {
-    "clearer detail, stronger bass and a more colourful presentation": {
-     "sentimentAnalysis": "Kablet forbindes med en tydeligt forbedret, mere detaljeret, farverig og basstærk gengivelse.",
-     "simpleTitle": "Flere detaljer, kraftigere bas og en mere farverig gengivelse",
+    "premium pricing divides opinion": {
+     "sentimentAnalysis": "Prisen anses for høj, selv om nogle tilbagemeldinger stadig finder kablet pengene værd i forhold til ydelsen.",
+     "simpleTitle": "Premiumprisen deler vandene",
+     "bias": "meh",
+     "key": "price",
+     "groupId": "65d6bbf4-1259-464d-a7d3-c6881d437782"
+    },
+    "clearer detail, stronger bass and greater spatial depth": {
+     "sentimentAnalysis": "Kablet roses for bedre detaljer, bas samt større bredde og dybde.",
+     "simpleTitle": "Tydeligere detaljer, kraftigere bas og større rumlig dybde",
      "bias": "positive",
-     "key": "sound_detail_bass",
-     "groupId": "1f1dcf7f-7d5d-403a-b9c7-ea480a0af7ab"
+     "key": "sound",
+     "groupId": "8a5e5da3-28df-4d8f-aa75-b68528e39560"
     },
-    "premium pricing is a concern": {
-     "sentimentAnalysis": "Flere anmeldelser synes, at kablet er dyrt, og stiller spørgsmålstegn ved, om merprisen er berettiget.",
-     "simpleTitle": "Den høje pris giver anledning til kritik",
+    "sound improvement is overstated or indistinguishable from cheaper cables": {
+     "sentimentAnalysis": "Nogle tilbagemeldinger afviser en mærkbar lydforbedring og vurderer den påståede effekt som overvurderet.",
+     "simpleTitle": "Lydforbedringen er overvurderet eller kan ikke skelnes fra billigere kabler",
      "bias": "negative",
-     "key": "price_concern",
-     "groupId": "46c6dd9a-35ef-4929-bc0b-b314baba7ba7"
+     "key": "sound",
+     "groupId": "8a5e5da3-28df-4d8f-aa75-b68528e39560"
     },
-    "greater width and depth create a more immersive soundstage": {
-     "sentimentAnalysis": "Kablet roses for at udvide lydbilledet og gøre lytteoplevelsen mere omsluttende.",
-     "simpleTitle": "Større bredde og dybde giver et mere omsluttende lydbillede",
+    "well-made cables": {
+     "sentimentAnalysis": "Kabelkvaliteten vurderes positivt uden konkret teknisk kritik.",
+     "simpleTitle": "Kabler i god kvalitet",
      "bias": "positive",
-     "key": "soundstage",
-     "groupId": "1f1dcf7f-7d5d-403a-b9c7-ea480a0af7ab"
-    },
-    "audible improvement is questioned against cheaper cables": {
-     "sentimentAnalysis": "Nogle lyttere oplever ingen målbar eller overbevisende lydmæssig fordel frem for billigere alternativer og mener, at forbedringen er overdrevet.",
-     "simpleTitle": "Den hørbare forbedring sammenlignet med billigere kabler betvivles",
-     "bias": "negative",
-     "key": "sound_value_doubt",
-     "groupId": "1f1dcf7f-7d5d-403a-b9c7-ea480a0af7ab"
+     "key": "quality",
+     "groupId": "e0aee824-649e-43bc-9842-a9b48cf4ec72"
     }
    },
    "grouping": {
-    "1f1dcf7f-7d5d-403a-b9c7-ea480a0af7ab": {
+    "8a5e5da3-28df-4d8f-aa75-b68528e39560": {
      "title": "Lydkvalitet",
-     "id": "1f1dcf7f-7d5d-403a-b9c7-ea480a0af7ab",
+     "id": "8a5e5da3-28df-4d8f-aa75-b68528e39560",
      "references": [
       "f4f4a098-45de-4e6e-8ff8-58bacbabd9f5",
-      "7a5552cf-9528-4787-82a5-84956e00590a",
       "d5636723-8bb2-4a14-9dfa-05c3988e4908",
       "e9f361bf-15bb-4108-abc4-fdebff4f3e59",
       "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
@@ -273,13 +271,22 @@
       "ccad2266-d253-4286-8e28-8f2de90e485d"
      ]
     },
-    "46c6dd9a-35ef-4929-bc0b-b314baba7ba7": {
-     "title": "Pris",
-     "id": "46c6dd9a-35ef-4929-bc0b-b314baba7ba7",
+    "65d6bbf4-1259-464d-a7d3-c6881d437782": {
+     "title": "Pris og værdi",
+     "id": "65d6bbf4-1259-464d-a7d3-c6881d437782",
      "references": [
       "7a5552cf-9528-4787-82a5-84956e00590a",
       "0c48b931-3a73-446c-951f-c3fabb723185",
+      "fd3b8728-25a9-4b53-9bf3-3e6379c27679",
       "a8957cf0-a509-4f79-9f72-e512f6ec7b7d"
+     ]
+    },
+    "e0aee824-649e-43bc-9842-a9b48cf4ec72": {
+     "title": "Kabelkvalitet",
+     "id": "e0aee824-649e-43bc-9842-a9b48cf4ec72",
+     "references": [
+      "1833495f-03c3-41bf-88dd-2f7d5f66d147",
+      "a2904af8-ebe2-434e-8606-c3f3f4a2ad21"
      ]
     }
    },

@@ -21,7 +21,7 @@
    "6e2acc74-2d7e-4f7c-b924-99a62043a03f",
    "6055503b-99f1-4ff9-b6d8-e0ea58dc107e"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 248308,
@@ -145,13 +145,13 @@
     }
    ],
    "priceDetails": {
-    "price": 24088,
-    "priceFormatted": "24.088,-",
+    "price": 24028,
+    "priceFormatted": "24.028,-",
     "salesUnit": "System",
     "rawSalesUnit": "system",
     "salesQuantity": 1,
-    "unitPrice": 24088,
-    "unitPriceBefore": 24088
+    "unitPrice": 24028,
+    "unitPriceBefore": 24028
    },
    "bundleProducts": [
     {
@@ -174,7 +174,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 50,
+        "availableQuantity": 46,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -197,7 +197,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 46,
+        "availableQuantity": 44,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -220,7 +220,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 20,
+        "availableQuantity": 18,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -249,14 +249,13 @@
         "productCode": "MARAMODEL60NBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager lørdag den 26. december",
+        "deliveryDate": "2026-12-26T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
-       "priceFormatted": "11.490,-",
-       "priceRaw": 11490,
+       "priceFormatted": "11.430,-",
+       "priceRaw": 11430,
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "quantity": 1
@@ -272,8 +271,8 @@
         "productCode": "MARAMODEL60NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 30. januar",
-        "deliveryDate": "2027-01-30T00:00:00Z",
+        "description": "Forventes på lager lørdag den 26. december",
+        "deliveryDate": "2026-12-26T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -289,8 +288,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager lørdag den 26. december",
+    "deliveryDate": "2026-12-26T00:00:00Z",
     "canBuyOnline": true,
     "numberOfStoresExperience": 1
    }
@@ -298,15 +297,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.83928571428571,
-   "count": 168,
-   "reviewCount": 80,
+   "rating": 4.8421052631579,
+   "count": 171,
+   "reviewCount": 81,
    "distribution": {
     "1": 3,
     "2": 1,
     "3": 2,
     "4": 8,
-    "5": 154
+    "5": 157
    }
   },
   "boxContent": [],
