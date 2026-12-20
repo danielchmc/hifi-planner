@@ -231,7 +231,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 59,
+     "availableQuantity": 43,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -362,8 +362,8 @@
      "productCode": "JBLTOURONEM3BL"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 21. januar",
-     "deliveryDate": "2027-01-21T00:00:00Z",
+     "description": "Forventes på lager søndag den 24. januar",
+     "deliveryDate": "2027-01-24T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 20,
      "inventoryStatusType": "notInStockAtpDate"
@@ -497,11 +497,12 @@
      "productCode": "JBLTOURONEM3MOCHA"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 19. december",
-     "deliveryDate": "2026-12-19T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 20,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 64,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -590,8 +591,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2699,
-     "unitPriceBefore": 1399
+     "unitPrice": 2699
     },
     "techSpecs": [
      {
@@ -627,7 +627,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 79,
+     "availableQuantity": 70,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -721,20 +721,27 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "JBL TOUR ONE M3 leverer en varm, kraftfuld og omsluttende lyd med fremragende overordnet kvalitet og særligt effektiv støjreduktion. Betjening og funktionalitet vurderes også positivt, mens pasform, komforten ved kunstlæderet og styringen af systemlyde kan forbedres. JBL TOUR ONE M3 fremstår som en spændende over-ear-hovedtelefon til en fyldig og slagkraftig lytteoplevelse.",
+   "summary": "JBL Tour One M3 leverer en varm, kraftfuld og omsluttende lyd med en imponerende samlet kvalitet. Betjening og funktioner vurderes også positivt, mens støjreduktionen virker meget effektiv. Komforten er mere blandet, da nogle brugere kritiserer pasformen, og en kontaktallergi forbindes med kunstlæderet.",
    "headlines": {
-    "rich, powerful sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent som god, fremragende eller overlegen og leverer en engagerende oplevelse i høj kvalitet.",
-     "simpleTitle": "Fyldig, kraftfuld lyd",
+    "clear, high-quality sound": {
+     "sentimentAnalysis": "Lyden roses konsekvent som god, fremragende eller super, og kvaliteten fremhæves også.",
+     "simpleTitle": "Klar lyd i høj kvalitet",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "4c3a651c-c0a9-43ee-9642-a8ddd81e64ef"
+     "groupId": "9d0f6dff-5378-40a2-8258-ce95cf055cc2"
+    },
+    "fit and faux-leather comfort concerns": {
+     "sentimentAnalysis": "En anmeldelse nævner kontaktallergi fra kunstlæderet, mens en anden kritiserer pasformen.",
+     "simpleTitle": "Bekymringer om pasform og komfort ved kunstlæder",
+     "bias": "negative",
+     "key": "comfort-fit",
+     "groupId": "1a1d8a1c-64eb-4691-99f7-d2e3dcf6ea82"
     }
    },
    "grouping": {
-    "4c3a651c-c0a9-43ee-9642-a8ddd81e64ef": {
+    "9d0f6dff-5378-40a2-8258-ce95cf055cc2": {
      "title": "Lydkvalitet",
-     "id": "4c3a651c-c0a9-43ee-9642-a8ddd81e64ef",
+     "id": "9d0f6dff-5378-40a2-8258-ce95cf055cc2",
      "references": [
       "047ff6e1-bc16-406e-8388-6ce1523da696",
       "d084d23a-0a61-4932-bee0-f0fbc4a6c526",
@@ -742,16 +749,24 @@
       "46d382bb-81da-4e4e-b872-4382d4702d4e",
       "1acb683d-8ac8-4dd3-83ea-826c4c15cf3e"
      ]
+    },
+    "1a1d8a1c-64eb-4691-99f7-d2e3dcf6ea82": {
+     "title": "Komfort og pasform",
+     "id": "1a1d8a1c-64eb-4691-99f7-d2e3dcf6ea82",
+     "references": [
+      "047ff6e1-bc16-406e-8388-6ce1523da696",
+      "46d382bb-81da-4e4e-b872-4382d4702d4e"
+     ]
     }
    },
-   "rating": 4.64285714285714,
-   "count": 14,
-   "reviewCount": 6,
+   "rating": 4.6,
+   "count": 15,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 3,
+    "4": 4,
     "5": 10
    }
   },

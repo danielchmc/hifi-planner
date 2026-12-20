@@ -21,7 +21,7 @@
    "c2ce72b5-88da-45fc-a133-8720d695c077",
    "182080ae-9408-4b8b-b701-be19fc149a05"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 225140,
@@ -144,12 +144,6 @@
    "url": "/hojtalere/subwoofer/",
    "id": 69681
   },
-  "stockItemAlternative": {
-   "save": "505,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=KEFKUBE10MIE",
-   "availableQuantity": 1,
-   "lowestPrice": "3.990,-"
-  },
   "variants": [
    {
     "id": 225146,
@@ -211,11 +205,12 @@
      "productCode": "KEFKUBE10MIEHGBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 19,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -263,34 +258,34 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF Kube 10 MIE leverer varm, dyb og slagkraftig bas, som giver både musik og film et medrivende fundament. Den gode integration med KEF-højttalere, fleksible tilslutningsmuligheder og den rene, kontrollerede gengivelse gør subwooferen til en overbevisende opgradering. Den solide konstruktion og rumtilpassede signalbehandling forbedrer lytteoplevelsen yderligere, men det relativt store kabinet kræver omhyggelig placering.",
+   "summary": "KEF KUBE10MIE leverer varm, dyb og slagkraftig bas, som især supplerer KEF-højttalere godt til musik, film og gaming. Rene og kontrollerede lave frekvenser skaber et medrivende fundament uden at blive rungende, mens gode justerings- og tilslutningsmuligheder gør integrationen enkel. Den solide konstruktion og den pålidelige trådløse forbindelse fuldender den eksklusive oplevelse.",
    "headlines": {
-    "complements KEF speakers exceptionally well": {
-     "sentimentAnalysis": "Subwooferen beskrives gentagne gange som et naturligt og meget effektivt match til KEF-højttalersystemer.",
-     "simpleTitle": "Komplementerer KEF-højttalere fremragende",
-     "bias": "positive",
-     "key": "kef_integration",
-     "groupId": "886eaa62-2bf1-46ec-a05e-6dad335497c1"
-    },
-    "flexible adjustment and connection options": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver gode justeringsmuligheder, trådløs tilslutning og enkel integration via de tilgængelige indgange og DSP.",
-     "simpleTitle": "Fleksible justerings- og tilslutningsmuligheder",
-     "bias": "positive",
-     "key": "flexible_setup",
-     "groupId": "553de36d-19c1-4017-90e7-c20c3d790f02"
-    },
     "deep, controlled bass adds powerful impact": {
-     "sentimentAnalysis": "Anmeldelserne roser de kraftige, dybe basser, som samtidig forbliver stramme og uden bulder.",
-     "simpleTitle": "Dyb og kontrolleret bas giver kraftfuld effekt",
+     "sentimentAnalysis": "Anmeldelserne fremhæver den dybe, præcise og kraftfulde bas, som styrker helhedslyden uden at virke overdreven.",
+     "simpleTitle": "Dyb og kontrolleret bas giver kraftfuld slagkraft",
      "bias": "positive",
-     "key": "bass_impact",
-     "groupId": "886eaa62-2bf1-46ec-a05e-6dad335497c1"
+     "key": "sound-quality",
+     "groupId": "1f0f4500-5baf-456d-bd0e-508be33db629"
+    },
+    "works especially well with KEF systems": {
+     "sentimentAnalysis": "Subwooferen beskrives gentagne gange som et naturligt og effektivt supplement til KEF-højttalersystemer.",
+     "simpleTitle": "Fungerer særligt godt med KEF-systemer",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "1f0f4500-5baf-456d-bd0e-508be33db629"
+    },
+    "flexible adjustments and connections simplify integration": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver gode justeringsmuligheder, enkel LFE-integration, rumtilpasset DSP og en Bluetooth-adapter, der eliminerer unødvendige kabler.",
+     "simpleTitle": "Fleksible indstillinger og tilslutninger gør integrationen enkel",
+     "bias": "positive",
+     "key": "setup-connectivity",
+     "groupId": "c9efa490-a4be-4f53-9f0e-160d6e57560a"
     }
    },
    "grouping": {
-    "886eaa62-2bf1-46ec-a05e-6dad335497c1": {
-     "title": "Bas og lydkvalitet",
-     "id": "886eaa62-2bf1-46ec-a05e-6dad335497c1",
+    "1f0f4500-5baf-456d-bd0e-508be33db629": {
+     "title": "Lydkvalitet",
+     "id": "1f0f4500-5baf-456d-bd0e-508be33db629",
      "references": [
       "9fd73972-f0ef-4c1f-9536-c52b92662d1c",
       "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",
@@ -298,9 +293,9 @@
       "5b74e8c0-ebf2-43b3-8c1a-890f2712f288"
      ]
     },
-    "553de36d-19c1-4017-90e7-c20c3d790f02": {
+    "c9efa490-a4be-4f53-9f0e-160d6e57560a": {
      "title": "Opsætning og tilslutning",
-     "id": "553de36d-19c1-4017-90e7-c20c3d790f02",
+     "id": "c9efa490-a4be-4f53-9f0e-160d6e57560a",
      "references": [
       "f065283d-6391-4b7b-ba26-0f061d784c26",
       "6f4cf9f5-2d56-4194-9556-afa1d9e69abe",

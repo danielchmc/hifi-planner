@@ -78,8 +78,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2299,
-     "unitPriceBefore": 2299
+     "unitPrice": 2299
     },
     "techSpecs": [
      {
@@ -119,7 +118,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 25,
+     "availableQuantity": 59,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -139,55 +138,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AudioQuest PowerQuest 2 roses bredt for renere, roligere og mere detaljeret lyd med forbedret stereoperspektiv, dynamik og mere præcis bas. Flere anmeldelser beskriver også et roligere og klarere tv-billede, mens overspændingsbeskyttelse og stabil strømforsyning giver ekstra tryghed. Et lille mindretal hører ingen eller kun minimal forbedring, så værdien virker mest overbevisende i avancerede anlæg, der ikke allerede er optimalt optimerede.",
+   "summary": "AudioQuest PowerQuest 2 roses bredt for at gøre musikken varmere, roligere, klarere og mere medrivende med forbedrede detaljer, dynamik, dybde og stereoperspektiv. Flere anmeldelser nævner også et renere og roligere tv-billede samt glæde ved overspændingsbeskyttelsen, filtreringen og den stabile strømforsyning. Et mindretal hører kun lille eller ingen lydmæssig forbedring, men det samlede indtryk er en solid og betryggende opgradering til gode audio- og videosystemer.",
    "headlines": {
-    "cleaner, quieter and more detailed sound": {
-     "sentimentAnalysis": "PowerQuest 2 forbindes gentagne gange med en roligere, klarere og mere detaljeret gengivelse.",
-     "simpleTitle": "Renere, roligere og mere detaljeret lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "e264fd2b-6578-4692-a793-050a5fb9c699"
-    },
-    "improved imaging, dynamics and bass precision": {
-     "sentimentAnalysis": "Anmeldelserne beskriver bedre rumlig placering, større dynamik, flere detaljer og mere præcis bas.",
-     "simpleTitle": "Forbedret perspektiv, dynamik og baspræcision",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "e264fd2b-6578-4692-a793-050a5fb9c699"
-    },
     "reliable protection against power problems": {
-     "sentimentAnalysis": "Overspændingsbeskyttelse, stabil strømforsyning og færre udløste sikringer værdsættes som praktisk beskyttelse af dyrt udstyr.",
+     "sentimentAnalysis": "Overspændingsbeskyttelse, renere strøm og færre uønskede sikringsudløsninger giver tryghed for dyrt tilsluttet udstyr.",
      "simpleTitle": "Pålidelig beskyttelse mod strømproblemer",
      "bias": "positive",
-     "key": "protection",
-     "groupId": "bfbd5f17-ba63-4737-98f7-e09f6263f6e2"
+     "key": "power-protection",
+     "groupId": "365202ec-95be-43ff-8797-38e0b0d11632"
     },
-    "calmer and clearer television picture": {
-     "sentimentAnalysis": "Flere anmeldelser forbinder filteret med et roligere, klarere billede og færre billedforstyrrelser.",
-     "simpleTitle": "Roligere og klarere tv-billede",
+    "calmer, clearer sound with more detail and space": {
+     "sentimentAnalysis": "Filteret forbindes gentagne gange med en roligere baggrund, tydeligere detaljer, større dybde og mere præcis stereogengivelse.",
+     "simpleTitle": "Roligere og klarere lyd med flere detaljer og større rum",
      "bias": "positive",
-     "key": "video",
-     "groupId": "e6e82359-db1f-4d61-970c-2bf59ac2db0c"
+     "key": "sound-quality",
+     "groupId": "53e56f27-9bd3-4b1e-a903-c507f90368c2"
     },
-    "premium, solid construction": {
-     "sentimentAnalysis": "Byggekvalitet, design og den solide vægt giver et førsteklasses indtryk.",
-     "simpleTitle": "Førsteklasses, solid konstruktion",
-     "bias": "positive",
-     "key": "build",
-     "groupId": "1c5f3cab-a547-45a0-8207-6f57553b3d0b"
-    },
-    "no audible improvement for some systems": {
-     "sentimentAnalysis": "Nogle anmeldelser rapporterer ingen eller kun ringe hørbar ændring, især i allerede veludstyrede anlæg.",
-     "simpleTitle": "Ingen hørbar forbedring i visse anlæg",
+    "the sound improvement is not always audible": {
+     "sentimentAnalysis": "Nogle anlæg giver kun lille eller ingen tydeligt hørbar forbedring, hvilket gør den høje pris sværere at retfærdiggøre.",
+     "simpleTitle": "Lydforbedringen er ikke altid hørbar",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "e264fd2b-6578-4692-a793-050a5fb9c699"
+     "key": "sound-quality",
+     "groupId": "53e56f27-9bd3-4b1e-a903-c507f90368c2"
+    },
+    "cleaner and calmer television pictures": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver et mere stabilt og klart billede med færre forstyrrelser og bedre seerkomfort.",
+     "simpleTitle": "Renere og roligere tv-billeder",
+     "bias": "positive",
+     "key": "picture-quality",
+     "groupId": "eadf4c5a-bc0c-46c9-af8c-401a8ad32f2e"
+    },
+    "solid construction and good value": {
+     "sentimentAnalysis": "Produktet opfattes som velbygget, pålideligt og rimeligt prissat i forhold til kvaliteten.",
+     "simpleTitle": "Solid konstruktion og god værdi",
+     "bias": "positive",
+     "key": "build-value",
+     "groupId": "385f1834-13b6-443b-b870-8fa954853621"
     }
    },
    "grouping": {
-    "e264fd2b-6578-4692-a793-050a5fb9c699": {
+    "53e56f27-9bd3-4b1e-a903-c507f90368c2": {
      "title": "Lydkvalitet",
-     "id": "e264fd2b-6578-4692-a793-050a5fb9c699",
+     "id": "53e56f27-9bd3-4b1e-a903-c507f90368c2",
      "references": [
       "074103cb-634c-4893-a8ba-83301dec0d50",
       "90ee315d-4539-40c0-bde7-e1beed39acf0",
@@ -198,7 +190,6 @@
       "2d459bbc-bbd8-4f5a-9a69-3954e75a5337",
       "c5a628d7-d133-4bc7-98c7-87230e7fdb62",
       "3fb60fec-f763-4167-8722-5263a523f718",
-      "fd2b5750-48be-40fc-84cd-e691f31b29d7",
       "f5c88dc6-573b-456f-a2e5-a2002efb6f29",
       "65835cb3-2fad-4563-9684-34037a6bddd0",
       "6b491eb9-7f56-42ab-bb57-a5ba9e6ca0b4",
@@ -212,22 +203,24 @@
       "44fb9dbb-8fc9-48d0-9d52-97afeebb926c"
      ]
     },
-    "bfbd5f17-ba63-4737-98f7-e09f6263f6e2": {
+    "365202ec-95be-43ff-8797-38e0b0d11632": {
      "title": "Strømbeskyttelse",
-     "id": "bfbd5f17-ba63-4737-98f7-e09f6263f6e2",
+     "id": "365202ec-95be-43ff-8797-38e0b0d11632",
      "references": [
       "b75af3f7-1eb4-4cdc-b3f0-da1f699e65d7",
+      "0d9e9d39-30ad-4664-be39-617154e93144",
       "c021b2b0-67c7-45cb-a7ae-9dbf5dba954e",
       "97fccab8-4893-4bd2-b358-f869be060b50",
+      "3fb60fec-f763-4167-8722-5263a523f718",
       "129d146f-afa9-44fc-a4d3-45783ee13459",
       "548dedbb-f60d-43ae-ac2a-625a779550da",
       "277db14f-db29-4bc9-8179-5371ad2dd86d",
       "44fb9dbb-8fc9-48d0-9d52-97afeebb926c"
      ]
     },
-    "e6e82359-db1f-4d61-970c-2bf59ac2db0c": {
+    "eadf4c5a-bc0c-46c9-af8c-401a8ad32f2e": {
      "title": "Billedkvalitet",
-     "id": "e6e82359-db1f-4d61-970c-2bf59ac2db0c",
+     "id": "eadf4c5a-bc0c-46c9-af8c-401a8ad32f2e",
      "references": [
       "90ee315d-4539-40c0-bde7-e1beed39acf0",
       "b1a4e749-9aeb-4294-b1f3-b1a99dcbe4c9",
@@ -236,13 +229,14 @@
       "e754e016-ac5a-4179-9e99-2f282d87829e"
      ]
     },
-    "1c5f3cab-a547-45a0-8207-6f57553b3d0b": {
-     "title": "Byggekvalitet",
-     "id": "1c5f3cab-a547-45a0-8207-6f57553b3d0b",
+    "385f1834-13b6-443b-b870-8fa954853621": {
+     "title": "Byggekvalitet og værdi",
+     "id": "385f1834-13b6-443b-b870-8fa954853621",
      "references": [
       "7932e986-e1a0-4e38-aa87-73932b2583df",
-      "b1a4e749-9aeb-4294-b1f3-b1a99dcbe4c9",
-      "2d459bbc-bbd8-4f5a-9a69-3954e75a5337",
+      "41991c24-cafd-4883-9c49-b7c16bc699e3",
+      "e0af9fa6-2e7b-44f8-acbf-a0c3cb71cde5",
+      "63086e48-a31e-49ac-b399-ef7c8fb3e4ea",
       "83cafcb1-d049-481c-a840-fff544396994"
      ]
     }

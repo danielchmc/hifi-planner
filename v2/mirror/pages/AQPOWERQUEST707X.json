@@ -125,7 +125,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 1,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -154,34 +154,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQPOWERQUEST707X roses bredt for en renere, roligere og mere detaljeret lyd med større åbenhed, dynamik, baskontrol og tredimensionalitet. Forbedringen beskrives ofte som så markant, at det eksisterende hi-fi-anlæg føles opgraderet, mens byggekvalitet og værdi også får ros. Systemmatchning er vigtig, da én kombination mistede noget åbenhed i diskanten og ikke fungerede godt sammen.",
+   "summary": "AQPOWERQUEST707X roses bredt for en renere, roligere og mere detaljeret lyd med større åbenhed, dynamik, baskontrol og tredimensionel dybde. Filteret kan få musikken til at virke mere stabil, slagkraftig og afslørende, samtidig med at det i ét hjemmebiograf-setup forbedrede billedkvaliteten og gav beskyttelse til tilsluttet udstyr. AQPOWERQUEST707X virker især overbevisende i seriøse hi-fi-anlæg, men systemmatchning er vigtig, da ét setup mistede noget diskantklarhed.",
    "headlines": {
-    "cleaner, clearer and more detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende større klarhed, flere detaljer, åbenhed og opløsning efter installationen.",
-     "simpleTitle": "Renere, klarere og mere detaljeret lyd",
+    "cleaner, calmer and more detailed sound": {
+     "sentimentAnalysis": "Filteret forbindes gentagne gange med en roligere, renere gengivelse og flere musikalske detaljer.",
+     "simpleTitle": "Renere, roligere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "clarity-detail",
-     "groupId": "e4191d8b-b1d5-4ac8-8f25-6a03b805b25c"
+     "key": "cleaner-calm-detail",
+     "groupId": "5d1d77bb-bd51-4336-ac38-92a9afce3932"
     },
-    "calmer, cleaner and more stable presentation": {
-     "sentimentAnalysis": "Flere anmeldelser roser en roligere, mere kontrolleret og mere stabil lydgengivelse.",
-     "simpleTitle": "Roligere, renere og mere stabilt lydbillede",
+    "more open, dynamic and three-dimensional presentation": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver et mere rummeligt, impulsivt og dynamisk lydbillede, der gør musikken mere medrivende.",
+     "simpleTitle": "Mere åben, dynamisk og tredimensionel gengivelse",
      "bias": "positive",
-     "key": "calm-stability",
-     "groupId": "e4191d8b-b1d5-4ac8-8f25-6a03b805b25c"
+     "key": "open-dynamic-immersive",
+     "groupId": "5d1d77bb-bd51-4336-ac38-92a9afce3932"
     },
-    "stronger dynamics and tighter bass": {
-     "sentimentAnalysis": "Produktet forbindes med mere kraft, dynamik, bastryk og baspræcision.",
-     "simpleTitle": "Større dynamik og strammere bas",
+    "tighter and more powerful bass": {
+     "sentimentAnalysis": "Filteret får æren for mindre basforvrængning samt mere tryk, præcision og styrke.",
+     "simpleTitle": "Strammere og kraftigere bas",
      "bias": "positive",
-     "key": "dynamics-bass",
-     "groupId": "e4191d8b-b1d5-4ac8-8f25-6a03b805b25c"
+     "key": "bass-control",
+     "groupId": "5d1d77bb-bd51-4336-ac38-92a9afce3932"
+    },
+    "treble openness can depend on system matching": {
+     "sentimentAnalysis": "Systemsynergien er ikke universel: Ét setup mistede noget diskantklarhed, mens et andet trods forbedring stadig havde en smule basforvrængning.",
+     "simpleTitle": "Diskantens åbenhed kan afhænge af systemmatchning",
+     "bias": "negative",
+     "key": "system-matching",
+     "groupId": "5d1d77bb-bd51-4336-ac38-92a9afce3932"
     }
    },
    "grouping": {
-    "e4191d8b-b1d5-4ac8-8f25-6a03b805b25c": {
+    "5d1d77bb-bd51-4336-ac38-92a9afce3932": {
      "title": "Lydkvalitet",
-     "id": "e4191d8b-b1d5-4ac8-8f25-6a03b805b25c",
+     "id": "5d1d77bb-bd51-4336-ac38-92a9afce3932",
      "references": [
       "28e4fea7-1da6-44fe-94d9-c571282e64a4",
       "aecb8808-4e9b-4e37-8b23-22f076db8f9c",
@@ -199,15 +206,15 @@
      ]
     }
    },
-   "rating": 4.82608695652174,
-   "count": 23,
-   "reviewCount": 15,
+   "rating": 4.83333333333333,
+   "count": 24,
+   "reviewCount": 16,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 20
+    "5": 21
    }
   },
   "brandName": "AudioQuest",

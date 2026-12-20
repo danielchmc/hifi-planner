@@ -116,7 +116,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 10,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -138,27 +138,46 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQPREAMPJUMPERSX leverer en varm, fyldig og mærkbart mere detaljeret lyd med forbedret dynamik og et medrivende løft i forhold til standardmetalbøjler. Den solide byggekvalitet og holdbare konstruktion giver tillid til langvarig brug. En meget tilfredsstillende opgradering til kompatible forstærkere, især hvor de originale bøjler begrænser ydelsen.",
+   "summary": "AQPREAMPJUMPERSX leverer en varm, slagkraftig og medrivende opgradering med tydeligt forbedret dynamik, flere detaljer og bedre samlet lyd end almindelige metalbøjler. Den solide konstruktion og de fleksible, holdbare kabler giver tillid, mens hurtig og hjælpsom service fuldender den gode oplevelse. En stærk anbefaling til kompatible forstærkere, især hvor standardbøjler begrænser ydelsen.",
    "headlines": {
-    "high-quality construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver produktet som et kvalitetsprodukt med en robust konstruktion, der kan tåle gentagen bøjning over tid.",
-     "simpleTitle": "Konstruktion i høj kvalitet",
+    "robust, high-quality construction": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent produktet som af høj kvalitet, solidt bygget og holdbart nok til gentagen bøjning og lang tids brug.",
+     "simpleTitle": "Robust konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "367795a3-e4ac-4730-aecf-37ff80005663"
+     "key": "durable_construction",
+     "groupId": "fd6be0b7-8e67-43fa-b4cf-41062c884f98"
     },
-    "noticeable improvement in sound": {
-     "sentimentAnalysis": "Jumperne roses konsekvent for en tydeligt hørbar forbedring med mere dynamik, flere detaljer og en bedre lydoplevelse.",
-     "simpleTitle": "Mærkbar forbedring af lyden",
+    "clear improvement in sound": {
+     "sentimentAnalysis": "Bøjlerne roses for en hørbar og markant forbedring i forhold til standardforbindelser med bedre dynamik, flere detaljer og større klarhed.",
+     "simpleTitle": "Tydelig lydforbedring",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "97ac0bfd-d7d5-4b27-b05e-7657cf1776df"
+     "key": "sound_upgrade",
+     "groupId": "0b340879-0617-43ab-8004-536e5d6fa4e3"
+    },
+    "fast and helpful service": {
+     "sentimentAnalysis": "Sælgersupporten beskrives som opmærksom og hjælpsom, mens hurtig afsendelse bidrager til en problemfri købsoplevelse.",
+     "simpleTitle": "Hurtig og hjælpsom service",
+     "bias": "positive",
+     "key": "responsive_service",
+     "groupId": "e3cfaa0d-0d85-4a12-8d09-124d64bf5f71"
     }
    },
    "grouping": {
-    "97ac0bfd-d7d5-4b27-b05e-7657cf1776df": {
+    "fd6be0b7-8e67-43fa-b4cf-41062c884f98": {
+     "title": "Byggekvalitet",
+     "id": "fd6be0b7-8e67-43fa-b4cf-41062c884f98",
+     "references": [
+      "76728b0a-ed08-4b8f-9131-f2e411e22f6b",
+      "332e94b1-ed7f-475a-84da-a3c1a8ed07e0",
+      "e1fa40b0-ff94-426a-89c3-0f9c7642e6af",
+      "c9331408-cb96-4a8e-b86e-92c7162605b0",
+      "58b5461b-55c0-4be6-8cac-604e4c847eec",
+      "a85e99a0-5c2a-4120-acd6-db0348a75983"
+     ]
+    },
+    "0b340879-0617-43ab-8004-536e5d6fa4e3": {
      "title": "Lydkvalitet",
-     "id": "97ac0bfd-d7d5-4b27-b05e-7657cf1776df",
+     "id": "0b340879-0617-43ab-8004-536e5d6fa4e3",
      "references": [
       "b93bf915-95a2-46c7-9381-c5a86f860ffb",
       "9ed8d051-b871-4e75-8bb6-0352a148a464",
@@ -167,15 +186,12 @@
       "d8931229-22f3-420f-bffa-17058b5f55b2"
      ]
     },
-    "367795a3-e4ac-4730-aecf-37ff80005663": {
-     "title": "Byggekvalitet",
-     "id": "367795a3-e4ac-4730-aecf-37ff80005663",
+    "e3cfaa0d-0d85-4a12-8d09-124d64bf5f71": {
+     "title": "Service og levering",
+     "id": "e3cfaa0d-0d85-4a12-8d09-124d64bf5f71",
      "references": [
-      "76728b0a-ed08-4b8f-9131-f2e411e22f6b",
-      "332e94b1-ed7f-475a-84da-a3c1a8ed07e0",
-      "e1fa40b0-ff94-426a-89c3-0f9c7642e6af",
-      "c9331408-cb96-4a8e-b86e-92c7162605b0",
-      "58b5461b-55c0-4be6-8cac-604e4c847eec"
+      "9ed8d051-b871-4e75-8bb6-0352a148a464",
+      "247a1661-94e8-458b-adbf-77c29440a55d"
      ]
     }
    },

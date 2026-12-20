@@ -233,8 +233,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
-     "availableQuantity": 40,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -383,7 +383,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 14,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -528,8 +528,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
-     "availableQuantity": 41,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 35,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -616,55 +616,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "JBL Tour Pro 3 leverer varm, fyldig og medrivende lyd med klare diskanttoner, kraftfuld bas og mange indstillingsmuligheder. Støjreduktion, komfort, batteritid og funktionerne i det smarte etui bliver ofte fremhævet positivt og får ørepropperne til at føles alsidige og eksklusive. Bluetooth-stabilitet, opkald udendørs, touch-betjening og enkelte softwaredetaljer kan dog forbedres.",
+   "summary": "JBL Tour Pro 3 leverer en varm, fyldig og medrivende lyd med effektiv støjreduktion, behagelig pasform til hverdagsbrug samt en funktionsrig app og etui. Musikgengivelsen får især stor ros, mens batteritid, forbindelse og samtalekvalitet generelt er gode. Der er stadig enkelte problemer med software, touchbetjening og opkald udendørs, og ørepropperne kan sidde mindre sikkert under sport, men helheden føles eksklusiv og stærkt anbefalelsesværdig.",
    "headlines": {
-    "effective noise cancellation": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver støjreduktionen som meget god og effektiv til at lukke omgivende lyde ude.",
-     "simpleTitle": "Effektiv støjreduktion",
-     "bias": "positive",
-     "key": "noise-cancellation",
-     "groupId": "25ad75b9-0116-498a-9cd0-67c0e7b6f9ff"
-    },
-    "rich, detailed sound with powerful bass": {
-     "sentimentAnalysis": "Lyden roses gentagne gange som fyldig, kraftfuld, klar og medrivende, især på grund af den stærke bas og detaljerede diskant.",
-     "simpleTitle": "Fyldig, detaljeret lyd med kraftfuld bas",
+    "rich, powerful and immersive sound": {
+     "sentimentAnalysis": "Musikgengivelsen beskrives gentagne gange som fremragende, detaljeret, fyldig og medrivende med kraftig bas og klare diskanttoner.",
+     "simpleTitle": "Fyldig, kraftfuld og medrivende lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "218795d2-4305-46ad-9105-f55a21b19343"
+     "groupId": "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd"
     },
-    "comfortable fit for everyday use": {
-     "sentimentAnalysis": "Ørepropperne beskrives gentagne gange som komfortable og med en god pasform til almindelig brug.",
-     "simpleTitle": "Komfortabel pasform til hverdagsbrug",
+    "noise cancellation blocks the outside world": {
+     "sentimentAnalysis": "Støjreduktionen roses bredt for effektivt at dæmpe omgivelserne og tilbyde nyttige lyttetilstande.",
+     "simpleTitle": "Støjreduktionen lukker omverdenen ude",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "ea0f4aac-69b9-4a92-8c20-1e768c5c9993"
+     "key": "noise-cancellation",
+     "groupId": "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4"
     },
-    "app and case offer many useful features": {
-     "sentimentAnalysis": "Appen og touch-etuiet værdsættes for de mange indstillinger, praktiske betjening og særlige funktioner.",
-     "simpleTitle": "App og etui har mange nyttige funktioner",
+    "comfortable fit for everyday listening": {
+     "sentimentAnalysis": "Flere anmeldelser roser ørepropperne for at være behagelige og sidde godt ved normal brug.",
+     "simpleTitle": "Behagelig pasform til hverdagsbrug",
      "bias": "positive",
-     "key": "smart-features",
-     "groupId": "2ea5bc4f-daa2-4125-bea6-e2d262351581"
+     "key": "comfort-fit",
+     "groupId": "056f6496-dea8-4263-b157-79f9b9c42330"
     },
-    "touch controls and software need refinement": {
-     "sentimentAnalysis": "Anmeldelser nævner begrænsede muligheder for at tilpasse touch-betjeningen, en følsom skærm i etuiet og begrænsninger i appen, som gør oplevelsen mindre gennemført.",
-     "simpleTitle": "Touch-betjening og software bør forbedres",
+    "app and touch controls need refinement": {
+     "sentimentAnalysis": "Appen og etuiet tilbyder mange funktioner, men der ønskes mere tilpasningsmulig betjening, færre utilsigtede berøringer og softwareforbedringer.",
+     "simpleTitle": "App og touchbetjening trænger til forbedringer",
      "bias": "negative",
-     "key": "smart-features",
-     "groupId": "2ea5bc4f-daa2-4125-bea6-e2d262351581"
+     "key": "app-controls",
+     "groupId": "7babb562-0c50-412c-acc0-92cc88771d8b"
     },
-    "outdoor calls can suffer from connection and microphone problems": {
-     "sentimentAnalysis": "Ustabil Bluetooth og den adaptive støjreduktions funktion kan gøre brugerens stemme svær eller umulig at høre under opkald.",
-     "simpleTitle": "Opkald udendørs kan påvirkes af forbindelses- og mikrofonproblemer",
+    "outdoor calls can trigger problematic adaptive filtering": {
+     "sentimentAnalysis": "Samtaleydeevnen kritiseres for ustabil Bluetooth og adaptiv støjfiltrering, som udendørs kan gøre stemmen svær eller umulig for modtageren at høre.",
+     "simpleTitle": "Opkald udendørs kan udløse problematisk adaptiv filtrering",
      "bias": "negative",
-     "key": "calls-connectivity",
-     "groupId": "fd35f255-4bbf-4d29-b3fe-9998b65cfee4"
+     "key": "calls",
+     "groupId": "cf671012-73c4-4446-b881-06f86b95aa48"
     }
    },
    "grouping": {
-    "218795d2-4305-46ad-9105-f55a21b19343": {
+    "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd": {
      "title": "Lydkvalitet",
-     "id": "218795d2-4305-46ad-9105-f55a21b19343",
+     "id": "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd",
      "references": [
       "0fd58661-aa70-4be1-93e8-cdf31763b421",
       "a62c5f25-1314-40cd-8a09-024f2f8b6c26",
@@ -675,6 +668,7 @@
       "ed1591f0-68dc-4a4a-980b-5fa77a688381",
       "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
       "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
+      "892dfff9-3d48-4843-9486-d18b4fbb8886",
       "76b36945-4309-41fa-b7ea-ed63f4aa7c52",
       "90cf786f-d923-42f9-be25-7954613f6907",
       "ea1ce0c3-3437-4a53-8384-39664fda7009",
@@ -691,74 +685,70 @@
       "17ccef48-0c1d-4826-a109-17f0fdf2f66a"
      ]
     },
-    "2ea5bc4f-daa2-4125-bea6-e2d262351581": {
-     "title": "Smarte funktioner og betjening",
-     "id": "2ea5bc4f-daa2-4125-bea6-e2d262351581",
-     "references": [
-      "cdf80376-12c1-4454-91ca-03fec1643768",
-      "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
-      "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
-      "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
-      "84f6100d-6339-4b04-85a5-cc32df21b9fc",
-      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
-      "7e1bbcf8-ac68-4b0e-aadd-76014a0b0ea8",
-      "1e0b5c27-b53a-4bc4-9d5d-8d95610e27bd",
-      "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
-      "00b686eb-ec7d-4e1e-88a2-9e37dc1b2f75"
-     ]
-    },
-    "25ad75b9-0116-498a-9cd0-67c0e7b6f9ff": {
+    "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4": {
      "title": "Støjreduktion",
-     "id": "25ad75b9-0116-498a-9cd0-67c0e7b6f9ff",
+     "id": "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4",
      "references": [
       "9df370cb-a63f-408e-aef6-321e0ab7e59f",
       "cdf80376-12c1-4454-91ca-03fec1643768",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
-      "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
       "76b36945-4309-41fa-b7ea-ed63f4aa7c52",
+      "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
       "83e15f8d-97a2-488c-ac9c-a6a4faf8cf8c",
       "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
       "00b686eb-ec7d-4e1e-88a2-9e37dc1b2f75"
      ]
     },
-    "ea0f4aac-69b9-4a92-8c20-1e768c5c9993": {
+    "056f6496-dea8-4263-b157-79f9b9c42330": {
      "title": "Komfort og pasform",
-     "id": "ea0f4aac-69b9-4a92-8c20-1e768c5c9993",
+     "id": "056f6496-dea8-4263-b157-79f9b9c42330",
      "references": [
       "cdf80376-12c1-4454-91ca-03fec1643768",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
+      "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
       "34446543-ca0e-4523-aa2b-d060dea6e2f3",
       "c4ca8dee-e82b-459d-bc8a-908e38ce5d9f",
       "b2901966-1e36-4da7-bbb4-8557bf842644",
       "62fe5b3e-ebe9-4163-8500-4848efdd2f75",
-      "17ccef48-0c1d-4826-a109-17f0fdf2f66a",
-      "84f6100d-6339-4b04-85a5-cc32df21b9fc"
+      "17ccef48-0c1d-4826-a109-17f0fdf2f66a"
      ]
     },
-    "fd35f255-4bbf-4d29-b3fe-9998b65cfee4": {
-     "title": "Opkald og forbindelse",
-     "id": "fd35f255-4bbf-4d29-b3fe-9998b65cfee4",
+    "7babb562-0c50-412c-acc0-92cc88771d8b": {
+     "title": "App og betjening",
+     "id": "7babb562-0c50-412c-acc0-92cc88771d8b",
+     "references": [
+      "cdf80376-12c1-4454-91ca-03fec1643768",
+      "90cf786f-d923-42f9-be25-7954613f6907",
+      "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
+      "84f6100d-6339-4b04-85a5-cc32df21b9fc",
+      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
+      "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
+      "7e1bbcf8-ac68-4b0e-aadd-76014a0b0ea8",
+      "1e0b5c27-b53a-4bc4-9d5d-8d95610e27bd"
+     ]
+    },
+    "cf671012-73c4-4446-b881-06f86b95aa48": {
+     "title": "Samtalekvalitet",
+     "id": "cf671012-73c4-4446-b881-06f86b95aa48",
      "references": [
       "80a23373-933c-4335-ac98-28f225e622d9",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
       "3a0bdbc2-003a-4c53-8cbf-9b0ce623ab9f",
       "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
-      "ed1591f0-68dc-4a4a-980b-5fa77a688381",
       "a0a8c454-4cb3-463c-ac85-44beb098ab13",
-      "f4dac86c-7a23-4e50-8806-ef335660937f",
-      "cdf80376-12c1-4454-91ca-03fec1643768"
+      "f4dac86c-7a23-4e50-8806-ef335660937f"
      ]
     }
    },
-   "rating": 4.6,
-   "count": 65,
-   "reviewCount": 39,
+   "rating": 4.59701492537313,
+   "count": 67,
+   "reviewCount": 41,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 1,
-    "4": 14,
-    "5": 47
+    "4": 15,
+    "5": 48
    }
   },
   "brandName": "JBL",

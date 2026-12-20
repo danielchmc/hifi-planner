@@ -29,7 +29,7 @@
    "9f117535-e53a-4540-9a5a-d75f81559972",
    "88b303d5-a2b5-49a2-9436-c6d3514c8dfc"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 283768,
@@ -222,11 +222,12 @@
      "productCode": "JBLLIVEBEAM4BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 19. december",
-     "deliveryDate": "2026-12-19T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 166,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -315,8 +316,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499,
-     "unitPriceBefore": 790
+     "unitPrice": 1499
     },
     "techSpecs": [
      {
@@ -352,7 +352,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 23,
+     "availableQuantity": 17,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -441,8 +441,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499,
-     "unitPriceBefore": 799
+     "unitPrice": 1499
     },
     "techSpecs": [
      {
@@ -477,8 +476,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "availableQuantity": 54,
+     "numberOfStoresExperience": 15,
+     "availableQuantity": 41,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -567,8 +566,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499,
-     "unitPriceBefore": 799
+     "unitPrice": 1499
     },
     "techSpecs": [
      {
@@ -604,7 +602,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 14,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -693,8 +691,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499,
-     "unitPriceBefore": 790
+     "unitPrice": 1499
     },
     "techSpecs": [
      {
@@ -730,7 +727,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 16,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -819,8 +816,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 1499,
-     "unitPriceBefore": 799
+     "unitPrice": 1499
     },
     "techSpecs": [
      {
@@ -856,7 +852,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 25,
+     "availableQuantity": 22,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -991,7 +987,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 24,
+     "availableQuantity": 13,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -1073,15 +1069,15 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.25,
-   "count": 4,
-   "reviewCount": 3,
+   "rating": 4.44444444444444,
+   "count": 9,
+   "reviewCount": 6,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 1,
-    "5": 2
+    "4": 3,
+    "5": 5
    }
   },
   "boxContent": [

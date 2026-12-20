@@ -35,7 +35,7 @@
    "12f4ae71-8f82-4171-a1ce-ec9627827f24",
    "b8764151-9030-4361-8768-2f797a4f71e9"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 222100,
@@ -85,6 +85,37 @@
   },
   "techSpecs": [
    {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Trådløst aktivt højtalersystem\n2-vejs basrefleks-konstruktion \nOpløsning på musiksignal mellem højtalere (resamplet): 24-bit/48kHz (trådløst), 24-bit/96kHz (kablet)\nIndbygget forstærker (pr. højtaler): 70 watt Klasse D (bas), 30 watt Klasse D (diskant), målemetode ikke angivet\nDiskant: 3/4” coaxial aluminiumsdome\nBas/mellemtone: 4,5” Uni-Q med membran i magnesium/aluminium \nIndbygget D/A-konverter\nMaksimal opløsning: 24-bit/384kHz (netværk), 24-bit/192kHz (HDMI/coaxial), 24-bit/96kHz (optisk)\nOBS: Ved trådløs forbindelse mellem højtalerne er maksimal opløsning på afspilningen 24-bit/48kHz. Ved kablet forbindelse mellem højtalerne øges dette til 24-bit/96kHz\nLydformater (alle indgange): MP3, M4A, AAC, FLAC, WAV, AIFF, ALAC, WMA, LPCM, Ogg Vorbis\nLydformater (netværk): DSD64/128/256)\nIndbygget dual-band trådløst netværk (802.11a/b/g/n/ac, 2,4/5GHz)\nAuto-tænd/sluk \nFjernbetjening og 3 meter Ethernetkabel til indbyrdes forbindelse (valgfrit) medfølger \nVægt (sæt): 7,2 kg\n* Afhænger af EQ-indstilling\n** De opgivne tal for energiforbrug er pr. højtaler"
+     }
+    ]
+   },
+   {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "LFE"
+     },
+     {
+      "term": "Lydindgang",
+      "value": "HDMI, Optisk, Minijack/AUX, USB C"
+     },
+     {
+      "term": "Indgang (andet)",
+      "value": "Ethernet, USB A"
+     },
+     {
+      "term": "Trådløs overførsel",
+      "value": "Bluetooth-indgang, Wi-Fi"
+     }
+    ]
+   },
+   {
     "index": 10,
     "title": "Ydelse",
     "content": [
@@ -127,37 +158,6 @@
      {
       "term": "Brugsscenarier",
       "value": "TV, PC/Mac, Pladespiller, Subwoofer"
-     }
-    ]
-   },
-   {
-    "index": 9,
-    "title": "Tilslutninger",
-    "content": [
-     {
-      "term": "Lydudgang",
-      "value": "LFE"
-     },
-     {
-      "term": "Lydindgang",
-      "value": "HDMI, Optisk, Minijack/AUX, USB C"
-     },
-     {
-      "term": "Indgang (andet)",
-      "value": "Ethernet, USB A"
-     },
-     {
-      "term": "Trådløs overførsel",
-      "value": "Bluetooth-indgang, Wi-Fi"
-     }
-    ]
-   },
-   {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Trådløst aktivt højtalersystem\n2-vejs basrefleks-konstruktion \nOpløsning på musiksignal mellem højtalere (resamplet): 24-bit/48kHz (trådløst), 24-bit/96kHz (kablet)\nIndbygget forstærker (pr. højtaler): 70 watt Klasse D (bas), 30 watt Klasse D (diskant), målemetode ikke angivet\nDiskant: 3/4” coaxial aluminiumsdome\nBas/mellemtone: 4,5” Uni-Q med membran i magnesium/aluminium \nIndbygget D/A-konverter\nMaksimal opløsning: 24-bit/384kHz (netværk), 24-bit/192kHz (HDMI/coaxial), 24-bit/96kHz (optisk)\nOBS: Ved trådløs forbindelse mellem højtalerne er maksimal opløsning på afspilningen 24-bit/48kHz. Ved kablet forbindelse mellem højtalerne øges dette til 24-bit/96kHz\nLydformater (alle indgange): MP3, M4A, AAC, FLAC, WAV, AIFF, ALAC, WMA, LPCM, Ogg Vorbis\nLydformater (netværk): DSD64/128/256)\nIndbygget dual-band trådløst netværk (802.11a/b/g/n/ac, 2,4/5GHz)\nAuto-tænd/sluk \nFjernbetjening og 3 meter Ethernetkabel til indbyrdes forbindelse (valgfrit) medfølger \nVægt (sæt): 7,2 kg\n* Afhænger af EQ-indstilling\n** De opgivne tal for energiforbrug er pr. højtaler"
      }
     ]
    },
@@ -221,6 +221,12 @@
    "url": "/hojtalere/kompakt-hojtaler/",
    "id": 69678
   },
+  "stockItemAlternative": {
+   "save": "1.491,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=KEFLSX2",
+   "availableQuantity": 1,
+   "lowestPrice": "9.499,-"
+  },
   "variants": [
    {
     "id": 222107,
@@ -236,8 +242,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 10990,
-     "unitPriceBefore": 8639
+     "unitPrice": 10990
     },
     "techSpecs": [
      {
@@ -273,11 +278,12 @@
      "productCode": "KEFLSX2CARBONBLACK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 49,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -352,8 +358,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 10990,
-     "unitPriceBefore": 8795
+     "unitPrice": 10990
     },
     "techSpecs": [
      {
@@ -390,11 +395,12 @@
      "productCode": "KEFLSX2SOUNDWAVE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 31,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -467,8 +473,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 10990,
-     "unitPriceBefore": 8639
+     "unitPrice": 10990
     },
     "techSpecs": [
      {
@@ -504,11 +509,12 @@
      "productCode": "KEFLSX2AMBERHAZE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 16,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -583,8 +589,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 10990,
-     "unitPriceBefore": 8639
+     "unitPrice": 10990
     },
     "techSpecs": [
      {
@@ -620,11 +625,12 @@
      "productCode": "KEFLSX2COTTONWHITE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 36,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -762,49 +768,65 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEF LSX II leverer en bemærkelsesværdig klar, naturlig og rummelig lyd fra et kompakt design med tydelige stemmer, detaljerede instrumenter, slagkraftig bas og en medrivende gengivelse. Højttalerne fungerer især godt på skriveborde, kontorer, til fjernsyn og i mindre stuer, mens design og tilslutningsmuligheder ofte bliver rost. Den dybe bas kan være begrænset for nogle lyttere, hvilket gør en subwoofer attraktiv, og appen, opsætningen samt lejlighedsvise forbindelsesproblemer er de største ulemper.",
+   "summary": "KEF LSX II får bred ros for varm, klar, detaljeret og medrivende lyd fra et bemærkelsesværdigt kompakt kabinet samt et attraktivt design og et stærkt forhold mellem pris og kvalitet. Bassen er overraskende dyb og kontrolleret i forhold til størrelsen, men flere anmeldelser anbefaler en subwoofer for ægte fuldspektret dybde. Trådløs streaming, tilslutningsmuligheder og fleksibilitet i hverdagen fungerer generelt fremragende, mens opsætning i appen og lejlighedsvise forbindelsesproblemer giver lidt frustration.",
    "headlines": {
-    "clear, detailed and spacious sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som klar, naturlig, detaljeret og rummelig og usædvanligt stor i forhold til højttalernes kompakte størrelse.",
-     "simpleTitle": "Klar, detaljeret og rummelig lyd",
+    "big, detailed sound from a compact speaker": {
+     "sentimentAnalysis": "Højttalerne overgår konsekvent forventningerne med rummelig, kraftfuld og detaljeret lyd trods den lille størrelse.",
+     "simpleTitle": "Stor, detaljeret lyd fra en kompakt højttaler",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "96f0986c-64fa-423e-a324-5a78a611dbfc"
+     "key": "compact_sound",
+     "groupId": "01f7f45f-28a1-4808-a6a1-18a324da3797"
     },
-    "compact, attractive design": {
-     "sentimentAnalysis": "Det kompakte format og det elegante udseende bliver især værdsat på skriveborde, kontorer og i stuer, hvor større kabinetter ikke ønskes.",
-     "simpleTitle": "Kompakt og attraktivt design",
+    "clear, natural and musical presentation": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver klar, naturlig og levende gengivelse med tydelige stemmer, instrumentdetaljer og et fyldigere musikalsk indtryk.",
+     "simpleTitle": "Klar, naturlig og musikalsk gengivelse",
      "bias": "positive",
-     "key": "design_size",
-     "groupId": "7e940c7d-0197-4c91-90a2-c7082d4a2ac1"
+     "key": "clear_musical",
+     "groupId": "01f7f45f-28a1-4808-a6a1-18a324da3797"
     },
-    "app and connection reliability can frustrate": {
-     "sentimentAnalysis": "Nogle anmeldelser rapporterer lejlighedsvise problemer med Wi-Fi, HDMI eller appens genkendelse, mens appen også beskrives som kompliceret og for afhængig af registrering.",
-     "simpleTitle": "App og forbindelsesstabilitet kan frustrere",
+    "attractive, compact design suits desks and living rooms": {
+     "sentimentAnalysis": "Det kompakte format, den flotte finish og det attraktive udseende gør højttalerne nemme at placere på kontoret, skrivebordet eller i stuen.",
+     "simpleTitle": "Attraktivt, kompakt design til skrivebord og stue",
+     "bias": "positive",
+     "key": "compact_design",
+     "groupId": "093369d8-fceb-4ca6-b220-9f50fa880d15"
+    },
+    "surprisingly capable bass without a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser finder bassen tilstrækkeligt dyb, stram og tilfredsstillende til normal lytning uden en subwoofer.",
+     "simpleTitle": "Overraskende fyldig bas uden subwoofer",
+     "bias": "positive",
+     "key": "capable_bass",
+     "groupId": "cee891e3-4193-4afb-8580-624bc682e294"
+    },
+    "a subwoofer adds the missing low-end depth": {
+     "sentimentAnalysis": "De kompakte kabinetter kan ikke gengive den dybeste bas fuldt ud, så flere ejere tilføjer eller anbefaler en subwoofer for fuldspektret gennemslagskraft.",
+     "simpleTitle": "En subwoofer tilføjer den manglende dybbas",
      "bias": "negative",
-     "key": "setup_connectivity",
-     "groupId": "824b14c7-6212-41e8-945e-1bedad32864a"
+     "key": "subwoofer_depth",
+     "groupId": "cee891e3-4193-4afb-8580-624bc682e294"
     },
-    "broad connectivity and streaming support": {
-     "sentimentAnalysis": "Anmeldelser fremhæver alsidige indgange, trådløs streaming, AirPlay, Spotify-integration og understøttelse af højopløst lyd som store styrker.",
-     "simpleTitle": "Mange tilslutningsmuligheder og streaming",
+    "versatile wireless streaming and connections": {
+     "sentimentAnalysis": "Wi-Fi-streaming, AirPlay, Spotify-integration, hi-res-understøttelse og mange indgange ses som store styrker.",
+     "simpleTitle": "Alsidig trådløs streaming og tilslutning",
      "bias": "positive",
-     "key": "setup_connectivity",
-     "groupId": "824b14c7-6212-41e8-945e-1bedad32864a"
+     "key": "versatile_connections",
+     "groupId": "df0fbabd-2d0f-48fe-aed0-bb6869decb41"
     },
-    "strong bass, but limited deep bass": {
-     "sentimentAnalysis": "Flere anmeldelser roser bassen i forhold til størrelsen, men bemærker samtidig, at en ekstra subwoofer giver en mere fuldendt fuldbåndsgengivelse.",
-     "simpleTitle": "Kraftig bas, men begrænset dybbas",
+    "app setup and occasional connections can be troublesome": {
+     "sentimentAnalysis": "Nogle ejere rapporterer lejlighedsvise problemer med app, Wi-Fi, HDMI eller streaming, mens registrering og justering via appen kan føles kompliceret eller påtrængende.",
+     "simpleTitle": "App-opsætning og lejlighedsvise forbindelsesproblemer kan være besværlige",
      "bias": "negative",
-     "key": "bass_subwoofer",
-     "groupId": "76473f44-a7cd-422d-a8c8-163cf0680010"
+     "key": "setup_issues",
+     "groupId": "df0fbabd-2d0f-48fe-aed0-bb6869decb41"
     }
    },
    "grouping": {
-    "96f0986c-64fa-423e-a324-5a78a611dbfc": {
+    "01f7f45f-28a1-4808-a6a1-18a324da3797": {
      "title": "Lydkvalitet",
-     "id": "96f0986c-64fa-423e-a324-5a78a611dbfc",
+     "id": "01f7f45f-28a1-4808-a6a1-18a324da3797",
      "references": [
+      "7b56dd2f-04db-405f-aad7-fdb45bfc28b4",
+      "102c7454-2a6b-4134-a84e-e2ccf1a74be7",
       "ac11290a-8d0a-41a3-b004-c09798a04ff9",
       "eba3d557-8b73-43e2-ab00-0525a48853e9",
       "db5f53c5-646f-4f3f-a908-6a41217ac5af",
@@ -831,76 +853,78 @@
       "75744aab-6fd5-4a63-85f4-17ba68884f44",
       "c6a15d86-851d-48bf-95b4-27c81d35635e",
       "7c1f750a-da40-4427-ba80-8ae94fcadaf2",
-      "9a8d81c0-38ef-4dd2-b088-3ed8c53fa002",
-      "2b0a660d-3328-4448-b38f-415221c7521d",
       "4990c5c2-ae73-4ee8-9866-3f197c11477f",
       "cef8f693-8fd5-4ea3-a59c-495a1fb8cee7"
      ]
     },
-    "824b14c7-6212-41e8-945e-1bedad32864a": {
-     "title": "Opsætning og tilslutning",
-     "id": "824b14c7-6212-41e8-945e-1bedad32864a",
-     "references": [
-      "c435d524-5670-4937-81f7-da844dbb5b46",
-      "6865539d-d744-4b7b-bd82-ad9b9b6a4d3e",
-      "b04fa3e4-651a-4847-b775-2167b1c90ad6",
-      "575ea12c-09f2-49db-9149-c73079bd30ef",
-      "71f3facb-30db-4e67-bb75-dca1f77b173f",
-      "f61e1d23-c749-4485-9f70-ffe98cacf450",
-      "849aff62-c39f-48c0-93bf-d30d72d284c4",
-      "5fcb6d56-7d0c-400b-a762-19f557351a09",
-      "6c1897f0-aaab-4d8c-93b7-b1f2c481273d",
-      "2164e2bd-3f12-42b3-baa9-383966d66738",
-      "4df0dfb1-8c1a-42ce-a3e5-077ec503a23a",
-      "cad6a5b4-9949-414c-9ad2-664c0a1d4cfb",
-      "2b0a660d-3328-4448-b38f-415221c7521d",
-      "4990c5c2-ae73-4ee8-9866-3f197c11477f"
-     ]
-    },
-    "76473f44-a7cd-422d-a8c8-163cf0680010": {
+    "cee891e3-4193-4afb-8580-624bc682e294": {
      "title": "Bas og subwoofer",
-     "id": "76473f44-a7cd-422d-a8c8-163cf0680010",
+     "id": "cee891e3-4193-4afb-8580-624bc682e294",
      "references": [
+      "7b56dd2f-04db-405f-aad7-fdb45bfc28b4",
       "6865539d-d744-4b7b-bd82-ad9b9b6a4d3e",
       "5085b7a9-44f0-4eb1-932c-520b39bbad35",
       "231f3ab0-5e2f-49fb-90d2-4f6fa86a590d",
+      "711f1848-9d43-416f-86bb-1af4e853fa41",
+      "575ea12c-09f2-49db-9149-c73079bd30ef",
       "849aff62-c39f-48c0-93bf-d30d72d284c4",
       "5fcb6d56-7d0c-400b-a762-19f557351a09",
       "a10c6b59-ab8d-4513-a4cc-8a3b32df0bca",
+      "2164e2bd-3f12-42b3-baa9-383966d66738",
       "63c4e815-259e-46ba-acfa-f1b2916489d5",
       "87219871-689f-4286-9b72-4a5c06a0a067",
       "75744aab-6fd5-4a63-85f4-17ba68884f44",
       "c6a15d86-851d-48bf-95b4-27c81d35635e",
-      "7c1f750a-da40-4427-ba80-8ae94fcadaf2",
-      "2b0a660d-3328-4448-b38f-415221c7521d"
+      "2b0a660d-3328-4448-b38f-415221c7521d",
+      "7c1f750a-da40-4427-ba80-8ae94fcadaf2"
      ]
     },
-    "7e940c7d-0197-4c91-90a2-c7082d4a2ac1": {
+    "df0fbabd-2d0f-48fe-aed0-bb6869decb41": {
+     "title": "Tilslutning og opsætning",
+     "id": "df0fbabd-2d0f-48fe-aed0-bb6869decb41",
+     "references": [
+      "c435d524-5670-4937-81f7-da844dbb5b46",
+      "db5f53c5-646f-4f3f-a908-6a41217ac5af",
+      "6865539d-d744-4b7b-bd82-ad9b9b6a4d3e",
+      "b04fa3e4-651a-4847-b775-2167b1c90ad6",
+      "849aff62-c39f-48c0-93bf-d30d72d284c4",
+      "5fcb6d56-7d0c-400b-a762-19f557351a09",
+      "2164e2bd-3f12-42b3-baa9-383966d66738",
+      "4df0dfb1-8c1a-42ce-a3e5-077ec503a23a",
+      "6c1897f0-aaab-4d8c-93b7-b1f2c481273d",
+      "cad6a5b4-9949-414c-9ad2-664c0a1d4cfb",
+      "2b0a660d-3328-4448-b38f-415221c7521d",
+      "4990c5c2-ae73-4ee8-9866-3f197c11477f",
+      "71f3facb-30db-4e67-bb75-dca1f77b173f"
+     ]
+    },
+    "093369d8-fceb-4ca6-b220-9f50fa880d15": {
      "title": "Design og størrelse",
-     "id": "7e940c7d-0197-4c91-90a2-c7082d4a2ac1",
+     "id": "093369d8-fceb-4ca6-b220-9f50fa880d15",
      "references": [
       "db5f53c5-646f-4f3f-a908-6a41217ac5af",
       "863a3d7b-e3f2-487f-bd49-30bd52398dec",
       "999a0871-94bd-4d97-8341-96d874e7fcbb",
       "711f1848-9d43-416f-86bb-1af4e853fa41",
+      "575ea12c-09f2-49db-9149-c73079bd30ef",
+      "f61e1d23-c749-4485-9f70-ffe98cacf450",
       "849aff62-c39f-48c0-93bf-d30d72d284c4",
       "5fcb6d56-7d0c-400b-a762-19f557351a09",
-      "f61e1d23-c749-4485-9f70-ffe98cacf450",
       "c6a15d86-851d-48bf-95b4-27c81d35635e",
       "cad6a5b4-9949-414c-9ad2-664c0a1d4cfb",
       "cef8f693-8fd5-4ea3-a59c-495a1fb8cee7"
      ]
     }
    },
-   "rating": 4.78048780487805,
-   "count": 82,
-   "reviewCount": 44,
+   "rating": 4.7906976744186,
+   "count": 86,
+   "reviewCount": 47,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 12,
-    "5": 68
+    "5": 72
    }
   },
   "brandName": "KEF",
