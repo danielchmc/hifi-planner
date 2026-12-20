@@ -133,8 +133,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "availableQuantity": 144,
+     "numberOfStoresExperience": 21,
+     "availableQuantity": 62,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -179,73 +179,60 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTMATRUBCORK betragtes generelt som en effektiv og veludført plademåtte, der forbedrer dæmpningen og kan reducere statisk støj. Måtten kan give lyden mere tyngde og fylde, men den antistatiske effekt er ikke helt konsekvent, og nye plader kan nogle gange blive mere statiske, indtil de er rengjort. Samlet set anbefales måtten varmt til forbedring af et pladespiller-setup.",
+   "summary": "ESSTTMATRUBCORK er en varmt anbefalet slipmat, som fungerer pålideligt med flere pladespillere og opleves som en værdifuld opgradering. Korkkonstruktionen giver effektiv dæmpning og kan få lyden til at virke tungere, mere punchy og mere omsluttende. Den antistatiske ydeevne vurderes forskelligt: Nogle brugere oplever mindre statisk støj, mens andre rapporterer statisk elektricitet eller ufuldstændig antistatisk beskyttelse.",
    "headlines": {
     "effective damping": {
-     "sentimentAnalysis": "Måtten roses for effektivt at dæmpe vibrationer.",
+     "sentimentAnalysis": "Slipmatten roses for at dæmpe vibrationer og bidrage til en tungere, mere kontrolleret lyd.",
      "simpleTitle": "Effektiv dæmpning",
      "bias": "positive",
-     "key": "damping",
-     "groupId": "f6a2dba6-700e-47df-8808-7d25be3e34e5"
+     "key": "effective-damping",
+     "groupId": "6cfb6747-81e4-4466-a936-01c47b92bcce"
     },
-    "heavier, fuller sound": {
-     "sentimentAnalysis": "Måtten forbindes med en mere fyldig og tung lydgengivelse.",
-     "simpleTitle": "Tungere og fyldigere lyd",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "ad2ea279-ec1d-4897-85d6-fd8ba4065526"
-    },
-    "reduced static noise": {
-     "sentimentAnalysis": "Måtten kan reducere statisk støj, selv om effekten varierer efter plade og rengøring.",
-     "simpleTitle": "Mindre statisk støj",
-     "bias": "positive",
-     "key": "static-noise",
-     "groupId": "3f048cf1-9221-4e70-8606-b94414ebfb8d"
-    },
-    "antistatic performance is inconsistent": {
-     "sentimentAnalysis": "Den antistatiske effekt er ikke helt pålidelig, og nogle plader bliver mere statiske før rengøring.",
-     "simpleTitle": "Ujævn antistatisk effekt",
+    "static control is incomplete": {
+     "sentimentAnalysis": "Statisk elektricitet er fortsat et problem, da vinyl kan blive statisk opladet, og måtten ikke er helt antistatisk.",
+     "simpleTitle": "Den antistatiske kontrol er ufuldstændig",
      "bias": "negative",
-     "key": "static-noise",
-     "groupId": "3f048cf1-9221-4e70-8606-b94414ebfb8d"
+     "key": "incomplete-static-control",
+     "groupId": "6cfb6747-81e4-4466-a936-01c47b92bcce"
+    },
+    "reliable turntable performance": {
+     "sentimentAnalysis": "Slipmatten beskrives konsekvent som velfungerende med forskellige pladespilleropsætninger.",
+     "simpleTitle": "Pålidelig funktion på pladespillere",
+     "bias": "positive",
+     "key": "reliable-turntable-performance",
+     "groupId": "51ac7ab1-f88e-424a-9177-4a5fe238ffbd"
     }
    },
    "grouping": {
-    "3f048cf1-9221-4e70-8606-b94414ebfb8d": {
-     "title": "Statisk støj",
-     "id": "3f048cf1-9221-4e70-8606-b94414ebfb8d",
+    "6cfb6747-81e4-4466-a936-01c47b92bcce": {
+     "title": "Dæmpning og antistatisk kontrol",
+     "id": "6cfb6747-81e4-4466-a936-01c47b92bcce",
      "references": [
+      "c8b7f004-8281-4817-8b31-d5e30237526e",
       "0eeec714-cdbf-49ea-9344-762695673a6e",
       "400e7e21-7537-4861-ac5a-96bd081a5012",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
     },
-    "f6a2dba6-700e-47df-8808-7d25be3e34e5": {
-     "title": "Dæmpning",
-     "id": "f6a2dba6-700e-47df-8808-7d25be3e34e5",
+    "51ac7ab1-f88e-424a-9177-4a5fe238ffbd": {
+     "title": "Kompatibilitet med pladespillere",
+     "id": "51ac7ab1-f88e-424a-9177-4a5fe238ffbd",
      "references": [
-      "c8b7f004-8281-4817-8b31-d5e30237526e",
-      "e1a1d16c-5efd-4deb-8412-b527a8286c53"
-     ]
-    },
-    "ad2ea279-ec1d-4897-85d6-fd8ba4065526": {
-     "title": "Lydkvalitet",
-     "id": "ad2ea279-ec1d-4897-85d6-fd8ba4065526",
-     "references": [
-      "0eeec714-cdbf-49ea-9344-762695673a6e",
-      "400e7e21-7537-4861-ac5a-96bd081a5012"
+      "1fe200a7-3127-4e7b-bd56-688e73a66a18",
+      "936f9ae1-c7fa-429b-aaad-eb5e30237526",
+      "e80fb73b-3b58-4b68-839d-5c00c33cd1c4"
      ]
     }
    },
-   "rating": 4.80645161290323,
-   "count": 31,
-   "reviewCount": 7,
+   "rating": 4.81818181818182,
+   "count": 33,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 6,
-    "5": 25
+    "5": 27
    }
   },
   "brandName": "Essentials",
