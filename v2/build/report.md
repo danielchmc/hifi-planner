@@ -294,7 +294,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 - MoFi Electronics Fender x MoFi Precisiondeck (mofi-electronics-fender-x-mofi-precisiondeck)
 - Sinox SXA 1800 - DIN Female - 4xRCA (sinox-sxa-1800-din-female-4xrca)
 
-**Only outlet units on the website** (29): marked discontinued (`gone`, `goneWhy: outlet`) until the website sells them new again.
+**Only outlet units on the website** (28): marked discontinued (`gone`, `goneWhy: outlet`) until the website sells them new again.
 
 - Argon Audio FORUS 5 WALL [ARGFORUS5WX]
 - Bang & Olufsen Beosound Stage [BOSTAGE]
@@ -321,7 +321,6 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 - NAD C328 [NADC328]
 - NAD CI 16-60 DSP [NADCI16-60DSP]
 - Samsung QN70F [SAMTQ55QN70F]
-- Sonos Ray [SONRAY]
 - Philips OLED 811 [PHIOLED811]
 - Sony Bravia 9 [SONYKXR9B]
 - Sony Bravia 5 [SONYKXR5B]
@@ -340,11 +339,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 1 price changes, 0 products added, 0 removed.
-
-**Price changes**
-
-- Sony UBP-X700KB: 2999 → undefined
+Since the previous build: 0 price changes, 0 products added, 0 removed.
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 

@@ -110,8 +110,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 10,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -188,8 +188,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
+     "numberOfStoresExperience": 3,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -287,51 +287,56 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQ NRG-Y2 er et smukt forarbejdet og godt afskærmet strømkabel, der giver en subtil, men hørbar opgradering med varmere, roligere og mere dynamisk lyd. Den solide konstruktion, flotte finish og brede Hi-Fi-kompatibilitet gør kablet til en stærk anbefaling. Forbedringen er raffineret snarere end dramatisk, men den mere slagkraftige og fordybende gengivelse gør det svært at gå tilbage til et standardkabel.",
+   "summary": "AQ NRG-Y2 er et usædvanligt velbygget netkabel, som giver kompatibelt hi-fi-udstyr en varm, punchy og mere rolig lyd. De hørbare forbedringer er subtile, men overbevisende, med bedre dynamik, større ro og en mere medrivende gengivelse. Den solide konstruktion kan virke lidt tyk og stiv, men den flotte finish og effektive afskærmning gør kabellet meget anbefalelsesværdigt.",
    "headlines": {
-    "high-quality construction and finish": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver kablets kvalitet, flotte finish og solide konstruktion.",
-     "simpleTitle": "Høj konstruktion- og finishkvalitet",
+    "more dynamics and a calmer presentation": {
+     "sentimentAnalysis": "Kablet opleves som en anelse højere, roligere og mere dynamisk.",
+     "simpleTitle": "Mere dynamik og en roligere gengivelse",
      "bias": "positive",
-     "key": "build",
-     "groupId": "c2f215c7-0e11-41d0-a91d-4e3aa9343daa"
+     "key": "sound-dynamics",
+     "groupId": "b2fb61f7-1981-40da-b83b-8dcd5b496662"
     },
-    "subtle but audible sound improvement": {
-     "sentimentAnalysis": "Kablet beskrives som en tydeligt hørbar, men afdæmpet forbedring med mere niveau, ro og dynamik.",
-     "simpleTitle": "Subtil, men hørbar lydforbedring",
+    "clearly audible improvement over the standard cable": {
+     "sentimentAnalysis": "Klangforbedringen beskrives som hørbar, selv om en anmeldelse kalder ændringen subtil.",
+     "simpleTitle": "Tydelig hørbar forbedring i forhold til standardkablet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "f9983bc4-5a90-4981-8fc6-b41b8c3e6b19"
+     "key": "sound-improvement",
+     "groupId": "b2fb61f7-1981-40da-b83b-8dcd5b496662"
     },
-    "effective shielding": {
-     "sentimentAnalysis": "Afskærmningen fremhæves specifikt som et bidrag til kablets gode ydeevne og kvalitetsindtryk.",
-     "simpleTitle": "Effektiv afskærmning",
+    "high-quality finish and effective shielding": {
+     "sentimentAnalysis": "Kablet roses for den førsteklasses konstruktion, flotte finish og gode afskærmning.",
+     "simpleTitle": "Høj kvalitet og effektiv afskærmning",
      "bias": "positive",
-     "key": "build",
-     "groupId": "c2f215c7-0e11-41d0-a91d-4e3aa9343daa"
+     "key": "build-finish",
+     "groupId": "a35d77af-4d72-45f2-a87d-be3229df16d2"
+    },
+    "thick and somewhat stiff construction": {
+     "sentimentAnalysis": "Kablet er tilstrækkeligt fleksibelt i brug, men den betydelige tykkelse og stivhed bør tages i betragtning.",
+     "simpleTitle": "Tyk og noget stiv konstruktion",
+     "bias": "negative",
+     "key": "build-stiffness",
+     "groupId": "a35d77af-4d72-45f2-a87d-be3229df16d2"
     }
    },
    "grouping": {
-    "c2f215c7-0e11-41d0-a91d-4e3aa9343daa": {
-     "title": "Byggekvalitet",
-     "id": "c2f215c7-0e11-41d0-a91d-4e3aa9343daa",
-     "references": [
-      "e228efbb-b2be-4ae5-9f31-c6792f17c5a8",
-      "22d6fc4d-a64d-487d-9cfb-870b7a9bd3c7",
-      "384090e4-f8ca-448b-9939-f10f135143a3",
-      "d5d6652f-ee3e-4d27-9c53-c51b42844db7",
-      "527a83fa-9e01-49f1-b42e-9897920c4734",
-      "5e44b04a-790d-4ed0-abf5-68f62ffdf04e"
-     ]
-    },
-    "f9983bc4-5a90-4981-8fc6-b41b8c3e6b19": {
+    "b2fb61f7-1981-40da-b83b-8dcd5b496662": {
      "title": "Lydkvalitet",
-     "id": "f9983bc4-5a90-4981-8fc6-b41b8c3e6b19",
+     "id": "b2fb61f7-1981-40da-b83b-8dcd5b496662",
      "references": [
       "60bbe799-19e1-42ef-87df-f002e06a89ea",
       "5a23beaa-3a8c-4dc0-8a73-17fdd15dca0e",
       "328ddc32-b256-4fc2-b1a3-2c3c3ef84f07",
       "ae8c2470-a4b6-4d14-b939-4a928056180a"
+     ]
+    },
+    "a35d77af-4d72-45f2-a87d-be3229df16d2": {
+     "title": "Byggekvalitet",
+     "id": "a35d77af-4d72-45f2-a87d-be3229df16d2",
+     "references": [
+      "e228efbb-b2be-4ae5-9f31-c6792f17c5a8",
+      "384090e4-f8ca-448b-9939-f10f135143a3",
+      "d5d6652f-ee3e-4d27-9c53-c51b42844db7",
+      "5e44b04a-790d-4ed0-abf5-68f62ffdf04e"
      ]
     }
    },

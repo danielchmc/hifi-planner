@@ -137,8 +137,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "availableQuantity": 15,
+     "numberOfStoresExperience": 3,
+     "availableQuantity": 24,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -217,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 10,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -296,7 +296,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 5,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -452,7 +452,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 4,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -628,41 +628,34 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGREYHOUNDSUB er et meget praktisk subwooferkabel, som leverer ren, veldefineret og kontant bas og integreres problemfrit i mange forskellige anlæg. Det slanke og diskrete design gør installation og skjult kabelføring særligt nemt, samtidig med at kabellet giver rigtig god værdi for pengene. Enkelte længere installationer kan give uønsket brum, men helhedsindtrykket er varmt, medrivende og meget positivt.",
+   "summary": "AQGREYHOUNDSUB leverer varm, kraftfuld basintegration og ren, veldefineret lyd til mange forskellige subwoofer- og højttalersystemer. Den slanke konstruktion gør installationen diskret og praktisk, med nem føring rundt i rummet og bag paneler. Pålidelig signaloverførsel og bred systemkompatibilitet gør kablet til en fremragende opgradering til prisen, selv om meget lange kabler kan give brum i visse opsætninger.",
    "headlines": {
-    "punchy, well-integrated bass": {
-     "sentimentAnalysis": "Kablet roses for at aflaste hovedhøjttalerne og levere en blød, præcis og musikalsk tilfredsstillende bas.",
-     "simpleTitle": "Kontant, velintegreret bas",
+    "clean, defined and powerful bass": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som transparent, veldefineret, detaljeret og meget effektiv til basgengivelse, med tydelige forbedringer i flere systemer.",
+     "simpleTitle": "Ren, veldefineret og kraftfuld bas",
      "bias": "positive",
-     "key": "bass-sound",
-     "groupId": "06a8538d-c38a-422e-a4ea-f9fcd885633f"
+     "key": "sound-quality",
+     "groupId": "7baa2213-4e97-4000-9421-a12f35af07ea"
+    },
+    "works reliably with many systems": {
+     "sentimentAnalysis": "Kablet roses gentagne gange som en enkel og velegnet forbindelse mellem forstærkere, subwoofere og forskellige højttalersystemer.",
+     "simpleTitle": "Fungerer pålideligt med mange systemer",
+     "bias": "positive",
+     "key": "compatibility-function",
+     "groupId": "5a80c86e-d89a-41c4-8e1a-4c9dbe59a0e6"
     },
     "slim and easy to hide": {
-     "sentimentAnalysis": "Den tynde konstruktion værdsættes gentagne gange, fordi kablet kan føres diskret rundt i rummet eller skjules i paneler og kabelkanaler.",
+     "sentimentAnalysis": "Det tynde kabel kan ifølge anmeldelserne nemt føres diskret rundt i rummet og skjules i kabelkanaler, paneler eller andre skjulte områder.",
      "simpleTitle": "Tyndt og nemt at skjule",
      "bias": "positive",
      "key": "installation",
-     "groupId": "c6e677fa-2998-48c1-a3e3-fb1c96b4313a"
-    },
-    "reliable plug-and-play connection": {
-     "sentimentAnalysis": "Kablet opfattes som en enkel og pålidelig løsning, der klarer den tilsigtede tilslutning uden problemer.",
-     "simpleTitle": "Pålidelig plug-and-play-tilslutning",
-     "bias": "positive",
-     "key": "connectivity",
-     "groupId": "3c338e5f-cbef-4e7b-91be-d181f74e1f8d"
-    },
-    "clear and defined sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som transparent, veldefineret og samlet set fremragende.",
-     "simpleTitle": "Klar og veldefineret lyd",
-     "bias": "positive",
-     "key": "bass-sound",
-     "groupId": "06a8538d-c38a-422e-a4ea-f9fcd885633f"
+     "groupId": "b234952e-e6f9-40c7-b6bb-bda790a3706b"
     }
    },
    "grouping": {
-    "3c338e5f-cbef-4e7b-91be-d181f74e1f8d": {
-     "title": "Tilslutning og kompatibilitet",
-     "id": "3c338e5f-cbef-4e7b-91be-d181f74e1f8d",
+    "5a80c86e-d89a-41c4-8e1a-4c9dbe59a0e6": {
+     "title": "Kompatibilitet og funktion",
+     "id": "5a80c86e-d89a-41c4-8e1a-4c9dbe59a0e6",
      "references": [
       "c07664c0-3f15-4b3d-b8fd-fa95d4b72f41",
       "16be0f54-54c8-408f-928f-cb8b63bb9229",
@@ -674,36 +667,38 @@
       "d257f536-160c-42ec-bd7a-4a04baaa38d5"
      ]
     },
-    "06a8538d-c38a-422e-a4ea-f9fcd885633f": {
-     "title": "Bas- og lydkvalitet",
-     "id": "06a8538d-c38a-422e-a4ea-f9fcd885633f",
+    "7baa2213-4e97-4000-9421-a12f35af07ea": {
+     "title": "Lydkvalitet",
+     "id": "7baa2213-4e97-4000-9421-a12f35af07ea",
      "references": [
       "16be0f54-54c8-408f-928f-cb8b63bb9229",
       "a18d1fa9-7d6c-401b-9e78-e907a4bfbf5a",
       "da7b85a8-bde1-4bb0-89fc-fdeefa5ca485",
       "cc1d2bbb-4272-4f0d-9749-799fe9df71c9",
+      "092a4de3-06de-4570-8264-1cebfa9cc2a5",
       "c0f26709-87c7-4b46-849d-3a3c78ad4d9c"
      ]
     },
-    "c6e677fa-2998-48c1-a3e3-fb1c96b4313a": {
-     "title": "Installation og skjult kabelføring",
-     "id": "c6e677fa-2998-48c1-a3e3-fb1c96b4313a",
+    "b234952e-e6f9-40c7-b6bb-bda790a3706b": {
+     "title": "Installation og skjulning",
+     "id": "b234952e-e6f9-40c7-b6bb-bda790a3706b",
      "references": [
+      "c0f26709-87c7-4b46-849d-3a3c78ad4d9c",
       "7b01bd4a-0ef1-4f26-b505-ee2d7309f97a",
       "ad903bf9-66d7-4345-924e-2343a4baae5e",
       "787cc78c-9395-47a1-b9f0-f89b9b8e88f3"
      ]
     }
    },
-   "rating": 4.68333333333333,
-   "count": 60,
+   "rating": 4.68852459016394,
+   "count": 61,
    "reviewCount": 18,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 15,
-    "5": 43
+    "5": 44
    }
   },
   "brandName": "AudioQuest",

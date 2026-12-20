@@ -21,7 +21,7 @@
    "439f21f3-f0e6-4bcb-b492-14e8a224a39d",
    "a1d02fcb-bf84-4155-bebe-dc544be03805"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 52152,
@@ -135,11 +135,12 @@
      "productCode": "AQGOLDENGATEMJIN1,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

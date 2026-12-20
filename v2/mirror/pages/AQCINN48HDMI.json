@@ -175,7 +175,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 11,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -253,7 +253,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 19,
+     "availableQuantity": 18,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -409,7 +409,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 2,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -487,7 +487,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 17,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -561,11 +561,11 @@
      "productCode": "AQCINN48HDMI5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -584,63 +584,89 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQCINN48HDMI leverer et skarpt billede samt en varm, renere og mere dynamisk lyd, så opgraderingen er tydelig i mange systemer. Fuld HDMI 2.1-understøttelse og stabil ARC/eARC-ydelse gør kablet særligt attraktivt til moderne hjemmebio og gaming. Den solide konstruktion virker betryggende, men kablet er mærkbart stift, og prisen er høj for en digital forbindelse.",
+   "summary": "AQCINN48HDMI giver en markant forbedring af billede og lyd med skarpere billeder, dybere farver, renere detaljer, kontant bas og mere dynamisk lyd. HDMI 2.1-funktioner, ARC/eARC-understøttelse og stabil signaloverførsel gør kablet velegnet til krævende hjemmebiograf- og gamingopsætninger. Den førsteklasses konstruktion virker overbevisende, men kablet er bemærkelsesværdigt stift, og den høje pris deler vurderingerne af værdien.",
    "headlines": {
-    "cleaner, warmer and more dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en tydelig forbedring af klarhed, varme, basdybde og dynamik sammenlignet med billigere kabler eller standardkabler.",
-     "simpleTitle": "Renere, varmere og mere dynamisk lyd",
+    "sharper images and richer colours": {
+     "sentimentAnalysis": "Kablet roses gentagne gange for skarpere og renere billeder med dybere farver og en synligt forbedret billedkvalitet.",
+     "simpleTitle": "Skarpere billeder og dybere farver",
      "bias": "positive",
-     "key": "av-quality",
-     "groupId": "eca6579e-653a-412a-88c2-6117b5d426d2"
+     "key": "picture-quality",
+     "groupId": "15b72fc6-a0ee-4d22-8be0-d21286a99cb5"
     },
-    "sharper picture with deeper, more vivid colour": {
-     "sentimentAnalysis": "Kablet roses gentagne gange for et skarpere og renere billede med større farvedybde.",
-     "simpleTitle": "Skarpere billede med dybere og mere levende farver",
+    "cleaner, deeper and more dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver renere lyd, kraftigere bas, større dynamik og en tydelig forbedring i forhold til billigere eller almindelige kabler.",
+     "simpleTitle": "Renere, dybere og mere dynamisk lyd",
      "bias": "positive",
-     "key": "av-quality",
-     "groupId": "eca6579e-653a-412a-88c2-6117b5d426d2"
+     "key": "sound-quality",
+     "groupId": "18d1a6ef-8b25-46a5-8b46-51bf69698721"
     },
-    "very stiff and difficult to route": {
-     "sentimentAnalysis": "Kablets stivhed er den tydeligste tilbagevendende kritik og gør bøjninger samt skjult montering vanskelig.",
-     "simpleTitle": "Meget stift og svært at føre",
+    "stiff and difficult to route": {
+     "sentimentAnalysis": "Den gennemgående kritik handler om den meget stive konstruktion, som gør bøjning, installation og skjult kabelføring vanskelig.",
+     "simpleTitle": "Stift og svært at føre",
      "bias": "negative",
      "key": "cable-flexibility",
-     "groupId": "7e4073bd-3525-4450-b511-ad300bc4bc72"
+     "groupId": "05c7350a-2158-4a0f-aad3-836c2881fce6"
     },
-    "premium price, but worthwhile performance": {
-     "sentimentAnalysis": "Trods den høje pris vurderer flere anmeldelser, at den synlige og hørbare forbedring eller den samlede kvalitet er pengene værd.",
-     "simpleTitle": "Høj pris, men ydelsen er pengene værd",
+    "high price, but worthwhile performance": {
+     "sentimentAnalysis": "Flere anmeldelser accepterer merprisen på grund af kablets ydeevne, kvalitet eller samlede resultater.",
+     "simpleTitle": "Høj pris, men pengene værd",
      "bias": "positive",
      "key": "price-value",
-     "groupId": "beae50ba-dba1-481d-8cf2-fa3b4d9f5b9e"
+     "groupId": "d1a66171-cd06-43e5-8c49-70a87f32aca9"
+    },
+    "full HDMI 2.1 and ARC/eARC support": {
+     "sentimentAnalysis": "Kablet værdsættes for bred moderne HDMI-kompatibilitet, herunder HDMI 2.1-funktioner og pålidelig ARC/eARC-brug.",
+     "simpleTitle": "Fuld HDMI 2.1- og ARC/eARC-understøttelse",
+     "bias": "positive",
+     "key": "hdmi-features",
+     "groupId": "b3a660cf-ff79-41c1-85e8-8757eb8e286d"
+    },
+    "the premium price is not always justified": {
+     "sentimentAnalysis": "Nogle anmeldelser opfatter kablet som dyrt og stiller spørgsmål ved, om digital signalydelse kræver så stor en merpris.",
+     "simpleTitle": "Merprisen er ikke altid berettiget",
+     "bias": "negative",
+     "key": "price-value",
+     "groupId": "d1a66171-cd06-43e5-8c49-70a87f32aca9"
     }
    },
    "grouping": {
-    "eca6579e-653a-412a-88c2-6117b5d426d2": {
-     "title": "Billed- og lydkvalitet",
-     "id": "eca6579e-653a-412a-88c2-6117b5d426d2",
+    "15b72fc6-a0ee-4d22-8be0-d21286a99cb5": {
+     "title": "Billedkvalitet",
+     "id": "15b72fc6-a0ee-4d22-8be0-d21286a99cb5",
      "references": [
       "f5926654-0230-4a8d-9b9b-bf2c937403f6",
       "69b50f09-5db8-4f8a-a387-1bf952d127a6",
-      "eb01d27a-acfc-4145-9ac7-6426abbcd838",
       "a62739b0-d9b2-4feb-9f44-c1d2ddc31574",
       "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
       "ad4251d7-7249-4dd6-905d-4c48dadc9f5f",
-      "22bcbd4b-3623-449d-b960-821670b13432",
       "203ab4fe-e66e-4f91-b6e2-db0cb9b9c6bd",
       "10ec694e-15eb-4771-b4de-61c3e8758ddd",
-      "869caeec-8ff9-45ff-913b-951d4d071b9f",
       "981b49aa-52e5-4795-b048-afa4f86711d0",
-      "30a30792-13d3-4fde-a6af-53ebb6dd0432",
-      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
       "32eb8392-c671-4404-83ca-985b2d756f0b",
       "9da9d38c-542a-4025-97e0-efdd9744e6b0",
       "b7d01aac-89d1-4363-8d81-306b81aadfeb"
      ]
     },
-    "7e4073bd-3525-4450-b511-ad300bc4bc72": {
+    "18d1a6ef-8b25-46a5-8b46-51bf69698721": {
+     "title": "Lydkvalitet",
+     "id": "18d1a6ef-8b25-46a5-8b46-51bf69698721",
+     "references": [
+      "f5926654-0230-4a8d-9b9b-bf2c937403f6",
+      "a62739b0-d9b2-4feb-9f44-c1d2ddc31574",
+      "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
+      "ad4251d7-7249-4dd6-905d-4c48dadc9f5f",
+      "203ab4fe-e66e-4f91-b6e2-db0cb9b9c6bd",
+      "10ec694e-15eb-4771-b4de-61c3e8758ddd",
+      "869caeec-8ff9-45ff-913b-951d4d071b9f",
+      "30a30792-13d3-4fde-a6af-53ebb6dd0432",
+      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
+      "9da9d38c-542a-4025-97e0-efdd9744e6b0",
+      "b7d01aac-89d1-4363-8d81-306b81aadfeb"
+     ]
+    },
+    "05c7350a-2158-4a0f-aad3-836c2881fce6": {
      "title": "Kablets fleksibilitet",
-     "id": "7e4073bd-3525-4450-b511-ad300bc4bc72",
+     "id": "05c7350a-2158-4a0f-aad3-836c2881fce6",
      "references": [
       "75c3f26d-b4e0-4ebf-a0f5-b3c596b102a8",
       "83bceff0-ec2b-4e99-acca-4ed2c3697b9b",
@@ -651,28 +677,39 @@
       "1c39a0e8-7363-43c0-98ef-8ee72faba6b2"
      ]
     },
-    "beae50ba-dba1-481d-8cf2-fa3b4d9f5b9e": {
+    "d1a66171-cd06-43e5-8c49-70a87f32aca9": {
      "title": "Pris og værdi",
-     "id": "beae50ba-dba1-481d-8cf2-fa3b4d9f5b9e",
+     "id": "d1a66171-cd06-43e5-8c49-70a87f32aca9",
      "references": [
       "702bcf20-d502-48a6-94ae-b59367687be7",
+      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
       "1c39a0e8-7363-43c0-98ef-8ee72faba6b2",
       "9da9d38c-542a-4025-97e0-efdd9744e6b0",
       "b7d01aac-89d1-4363-8d81-306b81aadfeb",
       "774e3c14-fab4-46a3-8a4e-1944e553ff8a",
       "ed46a95e-ea39-46ea-97fc-dbd4eacc48c9"
      ]
+    },
+    "b3a660cf-ff79-41c1-85e8-8757eb8e286d": {
+     "title": "HDMI-funktioner og kompatibilitet",
+     "id": "b3a660cf-ff79-41c1-85e8-8757eb8e286d",
+     "references": [
+      "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
+      "c07ab382-3957-4b1e-b544-6623b5d2acfb",
+      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
+      "063dbd9b-2af7-461f-b164-4a3094a446b9"
+     ]
     }
    },
-   "rating": 4.85849056603774,
-   "count": 106,
-   "reviewCount": 45,
+   "rating": 4.86111111111111,
+   "count": 108,
+   "reviewCount": 46,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 11,
-    "5": 93
+    "5": 95
    }
   },
   "brandName": "AudioQuest",

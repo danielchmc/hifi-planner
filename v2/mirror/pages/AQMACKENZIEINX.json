@@ -289,11 +289,12 @@
      "productCode": "AQMACKENZIEIN1,5X"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -467,27 +468,27 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEINX fremstår som et smukt forarbejdet, solidt og robust signalkabel med tydelige lydmæssige fordele. Anmeldelserne fremhæver en varm, punchy og immersiv lyd, mens den balancerede XLR-forbindelse giver strammere bas, et bredere lydbillede og højere niveau end RCA. Kablet fuldender et hi-fi-anlæg med en imponerende gennemført præsentation.",
+   "summary": "AQMACKENZIEINX er et smukt udført og solidt kabel, der tilfører et varmt, punchy og mere komplet udtryk til et hi-fi-anlæg. Den imponerende lyd bliver fremhævet, og der rapporteres om en tydelig forbedring i forhold til RCA med strammere bas og et bredere, mere omsluttende lydbillede. Kablet føles som en seriøs og gennemført opgradering til både forforstærker- og effektforstærkeropsætninger.",
    "headlines": {
     "solid, polished construction": {
-     "sentimentAnalysis": "Anmelderne roser gennemgående kablets solide konstruktion, flotte finish og evne til at fuldende et hi-fi-anlæg.",
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som solidt, smukt udført, velafsluttet og gennemført.",
      "simpleTitle": "Solid og gennemført konstruktion",
      "bias": "positive",
-     "key": "build",
-     "groupId": "40d24236-44dd-4ebb-b230-c9b6630ec19b"
+     "key": "build-quality",
+     "groupId": "0c8a623b-d317-4f9b-869a-f68daea564ce"
     },
-    "clearer, punchier sound than RCA": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som vellydende; én sammenligning rapporterer specifikt en stor forbedring i forhold til RCA, mens en anden nævner strammere bas og et bredere lydbillede.",
-     "simpleTitle": "Klarere og mere punchy lyd end RCA",
+    "clear, engaging sound improvement": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent kablets lyd, herunder en markant forbedring i forhold til RCA og en særligt vellydende helhedsoplevelse.",
+     "simpleTitle": "Tydelig og engagerende lydforbedring",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "82581ffc-0d7c-4a87-be84-d967e80672f5"
+     "key": "sound-quality",
+     "groupId": "bdbcdd58-3eee-4fc2-b12b-53c73a36670e"
     }
    },
    "grouping": {
-    "40d24236-44dd-4ebb-b230-c9b6630ec19b": {
+    "0c8a623b-d317-4f9b-869a-f68daea564ce": {
      "title": "Byggekvalitet",
-     "id": "40d24236-44dd-4ebb-b230-c9b6630ec19b",
+     "id": "0c8a623b-d317-4f9b-869a-f68daea564ce",
      "references": [
       "962c5b68-d9f1-4c83-962c-ec0d5c521c3d",
       "9d92615e-fa7b-4854-b9cc-705728d2590d",
@@ -495,9 +496,9 @@
       "40abcfef-5a5d-4aeb-8181-286ef29cc0f1"
      ]
     },
-    "82581ffc-0d7c-4a87-be84-d967e80672f5": {
+    "bdbcdd58-3eee-4fc2-b12b-53c73a36670e": {
      "title": "Lydkvalitet",
-     "id": "82581ffc-0d7c-4a87-be84-d967e80672f5",
+     "id": "bdbcdd58-3eee-4fc2-b12b-53c73a36670e",
      "references": [
       "d7626d95-b101-467f-9841-0836f64aae2a",
       "9791e812-9cdf-4f41-a363-d60e9497a0de",

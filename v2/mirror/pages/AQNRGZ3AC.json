@@ -121,7 +121,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 47,
+     "availableQuantity": 45,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -199,7 +199,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 29,
+     "availableQuantity": 28,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -273,11 +273,12 @@
      "productCode": "AQNRGZ3AC3,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -297,48 +298,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette strømkabel leverer en imponerende varm, kraftfuld og medrivende opgradering med sortere baggrund, strammere bas, mere dynamik og et større lydbillede. Kablet føles solidt og løfter konsekvent både avancerede og mere almindelige anlæg, så investeringen ofte virker pengene værd. Den høje pris og den lidt stive konstruktion kan dog give anledning til overvejelse, men den samlede lydmæssige effekt begejstrer.",
+   "summary": "Dette strømkabel roses bredt for en markant roligere, mere rummelig og dynamisk gengivelse med varm klangforfinelse, strammere bas og større musikalitet. Den solide konstruktion og gode oplevede værdi styrker opgraderingen, selv om den stive udformning og den høje pris giver visse forbehold. Samlet leverer kablet en slagkraftig, omsluttende og mere præcist fokuseret lyd til gode hi-fi-anlæg.",
    "headlines": {
-    "more spacious and dynamic sound": {
-     "sentimentAnalysis": "Opgraderingen forbindes gentagne gange med et større lydbillede, kraftigere dynamik og en mere effektfuld gengivelse.",
-     "simpleTitle": "Mere rummelig og dynamisk lyd",
+    "quieter, blacker background and larger soundstage": {
+     "sentimentAnalysis": "Kablet forbindes gentagne gange med lavere støjniveau, større rumlighed og mere præcis gengivelse.",
+     "simpleTitle": "Sortere baggrund og større lydbillede",
      "bias": "positive",
      "key": "sound",
-     "groupId": "05e471a7-fbea-4776-8ece-f4fe7c1fbe7b"
+     "groupId": "12e8d709-8060-40c3-9cbd-c5c252272d3b"
     },
-    "often considered worth the investment": {
-     "sentimentAnalysis": "Trods premiumprisen vurderer flere anmeldelser kablet som god værdi på grund af den hørbare forbedring.",
-     "simpleTitle": "Ofte vurderet til at være pengene værd",
+    "strong value despite a premium price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer den hørbare forbedring som pengene værd og beskriver kablet som et godt eller fremragende køb.",
+     "simpleTitle": "God værdi trods høj pris",
      "bias": "positive",
      "key": "value",
-     "groupId": "56a1db5c-80d0-491d-b1b1-365348e9c011"
+     "groupId": "3a8de746-13a0-4d0b-8bec-0aeb17f6be17"
     },
-    "a darker, quieter background": {
-     "sentimentAnalysis": "Kablet reducerer oplevet støj og skaber en mærkbart sortere og roligere klanglig baggrund.",
-     "simpleTitle": "En mørkere og roligere baggrund",
+    "more dynamic, punchy and musical presentation": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver større dynamik, mere kraft og et bedre musikalsk engagement.",
+     "simpleTitle": "Mere dynamisk, slagkraftig og musikalsk gengivelse",
      "bias": "positive",
      "key": "sound",
-     "groupId": "05e471a7-fbea-4776-8ece-f4fe7c1fbe7b"
+     "groupId": "12e8d709-8060-40c3-9cbd-c5c252272d3b"
     },
-    "fuller, tighter and more musical presentation": {
-     "sentimentAnalysis": "Anmeldelserne beskriver rigere klangfarve, fastere bas, forbedret mellem- og diskantområde samt større musikalsk nærvær.",
-     "simpleTitle": "Fyldigere, strammere og mere musikalsk gengivelse",
+    "richer tonal balance and tighter bass": {
+     "sentimentAnalysis": "Anmeldelserne peger på strammere bas samt en fyldigere og mere raffineret mellemtonere og diskant.",
+     "simpleTitle": "Fyldigere klangbalance og strammere bas",
      "bias": "positive",
      "key": "sound",
-     "groupId": "05e471a7-fbea-4776-8ece-f4fe7c1fbe7b"
+     "groupId": "12e8d709-8060-40c3-9cbd-c5c252272d3b"
     },
-    "solid cable construction": {
-     "sentimentAnalysis": "Det fysiske kabel roses for at være solidt og veludført.",
-     "simpleTitle": "Solid kabelkonstruktion",
+    "solid construction": {
+     "sentimentAnalysis": "Kablet beskrives som robust og velkonstrueret.",
+     "simpleTitle": "Solid konstruktion",
      "bias": "positive",
      "key": "build",
-     "groupId": "b2aac435-db74-4932-b048-da27883048d4"
+     "groupId": "4337a586-19e7-4f0c-b79c-3f8f6c2e2636"
+    },
+    "stiff fit and premium pricing limit flexibility": {
+     "sentimentAnalysis": "Kritikken gælder den krævende fysiske pasform samt det dyre stik og den høje samlede pris.",
+     "simpleTitle": "Stiv pasform og høj pris begrænser fleksibiliteten",
+     "bias": "negative",
+     "key": "build",
+     "groupId": "4337a586-19e7-4f0c-b79c-3f8f6c2e2636"
     }
    },
    "grouping": {
-    "05e471a7-fbea-4776-8ece-f4fe7c1fbe7b": {
+    "12e8d709-8060-40c3-9cbd-c5c252272d3b": {
      "title": "Lydkvalitet",
-     "id": "05e471a7-fbea-4776-8ece-f4fe7c1fbe7b",
+     "id": "12e8d709-8060-40c3-9cbd-c5c252272d3b",
      "references": [
       "4ebfb548-af25-4d4e-8fa8-8effe4a16385",
       "0403cbd3-06b5-4fc9-90da-4362f831d2ca",
@@ -354,9 +362,9 @@
       "6c862bff-979d-4363-91a5-89a71db5c0d3"
      ]
     },
-    "56a1db5c-80d0-491d-b1b1-365348e9c011": {
+    "3a8de746-13a0-4d0b-8bec-0aeb17f6be17": {
      "title": "Pris og værdi",
-     "id": "56a1db5c-80d0-491d-b1b1-365348e9c011",
+     "id": "3a8de746-13a0-4d0b-8bec-0aeb17f6be17",
      "references": [
       "5b912c23-f9b2-4f33-869c-f6248e4056c7",
       "a5cd1ae4-d46d-4c48-b630-a26a44dec5b3",
@@ -367,14 +375,15 @@
       "77188567-336f-47cf-92fd-29c904299f5d"
      ]
     },
-    "b2aac435-db74-4932-b048-da27883048d4": {
+    "4337a586-19e7-4f0c-b79c-3f8f6c2e2636": {
      "title": "Konstruktion og håndtering",
-     "id": "b2aac435-db74-4932-b048-da27883048d4",
+     "id": "4337a586-19e7-4f0c-b79c-3f8f6c2e2636",
      "references": [
       "0403cbd3-06b5-4fc9-90da-4362f831d2ca",
       "8f453d9e-6195-4f4c-bb77-96775c2228ed",
       "6a819955-3199-4f01-8653-4aef3b7598c8",
-      "fe819f79-8edd-495f-9117-1634d7fc8694"
+      "fe819f79-8edd-495f-9117-1634d7fc8694",
+      "42c55c5f-4781-4c78-9491-2337e73c55af"
      ]
     }
    },

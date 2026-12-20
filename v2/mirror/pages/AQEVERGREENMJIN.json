@@ -124,7 +124,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -202,7 +202,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
+     "numberOfStoresExperience": 5,
      "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -278,11 +278,12 @@
      "productCode": "AQEVERGREENMJIN3,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 20. december",
-     "deliveryDate": "2026-12-20T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -688,53 +689,55 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQEVERGREENMJIN er et kabel i høj kvalitet med en solid konstruktion, der leverer ren og pålidelig lyd med effektiv afskærmning uden hørbar støj eller forsinkelse. Tilslutningen er enkel, og den førsteklasses udførelse samt den attraktive grønne farve giver ekstra appel. En varm, klar og fyldig signaloverførsel gør kablet til et overbevisende valg til hi-res-afspillere, forstærkere og aktive højttalere.",
+   "summary": "AQEVERGREENMJIN er et førsteklasses, solidt fremstillet kabel, som er nemt at tilslutte og leverer ren og pålidelig lyd. Den gode afskærmning holder signalet støjfrit, mens den robuste konstruktion og tætsiddende RCA-forbindelse giver tillid. Varm, slagkraftig og omsluttende gengivelse kommer igennem uden forstyrrende støj eller forsinkelse, hvilket gør kablet til et fremragende køb.",
    "headlines": {
     "solid, premium construction": {
-     "sentimentAnalysis": "Kablet roses gentagne gange for høj kvalitet, førsteklasses udførelse og solide materialer.",
+     "sentimentAnalysis": "Kablet roses gentagne gange for høj kvalitet, soliditet, holdbarhed og god værdi for pengene.",
      "simpleTitle": "Solid konstruktion i premiumkvalitet",
      "bias": "positive",
-     "key": "solid-premium-construction",
-     "groupId": "9110c47e-790d-4e0d-a383-3143aa111769"
+     "key": "build-quality",
+     "groupId": "236840d5-f73e-4ec6-bc87-07a69f5f36e0"
     },
-    "clear, reliable audio transmission": {
-     "sentimentAnalysis": "Anmeldelserne beskriver pålidelig funktion, god lydoverførsel og ingen forsinkelse.",
-     "simpleTitle": "Klar og pålidelig lydtransmission",
+    "clean, quiet signal transfer": {
+     "sentimentAnalysis": "Anmeldelserne beskriver effektiv signaloverførsel, god afskærmning og drift uden støj eller forsinkelse.",
+     "simpleTitle": "Ren og støjsvag signaloverførsel",
      "bias": "positive",
-     "key": "clear-reliable-transmission",
-     "groupId": "0e9faf76-a8f3-4c53-98e5-b51518261bc4"
+     "key": "signal-performance",
+     "groupId": "ef07ce61-8c8d-49ae-8d1d-012c7b79fc2c"
     },
-    "effective shielding with no noise": {
-     "sentimentAnalysis": "Kablet vurderes som godt afskærmet og fri for uønsket støj.",
-     "simpleTitle": "Effektiv afskærmning uden støj",
+    "easy to connect and install": {
+     "sentimentAnalysis": "Den enkle tilslutning og vellykkede installation i hjemmet gør opsætningen bekvem.",
+     "simpleTitle": "Nem at tilslutte og installere",
      "bias": "positive",
-     "key": "effective-shielding",
-     "groupId": "0f9dfb4a-ab9f-47ae-8a43-dbbf15fe36aa"
+     "key": "connection",
+     "groupId": "03ce7322-3b7b-45a0-b320-2ce9f0a6c5d3"
     }
    },
    "grouping": {
-    "9110c47e-790d-4e0d-a383-3143aa111769": {
+    "236840d5-f73e-4ec6-bc87-07a69f5f36e0": {
      "title": "Byggekvalitet",
-     "id": "9110c47e-790d-4e0d-a383-3143aa111769",
+     "id": "236840d5-f73e-4ec6-bc87-07a69f5f36e0",
      "references": [
       "e47a5553-8ae7-4573-ae35-50f5865cd7c0",
       "df30e827-b6af-4196-8b87-5abe39ef0c49",
-      "672098d5-6103-4a71-a40a-0817955dbc7f",
-      "c761e6b5-8744-4b57-bf66-c5f870e686ee"
+      "c761e6b5-8744-4b57-bf66-c5f870e686ee",
+      "19059b39-93ff-4e5b-b9fd-6ae4c312fe41"
      ]
     },
-    "0e9faf76-a8f3-4c53-98e5-b51518261bc4": {
+    "03ce7322-3b7b-45a0-b320-2ce9f0a6c5d3": {
+     "title": "Tilslutning og installation",
+     "id": "03ce7322-3b7b-45a0-b320-2ce9f0a6c5d3",
+     "references": [
+      "e47a5553-8ae7-4573-ae35-50f5865cd7c0",
+      "df30e827-b6af-4196-8b87-5abe39ef0c49",
+      "be8e86e7-1533-407c-8006-708b3aec2387"
+     ]
+    },
+    "ef07ce61-8c8d-49ae-8d1d-012c7b79fc2c": {
      "title": "Signalydelse",
-     "id": "0e9faf76-a8f3-4c53-98e5-b51518261bc4",
+     "id": "ef07ce61-8c8d-49ae-8d1d-012c7b79fc2c",
      "references": [
       "df30e827-b6af-4196-8b87-5abe39ef0c49",
-      "c761e6b5-8744-4b57-bf66-c5f870e686ee"
-     ]
-    },
-    "0f9dfb4a-ab9f-47ae-8a43-dbbf15fe36aa": {
-     "title": "Afskærmning og støj",
-     "id": "0f9dfb4a-ab9f-47ae-8a43-dbbf15fe36aa",
-     "references": [
       "c761e6b5-8744-4b57-bf66-c5f870e686ee",
       "19059b39-93ff-4e5b-b9fd-6ae4c312fe41"
      ]

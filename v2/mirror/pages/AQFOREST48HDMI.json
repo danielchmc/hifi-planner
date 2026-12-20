@@ -174,8 +174,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 12,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -254,7 +254,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 12,
+     "availableQuantity": 26,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -333,7 +333,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 59,
+     "availableQuantity": 56,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -412,7 +412,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 16,
-     "availableQuantity": 26,
+     "availableQuantity": 19,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -490,7 +490,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 1,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -588,53 +588,45 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQFOREST48HDMI roses bredt for pålidelig plug-and-play-drift, stærk signaloverførsel og et forbedret billede og en forbedret lyd, som ofte beskrives som skarpere, klarere og mere omsluttende end med standardkabler. Den førsteklasses konstruktion, det flotte udseende og den brede 4K/8K-kompatibilitet giver ekstra tryghed, selv om stivhed og høj pris ofte nævnes som ulemper. Et mindretal oplever ingen hørbar eller synlig forbedring i forhold til billigere HDMI-kabler, mens enkelte forbindelses- og kompatibilitetsproblemer ser ud til at afhænge af det øvrige setup.",
+   "summary": "AQFOREST48HDMI roses bredt som et velbygget og driftssikkert plug-and-play-kabel med stærk billed- og lydkvalitet. Flere anmeldelser beskriver skarpere billeder, renere farver og forbedret lyd. Kompatibilitet med tv, receivere, soundbars, Blu-ray-afspillere, konsoller, ARC og højopløselige formater er en stor styrke, mens den høje pris, stivheden og enkelte forbindelsesproblemer er de største forbehold.",
    "headlines": {
-    "reliable plug-and-play performance": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som nemt at installere, pålideligt og effektivt til at føre tv-lyd og signaler med høj båndbredde mellem enheder.",
-     "simpleTitle": "Pålidelig plug-and-play-funktion",
-     "bias": "positive",
-     "key": "reliability_compatibility",
-     "groupId": "6c95ce79-ba15-45c1-a119-89f4aeec2f68"
-    },
-    "sharper picture and clearer sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver et synligt skarpere billede samt en mere detaljeret, kraftfuld eller klar lyd end med tidligere standardkabler.",
-     "simpleTitle": "Skarpere billede og klarere lyd",
+    "sharper picture and richer sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver mærkbart skarpere og renere billeder samt forbedret, mere detaljeret eller tydeligere lyd sammenlignet med standardkabler.",
+     "simpleTitle": "Skarpere billede og fyldigere lyd",
      "bias": "positive",
      "key": "picture_sound",
-     "groupId": "910a9943-4c49-4ad2-aba6-c215e6c42599"
+     "groupId": "e8742b6c-4655-4df5-8f82-b54b6e65efc3"
     },
-    "high price and stiff handling": {
-     "sentimentAnalysis": "Premiumprisen er en hyppig bekymring, mens den tykke og stive konstruktion kan gøre føring og installation vanskelig.",
-     "simpleTitle": "Høj pris og stiv håndtering",
-     "bias": "negative",
-     "key": "price_value",
-     "groupId": "969e8d06-912f-4f35-8993-ed08bec55654"
-    },
-    "premium construction and attractive finish": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver kablets robuste materialer, flotte udseende, afskærmning og generelt førsteklasses indtryk.",
-     "simpleTitle": "Førsteklasses konstruktion og flot finish",
+    "works reliably across many setups": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som plug-and-play, pålideligt og effektivt til at føre tv-lyd gennem receivere eller højttalere.",
+     "simpleTitle": "Fungerer pålideligt i mange opsætninger",
      "bias": "positive",
-     "key": "build_design",
-     "groupId": "83ba184e-980a-4131-971a-abb3b822cc43"
+     "key": "compatibility",
+     "groupId": "cfc1f5f3-1107-4ee1-bc95-9412bd352c83"
     },
-    "no noticeable improvement over cheaper cables": {
-     "sentimentAnalysis": "Flere anmeldelser sætter spørgsmålstegn ved, om premiumkablet giver en hørbar eller synlig gevinst i forhold til et godt, billigere HDMI-kabel.",
-     "simpleTitle": "Ingen mærkbar forbedring i forhold til billigere kabler",
+    "premium construction, but expensive and stiff": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter den attraktive og robuste udførelse, men nævner ofte den høje pris og den vanskelige kabelføring på grund af stivheden som ulemper.",
+     "simpleTitle": "Førsteklasses konstruktion, men dyrt og stift",
+     "bias": "negative",
+     "key": "build_value",
+     "groupId": "38ba5731-e206-48ff-b13d-8eb3ad43bbf2"
+    },
+    "no noticeable improvement for some users": {
+     "sentimentAnalysis": "Et mindretal oplever trods premiumplaceringen ingen hørbar eller synlig forskel fra billigere HDMI-kabler.",
+     "simpleTitle": "Ingen mærkbar forbedring for nogle brugere",
      "bias": "negative",
      "key": "picture_sound",
-     "groupId": "910a9943-4c49-4ad2-aba6-c215e6c42599"
+     "groupId": "e8742b6c-4655-4df5-8f82-b54b6e65efc3"
     }
    },
    "grouping": {
-    "910a9943-4c49-4ad2-aba6-c215e6c42599": {
+    "e8742b6c-4655-4df5-8f82-b54b6e65efc3": {
      "title": "Billed- og lydkvalitet",
-     "id": "910a9943-4c49-4ad2-aba6-c215e6c42599",
+     "id": "e8742b6c-4655-4df5-8f82-b54b6e65efc3",
      "references": [
       "aadd90ca-1b29-47a2-8842-34410593acef",
       "43494857-6203-4c15-a5ac-227864f97a40",
       "6af6ea56-db80-4057-b201-7c47f54d8eef",
-      "d7d20b22-7cb5-4852-9fab-437a6627f1db",
       "a2c6239e-ee1a-435c-a89b-aad41a7f166d",
       "e9015d94-779f-4333-8653-1368a79c310e",
       "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
@@ -644,19 +636,18 @@
       "12b5aadd-991e-4fe5-84e4-a2cfda2fc760",
       "4543bd1b-c86e-49e3-8dd7-b63cb0bbaf60",
       "af57255e-c8fd-4564-a67a-e86f7d07fbb3",
-      "c0cd553f-5352-47a1-bb23-69f01a86a248",
       "41a2044c-f1d5-4fcd-8a79-788d972022c1",
       "3d7f7e7f-bfda-4454-8ecd-50b1ac17fa04",
       "1cd0d56b-403e-47ae-b402-a8396173d83d",
       "61165af8-fd61-4157-9851-d54372da3294",
-      "986c7378-83f6-4217-99b3-98b48a2320e8",
-      "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
+      "986c7378-83f6-4217-99b3-98b48a2320e8"
      ]
     },
-    "6c95ce79-ba15-45c1-a119-89f4aeec2f68": {
-     "title": "Driftsikkerhed og kompatibilitet",
-     "id": "6c95ce79-ba15-45c1-a119-89f4aeec2f68",
+    "cfc1f5f3-1107-4ee1-bc95-9412bd352c83": {
+     "title": "Kompatibilitet og tilslutning",
+     "id": "cfc1f5f3-1107-4ee1-bc95-9412bd352c83",
      "references": [
+      "d5b5648d-60c9-46cf-9b34-5d816274c9a5",
       "f4fcbb24-dcf7-4e6c-98f1-089de924eefb",
       "eddd4d88-f8c7-4d01-9811-a5c45b1749d2",
       "8b9fbf8a-054e-49bf-8fe2-1c732a8abac0",
@@ -665,42 +656,24 @@
       "d09da4c2-4846-4e61-96dd-7da4a829f808",
       "b04dcadd-501e-481c-ae0c-4aa14f0a0206",
       "12b5aadd-991e-4fe5-84e4-a2cfda2fc760",
-      "c0cd553f-5352-47a1-bb23-69f01a86a248",
-      "a48dba53-3a12-41ad-be87-64c25643e7c1",
-      "ce3273dd-b485-4053-9fde-8b53f15b4254",
       "ab4a9972-4386-47ca-b96d-1233eaf71e9f",
-      "1b9b09dc-de73-4c93-b35a-44f416bb8ef8",
-      "a5f94034-f10f-4aec-895d-da4d48cce539"
-     ]
-    },
-    "83ba184e-980a-4131-971a-abb3b822cc43": {
-     "title": "Byggekvalitet og design",
-     "id": "83ba184e-980a-4131-971a-abb3b822cc43",
-     "references": [
-      "aadd90ca-1b29-47a2-8842-34410593acef",
-      "70ab3002-6719-4eb1-b375-6abb8f60d5cf",
-      "2bc33a52-9e3e-4a53-9064-53dbeea12eb4",
-      "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
-      "b04dcadd-501e-481c-ae0c-4aa14f0a0206",
-      "b44906d8-fa99-4f30-9ad8-72d9635ad045",
-      "44bceeab-6736-4c69-81c3-b62fcee5a034",
-      "8f996e59-f43a-4567-a080-1b361ca61e7c",
-      "bf22747c-5c91-4e90-8a6b-bba2da40f516",
+      "c0cd553f-5352-47a1-bb23-69f01a86a248",
+      "ce3273dd-b485-4053-9fde-8b53f15b4254",
       "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
      ]
     },
-    "969e8d06-912f-4f35-8993-ed08bec55654": {
-     "title": "Pris og værdi",
-     "id": "969e8d06-912f-4f35-8993-ed08bec55654",
+    "38ba5731-e206-48ff-b13d-8eb3ad43bbf2": {
+     "title": "Byggekvalitet og værdi",
+     "id": "38ba5731-e206-48ff-b13d-8eb3ad43bbf2",
      "references": [
-      "7b448be4-aaeb-4117-a066-1518fd547849",
-      "976bbd87-f0e5-4543-81fd-d18d932620da",
+      "aadd90ca-1b29-47a2-8842-34410593acef",
       "2bc33a52-9e3e-4a53-9064-53dbeea12eb4",
+      "70ab3002-6719-4eb1-b375-6abb8f60d5cf",
       "c84e7702-1d69-41a4-bc6f-689fca2c7fc6",
-      "35b7560d-b040-4e1d-a9cb-53e4ca1006c5",
+      "b44906d8-fa99-4f30-9ad8-72d9635ad045",
       "ac1a5dfd-33db-42e9-bbc1-a82117375389",
-      "41a2044c-f1d5-4fcd-8a79-788d972022c1",
       "fde3c0ad-2da0-4881-b577-f1b78e6b908a",
+      "bf22747c-5c91-4e90-8a6b-bba2da40f516",
       "986c7378-83f6-4217-99b3-98b48a2320e8",
       "1b9b09dc-de73-4c93-b35a-44f416bb8ef8"
      ]
