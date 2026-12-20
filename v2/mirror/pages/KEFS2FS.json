@@ -23,7 +23,7 @@
    "9e84394b-eceb-432c-bdea-0f8574803168",
    "5db20064-66dd-41d2-bb77-cdb8a201c701"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 221831,
@@ -75,8 +75,7 @@
      "salesUnit": "par",
      "rawSalesUnit": "pair",
      "salesQuantity": 2,
-     "unitPrice": 1947.5,
-     "unitPriceBefore": 1750
+     "unitPrice": 1947.5
     },
     "techSpecs": [
      {
@@ -112,11 +111,12 @@
      "productCode": "KEFS2FSBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 68,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -158,8 +158,7 @@
      "salesUnit": "par",
      "rawSalesUnit": "pair",
      "salesQuantity": 2,
-     "unitPrice": 1947.5,
-     "unitPriceBefore": 1750
+     "unitPrice": 1947.5
     },
     "techSpecs": [
      {
@@ -199,7 +198,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 20,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -237,48 +236,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEFS2FS er et stilfuldt og solidt stativ, der komplimenterer KEF LS50 på smukkeste vis. Den stabile konstruktion, den elegante finish, den diskrete kabelføring og den enkle montering giver en elegant og praktisk løsning. Den fremragende kvalitet og udformning gør stativerne meget anbefalelsesværdige, selv om værdien afhænger af budgettet.",
+   "summary": "KEFS2FS-standere giver et elegant fundament i høj kvalitet til KEF LS50-højttalere og kombinerer flot design med fremragende stabilitet. Den solide konstruktion, den matchende finish og den gennemtænkte kabelføring skaber et rent og medrivende udtryk. Den hurtige montering og den generelt gode værdi øger attraktiviteten, selv om leveringstiden kan variere, og der rapporteres om lejlighedsvise problemer med den trådløse forbindelse.",
    "headlines": {
-    "elegant, solid design": {
-     "sentimentAnalysis": "Stativerne roses gentagne gange for det attraktive udseende, den flotte finish, soliditeten og den sikre støtte til højttalerne.",
-     "simpleTitle": "Elegant og solidt design",
+    "elegant matching design": {
+     "sentimentAnalysis": "Udseendet opfattes som elegant og godt afstemt med KEF-højttalerne.",
+     "simpleTitle": "Elegant matchende design",
      "bias": "positive",
-     "key": "design-build",
-     "groupId": "118435a6-26b2-4c16-8613-e9ca50537134"
+     "key": "matching_design",
+     "groupId": "1bf2a9e7-24ef-4fb1-b670-d117ce6408c6"
     },
-    "easy assembly and discreet cable routing": {
-     "sentimentAnalysis": "Monteringen beskrives som hurtig og gennemtænkt, mens den integrerede kabelføring holder installationen ryddelig og næsten usynlig.",
-     "simpleTitle": "Nem montering og diskret kabelføring",
+    "stable, premium construction": {
+     "sentimentAnalysis": "Standene roses gentagne gange for at være solide, stabile, raffinerede og velbyggede.",
+     "simpleTitle": "Stabil konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "setup-cable-management",
-     "groupId": "fe1f2afb-c344-4f85-bc22-9a7fef44004a"
+     "key": "stable_premium_construction",
+     "groupId": "1bf2a9e7-24ef-4fb1-b670-d117ce6408c6"
+    },
+    "cables disappear neatly": {
+     "sentimentAnalysis": "Den integrerede kabelføring roses for at holde installationen ren og diskret.",
+     "simpleTitle": "Kabler skjules elegant",
+     "bias": "positive",
+     "key": "hidden_cables",
+     "groupId": "2355e9fb-a8ac-4375-ba7f-8edb353372b1"
+    },
+    "quick, thoughtful assembly": {
+     "sentimentAnalysis": "Monteringen beskrives som hurtig og gennemtænkt.",
+     "simpleTitle": "Hurtig og gennemtænkt montering",
+     "bias": "positive",
+     "key": "quick_assembly",
+     "groupId": "cdb786d1-bc5c-482c-88d7-f5fa9532abac"
     },
     "good value for the quality": {
-     "sentimentAnalysis": "Flere anmeldelser forbinder produktets kvalitet med en attraktiv pris eller en stærk samlet værdi.",
+     "sentimentAnalysis": "Produktet opfattes som en attraktiv kombination af kvalitet og pris.",
      "simpleTitle": "God værdi for kvaliteten",
      "bias": "positive",
-     "key": "price-value",
-     "groupId": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b"
+     "key": "good_value",
+     "groupId": "d0b24ead-0eee-4f4e-ab1c-467290849cf4"
     },
-    "premium quality can feel expensive": {
-     "sentimentAnalysis": "Stativerne får stor ros for kvaliteten, men nogle finder dem dyre, hvilket giver forskellige opfattelser af værdien.",
-     "simpleTitle": "Premiumkvalitet kan føles dyr",
-     "bias": "negative",
-     "key": "price-value",
-     "groupId": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b"
-    },
-    "mostly prompt delivery": {
-     "sentimentAnalysis": "Leveringen roses nogle steder som hurtig og endda tidligere end lovet, trods én rapport om lang ventetid.",
-     "simpleTitle": "Overvejende hurtig levering",
-     "bias": "positive",
-     "key": "delivery-service",
-     "groupId": "315ca107-6b24-456e-a8ab-69905eba4bcd"
+    "delivery times can vary": {
+     "sentimentAnalysis": "Leveringserfaringerne spænder fra lang ventetid til levering før den lovede dato.",
+     "simpleTitle": "Leveringstider kan variere",
+     "bias": "meh",
+     "key": "variable_delivery",
+     "groupId": "a3d1ead2-12d1-4c0a-ae6e-e1b43063a3b7"
     }
    },
    "grouping": {
-    "118435a6-26b2-4c16-8613-e9ca50537134": {
+    "1bf2a9e7-24ef-4fb1-b670-d117ce6408c6": {
      "title": "Design og byggekvalitet",
-     "id": "118435a6-26b2-4c16-8613-e9ca50537134",
+     "id": "1bf2a9e7-24ef-4fb1-b670-d117ce6408c6",
      "references": [
       "615daf9b-f7cf-4c63-b8aa-a3da4e55948f",
       "290a65de-acbe-4d81-978f-871be6995fbf",
@@ -290,43 +296,51 @@
       "3c46b4a1-6501-4725-98d4-86dc0a583ad4"
      ]
     },
-    "fe1f2afb-c344-4f85-bc22-9a7fef44004a": {
-     "title": "Montering og kabelføring",
-     "id": "fe1f2afb-c344-4f85-bc22-9a7fef44004a",
+    "2355e9fb-a8ac-4375-ba7f-8edb353372b1": {
+     "title": "Kabelføring",
+     "id": "2355e9fb-a8ac-4375-ba7f-8edb353372b1",
      "references": [
       "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
       "b100f56b-c830-4d84-91ac-303f457a3b9c",
       "08cd7ef3-2bd6-4660-b789-8c8d7252fa6a"
      ]
     },
-    "8f80c52f-f97a-43a8-8b7c-881fb7ea682b": {
+    "d0b24ead-0eee-4f4e-ab1c-467290849cf4": {
      "title": "Pris og værdi",
-     "id": "8f80c52f-f97a-43a8-8b7c-881fb7ea682b",
+     "id": "d0b24ead-0eee-4f4e-ab1c-467290849cf4",
      "references": [
       "8069a083-9606-440f-9f0d-aa7a275efef7",
       "3bae7f30-bf6d-4ff2-ae28-9dfddf5ae1e4",
       "aa714de6-d21b-4c03-bc8e-89386b67c50f"
      ]
     },
-    "315ca107-6b24-456e-a8ab-69905eba4bcd": {
-     "title": "Levering og service",
-     "id": "315ca107-6b24-456e-a8ab-69905eba4bcd",
+    "a3d1ead2-12d1-4c0a-ae6e-e1b43063a3b7": {
+     "title": "Levering",
+     "id": "a3d1ead2-12d1-4c0a-ae6e-e1b43063a3b7",
      "references": [
       "d1e964c7-b2c2-4e34-8c4c-336b5d905a44",
       "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
       "aa714de6-d21b-4c03-bc8e-89386b67c50f"
      ]
+    },
+    "cdb786d1-bc5c-482c-88d7-f5fa9532abac": {
+     "title": "Montering",
+     "id": "cdb786d1-bc5c-482c-88d7-f5fa9532abac",
+     "references": [
+      "9aea16df-88d8-4fae-ac30-29e0fd29af1b",
+      "b100f56b-c830-4d84-91ac-303f457a3b9c"
+     ]
     }
    },
-   "rating": 4.90625,
-   "count": 32,
+   "rating": 4.90909090909091,
+   "count": 33,
    "reviewCount": 15,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 29
+    "5": 30
    }
   },
   "brandName": "KEF",

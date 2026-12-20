@@ -581,11 +581,12 @@
      "productCode": "LYNGFR2MAWH"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -719,34 +720,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "LYNGFR2 leverer en usædvanligt klar, detaljeret og præcis lyd over hele frekvensområdet med overraskende dyb og kontant bas samt imponerende opløsning. Højttalerne fungerer særligt godt i krævende rum og giver en medrivende lytteoplevelse uden at optage meget plads. Vægmontering giver ekstra fleksibilitet og et elegant udtryk, hvilket gør LYNGFR2 til et stærkt valg til mindre boliger.",
+   "summary": "LYNGFR2 leverer enestående detaljeret, præcis og medrivende lyd i hele spektret med overraskende dyb, slagkraftig og kontrolleret bas. Det kompakte, vægmonterbare design passer til mindre rum og ser samtidig elegant ud. En stærk anbefaling til lyttere, der ønsker raffineret lyd uden at gå på kompromis med basgengivelsen.",
    "headlines": {
-    "clear, detailed and precise sound": {
-     "sentimentAnalysis": "Lyden roses konsekvent for klarhed, detaljer, præcision og høj opløsning.",
-     "simpleTitle": "Klar, detaljeret og præcis lyd",
+    "highly detailed and precise sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den høje opløsning, den præcise gengivelse og evnen til at fremhæve fine musikalske detaljer.",
+     "simpleTitle": "Meget detaljeret og præcis lyd",
      "bias": "positive",
-     "key": "sound_detail",
-     "groupId": "b8e5d359-247a-4745-88bd-c2a8d4fa2022"
+     "key": "detailed-sound",
+     "groupId": "aa221cb4-751c-4da7-8b31-0abcae76e41a"
     },
-    "compact and attractive wall-mountable design": {
-     "sentimentAnalysis": "Det kompakte format og muligheden for vægmontering roses for at spare plads og se flot ud.",
-     "simpleTitle": "Kompakt og flot design til vægmontering",
+    "full, impressive sound across the spectrum": {
+     "sentimentAnalysis": "Den samlede gengivelse beskrives som fremragende, rummelig og komplet fra bas til diskant.",
+     "simpleTitle": "Fyldig og imponerende lyd i hele spektret",
      "bias": "positive",
-     "key": "compact_wall_mount",
-     "groupId": "b6b81e5b-3498-4667-a666-ae63949e6b1f"
+     "key": "full-spectrum-sound",
+     "groupId": "aa221cb4-751c-4da7-8b31-0abcae76e41a"
+    },
+    "compact and ideal for wall mounting": {
+     "sentimentAnalysis": "Det pladsbesparende kabinet og muligheden for vægmontering værdsættes til små rum og det flotte udseende.",
+     "simpleTitle": "Kompakt og ideel til vægmontering",
+     "bias": "positive",
+     "key": "compact-wall-mounting",
+     "groupId": "c3bf84c9-7b46-44f8-ac96-ba90446178d6"
     },
     "deep, punchy and precise bass": {
-     "sentimentAnalysis": "Bassen overgår forventningerne med dybde, slagkraft og præcision, selv i krævende rum.",
-     "simpleTitle": "Dyb, kontant og præcis bas",
+     "sentimentAnalysis": "Bassen overgår forventningerne med usædvanlig dybde og slagkraft samt præcis, kontrolleret gengivelse.",
+     "simpleTitle": "Dyb, slagkraftig og præcis bas",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "b8e5d359-247a-4745-88bd-c2a8d4fa2022"
+     "key": "deep-precise-bass",
+     "groupId": "69f61abc-7423-4d87-8a12-5c03d1829ad2"
     }
    },
    "grouping": {
-    "b8e5d359-247a-4745-88bd-c2a8d4fa2022": {
+    "aa221cb4-751c-4da7-8b31-0abcae76e41a": {
      "title": "Lydkvalitet",
-     "id": "b8e5d359-247a-4745-88bd-c2a8d4fa2022",
+     "id": "aa221cb4-751c-4da7-8b31-0abcae76e41a",
      "references": [
       "61477528-70dc-4dd0-ba69-03e71dc6a8f6",
       "f3da14a1-1ae3-436c-9767-643c821bc46c",
@@ -757,12 +765,20 @@
       "a18819d1-a863-493a-ba95-3d2c8eeacd46"
      ]
     },
-    "b6b81e5b-3498-4667-a666-ae63949e6b1f": {
+    "c3bf84c9-7b46-44f8-ac96-ba90446178d6": {
      "title": "Design og placering",
-     "id": "b6b81e5b-3498-4667-a666-ae63949e6b1f",
+     "id": "c3bf84c9-7b46-44f8-ac96-ba90446178d6",
      "references": [
       "f3da14a1-1ae3-436c-9767-643c821bc46c",
       "bdb8a6d4-7b44-49bb-9a62-45d258a8afed",
+      "a18819d1-a863-493a-ba95-3d2c8eeacd46"
+     ]
+    },
+    "69f61abc-7423-4d87-8a12-5c03d1829ad2": {
+     "title": "Bas",
+     "id": "69f61abc-7423-4d87-8a12-5c03d1829ad2",
+     "references": [
+      "70b5de17-5459-4748-a209-d5c88412ae29",
       "a18819d1-a863-493a-ba95-3d2c8eeacd46"
      ]
     }

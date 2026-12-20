@@ -58,6 +58,12 @@
    "url": "/tilbehor/hojtaler-tilbehor/",
    "id": 69666
   },
+  "stockItemAlternative": {
+   "save": "148,50",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=KEFP1DESKPAD",
+   "availableQuantity": 1,
+   "lowestPrice": "499,-"
+  },
   "variants": [
    {
     "id": 222080,
@@ -73,8 +79,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 2,
-     "unitPrice": 647.5,
-     "unitPriceBefore": 580
+     "unitPrice": 647.5
     },
     "techSpecs": [
      {
@@ -148,8 +153,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 2,
-     "unitPrice": 647.5,
-     "unitPriceBefore": 645
+     "unitPrice": 647.5
     },
     "techSpecs": [
      {
@@ -185,11 +189,12 @@
      "productCode": "KEFP1DESKPADSI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 46,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

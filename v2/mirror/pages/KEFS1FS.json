@@ -21,7 +21,7 @@
    "cf4d3695-3c40-478e-b8e6-2f9e449daa06",
    "05b0b2e8-9b00-4f98-8981-baa92d572fc8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 222076,
@@ -52,12 +52,6 @@
    "text": "Se alt fra kategorien: Højtaler tilbehør",
    "url": "/tilbehor/hojtaler-tilbehor/",
    "id": 69666
-  },
-  "stockItemAlternative": {
-   "save": "517,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=KEFS1FS",
-   "availableQuantity": 1,
-   "lowestPrice": "2.058,-"
   },
   "variants": [
    {
@@ -111,11 +105,12 @@
      "productCode": "KEFS1FSGREY"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 18. december",
-     "deliveryDate": "2026-12-18T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 1,
+     "availableQuantity": 42,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -200,8 +195,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
-     "availableQuantity": 6,
+     "numberOfStoresExperience": 1,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -242,8 +237,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 2,
-     "unitPrice": 1295,
-     "unitPriceBefore": 1287.5
+     "unitPrice": 1295
     },
     "techSpecs": [
      {
@@ -283,7 +277,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 2,
+     "numberOfStoresExperience": 1,
      "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -314,53 +308,52 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "KEFS1FS-stativerne er en smuk, førsteklasses og yderst passende ledsager til LSX II-højttalerne. De giver et rent, kabelfrit udtryk og en medrivende lytteoplevelse. Den eneste tilbagevendende indvending er den høje pris, mens designet og den praktiske placering af højttalerne får stor ros. Den varme, slagkraftige lyd fra de hævede højttalere går hånd i hånd med et elegant og raffineret udtryk.",
+   "summary": "KEF S1-gulvstanderne er et stilfuldt supplement i høj kvalitet til LSX II-højttalerne og skaber en ren og medrivende præsentation. Det elegante design, den perfekte pasform og det kabelfri udtryk giver opsætningen et gennemført og raffineret udseende. Den største indvending er den høje pris, selv om standerne generelt betragtes som en smuk og passende afslutning.",
    "headlines": {
-    "elegant, refined design": {
-     "sentimentAnalysis": "Stativerne får gentagne gange ros for deres smukke, stilrene udseende og ryddelige, kabelfrie præsentation.",
-     "simpleTitle": "Elegant, raffineret design",
+    "elegant, cable-free appearance": {
+     "sentimentAnalysis": "Standerne roses for deres smukke, rene og stilfulde design samt det kabelfri udtryk, der løfter opsætningen.",
+     "simpleTitle": "Elegant, kabelfrit udseende",
      "bias": "positive",
      "key": "design",
-     "groupId": "e96411c8-c2ef-487e-9a64-c0bb44f888d9"
+     "groupId": "e7302980-3e9b-47ca-b566-3195b907ef10"
     },
     "perfect match for LSX II speakers": {
-     "sentimentAnalysis": "Stativerne opfattes som en ideel og specialtilpasset løsning til placering af LSX II-højttalerne.",
+     "sentimentAnalysis": "Standerne betragtes som en ideel, specialtilpasset løsning til placering og komplettering af LSX II-højttalerne.",
      "simpleTitle": "Perfekt match til LSX II-højttalerne",
      "bias": "positive",
      "key": "compatibility",
-     "groupId": "22db1f42-cb84-4508-97c7-0d79deaf0d19"
+     "groupId": "37cc20b1-d9d9-4d96-99b8-8a0bd9da8751"
     },
     "premium price": {
-     "sentimentAnalysis": "Den primære kritik er den høje pris på trods af den gode kvalitet og det attraktive udseende.",
+     "sentimentAnalysis": "Den største kritik er den høje pris trods det attraktive design og den gode pasform til højttalerne.",
      "simpleTitle": "Høj pris",
      "bias": "negative",
      "key": "price",
-     "groupId": "371de4f6-0647-45ec-a956-3bb9dc6d67e5"
+     "groupId": "5f26b5ed-3ea9-4d31-a2a0-a83143d2207a"
     }
    },
    "grouping": {
-    "e96411c8-c2ef-487e-9a64-c0bb44f888d9": {
-     "title": "Design",
-     "id": "e96411c8-c2ef-487e-9a64-c0bb44f888d9",
+    "e7302980-3e9b-47ca-b566-3195b907ef10": {
+     "title": "Design og udseende",
+     "id": "e7302980-3e9b-47ca-b566-3195b907ef10",
      "references": [
       "29c8648c-eb2d-4105-985c-177511c514bb",
-      "615c24ed-24ee-4d21-a7c0-31ddfdd206bf",
       "87033561-359f-48d5-b4b8-fb4447f993ba",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
      ]
     },
-    "22db1f42-cb84-4508-97c7-0d79deaf0d19": {
+    "37cc20b1-d9d9-4d96-99b8-8a0bd9da8751": {
      "title": "Højttalerkompatibilitet",
-     "id": "22db1f42-cb84-4508-97c7-0d79deaf0d19",
+     "id": "37cc20b1-d9d9-4d96-99b8-8a0bd9da8751",
      "references": [
       "11ba6fd1-037c-4093-9d21-826d97822d4b",
       "615c24ed-24ee-4d21-a7c0-31ddfdd206bf",
       "5cd9d74f-daca-46a9-8812-4b99781d6b31"
      ]
     },
-    "371de4f6-0647-45ec-a956-3bb9dc6d67e5": {
+    "5f26b5ed-3ea9-4d31-a2a0-a83143d2207a": {
      "title": "Pris",
-     "id": "371de4f6-0647-45ec-a956-3bb9dc6d67e5",
+     "id": "5f26b5ed-3ea9-4d31-a2a0-a83143d2207a",
      "references": [
       "20d2864d-ea72-4502-9e2b-6c398dc51260",
       "29c8648c-eb2d-4105-985c-177511c514bb",
@@ -368,15 +361,15 @@
      ]
     }
    },
-   "rating": 4.73333333333333,
-   "count": 15,
-   "reviewCount": 8,
+   "rating": 4.75,
+   "count": 16,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 12
+    "5": 13
    }
   },
   "brandName": "KEF",

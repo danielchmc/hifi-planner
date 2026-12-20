@@ -23,7 +23,7 @@
    "ce46372f-576f-486a-8aba-29186ce90de9",
    "f2013ea2-5429-43ea-8b11-ff5fff77016c"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 283900,
@@ -195,10 +195,11 @@
         "productCode": "KEFKUBE10MIEHGBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager fredag den 18. december",
-        "deliveryDate": "2026-12-18T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 19,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.495,-",
        "priceRaw": 4495,
@@ -229,7 +230,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 26,
+        "availableQuantity": 24,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.490,-",
@@ -262,7 +263,57 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "KEFXIO"
+     "parentProductCode": "KEFXIO",
+     "reviews": {
+      "summary": "KEF Xio leverer en varm, kraftfuld og omsluttende lyd med imponerende fylde, selv uden en subwoofer. Stereo- og Dolby Atmos-gengivelsen får stor ros, mens det elegante design passer flot til moderne tv. Softwaren og den automatiske CEC/eARC-styring kræver stadig forbedringer, og mellemtonen og diskanten lever måske ikke helt op til premium-prisen.",
+      "headlines": {
+       "rich, immersive sound without a subwoofer": {
+        "sentimentAnalysis": "Lyden roses som usædvanligt fyldig, flot og omsluttende for en soundbar uden subwoofer.",
+        "simpleTitle": "Fyldig og omsluttende lyd uden subwoofer",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "4795774f-403b-4fbc-a30a-070fa396ca1c"
+       },
+       "sleek design and finish": {
+        "sentimentAnalysis": "Soundbaren værdsættes for den gode udførelse og det rene udseende, også ved vægmontering under et tv.",
+        "simpleTitle": "Elegant design og finish",
+        "bias": "positive",
+        "key": "design-finish",
+        "groupId": "60839db0-97c0-4acb-84bc-4d6aa64894be"
+       }
+      },
+      "grouping": {
+       "4795774f-403b-4fbc-a30a-070fa396ca1c": {
+        "title": "Lydkvalitet",
+        "id": "4795774f-403b-4fbc-a30a-070fa396ca1c",
+        "references": [
+         "0f900196-da80-4d31-9101-a778127c788e",
+         "6db58646-4ca7-4412-a3cd-3a76845a4048",
+         "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
+         "fe660a99-bf75-4815-a265-444b1adee1c5",
+         "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
+        ]
+       },
+       "60839db0-97c0-4acb-84bc-4d6aa64894be": {
+        "title": "Design og finish",
+        "id": "60839db0-97c0-4acb-84bc-4d6aa64894be",
+        "references": [
+         "bb6a696e-7526-4f30-9f0c-def6fe5faf3b",
+         "2e1e5993-fdd3-483c-8ead-2d94bd1f7ab9"
+        ]
+       }
+      },
+      "rating": 4.11111111111111,
+      "count": 18,
+      "reviewCount": 6,
+      "distribution": {
+       "1": 2,
+       "2": 1,
+       "3": 2,
+       "4": 1,
+       "5": 12
+      }
+     }
     },
     {
      "brand": "KEF",
@@ -284,7 +335,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 5,
+        "availableQuantity": 11,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "1.395,-",
@@ -294,13 +345,14 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "KEFKW2RXBOX"
+     "parentProductCode": "KEFKW2RXBOX",
+     "reviews": {}
     }
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager fredag den 18. december",
-    "deliveryDate": "2026-12-18T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
     "numberOfStoresExperiencePartly": 7
    }
