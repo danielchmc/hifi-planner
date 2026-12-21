@@ -190,8 +190,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 20,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -231,48 +231,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD PP2E leverer varm, klar og slagkraftig vinylgengivelse med en behageligt åben og dynamisk karakter. Den enkle plug-and-play-opsætning, den brede MM/MC-understøttelse og den gode kompatibilitet gør forforstærkeren nem at integrere i mange anlæg. En smule baggrundsstøj, begrænset detaljeopløsning og den upraktiske automatiske standbyfunktion forhindrer fuld perfektion, men lyden er stadig medrivende, musikalsk og stærkt anbefalelsesværdig.",
+   "summary": "NAD PP2e leverer varm, klar og musikalsk vinylgengivelse med et velkomment løft i forhold til mange indbyggede RIAA-trin. Plug-and-play-betjening, bred MM/MC-kompatibilitet og gode resultater med forskellige pladespillere og forstærkere gør den kompakte RIAA-forforstærker let at anbefale. En smule baggrundsstøj og den ufleksible automatiske standby-funktion forhindrer fuldkommen perfektion, men lyden er stadig fyldig, åben og meget medrivende.",
    "headlines": {
-    "warm, clear and dynamic vinyl sound": {
-     "sentimentAnalysis": "Anmeldelserne roser forforstærkeren for varm, åben, klar, dynamisk og forbedret vinyllyd.",
-     "simpleTitle": "Varm, klar og dynamisk vinyllyd",
+    "warm, clear and musical sound": {
+     "sentimentAnalysis": "RIAA-trinnet roses bredt for en varm, klar, åben og behagelig lyd, der forbedrer vinylgengivelsen.",
+     "simpleTitle": "Varm, klar og musikalsk lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "bba5d44a-e79a-468c-9c07-febf0753c2a8"
+     "key": "sound-quality",
+     "groupId": "1c5af66f-e0e7-4fb9-bd7f-d6568ec03dd1"
     },
-    "automatic standby is inconvenient": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer den automatiske standbyfunktion, blandt andet langsom aktivering og manglen på mulighed for konstant drift eller fysisk slukning.",
-     "simpleTitle": "Automatisk standby er upraktisk",
+    "adds dynamics and improves built-in phono stages": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en tydelig forbedring i forhold til indbyggede RIAA-trin med mere detalje, dynamik eller bedre samlet gengivelse.",
+     "simpleTitle": "Tilfører dynamik og forbedrer indbyggede RIAA-trin",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "1c5af66f-e0e7-4fb9-bd7f-d6568ec03dd1"
+    },
+    "automatic standby cannot be disabled": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer, at automatisk standby ikke kan deaktiveres, hvilket medfører forsinkelser eller besvær.",
+     "simpleTitle": "Automatisk standby kan ikke deaktiveres",
      "bias": "negative",
      "key": "standby",
-     "groupId": "22577f6e-87e3-4ae0-a892-4a6822e0a964"
-    },
-    "some background noise and limited detail": {
-     "sentimentAnalysis": "Enkelte anmeldelser nævner hørbar baggrundsstøj eller en gengivelse, der ikke får alle pladedetaljer frem.",
-     "simpleTitle": "Lidt baggrundsstøj og begrænset detaljeopløsning",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "bba5d44a-e79a-468c-9c07-febf0753c2a8"
+     "groupId": "f6afdf7c-f063-4b79-b29b-0244cb0ab06b"
     },
     "supports both MM and MC cartridges": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter understøttelse af både almindelige MM- og mere krævende MC-pickupper samt nem omskiftning.",
+     "sentimentAnalysis": "Den valgbare MM/MC-funktion værdsættes, fordi den understøtter både almindelige MM-pickupper og mere krævende MC-modeller.",
      "simpleTitle": "Understøtter både MM- og MC-pickupper",
      "bias": "positive",
-     "key": "compatibility",
-     "groupId": "055d458e-3220-4165-a142-57ac40ecd17a"
+     "key": "mm-mc-compatibility",
+     "groupId": "48ef16a1-e6c0-4d67-aae5-51a856c398a1"
+    },
+    "some background noise is audible": {
+     "sentimentAnalysis": "Enkelte anmeldelser bemærker hørbar baggrundsstøj, især ved højere lydstyrke eller uden afspilning.",
+     "simpleTitle": "En smule baggrundsstøj kan høres",
+     "bias": "negative",
+     "key": "sound-quality",
+     "groupId": "1c5af66f-e0e7-4fb9-bd7f-d6568ec03dd1"
     },
     "simple plug-and-play setup": {
-     "sentimentAnalysis": "Anmeldelserne beskriver opsætningen som enkel og begrænset til tilslutning af kabler og strøm.",
+     "sentimentAnalysis": "Den enkle tilslutning roses for at være hurtig og ukompliceret.",
      "simpleTitle": "Enkel plug-and-play-opsætning",
      "bias": "positive",
      "key": "setup",
-     "groupId": "fab21098-e61f-44d7-8e17-3a07d2f5c20f"
+     "groupId": "7ef358e2-6d6a-4419-a6f9-ce752e3860c4"
     }
    },
    "grouping": {
-    "bba5d44a-e79a-468c-9c07-febf0753c2a8": {
+    "1c5af66f-e0e7-4fb9-bd7f-d6568ec03dd1": {
      "title": "Lydkvalitet",
-     "id": "bba5d44a-e79a-468c-9c07-febf0753c2a8",
+     "id": "1c5af66f-e0e7-4fb9-bd7f-d6568ec03dd1",
      "references": [
       "2a389ff5-7376-4aba-8a8a-0e71edea8180",
       "2ea1c23d-a611-46d6-af23-4d67f8c87cdf",
@@ -287,14 +294,17 @@
       "547783e9-c510-4075-93ca-882cd3203d9d",
       "0fa2755b-841b-409c-99ac-31fcc00571b9",
       "721fc112-53c9-4cd6-a307-b8b62d30a7de",
+      "d8ee99d0-36ef-41fe-bd71-fec646012ad1",
       "18d8b208-6227-47c1-a4bb-94786dcab01a",
       "b0e82093-4b38-443c-899d-84dacbf86a3d",
+      "511fbf6b-ebd8-495a-b8bd-98cd99870b8d",
+      "01704ffc-5bbc-45cb-a9fb-56d2df7b5e90",
       "35193bd0-c513-4e69-88b7-1878738d9007"
      ]
     },
-    "22577f6e-87e3-4ae0-a892-4a6822e0a964": {
-     "title": "Strøm og standby",
-     "id": "22577f6e-87e3-4ae0-a892-4a6822e0a964",
+    "f6afdf7c-f063-4b79-b29b-0244cb0ab06b": {
+     "title": "Automatisk standby",
+     "id": "f6afdf7c-f063-4b79-b29b-0244cb0ab06b",
      "references": [
       "c9604bcb-c154-45ae-85bc-e2a2d2597029",
       "d8ee99d0-36ef-41fe-bd71-fec646012ad1",
@@ -302,22 +312,21 @@
       "01704ffc-5bbc-45cb-a9fb-56d2df7b5e90"
      ]
     },
-    "fab21098-e61f-44d7-8e17-3a07d2f5c20f": {
-     "title": "Opsætning og brug",
-     "id": "fab21098-e61f-44d7-8e17-3a07d2f5c20f",
-     "references": [
-      "546a8973-866c-4497-817a-f609d2c77d5a",
-      "721fc112-53c9-4cd6-a307-b8b62d30a7de",
-      "35193bd0-c513-4e69-88b7-1878738d9007"
-     ]
-    },
-    "055d458e-3220-4165-a142-57ac40ecd17a": {
+    "48ef16a1-e6c0-4d67-aae5-51a856c398a1": {
      "title": "MM/MC-kompatibilitet",
-     "id": "055d458e-3220-4165-a142-57ac40ecd17a",
+     "id": "48ef16a1-e6c0-4d67-aae5-51a856c398a1",
      "references": [
       "721fc112-53c9-4cd6-a307-b8b62d30a7de",
       "511fbf6b-ebd8-495a-b8bd-98cd99870b8d",
       "5ec5c8aa-71f8-4ff6-9533-86b43b4d8524"
+     ]
+    },
+    "7ef358e2-6d6a-4419-a6f9-ce752e3860c4": {
+     "title": "Opsætning",
+     "id": "7ef358e2-6d6a-4419-a6f9-ce752e3860c4",
+     "references": [
+      "546a8973-866c-4497-817a-f609d2c77d5a",
+      "35193bd0-c513-4e69-88b7-1878738d9007"
      ]
     }
    },

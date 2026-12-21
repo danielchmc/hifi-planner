@@ -278,8 +278,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 7,
-     "availableQuantity": 131,
+     "numberOfStoresExperience": 8,
+     "availableQuantity": 128,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -373,48 +373,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD T 778 leverer en varm, detaljeret og kraftfuld lyd, især med stærk stereogengivelse og en meget effektiv Dirac-rumkorrektion. Receiveren fungerer fremragende til musik, tv og streaming, mens BluOS og de overskuelige opsætningsmuligheder gør den daglige betjening nem. Enkelte brugere kritiserer blæserstøj, manualen og visse begrænsninger med indgange eller streaming, men den fremragende lydkvalitet og hjælpsomme forhandlerservice gør T 778 til en meget tilfredsstillende opgradering.",
+   "summary": "NAD T 778 får stor ros for en varm, kraftfuld og detaljeret lyd, der løfter både musik- og hjemmebiografsystemer. Dirac Live, den brede kildeunderstøttelse og den overskuelige betjening giver imponerende fleksibilitet, selv om opsætningen kan kræve tålmodighed, og nogle brugere oplever blæseren eller streaming- og betjeningsløsningen som mindre gennemført. Den hjælpsomme forhandlerservice og den høje byggekvalitet gør receiveren til en særdeles overbevisende opgradering for krævende musiklyttere.",
    "headlines": {
-    "warm, powerful sound across music and home cinema": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som varm, klar, detaljeret og kraftfuld samt som en markant forbedring i forhold til tidligere receivere.",
-     "simpleTitle": "Varm og kraftfuld lyd til musik og hjemmebio",
+    "warm, powerful and detailed sound": {
+     "sentimentAnalysis": "Anmelderne beskriver en varm, kraftfuld, klar og meget behagelig lyd, der forbedrer både musik- og biografsystemer.",
+     "simpleTitle": "Varm, kraftfuld og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "e7b0a444-8dd9-4f8b-832e-6ec3dc3535e2"
+     "groupId": "21f777a3-4a09-4a70-9ed5-1a3a65d8903f"
     },
     "helpful and responsive dealer support": {
-     "sentimentAnalysis": "Forhandler- og producentservice beskrives gentagne gange som venlig, hurtig og effektiv, når der er brug for hjælp.",
+     "sentimentAnalysis": "Forhandler- og producentservice beskrives gentagne gange som venlig, hurtig og effektiv ved behov for rådgivning eller fejlfinding.",
      "simpleTitle": "Hjælpsom og hurtig forhandlerservice",
      "bias": "positive",
      "key": "service",
-     "groupId": "f206a82c-27ad-4d07-a9d6-e09b59376014"
+     "groupId": "e6e22473-45a2-440e-a3ab-c74b8ab4fed6"
     },
-    "dirac makes an already strong system even better": {
-     "sentimentAnalysis": "Dirac Live roses for en markant forbedring og imponerende rumkorrigeret lyd, selv om opsætningen kræver lidt arbejde.",
-     "simpleTitle": "Dirac gør et allerede stærkt system endnu bedre",
+    "a strong music upgrade": {
+     "sentimentAnalysis": "Receiveren beskrives gentagne gange som en markant opgradering, der får eksisterende højttalere til at lyde mere levende og leverer en særligt stærk musikalsk præstation.",
+     "simpleTitle": "En markant musikopgradering",
      "bias": "positive",
-     "key": "room_correction",
-     "groupId": "721bc85c-ef8d-4f5e-9599-315d47a0fcea"
+     "key": "sound",
+     "groupId": "21f777a3-4a09-4a70-9ed5-1a3a65d8903f"
     },
-    "simple control and easy source switching": {
-     "sentimentAnalysis": "Brugerne værdsætter den overskuelige menu, touchdisplayet, den automatiske kildeskift og den generelt praktiske betjening.",
-     "simpleTitle": "Enkel betjening og kildeskift",
+    "dirac Live makes a dramatic difference": {
+     "sentimentAnalysis": "Brugere fortæller, at Dirac Live-korrektionen kan løfte allerede god lyd til et fremragende niveau og er en imponerende rumkorrektion.",
+     "simpleTitle": "Dirac Live gør en markant forskel",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "3bfdb2e1-13cf-4e0e-96ec-807b3061ba20"
+     "key": "dirac",
+     "groupId": "6aa4f76e-b41e-465e-aeed-43a0c494a963"
+    },
+    "straightforward everyday operation": {
+     "sentimentAnalysis": "Flere brugere finder kildevalg, menuer, display og daglig betjening overskuelig og bekvem, når receiveren først er sat op.",
+     "simpleTitle": "Enkel betjening i hverdagen",
+     "bias": "positive",
+     "key": "setup",
+     "groupId": "71e26126-271d-4ae9-9a5c-b25f785be722"
+    },
+    "setup and control have rough edges": {
+     "sentimentAnalysis": "Kritikken omfatter en mangelfuld manual og besværlige niveauforskelle mellem indgange, mens visse betjeningsfunktioner og kildehåndtering virker for afhængige af en telefon.",
+     "simpleTitle": "Opsætning og betjening har svagheder",
+     "bias": "negative",
+     "key": "setup",
+     "groupId": "71e26126-271d-4ae9-9a5c-b25f785be722"
     },
     "the fan can be clearly audible": {
-     "sentimentAnalysis": "To brugere rapporterer om hørbar blæserstøj, især under stille passager eller når der ikke afspilles noget.",
+     "sentimentAnalysis": "Blæseren er den vigtigste tilbagevendende hardwarekritik og beskrives som hørbar i stilhed til meget højlydt, trods den fremragende lyd.",
      "simpleTitle": "Blæseren kan høres tydeligt",
      "bias": "negative",
-     "key": "fan_noise",
-     "groupId": "e8ab305c-1b89-4cc6-84d6-f2245af8a7af"
+     "key": "noise",
+     "groupId": "8e6c19b2-ee74-4644-8748-a1901fcabc74"
     }
    },
    "grouping": {
-    "e7b0a444-8dd9-4f8b-832e-6ec3dc3535e2": {
+    "21f777a3-4a09-4a70-9ed5-1a3a65d8903f": {
      "title": "Lydkvalitet",
-     "id": "e7b0a444-8dd9-4f8b-832e-6ec3dc3535e2",
+     "id": "21f777a3-4a09-4a70-9ed5-1a3a65d8903f",
      "references": [
       "ecde731b-0fae-4456-be36-248a62bcb1c0",
       "239b23d0-0481-456a-92ef-6874223ed75e",
@@ -427,8 +441,8 @@
       "4c791d18-aaea-4710-9110-de709b8b6dc6",
       "50f4e10e-0050-4cc9-baa5-7ec12f3d8cfa",
       "33446ebb-efb5-4d70-88c3-6c37d7f4ab64",
+      "cc400a88-c18f-4261-af01-65071024b4cd",
       "ada2aabf-a670-43d6-a577-9c70a9a21c75",
-      "c0b171fd-4eb9-429f-8cc5-c6f0773df54b",
       "598c1dd4-091d-45ee-bc59-d6246efcd832",
       "df674c76-9885-4833-9e85-a89a7b59ac34",
       "6dbf8dfa-795c-43e2-97f3-293a8b98e154",
@@ -444,34 +458,36 @@
       "9eb13be8-0e52-4d57-8973-82b9741de1ac"
      ]
     },
-    "f206a82c-27ad-4d07-a9d6-e09b59376014": {
-     "title": "Kundeservice",
-     "id": "f206a82c-27ad-4d07-a9d6-e09b59376014",
+    "71e26126-271d-4ae9-9a5c-b25f785be722": {
+     "title": "Opsætning og brugervenlighed",
+     "id": "71e26126-271d-4ae9-9a5c-b25f785be722",
      "references": [
       "ecde731b-0fae-4456-be36-248a62bcb1c0",
-      "cfbbfab5-7bdd-4455-ba6c-d504e80631b1",
-      "5b12717d-2078-487a-878d-295ecb2d6307",
-      "598c1dd4-091d-45ee-bc59-d6246efcd832",
+      "52e780f0-b40d-40a0-870a-93e6c37f9589",
+      "255321d6-ab16-4fa2-bf8b-da1ada0db3c7",
+      "836b64b2-8f13-4af9-bbb3-197455e5d389",
       "6dbf8dfa-795c-43e2-97f3-293a8b98e154",
-      "0e3b357c-2150-4423-b75f-903a3605e00a",
-      "996266f5-0f92-4f45-ac60-6df55518afbe"
-     ]
-    },
-    "3bfdb2e1-13cf-4e0e-96ec-807b3061ba20": {
-     "title": "Brugervenlighed",
-     "id": "3bfdb2e1-13cf-4e0e-96ec-807b3061ba20",
-     "references": [
-      "6dbf8dfa-795c-43e2-97f3-293a8b98e154",
-      "7a9f75d6-da36-4afe-a21c-7ffdb6a013e1",
       "3030868b-dd59-45de-b7ec-1390fbccab43",
       "0e3b357c-2150-4423-b75f-903a3605e00a",
-      "9eb13be8-0e52-4d57-8973-82b9741de1ac",
-      "255321d6-ab16-4fa2-bf8b-da1ada0db3c7"
+      "9eb13be8-0e52-4d57-8973-82b9741de1ac"
      ]
     },
-    "721bc85c-ef8d-4f5e-9599-315d47a0fcea": {
+    "e6e22473-45a2-440e-a3ab-c74b8ab4fed6": {
+     "title": "Kundeservice",
+     "id": "e6e22473-45a2-440e-a3ab-c74b8ab4fed6",
+     "references": [
+      "ecde731b-0fae-4456-be36-248a62bcb1c0",
+      "5b12717d-2078-487a-878d-295ecb2d6307",
+      "cc400a88-c18f-4261-af01-65071024b4cd",
+      "6dbf8dfa-795c-43e2-97f3-293a8b98e154",
+      "598c1dd4-091d-45ee-bc59-d6246efcd832",
+      "996266f5-0f92-4f45-ac60-6df55518afbe",
+      "0e3b357c-2150-4423-b75f-903a3605e00a"
+     ]
+    },
+    "6aa4f76e-b41e-465e-aeed-43a0c494a963": {
      "title": "Rumkorrektion",
-     "id": "721bc85c-ef8d-4f5e-9599-315d47a0fcea",
+     "id": "6aa4f76e-b41e-465e-aeed-43a0c494a963",
      "references": [
       "ecde731b-0fae-4456-be36-248a62bcb1c0",
       "52e780f0-b40d-40a0-870a-93e6c37f9589",
@@ -480,9 +496,9 @@
       "936481bb-e8ee-419a-823d-dea43c169faa"
      ]
     },
-    "e8ab305c-1b89-4cc6-84d6-f2245af8a7af": {
+    "8e6c19b2-ee74-4644-8748-a1901fcabc74": {
      "title": "Blæserstøj",
-     "id": "e8ab305c-1b89-4cc6-84d6-f2245af8a7af",
+     "id": "8e6c19b2-ee74-4644-8748-a1901fcabc74",
      "references": [
       "4e4175fe-ca9d-4e5a-96a6-91d7682f9b76",
       "347de7a2-60fc-48e4-a881-0ead632036ff"

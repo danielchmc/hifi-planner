@@ -238,6 +238,12 @@
    "url": "/stereo/mini-anlag/",
    "id": 69670
   },
+  "stockItemAlternative": {
+   "save": "3.000,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=NADC700V2",
+   "availableQuantity": 3,
+   "lowestPrice": "9.999,-"
+  },
   "variants": [
    {
     "id": 234203,
@@ -253,8 +259,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 12999,
-     "unitPriceBefore": 9999
+     "unitPrice": 12999
     },
     "techSpecs": [
      {
@@ -294,7 +299,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 26,
-     "availableQuantity": 405,
+     "availableQuantity": 396,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -418,53 +423,61 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD C700 V2 roses bredt som en kompakt og stilfuld streamingforstærker med kraftfuld, detaljeret og musikalsk lyd. BluOS, streamingintegration, de mange tilslutninger og det tydelige display gør systemet alsidigt, mens opsætning, appens reaktionstid, kildeskift og varmeudvikling lejlighedsvis kan irritere. Samlet set gør den varme, fyldige og rummelige lyd samt de praktiske funktioner C700 V2 til en stærk anbefaling til de fleste anlæg.",
+   "summary": "NAD C700 V2 roses bredt for varm, detaljeret, kraftfuld og rummelig lyd fra en kompakt og elegant forstærker. BluOS-streaming, de mange tilslutningsmuligheder, displayet og den enkle daglige betjening er store styrker, især sammen med pladespiller, tv og forskellige højttalere. Opsætning og trådløst netværk kan kræve tålmodighed, mens lejlighedsvis langsom app, kildeskift, tv-lydniveau og varmeudvikling giver kritik.",
    "headlines": {
-    "setup and app control can be frustrating": {
-     "sentimentAnalysis": "Flere anmeldelser nævner en indlæringskurve, uklar dokumentation, problemer med Wi-Fi-opsætning, langsom apprespons eller besværlig justering af visse indstillinger.",
-     "simpleTitle": "Opsætning og appstyring kan være frustrerende",
-     "bias": "negative",
-     "key": "usability",
-     "groupId": "70f3e30d-ee83-4588-9540-f7ed04a9d3b9"
-    },
-    "detailed, powerful and spacious sound": {
-     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som klar, detaljeret, dynamisk, kraftfuld og rummelig, især sammen med passende højttalere.",
-     "simpleTitle": "Detaljeret, kraftfuld og rummelig lyd",
+    "detailed, warm and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende lyden som klar, detaljeret, dynamisk, varm, rummelig og usædvanligt kraftfuld for en kompakt forstærker.",
+     "simpleTitle": "Detaljeret, varm og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "f503d5d9-9533-4ade-a435-4cc30591e4af"
+     "groupId": "41ed6f3e-549b-46ee-854b-9e9592615baf"
     },
-    "streaming and connections are highly versatile": {
-     "sentimentAnalysis": "BluOS, AirPlay, flere streamingtjenester samt tilslutninger til TV, vinyl og CD gør forstærkeren til et komplet centrum.",
-     "simpleTitle": "Streaming og tilslutninger er alsidige",
-     "bias": "positive",
-     "key": "streaming",
-     "groupId": "8c47a4f4-d82a-4726-988e-ecf26df1454d"
-    },
-    "compact design with a useful display": {
-     "sentimentAnalysis": "Den kompakte størrelse, det attraktive finish og det tydelige display fremhæves ofte som praktiske og eksklusive designelementer.",
-     "simpleTitle": "Kompakt design med nyttigt display",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "94af807b-d2a3-4ade-81a7-df702b9311b0"
-    },
-    "heat output is higher than expected": {
-     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som mærkbart varm, selv om en anmeldelse bemærker, at ydelsen ikke påvirkes.",
-     "simpleTitle": "Varmeudviklingen er højere end forventet",
+    "setup and wireless networking can be frustrating": {
+     "sentimentAnalysis": "Flere anmeldelser nævner uklare instruktioner, vanskelig første opsætning af Wi-Fi eller en indlæringskurve, selv om support og den efterfølgende betjening ofte er tilfredsstillende.",
+     "simpleTitle": "Opsætning og trådløst netværk kan være frustrerende",
      "bias": "negative",
+     "key": "usability",
+     "groupId": "1017c3ba-b70c-4938-b4fd-f9e4cfefa373"
+    },
+    "easy streaming and broad connectivity": {
+     "sentimentAnalysis": "Understøttelse af BluOS, AirPlay, pladespiller, tv og digitale kilder gør forstærkeren til et alsidigt centrum for moderne og traditionel lytning.",
+     "simpleTitle": "Nem streaming og mange tilslutninger",
+     "bias": "positive",
+     "key": "connectivity",
+     "groupId": "9d595303-a4bd-41b2-a817-1c07d16b7d2e"
+    },
+    "compact, attractive design with a useful display": {
+     "sentimentAnalysis": "Det kompakte format, det elegante udseende og displayet med albumcovers eller niveaumetre opfattes gentagne gange som praktisk og eksklusivt.",
+     "simpleTitle": "Kompakt og elegant design med nyttigt display",
+     "bias": "positive",
      "key": "design",
-     "groupId": "94af807b-d2a3-4ade-81a7-df702b9311b0"
+     "groupId": "6697920d-743a-4264-a0fc-e652a9e59e51"
+    },
+    "bluOS is capable but sometimes slow": {
+     "sentimentAnalysis": "BluOS værdsættes generelt for funktionerne, men nogle brugere oplever langsomme reaktioner, timeouts, begrænsede søgemuligheder eller besværlige betjeningsdetaljer.",
+     "simpleTitle": "BluOS er alsidig, men nogle gange langsom",
+     "bias": "negative",
+     "key": "usability",
+     "groupId": "1017c3ba-b70c-4938-b4fd-f9e4cfefa373"
+    },
+    "tv audio needs separate volume handling": {
+     "sentimentAnalysis": "Tv-afspilning er nogle gange lavere end musik, langsommere til at starte eller besværlig at styre, hvilket giver uønskede lydstyrkeforskelle ved kildeskift.",
+     "simpleTitle": "Tv-lyd kræver separat lydstyrkejustering",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "41ed6f3e-549b-46ee-854b-9e9592615baf"
     }
    },
    "grouping": {
-    "f503d5d9-9533-4ade-a435-4cc30591e4af": {
+    "41ed6f3e-549b-46ee-854b-9e9592615baf": {
      "title": "Lydkvalitet",
-     "id": "f503d5d9-9533-4ade-a435-4cc30591e4af",
+     "id": "41ed6f3e-549b-46ee-854b-9e9592615baf",
      "references": [
+      "673702b6-5dc0-4460-b469-d88f5bc88cdb",
+      "dc14bbd7-2099-41fc-a561-b934b4655d23",
       "aba76f1f-a896-4b79-888a-e848acc9efc5",
       "6cd5b343-71e6-46aa-b32f-3fc763f93b6f",
       "bbbcba21-1518-4db2-9311-0aa7556988c6",
-      "622089f3-f3ea-4a03-80e8-1acc11cb98e3",
       "dd23845a-83a5-4e7a-8f77-ac54aaa40035",
       "99b348e0-7c64-4a05-a5c8-9c59423d319d",
       "06ed7f12-58ed-439b-a187-8c54a88b5039",
@@ -482,125 +495,161 @@
       "4900442c-6be8-4f41-8a48-6ec04fa10f2c",
       "705b199b-52f6-478f-95c2-bc43fdbe6632",
       "2300f86b-e75e-4eb9-ad01-881da5ff351b",
+      "b457dfc8-3a4a-4aac-9466-743f643697fd",
+      "7f439124-c4ff-47cf-adf9-89bfc2142ef6",
       "47301bd6-e42b-46e5-8af8-ec154e21e9d6",
       "8300433c-2bfe-4530-8c97-1daea4cfc027",
+      "0bd7af7b-62b4-4297-a507-f4980597df2a",
       "572aded1-5f02-4a28-aae9-d7f1a56b5b71",
       "fd0b63eb-7aa5-41bb-8119-aed72c4eb1ef",
+      "82f57672-2c0e-4461-9dc6-88f0171ea0be",
       "7800f704-e680-4b11-a3a8-e68f52f5eb44",
-      "b45274c1-17f3-4b8a-8ce9-d6c326f996cf",
+      "b18a9d45-c789-4bc2-b7ac-3c3000d3c0a7",
+      "6ab395a3-f897-4420-a6f0-e4d74740dac7",
       "b93b19e9-8621-4ac5-ba27-f06841682ee9",
+      "f47e7e45-80ce-49c8-a549-04eb8e5f90e1",
+      "b45274c1-17f3-4b8a-8ce9-d6c326f996cf",
+      "a521736f-b1ab-4269-83e5-4a6875a62a70",
       "fa181a05-6371-48b5-9fb2-75d8ada38c64",
-      "a240af84-6641-42e0-8740-e36fae7ef033",
-      "e0d40170-4bc4-4eba-8c5c-a92bf97732c9",
-      "63c5b310-b127-408c-a610-cf64ee69adcc",
-      "9ee4bc9e-ae40-41f3-895c-d968b2ba35e1",
-      "2eb6745a-246a-4c08-9ee6-414b6eca4098",
+      "a47e4ef8-0d13-4320-99d5-b99073c47b3f",
+      "c80f03ea-e309-4c3e-bace-7028fdf41ecd",
+      "bec64a38-9655-4b77-bea3-884ef018662f",
       "0891028f-d534-4135-8370-82c98a359cec",
+      "90a245e6-f160-41ac-b315-9b293ff2fba4",
+      "f5cfb7fb-aaac-41d1-9853-9c7e12fadbb1",
       "bb583355-7213-4959-bcee-c3cf76e4b69d",
       "1946365a-2488-4094-8def-98ecf81d49d1",
       "d89a456a-afb0-4290-a87a-eb7944ae0ace",
-      "bf755ae6-eb16-46af-8f9d-a49a321ab286"
+      "90a4b70f-5fb3-4cb8-8df1-31ef02820e24",
+      "bf755ae6-eb16-46af-8f9d-a49a321ab286",
+      "2eb6745a-246a-4c08-9ee6-414b6eca4098",
+      "a240af84-6641-42e0-8740-e36fae7ef033",
+      "afab4df7-587f-4600-9e97-684c9efee5c8",
+      "63c5b310-b127-408c-a610-cf64ee69adcc",
+      "59d87ab1-9b53-4e81-9868-afe9cee025a0",
+      "9a52e710-1b87-4ec9-98f0-5dadbe4d6d91"
      ]
     },
-    "70f3e30d-ee83-4588-9540-f7ed04a9d3b9": {
-     "title": "Brugervenlighed",
-     "id": "70f3e30d-ee83-4588-9540-f7ed04a9d3b9",
+    "1017c3ba-b70c-4938-b4fd-f9e4cfefa373": {
+     "title": "Betjening og app",
+     "id": "1017c3ba-b70c-4938-b4fd-f9e4cfefa373",
      "references": [
+      "673702b6-5dc0-4460-b469-d88f5bc88cdb",
+      "874f4622-00c7-4167-b5a5-740eb8da9e35",
+      "aba76f1f-a896-4b79-888a-e848acc9efc5",
       "696bc021-e7ee-442e-929b-bcb19aa2c77b",
       "e4f61d9e-0ac0-4fbb-9909-8af9c5582142",
-      "10770823-98ce-4ec0-a79d-44f7793161ff",
+      "748e2281-04d6-4ca0-a02e-d7dfd1010ccd",
       "c5b6d31a-b7e0-4ad4-b025-568a51394507",
+      "10770823-98ce-4ec0-a79d-44f7793161ff",
+      "97e3a62e-db4e-43ab-8961-b14cf3c47193",
+      "1d1170cc-bd6e-486e-a8ab-929f52a2de28",
+      "fd70215e-181b-48bc-bfba-b5e17f52e1fb",
+      "5c289ee5-b05b-4e1a-b6e5-8a0fd944926b",
       "77fc3fb6-2b52-43de-90dc-f21db4e63654",
       "3f7b0812-e41c-42da-b6f2-34b0cc004ac8",
       "666d7b92-6e02-4c60-95a4-d2f1b5d98da1",
-      "fd70215e-181b-48bc-bfba-b5e17f52e1fb",
-      "5c289ee5-b05b-4e1a-b6e5-8a0fd944926b",
       "cfaf11e5-f5f9-428e-8e39-122ac828cc07",
       "8cfad120-ceea-4cd0-a208-99c6a0c63632",
       "7260786d-8598-4c25-adbc-d97ed0d6a79e",
       "ef9a6c50-3b32-46c7-9a18-99a4f699ae14",
       "484bf1b4-716d-4532-bd1a-8acb347ddab6",
-      "ecefda91-d07b-4ef6-997d-791247db6888",
       "def612ba-2bf6-4011-ad37-185bd4b91af0",
-      "0c6519a7-49c5-4713-9d46-9bd83373498a",
-      "f8d66ac9-0e41-48e5-a41b-a48dee8fd4ce",
-      "aaf5b586-203b-4479-bd4c-e553b2aa0867",
-      "c80f03ea-e309-4c3e-bace-7028fdf41ecd",
-      "bec64a38-9655-4b77-bea3-884ef018662f",
-      "de54f020-893d-4475-807e-1e0cb2e6c5fa",
-      "75f094c7-eafd-483e-88f1-80728b1878fc",
-      "59d87ab1-9b53-4e81-9868-afe9cee025a0",
-      "168ff160-b24f-4167-81c1-92a0a3dfb023",
-      "9a52e710-1b87-4ec9-98f0-5dadbe4d6d91",
-      "a521736f-b1ab-4269-83e5-4a6875a62a70",
-      "59466d20-71d3-4cea-87b4-586283b90c3b",
-      "b457dfc8-3a4a-4aac-9466-743f643697fd",
-      "7f439124-c4ff-47cf-adf9-89bfc2142ef6",
-      "1946365a-2488-4094-8def-98ecf81d49d1",
-      "90a245e6-f160-41ac-b315-9b293ff2fba4"
-     ]
-    },
-    "8c47a4f4-d82a-4726-988e-ecf26df1454d": {
-     "title": "Streaming og tilslutninger",
-     "id": "8c47a4f4-d82a-4726-988e-ecf26df1454d",
-     "references": [
-      "6cd5b343-71e6-46aa-b32f-3fc763f93b6f",
-      "748e2281-04d6-4ca0-a02e-d7dfd1010ccd",
-      "c5b6d31a-b7e0-4ad4-b025-568a51394507",
-      "3cae2e34-554a-49e0-81aa-909ad2d622b6",
-      "07bdfddf-c6e1-42f6-baf5-be8b8ea186ef",
-      "cfaf11e5-f5f9-428e-8e39-122ac828cc07",
-      "a4002755-a396-40fa-bc0d-ed48e99ac9b0",
-      "5b6aec32-b462-4c38-a1ab-e4acfb3bea47",
-      "b5a55115-b1dd-4a74-9032-9a875827a429",
       "9bd9dd12-f2b1-4899-b45d-b644c0a54d1e",
       "3fb4c254-af84-4279-a3e2-98c501cbe816",
       "8300433c-2bfe-4530-8c97-1daea4cfc027",
       "1bd09295-a389-4162-8e7f-ff83fe6304d2",
       "0bd7af7b-62b4-4297-a507-f4980597df2a",
+      "7800f704-e680-4b11-a3a8-e68f52f5eb44",
+      "381ba3b9-9249-4a9d-ac49-610908307f62",
+      "14aa9215-fa20-4da1-b3b1-73ceb458bca8",
+      "57ec2927-db06-4f29-aa62-4f8869965cb7",
       "f47e7e45-80ce-49c8-a549-04eb8e5f90e1",
+      "c311b58f-a745-47e3-8665-eac004481a0c",
       "568ffdc5-ea67-40da-ab0c-83c6b3813714",
+      "0c6519a7-49c5-4713-9d46-9bd83373498a",
+      "3b582ca4-e768-4224-8e4f-4e09931254d9",
+      "f8d66ac9-0e41-48e5-a41b-a48dee8fd4ce",
+      "b89f9f59-f734-448e-ac9b-b6c3c946c441",
+      "a521736f-b1ab-4269-83e5-4a6875a62a70",
       "aaf5b586-203b-4479-bd4c-e553b2aa0867",
-      "fa181a05-6371-48b5-9fb2-75d8ada38c64",
       "8f5eb29b-562e-4b1b-9c0e-9a8ade748210",
-      "e0d40170-4bc4-4eba-8c5c-a92bf97732c9",
+      "302166f9-5b78-443e-8be7-d37d3b55f17b",
+      "c80f03ea-e309-4c3e-bace-7028fdf41ecd",
+      "bec64a38-9655-4b77-bea3-884ef018662f",
+      "bb583355-7213-4959-bcee-c3cf76e4b69d",
+      "1946365a-2488-4094-8def-98ecf81d49d1",
+      "de54f020-893d-4475-807e-1e0cb2e6c5fa",
       "9a52e710-1b87-4ec9-98f0-5dadbe4d6d91"
      ]
     },
-    "94af807b-d2a3-4ade-81a7-df702b9311b0": {
-     "title": "Design og størrelse",
-     "id": "94af807b-d2a3-4ade-81a7-df702b9311b0",
+    "6697920d-743a-4264-a0fc-e652a9e59e51": {
+     "title": "Design og kompakt størrelse",
+     "id": "6697920d-743a-4264-a0fc-e652a9e59e51",
      "references": [
+      "874f4622-00c7-4167-b5a5-740eb8da9e35",
       "bbbcba21-1518-4db2-9311-0aa7556988c6",
       "b77ec269-ae5b-4d53-94cc-95247f59692a",
+      "10770823-98ce-4ec0-a79d-44f7793161ff",
       "416b6462-57c6-46b1-ae7a-72efb6d3c5c9",
       "5f19be9a-0d73-4ee9-a5d4-416101c4f3f8",
       "13d80f60-c7af-477c-a793-7645869bb260",
-      "88b803c3-1f60-4078-bc81-ef12dac4a91e",
       "2300f86b-e75e-4eb9-ad01-881da5ff351b",
       "b457dfc8-3a4a-4aac-9466-743f643697fd",
+      "5e129963-2557-47fc-88d4-5b4b8edd9707",
+      "b5a55115-b1dd-4a74-9032-9a875827a429",
+      "fb8956e9-0901-4d47-8839-71ccfce79581",
+      "9bd9dd12-f2b1-4899-b45d-b644c0a54d1e",
+      "8300433c-2bfe-4530-8c97-1daea4cfc027",
+      "572aded1-5f02-4a28-aae9-d7f1a56b5b71",
+      "381ba3b9-9249-4a9d-ac49-610908307f62",
       "b18a9d45-c789-4bc2-b7ac-3c3000d3c0a7",
       "b93b19e9-8621-4ac5-ba27-f06841682ee9",
-      "302166f9-5b78-443e-8be7-d37d3b55f17b",
-      "bec64a38-9655-4b77-bea3-884ef018662f",
+      "f47e7e45-80ce-49c8-a549-04eb8e5f90e1",
+      "c80f03ea-e309-4c3e-bace-7028fdf41ecd",
       "2b654f80-b832-4dd1-8e3b-20836601f4c0",
       "90a245e6-f160-41ac-b315-9b293ff2fba4",
-      "7f1e9432-2e6c-4288-be8e-87a2ac3e0b4f",
+      "d89a456a-afb0-4290-a87a-eb7944ae0ace",
+      "9ee4bc9e-ae40-41f3-895c-d968b2ba35e1",
       "59d87ab1-9b53-4e81-9868-afe9cee025a0",
-      "33cb1611-e4eb-49dd-96ac-2b9e247ffc1e",
-      "d89a456a-afb0-4290-a87a-eb7944ae0ace"
+      "33cb1611-e4eb-49dd-96ac-2b9e247ffc1e"
+     ]
+    },
+    "9d595303-a4bd-41b2-a817-1c07d16b7d2e": {
+     "title": "Tilslutninger og funktioner",
+     "id": "9d595303-a4bd-41b2-a817-1c07d16b7d2e",
+     "references": [
+      "748e2281-04d6-4ca0-a02e-d7dfd1010ccd",
+      "c5b6d31a-b7e0-4ad4-b025-568a51394507",
+      "4b91d43d-d924-4ebf-91f7-acd7a04e4fd7",
+      "3cae2e34-554a-49e0-81aa-909ad2d622b6",
+      "1d1170cc-bd6e-486e-a8ab-929f52a2de28",
+      "07bdfddf-c6e1-42f6-baf5-be8b8ea186ef",
+      "a4002755-a396-40fa-bc0d-ed48e99ac9b0",
+      "5b6aec32-b462-4c38-a1ab-e4acfb3bea47",
+      "1946365a-2488-4094-8def-98ecf81d49d1",
+      "9a52e710-1b87-4ec9-98f0-5dadbe4d6d91",
+      "f47e7e45-80ce-49c8-a549-04eb8e5f90e1",
+      "b45274c1-17f3-4b8a-8ce9-d6c326f996cf",
+      "9bd9dd12-f2b1-4899-b45d-b644c0a54d1e",
+      "82f57672-2c0e-4461-9dc6-88f0171ea0be",
+      "381ba3b9-9249-4a9d-ac49-610908307f62",
+      "e0d40170-4bc4-4eba-8c5c-a92bf97732c9",
+      "4c51d08f-b5ca-4c94-95cb-dad972d51fed",
+      "b45274c1-17f3-4b8a-8ce9-d6c326f996cf",
+      "9ee4bc9e-ae40-41f3-895c-d968b2ba35e1"
      ]
     }
    },
-   "rating": 4.78764478764479,
-   "count": 259,
-   "reviewCount": 132,
+   "rating": 4.78927203065134,
+   "count": 261,
+   "reviewCount": 134,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 6,
     "4": 43,
-    "5": 210
+    "5": 212
    }
   },
   "brandName": "NAD",

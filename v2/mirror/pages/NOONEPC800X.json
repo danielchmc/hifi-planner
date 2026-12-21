@@ -193,8 +193,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 3222,
+     "numberOfStoresExperience": 23,
+     "availableQuantity": 3205,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -235,48 +235,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONEPC800X leverer varm, klar og ofte overraskende god lyd til prisen, især med god taleklarhed og mikrofonydeevne. Lydkvaliteten er dog ujævn, og flere anmeldelser beskriver en tynd, indelukket eller basfattig lyd. Det praktiske design med ledning og den gode værdi tiltaler, men pasform, kabelhåndtering og holdbarhed bør forbedres.",
+   "summary": "NOONEPC800X giver god værdi for pengene, tydelig samtalekvalitet, enkel brug med kabel og generelt behagelig lyd, men lydoplevelsen deler vandene markant. Flere anmeldelser roser den afbalancerede og behagelige gengivelse til prisen, mens andre kritiserer svag bas, et tyndt eller lukket lydbillede samt skarp eller indelukket lyd. Pålidelighed, pasform og kabelhåndtering er svage punkter, med gentagne meldinger om defekte ørestykker og støj fra kabelbevægelser.",
    "headlines": {
-    "bass and tonal balance often disappoint": {
-     "sentimentAnalysis": "Flere anmeldelser oplever lyden som tynd, indelukket, skarp eller tydeligt basfattig.",
-     "simpleTitle": "Bas og klangbalance skuffer ofte",
+    "weak bass and thin, closed sound": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer utilstrækkelig bas og en tynd, indelukket gengivelse.",
+     "simpleTitle": "Svag bas og tynd, lukket lyd",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "f7dee076-ad07-4b3d-873c-e9cda899b334"
+     "key": "weak-bass",
+     "groupId": "6342a9af-08b5-467d-bcf8-c3f940c0b734"
     },
-    "warm, clear sound can be excellent for the price": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, behagelige og prisvenlige lyd, som nogle beskriver som meget god eller fremragende.",
-     "simpleTitle": "Varm og klar lyd kan være fremragende til prisen",
+    "pleasant sound for the price": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som klar, behagelig og god til prisen.",
+     "simpleTitle": "Behagelig lyd til prisen",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "f7dee076-ad07-4b3d-873c-e9cda899b334"
+     "key": "sound-value",
+     "groupId": "6342a9af-08b5-467d-bcf8-c3f940c0b734"
     },
-    "calls are clear and microphones perform well": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmende taleforståeligheden og mikrofonkvaliteten, især ved telefonopkald.",
-     "simpleTitle": "Samtaler er klare, og mikrofonerne fungerer godt",
+    "clear calls and capable microphone": {
+     "sentimentAnalysis": "Stemmesamtaler roses gentagne gange for tydelighed, og mikrofonerne fungerer godt.",
+     "simpleTitle": "Tydelige samtaler og god mikrofon",
      "bias": "positive",
-     "key": "calls",
-     "groupId": "7d58fc71-09d6-49ed-973b-f8082c20374a"
+     "key": "clear-calls",
+     "groupId": "8931a0b4-8d69-4ac3-b6b8-68376915569f"
     },
-    "premature failures affect confidence in reliability": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at den ene øretelefon stoppede med at virke efter dage eller uger, selv om et erstatningssæt senere fungerede godt.",
-     "simpleTitle": "Tidlige fejl svækker tilliden til pålideligheden",
+    "repeated earbud failures": {
+     "sentimentAnalysis": "Flere anmeldelser fortæller, at ét ørestykke stopper efter kort tid, hvilket tyder på tvivlsom holdbarhed.",
+     "simpleTitle": "Gentagne fejl på ørestykker",
      "bias": "negative",
-     "key": "reliability",
-     "groupId": "55dbd999-7914-4d82-b676-ce4e1e1d96b0"
+     "key": "earbud-failures",
+     "groupId": "6b679695-7913-433b-ae7a-b78de7cbb390"
     },
-    "the cable tangles and transmits handling noise": {
-     "sentimentAnalysis": "Anmeldelserne kritiserer, at kablet filtrer i lommen og overfører bevægelsesstøj til ørerne.",
-     "simpleTitle": "Kablet filtrer og overfører støj ved berøring",
+    "cable tangles and transmits movement noise": {
+     "sentimentAnalysis": "Kablet kritiseres for at filtre under opbevaring og overføre håndteringsstøj til ørerne.",
+     "simpleTitle": "Kablet filtrer og overfører bevægelsesstøj",
      "bias": "negative",
-     "key": "cable",
-     "groupId": "7581f7fe-f880-4c0e-b0c7-81a1e56732c7"
+     "key": "cable-noise",
+     "groupId": "7c40cc7c-57e3-4e03-b102-9acada761cc5"
     }
    },
    "grouping": {
-    "f7dee076-ad07-4b3d-873c-e9cda899b334": {
+    "6342a9af-08b5-467d-bcf8-c3f940c0b734": {
      "title": "Lydkvalitet",
-     "id": "f7dee076-ad07-4b3d-873c-e9cda899b334",
+     "id": "6342a9af-08b5-467d-bcf8-c3f940c0b734",
      "references": [
       "267074b3-fb06-4236-9a35-e02f22a0b9b7",
       "007a8f83-ec1c-41e1-8250-a27dcc232f25",
@@ -300,33 +300,30 @@
       "de0d58fa-51ed-45e1-89a0-196e713a710e"
      ]
     },
-    "7d58fc71-09d6-49ed-973b-f8082c20374a": {
-     "title": "Samtalekvalitet og mikrofon",
-     "id": "7d58fc71-09d6-49ed-973b-f8082c20374a",
+    "8931a0b4-8d69-4ac3-b6b8-68376915569f": {
+     "title": "Samtalekvalitet",
+     "id": "8931a0b4-8d69-4ac3-b6b8-68376915569f",
      "references": [
       "e97e34bc-047c-42d7-aeec-5983c7f670ca",
-      "f1117b62-4be2-4169-9264-f6033e0956cd",
       "2deded41-c718-454a-a48b-0bed252280f2",
       "1ff06507-8ff7-4481-9f68-c8c352108e47",
       "6ee8abf4-c614-4233-bed6-99adca9dfe47"
      ]
     },
-    "55dbd999-7914-4d82-b676-ce4e1e1d96b0": {
-     "title": "Pålidelighed",
-     "id": "55dbd999-7914-4d82-b676-ce4e1e1d96b0",
+    "6b679695-7913-433b-ae7a-b78de7cbb390": {
+     "title": "Driftssikkerhed",
+     "id": "6b679695-7913-433b-ae7a-b78de7cbb390",
      "references": [
       "747a09f3-2d69-4c84-bd63-497e70b720e3",
-      "d683f7e7-7bba-4947-8659-706725d585ed",
       "9116d4dc-e2c4-4074-b93e-671692e48fa8",
       "87d15338-536a-424a-87d1-7acbcfeb5c80",
       "56c1160d-1765-483a-be48-41970185390f"
      ]
     },
-    "7581f7fe-f880-4c0e-b0c7-81a1e56732c7": {
+    "7c40cc7c-57e3-4e03-b102-9acada761cc5": {
      "title": "Kabelhåndtering",
-     "id": "7581f7fe-f880-4c0e-b0c7-81a1e56732c7",
+     "id": "7c40cc7c-57e3-4e03-b102-9acada761cc5",
      "references": [
-      "747a09f3-2d69-4c84-bd63-497e70b720e3",
       "60b13ac1-cb93-46d0-a891-66324f114d4b",
       "e85b1591-0f45-491c-971b-77555bd020d1"
      ]

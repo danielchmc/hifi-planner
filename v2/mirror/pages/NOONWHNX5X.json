@@ -220,7 +220,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 738,
+     "availableQuantity": 706,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -342,7 +342,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 638,
+     "availableQuantity": 625,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -421,55 +421,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONWHNX5X leverer en varm, energisk og detaljeret lyd med især kraftig bas, samtidig med at de er komfortable, lette og nemme at bruge. Støjreduktionen roses ofte til rejser og koncentreret lytning, men flere anmeldelser vurderer den som svagere end hos premiumkonkurrenter. Samlet set får man fremragende værdi for pengene, lang batteritid og god hjælp fra forhandleren, trods enkelte detaljer i betjeningen og lejlighedsvise begrænsninger ved bas og ANC.",
+   "summary": "NOONWHNX5X leverer varm, dynamisk og behagelig lyd med kraftig bas, god komfort og generelt effektiv støjreduktion til en attraktiv pris. Hovedtelefonerne er lette, nemme at bruge og velegnede til pendling, rejser, tv og daglig lytning. ANC-ydelsen er ikke i topklasse, og enkelte brugere nævner for meget bas, begrænsede knapper, manglende app, ubehagelige ørepuder eller mindre betjeningsproblemer, men den samlede værdi er overbevisende.",
    "headlines": {
+    "light and comfortable for extended wear": {
+     "sentimentAnalysis": "Komforten roses gentagne gange, og det lave vægt samt den gode pasform gør lang tids lytning behagelig.",
+     "simpleTitle": "Let og behagelig ved lang tids brug",
+     "bias": "positive",
+     "key": "comfortable-fit",
+     "groupId": "cdf70951-caaf-43ec-8413-16f31aaa77d6"
+    },
     "effective noise cancellation for travel": {
-     "sentimentAnalysis": "Mange anmeldelser beskriver ANC som fremragende eller meget effektiv, især til at dæmpe flystøj og skabe et privat lytterum.",
+     "sentimentAnalysis": "ANC vurderes ofte som fremragende eller meget effektiv, især på flyrejser og under pendling.",
      "simpleTitle": "Effektiv støjreduktion på rejser",
      "bias": "positive",
-     "key": "anc",
-     "groupId": "61a3d905-a30d-4f74-b903-f5167a3765f9"
-    },
-    "light and comfortable for extended wear": {
-     "sentimentAnalysis": "Anmeldelserne roser gentagne gange den lave vægt, gode pasform og komfort ved pendling, arbejde og længere tids lytning.",
-     "simpleTitle": "Let og behagelig ved længere tids brug",
-     "bias": "positive",
-     "key": "comfort",
-     "groupId": "dad58fdb-497e-47f6-9a76-09fe67336424"
+     "key": "effective-anc",
+     "groupId": "f867ca2c-40e1-41e3-a866-a3301a9261a0"
     },
     "warm, detailed sound with powerful bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den fyldige, varme og energiske gengivelse med klare detaljer, stærke mellemtoner og særligt tilfredsstillende bas.",
-     "simpleTitle": "Varm, detaljeret lyd med kraftig bas",
+     "sentimentAnalysis": "Lyden roses bredt som klar, varm og musikalsk, især på grund af den kraftige, dynamiske bas og de gode mellemtoner.",
+     "simpleTitle": "Varm og detaljeret lyd med kraftig bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "f1f3ca1c-2874-4ee6-8ce1-dc71cbf99aff"
+     "key": "warm-bass-sound",
+     "groupId": "30fcadc4-c431-4bd3-b529-7b01e2a3415f"
     },
     "noise cancellation falls short of premium rivals": {
-     "sentimentAnalysis": "Flere anmeldelser vurderer ANC som acceptabelt til prisen, men ikke optimalt og svagere end hos større eller dyrere mærker.",
-     "simpleTitle": "Støjreduktionen er svagere end hos premiumkonkurrenter",
+     "sentimentAnalysis": "Flere anmeldelser finder ANC acceptabel, men svagere end hos førende mærker, og nogle beskriver effekten som utilstrækkelig.",
+     "simpleTitle": "Støjreduktionen er svagere end hos premium-konkurrenter",
      "bias": "negative",
-     "key": "anc",
-     "groupId": "61a3d905-a30d-4f74-b903-f5167a3765f9"
+     "key": "anc-limitations",
+     "groupId": "f867ca2c-40e1-41e3-a866-a3301a9261a0"
     },
-    "bass can become excessive or distort at maximum": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever, at bassen bliver for dominerende eller forvrænget ved høj belastning, mens en app til justering af lyden mangler.",
-     "simpleTitle": "Bassen kan blive for kraftig eller forvrænge ved maksimum",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "f1f3ca1c-2874-4ee6-8ce1-dc71cbf99aff"
-    },
-    "long battery life": {
-     "sentimentAnalysis": "De tilgængelige kommentarer fremhæver en pålidelig og lang batteritid til regelmæssig brug.",
+    "battery lasts a long time": {
+     "sentimentAnalysis": "Batteritiden roses for at holde længe ved både daglig brug og rejser.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "e72df964-644c-489e-b0a7-0d8a833d0494"
+     "key": "long-battery",
+     "groupId": "4d40382e-b877-49d1-a6ec-a7aba2300f90"
     }
    },
    "grouping": {
-    "f1f3ca1c-2874-4ee6-8ce1-dc71cbf99aff": {
+    "30fcadc4-c431-4bd3-b529-7b01e2a3415f": {
      "title": "Lydkvalitet",
-     "id": "f1f3ca1c-2874-4ee6-8ce1-dc71cbf99aff",
+     "id": "30fcadc4-c431-4bd3-b529-7b01e2a3415f",
      "references": [
       "374a4fa6-e115-4cb4-bb9d-fd7b1feaaeef",
       "cdae5b8b-b5e8-48fa-b581-1fff9b9f931d",
@@ -478,6 +471,7 @@
       "dca44501-52ac-4a6e-8297-80317d9611ae",
       "618ae6b6-299b-4de6-9f33-6978a6c58e42",
       "2b935732-f055-4021-a0c9-13bb68ee280e",
+      "9c17179c-1b35-4273-a974-2cf3b427b066",
       "d631f6b5-2037-4bb0-aafa-f9153102357a",
       "e8e308ff-8e10-46e9-bc7c-14ff46c6a849",
       "f2cff6c3-5f4d-49d0-86c3-1137557cedcc",
@@ -489,8 +483,6 @@
       "da27a0b2-19db-477e-a1cb-c001c5bdca2a",
       "828944d3-99d9-4920-a87b-6aea74955c76",
       "d9a427f3-3e50-4f53-a7eb-aea06fbd79e3",
-      "0760f737-b75c-4eae-892d-0fbfe593cbba",
-      "ed354d97-198e-414c-98b9-2fa92b5fbff1",
       "de342a58-fbb6-4aa2-b195-15c755f062e0",
       "4c069b1b-2c23-4ca5-b664-7b68a1fa70e0",
       "0ff03736-394b-4ff5-a798-1b61b998b4c7",
@@ -505,41 +497,44 @@
       "3673c5c5-921e-4e86-88a1-c5652d0b09cf"
      ]
     },
-    "dad58fdb-497e-47f6-9a76-09fe67336424": {
-     "title": "Komfort og pasform",
-     "id": "dad58fdb-497e-47f6-9a76-09fe67336424",
+    "cdf70951-caaf-43ec-8413-16f31aaa77d6": {
+     "title": "Komfort",
+     "id": "cdf70951-caaf-43ec-8413-16f31aaa77d6",
      "references": [
       "a745108b-bd81-4873-9a47-a27ae54f9fe5",
       "dca44501-52ac-4a6e-8297-80317d9611ae",
       "618ae6b6-299b-4de6-9f33-6978a6c58e42",
       "2b935732-f055-4021-a0c9-13bb68ee280e",
       "9c17179c-1b35-4273-a974-2cf3b427b066",
+      "d631f6b5-2037-4bb0-aafa-f9153102357a",
       "f2cff6c3-5f4d-49d0-86c3-1137557cedcc",
+      "b5359627-98fa-4e1e-bd80-f924ba89538d",
+      "a961cc58-5eae-4cb7-889e-29d09db63288",
       "2fcbb9d9-8563-43a4-ad20-deb709b49520",
+      "a3c26a32-b67d-4ae4-bc8b-60c40c72a4bd",
       "1cd88b1d-fd74-40cb-8918-084d74c2d10f",
+      "8e296c60-73c1-4a7b-8a39-83207832e72e",
       "ebf236c1-8f3e-41ab-bf28-59051baf60e5",
       "d9a427f3-3e50-4f53-a7eb-aea06fbd79e3",
       "ed354d97-198e-414c-98b9-2fa92b5fbff1",
-      "4c069b1b-2c23-4ca5-b664-7b68a1fa70e0",
-      "0ff03736-394b-4ff5-a798-1b61b998b4c7",
       "cbec9de6-91c2-468d-b6b6-11f4e6702650",
       "1bf181fc-30b4-4e84-b543-b47a135a0f14",
       "9e8c87c7-32bb-44b3-9282-e976df223535",
       "76bfe19b-583d-452f-ad2b-a4981886a187",
       "b41b47c0-2a72-448d-804a-0903b26ec848",
-      "71097b6a-f775-4062-ae80-dfc9c6fc9030",
-      "3673c5c5-921e-4e86-88a1-c5652d0b09cf"
+      "71097b6a-f775-4062-ae80-dfc9c6fc9030"
      ]
     },
-    "61a3d905-a30d-4f74-b903-f5167a3765f9": {
+    "f867ca2c-40e1-41e3-a866-a3301a9261a0": {
      "title": "Støjreduktion",
-     "id": "61a3d905-a30d-4f74-b903-f5167a3765f9",
+     "id": "f867ca2c-40e1-41e3-a866-a3301a9261a0",
      "references": [
       "cdae5b8b-b5e8-48fa-b581-1fff9b9f931d",
       "64082899-9be3-486e-8acf-514ab92e638b",
       "dca44501-52ac-4a6e-8297-80317d9611ae",
       "9c17179c-1b35-4273-a974-2cf3b427b066",
       "d73de741-6b59-4364-b04d-cfaa247f6caf",
+      "a961cc58-5eae-4cb7-889e-29d09db63288",
       "a3c26a32-b67d-4ae4-bc8b-60c40c72a4bd",
       "1cd88b1d-fd74-40cb-8918-084d74c2d10f",
       "8e296c60-73c1-4a7b-8a39-83207832e72e",
@@ -547,7 +542,6 @@
       "32ddb9e3-3f31-4613-8bd9-d632cd46f652",
       "4c069b1b-2c23-4ca5-b664-7b68a1fa70e0",
       "cbec9de6-91c2-468d-b6b6-11f4e6702650",
-      "1bf181fc-30b4-4e84-b543-b47a135a0f14",
       "9e8c87c7-32bb-44b3-9282-e976df223535",
       "d8937126-c2f2-4204-92dd-39ae854cd59b",
       "71097b6a-f775-4062-ae80-dfc9c6fc9030",
@@ -555,9 +549,9 @@
       "3673c5c5-921e-4e86-88a1-c5652d0b09cf"
      ]
     },
-    "e72df964-644c-489e-b0a7-0d8a833d0494": {
+    "4d40382e-b877-49d1-a6ec-a7aba2300f90": {
      "title": "Batteritid",
-     "id": "e72df964-644c-489e-b0a7-0d8a833d0494",
+     "id": "4d40382e-b877-49d1-a6ec-a7aba2300f90",
      "references": [
       "64082899-9be3-486e-8acf-514ab92e638b",
       "9c17179c-1b35-4273-a974-2cf3b427b066",

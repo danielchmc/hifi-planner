@@ -83,7 +83,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 21,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -103,62 +103,46 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NADHTR10 er en alsidig universal fjernbetjening med god NAD-kompatibilitet og praktisk styring af flere enheder med én knap. Programmeringen er som regel nem, men nogle brugere finder opsætningen vanskelig og oplever begrænset funktion med bestemte DAC'er og CD-afspillere. De faste, langsomt reagerende knapper, det manglende display og tilbagevendende kontaktproblemer svækker den ellers kontante og praktiske oplevelse.",
+   "summary": "NADHTR10 er en alsidig fjernbetjening med originalfornemmelse, som fungerer godt med NAD-forstærkere og kan gøre betjeningen af flere apparater enklere. Programmering og daglig brug kan være nem, med en direkte og præcis betjening når kompatibiliteten er på plads. Kompatibiliteten med DAC'er og CD-afspillere er dog ujævn, mens vanskelig programmering, hårde knapper, manglende vejledning og gentagne kontaktproblemer trækker ned i det ellers positive indtryk.",
    "headlines": {
+    "works with NAD amplifiers": {
+     "sentimentAnalysis": "Flere anmeldelser bekræfter, at den virker med NAD-forstærkere, selv om én anmeldelse begrænser betjeningen til lydstyrken.",
+     "simpleTitle": "Virker med NAD-forstærkere",
+     "bias": "positive",
+     "key": "amplifier-compatibility",
+     "groupId": "248f5ef5-e407-4261-b49e-ef081b71c42d"
+    },
     "easy to program": {
-     "sentimentAnalysis": "Programmeringen beskrives som enkel, og fjernbetjeningen kan lære eller efterligne andre fjernbetjeninger.",
+     "sentimentAnalysis": "Programmeringen beskrives som nem, og fjernbetjeningen fungerer ifølge anmeldelserne som tiltænkt.",
      "simpleTitle": "Nem at programmere",
      "bias": "positive",
-     "key": "programming",
-     "groupId": "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6"
+     "key": "easy-programming",
+     "groupId": "21ad7ce1-3be4-44ef-a270-81b3898f1811"
     },
-    "controls multiple devices with useful combined commands": {
-     "sentimentAnalysis": "NAD-kompatibilitet bekræftes, mens universel indlæring og sammenkædede tændkommandoer gør styring af flere enheder praktisk.",
-     "simpleTitle": "Styrer flere enheder med praktiske kombikommandoer",
-     "bias": "positive",
-     "key": "compatibility",
-     "groupId": "3bebecfb-28fb-4125-9cc4-d9485016e6a5"
-    },
-    "limited control with some audio components": {
-     "sentimentAnalysis": "Funktionen kan være begrænset til forstærkerens lydstyrke, mens betjening af DAC og CD-afspiller tilsyneladende ikke virker som forventet.",
-     "simpleTitle": "Begrænset betjening af visse lydkomponenter",
+    "limited compatibility with other NAD components": {
+     "sentimentAnalysis": "To anmeldelser beskriver problemer med at bruge fjernbetjeningen til en DAC eller CD-afspiller, hvilket tyder på begrænset kompatibilitet ud over forstærkerstyring.",
+     "simpleTitle": "Begrænset kompatibilitet med andre NAD-komponenter",
      "bias": "negative",
-     "key": "compatibility",
-     "groupId": "3bebecfb-28fb-4125-9cc4-d9485016e6a5"
-    },
-    "firm buttons need extra pressure": {
-     "sentimentAnalysis": "Knapdesignet kritiseres for at kræve hårdere eller længere tryk, og der rapporteres om kontaktproblemer over tid.",
-     "simpleTitle": "Faste knapper kræver ekstra tryk",
-     "bias": "negative",
-     "key": "button_design",
-     "groupId": "5bebd5d6-0b24-4839-aa72-45363fd3a64d"
+     "key": "limited-component-compatibility",
+     "groupId": "248f5ef5-e407-4261-b49e-ef081b71c42d"
     }
    },
    "grouping": {
-    "3bebecfb-28fb-4125-9cc4-d9485016e6a5": {
-     "title": "Kompatibilitet og betjening",
-     "id": "3bebecfb-28fb-4125-9cc4-d9485016e6a5",
+    "248f5ef5-e407-4261-b49e-ef081b71c42d": {
+     "title": "Enhedskompatibilitet",
+     "id": "248f5ef5-e407-4261-b49e-ef081b71c42d",
      "references": [
       "8ce8ed47-90a6-4233-b2a1-a559b5c50aa4",
       "807e2167-fad5-470a-ae2d-baa860a9ed78",
-      "d2c5e459-9b8a-47dd-80b1-fcd512098b95",
       "34ee516b-3394-4aea-a712-0e507550fb8a"
      ]
     },
-    "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6": {
+    "21ad7ce1-3be4-44ef-a270-81b3898f1811": {
      "title": "Programmering",
-     "id": "f250ff19-fadc-4b1e-a1f1-ac3bcfbde3f6",
+     "id": "21ad7ce1-3be4-44ef-a270-81b3898f1811",
      "references": [
       "753c9e12-4f47-4f9e-9ba9-cc131588f87e",
       "f78a0365-5ea1-4ba8-8e01-071e3f7864a2"
-     ]
-    },
-    "5bebd5d6-0b24-4839-aa72-45363fd3a64d": {
-     "title": "Knapper og holdbarhed",
-     "id": "5bebd5d6-0b24-4839-aa72-45363fd3a64d",
-     "references": [
-      "c1a68c19-e362-41d8-9418-5b35cdb0b002",
-      "d2c5e459-9b8a-47dd-80b1-fcd512098b95"
      ]
     }
    },
