@@ -173,7 +173,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 19,
+     "availableQuantity": 43,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -212,44 +212,45 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTOM5EX leverer en varm, punchy og detaljeret lyd med en immersiv og transparent gengivelse, der kan give en ældre pladespiller nyt liv. Den stærke værdi for pengene, den pålidelige ydelse og den gode hjælp ved installation gør pickup'en til en attraktiv opgradering. En mindre del oplever gengivelsen som en smule steril eller mindre tilgivende, men den samlede vurdering er meget begejstret.",
+   "summary": "ORTOM5EX roses bredt som en prisvenlig pickup i høj kvalitet, der giver pladespillere et tydeligt løft med varm, fyldig, detaljeret og omsluttende lyd. Installationshjælp og kundeservice fremhæves gentagne gange som fremragende, mens farvekoder og komplet monteringsmateriale gør opsætningen lettere. En mindre del oplever gengivelsen som lidt steril eller cd-agtig, med en smule rodet bas og en mindre tilgivende karakter, men den samlede vurdering er klart positiv.",
    "headlines": {
-    "helpful service and installation support": {
-     "sentimentAnalysis": "Hurtig levering, kompetent rådgivning, venligt personale og hjælp til installation er tydelige styrker ved kundeoplevelsen.",
-     "simpleTitle": "God service og hjælp til installation",
+    "a strong upgrade for the money": {
+     "sentimentAnalysis": "Pickuppen opfattes gentagne gange som et fremragende køb, der til en rimelig pris giver en markant forbedring i forhold til ældre eller medfølgende pickupper.",
+     "simpleTitle": "En stærk opgradering til prisen",
      "bias": "positive",
-     "key": "service-support",
-     "groupId": "6c1aba1e-c0a6-403a-9a2f-c9f9b8f625f2"
+     "key": "value_upgrade",
+     "groupId": "cbec9671-d4a3-4b71-bb35-d3bf00b58c0f"
     },
-    "a strong upgrade at a fair price": {
-     "sentimentAnalysis": "Produktet beskrives gentagne gange som prisvenligt, af høj kvalitet og med fremragende værdi, især som opgradering af en ældre pladespiller.",
-     "simpleTitle": "En stærk opgradering til en fair pris",
+    "warm, rich and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klar, varm, fyldig og meget detaljeret gengivelse, som ofte afslører mere musikalsk information end tidligere pickupper.",
+     "simpleTitle": "Varm, fyldig og detaljeret lyd",
      "bias": "positive",
-     "key": "value-upgrade",
-     "groupId": "36a5221e-8388-4a3a-8311-1297b4e26a27"
+     "key": "sound_warm_detailed",
+     "groupId": "bdb4c76c-ff21-4b4b-8e2e-c8e4922e2d5f"
     },
-    "warm, detailed and immersive sound": {
-     "sentimentAnalysis": "Pickup'en roses for varm, fyldig, klar og detaljeret gengivelse med hidtil uhørte musikalske detaljer og en tydelig forbedring i forhold til medfølgende eller ældre pickupper.",
-     "simpleTitle": "Varm, detaljeret og immersiv lyd",
-     "bias": "positive",
-     "key": "warm-detailed-sound",
-     "groupId": "6dc389c8-7f4a-423c-a6fd-ed2498343ba1"
-    },
-    "self-installation can be fiddly": {
-     "sentimentAnalysis": "Nogle anmeldelser finder montering eller ledningsføring lidt besværlig, selv om det medfølgende tilbehør og den efterfølgende lydkvalitet opvejer besværet.",
-     "simpleTitle": "Selvinstallation kan være besværlig",
+    "installation can be difficult": {
+     "sentimentAnalysis": "Nogle anmeldelser finder monteringen udfordrende, selv om komplet tilbehør, farvekoder og professionel installationshjælp gør den lettere.",
+     "simpleTitle": "Installationen kan være vanskelig",
      "bias": "negative",
-     "key": "installation-effort",
-     "groupId": "aaea0ece-a376-4080-8dc2-7ecac2180281"
+     "key": "installation_difficulty",
+     "groupId": "2cdcdd7d-d210-470a-93f7-da8334cfb5d6"
+    },
+    "slightly sterile presentation and untidy bass": {
+     "sentimentAnalysis": "Kritiske anmeldelser nævner en lidt rodet bas og en køligere, mere steril eller cd-agtig karakter, og pickuppen beskrives også som mindre tilgivende.",
+     "simpleTitle": "Lidt steril gengivelse og rodet bas",
+     "bias": "negative",
+     "key": "sound_limitations",
+     "groupId": "bdb4c76c-ff21-4b4b-8e2e-c8e4922e2d5f"
     }
    },
    "grouping": {
-    "6dc389c8-7f4a-423c-a6fd-ed2498343ba1": {
+    "bdb4c76c-ff21-4b4b-8e2e-c8e4922e2d5f": {
      "title": "Lydkvalitet",
-     "id": "6dc389c8-7f4a-423c-a6fd-ed2498343ba1",
+     "id": "bdb4c76c-ff21-4b4b-8e2e-c8e4922e2d5f",
      "references": [
       "f2360de4-8762-4bb5-a2fa-8a268d0686c0",
       "8d415ca6-019a-4298-add9-10bc0210b4b6",
+      "f6a0bd4d-671f-468f-b7ff-3e9a72ecee26",
       "9ba74906-2372-463a-9bb0-d104297e1e05",
       "ca1fc3f3-df5a-4697-bf70-16a5e2d9cda4",
       "17bafba4-fefd-4b2b-91e3-ddd146bb5d0e",
@@ -260,23 +261,9 @@
       "efd6e1f5-c782-495a-82aa-7e55f17afefb"
      ]
     },
-    "6c1aba1e-c0a6-403a-9a2f-c9f9b8f625f2": {
-     "title": "Kundeservice",
-     "id": "6c1aba1e-c0a6-403a-9a2f-c9f9b8f625f2",
-     "references": [
-      "6e2bc219-c745-4bf4-8fe5-39d90799232c",
-      "9159b8e5-1a51-4342-b51a-95186165c120",
-      "f6a0bd4d-671f-468f-b7ff-3e9a72ecee26",
-      "27ea6bd2-c8ce-4d34-b1c4-b3ba7198cd9f",
-      "31f1c416-34d0-46b0-a6e6-ef8fbe115887",
-      "70ad0ed3-e88e-4f67-ad80-e295bda8aec1",
-      "f843c8ab-b06c-4f35-b982-44b807c92169",
-      "4edb9b2e-ed8d-4830-8cc2-50b0d76e9c37"
-     ]
-    },
-    "36a5221e-8388-4a3a-8311-1297b4e26a27": {
-     "title": "Værdi for pengene",
-     "id": "36a5221e-8388-4a3a-8311-1297b4e26a27",
+    "cbec9671-d4a3-4b71-bb35-d3bf00b58c0f": {
+     "title": "Pris og værdi",
+     "id": "cbec9671-d4a3-4b71-bb35-d3bf00b58c0f",
      "references": [
       "f2360de4-8762-4bb5-a2fa-8a268d0686c0",
       "e8f4f537-c9c5-4288-b4b5-bcb48f605877",
@@ -284,18 +271,19 @@
       "f6a0bd4d-671f-468f-b7ff-3e9a72ecee26",
       "9ba74906-2372-463a-9bb0-d104297e1e05",
       "a59d9fb4-4ea6-42aa-9cf0-1e018ff6b52d",
-      "837775e9-80d1-415c-a304-1ac25f9fe6bf"
+      "837775e9-80d1-415c-a304-1ac25f9fe6bf",
+      "c07de8d0-09fd-43e3-bff3-1792e19a939a"
      ]
     },
-    "aaea0ece-a376-4080-8dc2-7ecac2180281": {
-     "title": "Installation",
-     "id": "aaea0ece-a376-4080-8dc2-7ecac2180281",
+    "2cdcdd7d-d210-470a-93f7-da8334cfb5d6": {
+     "title": "Installation og opsætning",
+     "id": "2cdcdd7d-d210-470a-93f7-da8334cfb5d6",
      "references": [
-      "f6a0bd4d-671f-468f-b7ff-3e9a72ecee26",
+      "e8f4f537-c9c5-4288-b4b5-bcb48f605877",
       "27ea6bd2-c8ce-4d34-b1c4-b3ba7198cd9f",
       "31f1c416-34d0-46b0-a6e6-ef8fbe115887",
-      "17bafba4-fefd-4b2b-91e3-ddd146bb5d0e",
-      "d0628a02-6f5b-4eda-a568-56966180d965"
+      "d0628a02-6f5b-4eda-a568-56966180d965",
+      "4edb9b2e-ed8d-4830-8cc2-50b0d76e9c37"
      ]
     }
    },

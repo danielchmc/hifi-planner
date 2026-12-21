@@ -149,8 +149,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
-     "availableQuantity": 44,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 39,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -190,85 +190,101 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS10X roses bredt som en stærk og prisvenlig opgradering, der giver kompatible pladespillere en varm, klar og fyldig lyd. Installationen er enkel, udskiftningen nem, og pasformen pålidelig. Hurtig levering og hjælpsom kundeservice styrker det samlede positive indtryk.",
+   "summary": "ORTSTYLUS10X leverer en varm, klar og fyldig opgradering til kompatible pladespillere og giver vinylafspilningen nyt liv og medrivende detaljer. Nem montering, pålidelig ydeevne og god værdi gør nålen særligt attraktiv sammenlignet med enkle eller slidte alternativer. God service og pålidelig levering styrker det meget positive helhedsindtryk.",
    "headlines": {
-    "clear, improved sound": {
-     "sentimentAnalysis": "Nålen forbindes med mærkbart bedre og fremragende lyd samt en tydelig forbedring i forhold til billigere eller ældre nåle.",
-     "simpleTitle": "Klarere og forbedret lyd",
+    "clear, powerful sound improvement": {
+     "sentimentAnalysis": "Nålen roses for en tydeligt klarere, kraftigere og mere detaljeret lyd end ældre eller enkle alternativer.",
+     "simpleTitle": "Klar og kraftfuld lydforbedring",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "83931b04-dabb-4fe5-94c6-07f6a07ad460"
+     "key": "sound_quality",
+     "groupId": "fb2fb2cc-4a86-46b0-ad19-515d108abc1c"
     },
-    "helpful service and fast delivery": {
-     "sentimentAnalysis": "Kundeservicen roses som god og hjælpsom, mens leveringen beskrives som omgående eller hurtig.",
-     "simpleTitle": "Hjælpsom service og hurtig levering",
+    "friendly, helpful service": {
+     "sentimentAnalysis": "Kundeservicen får gentagne positive tilbagemeldinger for venlighed, hjælpsomhed og en grund til at vende tilbage.",
+     "simpleTitle": "Venlig og hjælpsom service",
      "bias": "positive",
-     "key": "service-delivery",
-     "groupId": "9b5a5d5e-e6ae-4ad8-9aec-5edf9a17fdbb"
+     "key": "service",
+     "groupId": "52f98c5a-0d2b-4ca5-8c05-66a36ef601a0"
     },
     "a worthwhile turntable upgrade": {
-     "sentimentAnalysis": "Produktet betragtes som en god erstatning eller opgradering til Argon-pladespillere.",
-     "simpleTitle": "En værdifuld pladespilleropgradering",
+     "sentimentAnalysis": "Produktet opfattes konsekvent som en effektiv og værdifuld måde at forny eller forbedre en kompatibel pladespiller på.",
+     "simpleTitle": "En værdifuld opgradering af pladespilleren",
      "bias": "positive",
-     "key": "upgrade-compatibility",
-     "groupId": "e35a70da-c3a2-4730-a597-a4f0f4b7fee6"
+     "key": "upgrade",
+     "groupId": "57792b87-f300-4f62-9af3-a68bb9ba2eb4"
     },
-    "easy replacement and secure fit": {
-     "sentimentAnalysis": "Udskiftningen beskrives som meget nem med korrekt nåletryk og en tilfredsstillende klikpasform.",
-     "simpleTitle": "Nem udskiftning og sikker pasform",
+    "easy, secure installation": {
+     "sentimentAnalysis": "Monteringen beskrives som enkel med nem udskiftning og sikker klikfastgørelse.",
+     "simpleTitle": "Nem og sikker montering",
      "bias": "positive",
      "key": "installation",
-     "groupId": "302812ff-0edb-4fdd-8c98-e433b6bd3c0c"
+     "groupId": "82562048-17fa-4bfa-b119-3db759bf046c"
+    },
+    "fast, dependable delivery": {
+     "sentimentAnalysis": "Leveringen beskrives som hurtig og effektiv og bidrager til en problemfri købsoplevelse.",
+     "simpleTitle": "Hurtig og pålidelig levering",
+     "bias": "positive",
+     "key": "shipping",
+     "groupId": "8a8d089f-be5d-4beb-9fbe-4e911b988bc9"
     }
    },
    "grouping": {
-    "83931b04-dabb-4fe5-94c6-07f6a07ad460": {
+    "fb2fb2cc-4a86-46b0-ad19-515d108abc1c": {
      "title": "Lydkvalitet",
-     "id": "83931b04-dabb-4fe5-94c6-07f6a07ad460",
+     "id": "fb2fb2cc-4a86-46b0-ad19-515d108abc1c",
      "references": [
+      "59ae525a-e939-4ee1-847b-122c78e7750c",
       "a8f5e59e-a891-414e-94da-50ec15eea2c9",
       "aceab68e-8b7a-4bf7-8c36-856ad4073ff5",
-      "ba9d4b99-c7bc-415f-8cfc-bfa47d965ecf",
       "6dcf7e8b-0529-4345-81a9-be7772a83763",
       "a15257fc-ae67-4a8c-90a9-67684b590a2f"
      ]
     },
-    "9b5a5d5e-e6ae-4ad8-9aec-5edf9a17fdbb": {
-     "title": "Service og levering",
-     "id": "9b5a5d5e-e6ae-4ad8-9aec-5edf9a17fdbb",
+    "52f98c5a-0d2b-4ca5-8c05-66a36ef601a0": {
+     "title": "Kundeservice",
+     "id": "52f98c5a-0d2b-4ca5-8c05-66a36ef601a0",
      "references": [
+      "59ae525a-e939-4ee1-847b-122c78e7750c",
       "0851954c-9484-4655-b045-b3011fd0f739",
       "e676e3e4-401b-4f7f-b278-f10bd2e30430",
-      "9ad0e145-baa6-4744-8425-c03e8beeac89",
-      "c1d67e79-33b2-414e-a240-abe02792985a"
+      "0cc368de-d530-4231-b6b2-bfeec5c197bf"
      ]
     },
-    "e35a70da-c3a2-4730-a597-a4f0f4b7fee6": {
-     "title": "Opgraderingskompatibilitet",
-     "id": "e35a70da-c3a2-4730-a597-a4f0f4b7fee6",
+    "57792b87-f300-4f62-9af3-a68bb9ba2eb4": {
+     "title": "Opgradering af pladespiller",
+     "id": "57792b87-f300-4f62-9af3-a68bb9ba2eb4",
      "references": [
       "129fcec5-ddc8-4028-9d8e-7ad3ace1c3ac",
-      "307274fa-e7f0-4248-9f51-dba5c7677d0c"
+      "307274fa-e7f0-4248-9f51-dba5c7677d0c",
+      "a15257fc-ae67-4a8c-90a9-67684b590a2f"
      ]
     },
-    "302812ff-0edb-4fdd-8c98-e433b6bd3c0c": {
-     "title": "Installation",
-     "id": "302812ff-0edb-4fdd-8c98-e433b6bd3c0c",
+    "82562048-17fa-4bfa-b119-3db759bf046c": {
+     "title": "Montering",
+     "id": "82562048-17fa-4bfa-b119-3db759bf046c",
      "references": [
       "95c5383f-6b07-49e4-ba3c-4769dfd09087",
       "613b2bd7-3085-4b69-9bde-aa770794158a"
      ]
+    },
+    "8a8d089f-be5d-4beb-9fbe-4e911b988bc9": {
+     "title": "Forsendelse",
+     "id": "8a8d089f-be5d-4beb-9fbe-4e911b988bc9",
+     "references": [
+      "9ad0e145-baa6-4744-8425-c03e8beeac89",
+      "c1d67e79-33b2-414e-a240-abe02792985a"
+     ]
     }
    },
-   "rating": 4.79591836734694,
-   "count": 49,
-   "reviewCount": 19,
+   "rating": 4.8,
+   "count": 50,
+   "reviewCount": 20,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 2,
     "4": 3,
-    "5": 43
+    "5": 44
    }
   },
   "brandName": "Ortofon",

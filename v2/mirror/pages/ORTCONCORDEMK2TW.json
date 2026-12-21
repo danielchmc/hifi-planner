@@ -19,7 +19,7 @@
    "59d3ee1f-3330-49b0-8b1b-067837fd645b",
    "b3a4c8e6-4dd5-4fb1-912e-28bfd5d358b4"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 275209,
@@ -51,7 +51,7 @@
     "title": "Generelle egenskaber",
     "content": [
      {
-      "value": "Mini-flightcase i aluminium med to Ortofon Concorde MkII DJ-pickupper\nErstatningsnål (Stylus) kan købes separat \n\nGRATIS MONTERING\nI HiFi Klubben hjælper vi dig gerne med at finde den pickup, der passer perfekt til netop din pladespiller. Hvis du køber en ny pickup i HiFi Klubben, monterer vi den gratis på din pladespiller. Spørg i din HiFi Klubben butik for info."
+      "value": "DJ Twin Pickup\nSæt med to Concorde MkII-pickups\nTil DJ-brug med to pladespillere"
      }
     ]
    }
@@ -117,7 +117,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 1,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -290,10 +290,11 @@
      "productCode": "ORTCONCORDEMK2DJTW"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 25. december",
-     "deliveryDate": "2026-12-25T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -377,11 +378,10 @@
      "productCode": "ORTCONCORDEMK2MIXTW"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

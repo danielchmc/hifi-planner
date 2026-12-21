@@ -21,7 +21,7 @@
    "96fc7f03-e7bf-4727-bfec-ca0ebb917afc",
    "3d599075-7e78-4e23-9d9e-caaae662c3fb"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 217902,
@@ -117,11 +117,10 @@
      "productCode": "ORT2MRBRONZE"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

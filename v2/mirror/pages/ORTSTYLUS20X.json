@@ -20,7 +20,7 @@
   "gallery": [
    "5ea8a868-d900-4fd4-934d-902c92f70e4e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 91,
@@ -143,11 +143,12 @@
      "productCode": "ORTSTYLUS20"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 13,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -184,46 +185,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS20X roses bredt som en meget effektiv opgradering, der giver en klarere, mere detaljeret og dynamisk lyd med markant bedre bas og diskant. Kompatibiliteten med ældre udstyr gør produktet ekstra praktisk, og værdien for pengene vurderes som fremragende. Stylussen får en varm anbefaling, selv om en dyrere Ortofon-model anses for bedre, hvis budgettet tillader det.",
+   "summary": "ORTSTYLUS20X leverer en varm, fyldig og omsluttende opgradering med tydeligt flere detaljer, kraftigere bas og sprødere diskant. Pickuppen giver kompatible pladespillere nyt liv og fremragende værdi sammenlignet med ældre pickupper og nåle. Den nemme kompatibilitet og den stærke samlede ydeevne gør ORTSTYLUS20X til et særdeles anbefalelsesværdigt valg.",
    "headlines": {
-    "clear improvement over earlier styli": {
-     "sentimentAnalysis": "Produktet beskrives konsekvent som et markant løft i forhold til OM5E, OM10 og tilsvarende tidligere nåle.",
-     "simpleTitle": "Klar forbedring i forhold til tidligere nåle",
+    "a strong upgrade over entry-level styli": {
+     "sentimentAnalysis": "Nålen beskrives konsekvent som en klar forbedring i forhold til alternativerne OM5E og OM10.",
+     "simpleTitle": "En markant opgradering fra begyndernåle",
      "bias": "positive",
-     "key": "improvement",
-     "groupId": "0faa0a12-a618-4f38-8dac-49d067978e9f"
+     "key": "entry-level-upgrade",
+     "groupId": "39e56262-a119-490b-9992-8a1d881e8ce0"
     },
-    "more detailed and crisp sound": {
-     "sentimentAnalysis": "Stylussen giver en tydeligt mere detaljeret, sprød og afslørende gengivelse.",
-     "simpleTitle": "Mere detaljeret og sprød lyd",
+    "clearer and more detailed sound": {
+     "sentimentAnalysis": "Nålen gengiver væsentligt flere detaljer og skaber et klarere lydbillede.",
+     "simpleTitle": "Klarere lyd med flere detaljer",
      "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "85afd70e-0948-4057-bf4c-265e0260c3b1"
+     "key": "clearer-detail",
+     "groupId": "2b3b471d-b8bc-48f0-a899-5c9f38a4a188"
     },
-    "stronger bass and treble": {
-     "sentimentAnalysis": "Klangbalancen roses for mere kraftfuld bas og livligere diskant.",
-     "simpleTitle": "Bedre bas og diskant",
+    "punchier bass and crisper treble": {
+     "sentimentAnalysis": "Anmeldelserne roser en livlig klangbalance med fyldig bas og sprød diskant.",
+     "simpleTitle": "Kraftigere bas og sprødere diskant",
      "bias": "positive",
      "key": "bass-treble",
-     "groupId": "85afd70e-0948-4057-bf4c-265e0260c3b1"
+     "groupId": "2b3b471d-b8bc-48f0-a899-5c9f38a4a188"
     }
    },
    "grouping": {
-    "85afd70e-0948-4057-bf4c-265e0260c3b1": {
+    "2b3b471d-b8bc-48f0-a899-5c9f38a4a188": {
      "title": "Lydkvalitet",
-     "id": "85afd70e-0948-4057-bf4c-265e0260c3b1",
+     "id": "2b3b471d-b8bc-48f0-a899-5c9f38a4a188",
      "references": [
       "34249148-4fa8-4922-a680-03b331a2e3a5",
       "1024a826-5b01-45bf-84a0-171ab2f6d73b",
+      "7da07ad5-71b5-4df4-812c-1295df1a54d7",
       "6068ca39-675f-46dd-9013-cea3000c9382",
+      "0680100a-f170-4348-8442-065c2e744078",
+      "6d62966c-9075-4cea-b615-6798b07acbae",
       "6c5ded5d-76b9-4897-bcf2-3de78578601e"
      ]
     },
-    "0faa0a12-a618-4f38-8dac-49d067978e9f": {
+    "39e56262-a119-490b-9992-8a1d881e8ce0": {
      "title": "Opgradering",
-     "id": "0faa0a12-a618-4f38-8dac-49d067978e9f",
+     "id": "39e56262-a119-490b-9992-8a1d881e8ce0",
      "references": [
-      "34249148-4fa8-4922-a680-03b331a2e3a5",
       "0680100a-f170-4348-8442-065c2e744078",
       "6d62966c-9075-4cea-b615-6798b07acbae",
       "6c5ded5d-76b9-4897-bcf2-3de78578601e"

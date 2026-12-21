@@ -27,7 +27,7 @@
    "5bebb7e4-d343-4e04-9edc-f05822a01b65",
    "5e123740-cfcd-4db5-b0ad-6c5582f0d2df"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 230963,
@@ -166,11 +166,12 @@
      "productCode": "ORTCONCMRED"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 25. december",
-     "deliveryDate": "2026-12-25T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -244,44 +245,38 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTCONCMRE leverer fremragende værdi for pengene med en fint udført pickup og pålidelig nåleydelse. Pickup’en roses for stærke resultater, mens den detaljerede og engagerende lyd giver en særligt musikalsk karakter. Den overkommelige pris og driftssikkerhed gør produktet til et overbevisende valg for musikelskere og opgraderinger af pladespillere.",
+   "summary": "ORTCONCMRE leverer fremragende værdi med en pickup og nål i høj kvalitet, som fungerer pålideligt. Lyden roses for at være detaljeret, klar og en stor forbedring i forhold til ældre DJ-systemer. Den stærke ydeevne, den overkommelige pris og den gode service gør produktet til en varm anbefaling til musikelskere.",
    "headlines": {
+    "high-quality pickup and stylus performance": {
+     "sentimentAnalysis": "Flere anmeldelser roser pickuppen eller udskiftningsnålen som meget god, fin og i stand til at levere stærk ydeevne.",
+     "simpleTitle": "Pickup og nål med høj ydeevne",
+     "bias": "positive",
+     "key": "pickup-quality",
+     "groupId": "85ae6f5e-2f81-40a8-92fe-f4899fde45c7"
+    },
     "excellent value at an affordable price": {
-     "sentimentAnalysis": "Pickup’en kombinerer en overkommelig pris med en imponerende høj ydeevne i forhold til prisen.",
+     "sentimentAnalysis": "Produktet beskrives gentagne gange som overkommeligt og som særdeles god værdi til prisen.",
      "simpleTitle": "Fremragende værdi til en overkommelig pris",
      "bias": "positive",
      "key": "value",
-     "groupId": "e0be77aa-8215-410f-b744-8f600a17836b"
-    },
-    "well-made cartridge with dependable stylus performance": {
-     "sentimentAnalysis": "Pickup og nål opfattes konsekvent som fine, kompetente og pålidelige komponenter.",
-     "simpleTitle": "Veludført pickup med pålidelig nåleydelse",
-     "bias": "positive",
-     "key": "cartridge-quality",
-     "groupId": "3d772956-3662-4e5d-993b-85bc5287b7da"
-    },
-    "strong overall performance": {
-     "sentimentAnalysis": "Pålidelig drift og meget god ydeevne gør pickup’en til et trygt valg til daglig pladeafspilning.",
-     "simpleTitle": "Stærk samlet ydeevne",
-     "bias": "positive",
-     "key": "cartridge-quality",
-     "groupId": "3d772956-3662-4e5d-993b-85bc5287b7da"
+     "groupId": "5e2bc2d2-19f1-4b8a-8e9c-d056c7cae855"
     }
    },
    "grouping": {
-    "3d772956-3662-4e5d-993b-85bc5287b7da": {
-     "title": "Pickupkvalitet",
-     "id": "3d772956-3662-4e5d-993b-85bc5287b7da",
+    "85ae6f5e-2f81-40a8-92fe-f4899fde45c7": {
+     "title": "Kvalitet af pickup og nål",
+     "id": "85ae6f5e-2f81-40a8-92fe-f4899fde45c7",
      "references": [
       "6e0af9b4-fb29-4afd-89d6-a829b7dce8c3",
       "c882a35a-b5e5-49c2-ac3b-04edef434a1f",
       "3149173e-e690-46de-b507-616f64b5d57f",
+      "bb3cd688-cfc2-4ad8-bc8e-216abfa16502",
       "dde65a19-3861-45b6-97a5-c19cf2a5bc7d"
      ]
     },
-    "e0be77aa-8215-410f-b744-8f600a17836b": {
+    "5e2bc2d2-19f1-4b8a-8e9c-d056c7cae855": {
      "title": "Værdi for pengene",
-     "id": "e0be77aa-8215-410f-b744-8f600a17836b",
+     "id": "5e2bc2d2-19f1-4b8a-8e9c-d056c7cae855",
      "references": [
       "a58fa9d5-6c1d-4394-96c4-5ce66c3d74d4",
       "bb3cd688-cfc2-4ad8-bc8e-216abfa16502",

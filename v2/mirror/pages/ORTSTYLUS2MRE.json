@@ -159,7 +159,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
+     "numberOfStoresExperience": 15,
      "availableQuantity": 43,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -199,51 +199,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS2MRE leverer en varm, klar og medrivende lyd og fungerer samtidig som en pålidelig og prisvenlig erstatningsnål. Montering og udskiftning er nemt, og flere anmeldelser fremhæver den hurtige installation og praktiske kompatibilitet. God service og hurtig levering styrker yderligere den fremragende værdi for pengene.",
+   "summary": "ORTSTYLUS2MRE roses bredt for sin varme lyd og høje kvalitet, som giver en levende og omsluttende lytteoplevelse. Installation og udskiftning er enkel, og flere anmeldelser fremhæver hurtig levering eller god service. Nålen giver også stor værdi som en prisvenlig løsning i stedet for at udskifte hele pickup'en eller opgradere pladespilleren.",
    "headlines": {
-    "quick and easy to replace": {
-     "sentimentAnalysis": "Udskiftningen beskrives som enkel, hurtig og nem at klare hjemme, uden behov for at skifte hele pickup'en.",
-     "simpleTitle": "Hurtig og nem at udskifte",
+    "an affordable replacement": {
+     "sentimentAnalysis": "Produktet betragtes som en erstatning af god kvalitet til en rimelig pris og som et bedre alternativ end at udskifte hele pickup'en.",
+     "simpleTitle": "En prisvenlig erstatning",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "dcf62ba4-7b5a-4bac-a505-e901485469d8"
+     "key": "affordable-replacement",
+     "groupId": "30cd87e1-1539-4905-b319-fab41238eaf6"
     },
-    "excellent value at a reasonable price": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent nålen som en kvalitetsmæssig, fornuftig og prisvenlig erstatning.",
-     "simpleTitle": "Fremragende værdi til en rimelig pris",
+    "easy to install and replace": {
+     "sentimentAnalysis": "Udskiftningen beskrives som hurtig og enkel, inklusive en indskubningsmontering, der kan udføres derhjemme.",
+     "simpleTitle": "Nem at installere og udskifte",
      "bias": "positive",
-     "key": "price-value",
-     "groupId": "6ee699c3-e3dc-4d5b-989c-0137f5e64faf"
+     "key": "easy-installation",
+     "groupId": "0060bf83-9d58-4eb4-9bc9-1a266a924221"
     },
-    "helpful service and fast delivery": {
-     "sentimentAnalysis": "Kundeservicen roses gentagne gange, og leveringen fremhæves som hurtig og pålidelig.",
-     "simpleTitle": "God service og hurtig levering",
+    "helpful, excellent service": {
+     "sentimentAnalysis": "Servicen får konsekvent begejstret ros, især for den hjælpsomme og fremragende assistance.",
+     "simpleTitle": "Hjælpsom og fremragende service",
      "bias": "positive",
-     "key": "service-delivery",
-     "groupId": "b392f64a-c6bf-4c4d-93fc-380fddc78fa6"
+     "key": "helpful-service",
+     "groupId": "e0fa0c1b-4681-42c3-afbf-bac9cb75454d"
     },
-    "warm, clear and greatly improved sound": {
-     "sentimentAnalysis": "Nålen roses for sin meget gode, varme lyd og for at give lytteoplevelsen nyt liv.",
-     "simpleTitle": "Varm, klar og markant forbedret lyd",
+    "warm, high-quality sound": {
+     "sentimentAnalysis": "Nålen roses for meget god lydkvalitet og en varm, behagelig gengivelse.",
+     "simpleTitle": "Varm lyd i høj kvalitet",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "cd661ad8-5d7d-40c6-8916-ed1b58ebe890"
+     "key": "warm-high-quality-sound",
+     "groupId": "1c1b3a58-39d7-4572-807b-7e533a3233c9"
     }
    },
    "grouping": {
-    "dcf62ba4-7b5a-4bac-a505-e901485469d8": {
-     "title": "Montering og udskiftning",
-     "id": "dcf62ba4-7b5a-4bac-a505-e901485469d8",
-     "references": [
-      "6bd5b58e-30df-4f6d-aeac-10354632be5c",
-      "88da7815-548a-4115-94c3-6d2ad05e33d0",
-      "df207326-e796-42ae-974e-98d60f7756b5",
-      "c4e0bf53-2718-45d8-aeac-30ea9a5d14a0"
-     ]
-    },
-    "6ee699c3-e3dc-4d5b-989c-0137f5e64faf": {
-     "title": "Pris og værdi",
-     "id": "6ee699c3-e3dc-4d5b-989c-0137f5e64faf",
+    "30cd87e1-1539-4905-b319-fab41238eaf6": {
+     "title": "Værdi for pengene",
+     "id": "30cd87e1-1539-4905-b319-fab41238eaf6",
      "references": [
       "89694975-8b46-4d07-ac97-e18fea8164d6",
       "2779d753-2c31-466e-87bb-b2bb771eb322",
@@ -251,23 +241,32 @@
       "df207326-e796-42ae-974e-98d60f7756b5"
      ]
     },
-    "b392f64a-c6bf-4c4d-93fc-380fddc78fa6": {
-     "title": "Service og levering",
-     "id": "b392f64a-c6bf-4c4d-93fc-380fddc78fa6",
+    "0060bf83-9d58-4eb4-9bc9-1a266a924221": {
+     "title": "Installation og udskiftning",
+     "id": "0060bf83-9d58-4eb4-9bc9-1a266a924221",
      "references": [
-      "e81ef4a4-06fd-467d-b9cc-86e83c05fc54",
-      "f889b62a-2e64-4388-b868-0baca76c10e0",
-      "6557055c-ae32-4e39-a1c2-9093b6249a00",
-      "88da7815-548a-4115-94c3-6d2ad05e33d0"
+      "6bd5b58e-30df-4f6d-aeac-10354632be5c",
+      "88da7815-548a-4115-94c3-6d2ad05e33d0",
+      "df207326-e796-42ae-974e-98d60f7756b5",
+      "c4e0bf53-2718-45d8-aeac-30ea9a5d14a0"
      ]
     },
-    "cd661ad8-5d7d-40c6-8916-ed1b58ebe890": {
+    "1c1b3a58-39d7-4572-807b-7e533a3233c9": {
      "title": "Lydkvalitet",
-     "id": "cd661ad8-5d7d-40c6-8916-ed1b58ebe890",
+     "id": "1c1b3a58-39d7-4572-807b-7e533a3233c9",
      "references": [
       "e76edcdc-c839-48e1-a876-65b72de17ee5",
       "324b3634-b27c-4375-8726-48b40a207b23",
       "a0c98e60-86e1-4928-9013-b4cb6ad0e82e"
+     ]
+    },
+    "e0fa0c1b-4681-42c3-afbf-bac9cb75454d": {
+     "title": "Service",
+     "id": "e0fa0c1b-4681-42c3-afbf-bac9cb75454d",
+     "references": [
+      "e81ef4a4-06fd-467d-b9cc-86e83c05fc54",
+      "f889b62a-2e64-4388-b868-0baca76c10e0",
+      "6557055c-ae32-4e39-a1c2-9093b6249a00"
      ]
     }
    },

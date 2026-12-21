@@ -21,7 +21,7 @@
   "gallery": [
    "5e07b372-2916-4eff-b901-c0a131cc7928"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 193,
@@ -161,11 +161,12 @@
      "productCode": "ORTSTYLUS2MBLUE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 22. december",
-     "deliveryDate": "2026-12-22T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 35,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -202,50 +203,54 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS2MBL leverer en varm, klar, detaljeret og medrivende lyd med en markant forbedring i forhold til 2M Red og andre standardnåle. Nålen er nem at udskifte og giver mulighed for at opgradere pladespilleren uden at skifte hele pickup'en. Det gode forhold mellem pris og kvalitet, den pålidelige ydeevne og den hjælpsomme service gør opgraderingen særdeles anbefalelsesværdig.",
+   "summary": "ORTSTYLUS2MBL leverer en varm, kraftfuld og meget detaljeret lyd med en tydelig forbedring i forhold til 2M Red og andre standardstylusser. Opgraderingen giver mere klarhed, definition, volumen og dybere frekvenser, samtidig med at den er nem at montere og generelt pengene værd. Den høje tilfredshed understøttes af hjælpsom service og rådgivning fra forhandleren.",
    "headlines": {
-    "a major step up from the 2M Red": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent en tydeligt hørbar og til tider markant forbedring i forhold til 2M Red.",
-     "simpleTitle": "En markant forbedring i forhold til 2M Red",
+    "a substantial upgrade from the 2M Red": {
+     "sentimentAnalysis": "Blue betragtes konsekvent som en stor og værdifuld lydmæssig forbedring i forhold til den populære 2M Red.",
+     "simpleTitle": "En markant opgradering fra 2M Red",
      "bias": "positive",
      "key": "red-upgrade",
-     "groupId": "a7d1f002-4622-4a85-b875-a78017db6cf2"
+     "groupId": "d2759206-8377-41a5-abab-bc73b07cc18d"
     },
-    "warm, full and detailed sound": {
-     "sentimentAnalysis": "Lyden roses for varme, fylde, klarhed, præcision og flere detaljer.",
-     "simpleTitle": "Varm, fyldig og detaljeret lyd",
+    "clearer, more detailed sound": {
+     "sentimentAnalysis": "Stylussen roses gentagne gange for klarhed, bedre definition og finere detaljer sammenlignet med Red eller den tidligere stylus.",
+     "simpleTitle": "Klarere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "rich-sound",
-     "groupId": "a7d1f002-4622-4a85-b875-a78017db6cf2"
+     "key": "clearer-sound",
+     "groupId": "8580d95a-2372-4872-87f0-ac99fce42633"
     },
-    "worth the upgrade cost": {
-     "sentimentAnalysis": "Prisen anses som berettiget på grund af den hørbare forbedring, og værdi for pengene roses trods en højere pris end Red.",
-     "simpleTitle": "Opgraderingen er pengene værd",
+    "good value despite the higher price": {
+     "sentimentAnalysis": "Lydforbedringen anses for at retfærdiggøre prisen, selv om Blue er dyrere end Red.",
+     "simpleTitle": "God værdi trods den højere pris",
      "bias": "positive",
-     "key": "upgrade-value",
-     "groupId": "cdc49d9f-ffa0-4543-a422-3caa51974fbe"
+     "key": "worth-the-cost",
+     "groupId": "75935aad-ae70-406f-839b-f587ee12ba2a"
     },
-    "easy stylus replacement": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver, at det er enkelt og praktisk kun at udskifte nålen.",
-     "simpleTitle": "Nem udskiftning af nålen",
+    "warmer, fuller and deeper presentation": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en varmere og fyldigere lyd med mere volumen og kraftigere basgengivelse.",
+     "simpleTitle": "Varmere, fyldigere og dybere lyd",
+     "bias": "positive",
+     "key": "warmer-fuller-sound",
+     "groupId": "8580d95a-2372-4872-87f0-ac99fce42633"
+    },
+    "simple stylus replacement": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den nemme udskiftning, herunder det praktiske kliksystem, der gør opgraderingen enkel.",
+     "simpleTitle": "Nem udskiftning af stylus",
      "bias": "positive",
      "key": "easy-replacement",
-     "groupId": "6854018d-20ba-4f4c-9ed0-6cbcca0b4b58"
+     "groupId": "b980f421-cd1c-4234-8577-f12ab05e05ae"
     }
    },
    "grouping": {
-    "a7d1f002-4622-4a85-b875-a78017db6cf2": {
+    "8580d95a-2372-4872-87f0-ac99fce42633": {
      "title": "Lydkvalitet",
-     "id": "a7d1f002-4622-4a85-b875-a78017db6cf2",
+     "id": "8580d95a-2372-4872-87f0-ac99fce42633",
      "references": [
       "5409b127-f0aa-40db-8d11-51618095506e",
       "0ddb7b13-c033-443c-b5aa-ad134f5808d7",
       "40d4a91a-ee15-4feb-b878-0f692b068860",
-      "1ff23250-02b4-470b-8c04-4cd81a654a65",
       "17752ab6-ba03-418c-9928-5d576aeeb6c2",
       "1262c2d3-d490-41a5-b54c-dfff92dd12c2",
-      "a2a73c16-2d76-4df6-8fca-062051b08a53",
-      "63114c25-9002-4a3e-b0ec-ef4578bba294",
       "4c2133b0-398a-4624-837f-ec1880ad3712",
       "09685848-75f8-4e6f-b419-236c84a0f656",
       "d419b9d5-8c3a-4981-b728-50833c72b584",
@@ -253,7 +258,6 @@
       "861d4f19-834e-4089-910b-7d99b0e22401",
       "3c29cdfe-7f75-4642-afc1-23b83faa97ca",
       "821e5ac5-5d8d-41f3-a83b-ab22f6a5ccdc",
-      "c97f1318-f26d-47ea-b43f-96cc81cce8d4",
       "5427b493-6232-4208-9f21-be1da97ca5df",
       "50af0a36-9cc4-45d9-bce2-3a864a80b399",
       "0667bf4f-43dd-4835-bedd-8bef868cda46",
@@ -263,7 +267,6 @@
       "3d5bb480-66b8-4e79-8005-8f7b94eeca52",
       "5ebbbc22-85b6-45b1-9622-005459ba0e6e",
       "323d6069-f5b2-4fb5-bd7e-aeae018c5eec",
-      "36ebddd3-3f4d-4adf-8265-7477c92e2d81",
       "a6d38d94-7e64-4bea-a046-676e70e2982f",
       "563b59c4-bd38-4faf-97ad-8a781f8c1035",
       "4a7d4e07-9afc-4396-b88c-d6efa4babfa6",
@@ -280,30 +283,62 @@
       "d79620f8-f377-42c7-9402-3ca6db748eb4"
      ]
     },
-    "cdc49d9f-ffa0-4543-a422-3caa51974fbe": {
-     "title": "Værdi for pengene",
-     "id": "cdc49d9f-ffa0-4543-a422-3caa51974fbe",
+    "d2759206-8377-41a5-abab-bc73b07cc18d": {
+     "title": "Opgradering fra tidligere stylus",
+     "id": "d2759206-8377-41a5-abab-bc73b07cc18d",
      "references": [
-      "c625bac3-2b82-46ae-8fe0-2c2d6afd0550",
-      "63114c25-9002-4a3e-b0ec-ef4578bba294",
-      "a57e90c7-5fc1-48e8-ad1c-5fb08b92ed56",
+      "5409b127-f0aa-40db-8d11-51618095506e",
+      "40d4a91a-ee15-4feb-b878-0f692b068860",
+      "1ff23250-02b4-470b-8c04-4cd81a654a65",
+      "17752ab6-ba03-418c-9928-5d576aeeb6c2",
+      "1262c2d3-d490-41a5-b54c-dfff92dd12c2",
+      "a2a73c16-2d76-4df6-8fca-062051b08a53",
+      "09685848-75f8-4e6f-b419-236c84a0f656",
+      "d419b9d5-8c3a-4981-b728-50833c72b584",
+      "aa7de744-ad0c-4551-8899-c61d4cfc9010",
+      "3c29cdfe-7f75-4642-afc1-23b83faa97ca",
+      "821e5ac5-5d8d-41f3-a83b-ab22f6a5ccdc",
+      "c97f1318-f26d-47ea-b43f-96cc81cce8d4",
+      "50af0a36-9cc4-45d9-bce2-3a864a80b399",
+      "0667bf4f-43dd-4835-bedd-8bef868cda46",
+      "6cae5092-86b2-49c7-9834-9c482a82be5a",
+      "3d5bb480-66b8-4e79-8005-8f7b94eeca52",
+      "323d6069-f5b2-4fb5-bd7e-aeae018c5eec",
       "36ebddd3-3f4d-4adf-8265-7477c92e2d81",
+      "a6d38d94-7e64-4bea-a046-676e70e2982f",
       "563b59c4-bd38-4faf-97ad-8a781f8c1035",
+      "4a7d4e07-9afc-4396-b88c-d6efa4babfa6",
+      "5cd2f6ef-7801-48ce-8a5d-65605f76956b",
       "bc3ed582-ff38-4f32-9daf-3211763fdd75",
+      "b46479f4-4720-4451-830a-47ce8de55157",
       "14a731ca-2f43-4059-b348-84e464c751c1",
-      "b42a393d-2dd7-4728-9870-f7bb227bf046"
+      "d79620f8-f377-42c7-9402-3ca6db748eb4"
      ]
     },
-    "6854018d-20ba-4f4c-9ed0-6cbcca0b4b58": {
+    "b980f421-cd1c-4234-8577-f12ab05e05ae": {
      "title": "Montering og udskiftning",
-     "id": "6854018d-20ba-4f4c-9ed0-6cbcca0b4b58",
+     "id": "b980f421-cd1c-4234-8577-f12ab05e05ae",
      "references": [
+      "1ff23250-02b4-470b-8c04-4cd81a654a65",
       "a2a73c16-2d76-4df6-8fca-062051b08a53",
       "c97f1318-f26d-47ea-b43f-96cc81cce8d4",
       "f1cf8ef0-99ee-4ec7-b666-2a602f6148e6",
       "36ebddd3-3f4d-4adf-8265-7477c92e2d81",
       "bc3ed582-ff38-4f32-9daf-3211763fdd75",
       "b78c9d61-1611-41f9-bd3a-6a8de200c422"
+     ]
+    },
+    "75935aad-ae70-406f-839b-f587ee12ba2a": {
+     "title": "Værdi for pengene",
+     "id": "75935aad-ae70-406f-839b-f587ee12ba2a",
+     "references": [
+      "c625bac3-2b82-46ae-8fe0-2c2d6afd0550",
+      "a57e90c7-5fc1-48e8-ad1c-5fb08b92ed56",
+      "36ebddd3-3f4d-4adf-8265-7477c92e2d81",
+      "563b59c4-bd38-4faf-97ad-8a781f8c1035",
+      "14a731ca-2f43-4059-b348-84e464c751c1",
+      "b42a393d-2dd7-4728-9870-f7bb227bf046",
+      "bc3ed582-ff38-4f32-9daf-3211763fdd75"
      ]
     }
    },

@@ -27,7 +27,7 @@
    "ef956a16-418a-455e-8d02-fce725123fa2",
    "b2cda60e-2bdf-41d3-b780-8cdbffb44382"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 230970,
@@ -164,11 +164,12 @@
      "productCode": "ORTCONCMBLUE"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 17,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -245,34 +246,27 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Ortofon Concorde Music Blue leverer en varm, fyldig og dynamisk vinyllyd med imponerende detaljer, rumfornemmelse og en ubesværet, naturlig gengivelse. Den høje udgangsspænding og livlige musikalitet gør pickup'en til en særdeles fornøjelig opgradering til mange plader, samtidig med at kvaliteten af hver pressing afsløres i stedet for at skjule svagheder. De gennemgående begejstrede anbefalinger fremhæver den fremragende ydeevne og værdi i denne bemærkelsesværdigt kompetente analoge pickup.",
+   "summary": "Ortofon Concorde Music Blue roses bredt som en yderst kompetent analog pickup med varm, naturlig og dynamisk lyd. Den detaljerede, luftige og kraftfulde gengivelse gør velproducerede plader særligt engagerende, mens den samlede ydelse og værdi udløser stærke anbefalinger. Pickupen afslører optagelsernes styrker og svagheder i stedet for at skjule dem og er derfor et spændende valg for kræsne vinyllyttere.",
    "headlines": {
-    "detailed, dynamic and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent kombinationen af fine detaljer, stærk dynamik og en åben, luftig gengivelse.",
-     "simpleTitle": "Detaljeret, dynamisk og luftig lyd",
+    "detailed and dynamic sound": {
+     "sentimentAnalysis": "Pickupen roses gentagne gange for sin detaljerede, dynamiske og engagerende lyd.",
+     "simpleTitle": "Detaljeret og dynamisk lyd",
      "bias": "positive",
-     "key": "detailed-dynamic-spacious",
-     "groupId": "a2fd49d9-4a1e-4870-95a0-a163f28946fc"
+     "key": "detailed-dynamic-sound",
+     "groupId": "84440979-0414-418e-82ed-16c6a03cc905"
     },
-    "excellent overall sound": {
-     "sentimentAnalysis": "Korte anmeldelser beskriver uafhængigt den samlede lyd som smuk, markant forbedret og perfekt til en analog pickup.",
-     "simpleTitle": "Fremragende samlet lyd",
+    "strong overall sound improvement": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en markant forbedring og en smuk lyd i det hele taget.",
+     "simpleTitle": "Markant generel lydforbedring",
      "bias": "positive",
-     "key": "excellent-overall-sound",
-     "groupId": "a2fd49d9-4a1e-4870-95a0-a163f28946fc"
-    },
-    "powerful and engaging musical presentation": {
-     "sentimentAnalysis": "Pickup'en beskrives som fyldig, kontrolleret, naturlig og særdeles underholdende med stærk musikalsk energi over hele frekvensområdet.",
-     "simpleTitle": "Kraftfuld og medrivende musikgengivelse",
-     "bias": "positive",
-     "key": "powerful-musical",
-     "groupId": "a2fd49d9-4a1e-4870-95a0-a163f28946fc"
+     "key": "sound-improvement",
+     "groupId": "84440979-0414-418e-82ed-16c6a03cc905"
     }
    },
    "grouping": {
-    "a2fd49d9-4a1e-4870-95a0-a163f28946fc": {
+    "84440979-0414-418e-82ed-16c6a03cc905": {
      "title": "Lydkvalitet",
-     "id": "a2fd49d9-4a1e-4870-95a0-a163f28946fc",
+     "id": "84440979-0414-418e-82ed-16c6a03cc905",
      "references": [
       "b7310e1d-2281-4f64-b5d1-596d636d8ece",
       "4e1a3414-8225-45cb-9b98-ad02b4553f66",
