@@ -131,27 +131,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MCGEN270 er en alsidig og solid højttaleromskifter, der fungerer pålideligt og giver praktisk lydstyrkeregulering til et ekstra højttalerpar. Den varme og fyldige lydfordeling gør det nemt at skabe balance mellem lyden i flere rum. Den robuste konstruktion og de mange tilslutningsmuligheder imponerer, selv om terminalerne kan være svære at spænde, og 4- og 8-ohm-højttalere ikke kan skiftes samtidig.",
+   "summary": "MCGEN270 er en fremragende, varm og praktisk højttaleromskifter med fyldig og velkontrolleret lyd, som især er nyttig til at balancere lyden mellem to højttalerpar eller rum. Den praktiske volumenkontrol og pålidelige omskiftning gør enheden alsidig og medrivende til musik, tv og daglig lytning. Solide tilslutningsmuligheder og god værdi styrker oplevelsen, selv om nogle brugere bemærker stramme terminaler, manglende mulighed for at skifte 4- og 8-ohms belastninger samtidig samt ét tilfælde af intermitterende lyd.",
    "headlines": {
-    "convenient volume balancing for a second speaker pair": {
-     "sentimentAnalysis": "Den separate lydstyrkeregulering af det ekstra højttalerpar roses gentagne gange som nyttig til at skabe balance mellem rum eller højttalerpar.",
-     "simpleTitle": "Praktisk lydstyrkebalance til et ekstra højttalerpar",
+    "convenient volume adjustment balances speaker pairs": {
+     "sentimentAnalysis": "Den uafhængige volumenkontrol til det andet højttalerpar roses gentagne gange som nyttig til at balancere lyden mellem rum eller højttalersæt, med praktisk mulighed for lydløs tilstand.",
+     "simpleTitle": "Praktisk volumenkontrol balancerer højttalerpar",
      "bias": "positive",
-     "key": "volume-control",
-     "groupId": "c59add8c-eee4-4996-a3ea-e3c40e648d89"
+     "key": "volume_control",
+     "groupId": "4a219fd7-2b2b-4bc6-988b-d021b2825947"
     },
-    "works reliably as intended": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver omskifteren som effektiv, fuldt funktionsdygtig og tilfredsstillende til det tiltænkte formål.",
-     "simpleTitle": "Fungerer pålideligt som tiltænkt",
+    "works reliably as a speaker switch": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver omskifteren som fungerende præcis efter hensigten, effektiv og mærkbart bedre end almindelige omskiftere.",
+     "simpleTitle": "Fungerer pålideligt som højttaleromskifter",
      "bias": "positive",
-     "key": "switch-functionality",
-     "groupId": "a45aa731-e2c5-40f6-afcb-edf10ca6ca05"
+     "key": "speaker_switching",
+     "groupId": "3245728b-f6e9-4234-93f5-3f1eea178c0f"
+    },
+    "flexible terminals support different speaker cables": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter tilslutningsdesignet, som understøtter både bananstik og afisolerede højttalerkabler.",
+     "simpleTitle": "Fleksible terminaler understøtter forskellige højttalerkabler",
+     "bias": "positive",
+     "key": "speaker_connections",
+     "groupId": "48214ba4-20ee-4c0b-8a86-9f7f5a381d54"
     }
    },
    "grouping": {
-    "c59add8c-eee4-4996-a3ea-e3c40e648d89": {
-     "title": "Lydstyrkeregulering",
-     "id": "c59add8c-eee4-4996-a3ea-e3c40e648d89",
+    "4a219fd7-2b2b-4bc6-988b-d021b2825947": {
+     "title": "Volumenkontrol",
+     "id": "4a219fd7-2b2b-4bc6-988b-d021b2825947",
      "references": [
       "162fb58d-6806-429c-9eb3-3006d2f17ca9",
       "90f702e1-ddd5-48f9-aae7-3cf8780d8f0d",
@@ -160,13 +167,22 @@
       "9e4f968f-0545-43dd-8d78-e666c5ab445c"
      ]
     },
-    "a45aa731-e2c5-40f6-afcb-edf10ca6ca05": {
-     "title": "Skiftefunktion",
-     "id": "a45aa731-e2c5-40f6-afcb-edf10ca6ca05",
+    "3245728b-f6e9-4234-93f5-3f1eea178c0f": {
+     "title": "Højttaleromskiftning",
+     "id": "3245728b-f6e9-4234-93f5-3f1eea178c0f",
      "references": [
+      "162fb58d-6806-429c-9eb3-3006d2f17ca9",
       "e768d6e2-f21d-42a8-b360-69dfa3f822ef",
       "1551ae85-982d-400c-b29e-734901f9c70c",
       "3bdd44f6-6168-46a0-a794-2c6f966057d6"
+     ]
+    },
+    "48214ba4-20ee-4c0b-8a86-9f7f5a381d54": {
+     "title": "Højttalertilslutninger",
+     "id": "48214ba4-20ee-4c0b-8a86-9f7f5a381d54",
+     "references": [
+      "3864af04-10ac-402b-8c52-eadc3a43a385",
+      "5e554506-5263-4c0c-aeab-adb6d87807de"
      ]
     }
    },

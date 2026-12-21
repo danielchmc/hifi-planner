@@ -142,7 +142,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 117,
+        "availableQuantity": 97,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "995,-",
@@ -163,8 +163,8 @@
         "productCode": "MARMINOR4CREAM"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager mandag den 18. januar",
-        "deliveryDate": "2027-01-18T00:00:00Z",
+        "description": "Forventes på lager onsdag den 17. marts",
+        "deliveryDate": "2027-03-17T00:00:00Z",
         "canBuyOnline": true,
         "inventoryStatusType": "notInStockAtpDate"
        },
@@ -177,55 +177,68 @@
      ],
      "parentProductCode": "MARMINOR4",
      "reviews": {
-      "summary": "MARMINOR4 leverer en varm, kraftfuld og ofte omsluttende lyd i et stilfuldt og solidt design med nyttige appfunktioner og lang batteritid. Komfort og pasform er de største svagheder: Øretelefonerne beskrives ofte som for store eller lette at få til at falde ud, mens lydkvaliteten generelt roses, men ikke overbeviser alle. Til den rigtige pris er MARMINOR4 et attraktivt og alsidigt valg for lyttere, der opnår en sikker pasform.",
+      "summary": "MARMINOR4 leverer en varm, kraftfuld og ofte omsluttende lyd, lang batteritid, et attraktivt design og generelt god værdi for pengene. Komfort og stabilitet afhænger mere af ørets form: Mange brugere finder pasformen behagelig, mens andre oplever et stort kabinet og øretelefoner, der let falder ud. App-tilpasning og betjening giver nyttig fleksibilitet, selv om der lejlighedsvis er problemer med forbindelse og lydstyrke.",
       "headlines": {
-       "rich, powerful sound": {
-        "sentimentAnalysis": "Lyden roses gentagne gange som klar, behagelig og kraftfuld, og flere anmeldelser fremhæver den særligt gode lytteoplevelse.",
-        "simpleTitle": "Fyldig, kraftfuld lyd",
+       "warm, powerful sound": {
+        "sentimentAnalysis": "Lyden roses bredt som klar, kraftfuld og behagelig, men enkelte anmeldelser finder den kun acceptabel eller dårlig.",
+        "simpleTitle": "Varm og kraftfuld lyd",
         "bias": "positive",
-        "key": "sound-quality",
-        "groupId": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c"
+        "key": "sound",
+        "groupId": "77a69372-8fd4-4498-8797-1125bcb1cb96"
        },
-       "earbuds are too large and fall out": {
-        "sentimentAnalysis": "En betydelig del af anmeldelserne beskriver ubehag, en for stor del i øret eller øretelefoner, der let falder ud, hvilket nogle gange gør træning umulig.",
-        "simpleTitle": "Øretelefonerne er for store og falder ud",
-        "bias": "negative",
-        "key": "fit-comfort",
-        "groupId": "db0b8e0e-ee57-4037-b4ea-961af564c36f"
-       },
-       "secure and comfortable fit": {
-        "sentimentAnalysis": "Flere anmeldelser beskriver en behagelig og sikker pasform, der sidder godt i ørerne under brug.",
-        "simpleTitle": "Sikker og behagelig pasform",
+       "comfortable fit for many": {
+        "sentimentAnalysis": "Flere brugere finder øretelefonerne behagelige, stabile og nemme at have på.",
+        "simpleTitle": "Behagelig pasform for mange",
         "bias": "positive",
-        "key": "fit-comfort",
-        "groupId": "db0b8e0e-ee57-4037-b4ea-961af564c36f"
+        "key": "fit",
+        "groupId": "acb11acc-1fab-45e0-9194-e3a03dbaa417"
        },
-       "sound quality is inconsistent": {
-        "sentimentAnalysis": "Selvom de fleste lydvurderinger er positive, beskriver nogle lyden som blot acceptabel eller direkte dårlig, inklusive kritik af samtalekvaliteten.",
-        "simpleTitle": "Ujævn lydkvalitet",
+       "earbuds fall out easily": {
+        "sentimentAnalysis": "Flere brugere oplever dårlig stabilitet, fordi øretelefonerne glider eller falder ud i hverdagen og under træning.",
+        "simpleTitle": "Øretelefonerne falder let ud",
         "bias": "negative",
-        "key": "sound-quality",
-        "groupId": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c"
+        "key": "fit",
+        "groupId": "acb11acc-1fab-45e0-9194-e3a03dbaa417"
        },
-       "long-lasting battery": {
-        "sentimentAnalysis": "Alle anmeldelser, der nævner batteritiden, er positive og fremhæver den gode holdbarhed og lange lyttetid.",
+       "sound quality criticised": {
+        "sentimentAnalysis": "En minoritet oplever meget dårlig lyd, herunder skuffende kvalitet ved samtaler og musik.",
+        "simpleTitle": "Kritik af lydkvaliteten",
+        "bias": "negative",
+        "key": "sound",
+        "groupId": "77a69372-8fd4-4498-8797-1125bcb1cb96"
+       },
+       "long battery life": {
+        "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk praktisk funktion.",
         "simpleTitle": "Lang batteritid",
         "bias": "positive",
-        "key": "battery-life",
-        "groupId": "bfc1fe2e-a692-40a2-987c-036454f41e9e"
+        "key": "battery",
+        "groupId": "1cb0cc49-df06-463f-9a06-30e0084a1479"
+       },
+       "control and connection annoyances": {
+        "sentimentAnalysis": "Lejlighedsvise forbindelsesudfald, uventet lydstyrke og følsomme touchkontroller gør betjeningen mindre enkel.",
+        "simpleTitle": "Irritationer ved betjening og forbindelse",
+        "bias": "negative",
+        "key": "controls",
+        "groupId": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411"
+       },
+       "useful app customisation": {
+        "sentimentAnalysis": "Appen giver værdsatte muligheder for lydjustering, selv om udvalget ikke er førende.",
+        "simpleTitle": "Nyttig tilpasning via appen",
+        "bias": "positive",
+        "key": "controls",
+        "groupId": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411"
        }
       },
       "grouping": {
-       "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c": {
+       "77a69372-8fd4-4498-8797-1125bcb1cb96": {
         "title": "Lydkvalitet",
-        "id": "2cf87b3a-43d2-4e52-9a09-cf6ff5ce838c",
+        "id": "77a69372-8fd4-4498-8797-1125bcb1cb96",
         "references": [
          "27361363-113e-4cfc-b738-dc860111c4f7",
          "7cf9b986-304d-479e-bd97-ca845068f47b",
          "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
-         "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
-         "b8742313-02dc-48f0-b8b4-35eceba29d8d",
          "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
+         "b8742313-02dc-48f0-b8b4-35eceba29d8d",
          "0530104a-925e-4e10-af4d-f5a9519bb8b4",
          "ea55516a-a10e-441c-9ca0-8f6193eaa5b8",
          "34410a8f-52e7-478c-b014-7dc2f9375955",
@@ -247,9 +260,9 @@
          "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
         ]
        },
-       "db0b8e0e-ee57-4037-b4ea-961af564c36f": {
+       "acb11acc-1fab-45e0-9194-e3a03dbaa417": {
         "title": "Pasform og komfort",
-        "id": "db0b8e0e-ee57-4037-b4ea-961af564c36f",
+        "id": "acb11acc-1fab-45e0-9194-e3a03dbaa417",
         "references": [
          "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
          "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
@@ -268,9 +281,21 @@
          "de8ba144-c957-4f08-9c09-c49db33aba6e"
         ]
        },
-       "bfc1fe2e-a692-40a2-987c-036454f41e9e": {
+       "bce6bab7-0e6d-4342-8115-3cfc5eb9a411": {
+        "title": "Betjening og app",
+        "id": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411",
+        "references": [
+         "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
+         "34410a8f-52e7-478c-b014-7dc2f9375955",
+         "f480b4b0-c713-412d-9f02-6cccfb96fe41",
+         "a634baad-2d0d-4674-bad9-eafe35d30008",
+         "c1c5ebc8-d02d-41bf-893a-a7a320ef2420",
+         "840ba9f3-6d82-4bb6-a9c5-5156120c1ce3"
+        ]
+       },
+       "1cb0cc49-df06-463f-9a06-30e0084a1479": {
         "title": "Batteritid",
-        "id": "bfc1fe2e-a692-40a2-987c-036454f41e9e",
+        "id": "1cb0cc49-df06-463f-9a06-30e0084a1479",
         "references": [
          "f480b4b0-c713-412d-9f02-6cccfb96fe41",
          "de8ba144-c957-4f08-9c09-c49db33aba6e",
@@ -310,7 +335,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 37,
+        "availableQuantity": 39,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.290,-",
@@ -322,55 +347,41 @@
      ],
      "parentProductCode": "MARMIDDLETON2",
      "reviews": {
-      "summary": "Marshall Middleton II leverer varm, punchy og imponerende detaljeret lyd fra en kompakt Bluetooth-højttaler med særligt engagerende bas og klar gengivelse ved høj lydstyrke. Den robuste konstruktion, det stilfulde retrodesign, den justerbare EQ og den praktiske 360-graders lyd gør højttaleren alsidig til hjemmet, selskaber og daglig lytning. Batteritid og opladning er generelt stærke, selv om den reelle spilletid kan være kortere end den oplyste, og højttaleren egner sig bedre til mindre rum end til store udendørs fester.",
+      "summary": "Marshall Middleton II roses bredt for sin varme, kraftfulde og bemærkelsesværdigt klare lyd med en præcis bas og en medrivende 360-graders gengivelse. Det eksklusive retrodesign, den nemme betjening og den gode transportabilitet gør højttaleren særligt attraktiv til hjemmet, selskaber og hverdagsbrug. Batteritiden vurderes generelt som meget god, selv om den reelle spilletid kan være kortere end de annoncerede 30 timer, og lydscenen og bassen kan virke mindre imponerende udendørs eller for lyttere, der søger dybe hi-fi-detaljer.",
       "headlines": {
-       "detailed, powerful sound": {
-        "sentimentAnalysis": "Anmeldelserne roser den klare, detaljerede og kraftfulde lyd, også ved høj lydstyrke.",
-        "simpleTitle": "Detaljeret og kraftfuld lyd",
+       "warm, powerful and clear sound": {
+        "sentimentAnalysis": "Anmeldelserne roser gennemgående højttaleren for fyldig, ren og detaljeret lyd, især den kraftige bas og klarheden ved høj lydstyrke.",
+        "simpleTitle": "Varm, kraftfuld og klar lyd",
         "bias": "positive",
         "key": "sound",
-        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
+        "groupId": "264a0cd4-4c8e-4b37-96d7-b79bedc98859"
        },
-       "deep, engaging bass": {
-        "sentimentAnalysis": "Flere anmeldelser fremhæver især den kraftige, dybe og begejstrende bas.",
-        "simpleTitle": "Dyb og engagerende bas",
-        "bias": "positive",
-        "key": "sound",
-        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
-       },
-       "stylish, robust design": {
-        "sentimentAnalysis": "Anmeldelserne værdsætter det attraktive retrodesign, de rene linjer og den solide konstruktion.",
-        "simpleTitle": "Stilfuldt og robust design",
-        "bias": "positive",
-        "key": "design",
-        "groupId": "2a80cd41-f33a-4f8d-883f-6821a8d6f727"
-       },
-       "limited soundstage and depth": {
-        "sentimentAnalysis": "Nogle anmeldelser savner dybde i lyden eller et bredt lydbillede sammenlignet med alternativer.",
-        "simpleTitle": "Begrænset lydbillede og dybde",
+       "deep bass depends on placement and expectations": {
+        "sentimentAnalysis": "Nogle lyttere oplever basområdet eller lydscenen som mindre dyb og bred end ønsket, hvilket gør højttaleren mindre egnet til krævende hi-fi-lytning.",
+        "simpleTitle": "Dyb bas afhænger af placering og forventninger",
         "bias": "negative",
         "key": "sound",
-        "groupId": "9931f46e-fee9-4a58-9b85-4ce70095abd7"
+        "groupId": "264a0cd4-4c8e-4b37-96d7-b79bedc98859"
        },
        "long-lasting battery": {
-        "sentimentAnalysis": "Anmeldelserne beskriver batteriet som langtidsholdbart med en hel uges eller lange lytteperioder uden opladning.",
+        "sentimentAnalysis": "Højttaleren roses for en batteritid, der rækker til langvarig brug, for nogle endda flere dage eller en hel uge.",
         "simpleTitle": "Lang batteritid",
         "bias": "positive",
         "key": "battery",
-        "groupId": "1b2949da-f078-47b4-a829-1613d2782ba0"
+        "groupId": "db42b849-f4ad-4aa4-addc-cca3b1259eb1"
        },
-       "convenient EQ and connection options": {
-        "sentimentAnalysis": "Anmeldelserne værdsætter direkte justering af bas og diskant samt fleksibel tilslutning via kabel eller Bluetooth.",
-        "simpleTitle": "Praktiske EQ- og tilslutningsmuligheder",
+       "stylish retro design": {
+        "sentimentAnalysis": "Det attraktive, markante og cool retrodesign fremhæves gentagne gange som en stor fordel.",
+        "simpleTitle": "Stilfuldt retrodesign",
         "bias": "positive",
-        "key": "controls",
-        "groupId": "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c"
+        "key": "design",
+        "groupId": "f4bfe64f-a611-4250-a692-124f16a7075b"
        }
       },
       "grouping": {
-       "9931f46e-fee9-4a58-9b85-4ce70095abd7": {
+       "264a0cd4-4c8e-4b37-96d7-b79bedc98859": {
         "title": "Lydkvalitet",
-        "id": "9931f46e-fee9-4a58-9b85-4ce70095abd7",
+        "id": "264a0cd4-4c8e-4b37-96d7-b79bedc98859",
         "references": [
          "66be59b3-242e-40ea-b93c-368693a82428",
          "12d7d672-6d15-4c0c-980a-199a26ad63a3",
@@ -383,36 +394,25 @@
          "55fa8b41-5fe6-4a49-8e8e-d1e026af5a80",
          "598c694a-017b-4abd-90f4-c43f643a1904",
          "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
-         "1720b15a-7b36-43e0-9ab6-27e637d744be",
-         "a4e22a5b-59f0-4200-b2dd-b0e288546980"
+         "1720b15a-7b36-43e0-9ab6-27e637d744be"
         ]
        },
-       "2a80cd41-f33a-4f8d-883f-6821a8d6f727": {
-        "title": "Design og konstruktion",
-        "id": "2a80cd41-f33a-4f8d-883f-6821a8d6f727",
+       "f4bfe64f-a611-4250-a692-124f16a7075b": {
+        "title": "Design",
+        "id": "f4bfe64f-a611-4250-a692-124f16a7075b",
         "references": [
-         "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
          "9f3a7ae2-86f4-4a9d-9109-87a5d92d88c3",
          "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
          "ff05e85e-fe58-4ddd-b35e-547ffcbcdc83",
          "db0b5321-9a8f-4dc9-9329-8eb5893d2c72"
         ]
        },
-       "1b2949da-f078-47b4-a829-1613d2782ba0": {
+       "db42b849-f4ad-4aa4-addc-cca3b1259eb1": {
         "title": "Batteritid",
-        "id": "1b2949da-f078-47b4-a829-1613d2782ba0",
+        "id": "db42b849-f4ad-4aa4-addc-cca3b1259eb1",
         "references": [
          "efddc7e2-9ee6-4815-9c4f-1d2ab187c675",
          "db0b5321-9a8f-4dc9-9329-8eb5893d2c72",
-         "1720b15a-7b36-43e0-9ab6-27e637d744be"
-        ]
-       },
-       "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c": {
-        "title": "Betjening og tilslutning",
-        "id": "4b1db8b7-1a1d-424f-8963-c9442fcd3c1c",
-        "references": [
-         "5819f025-a403-44b2-97e6-0c7683fa937f",
-         "0dcbc517-4bdb-4031-a3dd-2dbb0c2cae72",
          "1720b15a-7b36-43e0-9ab6-27e637d744be"
         ]
        }
@@ -435,7 +435,7 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 3
+    "numberOfStoresExperience": 4
    }
   },
   "variantNavigationType": "dropDown",
