@@ -243,7 +243,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 12,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -305,105 +305,109 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PANDPUB9000 roses bredt som en førsteklasses Blu-ray- og cd-afspiller med varmt, detaljeret billede og kraftfuld, omsluttende lyd. Den solide konstruktion, det attraktive design, den støjsvage drift og den enkle betjening styrker high-end-oplevelsen, mens prisen generelt anses som rimelig. Mindre forbehold gælder langsom opstart, lejlighedsvise frysninger eller billedudfald samt begrænset MP3-understøttelse.",
+   "summary": "PANDPUB9000 leverer varm, slagkraftig og omsluttende lyd samt skarpe, meget detaljerede billeder, også ved DVD-afspilning. Den førsteklasses konstruktion, det elegante design, den støjsvage drift og den enkle betjening gør afspilleren til en ægte high-end-komponent. Lejlighedsvis langsom opstart, frysninger og manglende billede dæmper en ellers begejstret oplevelse.",
    "headlines": {
     "excellent picture and sound quality": {
-     "sentimentAnalysis": "Billed- og lydkvaliteten beskrives konsekvent som høj, fremragende, skarp og imponerende ved Blu-ray-, DVD- og cd-afspilning.",
+     "sentimentAnalysis": "Afspilleren roses gentagne gange for skarpe billeder i høj kvalitet og kraftfuld, fremragende lyd.",
      "simpleTitle": "Fremragende billed- og lydkvalitet",
      "bias": "positive",
-     "key": "picture_sound",
-     "groupId": "a08280d9-a71e-4f85-868c-1166b2d76193"
+     "key": "audio-video",
+     "groupId": "1e1c3954-bf84-4962-a9d1-4c6e782f30af"
     },
-    "premium, attractive construction": {
-     "sentimentAnalysis": "Afspilleren roses for et solidt chassis, et attraktivt udseende og en særligt gennemført finish.",
-     "simpleTitle": "Eksklusiv og attraktiv konstruktion",
+    "premium construction and attractive design": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver det solide, flotte og omhyggeligt udførte kabinet.",
+     "simpleTitle": "Førsteklasses konstruktion og flot design",
      "bias": "positive",
-     "key": "design_build",
-     "groupId": "ec1ca333-1aa4-4602-b5ba-f2a539427ef1"
+     "key": "build-design",
+     "groupId": "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f"
     },
-    "simple, convenient operation": {
-     "sentimentAnalysis": "Installation og daglig betjening opleves som overskuelig og brugervenlig.",
-     "simpleTitle": "Enkel og bekvem betjening",
+    "simple and intuitive operation": {
+     "sentimentAnalysis": "Afspilleren beskrives som nem at installere, betjene og håndtere selvstændigt.",
+     "simpleTitle": "Enkel og intuitiv betjening",
      "bias": "positive",
-     "key": "ease_of_use",
-     "groupId": "9784f9a0-b9a7-4b23-9060-59ddd8c2bcc6"
+     "key": "usability",
+     "groupId": "03fdc567-49df-47ae-a267-5f573c8899a5"
+    },
+    "dvd playback is especially impressive": {
+     "sentimentAnalysis": "Almindelige DVD'er siges at se bemærkelsesværdigt godt ud på denne afspiller.",
+     "simpleTitle": "DVD-afspilning er særligt imponerende",
+     "bias": "positive",
+     "key": "audio-video",
+     "groupId": "1e1c3954-bf84-4962-a9d1-4c6e782f30af"
     },
     "very quiet operation": {
-     "sentimentAnalysis": "Afspilleren værdsættes især for den meget lave mekaniske og generelle driftsstøj.",
+     "sentimentAnalysis": "Flere anmeldelser roser de meget få forstyrrende driftslyde.",
      "simpleTitle": "Meget støjsvag drift",
      "bias": "positive",
      "key": "noise",
-     "groupId": "58bd3255-8bb9-42df-a242-910e7be9459a"
+     "groupId": "b29600f6-780a-4a8f-a0b2-50170ffe1058"
     },
-    "broad format compatibility": {
-     "sentimentAnalysis": "Afspilleren håndterer angiveligt både gamle og nye formater, mens manglende MP3-understøttelse nævnes som den primære undtagelse.",
-     "simpleTitle": "Bred formatunderstøttelse",
-     "bias": "positive",
-     "key": "format_support",
-     "groupId": "6fd5fd9a-517f-421c-bc32-222093031877"
+    "slow starts and occasional freezes": {
+     "sentimentAnalysis": "Nogle anmeldelser nævner langsom opstart, frysninger og lejlighedsvis manglende billede, som muligvis kan løses med firmwareforbedringer.",
+     "simpleTitle": "Langsom opstart og lejlighedsvise frysninger",
+     "bias": "negative",
+     "key": "reliability",
+     "groupId": "3dfeb8dc-8b0c-4520-9003-41f2ec368c65"
     }
    },
    "grouping": {
-    "a08280d9-a71e-4f85-868c-1166b2d76193": {
-     "title": "Billed- og lydkvalitet",
-     "id": "a08280d9-a71e-4f85-868c-1166b2d76193",
+    "1e1c3954-bf84-4962-a9d1-4c6e782f30af": {
+     "title": "Billede og lyd",
+     "id": "1e1c3954-bf84-4962-a9d1-4c6e782f30af",
      "references": [
+      "1e0a30db-c32e-48a0-b0cb-5d5b5d6bcc83",
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
-      "5adb85d2-3066-445a-a8db-8216fff1ee33",
       "21a5551b-b098-4aec-8b9f-b8b693c6b415",
-      "26d9d2b5-c8c5-4a8a-a185-8ad17a8d2ef6",
-      "54379ac7-04ac-4c4f-953a-eca1ada8810e",
-      "b1b7d903-0513-433a-be6b-458fb0075970",
       "368e3bfe-0d20-499d-99b8-e6dc93b6ea6d",
       "b01075b7-9db1-4332-a1bf-42d3b89a4279",
       "f1a87054-4953-4ccf-8ece-ae54ac716675",
       "1398a365-df7a-484b-b478-ca19a30796ea"
      ]
     },
-    "ec1ca333-1aa4-4602-b5ba-f2a539427ef1": {
-     "title": "Design og byggekvalitet",
-     "id": "ec1ca333-1aa4-4602-b5ba-f2a539427ef1",
+    "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f": {
+     "title": "Byggekvalitet og design",
+     "id": "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "21a5551b-b098-4aec-8b9f-b8b693c6b415",
       "f1a87054-4953-4ccf-8ece-ae54ac716675"
      ]
     },
-    "9784f9a0-b9a7-4b23-9060-59ddd8c2bcc6": {
+    "03fdc567-49df-47ae-a267-5f573c8899a5": {
      "title": "Brugervenlighed",
-     "id": "9784f9a0-b9a7-4b23-9060-59ddd8c2bcc6",
+     "id": "03fdc567-49df-47ae-a267-5f573c8899a5",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "21a5551b-b098-4aec-8b9f-b8b693c6b415",
       "26d9d2b5-c8c5-4a8a-a185-8ad17a8d2ef6"
      ]
     },
-    "58bd3255-8bb9-42df-a242-910e7be9459a": {
-     "title": "Støjniveau",
-     "id": "58bd3255-8bb9-42df-a242-910e7be9459a",
+    "b29600f6-780a-4a8f-a0b2-50170ffe1058": {
+     "title": "Driftsstøj",
+     "id": "b29600f6-780a-4a8f-a0b2-50170ffe1058",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "3c8161d4-e20f-423c-85db-07d08d002cf9"
      ]
     },
-    "6fd5fd9a-517f-421c-bc32-222093031877": {
-     "title": "Formatunderstøttelse",
-     "id": "6fd5fd9a-517f-421c-bc32-222093031877",
+    "3dfeb8dc-8b0c-4520-9003-41f2ec368c65": {
+     "title": "Driftssikkerhed og ydeevne",
+     "id": "3dfeb8dc-8b0c-4520-9003-41f2ec368c65",
      "references": [
-      "5adb85d2-3066-445a-a8db-8216fff1ee33",
-      "6fe6e5fa-6da1-4d93-bac7-4c73b272efef"
+      "43e3e254-56d0-4b9f-b618-197f6eb255b4",
+      "03f3e8c6-5920-4079-8030-52d18373c165"
      ]
     }
    },
-   "rating": 4.9375,
-   "count": 32,
-   "reviewCount": 16,
+   "rating": 4.93939393939394,
+   "count": 33,
+   "reviewCount": 17,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 30
+    "5": 31
    }
   },
   "brandName": "Panasonic",

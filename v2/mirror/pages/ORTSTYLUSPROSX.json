@@ -18,7 +18,7 @@
   "gallery": [
    "65d4f35d-2fb6-4b27-988d-906bd8c515a7"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 272828,
@@ -99,10 +99,11 @@
      "productCode": "ORTSTYLUSPROS"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager fredag den 25. december",
-     "deliveryDate": "2026-12-25T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

@@ -233,8 +233,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "availableQuantity": 11,
+     "numberOfStoresExperience": 19,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -805,49 +805,64 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Radiant Clarity 6.2 leverer en usædvanligt klar, detaljeret og omsluttende lyd fra et kompakt kabinet med varm musikalitet, slagkraftig dynamik og imponerende dyb bas. Stemmer, akustiske instrumenter og fine detaljer forbliver naturlige og tydelige, mens lyden kan fylde store rum uden behov for en subwoofer. Den eksklusive konstruktion, de kompakte mål og den stærke værdi gør højttalerne særdeles overbevisende, selv om nogle anlæg kræver kraftig forstærkning, og enkelte lyttere oplever diskanten som afdæmpet eller bassen som rumafhængig.",
+   "summary": "Radiant Clarity 6.2 leverer en usædvanligt klar, detaljeret og rummelig lyd fra et kompakt kabinet med dyb, kontrolleret og ofte rumfyldende bas. Stemmer, instrumenter og fine musikalske nuancer står bemærkelsesværdigt transparent, mens AMT-diskanten tilfører luftige og raffinerede højder; enkelte lyttere oplever dog den øverste diskant som afdæmpet eller klangen som en smule kølig. Den solide konstruktion, de kompakte mål og den fremragende værdi gør højttalerne meget attraktive, når forstærkningen er kraftig nok, og rum samt anlæg er korrekt matchet.",
    "headlines": {
     "deep, powerful bass without a subwoofer": {
-     "sentimentAnalysis": "Mange anmeldelser beskriver en usædvanligt dyb, ren og rumfyldende bas med overbevisende slagkraft, som ofte gør en subwoofer overflødig.",
+     "sentimentAnalysis": "Flere anmeldelser fremhæver den usædvanligt dybe, slagkraftige, kontrollerede og rumfyldende bas, som ofte gør en subwoofer overflødig.",
      "simpleTitle": "Dyb og kraftfuld bas uden subwoofer",
      "bias": "positive",
-     "key": "deep_powerful_bass",
-     "groupId": "b10a20ac-068b-4b59-b2e6-3deff4ba3570"
+     "key": "deep-powerful-bass",
+     "groupId": "63ef9362-cb4b-4558-92dc-4a78249b38d5"
     },
-    "clear, detailed and natural sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt klare, præcise og naturlige gengivelse med mange detaljer og tydelige stemmer selv ved lav lydstyrke.",
-     "simpleTitle": "Klar, detaljeret og naturlig lyd",
+    "clear, detailed and immersive presentation": {
+     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt klare, neutrale, præcise og rummelige gengivelse med stor detaljegrad og naturlige stemmer.",
+     "simpleTitle": "Klar, detaljeret og medrivende gengivelse",
      "bias": "positive",
-     "key": "clear_detailed_sound",
-     "groupId": "62f01796-79d3-4247-a73c-a3bb31047a97"
+     "key": "clear-detailed-sound",
+     "groupId": "d8ee99fc-159c-4b10-9530-5cc84f6be15f"
     },
-    "strong value for the size and performance": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den usædvanligt store lyd fra et kompakt kabinet og vurderer ydelsen som fremragende værdi, også sammenlignet med dyrere alternativer.",
-     "simpleTitle": "Stærk værdi i forhold til størrelse og ydelse",
+    "compact size belies the full-scale sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gentagne gange gulvhøjttalerlignende størrelse og gennemslagskraft fra et kompakt kabinet og sammenligner ofte højttalerne positivt med større eller dyrere modeller.",
+     "simpleTitle": "Kompakt størrelse med stor lyd",
      "bias": "positive",
-     "key": "size_value",
-     "groupId": "e057b48c-45f6-43f7-a505-f6251200c143"
+     "key": "compact-scale",
+     "groupId": "1b0a8cd6-ce50-4fb5-94a5-54322ea06058"
     },
-    "premium compact construction and appearance": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående det attraktive design, den høje finish og de usædvanligt kompakte mål i forhold til lydens størrelse.",
-     "simpleTitle": "Eksklusiv kompakt konstruktion og udformning",
+    "high-quality finish and attractive design": {
+     "sentimentAnalysis": "Højttalerne roses bredt for materialer af høj kvalitet, omhyggelig finish og et attraktivt design.",
+     "simpleTitle": "Høj kvalitet og attraktivt design",
      "bias": "positive",
-     "key": "premium_compact_design",
-     "groupId": "10790150-82a5-4a9d-9186-5bcdce082f7c"
+     "key": "premium-build",
+     "groupId": "1b3cf9c2-c091-4983-963f-62a895793454"
     },
-    "bass can become prominent or genre-dependent": {
-     "sentimentAnalysis": "Bestemte rum eller musikgenrer kan få bassen til at virke for fremtrædende, mens rock og metal kan lyde tyndere end elektronisk musik.",
-     "simpleTitle": "Bassen kan blive fremtrædende eller genreafhængig",
+    "bass balance can vary by room and music": {
+     "sentimentAnalysis": "Under visse forhold kan bassen blive for fremtrædende, og basmængden kan også variere tydeligt mellem elektronisk musik samt rock og metal.",
+     "simpleTitle": "Basbalancen kan variere med rum og musik",
      "bias": "negative",
-     "key": "bass_room_dependency",
-     "groupId": "b10a20ac-068b-4b59-b2e6-3deff4ba3570"
+     "key": "bass-balance",
+     "groupId": "63ef9362-cb4b-4558-92dc-4a78249b38d5"
+    },
+    "refined treble can sound restrained or cool": {
+     "sentimentAnalysis": "Et mindretal af anmeldelserne kritiserer manglende glans i diskanten, afdæmpet energi i toppen og en lidt kølig klangbalance.",
+     "simpleTitle": "Den raffinerede diskant kan virke afdæmpet eller kølig",
+     "bias": "negative",
+     "key": "treble-balance",
+     "groupId": "d8ee99fc-159c-4b10-9530-5cc84f6be15f"
+    },
+    "powerful amplification is recommended": {
+     "sentimentAnalysis": "Højttalerne kan overbevise ved lav lydstyrke, men skulle have fordel af betydelig forstærkereffekt ved højere og mere dynamisk gengivelse.",
+     "simpleTitle": "Kraftig forstærkning anbefales",
+     "bias": "meh",
+     "key": "powerful-amplification",
+     "groupId": "874b6ead-47bb-47b1-aa88-bb32c327e31e"
     }
    },
    "grouping": {
-    "62f01796-79d3-4247-a73c-a3bb31047a97": {
+    "d8ee99fc-159c-4b10-9530-5cc84f6be15f": {
      "title": "Lydkvalitet",
-     "id": "62f01796-79d3-4247-a73c-a3bb31047a97",
+     "id": "d8ee99fc-159c-4b10-9530-5cc84f6be15f",
      "references": [
+      "cdf1d358-dd1c-4670-9ec1-550bcf93a889",
       "f3a5056e-58aa-4fcb-ba5f-0e131737959f",
       "2957d13b-6d5d-4672-8599-623201bf4bb7",
       "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
@@ -855,21 +870,21 @@
       "00f26e8a-e998-4765-99a5-3455a16c03d5",
       "d1bb29db-fc50-4703-a117-98ee382b43c0",
       "ff0fb45c-25bc-4623-b597-95f07ee37397",
+      "1987e2a6-1cb3-403b-8163-673728b6942a",
       "9ae25f4a-43b0-4fb8-9860-0cf88df8e781",
       "795c6782-bd96-41c0-a147-adcb8a55ee10",
       "1376580a-26a7-4d71-acc3-766525ae0e90",
-      "110ce182-97d0-4ada-95e3-bd35791ec753",
       "1b3ada37-4423-4a39-821e-3f3bbdabed56",
       "a5c3b5fb-8967-454e-857b-a5b55d4e7731",
       "cf50b822-4752-4785-bc68-87e1c062eb5c",
       "3bd22772-0b09-4ab5-9d99-2a5387d72fc4",
       "2b999c2d-8f69-4009-84e6-b2132358750a",
       "d87f45f3-2feb-4f22-bf8b-4ac0d0bd4cdc",
-      "f3c6eba0-77f1-4c97-87b4-8369ef54e4d1",
       "d4300f72-f8e5-4e55-9b9a-1678753399c9",
       "cd5b82b4-66f5-4e5d-9a7b-1a29022ffb74",
       "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
       "d81098ee-a68f-4e28-9599-65cc8cc991ad",
+      "9cdd9f9f-60c5-4f6a-86d4-6444c207680f",
       "1cef8de2-32cb-4cbb-a617-ce970d34e811",
       "b437e268-c0aa-48b9-806f-5c250208ab1a",
       "051f81e7-2ce1-48ee-8e24-e4c625b80451",
@@ -877,71 +892,75 @@
       "8bc9949e-87e3-410d-a477-901bbdb1f744"
      ]
     },
-    "b10a20ac-068b-4b59-b2e6-3deff4ba3570": {
+    "63ef9362-cb4b-4558-92dc-4a78249b38d5": {
      "title": "Basgengivelse",
-     "id": "b10a20ac-068b-4b59-b2e6-3deff4ba3570",
+     "id": "63ef9362-cb4b-4558-92dc-4a78249b38d5",
      "references": [
+      "cdf1d358-dd1c-4670-9ec1-550bcf93a889",
       "2957d13b-6d5d-4672-8599-623201bf4bb7",
       "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
       "8d851eaf-e900-495a-8d59-7040092203df",
       "00f26e8a-e998-4765-99a5-3455a16c03d5",
-      "9ae25f4a-43b0-4fb8-9860-0cf88df8e781",
       "795c6782-bd96-41c0-a147-adcb8a55ee10",
       "a5c3b5fb-8967-454e-857b-a5b55d4e7731",
       "3bd22772-0b09-4ab5-9d99-2a5387d72fc4",
       "d87f45f3-2feb-4f22-bf8b-4ac0d0bd4cdc",
       "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
-      "1cef8de2-32cb-4cbb-a617-ce970d34e811",
       "b437e268-c0aa-48b9-806f-5c250208ab1a",
       "051f81e7-2ce1-48ee-8e24-e4c625b80451",
-      "d4300f72-f8e5-4e55-9b9a-1678753399c9"
+      "d4300f72-f8e5-4e55-9b9a-1678753399c9",
+      "1cef8de2-32cb-4cbb-a617-ce970d34e811"
      ]
     },
-    "e057b48c-45f6-43f7-a505-f6251200c143": {
+    "1b0a8cd6-ce50-4fb5-94a5-54322ea06058": {
      "title": "Størrelse og værdi",
-     "id": "e057b48c-45f6-43f7-a505-f6251200c143",
+     "id": "1b0a8cd6-ce50-4fb5-94a5-54322ea06058",
      "references": [
       "00f26e8a-e998-4765-99a5-3455a16c03d5",
       "c8c31919-afcd-4a01-acd9-d362e44e2f19",
       "cf50b822-4752-4785-bc68-87e1c062eb5c",
-      "110ce182-97d0-4ada-95e3-bd35791ec753",
-      "f3c6eba0-77f1-4c97-87b4-8369ef54e4d1",
+      "1b3ada37-4423-4a39-821e-3f3bbdabed56",
       "d4300f72-f8e5-4e55-9b9a-1678753399c9",
       "cd5b82b4-66f5-4e5d-9a7b-1a29022ffb74",
       "e9ce8474-71a0-4b9a-8057-69a7773fd8cc",
       "d81098ee-a68f-4e28-9599-65cc8cc991ad",
-      "1cef8de2-32cb-4cbb-a617-ce970d34e811",
-      "b437e268-c0aa-48b9-806f-5c250208ab1a",
+      "110ce182-97d0-4ada-95e3-bd35791ec753",
+      "f3c6eba0-77f1-4c97-87b4-8369ef54e4d1",
       "8bc9949e-87e3-410d-a477-901bbdb1f744"
      ]
     },
-    "10790150-82a5-4a9d-9186-5bcdce082f7c": {
+    "1b3cf9c2-c091-4983-963f-62a895793454": {
      "title": "Design og byggekvalitet",
-     "id": "10790150-82a5-4a9d-9186-5bcdce082f7c",
+     "id": "1b3cf9c2-c091-4983-963f-62a895793454",
      "references": [
       "bb26dc0f-0946-410c-9485-9ca962e5b1d0",
       "1376580a-26a7-4d71-acc3-766525ae0e90",
-      "c8c31919-afcd-4a01-acd9-d362e44e2f19",
       "cf50b822-4752-4785-bc68-87e1c062eb5c",
       "d87f45f3-2feb-4f22-bf8b-4ac0d0bd4cdc",
       "d4300f72-f8e5-4e55-9b9a-1678753399c9",
       "d81098ee-a68f-4e28-9599-65cc8cc991ad",
       "9cdd9f9f-60c5-4f6a-86d4-6444c207680f",
-      "1cef8de2-32cb-4cbb-a617-ce970d34e811",
-      "8d0a2d41-4024-4896-98ed-161d57457c1b",
-      "8bc9949e-87e3-410d-a477-901bbdb1f744"
+      "8d0a2d41-4024-4896-98ed-161d57457c1b"
+     ]
+    },
+    "874b6ead-47bb-47b1-aa88-bb32c327e31e": {
+     "title": "Krav til forstærker",
+     "id": "874b6ead-47bb-47b1-aa88-bb32c327e31e",
+     "references": [
+      "1987e2a6-1cb3-403b-8163-673728b6942a",
+      "d4300f72-f8e5-4e55-9b9a-1678753399c9"
      ]
     }
    },
-   "rating": 4.91176470588235,
-   "count": 68,
+   "rating": 4.91304347826087,
+   "count": 69,
    "reviewCount": 38,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 2,
-    "5": 64
+    "5": 65
    }
   },
   "displayDecadeWarranty": true,
