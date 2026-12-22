@@ -20,9 +20,9 @@
    "Udgang (andet)": "USB A",
    "Trådløs overførsel": "Bluetooth-indgang, Bluetooth-udgang",
    "Wi-Fi version": "Wi-Fi 5 (802.11ac)",
-   "Bluetooth type": "4.2",
    "Streaming": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast, DTS Play-Fi",
    "Tilslutninger (kablet)": "HDMI, Pladespiller/Phono, Subwoofer, Pre-out, Analog RCA, Minijack/AUX",
+   "Bluetooth type": "4.2",
    "Fra beskrivelsen": "HDMI/ARC for nem digital TV-lyd · USB-til-Ethernet adapter fås som ekstraudstyr · *Ikke auto-tænd på pladespillerindgang"
   },
   "gallery": [
@@ -85,11 +85,40 @@
   },
   "techSpecs": [
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
+    "index": 10,
+    "title": "Ydelse",
     "content": [
      {
-      "value": "2-vejs aktivt højtalersystem med indbygget stereoforstærker\nTrådløs musikstreaming via indbygget wi-fi\nUdgangseffekt: 4 x 80 watt (Klasse D, RMS) \nHDMI/ARC for nem digital TV-lyd\nAktivt elektronisk delefilter med DSP\nMaksimal opløsning: 24-bit/96kHz (via optisk indgang)\nFrontstof magnetisk fastgjort \nAuto tænd/sluk*\nEnergiforbrug i standby: <0,5 watt (deep standby), 3,5 watt (network standby)\nDedikeret højtalerkabel til indbyrdes forbindelse (3 meter), fjernbetjening og strømforsyning medfølger\nUSB-til-Ethernet adapter fås som ekstraudstyr\n*Ikke auto-tænd på pladespillerindgang"
+      "term": "Frekvensområde (-3dB)",
+      "value": "50-20.000 Hz"
+     },
+     {
+      "term": "Forstærker",
+      "value": "80 watt"
+     },
+     {
+      "term": "Diskant størrelse",
+      "value": "1\""
+     },
+     {
+      "term": "Tweeter type",
+      "value": "Softdome med neodym-magnet"
+     },
+     {
+      "term": "Bas størrelse",
+      "value": "4\""
+     },
+     {
+      "term": "Streaming",
+      "value": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast, DTS Play-Fi"
+     },
+     {
+      "term": "Tilslutninger (kablet)",
+      "value": "HDMI, Pladespiller/Phono, Subwoofer, Pre-out, Analog RCA, Minijack/AUX"
+     },
+     {
+      "term": "Brugsscenarier",
+      "value": "TV, PC/Mac, Pladespiller, Subwoofer"
      }
     ]
    },
@@ -158,40 +187,11 @@
     ]
    },
    {
-    "index": 10,
-    "title": "Ydelse",
+    "index": 125,
+    "title": "Generelle egenskaber",
     "content": [
      {
-      "term": "Frekvensområde (-3dB)",
-      "value": "50-20.000 Hz"
-     },
-     {
-      "term": "Forstærker",
-      "value": "80 watt"
-     },
-     {
-      "term": "Diskant størrelse",
-      "value": "1\""
-     },
-     {
-      "term": "Tweeter type",
-      "value": "Softdome med neodym-magnet"
-     },
-     {
-      "term": "Bas størrelse",
-      "value": "4\""
-     },
-     {
-      "term": "Streaming",
-      "value": "Bluetooth, Wi-Fi, Airplay 2, Spotify Connect, Tidal Connect, Google Cast, DTS Play-Fi"
-     },
-     {
-      "term": "Tilslutninger (kablet)",
-      "value": "HDMI, Pladespiller/Phono, Subwoofer, Pre-out, Analog RCA, Minijack/AUX"
-     },
-     {
-      "term": "Brugsscenarier",
-      "value": "TV, PC/Mac, Pladespiller, Subwoofer"
+      "value": "2-vejs aktivt højtalersystem med indbygget stereoforstærker\nTrådløs musikstreaming via indbygget wi-fi\nUdgangseffekt: 4 x 80 watt (Klasse D, RMS) \nHDMI/ARC for nem digital TV-lyd\nAktivt elektronisk delefilter med DSP\nMaksimal opløsning: 24-bit/96kHz (via optisk indgang)\nFrontstof magnetisk fastgjort \nAuto tænd/sluk*\nEnergiforbrug i standby: <0,5 watt (deep standby), 3,5 watt (network standby)\nDedikeret højtalerkabel til indbyrdes forbindelse (3 meter), fjernbetjening og strømforsyning medfølger\nUSB-til-Ethernet adapter fås som ekstraudstyr\n*Ikke auto-tænd på pladespillerindgang"
      }
     ]
    },
@@ -283,8 +283,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 21,
-     "availableQuantity": 93,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 89,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -409,7 +409,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
+     "numberOfStoresExperience": 20,
      "availableQuantity": 93,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -473,7 +473,6 @@
     "id": 232042,
     "displayName": "Valnød",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
     "productCode": "ARGFORTEA4WIFIWA",
     "ean": "5706957014774",
     "priceDetails": {
@@ -533,12 +532,11 @@
      "productCode": "ARGFORTEA4WIFIWA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 20,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 21,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -662,8 +660,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 20,
-     "availableQuantity": 21,
+     "numberOfStoresExperience": 21,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -835,48 +833,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGFORTEA4WIFIX leverer varm, klar og dynamisk lyd med imponerende musikalske detaljer og især stærk TV-gengivelse til prisen. Det kompakte trædesign, de mange streaming- og tilslutningsmuligheder samt den enkle opsætning gør højttalerne nemme at integrere i hjemmet. Trådløs registrering og forbindelsesstabilitet kan være langsom eller ustabil, mens basdybde, talejustering og app-betjening kan forbedres.",
+   "summary": "ARGFORTEA4WIFIX leverer varm, klar og omsluttende lyd med stærk værdi, især til tv og musik. Det kompakte valnøddesign, den enkle opsætning og de mange streamingmuligheder gør systemet meget attraktivt. Lejlighedsvise forsinkelser eller udfald på Wi-Fi, AirPlay og HDMI samt begrænsede app-funktioner og enkelte forbehold over for bas og diskant dæmper en ellers begejstret vurdering.",
    "headlines": {
-    "clear, powerful sound and strong TV performance": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, behagelige og kraftfulde lyd samt den særligt overbevisende forbedring af TV-lyden.",
-     "simpleTitle": "Klar og kraftfuld lyd med stærk TV-gengivelse",
+    "clear, rich sound for TV and music": {
+     "sentimentAnalysis": "Lyden roses gentagne gange som klar, fyldig og meget velegnet til både tv og musik.",
+     "simpleTitle": "Klar og fyldig lyd til tv og musik",
      "bias": "positive",
      "key": "sound",
-     "groupId": "3523be74-1b75-4d9d-9cfe-8670edbeec76"
+     "groupId": "474dcb39-203e-4a62-a018-7832a9156452"
     },
-    "wireless discovery and connections can be slow or unstable": {
-     "sentimentAnalysis": "Trådløs tilgængelighed kan tage for lang tid, og nogle anmeldelser rapporterer lejlighedsvise Wi-Fi- eller andre forbindelsesudfald.",
-     "simpleTitle": "Trådløs registrering og forbindelse kan være langsom eller ustabil",
-     "bias": "negative",
-     "key": "connectivity",
-     "groupId": "15856676-a207-4135-a0ae-696e14876bbb"
-    },
-    "attractive, compact design": {
-     "sentimentAnalysis": "Højttalerne værdsættes gentagne gange for den flotte finish, de kompakte mål og den nemme placering ved TV'et.",
-     "simpleTitle": "Flot og kompakt design",
+    "stylish, compact cabinet": {
+     "sentimentAnalysis": "Den kompakte form og attraktive træfinish passer nemt ind i boligen og i møbler.",
+     "simpleTitle": "Stilfuldt, kompakt kabinet",
      "bias": "positive",
      "key": "design",
-     "groupId": "011a56ec-8989-4283-b7b2-083a30038ebe"
+     "groupId": "b4f6c72f-2b98-4256-bf16-89e5b90fd11c"
     },
-    "easy installation and operation": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver opsætning og daglig betjening som enkel og overskuelig.",
-     "simpleTitle": "Nem opsætning og betjening",
+    "simple setup and operation": {
+     "sentimentAnalysis": "Opsætning og daglig betjening beskrives ofte som enkel og brugervenlig.",
+     "simpleTitle": "Enkel opsætning og betjening",
      "bias": "positive",
      "key": "setup",
-     "groupId": "f481f2ca-ea3b-4a2a-82f0-378428ebce16"
+     "groupId": "57d8fd95-f467-4fbd-9f5e-86861d6e07e1"
     },
-    "bass is adequate but can feel restrained": {
-     "sentimentAnalysis": "Bassen vurderes som fin i et passende rum, men virker for nogle lyttere for afdæmpet; en subwoofer anbefales for mere dybde.",
-     "simpleTitle": "Bassen er fin, men kan virke afdæmpet",
+    "strong value for the price": {
+     "sentimentAnalysis": "Lydkvalitet og funktioner vurderes som særligt imponerende i forhold til købsprisen.",
+     "simpleTitle": "Stærk værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "45776994-2c52-4c8a-ba9b-e24b25adddd4"
+    },
+    "airPlay and network connections can be slow or unstable": {
+     "sentimentAnalysis": "Flere anmeldelser nævner langsom registrering, lejlighedsvise udfald eller sporadiske afbrydelser af kilder.",
+     "simpleTitle": "AirPlay- og netværksforbindelser kan være langsomme eller ustabile",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "3523be74-1b75-4d9d-9cfe-8670edbeec76"
+     "key": "connectivity",
+     "groupId": "ad5b09e3-0655-4621-85ef-0fde8ed8a005"
+    },
+    "bass can be modest or benefit from a subwoofer": {
+     "sentimentAnalysis": "Bassen er generelt fin, men mere dybde kan kræve korrekt placering eller en ekstra subwoofer.",
+     "simpleTitle": "Bassen kan være beskeden eller have gavn af en subwoofer",
+     "bias": "negative",
+     "key": "bass",
+     "groupId": "474dcb39-203e-4a62-a018-7832a9156452"
     }
    },
    "grouping": {
-    "3523be74-1b75-4d9d-9cfe-8670edbeec76": {
+    "474dcb39-203e-4a62-a018-7832a9156452": {
      "title": "Lydkvalitet",
-     "id": "3523be74-1b75-4d9d-9cfe-8670edbeec76",
+     "id": "474dcb39-203e-4a62-a018-7832a9156452",
      "references": [
       "9e3ff463-a108-43ed-9df2-46b7625ed116",
       "7b949691-b64d-4e3c-af15-595b072e676e",
@@ -888,7 +893,7 @@
       "37aeebee-dda5-410e-ae46-71fccf3e2f58",
       "7642a57a-42d3-493e-98fd-cee2ef687092",
       "31ed2306-59bb-440d-94ed-f000dea7fa81",
-      "fedd9504-6f47-40b5-b90f-1274989eb73c",
+      "fedd9504-6f47-40b5-90f-1274989eb73c",
       "4101d8b8-3b7c-4f82-b747-a4ff229faba0",
       "54292897-6182-4c46-a77b-2515ec21300c",
       "3581e011-3717-4537-a272-f6c1f15049da",
@@ -899,14 +904,15 @@
       "1c0273b5-7af3-4846-8296-7b8afad382d1",
       "3ac1de46-4c88-4a62-b462-d6ebccec3c53",
       "06ff5513-c103-437f-8986-32eb6d2b24cf",
+      "46fb884a-934a-4a05-8321-e57e4da5af8f",
+      "55e5a1bf-8250-4ad0-b1a3-2cbd484af0fe",
       "937ab66e-baa5-439e-9a58-f3dbcdd70763"
      ]
     },
-    "15856676-a207-4135-a0ae-696e14876bbb": {
-     "title": "Tilslutning og streaming",
-     "id": "15856676-a207-4135-a0ae-696e14876bbb",
+    "ad5b09e3-0655-4621-85ef-0fde8ed8a005": {
+     "title": "Forbindelse og streaming",
+     "id": "ad5b09e3-0655-4621-85ef-0fde8ed8a005",
      "references": [
-      "7b949691-b64d-4e3c-af15-595b072e676e",
       "d8157cb1-9a7b-4276-8e0e-ce8475fc8c4e",
       "cb3c218e-1129-4bde-a821-99d325581f15",
       "d01fa1b0-eb98-45b2-8303-cd3d72c46d68",
@@ -914,13 +920,13 @@
       "81d3bea5-04ff-4984-be92-8e738a676074",
       "69788207-d427-4c32-97f8-f617d5edee7e",
       "d86c55f0-840f-4d3d-a823-276dfb788b6f",
-      "de98b601-84aa-42d5-a1ef-0befeeb0d8cd",
-      "6da70b54-61f0-4d40-adc3-32623db6ba24"
+      "6da70b54-61f0-4d40-adc3-32623db6ba24",
+      "de98b601-84aa-42d5-a1ef-0befeeb0d8cd"
      ]
     },
-    "f481f2ca-ea3b-4a2a-82f0-378428ebce16": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "f481f2ca-ea3b-4a2a-82f0-378428ebce16",
+    "57d8fd95-f467-4fbd-9f5e-86861d6e07e1": {
+     "title": "Opsætning og betjening",
+     "id": "57d8fd95-f467-4fbd-9f5e-86861d6e07e1",
      "references": [
       "689bbec8-15ae-4e4d-a207-09ec533dad73",
       "491be337-4a6f-4f4e-be59-27f0dc3c724f",
@@ -928,22 +934,33 @@
       "5e3220d0-1980-4667-9bcc-9206f7f9bd5c",
       "6da70b54-61f0-4d40-adc3-32623db6ba24",
       "c14cf1d4-5324-4b21-85a3-85c4b45e1cdf",
-      "46fb884a-934a-4a05-8321-e57e4da5af8f",
-      "a5bf813c-c37a-4f5b-93a1-f21509af2bd7"
+      "a5bf813c-c37a-4f5b-93a1-f21509af2bd7",
+      "46fb884a-934a-4a05-8321-e57e4da5af8f"
      ]
     },
-    "011a56ec-8989-4283-b7b2-083a30038ebe": {
+    "b4f6c72f-2b98-4256-bf16-89e5b90fd11c": {
      "title": "Design og størrelse",
-     "id": "011a56ec-8989-4283-b7b2-083a30038ebe",
+     "id": "b4f6c72f-2b98-4256-bf16-89e5b90fd11c",
      "references": [
       "7b949691-b64d-4e3c-af15-595b072e676e",
       "830a3a47-069c-4370-bf82-036130a1b797",
       "9de61088-5430-4ff1-84bb-0ec999b5661c",
       "4101d8b8-3b7c-4f82-b747-a4ff229faba0",
-      "54292897-6182-4c46-a77b-2515ec21300c",
       "0cf3ca98-189b-420d-b039-dbf1dc462c85",
       "3ac1de46-4c88-4a62-b462-d6ebccec3c53",
       "937ab66e-baa5-439e-9a58-f3dbcdd70763"
+     ]
+    },
+    "45776994-2c52-4c8a-ba9b-e24b25adddd4": {
+     "title": "Pris i forhold til kvalitet",
+     "id": "45776994-2c52-4c8a-ba9b-e24b25adddd4",
+     "references": [
+      "7b949691-b64d-4e3c-af15-595b072e676e",
+      "689bbec8-15ae-4e4d-a207-09ec533dad73",
+      "cb3c218e-1129-4bde-a821-99d325581f15",
+      "d01fa1b0-eb98-45b2-8303-cd3d72c46d68",
+      "3581e011-3717-4537-a272-f6c1f15049da",
+      "c14cf1d4-5324-4b21-85a3-85c4b45e1cdf"
      ]
     }
    },

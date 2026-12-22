@@ -193,7 +193,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 132,
+     "availableQuantity": 129,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -215,45 +215,39 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGFORTECBL10 leverer varm, ren og detaljeret lyd med imponerende fylde og volumen for kompakte højttalere. Lyden forbliver klar og medrivende, mens lyttere i store rum, der ønsker kraftig bas, muligvis savner mere bund. Den høje pris, især på grund af det proprietære stik, dæmper den ellers meget positive vurdering en smule.",
+   "summary": "ARGFORTECBL10 leverer ren, detaljeret og overraskende kraftfuld lyd med en imponerende lydstyrke i forhold til den kompakte størrelse. Lydydelsen imponerer især, når dyb bas i en stor stue ikke er det vigtigste krav. Vurderingen af prisen er delt: Ydelsen roses, mens prisen på det proprietære stik kritiseres.",
    "headlines": {
     "clean and detailed sound": {
-     "sentimentAnalysis": "Lyden roses som usædvanligt detaljeret, ren og klar.",
+     "sentimentAnalysis": "Lyden roses som ren og detaljeret og leverer en stærk lydydelse i forhold til størrelsen.",
      "simpleTitle": "Ren og detaljeret lyd",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "4a7800f3-2595-42c8-b6e6-fcde6ca8f6b9"
+     "groupId": "74568b6e-12c9-4256-953f-ead159d10377"
     },
-    "strong volume for compact speakers": {
-     "sentimentAnalysis": "De kompakte højttalere leverer en overraskende fyldig og kraftfuld gengivelse.",
-     "simpleTitle": "Stor lydstyrke for kompakte højttalere",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "4a7800f3-2595-42c8-b6e6-fcde6ca8f6b9"
-    },
-    "pricing feels too high": {
-     "sentimentAnalysis": "Produktet kritiseres for at være dyrt, og det proprietære stik forstærker prisbekymringen.",
-     "simpleTitle": "Prisen føles for høj",
+    "the proprietary connector feels overpriced": {
+     "sentimentAnalysis": "Prisen kritiseres som for høj, især i forhold til fremstillingsomkostningerne og det proprietære stik.",
+     "simpleTitle": "Det proprietære stik virker overprissat",
      "bias": "negative",
      "key": "price-value",
-     "groupId": "e87f4032-f5ab-48a9-9e5b-36e22dc31cc6"
+     "groupId": "74d63058-0590-4ea8-99d4-65f8b1fee244"
     }
    },
    "grouping": {
-    "4a7800f3-2595-42c8-b6e6-fcde6ca8f6b9": {
+    "74d63058-0590-4ea8-99d4-65f8b1fee244": {
+     "title": "Pris og værdi",
+     "id": "74d63058-0590-4ea8-99d4-65f8b1fee244",
+     "references": [
+      "677d69ff-1b4e-4ce8-9c0f-5d621484bc93",
+      "1cba522a-4715-4656-830e-c6c8ceebcb3f",
+      "02eccc9f-c899-4dd8-9806-539ac7dffc6a"
+     ]
+    },
+    "74568b6e-12c9-4256-953f-ead159d10377": {
      "title": "Lydkvalitet",
-     "id": "4a7800f3-2595-42c8-b6e6-fcde6ca8f6b9",
+     "id": "74568b6e-12c9-4256-953f-ead159d10377",
      "references": [
       "1cba522a-4715-4656-830e-c6c8ceebcb3f",
       "f514a7f1-b549-4d70-abb6-5e79e62be879"
-     ]
-    },
-    "e87f4032-f5ab-48a9-9e5b-36e22dc31cc6": {
-     "title": "Pris og værdi",
-     "id": "e87f4032-f5ab-48a9-9e5b-36e22dc31cc6",
-     "references": [
-      "677d69ff-1b4e-4ce8-9c0f-5d621484bc93",
-      "02eccc9f-c899-4dd8-9806-539ac7dffc6a"
      ]
     }
    },
