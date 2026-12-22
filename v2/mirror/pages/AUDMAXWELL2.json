@@ -133,7 +133,7 @@
   "stockItemAlternative": {
    "save": "150,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=AUDMAXWELL2",
-   "availableQuantity": 2,
+   "availableQuantity": 3,
    "lowestPrice": "2.499,-"
   },
   "variants": [
@@ -191,7 +191,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 101,
+     "availableQuantity": 114,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -296,8 +296,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 5,
-     "availableQuantity": 67,
+     "numberOfStoresExperience": 4,
+     "availableQuantity": 68,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -359,41 +359,48 @@
   "variantNavigationTypeHeader": "Type",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AUDMAXWELL2 leverer en varm, krystalklar og omsluttende lyd med særligt stærk ydeevne til musik, film og gaming. Komforten er fremragende til lange sessioner, og batteritiden er imponerende, mens opsætning og software kan kræve tålmodighed. Headsettet føles eksklusivt og yderst kompetent, selv om vægten, den begrænsede surround-spredning og lejlighedsvis knitren i stilhed forhindrer en helt fejlfri oplevelse.",
+   "summary": "AUDMAXWELL2 leverer en varm, klar og fyldig lyd med en omsluttende gengivelse, der især fungerer godt til musik, film og gaming. Den lange batteritid, den gode komfort ved længere tids brug og den stærke mikrofon gør headsettet særligt attraktivt til PlayStation og Xbox. Opsætning og software kan være besværlige, mens surroundydelse, musikalsk raffinement og vægt stadig kan forbedres, men den samlede pakke føles meget overbevisende.",
    "headlines": {
-    "rich, clear sound for music and films": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som krystalklar, fænomenal, fremragende og særligt omsluttende til musik og film.",
-     "simpleTitle": "Fyldig, klar lyd til musik og film",
+    "clear, powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, kraftfulde og mærkbart forbedrede lyd, især til musik og almindelig brug.",
+     "simpleTitle": "Klar og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound_music_films",
-     "groupId": "105bd0aa-0fc0-4f27-bef1-fa962de61400"
+     "key": "sound_quality",
+     "groupId": "1555e511-dd39-44cb-bea9-dbb4db04ea7f"
     },
-    "surround sound lacks spaciousness": {
-     "sentimentAnalysis": "Den trådløse surroundgengivelse kritiseres for begrænset spredning og mindre overbevisende musikgengivelse, især set i forhold til prisen.",
-     "simpleTitle": "Surroundlyden mangler rumlighed",
+    "surround sound is not worth the price": {
+     "sentimentAnalysis": "Surround- og musikgengivelsen kritiseres for ikke at have den forventede spredning eller finesse til prisen.",
+     "simpleTitle": "Surroundlyd er ikke prisen værd",
      "bias": "negative",
-     "key": "sound_surround",
-     "groupId": "105bd0aa-0fc0-4f27-bef1-fa962de61400"
+     "key": "surround_value",
+     "groupId": "1555e511-dd39-44cb-bea9-dbb4db04ea7f"
     },
     "comfortable for long sessions": {
-     "sentimentAnalysis": "Headsettet forbliver komfortabelt selv ved lang tids brug, fordi den gode pasform i høj grad opvejer vægten.",
-     "simpleTitle": "Komfortabelt under lange sessioner",
+     "sentimentAnalysis": "Headsettet beskrives som behageligt nok til lang tids brug, hvor vægten for nogle brugere næsten ikke bemærkes.",
+     "simpleTitle": "Komfortabel ved lange sessioner",
      "bias": "positive",
-     "key": "comfort_long_sessions",
-     "groupId": "17c8495e-697b-4cd9-8db5-781248a116ba"
+     "key": "long_session_comfort",
+     "groupId": "32a04b75-72a5-46b9-a3ca-e20bead36e37"
     },
-    "impressive battery life": {
-     "sentimentAnalysis": "Batteritiden fremhæves konsekvent som en stor praktisk fordel.",
-     "simpleTitle": "Imponerende batteritid",
+    "long battery life": {
+     "sentimentAnalysis": "Batteritiden roses gennemgående som en stærk del af den samlede pakke.",
+     "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "battery_runtime",
-     "groupId": "57e290d6-bf3a-445c-afbd-314192af53b0"
+     "key": "battery_endurance",
+     "groupId": "d17b10a6-0893-4069-9802-58778aaddc79"
+    },
+    "microphone quality improves the experience": {
+     "sentimentAnalysis": "Mikrofonen vurderes som acceptabel til god, og en sammenligning beskriver en tydelig forbedring i forhold til et tidligere headset.",
+     "simpleTitle": "Mikrofonkvaliteten forbedrer oplevelsen",
+     "bias": "positive",
+     "key": "microphone_quality",
+     "groupId": "0d029ff0-518d-43f0-9e31-603056075c8e"
     }
    },
    "grouping": {
-    "105bd0aa-0fc0-4f27-bef1-fa962de61400": {
+    "1555e511-dd39-44cb-bea9-dbb4db04ea7f": {
      "title": "Lydkvalitet",
-     "id": "105bd0aa-0fc0-4f27-bef1-fa962de61400",
+     "id": "1555e511-dd39-44cb-bea9-dbb4db04ea7f",
      "references": [
       "57adec0e-3b76-47f0-882e-cc5e82a2329e",
       "2e467ea6-b211-4289-afb7-a3d07b27842a",
@@ -405,21 +412,29 @@
       "cab39b30-8ea9-42ea-9ee9-c24f9c921ddc"
      ]
     },
-    "17c8495e-697b-4cd9-8db5-781248a116ba": {
+    "32a04b75-72a5-46b9-a3ca-e20bead36e37": {
      "title": "Komfort",
-     "id": "17c8495e-697b-4cd9-8db5-781248a116ba",
+     "id": "32a04b75-72a5-46b9-a3ca-e20bead36e37",
      "references": [
       "cd25d9c7-c56f-4ce4-9948-65658408ef2f",
       "2d1e284f-acd5-4a9c-b21e-a3c78b4719a7",
       "0960e9e9-5558-4bae-99ab-af177df92614"
      ]
     },
-    "57e290d6-bf3a-445c-afbd-314192af53b0": {
+    "d17b10a6-0893-4069-9802-58778aaddc79": {
      "title": "Batteritid",
-     "id": "57e290d6-bf3a-445c-afbd-314192af53b0",
+     "id": "d17b10a6-0893-4069-9802-58778aaddc79",
      "references": [
       "57adec0e-3b76-47f0-882e-cc5e82a2329e",
       "0960e9e9-5558-4bae-99ab-af177df92614"
+     ]
+    },
+    "0d029ff0-518d-43f0-9e31-603056075c8e": {
+     "title": "Mikrofon",
+     "id": "0d029ff0-518d-43f0-9e31-603056075c8e",
+     "references": [
+      "57adec0e-3b76-47f0-882e-cc5e82a2329e",
+      "cab39b30-8ea9-42ea-9ee9-c24f9c921ddc"
      ]
     }
    },

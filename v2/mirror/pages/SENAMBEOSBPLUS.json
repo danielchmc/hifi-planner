@@ -58,6 +58,16 @@
   },
   "techSpecs": [
    {
+    "index": 10,
+    "title": "Produktdata",
+    "content": [
+     {
+      "term": "Teknologier",
+      "value": "Dolby Atmos"
+     }
+    ]
+   },
+   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -167,8 +177,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 7590,
-     "unitPriceBefore": 6999
+     "unitPrice": 7590
     },
     "techSpecs": [
      {
@@ -208,7 +217,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 51,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -326,81 +335,78 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENAMBEOSBPLUS leverer et fremragende, varmt og kraftfuldt lydbillede med kontant bas, tydelig dialog og en imponerende omsluttende AMBEO-effekt, ofte uden behov for en subwoofer. Musik, film, tv og gaming får glæde af den detaljerede, afbalancerede gengivelse og den stærke biografstemning. Opsætning og appstyring er generelt nem, men tilbagevendende forbindelses-, opstarts-, app- og firmwareproblemer forhindrer en helt fejlfri oplevelse.",
+   "summary": "SENAMBEOSBPLUS leverer en varm, kraftfuld og detaljeret opgradering i forhold til TV-højttalere med fyldig bas, tydelig dialog og et imponerende frontlydbillede til film, musik og gaming. AMBEO-behandlingen skaber en medrivende biografstemning, selv om surroundeffekter bagfra er mindre overbevisende uden fysiske baghøjttalere. Opsætningen er som regel overskuelig, og appstyringen er nyttig, men tilbagevendende forbindelses-, opstarts-, opdaterings- og stabilitetsproblemer forhindrer en helt problemfri oplevelse.",
    "headlines": {
-    "recurring app, startup and connection problems": {
-     "sentimentAnalysis": "Flere ejere rapporterer om nedbrud, udfald, langsom opstart, HDMI-lydproblemer og fastlåsninger, der kræver genstart eller nulstilling og svækker den ellers fremragende ydeevne.",
-     "simpleTitle": "Tilbagevendende app-, opstarts- og forbindelsesproblemer",
+    "warm, powerful sound across films, music and TV": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den fyldige, detaljerede og biografagtige gengivelse til TV, film og musik.",
+     "simpleTitle": "Varm og kraftfuld lyd til film, musik og TV",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "c7a67c22-8f37-4d8c-83e7-5273c72d7901"
+    },
+    "recurring connection, startup and app problems": {
+     "sentimentAnalysis": "Flere anmeldelser rapporterer om nedbrud, forbindelsesafbrydelser, langsom opstart eller HDMI-lydfejl, som undertiden kræver nulstilling eller genstart.",
+     "simpleTitle": "Gentagne problemer med forbindelse, opstart og app",
      "bias": "negative",
-     "key": "reliability",
-     "groupId": "3e842c9b-e791-4e46-a992-8e66e64a7859"
+     "key": "setup-reliability",
+     "groupId": "43c1971a-a3ee-4674-aec1-0b1042285b76"
     },
-    "warm, powerful sound with impressive bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den fyldige, kraftfulde gengivelse og den overraskende dybe, kontante bas, ofte endda uden subwoofer.",
-     "simpleTitle": "Varm og kraftfuld lyd med imponerende bas",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "193db5c6-e0d5-48f1-939f-b94e3fad296d"
-    },
-    "clear and balanced sound for music and films": {
-     "sentimentAnalysis": "Lyden beskrives som detaljeret, naturlig og afbalanceret til tv, film, musik og gaming og som en tydelig forbedring i forhold til almindelige tv-højttalere og flere konkurrerende systemer.",
-     "simpleTitle": "Klar og afbalanceret lyd til musik og film",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "193db5c6-e0d5-48f1-939f-b94e3fad296d"
-    },
-    "immersive front sound, but limited rear surround": {
-     "sentimentAnalysis": "Lydbilledet skaber overbevisende bredde, højde og biografstemning, men flere anmeldelser bemærker, at effekterne bagfra er svagere end i et komplet surroundsystem, og at trådløse baghøjttalere mangler.",
-     "simpleTitle": "Omsluttende lyd forfra, men begrænset surround bagfra",
-     "bias": "meh",
-     "key": "immersive-sound",
-     "groupId": "747a8b4c-c0b6-4fc4-be22-5c0582873d54"
-    },
-    "clear dialogue and useful voice enhancement": {
-     "sentimentAnalysis": "Dialogen beskrives gentagne gange som klar og letforståelig, mens stemmeforstærkningen er særligt nyttig til tv, film og serier.",
-     "simpleTitle": "Tydelig dialog og nyttig stemmeforstærkning",
+    "clear, effective dialogue enhancement": {
+     "sentimentAnalysis": "Taleforbedring og naturligt klare stemmer roses gentagne gange for at gøre film og TV mere forståelige.",
+     "simpleTitle": "Klar og effektiv taleforbedring",
      "bias": "positive",
      "key": "dialogue",
-     "groupId": "3af19328-59c7-43ca-ac72-75d0570b4b5a"
+     "groupId": "05434ea4-93de-46e1-a13e-4a68b50de5cf"
     },
-    "easy app-based setup and control": {
-     "sentimentAnalysis": "Appen roses ofte for at gøre installation, kalibrering og daglig betjening hurtig og enkel.",
-     "simpleTitle": "Nem opsætning og betjening via app",
+    "immersive front soundstage, but limited rear surround": {
+     "sentimentAnalysis": "AMBEO og frontlydbilledet skaber en overbevisende indlevelse, men flere anmeldelser bemærker, at effekter bagfra ikke svarer til et komplet fysisk surroundsæt.",
+     "simpleTitle": "Medrivende frontlydbillede, men begrænset surround bagfra",
+     "bias": "meh",
+     "key": "surround",
+     "groupId": "dd66234e-7995-461f-935c-9910560564f7"
+    },
+    "strong bass, even without a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en overraskende dyb, fyldig og kraftig bas, mens ekstra subwoofere gør oplevelsen endnu større.",
+     "simpleTitle": "Kraftig bas, også uden subwoofer",
      "bias": "positive",
-     "key": "setup-control",
-     "groupId": "7ed0aa98-e30b-4f63-bfbc-a25e51b80ecc"
+     "key": "bass",
+     "groupId": "7592b321-6850-4a1f-8bdc-bc629ddfac01"
+    },
+    "useful app and generally manageable installation": {
+     "sentimentAnalysis": "Appen og den guidede opsætning beskrives ofte som lettilgængelige med praktisk betjening og nyttige indstillingsmuligheder.",
+     "simpleTitle": "Nyttig app og som regel overskuelig opsætning",
+     "bias": "positive",
+     "key": "setup-reliability",
+     "groupId": "43c1971a-a3ee-4674-aec1-0b1042285b76"
     }
    },
    "grouping": {
-    "193db5c6-e0d5-48f1-939f-b94e3fad296d": {
+    "c7a67c22-8f37-4d8c-83e7-5273c72d7901": {
      "title": "Lydkvalitet",
-     "id": "193db5c6-e0d5-48f1-939f-b94e3fad296d",
+     "id": "c7a67c22-8f37-4d8c-83e7-5273c72d7901",
      "references": [
-      "7612093c-da71-410f-8dab-e92d523f7923",
+      "229634ea-a9f4-45b9-9126-8bdfa363c2b6",
       "8e43d287-7b5c-488a-aaff-c81c208451d2",
       "cc7229b3-c2c0-4bce-a986-271441238247",
       "ccee774b-4111-4261-9060-d11aad84c7e5",
       "761f94a1-5c26-4f2e-a26f-2ba00476c047",
+      "0cdab87c-a52b-4cc8-92d5-820c7d2ed79d",
       "26f66d38-7bbf-424d-96bc-659c48eefa63",
-      "8cf2cff0-e013-46be-90bb-b8fe86dea816",
       "6daffb82-06a4-4599-bd45-c2a9e6e28ccb",
       "1478473a-11aa-4b8d-a6d6-27b04e510a11",
       "e7fa2b72-aea0-467d-8151-7d860c1e0c20",
       "40b0122d-3940-48ad-8022-34dba963626e",
-      "536b541d-b5a6-4c2d-a50c-9ba7d6c99fff",
       "186b86ef-1d85-4f34-9ba3-6d3ca8c93b8c",
       "653770d6-c867-4cd6-8559-8c51b2ef2d17",
       "1dabbc07-12b8-4299-8bf4-62d7b55d3d98",
       "c50cd5b3-748f-4302-8697-46cf198e7b86",
       "8da9c15d-775d-4436-9f5e-0e81c4f63b5e",
-      "44b35fc8-e397-4417-9979-0c462204df8f",
       "1d92363f-3b29-4d2b-9fc2-7b0af4ade418",
       "01156d02-4c66-4f3f-89b1-88ffccd6d0eb",
       "382a129f-ffc3-4dce-8064-40f4b894a53f",
       "090b2b30-50b8-46f1-93fd-869c04c99e14",
       "452db3bf-d2c0-4936-9684-4bd856810b67",
       "546c3c65-85f4-4a83-abe4-df692f6197ae",
-      "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
       "9a24a576-bf1d-4ea6-987b-99d21308710f",
       "c7e0db72-8c19-46a8-a478-1e0bf3d0c125",
       "5fe0b60e-a083-4446-8d03-484222a1e1f0",
@@ -412,56 +418,66 @@
       "04a54858-2798-41b1-a3c6-58f38338c7a4",
       "6ee113dd-b32d-4fe8-8bfd-4560bb78cbb8",
       "23bcb8f5-87f8-4f17-9c37-7c7bb7b9306d",
+      "9712c76b-d828-4b92-a088-42b99284b927",
+      "6eba71d5-0e97-490a-b2d2-038dab3f5e13",
+      "ff43c54b-2f74-4782-bc1c-3e861bd47188"
+     ]
+    },
+    "7592b321-6850-4a1f-8bdc-bc629ddfac01": {
+     "title": "Bas",
+     "id": "7592b321-6850-4a1f-8bdc-bc629ddfac01",
+     "references": [
+      "7612093c-da71-410f-8dab-e92d523f7923",
+      "ccee774b-4111-4261-9060-d11aad84c7e5",
+      "1478473a-11aa-4b8d-a6d6-27b04e510a11",
+      "e7fa2b72-aea0-467d-8151-7d860c1e0c20",
+      "653770d6-c867-4cd6-8559-8c51b2ef2d17",
+      "c50cd5b3-748f-4302-8697-46cf198e7b86",
+      "8da9c15d-775d-4436-9f5e-0e81c4f63b5e",
+      "382a129f-ffc3-4dce-8064-40f4b894a53f",
+      "090b2b30-50b8-46f1-93fd-869c04c99e14",
+      "1d92363f-3b29-4d2b-9fc2-7b0af4ade418",
+      "5fe0b60e-a083-4446-8d03-484222a1e1f0"
+     ]
+    },
+    "43c1971a-a3ee-4674-aec1-0b1042285b76": {
+     "title": "Opsætning og driftssikkerhed",
+     "id": "43c1971a-a3ee-4674-aec1-0b1042285b76",
+     "references": [
+      "8e43d287-7b5c-488a-aaff-c81c208451d2",
+      "57066ff1-3c93-4444-974b-ced4f72d84a3",
+      "a15a746d-4fad-4904-81d2-c94ef1c38fa9",
+      "8c3466bc-a0c2-48fa-a4a2-a8f610dcf449",
+      "fdbc1cd3-e04d-4251-bf32-41767e8d9f69",
+      "44b35fc8-e397-4417-9979-0c462204df8f",
+      "546c3c65-85f4-4a83-abe4-df692f6197ae",
+      "af5d0140-a7be-4509-a132-378449692d38",
+      "8619d0c5-42fd-405f-8dc9-6fab37554daf",
       "e0273fa4-2703-43a3-9768-60b5b80a139a",
       "ff43c54b-2f74-4782-bc1c-3e861bd47188"
      ]
     },
-    "7ed0aa98-e30b-4f63-bfbc-a25e51b80ecc": {
-     "title": "Opsætning og betjening",
-     "id": "7ed0aa98-e30b-4f63-bfbc-a25e51b80ecc",
-     "references": [
-      "8e43d287-7b5c-488a-aaff-c81c208451d2",
-      "1478473a-11aa-4b8d-a6d6-27b04e510a11",
-      "8da9c15d-775d-4436-9f5e-0e81c4f63b5e",
-      "8c3466bc-a0c2-48fa-a4a2-a8f610dcf449",
-      "957bd61a-f83f-40ae-bc51-8c2295cfe951",
-      "44b35fc8-e397-4417-9979-0c462204df8f",
-      "546c3c65-85f4-4a83-abe4-df692f6197ae",
-      "e0273fa4-2703-43a3-9768-60b5b80a139a"
-     ]
-    },
-    "3e842c9b-e791-4e46-a992-8e66e64a7859": {
-     "title": "Driftssikkerhed og tilslutning",
-     "id": "3e842c9b-e791-4e46-a992-8e66e64a7859",
-     "references": [
-      "57066ff1-3c93-4444-974b-ced4f72d84a3",
-      "a15a746d-4fad-4904-81d2-c94ef1c38fa9",
-      "fdbc1cd3-e04d-4251-bf32-41767e8d9f69",
-      "44b35fc8-e397-4417-9979-0c462204df8f",
-      "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
-      "af5d0140-a7be-4509-a132-378449692d38",
-      "8619d0c5-42fd-405f-8dc9-6fab37554daf",
-      "ff43c54b-2f74-4782-bc1c-3e861bd47188"
-     ]
-    },
-    "747a8b4c-c0b6-4fc4-be22-5c0582873d54": {
-     "title": "Omsluttende lyd",
-     "id": "747a8b4c-c0b6-4fc4-be22-5c0582873d54",
+    "dd66234e-7995-461f-935c-9910560564f7": {
+     "title": "Surroundlyd",
+     "id": "dd66234e-7995-461f-935c-9910560564f7",
      "references": [
       "8cf2cff0-e013-46be-90bb-b8fe86dea816",
       "6daffb82-06a4-4599-bd45-c2a9e6e28ccb",
       "668ce6a6-3114-489c-9b27-8abcf5413f66",
       "452db3bf-d2c0-4936-9684-4bd856810b67",
+      "957bd61a-f83f-40ae-bc51-8c2295cfe951",
       "5fe0b60e-a083-4446-8d03-484222a1e1f0",
-      "e0273fa4-2703-43a3-9768-60b5b80a139a",
-      "04a54858-2798-41b1-a3c6-58f38338c7a4"
+      "8d7a89bf-86c9-490f-80cc-9150bb313b7a",
+      "e0273fa4-2703-43a3-9768-60b5b80a139a"
      ]
     },
-    "3af19328-59c7-43ca-ac72-75d0570b4b5a": {
+    "05434ea4-93de-46e1-a13e-4a68b50de5cf": {
      "title": "Tydelig dialog",
-     "id": "3af19328-59c7-43ca-ac72-75d0570b4b5a",
+     "id": "05434ea4-93de-46e1-a13e-4a68b50de5cf",
      "references": [
+      "229634ea-a9f4-45b9-9126-8bdfa363c2b6",
       "536b541d-b5a6-4c2d-a50c-9ba7d6c99fff",
+      "8c3466bc-a0c2-48fa-a4a2-a8f610dcf449",
       "1d92363f-3b29-4d2b-9fc2-7b0af4ade418",
       "22db60bf-fd31-4849-beaf-ecae0586adb9",
       "e0273fa4-2703-43a3-9768-60b5b80a139a",
@@ -469,15 +485,15 @@
      ]
     }
    },
-   "rating": 4.63829787234043,
-   "count": 94,
+   "rating": 4.64210526315789,
+   "count": 95,
    "reviewCount": 53,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 5,
     "4": 16,
-    "5": 71
+    "5": 72
    }
   },
   "brandName": "Sennheiser",

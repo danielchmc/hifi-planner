@@ -170,7 +170,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 4,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -211,41 +211,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AUDLCD2CLASSIC leverer en varm, rummelig og meget detaljeret gengivelse med rene, naturlige mellemtoner og diskant, en slagkraftig bas og stor musikalsk alsidighed. Komforten er generelt god under længere lytning, mens den solide metalkonstruktion giver en betydelig vægt og visse problemer med pasformen. Den høje pris føles berettiget på grund af den medrivende lyd og konstruktion, hvis der er en kraftig forstærker til rådighed.",
+   "summary": "AUDLCD2CLASSIC leverer en varm, punchy og meget detaljeret lyd med et stort lydbillede, en naturlig balance samt dyb og kontrolleret bas. Komforten er generelt god ved længere tids lytning, mens den solide metalkonstruktion giver en betydelig vægt og lejlighedsvise problemer med pasform eller knirken. Det korte kabel og behovet for en kraftig forstærker lægger en dæmper på en ellers medrivende og alsidig high-end-hovedtelefonoplevelse.",
    "headlines": {
     "warm, spacious and highly detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den naturlige, rummelige, varme og usædvanligt detaljerede gengivelse.",
+     "sentimentAnalysis": "Anmeldelserne roser den rummelige, varme og meget detaljerede gengivelse med naturlig præsentation og høj opløsning.",
      "simpleTitle": "Varm, rummelig og meget detaljeret lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "8c3fe160-4758-4110-8e57-1f4f14f1ee5c"
+     "key": "warm-spacious-detailed-sound",
+     "groupId": "56151434-589a-43b5-8588-a7db42aeada7"
     },
     "deep, controlled and powerful bass": {
-     "sentimentAnalysis": "Bassen beskrives som solid, dyb, præcis og usædvanligt tilfredsstillende for en åben hovedtelefon.",
+     "sentimentAnalysis": "Bassen beskrives som fyldig og imponerende med både tyngde, kontrol og præcision.",
      "simpleTitle": "Dyb, kontrolleret og kraftfuld bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "8c3fe160-4758-4110-8e57-1f4f14f1ee5c"
+     "key": "bass",
+     "groupId": "56151434-589a-43b5-8588-a7db42aeada7"
     },
     "comfortable for extended listening": {
-     "sentimentAnalysis": "Flere anmeldelser finder hovedtelefonerne komfortable, også under længere lytning.",
-     "simpleTitle": "Komfortabel ved længere tids lytning",
+     "sentimentAnalysis": "Flere anmeldelser beskriver hovedtelefonerne som komfortable, også ved længere tids brug.",
+     "simpleTitle": "Komfortable ved længere tids lytning",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "5a9d6f2c-6566-4214-bb61-a79c9ae92579"
+     "key": "long-session-comfort",
+     "groupId": "6fac26ed-3530-4202-bafb-0593b0299548"
     },
-    "heavy construction affects everyday use": {
-     "sentimentAnalysis": "Metalkonstruktionen kritiseres gentagne gange for at gøre hovedtelefonerne mærkbart tunge og mindre egnede til daglig brug.",
-     "simpleTitle": "Den tunge konstruktion begrænser daglig brug",
+    "heavy construction limits everyday use": {
+     "sentimentAnalysis": "Metalkonstruktionen anses for meget tung, hvilket gør hovedtelefonerne mindre velegnede til hverdagsbrug.",
+     "simpleTitle": "Den tunge konstruktion begrænser hverdagsbrug",
      "bias": "negative",
-     "key": "weight",
-     "groupId": "1ae0452d-4755-4092-a8e8-fb093546a886"
+     "key": "heavy-construction",
+     "groupId": "f257a59b-eb08-4c45-a3b0-4660f2850546"
+    },
+    "solid build with occasional creaking": {
+     "sentimentAnalysis": "Byggekvaliteten vurderes samlet som solid, men en anmeldelse nævner en let knirkende konstruktion.",
+     "simpleTitle": "Solid konstruktion med lejlighedsvis knirken",
+     "bias": "meh",
+     "key": "solid-build-creaking",
+     "groupId": "f257a59b-eb08-4c45-a3b0-4660f2850546"
     }
    },
    "grouping": {
-    "8c3fe160-4758-4110-8e57-1f4f14f1ee5c": {
+    "56151434-589a-43b5-8588-a7db42aeada7": {
      "title": "Lydkvalitet",
-     "id": "8c3fe160-4758-4110-8e57-1f4f14f1ee5c",
+     "id": "56151434-589a-43b5-8588-a7db42aeada7",
      "references": [
       "6eea646b-c382-4346-91c4-57fd049eba80",
       "08172722-aed0-4707-a9bd-65f3f562b753",
@@ -256,35 +263,37 @@
       "645a1e4c-c029-497e-b41a-b81ddff32e31"
      ]
     },
-    "5a9d6f2c-6566-4214-bb61-a79c9ae92579": {
+    "6fac26ed-3530-4202-bafb-0593b0299548": {
      "title": "Komfort",
-     "id": "5a9d6f2c-6566-4214-bb61-a79c9ae92579",
+     "id": "6fac26ed-3530-4202-bafb-0593b0299548",
      "references": [
       "9beeb8d1-3b27-45da-bc02-22c0229ea944",
       "08172722-aed0-4707-a9bd-65f3f562b753",
       "ae880f1f-aa68-4a6b-ba73-c92e5f6fe9a2",
-      "4b47fc4d-695a-4708-a79e-2f4c46fb4ccc"
+      "4b47fc4d-695a-4708-a79e-2f4c46fb4ccc",
+      "58e24462-e9a7-4bd8-9a23-740c6a2f5541"
      ]
     },
-    "1ae0452d-4755-4092-a8e8-fb093546a886": {
-     "title": "Vægt og pasform",
-     "id": "1ae0452d-4755-4092-a8e8-fb093546a886",
+    "f257a59b-eb08-4c45-a3b0-4660f2850546": {
+     "title": "Konstruktion og vægt",
+     "id": "f257a59b-eb08-4c45-a3b0-4660f2850546",
      "references": [
       "6eea646b-c382-4346-91c4-57fd049eba80",
+      "9beeb8d1-3b27-45da-bc02-22c0229ea944",
       "08172722-aed0-4707-a9bd-65f3f562b753",
       "58e24462-e9a7-4bd8-9a23-740c6a2f5541"
      ]
     }
    },
-   "rating": 4.81818181818182,
-   "count": 22,
+   "rating": 4.82608695652174,
+   "count": 23,
    "reviewCount": 10,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 18
+    "5": 19
    }
   },
   "brandName": "Audeze",

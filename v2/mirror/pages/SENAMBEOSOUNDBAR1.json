@@ -191,7 +191,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 17,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -310,59 +310,81 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENNHEISER Ambeo Max leverer varm, kraftfuld og medrivende lyd til film og musik med et usædvanligt bredt lydbillede og overbevisende virtuelle surroundeffekter. Bassen er som regel kraftig nok uden subwoofer, men lyttere, der ønsker dyb biografbas, tilføjer ofte en subwoofer. Opsætningen er enkel, og byggekvaliteten er fremragende, mens lejlighedsvise forbindelses-, opstarts- og fjernbetjeningsproblemer er de største ulemper.",
+   "summary": "Sennheiser Ambeo Max leverer varm, slagkraftig og detaljeret lyd med et usædvanligt bredt og omsluttende lydbillede for en enkelt soundbar. Film får overbevisende Dolby Atmos- og virtuelle surroundeffekter, mens musik lyder kraftfuld og rummelig, selv om flere lyttere tilføjer en subwoofer for dybere bas. Opsætningen er generelt enkel, og designet med én enhed erstatter effektivt større anlæg, men forbindelsesproblemer, begrænset lyd bagfra og enkelte mangler i betjening og software dæmper den ellers meget begejstrede vurdering.",
    "headlines": {
-    "powerful, immersive sound for films and music": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent lyden som usædvanligt klar, kraftfuld og velegnet til både film og musik.",
-     "simpleTitle": "Kraftfuld, medrivende lyd til film og musik",
+    "powerful, immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en usædvanligt klar, kraftfuld og detaljeret lyd, der kan erstatte større højttalersystemer.",
+     "simpleTitle": "Kraftfuld, omsluttende lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "56071997-879c-4ff7-b386-5dd6f832919a"
+     "key": "sound-quality",
+     "groupId": "0e52d3e5-3e47-4b00-b21f-a345321ab285"
     },
-    "convincing virtual surround and Atmos effects": {
-     "sentimentAnalysis": "Flere anmeldelser roser den rummelige, omsluttende gengivelse og de stærke Atmos-effekter trods opsætningen med kun en soundbar.",
-     "simpleTitle": "Overbevisende virtuel surround- og Atmos-lyd",
+    "convincing virtual surround": {
+     "sentimentAnalysis": "Ambeo-behandlingen skaber en bred, rumfyldende og overbevisende surroundeffekt trods manglende baghøjttalere.",
+     "simpleTitle": "Overbevisende virtuel surroundlyd",
      "bias": "positive",
      "key": "surround",
-     "groupId": "8370197d-c391-48e7-b29c-a14ae6846ab3"
+     "groupId": "cba28520-e1a6-46d5-8d09-b03de03abda1"
     },
-    "deepest bass often benefits from a subwoofer": {
-     "sentimentAnalysis": "Flere lyttere finder bunden utilstrækkelig til krævende musik eller film og tilføjer en subwoofer for mere dybde.",
-     "simpleTitle": "Den dybeste bas får ofte hjælp af en subwoofer",
+    "deep bass may need a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser finder lyden fremragende, men vurderer, at en separat subwoofer er nødvendig eller ønskværdig for virkelig dyb og kraftig bas.",
+     "simpleTitle": "Dyb bas kan kræve en subwoofer",
      "bias": "negative",
      "key": "bass",
-     "groupId": "909b0226-6c95-437f-8b7b-bf43092a7f3a"
+     "groupId": "32690b7c-3b1d-49e1-941e-a89509df41ff"
     },
-    "startup and connection problems occur occasionally": {
-     "sentimentAnalysis": "En tilbagevendende kritik fra enkelte anmeldere handler om mislykket opstart samt Wi-Fi- eller TV-forbindelser, der lejlighedsvis kræver en genstart ved at tage strømmen fra enheden.",
-     "simpleTitle": "Lejlighedsvise opstarts- og forbindelsesproblemer",
+    "recurring startup and connection problems": {
+     "sentimentAnalysis": "Flere anmeldelser rapporterer om lejlighedsvise start-, tv- eller netværksforbindelsesfejl, som nogle gange kræver en strømafbrydelse.",
+     "simpleTitle": "Gentagne start- og forbindelsesproblemer",
      "bias": "negative",
      "key": "connectivity",
-     "groupId": "2f0dbbe2-6b8b-44ae-a5bf-1837d9041d51"
+     "groupId": "858f85aa-df35-4802-8fdc-49ff4cf5bd95"
+    },
+    "rear-channel immersion is limited": {
+     "sentimentAnalysis": "Nogle anmeldelser finder den virtuelle surroundlyd mindre overbevisende end systemer med separate baghøjttalere, og én anmeldelse oplever kun lidt biograffornemmelse.",
+     "simpleTitle": "Begrænset omslutning bagfra",
+     "bias": "negative",
+     "key": "surround",
+     "groupId": "cba28520-e1a6-46d5-8d09-b03de03abda1"
+    },
+    "easy microphone setup": {
+     "sentimentAnalysis": "Rumskalibrering med den medfølgende mikrofon beskrives generelt som hurtig og nem, og god service løste et defekt mikrofonproblem.",
+     "simpleTitle": "Nem opsætning med mikrofon",
+     "bias": "positive",
+     "key": "setup",
+     "groupId": "9998cef4-c019-460b-befc-6bb84fc03e8f"
     }
    },
    "grouping": {
-    "56071997-879c-4ff7-b386-5dd6f832919a": {
+    "0e52d3e5-3e47-4b00-b21f-a345321ab285": {
      "title": "Lydkvalitet",
-     "id": "56071997-879c-4ff7-b386-5dd6f832919a",
+     "id": "0e52d3e5-3e47-4b00-b21f-a345321ab285",
      "references": [
       "5e1487db-4c6a-455d-a7eb-e1af5e334c1a",
       "61abac46-d493-49f2-be3e-ed0a6ee95a1e",
+      "5dd0dc2c-7ba7-4be5-a43f-6442e4b58f55",
       "315245d8-1069-4ebe-b9ec-91cbe05daf8e",
+      "ea451c48-086e-442a-9e0a-a6fdbf1d1087",
       "5c4ec1c4-c852-4a38-9c85-6f835596fb08",
       "114cb387-242c-4791-9c7d-a6aedd5769ca",
       "de4f233f-5e52-4a62-b683-91410192adcc",
       "2651a9e0-9cc7-40da-83f8-619eacf81478",
+      "3035f5aa-328c-4bac-bc5d-f726333df9ee",
       "f807b160-7ff2-4ddf-b0e4-886ec82e9dc1",
       "e1389f87-2bd8-47d6-be88-64347c4f753a",
-      "16ef3d37-0531-47ce-947b-81523bb1a82",
       "31ce5e2e-fa25-4159-aeed-29bee4f4f0f8",
+      "bdc1c49f-340b-499c-9bd8-94116ebac56e",
+      "16ef3d37-0531-47ce-947b-81523bb1a82",
+      "3bf5a51c-0b6d-42fe-b40d-2077b8ff3ac5",
+      "218b5b5e-6064-46df-8872-279943b6680a",
+      "6dc7622b-56bf-48f0-b303-b7c222ff72da",
       "d337cdd0-a072-41f2-8d17-71347f8f8baf",
-      "0f3c73f5-6436-42e0-b136-b8deba9ffe8d",
       "427ad54c-26e2-4fd0-941d-54bd1f269e30",
+      "0f3c73f5-6436-42e0-b136-b8deba9ffe8d",
+      "e9475bfa-c5bb-406b-b463-c4c02c4f4f65",
       "58fd92fc-196e-4ccb-abee-ac4cfad66d44",
       "83007ba7-f254-4fff-9cf2-37fa87bf3099",
-      "107c0c2e-efa7-4a9d-898d-c45466500ebf",
+      "c2bfb1f2-f83c-49ad-8765-3e314aab768f",
       "e05e77cf-0f07-436d-942d-4fb4a20d6d03",
       "0735f392-24f0-44d3-a083-edce7e98c608",
       "f0dd4f64-68de-493b-8a0f-7a48928aab90",
@@ -373,6 +395,7 @@
       "3e420fc3-6e1a-44a9-a196-128209be0530",
       "89428d0c-fa33-4850-b41a-7175b1886068",
       "f153b8a8-c08d-414c-a5f2-9641e55380f7",
+      "5cf737ad-c7e6-4dd9-89cd-eaf912c93d7d",
       "703477d0-db48-4a03-b879-9a7001c29e6b",
       "1d325a27-5aa1-416b-a0fe-a76cbbd94bc3",
       "29ea686e-ab08-4627-b918-76ea533318d0",
@@ -381,70 +404,79 @@
       "cd4c70b9-14ee-4af2-b78c-2db3e4b6c68d"
      ]
     },
-    "8370197d-c391-48e7-b29c-a14ae6846ab3": {
-     "title": "Surround- og rumklang",
-     "id": "8370197d-c391-48e7-b29c-a14ae6846ab3",
+    "858f85aa-df35-4802-8fdc-49ff4cf5bd95": {
+     "title": "Tilslutning",
+     "id": "858f85aa-df35-4802-8fdc-49ff4cf5bd95",
      "references": [
-      "de4f233f-5e52-4a62-b683-91410192adcc",
-      "3035f5aa-328c-4bac-bc5d-f726333df9ee",
-      "f807b160-7ff2-4ddf-b0e4-886ec82e9dc1",
-      "1e87a9a1-0af1-4122-ab4e-f5724d7abe85",
-      "ff320a66-9f6d-44ff-9bcd-a15d650e7a6a",
-      "31ce5e2e-fa25-4159-aeed-29bee4f4f0f8",
-      "bdc1c49f-340b-499c-9bd8-94116ebac56e",
-      "16ef3d37-0531-47ce-947b-81523bb1a82",
-      "c774acd2-0eaf-4bc9-a85a-6de916461297",
-      "218b5b5e-6064-46df-8872-279943b6680a",
-      "d337cdd0-a072-41f2-8d17-71347f8f8baf",
-      "0f3c73f5-6436-42e0-b136-b8deba9ffe8d",
-      "58fd92fc-196e-4ccb-abee-ac4cfad66d44",
-      "89428d0c-fa33-4850-b41a-7175b1886068"
-     ]
-    },
-    "909b0226-6c95-437f-8b7b-bf43092a7f3a": {
-     "title": "Bas og subwoofer",
-     "id": "909b0226-6c95-437f-8b7b-bf43092a7f3a",
-     "references": [
-      "b3f15453-821c-4852-9450-dd0f948f68df",
-      "9952bc9d-8f43-476b-9dc0-d243c973d4fe",
-      "1e87a9a1-0af1-4122-ab4e-f5724d7abe85",
-      "ff320a66-9f6d-44ff-9bcd-a15d650e7a6a",
-      "36070bad-2d6a-417f-af39-6a6c2db05aa0",
-      "b2294996-21f7-468e-ae18-11ca5bb1432a",
-      "6dc7622b-56bf-48f0-b303-b7c222ff72da",
-      "83007ba7-f254-4fff-9cf2-37fa87bf3099",
-      "3e420fc3-6e1a-44a9-a196-128209be0530",
-      "89428d0c-fa33-4850-b41a-7175b1886068",
-      "e979ad1e-1df0-43cf-8af8-7522e1064c95",
-      "29ea686e-ab08-4627-b918-76ea533318d0"
-     ]
-    },
-    "2f0dbbe2-6b8b-44ae-a5bf-1837d9041d51": {
-     "title": "Tilslutning og software",
-     "id": "2f0dbbe2-6b8b-44ae-a5bf-1837d9041d51",
-     "references": [
-      "e1389f87-2bd8-47d6-be88-64347c4f753a",
       "1e87a9a1-0af1-4122-ab4e-f5724d7abe85",
       "36070bad-2d6a-417f-af39-6a6c2db05aa0",
       "e9475bfa-c5bb-406b-b463-c4c02c4f4f65",
-      "3bf5a51c-0b6d-42fe-b40d-2077b8ff3ac5",
-      "107c0c2e-efa7-4a9d-898d-c45466500ebf",
-      "6ac889e3-7903-41a6-9065-fd52e12dc984",
       "703477d0-db48-4a03-b879-9a7001c29e6b",
       "f8ae61f6-3eeb-4a02-afb4-39dfaa5ec463",
+      "6ac889e3-7903-41a6-9065-fd52e12dc984",
+      "c774acd2-0eaf-4bc9-a85a-6de916461297",
+      "3bf5a51c-0b6d-42fe-b40d-2077b8ff3ac5",
+      "29ea686e-ab08-4627-b918-76ea533318d0",
+      "e979ad1e-1df0-43cf-8af8-7522e1064c95",
+      "107c0c2e-efa7-4a9d-898d-c45466500ebf"
+     ]
+    },
+    "cba28520-e1a6-46d5-8d09-b03de03abda1": {
+     "title": "Surroundlyd",
+     "id": "cba28520-e1a6-46d5-8d09-b03de03abda1",
+     "references": [
+      "3035f5aa-328c-4bac-bc5d-f726333df9ee",
+      "f807b160-7ff2-4ddf-b0e4-886ec82e9dc1",
+      "1e87a9a1-0af1-4122-ab4e-f5724d7abe85",
+      "bdc1c49f-340b-499c-9bd8-94116ebac56e",
+      "16ef3d37-0531-47ce-947b-81523bb1a82",
+      "c774acd2-0eaf-4bc9-a85a-6de916461297",
+      "58fd92fc-196e-4ccb-abee-ac4cfad66d44",
+      "89428d0c-fa33-4850-b41a-7175b1886068",
+      "0f3c73f5-6436-42e0-b136-b8deba9ffe8d",
+      "427ad54c-26e2-4fd0-941d-54bd1f269e30",
+      "d337cdd0-a072-41f2-8d17-71347f8f8baf"
+     ]
+    },
+    "32690b7c-3b1d-49e1-941e-a89509df41ff": {
+     "title": "Bas",
+     "id": "32690b7c-3b1d-49e1-941e-a89509df41ff",
+     "references": [
+      "b3f15453-821c-4852-9450-dd0f948f68df",
+      "9952bc9d-8f43-476b-9dc0-d243c973d4fe",
+      "ff320a66-9f6d-44ff-9bcd-a15d650e7a6a",
+      "36070bad-2d6a-417f-af39-6a6c2db05aa0",
+      "83007ba7-f254-4fff-9cf2-37fa87bf3099",
+      "89428d0c-fa33-4850-b41a-7175b1886068",
+      "3e420fc3-6e1a-44a9-a196-128209be0530",
+      "29ea686e-ab08-4627-b918-76ea533318d0",
+      "e979ad1e-1df0-43cf-8af8-7522e1064c95"
+     ]
+    },
+    "9998cef4-c019-460b-befc-6bb84fc03e8f": {
+     "title": "Opsætning og service",
+     "id": "9998cef4-c019-460b-befc-6bb84fc03e8f",
+     "references": [
+      "5e1487db-4c6a-455d-a7eb-e1af5e334c1a",
+      "e1389f87-2bd8-47d6-be88-64347c4f753a",
+      "b2294996-21f7-468e-ae18-11ca5bb1432a",
+      "3bf5a51c-0b6d-42fe-b40d-2077b8ff3ac5",
+      "58fd92fc-196e-4ccb-abee-ac4cfad66d44",
+      "76fefbff-7349-4de9-98f4-c2e9541005f5",
+      "5837bcc9-3cf0-47f1-97f3-c56291ff6457",
       "e9475bfa-c5bb-406b-b463-c4c02c4f4f65"
      ]
     }
    },
-   "rating": 4.7,
-   "count": 100,
-   "reviewCount": 61,
+   "rating": 4.7029702970297,
+   "count": 101,
+   "reviewCount": 62,
    "distribution": {
     "1": 2,
     "2": 1,
     "3": 3,
     "4": 13,
-    "5": 81
+    "5": 82
    }
   },
   "brandName": "Sennheiser",

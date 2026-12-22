@@ -25,7 +25,7 @@
    "1d01d851-2134-461f-99a8-d7d653b84b8a",
    "b4f0a087-55c0-4d51-9ee4-c9b3e4432fee"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 56307,
@@ -36,8 +36,8 @@
    "productCodes": [
     "ESSTVBSLIM18X",
     "ESSTVBMICROGAP09X",
-    "VOGTVM3215X",
-    "ESSBASICWMSFLATX"
+    "ESSBASICWMSFLATX",
+    "VOGTVM3215X"
    ],
    "isOutlet": "false"
   },
@@ -103,18 +103,11 @@
    "url": "/tilbehor/tv-tilbehor/",
    "id": 69792
   },
-  "stockItemAlternative": {
-   "save": "100,-",
-   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=ARGWMMFLAT1",
-   "availableQuantity": 1,
-   "lowestPrice": "199,-"
-  },
   "variants": [
    {
     "id": 51150,
     "displayName": "Hvid",
     "condition": "NewNeverUsedAndNotOpened",
-    "sellableOnWeb": true,
     "productCode": "ARGWMMFLAT1WH",
     "ean": "5706957011414",
     "priceDetails": {
@@ -160,12 +153,11 @@
      "productCode": "ARGWMMFLAT1WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -216,57 +208,52 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et elegant og stabilt vægbeslag giver en ren og velafbalanceret opsætning med stærk værdi og en imponerende, vægnær finish. Monteringen er generelt enkel, hurtig og sikker, mens den praktiske kabeladgang gør løsningen endnu mere anvendelig. Den brede kompatibilitet og det slanke design gør beslaget til et fremragende valg, selv om justering eller ophængning lejlighedsvis kan være vanskelig.",
+   "summary": "ARGWMMFLAT1 roses bredt som et prisbilligt, robust og nemt monterbart TV-vægbeslag, der holder skærmen tæt på væggen. Det slanke og diskrete design giver et rent udtryk, mens kabeladgang og bred kompatibilitet med medfølgende beslagdele giver ekstra praktisk værdi. Enkelte anmeldelser nævner vanskelig nivellering eller ophængning, manglende tilt og et ønske om en endnu fladere profil, men samlet set leverer produktet en varm, punchy og immersiv oplevelse i TV-opsætningen.",
    "headlines": {
     "easy installation": {
-     "sentimentAnalysis": "Beslaget beskrives gentagne gange som enkelt, hurtigt og praktisk at montere.",
+     "sentimentAnalysis": "Beslaget beskrives gentagne gange som hurtigt, enkelt og nemt at montere.",
      "simpleTitle": "Nem montering",
      "bias": "positive",
      "key": "easy_installation",
-     "groupId": "94ff8344-7512-469b-8f3b-4c77481269b4"
+     "groupId": "d76b1077-64ad-4bb0-b0a2-784eda717b26"
     },
-    "close-to-wall profile": {
-     "sentimentAnalysis": "Den slanke konstruktion holder tv'et flot tæt på væggen.",
-     "simpleTitle": "Vægnær profil",
+    "slim, wall-hugging design": {
+     "sentimentAnalysis": "Den lave profil holder TV’et tæt på væggen og giver et diskret udtryk.",
+     "simpleTitle": "Slankt design tæt på væggen",
      "bias": "positive",
-     "key": "close_to_wall",
-     "groupId": "88e02f14-54db-4ae2-b752-703b89d962bd"
+     "key": "slim_design",
+     "groupId": "f28a5de5-6c85-4db8-bcad-3e320467d99d"
     },
-    "convenient cable access": {
-     "sentimentAnalysis": "Designet giver praktisk adgang til kablerne bag tv'et.",
-     "simpleTitle": "Praktisk kabeladgang",
+    "good cable access": {
+     "sentimentAnalysis": "Designet gør det nemmere at tilslutte og få adgang til kabler bag TV’et.",
+     "simpleTitle": "God kabeladgang",
      "bias": "positive",
-     "key": "convenient_cables",
-     "groupId": "e1b30545-04c5-4842-b9f8-c0a93d05bcc3"
+     "key": "cable_access",
+     "groupId": "d76b1077-64ad-4bb0-b0a2-784eda717b26"
     },
-    "solid and reliable construction": {
-     "sentimentAnalysis": "Beslaget roses for at være stabilt, solidt og pålideligt i brug.",
-     "simpleTitle": "Solid og pålidelig konstruktion",
-     "bias": "positive",
-     "key": "solid_construction",
-     "groupId": "9f39959c-4726-4d46-90c0-728b4b50984e"
-    },
-    "good value for money": {
-     "sentimentAnalysis": "Produktet vurderes som prisbilligt og passende prissat i forhold til kvaliteten.",
-     "simpleTitle": "God værdi for pengene",
-     "bias": "positive",
-     "key": "good_value",
-     "groupId": "67fab3a7-41c4-4ab3-9319-26296dd7e350"
+    "some mounting frustrations": {
+     "sentimentAnalysis": "Nogle brugere finder det svært at nivellere eller hænge TV’et op, og en anmeldelse nævner også manglende tilt og låsemekanisme.",
+     "simpleTitle": "Visse monteringsproblemer",
+     "bias": "negative",
+     "key": "mounting_limitations",
+     "groupId": "d76b1077-64ad-4bb0-b0a2-784eda717b26"
     }
    },
    "grouping": {
-    "94ff8344-7512-469b-8f3b-4c77481269b4": {
+    "d76b1077-64ad-4bb0-b0a2-784eda717b26": {
      "title": "Montering",
-     "id": "94ff8344-7512-469b-8f3b-4c77481269b4",
+     "id": "d76b1077-64ad-4bb0-b0a2-784eda717b26",
      "references": [
       "41eff209-66df-48da-bb19-aa6d22837be7",
       "ea5267f6-7917-4cc4-8c83-90dd3fc3cb5e",
       "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
       "a4f56404-50ef-42f2-a1ba-2f9f3ca49968",
+      "cd742e3d-8db4-4903-9cb7-b68e66f9156b",
       "1acc86d4-726e-491e-8c58-7cd34affa731",
       "340238aa-d94b-41d7-8faa-c9057d998c54",
       "f48015dd-af73-4af3-b206-da46d9fba823",
       "26220b1f-a351-4094-8cbf-26a5d76fc212",
+      "dfe2e273-e06e-48da-99e3-228abccb7bda",
       "a6882e37-1b75-4a14-b1c4-6cc2b35b23a9",
       "a42c4c08-6405-4957-97e2-c3561d7ff815",
       "107dcafb-02a8-4c27-828c-b2707379be34",
@@ -277,9 +264,9 @@
       "fb7f4e26-0608-4dba-98ce-686bf86e5f5c"
      ]
     },
-    "88e02f14-54db-4ae2-b752-703b89d962bd": {
-     "title": "Slankt design",
-     "id": "88e02f14-54db-4ae2-b752-703b89d962bd",
+    "f28a5de5-6c85-4db8-bcad-3e320467d99d": {
+     "title": "Design og profil",
+     "id": "f28a5de5-6c85-4db8-bcad-3e320467d99d",
      "references": [
       "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
       "a4f56404-50ef-42f2-a1ba-2f9f3ca49968",
@@ -287,32 +274,6 @@
       "aa0f6604-ff14-42d7-8e65-906fc4df0408",
       "96be6220-0f3f-4749-a251-5dcebd6d13e2",
       "5ccd0c8f-bacb-4e68-900c-1c85f81cce40"
-     ]
-    },
-    "9f39959c-4726-4d46-90c0-728b4b50984e": {
-     "title": "Kvalitet og stabilitet",
-     "id": "9f39959c-4726-4d46-90c0-728b4b50984e",
-     "references": [
-      "62226a02-e4f5-4916-a59b-959c55c37ee0",
-      "cd742e3d-8db4-4903-9cb7-b68e66f9156b",
-      "f2984f59-88e3-40c4-bd32-d0bb71aeb911",
-      "0fcb5979-4fdf-479c-b57e-2c7cfd89f566"
-     ]
-    },
-    "e1b30545-04c5-4842-b9f8-c0a93d05bcc3": {
-     "title": "Kabeladgang",
-     "id": "e1b30545-04c5-4842-b9f8-c0a93d05bcc3",
-     "references": [
-      "c2e7b7fd-b9ee-4104-9a7b-96dd3e8d3497",
-      "dfe2e273-e06e-48da-99e3-228abccb7bda"
-     ]
-    },
-    "67fab3a7-41c4-4ab3-9319-26296dd7e350": {
-     "title": "Pris og værdi",
-     "id": "67fab3a7-41c4-4ab3-9319-26296dd7e350",
-     "references": [
-      "41eff209-66df-48da-bb19-aa6d22837be7",
-      "f2984f59-88e3-40c4-bd32-d0bb71aeb911"
      ]
     }
    },
