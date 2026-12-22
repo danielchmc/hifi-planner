@@ -22,6 +22,7 @@
   "spec": {
    "Bluetooth": "Ja",
    "Bluetooth version": "5.3",
+   "Lydudgang": "Optisk",
    "Total HDMI Inputs": "4x",
    "HDMI": "2.1",
    "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), Variable Refresh Rate, HFR (High Frame Rate (4K/120)",
@@ -90,6 +91,16 @@
   },
   "techSpecs": [
    {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "Optisk"
+     }
+    ]
+   },
+   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -109,7 +120,7 @@
   "stockItemAlternative": {
    "save": "5.000,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SAMTQS90H",
-   "availableQuantity": 2,
+   "availableQuantity": 3,
    "lowestPrice": "11.999,-"
   },
   "variants": [
@@ -339,7 +350,7 @@
      "description": "På lager. Levering om 2–5 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 18,
+     "availableQuantity": 12,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -642,7 +653,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 19,
+     "availableQuantity": 15,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -736,8 +747,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 16999,
-     "unitPriceBefore": 8888
+     "unitPrice": 16999
     },
     "techSpecs": [
      {
@@ -945,12 +955,10 @@
      "productCode": "SAMTQ55S90H"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 5–6 hverdage",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 24,
-     "availableQuantity": 9,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -1041,8 +1049,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 18999,
-     "unitPriceBefore": 11999
+     "unitPrice": 18999
     },
     "techSpecs": [
      {
@@ -1238,7 +1245,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 27,
+     "availableQuantity": 43,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1331,8 +1338,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 24999,
-     "unitPriceBefore": 14999
+     "unitPrice": 24999
     },
     "techSpecs": [
      {
@@ -1528,7 +1534,7 @@
      "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 32,
+     "availableQuantity": 53,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -1620,8 +1626,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 36999,
-     "unitPriceBefore": 19990
+     "unitPrice": 36999
     },
     "techSpecs": [
      {
@@ -1817,7 +1822,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 4,
+     "availableQuantity": 10,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1902,15 +1907,53 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.76923076923077,
-   "count": 13,
-   "reviewCount": 4,
+   "summary": "TV'et leverer et levende, naturligt og medrivende billede, der lever op til forventningerne, med særligt effektiv antirefleksbehandling og bedre synlighed på skærmen. Vejledning og kundeservice er venlig og hjælpsom, så valg og opsætning bliver enkelt. Lyden er samlet set acceptabel, selv om de indbyggede højttalere kan virke svagere end på et ældre TV, hvilket gør en soundbar til et godt supplement.",
+   "headlines": {
+    "vivid, natural picture": {
+     "sentimentAnalysis": "Billedet roses konsekvent for at være flot og naturligt, hvilket gør visningen særligt behagelig.",
+     "simpleTitle": "Levende, naturligt billede",
+     "bias": "positive",
+     "key": "picture-quality",
+     "groupId": "f3136b27-df59-4412-a529-3da840f8288a"
+    },
+    "helpful, reassuring guidance": {
+     "sentimentAnalysis": "Kundeservice og produktvejledning skaber tryghed og hjælper med at vælge det rigtige TV.",
+     "simpleTitle": "Hjælpsom og tryg vejledning",
+     "bias": "positive",
+     "key": "service-guidance",
+     "groupId": "4af0a771-673b-451f-8cf7-851db58345bb"
+    }
+   },
+   "grouping": {
+    "f3136b27-df59-4412-a529-3da840f8288a": {
+     "title": "Billedkvalitet",
+     "id": "f3136b27-df59-4412-a529-3da840f8288a",
+     "references": [
+      "a41acb9f-956a-4637-8f54-b07b6aae817c",
+      "2295478d-649e-4a38-a911-c5278ca82e1a",
+      "2f3b7737-2c9e-4f1c-96db-dbba116cbdba",
+      "08b2a500-50ac-4a8e-b32a-63571ef0295e"
+     ]
+    },
+    "4af0a771-673b-451f-8cf7-851db58345bb": {
+     "title": "Service og vejledning",
+     "id": "4af0a771-673b-451f-8cf7-851db58345bb",
+     "references": [
+      "30eec29a-abf1-46f6-a307-0245210425ad",
+      "2f3b7737-2c9e-4f1c-96db-dbba116cbdba",
+      "1d6f37c8-db0d-437a-b24d-4504d39731f9"
+     ]
+    }
+   },
+   "rating": 4.82352941176471,
+   "count": 17,
+   "reviewCount": 6,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 10
+    "5": 14
    }
   },
   "brandName": "Samsung",

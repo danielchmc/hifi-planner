@@ -30,7 +30,7 @@
    "aa5892bd-1161-45dc-a303-79d3f81557d8",
    "82876ee4-dfcc-4f5e-9949-c7de663ef7fd"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 285213,
@@ -315,12 +315,10 @@
      "productCode": "SAMTU43M72H"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 11,
-     "availableQuantity": 2,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -605,12 +603,10 @@
      "productCode": "SAMTU50M72H"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 2–5 hverdage",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 11,
-     "availableQuantity": 5,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -904,7 +900,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 31,
+     "availableQuantity": 27,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1195,7 +1191,7 @@
      "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 6,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -1763,7 +1759,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 22,
+     "availableQuantity": 21,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [

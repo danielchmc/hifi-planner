@@ -22,6 +22,7 @@
   "spec": {
    "Bluetooth": "Ja",
    "Bluetooth version": "5.3",
+   "Lydudgang": "Optisk",
    "Total HDMI Inputs": "4x",
    "HDMI": "2.1",
    "HDMI 2.1 funktioner": "Variable Refresh Rate, Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120)",
@@ -90,6 +91,16 @@
   },
   "techSpecs": [
    {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "Optisk"
+     }
+    ]
+   },
+   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -106,6 +117,12 @@
    "url": "/tv/tv/oled/",
    "id": 79467
   },
+  "stockItemAlternative": {
+   "save": "5.000,-",
+   "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SAMTQS95H",
+   "availableQuantity": 1,
+   "lowestPrice": "14.999,-"
+  },
   "variants": [
    {
     "id": 285254,
@@ -121,8 +138,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 14999,
-     "unitPriceBefore": 10666
+     "unitPrice": 14999
     },
     "techSpecs": [
      {
@@ -406,8 +422,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 19999,
-     "unitPriceBefore": 12666
+     "unitPrice": 19999
     },
     "techSpecs": [
      {
@@ -705,8 +720,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 26999,
-     "unitPriceBefore": 14666
+     "unitPrice": 26999
     },
     "techSpecs": [
      {
@@ -918,7 +932,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 33,
+     "availableQuantity": 63,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1005,8 +1019,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 32999,
-     "unitPriceBefore": 19333
+     "unitPrice": 32999
     },
     "techSpecs": [
      {
@@ -1202,7 +1215,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 20,
+     "availableQuantity": 17,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1281,54 +1294,76 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SAMTQS95H leverer en enestående TV-oplevelse med et skarpt, naturligt og detaljeret billede, dyb sort, levende farver og høj lysstyrke. Det slanke, moderne design ser fremragende ud på væggen og understøtter den førsteklasses billedkvalitet. Billedkvaliteten er samlet set fremragende, mens det uoverskuelige system og den svage indbyggede lyd er tydelige ulemper i nogle opsætninger.",
+   "summary": "SAMTQS95H leverer et fremragende, skarpt og medrivende billede med naturlige farver, dyb sort, høj lysstyrke og brede betragtningsvinkler. Det slanke, moderne design ser især elegant ud på væggen. Helhedsoplevelsen er meget imponerende, selv om systemet kan virke forvirrende, og den indbyggede lyd ikke er en styrke.",
    "headlines": {
-    "outstanding picture quality": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver konsekvent billedet som usædvanligt skarpt, naturligt, detaljeret og imponerende.",
-     "simpleTitle": "Fremragende billedkvalitet",
+    "sharp, vivid and immersive picture": {
+     "sentimentAnalysis": "Billedet roses konsekvent for enestående skarphed, naturlige farver og en medrivende seeroplevelse.",
+     "simpleTitle": "Skarpt, levende og medrivende billede",
      "bias": "positive",
-     "key": "picture-quality",
-     "groupId": "5f693d66-4a45-4784-9beb-5763fb647f84"
+     "key": "picture",
+     "groupId": "65a0fc49-951c-47f2-bfc5-7e255cd8cff6"
     },
-    "slim, modern wall-friendly design": {
-     "sentimentAnalysis": "Det slanke og moderne udseende vurderes som særligt attraktivt ved vægmontering.",
-     "simpleTitle": "Slankt, moderne design til vægmontering",
+    "slim, modern design suits wall mounting": {
+     "sentimentAnalysis": "Det slanke, moderne udseende værdsættes gentagne gange, især ved vægmontering.",
+     "simpleTitle": "Slankt, moderne design egner sig til vægmontering",
      "bias": "positive",
-     "key": "design-mounting",
-     "groupId": "1552a299-2d64-4581-a975-0da01d873044"
+     "key": "design",
+     "groupId": "344804fc-4782-46d8-9fa1-e1fab165fb11"
+    },
+    "strong brightness, deep blacks and wide viewing angles": {
+     "sentimentAnalysis": "Den høje QD-forstærkede lysstyrke, det perfekte sortniveau og gode billedoplevelse fra forskellige vinkler fremhæves.",
+     "simpleTitle": "Høj lysstyrke, dyb sort og brede betragtningsvinkler",
+     "bias": "positive",
+     "key": "picture",
+     "groupId": "65a0fc49-951c-47f2-bfc5-7e255cd8cff6"
+    },
+    "system setup and menus can feel confusing": {
+     "sentimentAnalysis": "Opsætningen og styresystemet beskrives som noget besværligt eller uoverskueligt trods det fremragende billede.",
+     "simpleTitle": "Systemopsætning og menuer kan virke forvirrende",
+     "bias": "negative",
+     "key": "usability",
+     "groupId": "7e5bd65f-7d97-4eab-99c7-93b29c279b8e"
     }
    },
    "grouping": {
-    "5f693d66-4a45-4784-9beb-5763fb647f84": {
+    "65a0fc49-951c-47f2-bfc5-7e255cd8cff6": {
      "title": "Billedkvalitet",
-     "id": "5f693d66-4a45-4784-9beb-5763fb647f84",
+     "id": "65a0fc49-951c-47f2-bfc5-7e255cd8cff6",
      "references": [
       "707b3eee-1640-4cd7-82b1-b4ac03f9d986",
       "ae65764e-9ead-4ef3-b6a3-ad570640d803",
       "77b39d8c-1318-4584-812f-c00422e0502d",
-      "d11e53ac-bd06-45ac-b9bb-1402fb73c2fa",
-      "9683035c-c5e8-46c5-a1bc-95bbcc83b71f"
+      "9683035c-c5e8-46c5-a1bc-95bbcc83b71f",
+      "e0ba469a-95f0-41f4-af0e-de53d8589307"
      ]
     },
-    "1552a299-2d64-4581-a975-0da01d873044": {
+    "344804fc-4782-46d8-9fa1-e1fab165fb11": {
      "title": "Design og vægmontering",
-     "id": "1552a299-2d64-4581-a975-0da01d873044",
+     "id": "344804fc-4782-46d8-9fa1-e1fab165fb11",
      "references": [
       "707b3eee-1640-4cd7-82b1-b4ac03f9d986",
       "ae65764e-9ead-4ef3-b6a3-ad570640d803",
       "77b39d8c-1318-4584-812f-c00422e0502d"
      ]
+    },
+    "7e5bd65f-7d97-4eab-99c7-93b29c279b8e": {
+     "title": "Brugervenlighed og smart-system",
+     "id": "7e5bd65f-7d97-4eab-99c7-93b29c279b8e",
+     "references": [
+      "d786d34b-83e7-4e29-89b1-eb3e8b3266a7",
+      "e0ba469a-95f0-41f4-af0e-de53d8589307"
+     ]
     }
    },
-   "rating": 4.75,
-   "count": 12,
-   "reviewCount": 6,
+   "rating": 4.73333333333333,
+   "count": 15,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 1,
-    "5": 10
+    "4": 2,
+    "5": 12
    }
   },
   "brandName": "Samsung",

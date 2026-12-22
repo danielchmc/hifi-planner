@@ -20,7 +20,7 @@
   "gallery": [
    "d1724f9c-946c-42c3-bf75-343b1fb4f24a"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 129355,
@@ -133,12 +133,11 @@
      "productCode": "AQYUKONIN0,5X"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager søndag den 17. januar",
+     "deliveryDate": "2027-01-17T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -289,11 +288,12 @@
      "productCode": "AQYUKONIN1,0X"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

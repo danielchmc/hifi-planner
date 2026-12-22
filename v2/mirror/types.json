@@ -246,9 +246,9 @@
    },
    "count": 30,
    "bundles": 0,
-   "outlet": 1,
-   "products": 29,
-   "inCatalogue": 29,
+   "outlet": 0,
+   "products": 30,
+   "inCatalogue": 30,
    "variantAxes": {
     "colorOptions": 30
    },
@@ -775,17 +775,17 @@
    ]
   },
   {
-   "type": "Møbeltilbehør",
+   "type": "Vægbeslag for Sonos",
    "keys": {
-    "FurnitureAccessories": 13
+    "WallBracketForSonos": 10
    },
    "cats": {
-    "Tilbehør > Møbel tilbehør": 13
+    "Tilbehør > Sonos tilbehør": 10
    },
    "count": 13,
    "bundles": 0,
-   "outlet": 0,
-   "products": 13,
+   "outlet": 4,
+   "products": 9,
    "inCatalogue": 0,
    "variantAxes": {
     "colorOptions": 13
@@ -805,25 +805,6 @@
    "bundles": 0,
    "outlet": 1,
    "products": 11,
-   "inCatalogue": 0,
-   "variantAxes": {
-    "colorOptions": 12
-   },
-   "mapped": null,
-   "hifiPlanner": []
-  },
-  {
-   "type": "Vægbeslag for Sonos",
-   "keys": {
-    "WallBracketForSonos": 9
-   },
-   "cats": {
-    "Tilbehør > Sonos tilbehør": 9
-   },
-   "count": 12,
-   "bundles": 0,
-   "outlet": 3,
-   "products": 9,
    "inCatalogue": 0,
    "variantAxes": {
     "colorOptions": 12
@@ -852,6 +833,25 @@
     "Passive Speakers",
     "On-Wall Speakers"
    ]
+  },
+  {
+   "type": "Møbeltilbehør",
+   "keys": {
+    "FurnitureAccessories": 11
+   },
+   "cats": {
+    "Tilbehør > Møbel tilbehør": 11
+   },
+   "count": 11,
+   "bundles": 0,
+   "outlet": 0,
+   "products": 11,
+   "inCatalogue": 0,
+   "variantAxes": {
+    "colorOptions": 11
+   },
+   "mapped": null,
+   "hifiPlanner": []
   },
   {
    "type": "Backbox",
@@ -1112,28 +1112,6 @@
    ]
   },
   {
-   "type": "Neo QLED TV",
-   "keys": {
-    "NeoQLED": 6
-   },
-   "cats": {
-    "TV > TV": 6
-   },
-   "count": 9,
-   "bundles": 0,
-   "outlet": 3,
-   "products": 6,
-   "inCatalogue": 6,
-   "variantAxes": {
-    "sizeSelector": 9
-   },
-   "mapped": "cats",
-   "hifiPlanner": [
-    "TV",
-    "QLED"
-   ]
-  },
-  {
    "type": "OLED TV",
    "keys": {
     "OLEDTV": 8
@@ -1253,6 +1231,28 @@
    "mapped": "cats",
    "hifiPlanner": [
     "Multi-Channel Amplifiers"
+   ]
+  },
+  {
+   "type": "Neo QLED TV",
+   "keys": {
+    "NeoQLED": 6
+   },
+   "cats": {
+    "TV > TV": 6
+   },
+   "count": 8,
+   "bundles": 0,
+   "outlet": 2,
+   "products": 6,
+   "inCatalogue": 6,
+   "variantAxes": {
+    "sizeSelector": 8
+   },
+   "mapped": "cats",
+   "hifiPlanner": [
+    "TV",
+    "QLED"
    ]
   },
   {

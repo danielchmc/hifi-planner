@@ -17,6 +17,7 @@
   "spec": {
    "Bluetooth": "Ja",
    "Bluetooth version": "5.3",
+   "Lydudgang": "Optisk",
    "Total HDMI Inputs": "4x",
    "HDMI": "2.1",
    "HDMI 2.1 funktioner": "Auto Game Mode (ALLM), HFR (High Frame Rate (4K/120)",
@@ -82,6 +83,16 @@
   },
   "techSpecs": [
    {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "Optisk"
+     }
+    ]
+   },
+   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -101,7 +112,7 @@
   "stockItemAlternative": {
    "save": "5.000,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SAMTQQN82H",
-   "availableQuantity": 1,
+   "availableQuantity": 2,
    "lowestPrice": "9.999,-"
   },
   "variants": [
@@ -120,8 +131,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 8999,
-     "unitPriceBefore": 4666
+     "unitPrice": 8999
     },
     "techSpecs": [
      {
@@ -317,12 +327,10 @@
      "productCode": "SAMTQ50QN82H"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 5–6 hverdage",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 9,
-     "availableQuantity": 1,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -402,8 +410,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 9999,
-     "unitPriceBefore": 5333
+     "unitPrice": 9999
     },
     "techSpecs": [
      {
@@ -603,7 +610,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 7,
+     "availableQuantity": 48,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -684,8 +691,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 10999,
-     "unitPriceBefore": 6666
+     "unitPrice": 10999
     },
     "techSpecs": [
      {
@@ -885,7 +891,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 18,
+     "availableQuantity": 34,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -966,8 +972,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 14999,
-     "unitPriceBefore": 8666
+     "unitPrice": 14999
     },
     "techSpecs": [
      {
@@ -1167,7 +1172,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 31,
+     "availableQuantity": 32,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1248,8 +1253,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 20999,
-     "unitPriceBefore": 9999
+     "unitPrice": 20999
     },
     "techSpecs": [
      {
@@ -1469,7 +1473,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 2,
+     "availableQuantity": 14,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1542,15 +1546,51 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.42857142857143,
-   "count": 7,
-   "reviewCount": 5,
+   "summary": "TV’et leverer en stærk og meget tilfredsstillende seeroplevelse med et klart billede og et imponerende potentiale efter kalibrering. Det føles som en fantastisk opgradering, mens Tizen-operativsystemet kan være lidt svært at navigere i. Professionel eller nemmere kalibreringshjælp ville gøre oplevelsen endnu bedre.",
+   "headlines": {
+    "highly satisfying upgrade": {
+     "sentimentAnalysis": "TV’et lever op til forventningerne, føles som en stor opgradering og giver høj samlet tilfredshed.",
+     "simpleTitle": "Meget tilfredsstillende opgradering",
+     "bias": "positive",
+     "key": "overall-experience",
+     "groupId": "49dcb9ea-df42-4a58-9438-786b68ad9d9b"
+    },
+    "clear picture with strong calibration potential": {
+     "sentimentAnalysis": "Billedet roses som godt og leverer især stærke resultater efter korrekt kalibrering.",
+     "simpleTitle": "Klart billede med stort kalibreringspotentiale",
+     "bias": "positive",
+     "key": "picture-quality",
+     "groupId": "d84966f5-8a06-4559-817f-93c92c809618"
+    }
+   },
+   "grouping": {
+    "49dcb9ea-df42-4a58-9438-786b68ad9d9b": {
+     "title": "Samlet oplevelse",
+     "id": "49dcb9ea-df42-4a58-9438-786b68ad9d9b",
+     "references": [
+      "79fa84e2-0948-4994-9501-be538ecc2064",
+      "f9e1d8ab-3b08-481d-b672-106c81c020b4",
+      "d946c0ad-f6b5-47e4-9ba5-7784d4dd3b3f"
+     ]
+    },
+    "d84966f5-8a06-4559-817f-93c92c809618": {
+     "title": "Billedkvalitet",
+     "id": "d84966f5-8a06-4559-817f-93c92c809618",
+     "references": [
+      "2b4dae63-e809-4431-aac1-2c538acf9a73",
+      "0ec20602-7090-4863-b3fa-67e4d3d7dae2"
+     ]
+    }
+   },
+   "rating": 4.55555555555556,
+   "count": 9,
+   "reviewCount": 6,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 3
+    "5": 5
    }
   },
   "brandName": "Samsung",

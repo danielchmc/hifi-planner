@@ -16,6 +16,7 @@
  "hp": {
   "spec": {
    "Bluetooth": "Ja (5.3)",
+   "Lydudgang": "Optisk",
    "HDMI": "2.1",
    "Antal HDMI 2.1 Indgange": "4x",
    "HDMI 2.1 funktioner": "Variable Refresh Rate, Auto Game Mode (ALLM)",
@@ -84,6 +85,16 @@
   },
   "techSpecs": [
    {
+    "index": 9,
+    "title": "Tilslutninger",
+    "content": [
+     {
+      "term": "Lydudgang",
+      "value": "Optisk"
+     }
+    ]
+   },
+   {
     "index": 125,
     "title": "Generelle egenskaber",
     "content": [
@@ -116,8 +127,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 169999,
-     "unitPriceBefore": 44990
+     "unitPrice": 169999
     },
     "techSpecs": [
      {
@@ -454,48 +464,41 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette TV får stor ros for et skarpt, levende og medrivende billede, fremragende sortniveau, god farvegengivelse og meget få refleksioner. Menuer og smartfunktioner er generelt velfungerende, selv om den nye brugerflade kan kræve tilvænning, og fjernbetjeningen ikke altid er intuitiv. Lydindtrykkene spænder fra fyldig lyd med god bas til en mere dåseagtig gengivelse, mens nem installation og god service styrker helhedsindtrykket.",
+   "summary": "SAMTQQN90F leverer et fremragende, skarpt 4K-billede med flotte farver, dyb sort og bemærkelsesværdigt få refleksioner, så film og sport føles medrivende selv i lyse rum. Menuer og smartfunktioner er generelt velfungerende og hurtige, selv om det nye system og fjernbetjeningen kan kræve tilvænning. Lydvurderingerne spænder fra kraftig bas til en dåseagtig lyd, mens installation og den samlede tilfredshed er meget positiv.",
    "headlines": {
     "sharp, vivid picture": {
-     "sentimentAnalysis": "Anmeldelserne roser billedet som skarpt, detaljeret og farverigt, især velegnet til stor skærm og sport.",
-     "simpleTitle": "Skarpt, levende billede",
+     "sentimentAnalysis": "Anmeldelserne roser billedet som skarpt, farverigt og af høj kvalitet samt særligt velegnet til sport.",
+     "simpleTitle": "Skarpt og levende billede",
      "bias": "positive",
-     "key": "picture",
-     "groupId": "1f850738-b88c-4181-8857-95fe654a37b0"
+     "key": "sharp_vivid_picture",
+     "groupId": "27df4a5c-15ed-4863-8fc6-4c57d83a2dae"
     },
-    "minimal reflections": {
-     "sentimentAnalysis": "Den matte skærm roses gentagne gange for at dæmpe refleksioner, også i stærkt sollys.",
-     "simpleTitle": "Minimale refleksioner",
+    "minimal screen glare": {
+     "sentimentAnalysis": "Den matte skærm håndterer refleksioner særdeles godt, også ved sollys og visning i lyse rum.",
+     "simpleTitle": "Minimalt skærmgenskin",
      "bias": "positive",
-     "key": "reflections",
-     "groupId": "b4a79a62-98a8-499c-9982-3a969b8abe26"
+     "key": "minimal_glare",
+     "groupId": "d4eeabdd-6e19-47cf-9635-74d8d71091b6"
     },
-    "menus are capable but take getting used to": {
-     "sentimentAnalysis": "Brugerfladen har mange funktioner og fungerer generelt godt, men det kan tage tid at lære det nye system og finde indstillinger.",
-     "simpleTitle": "Menuerne er gode, men kræver tilvænning",
-     "bias": "meh",
-     "key": "usability",
-     "groupId": "76356c82-6d47-43e0-88b3-fc81277516b7"
+    "interface takes time to learn": {
+     "sentimentAnalysis": "Fjernbetjeningen og den nye brugerflade opleves som lidt komplicerede og kræver mærkbar tilvænning.",
+     "simpleTitle": "Brugerfladen kræver tilvænning",
+     "bias": "negative",
+     "key": "interface_learning_curve",
+     "groupId": "1e721d2e-e49c-419f-8a41-e98d076d61b0"
     },
-    "easy-to-use menus": {
-     "sentimentAnalysis": "Nogle anmeldelser oplever menuerne som overskuelige og nemme at navigere i.",
-     "simpleTitle": "Brugervenlige menuer",
+    "menus are easy to navigate": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver menuerne som enkle, overskuelige og nemme at navigere i.",
+     "simpleTitle": "Menuerne er nemme at navigere i",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "76356c82-6d47-43e0-88b3-fc81277516b7"
-    },
-    "punchy built-in sound": {
-     "sentimentAnalysis": "De tilgængelige lydindtryk beskriver TV-lyden som overraskende fyldig med overbevisende bas og god dynamik.",
-     "simpleTitle": "Fyldig indbygget lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "50ae539e-3d1e-4fe7-b9b2-5d351398c4e6"
+     "key": "easy_menus",
+     "groupId": "1e721d2e-e49c-419f-8a41-e98d076d61b0"
     }
    },
    "grouping": {
-    "1f850738-b88c-4181-8857-95fe654a37b0": {
+    "27df4a5c-15ed-4863-8fc6-4c57d83a2dae": {
      "title": "Billedkvalitet",
-     "id": "1f850738-b88c-4181-8857-95fe654a37b0",
+     "id": "27df4a5c-15ed-4863-8fc6-4c57d83a2dae",
      "references": [
       "fc98544a-436a-47e9-83b8-d74cba95c17d",
       "8722da30-38d3-4e6c-981d-c2ced609b85a",
@@ -508,43 +511,32 @@
       "a38fc387-e760-4fa0-aae5-e339bd7dc113",
       "2b55e09a-187e-469f-a864-a6257de08dba",
       "b27b97db-50ee-4dc9-9f29-37745d0aa348",
-      "9b57ff4f-59cd-4147-b780-afe52c641ffb"
+      "9b57ff4f-59cd-4147-b780-afe52c641ffb",
+      "68ed520d-7fa9-4524-9687-e8ee73b2b7c1"
      ]
     },
-    "76356c82-6d47-43e0-88b3-fc81277516b7": {
+    "1e721d2e-e49c-419f-8a41-e98d076d61b0": {
      "title": "Brugervenlighed",
-     "id": "76356c82-6d47-43e0-88b3-fc81277516b7",
+     "id": "1e721d2e-e49c-419f-8a41-e98d076d61b0",
      "references": [
       "fc98544a-436a-47e9-83b8-d74cba95c17d",
       "8722da30-38d3-4e6c-981d-c2ced609b85a",
-      "dea11154-df44-490f-b91c-6ecc84f1b060",
       "c99d8e9a-e750-4fc3-b3e3-998e78877e1e",
       "13143017-7bd7-43c0-b4b4-992291cbaee2",
       "4f154f12-2b36-4b7a-ac2e-6fe183c7cbb6",
-      "fd2d1465-e8ab-4011-8ced-6b54cd91be3a",
       "b9ea481e-349a-4cea-abad-b1f9fefd4903",
-      "9b57ff4f-59cd-4147-b780-afe52c641ffb"
+      "dea11154-df44-490f-b91c-6ecc84f1b060"
      ]
     },
-    "b4a79a62-98a8-499c-9982-3a969b8abe26": {
-     "title": "Reflektionshåndtering",
-     "id": "b4a79a62-98a8-499c-9982-3a969b8abe26",
+    "d4eeabdd-6e19-47cf-9635-74d8d71091b6": {
+     "title": "Skærmrefleksioner",
+     "id": "d4eeabdd-6e19-47cf-9635-74d8d71091b6",
      "references": [
       "13143017-7bd7-43c0-b4b4-992291cbaee2",
       "fd46e140-e4ac-4695-b865-82e879c4ed4c",
       "2b55e09a-187e-469f-a864-a6257de08dba",
       "b27b97db-50ee-4dc9-9f29-37745d0aa348",
       "9b57ff4f-59cd-4147-b780-afe52c641ffb"
-     ]
-    },
-    "50ae539e-3d1e-4fe7-b9b2-5d351398c4e6": {
-     "title": "Lydkvalitet",
-     "id": "50ae539e-3d1e-4fe7-b9b2-5d351398c4e6",
-     "references": [
-      "fc98544a-436a-47e9-83b8-d74cba95c17d",
-      "5dab391a-57ea-4f5a-9ef6-ec5c189e0518",
-      "b9ea481e-349a-4cea-abad-b1f9fefd4903",
-      "2b55e09a-187e-469f-a864-a6257de08dba"
      ]
     }
    },

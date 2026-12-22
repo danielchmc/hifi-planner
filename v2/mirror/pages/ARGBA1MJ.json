@@ -117,8 +117,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
-     "availableQuantity": 403,
+     "numberOfStoresExperience": 8,
+     "availableQuantity": 398,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -143,26 +143,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et pålideligt tilbehør, der fungerer som forventet og giver en stabil forbindelse til hovedtelefoner. Det lange kabel giver god bevægelsesfrihed, selv om nogle lyttepositioner ville passe bedre med en endnu længere variant. Samlet set er indtrykket praktisk og driftssikkert med mulighed for en varm og immersiv lydoplevelse uden besvær.",
+   "summary": "ARGBA1MJ fungerer pålideligt og som forventet og giver en stabil forbindelse mellem hovedtelefoner og laptop uden Bluetooth. Det lange kabel giver god bevægelsesfrihed, mens designet generelt opfylder sit formål. En længere kabelvariant ville gøre et allerede praktisk tilbehør endnu mere alsidigt.",
    "headlines": {
-    "works reliably as expected": {
-     "sentimentAnalysis": "Produktet opfylder konsekvent sit grundlæggende formål og fungerer som forventet.",
+    "works reliably as intended": {
+     "sentimentAnalysis": "Den pålidelige og enkle funktion opfylder konsekvent forventningerne og formålet.",
      "simpleTitle": "Fungerer pålideligt som forventet",
      "bias": "positive",
      "key": "functionality",
-     "groupId": "a210c052-5cf9-48e8-9cb0-cfe3a48d3cc7"
+     "groupId": "44425d99-1b8d-4424-8982-d75cf367d41a"
+    },
+    "stable alternative to Bluetooth": {
+     "sentimentAnalysis": "Kabelforbindelsen er praktisk og pålidelig og giver et enkelt alternativ til trådløs parring.",
+     "simpleTitle": "Stabilt alternativ til Bluetooth",
+     "bias": "positive",
+     "key": "cable",
+     "groupId": "a2b47316-85b8-4042-8928-32f7451481cd"
+    },
+    "useful cable length and freedom of movement": {
+     "sentimentAnalysis": "Kablet giver en god rækkevidde, men kan stadig være for kort til nogle opsætninger.",
+     "simpleTitle": "Praktisk kabellængde og bevægelsesfrihed",
+     "bias": "meh",
+     "key": "cable",
+     "groupId": "a2b47316-85b8-4042-8928-32f7451481cd"
     }
    },
    "grouping": {
-    "a210c052-5cf9-48e8-9cb0-cfe3a48d3cc7": {
+    "44425d99-1b8d-4424-8982-d75cf367d41a": {
      "title": "Funktionalitet",
-     "id": "a210c052-5cf9-48e8-9cb0-cfe3a48d3cc7",
+     "id": "44425d99-1b8d-4424-8982-d75cf367d41a",
      "references": [
       "a64d924e-8c5c-4cca-9195-de1e3588f620",
       "e0568b47-f052-42e9-b6cf-34adb97e4611",
       "af702e03-10f7-4157-bb61-5ee8a7beb7db",
       "97e3a8bf-2bc5-444b-bcac-a327b5685aa6",
       "42e1893b-dcd9-4a5e-93d5-f4de7f33db77"
+     ]
+    },
+    "a2b47316-85b8-4042-8928-32f7451481cd": {
+     "title": "Kabelforbindelse og kabellængde",
+     "id": "a2b47316-85b8-4042-8928-32f7451481cd",
+     "references": [
+      "6c447d56-7324-4a91-8eeb-44275b809d02",
+      "94166440-36dc-4c47-a5fa-5e3e13aec906"
      ]
     }
    },
