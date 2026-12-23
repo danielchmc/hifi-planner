@@ -34,7 +34,7 @@
    "7106c1d7-1314-47ef-bef9-0c113b585fd8",
    "b03e9546-36c7-4b0a-b626-35d660b03c64"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 258820,
@@ -111,8 +111,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 19999,
-     "unitPriceBefore": 11999
+     "unitPrice": 19999
     },
     "techSpecs": [
      {
@@ -290,8 +289,8 @@
      "productCode": "SONYK55XR8M2B"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 24. december",
-     "deliveryDate": "2026-12-24T00:00:00Z",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 20,
      "inventoryStatusType": "notInStockAtpDate"
@@ -372,8 +371,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 23999,
-     "unitPriceBefore": 15999
+     "unitPrice": 23999
     },
     "techSpecs": [
      {
@@ -551,11 +549,12 @@
      "productCode": "SONYK65XR8M2B"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 20,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -700,69 +699,50 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette Sony OLED-TV får stor ros for et usædvanligt skarpt, naturligt og indlevende billede med flotte farver, dyb sort og stærk HDR-ydeevne. Opsætning og daglig betjening er generelt nem, med hurtige smartfunktioner, nyttige apps og mange tilslutningsmuligheder, selv om enkelte brugere fandt den første justering eller vejledning mindre enkel. Den indbyggede lyd er acceptabel til god for et TV, men en soundbar eller et eksternt lydsystem anbefales gentagne gange for en virkelig biografagtig oplevelse.",
+   "summary": "Dette Sony OLED leverer et fremragende og medrivende billede med fyldige naturlige farver, dyb sort, fremragende skarphed og god håndtering af bevægelser. Lyden er fin til hverdagsbrug og bliver varm, kraftfuld og biograflignende med en soundbar eller et eksternt lydsystem. Enkle menuer, nyttige smartfunktioner og høj byggekvalitet gør TV'et til et stærkt anbefalet køb, selv om enkelte anmeldelser nævner behov for kalibrering, appbegrænsninger og manglende analoge udgange.",
    "headlines": {
-    "sharp, natural and immersive picture": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent billedet som usædvanligt skarpt, klart, naturligt og indlevende.",
-     "simpleTitle": "Skarpt, naturligt og indlevende billede",
+    "natural, sharp and immersive picture": {
+     "sentimentAnalysis": "Anmeldelserne roser det skarpe, klare, naturlige og farverige OLED-billede samt den dybe sort og de gode betragtningsvinkler.",
+     "simpleTitle": "Naturligt, skarpt og medrivende billede",
      "bias": "positive",
      "key": "picture",
-     "groupId": "0fae2425-b364-4e4e-a5b8-ff9c837b2364"
+     "groupId": "430bb509-1a57-4b91-942e-e5d65bea250e"
     },
-    "simple setup and intuitive operation": {
-     "sentimentAnalysis": "De fleste brugere oplever menuer, betjening og første opsætning som enkel og logisk.",
-     "simpleTitle": "Nem opsætning og intuitiv betjening",
+    "external audio unlocks a cinematic experience": {
+     "sentimentAnalysis": "Eksterne højttalere, soundbars og surroundanlæg beskrives gentagne gange som det bedste match til det fremragende billede og en mere medrivende filmoplevelse.",
+     "simpleTitle": "Ekstern lyd giver biografoplevelse",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "82ba7ffd-26e9-4858-a558-d768094398b7"
-    },
-    "deep blacks and vivid colours": {
-     "sentimentAnalysis": "Brugerne roser OLED-kontrasten, sortniveauet, lysstyrken og farvegengivelsen i forskellige billedtilstande.",
-     "simpleTitle": "Dyb sort og levende farver",
-     "bias": "positive",
-     "key": "picture",
-     "groupId": "0fae2425-b364-4e4e-a5b8-ff9c837b2364"
-    },
-    "sound is good but external audio is better": {
-     "sentimentAnalysis": "Den indbyggede lyd spænder fra acceptabel til overraskende god, mens soundbars og eksterne anlæg foretrækkes til film og en fyldigere gengivelse.",
-     "simpleTitle": "Lyden er god, men ekstern lyd er bedre",
-     "bias": "meh",
      "key": "sound",
-     "groupId": "da78157e-7f04-4074-864f-c267179780f6"
+     "groupId": "b6b792e9-5630-4d59-a062-659e0b6332c8"
     },
-    "initial adjustment can require effort": {
-     "sentimentAnalysis": "Nogle brugere oplever, at optimal billedkalibrering eller første opsætning kræver ekstra justering, og at vejledningen kan være utilstrækkelig.",
-     "simpleTitle": "Den første justering kan kræve lidt arbejde",
-     "bias": "negative",
-     "key": "usability",
-     "groupId": "82ba7ffd-26e9-4858-a558-d768094398b7"
-    },
-    "useful connections and app selection": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver mange tilslutningsmuligheder, Bluetooth-lyd og et godt udvalg af apps.",
-     "simpleTitle": "Gode tilslutninger og appudvalg",
+    "menus and operation are easy to use": {
+     "sentimentAnalysis": "De fleste kommentarer beskriver opsætning, menuer og daglig betjening som enkel, logisk og brugervenlig.",
+     "simpleTitle": "Menuler og betjening er nemme",
      "bias": "positive",
-     "key": "connectivity",
-     "groupId": "02dcedb8-b84b-42a0-b5cb-e0124affcab6"
+     "key": "usability",
+     "groupId": "9f27f9f7-2360-4fc3-a34e-099c934a0314"
     },
-    "some format and connection limitations": {
-     "sentimentAnalysis": "Enkelte brugere bemærker begrænset understøttelse af videoformater, manglende analog RCA-udgang og problemer med tilgængeligheden af enkelte apps.",
-     "simpleTitle": "Visse begrænsninger i formater og tilslutninger",
+    "built-in sound is less impressive": {
+     "sentimentAnalysis": "Flere anmeldelser finder de indbyggede højttalere acceptable, men anbefaler ekstern lyd for at matche billedets kvalitet og format.",
+     "simpleTitle": "De indbyggede højttalere imponerer mindre",
      "bias": "negative",
-     "key": "connectivity",
-     "groupId": "02dcedb8-b84b-42a0-b5cb-e0124affcab6"
+     "key": "sound",
+     "groupId": "b6b792e9-5630-4d59-a062-659e0b6332c8"
     }
    },
    "grouping": {
-    "0fae2425-b364-4e4e-a5b8-ff9c837b2364": {
+    "430bb509-1a57-4b91-942e-e5d65bea250e": {
      "title": "Billedkvalitet",
-     "id": "0fae2425-b364-4e4e-a5b8-ff9c837b2364",
+     "id": "430bb509-1a57-4b91-942e-e5d65bea250e",
      "references": [
+      "f196b11e-eaec-47e7-a532-c8d9e1e2729f",
+      "51240956-ae9c-49c1-a978-c182a009b265",
+      "1ffe7887-0d57-47fe-8609-40c9f48f36dd",
       "0b1048ba-5a9e-409a-aefa-c9cad70501f5",
       "ab3e1355-4b21-4e83-9d12-c80ecc571115",
-      "f521f486-af6d-445b-b412-35f12fec095a",
+      "f521f486-ad6f-445b-b412-35f12fec095a",
       "b69d4d2e-c04f-4f5d-b239-89e64e53a6a1",
       "f04239a4-91de-41ec-a0ff-9d3fd31a47a4",
-      "f12e2c11-b849-4477-b3b3-3452a3a0c312",
       "70f94756-471e-4939-bf3e-fd77f71bc8e4",
       "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
       "6c76a1fd-6294-49ad-a57d-53daa1f268b7",
@@ -773,6 +753,7 @@
       "a4307751-c0df-4f0d-83e6-00cd4277b3ab",
       "1a9b630e-69c8-49e7-ba99-2be7a8a4d950",
       "7532b041-6ac7-40cd-90a7-60c8991cb372",
+      "567791dc-aac9-4b8c-b745-258b20afded4",
       "7c80494e-f1a6-4e3e-8046-6cf4cdba3fb0",
       "0db4e5dc-8aa0-4b96-b639-582df40e8f47",
       "fc69d37f-1163-40a8-b2a6-9c29993d805c",
@@ -782,31 +763,15 @@
       "cba9df30-84fb-405f-bc67-0f7056bba9c2",
       "6d3cbea8-7ff3-4af5-9c9b-1b6422811e45",
       "5c632bf7-13cf-40f8-b935-66173a9ca56d",
+      "64d5ac2e-d861-4bb2-baf4-59b0bd21e810",
       "ce782a4c-cc9d-49c9-86c1-f86dabb9ba7a"
      ]
     },
-    "82ba7ffd-26e9-4858-a558-d768094398b7": {
-     "title": "Opsætning og betjening",
-     "id": "82ba7ffd-26e9-4858-a558-d768094398b7",
-     "references": [
-      "ab3e1355-4b21-4e83-9d12-c80ecc571115",
-      "9e2320be-1c84-48db-b6b4-c1ae93acb355",
-      "f521f486-af6d-445b-b412-35f12fec095a",
-      "f04239a4-91de-41ec-a0ff-9d3fd31a47a4",
-      "f12e2c11-b849-4477-b3b3-3452a3a0c312",
-      "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
-      "ba0601e7-a89c-4b36-acb7-6bf5203a3b79",
-      "fc69d37f-1163-40a8-b2a6-9c29993d805c",
-      "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
-      "22fd646a-5bfb-48bd-975f-55346ae1be34",
-      "cba9df30-84fb-405f-bc67-0f7056bba9c2",
-      "5c632bf7-13cf-40f8-b935-66173a9ca56d"
-     ]
-    },
-    "da78157e-7f04-4074-864f-c267179780f6": {
+    "b6b792e9-5630-4d59-a062-659e0b6332c8": {
      "title": "Lydkvalitet",
-     "id": "da78157e-7f04-4074-864f-c267179780f6",
+     "id": "b6b792e9-5630-4d59-a062-659e0b6332c8",
      "references": [
+      "f196b11e-eaec-47e7-a532-c8d9e1e2729f",
       "0b1048ba-5a9e-409a-aefa-c9cad70501f5",
       "f12e2c11-b849-4477-b3b3-3452a3a0c312",
       "70f94756-471e-4939-bf3e-fd77f71bc8e4",
@@ -818,27 +783,33 @@
       "ce782a4c-cc9d-49c9-86c1-f86dabb9ba7a"
      ]
     },
-    "02dcedb8-b84b-42a0-b5cb-e0124affcab6": {
-     "title": "Tilslutninger og apps",
-     "id": "02dcedb8-b84b-42a0-b5cb-e0124affcab6",
+    "9f27f9f7-2360-4fc3-a34e-099c934a0314": {
+     "title": "Brugervenlighed og opsætning",
+     "id": "9f27f9f7-2360-4fc3-a34e-099c934a0314",
      "references": [
-      "b69d4d2e-c04f-4f5d-b239-89e64e53a6a1",
+      "f196b11e-eaec-47e7-a532-c8d9e1e2729f",
+      "ab3e1355-4b21-4e83-9d12-c80ecc571115",
+      "9e2320be-1c84-48db-b6b4-c1ae93acb355",
+      "f521f486-ad6f-445b-b412-35f12fec095a",
+      "ba0601e7-a89c-4b36-acb7-6bf5203a3b79",
       "be11b2c5-cee3-4f85-bdc4-e6334b5d8bd3",
-      "6c76a1fd-6294-49ad-a57d-53daa1f268b7",
+      "fc69d37f-1163-40a8-b2a6-9c29993d805c",
       "786cd672-e9f9-4cd5-9fb2-80f4869a2198",
+      "22fd646a-5bfb-48bd-975f-55346ae1be34",
+      "cba9df30-84fb-405f-bc67-0f7056bba9c2",
       "5c632bf7-13cf-40f8-b935-66173a9ca56d"
      ]
     }
    },
-   "rating": 4.76190476190476,
-   "count": 63,
-   "reviewCount": 39,
+   "rating": 4.76811594202899,
+   "count": 69,
+   "reviewCount": 45,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 2,
-    "4": 4,
-    "5": 55
+    "4": 5,
+    "5": 60
    }
   },
   "boxContent": [

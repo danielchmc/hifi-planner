@@ -113,7 +113,7 @@
   "stockItemAlternative": {
    "save": "450,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SONSUBG4",
-   "availableQuantity": 3,
+   "availableQuantity": 2,
    "lowestPrice": "5.499,-"
   },
   "variants": [
@@ -181,7 +181,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 250,
+     "availableQuantity": 186,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -275,7 +275,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 156,
+     "availableQuantity": 137,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,61 +465,66 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sonos Sub 4 leverer varm, dyb og slagkraftig bas, som tilfører film, tv og musik en medrivende dimension. Nem trådløs opsætning, fleksibel justering via app og et stilfuldt, diskret design gør Sub 4 til en særdeles effektiv tilføjelse til Arc Ultra-, Beam- og Era-systemer. Enkelte ejere synes, at bassen er mindre kraftig end forventet, eller at prisen er høj, men den samlede tilfredshed er usædvanligt stor.",
+   "summary": "SONOSUBG4 leverer varm, punchy og bemærkelsesværdigt dyb bas, som giver TV, film og musik mere tyngde, klarhed og indlevelse. Nem integration med Sonos-systemer, fleksibel justering i appen og et stilrent, diskret design gør subwooferen til en overbevisende opgradering. Enkelte anmeldelser nævner ustabil drift, begrænset effekt i visse opsætninger, en høj pris eller et ønske om endnu dybere bas, men den samlede begejstring er meget stor.",
    "headlines": {
-    "deep, powerful bass transforms films and music": {
-     "sentimentAnalysis": "Anmeldelserne beskriver bassen som dyb, kraftfuld og klar samt meget effektiv til både filmisk effekt og fylde i musikken.",
-     "simpleTitle": "Dyb og kraftfuld bas løfter film og musik",
+    "deep, powerful and controlled bass": {
+     "sentimentAnalysis": "Anmeldelserne roser bassen som dyb, kraftfuld, ren og kontrolleret med stor effekt til både musik og film.",
+     "simpleTitle": "Dyb, kraftfuld og kontrolleret bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "c033e7d8-9a74-45a6-a7d3-de90632e8616"
+     "key": "sound_quality",
+     "groupId": "ba91536c-006a-40dc-8c76-25c3c727f288"
     },
-    "easy setup and seamless system integration": {
-     "sentimentAnalysis": "Den trådløse opsætning og integration med eksisterende Sonos-systemer roses gentagne gange som hurtig, enkel og kabelfri.",
-     "simpleTitle": "Nem opsætning og problemfri systemintegration",
+    "a major upgrade for TV and cinema": {
+     "sentimentAnalysis": "Subwooferen beskrives gentagne gange som en kilde til mere dybde, indlevelse og et mere komplet lydbillede til TV, film og surroundsystemer.",
+     "simpleTitle": "En stor opgradering til TV og film",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "ba91536c-006a-40dc-8c76-25c3c727f288"
+    },
+    "simple installation and seamless Sonos integration": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent opsætning, parring og integration med Sonos-udstyr som hurtig, nem og brugervenlig.",
+     "simpleTitle": "Nem opsætning og problemfri Sonos-integration",
      "bias": "positive",
      "key": "setup",
-     "groupId": "67152aae-fa68-4b62-8411-c9d084a018c6"
+     "groupId": "00c1cd35-90fa-4224-8af6-5efe019d1c88"
     },
-    "stylish, discreet design fits the room": {
-     "sentimentAnalysis": "Den matte overflade, det attraktive design og de nemme placeringsmuligheder ses som et stærkt supplement til moderne indretning og Sonos-højttalere.",
-     "simpleTitle": "Stilfuldt, diskret design passer ind i rummet",
+    "stylish and discreet design": {
+     "sentimentAnalysis": "Udseendet roses som elegant, attraktivt og diskret og passer let ind i forskellige indretninger.",
+     "simpleTitle": "Stilrent og diskret design",
      "bias": "positive",
      "key": "design",
-     "groupId": "46a3bfdf-15c6-49ae-b4d3-7d01cc49c41f"
+     "groupId": "6d7aec01-631b-45d0-96a4-a03a2429db47"
     },
-    "bass can be finely adjusted in the app": {
-     "sentimentAnalysis": "Appstyringen gør det nemt at tilpasse basniveauet til forskellige numre, rum og lyttepræferencer.",
-     "simpleTitle": "Bassen kan finjusteres i appen",
+    "bass can feel insufficient in some setups": {
+     "sentimentAnalysis": "En mindre gruppe nævner sporadisk aktivering, begrænset output, utilstrækkelig dybde eller svagere ydelse ved høj lydstyrke.",
+     "simpleTitle": "Bassen kan føles utilstrækkelig i nogle opsætninger",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "ba91536c-006a-40dc-8c76-25c3c727f288"
+    },
+    "flexible bass adjustment through the app": {
+     "sentimentAnalysis": "Appstyringen værdsættes, fordi diskret og kraftig bas kan balanceres efter indhold, rum og personlig smag.",
+     "simpleTitle": "Fleksibel basjustering via appen",
      "bias": "positive",
      "key": "adjustment",
-     "groupId": "dc863ce0-89aa-4e85-a82a-89e0dffc9ab1"
-    },
-    "some setups deliver less bass than expected": {
-     "sentimentAnalysis": "En mindre del af anmeldelserne nævner, at subwooferen kan være for inaktiv, mangle den forventede dybde eller virke for svag ved høj lydstyrke.",
-     "simpleTitle": "Nogle opsætninger leverer mindre bas end forventet",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "c033e7d8-9a74-45a6-a7d3-de90632e8616"
+     "groupId": "3e6bdc82-b644-47e7-8712-11558f70a8d4"
     }
    },
    "grouping": {
-    "c033e7d8-9a74-45a6-a7d3-de90632e8616": {
+    "ba91536c-006a-40dc-8c76-25c3c727f288": {
      "title": "Lydkvalitet",
-     "id": "c033e7d8-9a74-45a6-a7d3-de90632e8616",
+     "id": "ba91536c-006a-40dc-8c76-25c3c727f288",
      "references": [
+      "365e99a1-498d-4994-87f4-cddebe609328",
       "1feb9940-1239-4499-87be-0aa99cce870e",
       "bae2d438-d37e-4907-a983-275675d6f572",
-      "b7b9157e-6f57-4164-ab6b-44e66af0a5e6",
-      "7ad72f23-595c-425c-a606-dc0bd4986f8b",
-      "f57f9c28-93eb-4bf4-978d-847502e126f1",
       "ed06a8a7-6738-4e21-8ec7-63e5e67b440f",
-      "ac767dc0-69d0-404c-bef6-6d9e87d73d66",
       "e6e495ef-2d04-44f4-a70a-e12b9c43255a",
       "103f1c05-f1ef-4b37-987e-45565e8e4d26",
       "652be674-6453-402b-bbcd-031f40eb2b3c",
       "be94be00-5504-4153-b250-70f2a2bc0090",
       "ba362a3c-14cc-42d7-b4d8-637b383f5006",
+      "0aafcce8-34a4-4789-9682-4256b7802e65",
       "30926cd5-d06a-4f5c-bd0d-bab42395a836",
       "841bdbcb-eb77-437e-a582-21a146004864",
       "cf2b45ee-30cd-4367-b582-2c19df835d96",
@@ -538,32 +543,20 @@
       "87b62210-d6c7-4e01-a954-db2db4f4ea3a",
       "6f35ef65-e8f9-4343-a112-cc533a1fc660",
       "a6a8524c-0a72-476f-b1a5-7705024b76f8",
-      "e5659b0e-039d-43af-8ef9-e7438ac8ab94",
       "23b1d034-5f71-4740-bf6f-0052259935c1",
-      "a34fe133-3ffe-4f1a-9887-79ad0fc34d2c",
       "7f04601e-5c9c-4d73-9143-761450a75b0e",
-      "6df654de-ced6-4da4-8e84-744a57091872",
       "e8daafb8-9e86-4a3a-869c-27e252b36e33",
-      "0a2c3c06-e276-4f80-a2e9-1e2113b6ee44",
-      "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
       "ba20478b-9e18-49da-ba29-6fa14f2fa9ae",
-      "534bcf7a-4b03-4748-a95d-3b15d1507941",
       "7fa6cf90-2227-4b24-a6d9-d0b29e825b0d",
       "b9ffaaa1-b40b-46e8-8daf-603ebf2068be",
-      "7d1a1f34-41c7-4384-b02f-8445519dbd8b",
       "ebb713bd-2338-4e91-a96f-05c49170cbcb",
-      "2c872dbd-6917-4f49-a3a5-30daa02fee20",
       "70b64f9e-85f7-455e-a489-d27e14b69571",
       "d7a1a3ca-77df-44b3-b0f3-41c18994c118",
-      "783bbb98-94b3-40e5-b32b-8594d1aa668d",
       "4ce63685-1867-40ac-b871-5b2b2ea385e9",
       "1316b33d-64b5-4f9f-9a55-1e2984d984e3",
-      "fedb987e-de0d-4f1b-8d57-7d809f54e2c8",
-      "c7498749-12a9-4f25-a746-c8c49f803219",
       "d16f86f5-d08e-4c1d-b7ac-f7a8fb619b9d",
       "0fa68900-9fe9-4c6b-9660-8a16198b9e13",
       "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
-      "ca7769b0-f1a6-4af2-af62-dc4a4e989b0a",
       "cb9c04b4-45eb-4982-b9d4-7a63787b0efc",
       "7d397e6c-7e91-43cf-b159-f31291dd8949",
       "407306c7-c67b-45f6-a4f4-8997f003051b",
@@ -576,78 +569,79 @@
       "67dadf13-8ded-44f9-bc3c-d5a9de7d63d1",
       "dd75c4be-204e-4ba5-8496-9527448587d7",
       "95df4161-62dd-4d11-aee5-52ff6cd59772",
-      "a987f696-fdb9-4782-80e9-f5fdc4c00e97",
       "f22095d5-8656-4894-9694-7e31b7994e2f",
       "8ec99a14-1a4e-4e58-b7a8-d3b84bde77d2",
-      "57fd2afc-6e26-48d6-867f-9ebaf3b83ae3",
       "92baece4-3948-488c-a717-66b912be9d75",
       "7c2c2710-4368-4648-8142-b9e9ddb177ba"
      ]
     },
-    "67152aae-fa68-4b62-8411-c9d084a018c6": {
-     "title": "Opsætning og forbindelse",
-     "id": "67152aae-fa68-4b62-8411-c9d084a018c6",
+    "00c1cd35-90fa-4224-8af6-5efe019d1c88": {
+     "title": "Opsætning og integration",
+     "id": "00c1cd35-90fa-4224-8af6-5efe019d1c88",
      "references": [
       "a9b6019a-6be6-4454-9f61-acbb4be1e73c",
       "9ccb63ad-e00d-4a41-acd8-572ee7d9fe8b",
       "cf2b45ee-30cd-4367-b582-2c19df835d96",
+      "7cec6f56-ceb2-42ed-906d-42581b8306fc",
       "03aa2e2c-4ca9-4525-a78e-8af6520e6a16",
       "1c0e3ed5-bfe2-4a19-a87b-cd15a4b7d36d",
       "ca78094d-af6a-4bf7-9162-507a02b583f9",
       "130f511a-b9cd-408d-921a-9b9bbb2a6471",
-      "7cec6f56-ceb2-42ed-906d-42581b8306fc",
+      "87b62210-d6c7-4e01-a954-db2db4f4ea3a",
       "e94a8da2-7e2c-4fc5-bf69-3455fd98354d",
-      "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
+      "0a2c3c06-e276-4f80-a2e9-1e2113b6ee44",
+      "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
+      "7d1a1f34-41c7-4384-b02f-8445519dbd8b",
       "d0203c88-4f58-4558-81ae-e15f7467d6b8",
       "783bbb98-94b3-40e5-b32b-8594d1aa668d",
-      "af0c4026-534f-492a-b5cc-403f95a406a8",
-      "77149a6c-7b64-4f85-9c8c-7389eceb3361",
+      "25939485-cb3a-40ea-8ea4-fcbf0f775f71",
+      "861e9437-b0fe-4202-b8bd-65831584305d",
       "f22095d5-8656-4894-9694-7e31b7994e2f",
-      "e94a8da2-7e2c-4fc5-bf69-3455fd98354d"
+      "af0c4026-534f-492a-b5cc-403f95a406a8",
+      "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
+      "3e8f5c6e-3963-4957-83ff-112e8a47a806"
      ]
     },
-    "46a3bfdf-15c6-49ae-b4d3-7d01cc49c41f": {
-     "title": "Design og placering",
-     "id": "46a3bfdf-15c6-49ae-b4d3-7d01cc49c41f",
+    "6d7aec01-631b-45d0-96a4-a03a2429db47": {
+     "title": "Design",
+     "id": "6d7aec01-631b-45d0-96a4-a03a2429db47",
      "references": [
       "9b41b812-30b5-4464-81ed-7185dfa1a771",
       "cf2b45ee-30cd-4367-b582-2c19df835d96",
-      "ba386be7-9e60-43a3-ba97-44b06cc1c96e",
-      "1c0e3ed5-bfe2-4a19-a87b-cd15a4b7d36d",
-      "ca78094d-af6a-4bf7-9162-507a02b583f9",
       "a6a8524c-0a72-476f-b1a5-7705024b76f8",
       "a34fe133-3ffe-4f1a-9887-79ad0fc34d2c",
       "7f04601e-5c9c-4d73-9143-761450a75b0e",
-      "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
-      "77f33363-e168-4fa2-bf81-88dc219ad349",
+      "ca78094d-af6a-4bf7-9162-507a02b583f9",
       "783bbb98-94b3-40e5-b32b-8594d1aa668d",
+      "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
+      "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
       "f22095d5-8656-4894-9694-7e31b7994e2f",
       "57fd2afc-6e26-48d6-867f-9ebaf3b83ae3"
      ]
     },
-    "dc863ce0-89aa-4e85-a82a-89e0dffc9ab1": {
+    "3e6bdc82-b644-47e7-8712-11558f70a8d4": {
      "title": "Basjustering",
-     "id": "dc863ce0-89aa-4e85-a82a-89e0dffc9ab1",
+     "id": "3e6bdc82-b644-47e7-8712-11558f70a8d4",
      "references": [
       "e8daafb8-9e86-4a3a-869c-27e252b36e33",
       "0a2c3c06-e276-4f80-a2e9-1e2113b6ee44",
       "5cc6db76-7820-43e9-ac39-e0915ab15d7d",
       "77f33363-e168-4fa2-bf81-88dc219ad349",
-      "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6",
       "25939485-cb3a-40ea-8ea4-fcbf0f775f71",
-      "f22095d5-8656-4894-9694-7e31b7994e2f"
+      "f22095d5-8656-4894-9694-7e31b7994e2f",
+      "54d5bc6e-0b35-41a3-aea3-e34a5558c9e6"
      ]
     }
    },
-   "rating": 4.80276816608996,
-   "count": 289,
-   "reviewCount": 113,
+   "rating": 4.80132450331126,
+   "count": 302,
+   "reviewCount": 116,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 8,
-    "4": 31,
-    "5": 247
+    "4": 34,
+    "5": 257
    }
   },
   "boxContent": [

@@ -412,14 +412,13 @@
     "productCode": "SONYK65XR95M2",
     "ean": "4548736178137",
     "priceDetails": {
-     "priceValueId": 1354585,
-     "price": 22222,
-     "priceFormatted": "22.222,-",
+     "priceValueId": 1223068,
+     "price": 29999,
+     "priceFormatted": "29.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 22222,
-     "unitPriceBefore": 22222
+     "unitPrice": 29999
     },
     "ribbons": [
      {
@@ -653,8 +652,8 @@
      "productCode": "SONYK65XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
      "inventoryStatusType": "notInStockAtpDate"
@@ -739,14 +738,13 @@
     "productCode": "SONYK75XR95M2",
     "ean": "4548736178090",
     "priceDetails": {
-     "priceValueId": 1354588,
-     "price": 25999,
-     "priceFormatted": "25.999,-",
+     "priceValueId": 1348731,
+     "price": 34999,
+     "priceFormatted": "34.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 25999,
-     "unitPriceBefore": 25999
+     "unitPrice": 34999
     },
     "ribbons": [
      {
@@ -980,8 +978,8 @@
      "productCode": "SONYK75XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager mandag den 21. december",
-     "deliveryDate": "2026-12-21T00:00:00Z",
+     "description": "Forventes på lager tirsdag den 19. januar",
+     "deliveryDate": "2027-01-19T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
      "inventoryStatusType": "notInStockAtpDate"
@@ -1066,14 +1064,13 @@
     "productCode": "SONYK85XR95M2",
     "ean": "4548736178052",
     "priceDetails": {
-     "priceValueId": 1354591,
-     "price": 33990,
-     "priceFormatted": "33.990,-",
+     "priceValueId": 1223082,
+     "price": 44999,
+     "priceFormatted": "44.999,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 33990,
-     "unitPriceBefore": 33990
+     "unitPrice": 44999
     },
     "ribbons": [
      {
@@ -1307,8 +1304,8 @@
      "productCode": "SONYK85XR95M2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "description": "Forventes på lager søndag den 10. januar",
+     "deliveryDate": "2027-01-10T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 15,
      "inventoryStatusType": "notInStockAtpDate"
@@ -1420,24 +1417,54 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sony Bravia 9 leverer et fremragende og levende billede med naturlige farver, høj 4K-lysstyrke og imponerende ydeevne i lyse rum. Refleksionskontrollen er en stor styrke og gør især TV’et attraktivt til solrige stuer. Den samlede kvalitet føles eksklusiv og meget tilfredsstillende med en medrivende, biograflignende gengivelse.",
+   "summary": "Sony Bravia 9 leverer en enestående seeroplevelse med levende, men naturlige farver, høj 4K-lysstyrke, imponerende kontrast og stærk ydeevne i lyse rum. Billedkvaliteten bliver gentagne gange rost som fremragende, mens den indbyggede lyd giver klare, fyldige stemmer og en behagelig immersiv oplevelse. Den varme, slagkraftige og velpolerede gengivelse gør dette til et overbevisende premium-TV med kun mindre forbehold om den matte skærmoverflade, belægningen og lejlighedsvis hakken i bevægelser.",
    "headlines": {
-    "excellent picture performance": {
-     "sentimentAnalysis": "Anmeldelserne beskriver billedet som exceptionelt stærkt med lysstærke 4K-detaljer, imponerende farvegengivelse og fremragende blooming-håndtering.",
-     "simpleTitle": "Fremragende billedkvalitet",
+    "outstanding natural colours and 4K picture": {
+     "sentimentAnalysis": "Billedet roses for levende, mættede og samtidig naturlige farver, høj 4K-lysstyrke, fremragende detaljer og en samlet enestående kvalitet.",
+     "simpleTitle": "Fremragende naturlige farver og 4K-billede",
      "bias": "positive",
-     "key": "excellent-picture-performance",
-     "groupId": "6109ad35-d4b3-4401-8f61-179d4fb5182f"
+     "key": "picture-quality",
+     "groupId": "c1132711-518a-4762-a62b-9312e2e6b9a1"
+    },
+    "excellent anti-reflection performance in bright rooms": {
+     "sentimentAnalysis": "Skærmen anses for særligt velegnet til lyse stuer, fordi refleksioner næsten elimineres, og kontrasten bevares i dagslys.",
+     "simpleTitle": "Fremragende reflektionskontrol i lyse rum",
+     "bias": "positive",
+     "key": "bright-room",
+     "groupId": "81b259c8-552d-402c-a1dc-81711869a98a"
+    },
+    "clear, full-bodied built-in sound": {
+     "sentimentAnalysis": "Den indbyggede lyd værdsættes for kraftige, naturlige stemmer og en praktisk gengivelse, der kan supplere en Bravia-lydplanke.",
+     "simpleTitle": "Klar og fyldig indbygget lyd",
+     "bias": "positive",
+     "key": "tv-audio",
+     "groupId": "bf389f47-dbdb-455e-9569-d8bc4fc3be9c"
     }
    },
    "grouping": {
-    "6109ad35-d4b3-4401-8f61-179d4fb5182f": {
+    "c1132711-518a-4762-a62b-9312e2e6b9a1": {
      "title": "Billedkvalitet",
-     "id": "6109ad35-d4b3-4401-8f61-179d4fb5182f",
+     "id": "c1132711-518a-4762-a62b-9312e2e6b9a1",
      "references": [
       "60d35c46-aea3-40cd-990c-7622568a9301",
       "9eafade7-b8c0-43b8-a201-0bb5cf887aed",
-      "de6fe5ba-a07e-4868-a277-2caa129bfd7d",
+      "de6fe5be-a07e-4868-a277-2caa129bfd7d",
+      "30c246d3-974d-43a0-aeeb-0570db75d9b5"
+     ]
+    },
+    "81b259c8-552d-402c-a1dc-81711869a98a": {
+     "title": "Ydeevne i lyse rum",
+     "id": "81b259c8-552d-402c-a1dc-81711869a98a",
+     "references": [
+      "de6fe5be-a07e-4868-a277-2caa129bfd7d",
+      "ccc3e148-9e24-4474-a0bc-0a03873191f6"
+     ]
+    },
+    "bf389f47-dbdb-455e-9569-d8bc4fc3be9c": {
+     "title": "TV-lyd",
+     "id": "bf389f47-dbdb-455e-9569-d8bc4fc3be9c",
+     "references": [
+      "de6fe5be-a07e-4868-a277-2caa129bfd7d",
       "30c246d3-974d-43a0-aeeb-0570db75d9b5"
      ]
     }

@@ -125,7 +125,6 @@
      "description": "Forventes på lager lørdag den 24. april",
      "deliveryDate": "2027-04-24T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
      "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
@@ -208,56 +207,63 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "SONLINEINADAPT er en pålidelig og nem måde at tilslutte pladespillere og andre analoge kilder til et Sonos-system på, med en varm, klar og behageligt omsluttende lyd. Adapteren fungerer stabilt til de fleste tilsigtede line-in-formål og åbner for fornøjelig vinylafspilning gennem Sonos-højttalere. Det proprietære design og den relativt høje pris skaber dog gentagen utilfredshed, mens mærkbar forsinkelse begrænser live- og videoanvendelser.",
+   "summary": "SONLINEINADAPT er en pålidelig og solidt bygget løsning, der bringer pladespillere og andre analoge kilder ind i Sonos-systemer med varm og behagelig lyd. Opsætningen er som regel enkel, og kompatibiliteten med Era, Move 2 og andre Sonos-højttalere gør vinylafspilning moderne og medrivende. De største ulemper er den høje pris, det proprietære design og en mærkbar forsinkelse på line-in-signalet til visse formål.",
    "headlines": {
-    "works reliably as intended": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver adapteren som pålidelig og fungerende præcis som forventet.",
-     "simpleTitle": "Fungerer pålideligt som tiltænkt",
+    "reliable plug-and-play operation": {
+     "sentimentAnalysis": "Adapteren udfører konsekvent sin tiltænkte funktion og beskrives ofte som pålidelig og nem at bruge.",
+     "simpleTitle": "Pålidelig plug-and-play-funktion",
      "bias": "positive",
      "key": "functionality",
-     "groupId": "1e706f8d-e98b-470d-a34d-33d21c257a44"
+     "groupId": "574d5fac-9796-4bba-97cd-a2f84133fbd9"
     },
-    "connects turntables to Sonos speakers": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den enkle integration af pladespillere, forforstærkere og analoge kilder med Sonos-systemer.",
-     "simpleTitle": "Forbinder pladespillere med Sonos-højttalere",
+    "easy vinyl integration with Sonos": {
+     "sentimentAnalysis": "Adapteren gør det nemt at afspille lyd fra pladespillere gennem Sonos-højttalere og understøtter flere analoge tilslutninger.",
+     "simpleTitle": "Nem vinylintegration med Sonos",
      "bias": "positive",
      "key": "functionality",
-     "groupId": "1e706f8d-e98b-470d-a34d-33d21c257a44"
+     "groupId": "574d5fac-9796-4bba-97cd-a2f84133fbd9"
     },
-    "too expensive and unnecessarily proprietary": {
-     "sentimentAnalysis": "Anmeldelserne kritiserer gentagne gange den høje pris og frustrationen over, at kun Sonos' proprietære adapter muliggør line-in-funktionen.",
-     "simpleTitle": "For dyr og unødigt proprietær",
+    "proprietary design makes the adapter too expensive": {
+     "sentimentAnalysis": "Adapteren kritiseres gentagne gange for at være overprissat, fordi Sonos kræver et proprietært tilbehør og udelukker billigere alternativer fra tredjeparter.",
+     "simpleTitle": "Proprietært design gør adapteren for dyr",
      "bias": "negative",
-     "key": "price",
-     "groupId": "e0d7f125-9bd7-4e67-89a9-3a97a57d946a"
+     "key": "price_design",
+     "groupId": "b62ae6ab-c6bc-4c8a-940c-2f3df835246b"
     },
-    "warm, clear sound for vinyl playback": {
-     "sentimentAnalysis": "Flere anmeldelser roser den kraftige lyd i høj kvalitet og den gode vinyloplevelse.",
-     "simpleTitle": "Varm og klar lyd til vinylafspilning",
+    "good sound, with occasional signal issues": {
+     "sentimentAnalysis": "Flere anmeldelser roser den resulterende lyd som meget god, mens én omtaler sjældne korte signaludfald.",
+     "simpleTitle": "God lyd, men lejlighedsvise signalproblemer",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "077c33ed-1130-4ebc-aaa4-3cd9171f9e31"
+     "key": "functionality",
+     "groupId": "574d5fac-9796-4bba-97cd-a2f84133fbd9"
+    },
+    "line-in latency limits live applications": {
+     "sentimentAnalysis": "Adapteren fungerer godt til baggrundslytning, men forsinkelse og lejlighedsvise udfald kan forringe livekommentarer, instrumenter, filmlyd og andre tidsfølsomme formål.",
+     "simpleTitle": "Line-in-forsinkelse begrænser livebrug",
+     "bias": "negative",
+     "key": "functionality",
+     "groupId": "574d5fac-9796-4bba-97cd-a2f84133fbd9"
     }
    },
    "grouping": {
-    "1e706f8d-e98b-470d-a34d-33d21c257a44": {
-     "title": "Funktion og kompatibilitet",
-     "id": "1e706f8d-e98b-470d-a34d-33d21c257a44",
+    "574d5fac-9796-4bba-97cd-a2f84133fbd9": {
+     "title": "Funktionalitet",
+     "id": "574d5fac-9796-4bba-97cd-a2f84133fbd9",
      "references": [
+      "d83a3b52-9fb1-472a-b840-e0a88bd2138c",
       "33df0b2c-7ec1-4ece-8101-5bcf12da7b54",
       "27d400e9-ed75-43fb-a9f3-a6850df408ed",
       "bd2b931a-b8dd-4815-b1d9-4287415d12ca",
       "024a72ef-c5b4-45ec-afd7-6185243cbb33",
       "b3406a44-6f5e-46d1-85b4-0e35e0c7eee6",
       "120786c1-9e54-4b90-86eb-2fa9bef30c4e",
+      "04ddf1ff-cd54-4b14-a2c5-e4bda64bc130",
       "ce7b1006-a96b-4281-8d0a-c18a93873acb",
-      "9ac463f9-9cde-4601-90fd-45b863d135be",
       "17f37558-b206-47c5-9914-27ebecbb4510",
       "f14b6c0d-04d9-4320-b61a-fe5a7d578c7b",
       "031030fb-e908-46a5-ab4a-83e679dc5713",
       "b6250ff3-7f52-4ab0-a328-b6dc6fa0257a",
       "e437ea1c-7a79-42ad-b109-940bf7cada80",
-      "41faac91-9db3-4f06-9bef-f4091f037f19",
       "828ce074-0907-4dee-8cb4-6d074cceb12d",
       "0c9ec82b-5a90-479b-bef2-50dc57454512",
       "f2aef8e7-9613-45dd-8e75-358f395da5b0",
@@ -270,40 +276,31 @@
       "0bb9fe38-4291-42b1-8f97-46ebb2568348",
       "12caf886-67ad-4425-9bcd-54056e653c26",
       "3dd689d6-7b1d-4249-9947-ea1ad3b9027a",
-      "2c98ffbd-f9b1-4f47-a946-02a6b2089607",
       "01f73341-9d75-400b-8641-07fbeb0f3e32"
      ]
     },
-    "e0d7f125-9bd7-4e67-89a9-3a97a57d946a": {
-     "title": "Pris og proprietært design",
-     "id": "e0d7f125-9bd7-4e67-89a9-3a97a57d946a",
+    "b62ae6ab-c6bc-4c8a-940c-2f3df835246b": {
+     "title": "Pris og design",
+     "id": "b62ae6ab-c6bc-4c8a-940c-2f3df835246b",
      "references": [
+      "f0e7fc82-6191-499c-80ed-f25ae1c58d1f",
       "cb67a858-bd6c-44bd-8f4f-dd484aca8792",
       "9ac463f9-9cde-4601-90fd-45b863d135be",
       "ff8b4d82-9598-4d69-98eb-10989c118e34",
       "f5f14295-8344-40b0-8d6c-3287559eaec3",
       "a2580426-bcfb-4ee5-97b8-d8daecabd5b1"
      ]
-    },
-    "077c33ed-1130-4ebc-aaa4-3cd9171f9e31": {
-     "title": "Lydkvalitet",
-     "id": "077c33ed-1130-4ebc-aaa4-3cd9171f9e31",
-     "references": [
-      "27d400e9-ed75-43fb-a9f3-a6850df408ed",
-      "04ddf1ff-cd54-4b14-a2c5-e4bda64bc130",
-      "e437ea1c-7a79-42ad-b109-940bf7cada80"
-     ]
     }
    },
-   "rating": 4.76288659793814,
-   "count": 97,
-   "reviewCount": 44,
+   "rating": 4.76530612244898,
+   "count": 98,
+   "reviewCount": 45,
    "distribution": {
     "1": 3,
     "2": 0,
     "3": 4,
     "4": 3,
-    "5": 87
+    "5": 88
    }
   },
   "brandName": "Sonos",

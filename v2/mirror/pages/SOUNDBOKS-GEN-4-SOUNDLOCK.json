@@ -95,8 +95,8 @@
     {
      "brand": "Soundlock",
      "modelType": "Højtalertilbehør",
-     "modelName": "SOUNDLOCK",
-     "name": "Soundlock SOUNDLOCK Højtalertilbehør",
+     "modelName": "SL2",
+     "name": "Soundlock SL2 Højtalertilbehør",
      "bundleVariants": [
       {
        "imageUrl": "https://images.hifiklubben.com/image/61655fc4-a6c7-4a84-b68d-dc1ab8492997",
@@ -144,7 +144,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 139,
+        "availableQuantity": 128,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "7.999,-",
@@ -179,58 +179,65 @@
      ],
      "parentProductCode": "SOUNDBOKS4BB4",
      "reviews": {
-      "summary": "SOUNDBOKS4BB4 leverer en usædvanligt høj, klar og slagkraftig lyd med imponerende bas, stærk dynamik og en medrivende lydoplevelse til fester, festivaler og udendørs brug. Batteritiden får konsekvent ros, mens den robuste konstruktion, mobiliteten og den enkle appstyring gør højttaleren meget praktisk. Enkelte forbehold gælder en lidt beskeden bas til prisen, vægten, den begrænsede Bluetooth-rækkevidde, langsom parring, manglende oplader og behovet for finjustering af lydindstillingerne.",
+      "summary": "SOUNDBOKS4BB4 leverer en varm, slagkraftig og omsluttende lyd med imponerende volumen, stærk dynamik og særligt overbevisende ydelse udendørs. Den lange batteritid, robuste konstruktion og mobilitet gør højttaleren velegnet til fester, festivaler og krævende mobil brug, mens tilslutning og appstyring som regel er enkelt. Enkelte forbehold gælder den lidt svage bas til prisen, manglende tilbehør, Bluetooth-rækkevidden samt lejlighedsvise problemer med opsætning eller driftssikkerhed.",
       "headlines": {
-       "powerful, clear sound with strong bass and dynamics": {
-        "sentimentAnalysis": "Højttaleren roses bredt for høj, klar og dynamisk lyd med kraftfuld bas.",
-        "simpleTitle": "Kraftfuld, klar lyd med stærk bas og dynamik",
+       "warm, powerful sound with impressive volume": {
+        "sentimentAnalysis": "Anmeldelserne roser den klare, varme og kraftfulde lyd, den slagkraftige bas og evnen til at fylde store områder ved høj volumen.",
+        "simpleTitle": "Varm og kraftfuld lyd med imponerende volumen",
         "bias": "positive",
-        "key": "sound_power",
-        "groupId": "496f2e26-f832-4142-acf8-8bf12591a7e5"
+        "key": "sound",
+        "groupId": "fa414b17-ba1d-4aa4-a084-7319f62c3054"
        },
-       "long-lasting battery with convenient charging": {
-        "sentimentAnalysis": "Batteritiden beskrives gentagne gange som fremragende, og USB-C-opladning giver ekstra fleksibilitet.",
-        "simpleTitle": "Lang batteritid med praktisk opladning",
+       "long-lasting battery supports full weekends": {
+        "sentimentAnalysis": "Den lange batteritid beskrives gentagne gange som en stor styrke og rækker til lange arrangementer og endda en hel weekend ved moderat volumen.",
+        "simpleTitle": "Langtidsholdbart batteri klarer hele weekender",
         "bias": "positive",
-        "key": "battery_runtime",
-        "groupId": "162cde42-8b22-4152-9416-2c4889738500"
+        "key": "battery",
+        "groupId": "3df00fa8-e9c5-44f6-a1e8-f606b6e668e4"
        },
-       "chargers and batteries are not always included": {
-        "sentimentAnalysis": "Flere anmeldelser kritiserer, at vigtigt ladeudstyr skal købes separat eller mangler.",
-        "simpleTitle": "Opladere og batterier følger ikke altid med",
-        "bias": "negative",
-        "key": "accessories_missing",
-        "groupId": "40d11f96-66d9-4377-ab3f-8e6eeac21e67"
-       },
-       "bass can feel modest for the price": {
-        "sentimentAnalysis": "Nogle lyttere synes, at bassen skuffer i forhold til den høje pris.",
-        "simpleTitle": "Bassen kan virke beskeden til prisen",
-        "bias": "negative",
-        "key": "sound_bass_limit",
-        "groupId": "496f2e26-f832-4142-acf8-8bf12591a7e5"
-       },
-       "simple app control and speaker linking": {
-        "sentimentAnalysis": "Appen og sammenkoblingen af flere højttalere opleves som enkel og praktisk.",
-        "simpleTitle": "Enkel appstyring og sammenkobling af højttalere",
+       "robust and highly portable for outdoor use": {
+        "sentimentAnalysis": "Højttaleren værdsættes for sin robuste konstruktion, mobilitet og evne til at fungere særligt godt udendørs og ved krævende arrangementer.",
+        "simpleTitle": "Robust og meget mobil til udendørs brug",
         "bias": "positive",
-        "key": "connectivity_easy",
-        "groupId": "8e1d327e-16c6-4f7e-970b-8a0a508702f6"
+        "key": "design",
+        "groupId": "0624b009-0cae-49cc-bf27-5da6e0d55f4d"
        },
-       "bluetooth pairing and range can disappoint": {
-        "sentimentAnalysis": "Bluetooth-rækkevidde og reaktion ved parring kritiseres, ligesom vanskeligheder med at tilslutte en trådløs mikrofon.",
-        "simpleTitle": "Bluetooth-parring og rækkevidde kan skuffe",
+       "easy pairing and useful app control": {
+        "sentimentAnalysis": "Anmeldelserne fremhæver enkel opsætning, praktisk appstyring og især problemfri sammenkobling af flere højttalere.",
+        "simpleTitle": "Nem parring og nyttig appstyring",
+        "bias": "positive",
+        "key": "connectivity",
+        "groupId": "b7e4bc47-f554-4a3e-ab42-95fbbd92d7d4"
+       },
+       "bass can feel too modest for the price": {
+        "sentimentAnalysis": "Flere anmeldelser finder bassen mindre imponerende end forventet i forhold til premiumprisen, mens andre roser bassen tydeligt.",
+        "simpleTitle": "Bassen kan virke for beskeden til prisen",
         "bias": "negative",
-        "key": "connectivity_limits",
-        "groupId": "8e1d327e-16c6-4f7e-970b-8a0a508702f6"
+        "key": "sound",
+        "groupId": "fa414b17-ba1d-4aa4-a084-7319f62c3054"
+       },
+       "power supply accessories are not included": {
+        "sentimentAnalysis": "Anmeldelserne kritiserer behovet for at købe ekstra batteri eller oplader samt manglen på et ladekabel, hvilket kan forhindre øjeblikkelig brug.",
+        "simpleTitle": "Strømtilbehør medfølger ikke",
+        "bias": "negative",
+        "key": "accessories",
+        "groupId": "e42983cd-b30a-418c-ba65-0e63df290156"
+       },
+       "bluetooth range and pairing can disappoint": {
+        "sentimentAnalysis": "Nogle anmeldelser beskriver frustrerende kompatibilitet med trådløse mikrofoner, langsom Bluetooth-parring og begrænset Bluetooth-rækkevidde.",
+        "simpleTitle": "Bluetooth-rækkevidde og parring kan skuffe",
+        "bias": "negative",
+        "key": "connectivity",
+        "groupId": "b7e4bc47-f554-4a3e-ab42-95fbbd92d7d4"
        }
       },
       "grouping": {
-       "496f2e26-f832-4142-acf8-8bf12591a7e5": {
+       "fa414b17-ba1d-4aa4-a084-7319f62c3054": {
         "title": "Lydkvalitet",
-        "id": "496f2e26-f832-4142-acf8-8bf12591a7e5",
+        "id": "fa414b17-ba1d-4aa4-a084-7319f62c3054",
         "references": [
+         "11d8e44a-22d7-428c-83b0-f6a8a64a8903",
          "97c9e110-fd79-4822-929e-d836a6f347d3",
-         "c5cb843f-5db7-4992-8030-fe0677d8ec73",
          "6154afe5-f62b-458b-93e2-516729bf4e3f",
          "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
          "39cd76db-6552-48f0-9010-ffbb158837a4",
@@ -244,7 +251,6 @@
          "0bf5d731-967f-4e38-bc52-573973d36341",
          "a71adf28-3a04-4379-9a2f-a167b6e8235d",
          "4c536d0b-b1bd-4481-8ae0-e5d5419d6bcd",
-         "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
          "dbf4af27-8a37-4a68-b0cd-65cfeaa14a78",
          "9cf418c8-5e58-4300-987a-5cf4e4b8a01d",
          "f8a248cb-a8df-4c6e-a5e9-45b418c8d5f2",
@@ -254,7 +260,6 @@
          "15d96995-b232-401e-a137-48808d8ba5c6",
          "52a9f76d-e9dd-4668-b01a-6c7ce77c81c7",
          "e458ed7f-ee15-410d-92f5-2d3698b7536d",
-         "f2bce601-d16c-4c5a-89f2-b30aacfbfed8",
          "1af16a3d-b501-4fc2-9dd2-d42ed0de4713",
          "100ebc06-2bb3-424c-86a0-aa083173dc80",
          "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
@@ -264,13 +269,14 @@
          "9c7aafd2-a905-4568-8b25-6c9cda090d24",
          "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad",
          "f351aca2-1653-4113-b614-089c5b05a1ab",
+         "419ebf3f-1c20-4f0c-90bd-7d339e60672e",
          "ea9ba595-e84d-44c0-9588-25f4adf622b8",
          "0014da28-aab7-4628-b069-23041abd10a6"
         ]
        },
-       "162cde42-8b22-4152-9416-2c4889738500": {
+       "3df00fa8-e9c5-44f6-a1e8-f606b6e668e4": {
         "title": "Batteritid",
-        "id": "162cde42-8b22-4152-9416-2c4889738500",
+        "id": "3df00fa8-e9c5-44f6-a1e8-f606b6e668e4",
         "references": [
          "6154afe5-f62b-458b-93e2-516729bf4e3f",
          "6a4967e5-fdd0-4640-ae10-4e7b0107e262",
@@ -286,10 +292,11 @@
          "bf62d835-3838-4f71-b7aa-cad9a9bdda52"
         ]
        },
-       "8e1d327e-16c6-4f7e-970b-8a0a508702f6": {
+       "b7e4bc47-f554-4a3e-ab42-95fbbd92d7d4": {
         "title": "Tilslutning og betjening",
-        "id": "8e1d327e-16c6-4f7e-970b-8a0a508702f6",
+        "id": "b7e4bc47-f554-4a3e-ab42-95fbbd92d7d4",
         "references": [
+         "11d8e44a-22d7-428c-83b0-f6a8a64a8903",
          "696d00ba-9b26-418d-8e55-41d04f65ab50",
          "6154afe5-f62b-458b-93e2-516729bf4e3f",
          "accdc844-2dd0-4c26-9c83-8ee44ee733fd",
@@ -298,26 +305,38 @@
          "23cd557d-0007-425d-ad1c-307411dd5e91"
         ]
        },
-       "40d11f96-66d9-4377-ab3f-8e6eeac21e67": {
-        "title": "Tilbehør og medfølgende udstyr",
-        "id": "40d11f96-66d9-4377-ab3f-8e6eeac21e67",
+       "0624b009-0cae-49cc-bf27-5da6e0d55f4d": {
+        "title": "Mobilitet og holdbarhed",
+        "id": "0624b009-0cae-49cc-bf27-5da6e0d55f4d",
+        "references": [
+         "c1e26889-ce5f-4715-8d2f-9d9fa5ce9447",
+         "da3244a3-c506-4d38-b131-063a3230052b",
+         "b9a1d935-2b7c-40ab-9fa6-954fbb5efa41",
+         "9e04b921-d1a8-412b-82b5-f0b4030d43d1",
+         "9c7aafd2-a905-4568-8b25-6c9cda090d24",
+         "c340f3b2-1c0f-48ff-a5c3-c5b35a5a48ad",
+         "bf62d835-3838-4f71-b7aa-cad9a9bdda52"
+        ]
+       },
+       "e42983cd-b30a-418c-ba65-0e63df290156": {
+        "title": "Medfølgende tilbehør",
+        "id": "e42983cd-b30a-418c-ba65-0e63df290156",
         "references": [
          "fedf6f59-5dcd-4262-a59b-734c2076ff53",
          "e074fe6a-eaba-4650-9a0f-bcfa5d1435f8",
-         "12f09704-3bcb-4525-9e65-ce50bb2da8b9",
-         "419ebf3f-1c20-4f0c-90bd-7d339e60672e"
+         "12f09704-3bcb-4525-9e65-ce50bb2da8b9"
         ]
        }
       },
-      "rating": 4.75510204081633,
-      "count": 147,
-      "reviewCount": 58,
+      "rating": 4.76,
+      "count": 150,
+      "reviewCount": 60,
       "distribution": {
        "1": 2,
        "2": 1,
        "3": 7,
        "4": 11,
-       "5": 126
+       "5": 129
       }
      }
     }
@@ -332,15 +351,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.75974025974026,
-   "count": 154,
-   "reviewCount": 60,
+   "rating": 4.76433121019108,
+   "count": 157,
+   "reviewCount": 62,
    "distribution": {
     "1": 2,
     "2": 1,
     "3": 7,
     "4": 12,
-    "5": 132
+    "5": 135
    }
   },
   "boxContent": [],

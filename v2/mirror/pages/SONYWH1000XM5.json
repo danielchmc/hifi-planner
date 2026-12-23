@@ -360,7 +360,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 12,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -607,12 +607,11 @@
      "productCode": "SONYWH1000XM5BL"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager mandag den 11. januar",
+     "deliveryDate": "2027-01-11T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -770,55 +769,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SONY WH-1000XM5 leverer en varm, punchy og medrivende lyd med kraftig støjreduktion, hvilket gør musik og støjende rejser særligt behagelige. Komfortable ørepuder, lang batteritid og praktiske betjeningsfunktioner giver en fremragende hverdagsoplevelse. Bluetooth-ydeevnen er generelt problemfri, selv om én anmeldelse rapporterer afbrydelser, mens vejledningen i butikken får stor ros.",
+   "summary": "SONY WH-1000XM5 leverer varm, fyldig og omsluttende lyd med fremragende komfort, stærk batteritid og meget effektiv støjreduktion. Høretelefonerne egner sig til transport, træning og lange lyttesessioner med praktisk Bluetooth og nyttig lydtilpasning via appen. Samlet set får produktet stor ros trods én rapport om, at Bluetooth-forbindelsen afbrydes efter omkring 30 minutter.",
    "headlines": {
-    "rich, powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som lækker, fremragende, i topklasse og virkelig god, med en sprød karakter og stærk musikgengivelse.",
-     "simpleTitle": "Fyldig, kraftfuld lyd",
+    "rich and enjoyable sound": {
+     "sentimentAnalysis": "Lyden roses konsekvent som lækker, fremragende og fantastisk med en sprød og omsluttende karakter.",
+     "simpleTitle": "Fyldig og behagelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "d336ae0c-374d-426c-a7e9-daf114d5285f"
+     "groupId": "58bc567b-1f76-4604-ac42-cb92a79ea2a9"
     },
-    "comfortable for extended wear": {
-     "sentimentAnalysis": "Flere anmeldelser roser høretelefonerne for at være behagelige, egnede til træning og uden ubehag ved brug.",
-     "simpleTitle": "Behagelige ved længere tids brug",
+    "comfortable for long wear": {
+     "sentimentAnalysis": "Høretelefonerne beskrives gentagne gange som behagelige, velsiddende og uden smertefuldt pres.",
+     "simpleTitle": "Behagelige ved lang tids brug",
      "bias": "positive",
      "key": "comfort",
-     "groupId": "0e01e38a-533b-4590-affd-b61f53b5559e"
+     "groupId": "deb1314d-604f-4e61-b8a4-0b2d23cf1059"
     },
     "long-lasting battery": {
-     "sentimentAnalysis": "Batteritiden roses konsekvent som god eller meget god.",
+     "sentimentAnalysis": "Batteritiden vurderes konsekvent som god eller meget god.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "45be81e8-5b68-4476-8542-b36559f16714"
+     "groupId": "32322be7-f9c7-4f9d-8d49-ab712353476a"
     },
     "powerful noise cancellation": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver den særdeles effektive støjreduktion på støjende ture og beskriver teknologien som meget god.",
+     "sentimentAnalysis": "Støjreduktionen beskrives som ekstremt kraftfuld og effektiv, især i et støjende køretøj.",
      "simpleTitle": "Kraftig støjreduktion",
      "bias": "positive",
-     "key": "noise_cancellation",
-     "groupId": "9523af1a-d26d-4639-a3a2-add0648e6256"
+     "key": "noise-cancellation",
+     "groupId": "be1ae25d-984e-44f8-aca6-5e34581e0f05"
     },
-    "bluetooth is smooth for some, but unstable for one user": {
-     "sentimentAnalysis": "Én anmeldelse roser problemfri Bluetooth, mens en anden rapporterer afbrydelse efter cirka 30 minutter, hvilket viser blandede forbindelsesoplevelser.",
-     "simpleTitle": "Bluetooth fungerer problemfrit for nogle, men ustabilt for én bruger",
-     "bias": "negative",
+    "bluetooth performance is mixed": {
+     "sentimentAnalysis": "Én anmeldelse roser den problemfri Bluetooth, mens en anden rapporterer en afbrydelse efter omkring 30 minutter, hvilket giver blandede tilbagemeldinger.",
+     "simpleTitle": "Bluetooth-ydeevnen er blandet",
+     "bias": "meh",
      "key": "bluetooth",
-     "groupId": "27cef56e-5a5a-46f3-9d7b-95c9ae981961"
-    },
-    "helpful, knowledgeable store service": {
-     "sentimentAnalysis": "Hjælpen i butikken roses som præcis og hjælpsom og giver lyst til at komme igen.",
-     "simpleTitle": "Hjælpsom og kompetent butiksservice",
-     "bias": "positive",
-     "key": "service",
-     "groupId": "1f8a5c94-f229-4bb8-b2c4-e2be28bc073e"
+     "groupId": "d999266e-7015-4697-995e-46c196a65735"
     }
    },
    "grouping": {
-    "d336ae0c-374d-426c-a7e9-daf114d5285f": {
+    "58bc567b-1f76-4604-ac42-cb92a79ea2a9": {
      "title": "Lydkvalitet",
-     "id": "d336ae0c-374d-426c-a7e9-daf114d5285f",
+     "id": "58bc567b-1f76-4604-ac42-cb92a79ea2a9",
      "references": [
       "08f85e14-54bc-4919-a6d7-7df83d417493",
       "80acd04f-0b37-4e08-9a4c-e180b7a61883",
@@ -827,9 +819,9 @@
       "59dd8f80-7bd3-41b0-b772-33ba3a7b618d"
      ]
     },
-    "0e01e38a-533b-4590-affd-b61f53b5559e": {
+    "deb1314d-604f-4e61-b8a4-0b2d23cf1059": {
      "title": "Komfort",
-     "id": "0e01e38a-533b-4590-affd-b61f53b5559e",
+     "id": "deb1314d-604f-4e61-b8a4-0b2d23cf1059",
      "references": [
       "08f85e14-54bc-4919-a6d7-7df83d417493",
       "4603ba5f-7de2-4317-a043-7f01ac8f62ec",
@@ -838,37 +830,29 @@
       "59dd8f80-7bd3-41b0-b772-33ba3a7b618d"
      ]
     },
-    "45be81e8-5b68-4476-8542-b36559f16714": {
+    "32322be7-f9c7-4f9d-8d49-ab712353476a": {
      "title": "Batteritid",
-     "id": "45be81e8-5b68-4476-8542-b36559f16714",
+     "id": "32322be7-f9c7-4f9d-8d49-ab712353476a",
      "references": [
       "4603ba5f-7de2-4317-a043-7f01ac8f62ec",
       "80acd04f-0b37-4e08-9a4c-e180b7a61883",
       "59dd8f80-7bd3-41b0-b772-33ba3a7b618d"
      ]
     },
-    "9523af1a-d26d-4639-a3a2-add0648e6256": {
+    "be1ae25d-984e-44f8-aca6-5e34581e0f05": {
      "title": "Støjreduktion",
-     "id": "9523af1a-d26d-4639-a3a2-add0648e6256",
+     "id": "be1ae25d-984e-44f8-aca6-5e34581e0f05",
      "references": [
       "cabed620-c0df-4e71-9e49-37ffb95a4d22",
       "4e7990a7-9ef0-4c0b-9069-9953e5214cf2"
      ]
     },
-    "27cef56e-5a5a-46f3-9d7b-95c9ae981961": {
+    "d999266e-7015-4697-995e-46c196a65735": {
      "title": "Bluetooth-forbindelse",
-     "id": "27cef56e-5a5a-46f3-9d7b-95c9ae981961",
+     "id": "d999266e-7015-4697-995e-46c196a65735",
      "references": [
       "d5d10219-c0e8-444c-a935-70b68a06cc00",
       "1fef6725-9067-475a-a390-934bdb174d12"
-     ]
-    },
-    "1f8a5c94-f229-4bb8-b2c4-e2be28bc073e": {
-     "title": "Kundeservice",
-     "id": "1f8a5c94-f229-4bb8-b2c4-e2be28bc073e",
-     "references": [
-      "a42e0243-abd8-4be7-9a2d-6470d6e95554",
-      "d5f6bb30-766e-45b9-8c14-1e633c58ba02"
      ]
     }
    },
