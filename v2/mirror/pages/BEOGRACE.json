@@ -350,7 +350,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 4,
+     "numberOfStoresExperience": 3,
      "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -432,44 +432,50 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BEOGRACE leverer en førsteklasses, varm og punchy lytteoplevelse med imponerende klarhed, stort lydbillede og særdeles effektiv støjkontrol. Luksuriøse materialer, raffineret konstruktion og alsidige funktioner gør øretelefonerne velegnede til musik, rejser, sport og gaming. Den ekstravagante pris og etuiets hurtigt drænede batteri er de største forbehold, men den fremragende lyd og kvalitet føles ægte high-end.",
+   "summary": "BEOGRACE leverer en enestående raffineret lytteoplevelse med varm, detaljeret og slagkraftig lyd samt et imponerende stort lydbillede. Eksklusive materialer, effektiv støjreduktion, en fremragende transparenstilstand og alsidige funktioner gør øretelefonerne velegnede til musik, rejser, sport, gaming og hverdagsbrug. Den høje pris og et etui, der hurtigt løber tør for strøm, er tydelige ulemper, men helhedsindtrykket er overvældende positivt, og værdien føles berettiget for krævende lyttere.",
    "headlines": {
-    "rich, clear and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmigt lyden som fantastisk, high-end og usædvanligt klar med en rummelig gengivelse samt afbalanceret bas, mellemtone og diskant.",
-     "simpleTitle": "Fyldig, klar og rummelig lyd",
+    "warm, spacious, highly detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den usædvanligt klare, afbalancerede og slagkraftige lyd samt den imponerende rummelige gengivelse.",
+     "simpleTitle": "Varm, rummelig og meget detaljeret lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "f9e65ea2-b7b9-432f-8b19-8d9fa9b964ed"
+     "key": "sound",
+     "groupId": "61f9e1a7-b622-4f97-b57a-dee14d62105c"
     },
-    "premium materials and craftsmanship": {
-     "sentimentAnalysis": "Øretelefonerne roses gentagne gange for et luksuriøst udseende, fremragende konstruktion, god håndfølelse og en tydeligt eksklusiv kvalitet.",
-     "simpleTitle": "Premium materialer og håndværk",
+    "premium materials and versatile construction": {
+     "sentimentAnalysis": "Øretelefonerne beskrives gentagne gange som luksuriøse, flot fremstillede og alsidige nok til sport, gaming, rejser og hverdagsbrug.",
+     "simpleTitle": "Eksklusive materialer og alsidig konstruktion",
      "bias": "positive",
      "key": "design-build",
-     "groupId": "814d4d89-a323-42d1-b556-66ba7c8cd52b"
+     "groupId": "08773bc2-3147-4fd9-9ee2-04bbd74101c7"
     },
-    "effective noise cancelling": {
-     "sentimentAnalysis": "ANC beskrives som effektiv i offentlig transport og bedre end i tidligere B&O-modeller, mens kontakten med omgivelserne bevares.",
-     "simpleTitle": "Effektiv støjreduktion",
+    "effective ANC and outstanding transparency": {
+     "sentimentAnalysis": "ANC’en vurderes som effektiv, mens transparenstilstanden især roses for naturlige samtaler og god opmærksomhed på omgivelserne.",
+     "simpleTitle": "Effektiv ANC og fremragende transparens",
      "bias": "positive",
      "key": "noise-control",
-     "groupId": "06973fcd-f1b9-49d2-90b9-dc68be1fb3cc"
+     "groupId": "3630df34-4659-47c3-880c-9740a5384512"
     },
-    "outstanding transparency mode": {
-     "sentimentAnalysis": "Transparenstilstanden roses for naturlige samtaler og tydelig opmærksomhed på nærmende køretøjer og andre lyde i omgivelserne.",
-     "simpleTitle": "Fremragende transparenstilstand",
+    "premium pricing feels justified": {
+     "sentimentAnalysis": "Trods den høje pris vurderes funktionerne, lyden og konstruktionen at være investeringen værd.",
+     "simpleTitle": "Premiumprisen føles berettiget",
      "bias": "positive",
-     "key": "noise-control",
-     "groupId": "06973fcd-f1b9-49d2-90b9-dc68be1fb3cc"
+     "key": "price-value",
+     "groupId": "95c63cec-5f43-44f7-bf32-9ea64bbebf8c"
+    },
+    "the price is unmistakably extravagant": {
+     "sentimentAnalysis": "Den høje pris nævnes gentagne gange som en væsentlig hindring, selv om købet stadig anses for det værd.",
+     "simpleTitle": "Prisen er utvivlsomt ekstravagant",
+     "bias": "negative",
+     "key": "price-value",
+     "groupId": "95c63cec-5f43-44f7-bf32-9ea64bbebf8c"
     }
    },
    "grouping": {
-    "f9e65ea2-b7b9-432f-8b19-8d9fa9b964ed": {
+    "61f9e1a7-b622-4f97-b57a-dee14d62105c": {
      "title": "Lydkvalitet",
-     "id": "f9e65ea2-b7b9-432f-8b19-8d9fa9b964ed",
+     "id": "61f9e1a7-b622-4f97-b57a-dee14d62105c",
      "references": [
       "1700657d-4bab-4c73-9f2c-fe1aa053fb1b",
-      "b4470354-ab1a-4774-af46-4b5c59fbab17",
       "78e38fad-e4b9-40e4-a95c-f64c69906c23",
       "d64010e1-c808-40db-8f7f-e45e2f116ffc",
       "70458b88-dfb1-42b4-9f40-d49a9708d53e",
@@ -480,22 +486,32 @@
       "593e92d1-0c2f-4bd1-8017-a4166eb36163"
      ]
     },
-    "814d4d89-a323-42d1-b556-66ba7c8cd52b": {
+    "08773bc2-3147-4fd9-9ee2-04bbd74101c7": {
      "title": "Design og byggekvalitet",
-     "id": "814d4d89-a323-42d1-b556-66ba7c8cd52b",
+     "id": "08773bc2-3147-4fd9-9ee2-04bbd74101c7",
      "references": [
+      "78e38fad-e4b9-40e4-a95c-f64c69906c23",
       "d82e3fad-fbf9-44fe-b37b-37212e269f59",
       "f793d090-d29b-48c6-9f01-4fa3fc528885",
       "ad7c3d09-9388-47a2-8a06-d60ea71ffed0",
       "6208a855-883f-4c8e-85f1-773688dbfd0a"
      ]
     },
-    "06973fcd-f1b9-49d2-90b9-dc68be1fb3cc": {
-     "title": "Støjkontrol",
-     "id": "06973fcd-f1b9-49d2-90b9-dc68be1fb3cc",
+    "3630df34-4659-47c3-880c-9740a5384512": {
+     "title": "Støjreduktion og transparens",
+     "id": "3630df34-4659-47c3-880c-9740a5384512",
      "references": [
       "78e38fad-e4b9-40e4-a95c-f64c69906c23",
       "d82e3fad-fbf9-44fe-b37b-37212e269f59",
+      "ad7c3d09-9388-47a2-8a06-d60ea71ffed0"
+     ]
+    },
+    "95c63cec-5f43-44f7-bf32-9ea64bbebf8c": {
+     "title": "Pris og værdi",
+     "id": "95c63cec-5f43-44f7-bf32-9ea64bbebf8c",
+     "references": [
+      "78e38fad-e4b9-40e4-a95c-f64c69906c23",
+      "f793d090-d29b-48c6-9f01-4fa3fc528885",
       "ad7c3d09-9388-47a2-8a06-d60ea71ffed0"
      ]
     }
