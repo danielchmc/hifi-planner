@@ -112,8 +112,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "availableQuantity": 134,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 130,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -188,7 +188,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 81,
+     "availableQuantity": 78,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -215,48 +215,56 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SONBEAMWM er en elegant og solid monteringsløsning, der passer perfekt til Sonos Beam og giver en ren og diskret opsætning. Monteringen er generelt hurtig og enkel, med en robust konstruktion og gennemtænkt plads til kabler. Helhedsindtrykket er gennemført og overbevisende, selv om én installation viste sig at være usædvanligt vanskelig.",
+   "summary": "SONBEAMWM er et elegant, solidt og gennemtænkt beslag, der passer perfekt til Sonos Beam og sidder pænt under fjernsynet. Monteringen er generelt hurtig og enkel, og der er praktisk plads til kabelbakken. Det slanke design gør opsætningen diskret og bevarer en ren og medrivende hjemmebiografoplevelse.",
    "headlines": {
-    "excellent fit and discreet design": {
-     "sentimentAnalysis": "Beslaget roses for at passe til Sonos Beam, sidde pænt under fjernsynet og være slankt eller næsten usynligt.",
-     "simpleTitle": "Fremragende pasform og diskret design",
+    "quick and easy installation": {
+     "sentimentAnalysis": "Monteringen beskrives generelt som nem og ukompliceret.",
+     "simpleTitle": "Hurtig og nem montering",
      "bias": "positive",
-     "key": "design_fit",
-     "groupId": "02517291-afd7-46a8-bc94-792df5cfe2cf"
+     "key": "easy_installation",
+     "groupId": "0c88c2db-155c-4e43-a1cb-ba81a8602dea"
     },
-    "simple, quick installation": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver monteringen som enkel og hurtig.",
-     "simpleTitle": "Enkel og hurtig montering",
+    "perfect fit under the television": {
+     "sentimentAnalysis": "Beslaget roses gentagne gange for pasformen til Sonos Beam og den perfekte placering under fjernsynet.",
+     "simpleTitle": "Perfekt pasform under fjernsynet",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "42ea8015-d2c4-4b45-8c2a-bd0c8cda8cd2"
+     "key": "fit_under_tv",
+     "groupId": "1d79aa4f-d1dc-41e4-ba84-f79aacbea0bb"
     },
-    "solid construction with useful cable space": {
-     "sentimentAnalysis": "Beslaget opleves som gennemtænkt og solidt og har plads til kabelhåndtering.",
-     "simpleTitle": "Solid konstruktion med praktisk kabelplads",
+    "slim and unobtrusive design": {
+     "sentimentAnalysis": "Det slanke, enkle og næsten usynlige udseende er en gennemgående designfordel.",
+     "simpleTitle": "Slankt og diskret design",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "1fcebedd-3a33-4690-ab49-3c0105be1869"
+     "key": "slim_design",
+     "groupId": "1d79aa4f-d1dc-41e4-ba84-f79aacbea0bb"
+    },
+    "sturdy construction with cable space": {
+     "sentimentAnalysis": "Konstruktionen føles solid og har praktisk plads til en kabelbakke bag beslaget.",
+     "simpleTitle": "Solid konstruktion med plads til kabler",
+     "bias": "positive",
+     "key": "solid_cable_ready",
+     "groupId": "cac34563-bfbd-4593-ad6f-382578f125c0"
     }
    },
    "grouping": {
-    "02517291-afd7-46a8-bc94-792df5cfe2cf": {
+    "1d79aa4f-d1dc-41e4-ba84-f79aacbea0bb": {
      "title": "Design og pasform",
-     "id": "02517291-afd7-46a8-bc94-792df5cfe2cf",
+     "id": "1d79aa4f-d1dc-41e4-ba84-f79aacbea0bb",
      "references": [
       "15acdf0b-4a6c-43bb-bba7-eca0f96e1321",
       "c883007c-e2f1-4c74-be67-c7c931053f90",
+      "2ffd7209-e519-4922-9f80-667a9dbc45e5",
       "5216c60f-459d-4ef4-a2e1-221c2babdb82",
       "bc2ce708-d927-40ca-bd7b-68b8cfbf7a83",
       "bb662566-65c3-40ff-9caf-dbdeb45788f1",
       "82321d29-540c-4417-8081-85e122a08f4b",
-      "7ffb1b13-5389-4266-89ff-44429b9f4f7d",
-      "c80a72b6-1878-416f-aace-1e7ce15664a1"
+      "c80a72b6-1878-416f-aace-1e7ce15664a1",
+      "7ffb1b13-5389-4266-89ff-44429b9f4f7d"
      ]
     },
-    "42ea8015-d2c4-4b45-8c2a-bd0c8cda8cd2": {
+    "0c88c2db-155c-4e43-a1cb-ba81a8602dea": {
      "title": "Montering",
-     "id": "42ea8015-d2c4-4b45-8c2a-bd0c8cda8cd2",
+     "id": "0c88c2db-155c-4e43-a1cb-ba81a8602dea",
      "references": [
       "1f35d4cd-6d73-4dad-9d85-25d47e085164",
       "048669f2-614d-4342-bcb2-809ca4ef49a9",
@@ -265,12 +273,13 @@
       "f756b23f-2183-45c6-9cdb-f71959b30e68"
      ]
     },
-    "1fcebedd-3a33-4690-ab49-3c0105be1869": {
+    "cac34563-bfbd-4593-ad6f-382578f125c0": {
      "title": "Byggekvalitet",
-     "id": "1fcebedd-3a33-4690-ab49-3c0105be1869",
+     "id": "cac34563-bfbd-4593-ad6f-382578f125c0",
      "references": [
       "2ffd7209-e519-4922-9f80-667a9dbc45e5",
-      "2b5a29d5-26f0-488a-b032-cd2340d452e4"
+      "2b5a29d5-26f0-488a-b032-cd2340d452e4",
+      "bc2ce708-d927-40ca-bd7b-68b8cfbf7a83"
      ]
     }
    },

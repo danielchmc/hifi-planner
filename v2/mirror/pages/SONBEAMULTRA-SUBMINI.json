@@ -153,7 +153,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 277,
+        "availableQuantity": 152,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.999,-",
@@ -176,7 +176,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 171,
+        "availableQuantity": 105,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "2.999,-",
@@ -188,35 +188,44 @@
      ],
      "parentProductCode": "SONSUBMINI",
      "reviews": {
-      "summary": "SONOS Sub Mini leverer varm, fyldig og overraskende dyb bas fra et kompakt kabinet og gør musik, film og tv mere fyldig, bred og omsluttende. Integrationen med Beam, Arc, Era og andre Sonos-højttalere er som regel problemfri, mens det kompakte design passer godt til små og mellemstore rum. Enkelte anmeldelser nævner besværlig opsætning i appen, mindre dybde end den store Sub og en høj pris, men den samlede vurdering er meget begejstret.",
+      "summary": "SONOS SUBMINI leverer en varm, slagkraftig og overraskende dyb basopgradering i et kompakt format. Subwooferen passer særligt godt sammen med Beam, Arc, Era og andre Sonos-systemer og skaber et fyldigere og mere omsluttende lydbillede til musik, film og tv. Den nemme opsætning, det diskrete design og den stærke ydelse i små og mellemstore rum roses bredt, selv om enkelte nævner app- eller forbindelsesproblemer samt en høj pris.",
       "headlines": {
-       "warm, deep bass makes music and films feel fuller": {
-        "sentimentAnalysis": "Sub Mini roses gentagne gange for varm, dyb og fyldig bas samt et mere omsluttende og rumfyldende lydbillede.",
-        "simpleTitle": "Varm og dyb bas gør musik og film mere fyldig",
+       "deep, powerful bass": {
+        "sentimentAnalysis": "Anmeldelserne roser den dybe, rene og slagkraftige bas, som gør musik, film og tv mere fyldigt og omsluttende.",
+        "simpleTitle": "Dyb og kraftfuld bas",
         "bias": "positive",
         "key": "sound",
-        "groupId": "b932cda9-f3be-4f6b-9281-559b6eeadeca"
+        "groupId": "e13cc90f-c65c-47ca-8972-c8372a3f2a44"
        },
-       "compact size delivers impressive output": {
-        "sentimentAnalysis": "Den lille konstruktion beskrives ofte som overraskende kraftfuld og velegnet til små og mellemstore rum.",
-        "simpleTitle": "Kompakt størrelse med imponerende lyd",
+       "easy Sonos integration": {
+        "sentimentAnalysis": "Mange anmeldelser beskriver tilslutning, appstyring og integration med eksisterende Sonos-udstyr som hurtig og enkel.",
+        "simpleTitle": "Nem Sonos-integration",
         "bias": "positive",
-        "key": "sound",
-        "groupId": "b932cda9-f3be-4f6b-9281-559b6eeadeca"
+        "key": "setup",
+        "groupId": "95b45fed-d0f8-4cb5-b73e-a5fead61bfbc"
        },
-       "app setup can be troublesome": {
-        "sentimentAnalysis": "Selvom mange finder integrationen nem, nævner flere anmeldelser app-fejl, forbindelsesproblemer eller tidskrævende opsætning.",
-        "simpleTitle": "Opsætning via appen kan være besværlig",
+       "compact and easy to place": {
+        "sentimentAnalysis": "Det kompakte og diskrete design roses ofte for at passe ind i små rum og eksisterende indretninger uden at miste effekt.",
+        "simpleTitle": "Kompakt og nem at placere",
+        "bias": "positive",
+        "key": "design",
+        "groupId": "38e35f77-cf98-4d1a-b527-bf5cd1f4cf91"
+       },
+       "some setups are frustrating": {
+        "sentimentAnalysis": "En mindre gruppe nævner app-fejl, besværlig genforbindelse til Wi-Fi eller ustabil forbindelse til soundbaren, hvilket gør opsætningen mere tidskrævende end forventet.",
+        "simpleTitle": "Nogle opsætninger er frustrerende",
         "bias": "negative",
         "key": "setup",
-        "groupId": "7e420b06-da17-4580-9c82-0f3368c0386d"
+        "groupId": "95b45fed-d0f8-4cb5-b73e-a5fead61bfbc"
        }
       },
       "grouping": {
-       "b932cda9-f3be-4f6b-9281-559b6eeadeca": {
+       "e13cc90f-c65c-47ca-8972-c8372a3f2a44": {
         "title": "Lydkvalitet",
-        "id": "b932cda9-f3be-4f6b-9281-559b6eeadeca",
+        "id": "e13cc90f-c65c-47ca-8972-c8372a3f2a44",
         "references": [
+         "1504e36d-2ac8-4fed-8a08-97c3835785d4",
+         "0627a30b-c019-4ef9-bfb9-6387415df6fd",
          "e5d7e0f8-f269-4250-b74a-7402302f7043",
          "eab229f3-1968-445b-97c6-8c4f31f87540",
          "940cac89-44d8-418d-b812-dcc51125f8ef",
@@ -224,17 +233,17 @@
          "09c98c08-99bf-42a9-b6c9-ba85e109d932",
          "45514039-a9ab-4f9f-8bef-0ba5f4e9157a",
          "d9dc50d7-4ee2-40ac-b4c7-e18ec9a9058b",
+         "e94e0dd8-5377-4a33-b8f9-1dbd95e5103d",
          "811d2582-11a0-4f58-83c9-ac86baf53e28",
          "27a151cb-e4d0-482b-87cf-40f266de1a1e",
          "27daa63c-80d9-45e6-aaa0-603d27e09d6d",
          "69889d52-ca7f-4b1b-822d-5b3628b403f4",
-         "8ca506b3-20f6-4d41-a975-8cc6b8be302f",
-         "7bfaff71-af1e-479f-9d98-cd299aba7da1",
-         "123da7b6-4797-4af1-ae70-dcf37844c037",
          "23e1aa4c-549f-4651-b612-fd539893e98e",
          "e6baa3ad-4291-4de4-85d4-bd6a6049276e",
+         "67e8c30d-c7be-4dbe-8884-991beed1e1f3",
          "fa796878-61dc-49a3-a962-fa67e4aed6f2",
-         "7f632d36-b047-48fa-ae7c-c57c897cd70d",
+         "6f9ac95a-fc00-45f2-b310-73a379d0f981",
+         "a786ebcc-cf38-4273-a8aa-2d6e9c2be43d",
          "3f28ee5b-218c-48c9-bf2e-a666474a26c6",
          "ad9c3ce5-66db-4b23-9c23-03505e94f346",
          "9a7c8412-606d-44db-a136-177b523b6dbe",
@@ -245,13 +254,14 @@
          "2abba369-0b76-40ef-b4f4-ce8e0dd8cf5d",
          "f6150870-dce5-4229-a13b-32a1bbfd1bfe",
          "70f127cd-8fd9-48da-99ee-4c05436c97fd",
+         "f5ddcc98-94a3-42a8-8f05-9dee3c3d69ea",
          "2e933ec4-9262-472b-9bee-7782c68b7993",
          "647f5307-8492-4255-b1bd-cf1596461edf",
          "b77dfc97-3779-4164-b45e-805aaf81409b",
          "5ae2c09e-2cd2-4b7f-95c8-74a694bb0bb9",
          "289fbf05-f305-406a-a7d5-b695212fdb7f",
-         "34aed335-f60d-4292-b843-8b6b0dbc6fc1",
          "b5b7ddf9-e007-4e95-b995-3f9ae381fa67",
+         "34aed335-f60d-4292-b843-8b6b0dbc6fc1",
          "a8a61a4d-6a9b-4d79-827c-5f0d39b2f7f6",
          "2d2226bc-d2f1-4713-983a-669162177a0f",
          "dd7e0caf-c77c-44f0-af4f-72df94e29ad2",
@@ -261,31 +271,41 @@
          "10d54a2f-2ab8-4a33-a482-7b99ebe84c05",
          "445b0e49-caf3-4f7e-ab64-80b1060ac5e8",
          "90a0ccdf-c1de-47d3-b4d4-08c9713d0fdc",
-         "c928f733-b651-4dda-98c1-cadbaa10e2cf",
          "4c434e55-dbba-42f0-815e-dd2ff25595d3",
          "39bd6bab-f2d3-46f1-ac99-19fc07b19b68",
          "3aed9a1c-f15c-45f8-b0c5-6e04e99a8f58",
          "e0252055-9861-4dbb-bb7b-0fb2cc0be089",
-         "e0d04f7f-7430-466f-b04a-f2a56dc68019",
          "b3fc4e66-8f85-43cb-90cf-b6401cb67fad",
          "54191913-a59d-4854-a7e8-e04666b6b01e",
          "2b15a3eb-a714-4748-a026-ab03e6548dfa",
+         "b28ce466-af40-4ee3-9c5e-01005c104042",
+         "24d744e2-a549-4108-9f12-cb2a5dc0d972",
          "9061fab9-e1ee-456d-a187-fa1fe28dd1da",
          "869e7f62-ebba-4914-bce0-a585364d9645",
+         "a89cabc1-e724-4ffb-aa91-ae3979eb8105",
+         "15ac4a9b-9934-49ce-aab6-cd3fa4f2cfa0",
          "442b95a9-fcdf-4e13-bcf1-0c25d99754aa",
          "15aae121-4599-4db3-b2c6-d067b580034d",
+         "a3274e6d-4d92-4071-bab6-35abae5a398b",
          "271f385b-4a4f-4034-becd-29c0ede6a955",
          "9ac46186-5b8a-491c-8125-3a77ddcfa7bc",
          "97a1c9d5-0942-4d77-acfd-ed5014a2b952",
          "af845ecb-cb4b-4251-b564-09d7237f2213",
          "37b616d3-0e30-4034-84f6-89a6747e837b",
          "3aa03143-2e30-4052-b0a5-ad61ba0dd6cf",
+         "3039af31-d34c-4ed2-a770-9e55ac53d637",
+         "d95c9a6e-6bfe-43c0-874e-57a1e5156b61",
+         "17eb2df9-1528-447f-b04a-e21102da3d1c",
+         "a1b52722-6378-4e16-b29a-cf04434350d6",
+         "3b75332d-4b8e-4487-9c00-68aae2f31ebe",
+         "99f13977-5326-4104-9d38-24ec2deaad59",
+         "eb2f6d45-9508-430f-a18f-4a5d392f3235",
          "70c9b0e3-5957-4777-a13b-6a50780ff81c",
+         "17299062-b2e9-47e9-b35e-fbb864d68c58",
          "b39fb040-d6ad-4208-9e3b-7e233e4a1bb1",
          "0981a3bb-fcad-4a7a-abbb-196e1932980d",
          "d42196c7-d9c8-465b-a0bc-07c59ba5f466",
          "5876352c-6345-454e-a647-0e16dc2e888d",
-         "df2e7968-99b2-4065-97aa-b4abbc6f12a7",
          "cc500e17-4fd5-4976-8737-778f1d8eff34",
          "340a7110-54da-4c0b-a62b-3573b3aa4ba4",
          "111e0c1a-27f9-4943-ab88-b41fadb5b5e1",
@@ -293,6 +313,7 @@
          "909c7497-80fc-4522-bd86-d77c76b032ba",
          "4e312312-cf94-44b6-adfe-912a66a3c55c",
          "61528e50-ec2b-401c-97c1-84c200fc7e24",
+         "6579e58a-c5b9-4167-ae0a-db6d07fc8e83",
          "3084be53-c0a6-4d2a-8d5a-7349d541ea3c",
          "816d9922-8efa-4205-893d-b0b50dcf9290",
          "bd1b7b52-e505-4053-a5da-a4159225925e",
@@ -304,8 +325,10 @@
          "8e9af5f5-5bab-4ba1-9082-9cab2cbf694b",
          "1461012d-e919-4344-a75b-3b45493cb651",
          "dc711213-5d51-4058-9543-817d99516b07",
+         "bc69bf98-49c8-4665-8576-7c0e8c83cf2c",
          "3224841f-fb12-4c87-9644-e2cabadf56f1",
          "78b883a9-1265-4c19-b2c1-e93e6c0e7713",
+         "70e4dcd2-4a0d-4ea9-a1cd-53f4705addd3",
          "f0ca1895-7b05-4901-9339-02825e75e31d",
          "66327219-e8ae-4574-9fb5-77cf63cc1e23",
          "344b3206-100f-40af-85e4-e85ddc0319c5",
@@ -317,11 +340,13 @@
          "fc36dc8c-03fb-41b0-a153-a8d95e1dba40",
          "a97cfd6c-b862-4055-a820-0621b9d61c46",
          "bee8e254-2614-419b-af3c-2a5afbb9bfd2",
-         "2e640202-477b-446b-b4bd-de684660b9ae",
-         "36698058-c98e-46d3-afa6-390128b6cfea",
+         "03154a2f-5756-4f7e-b0c8-8f138da7fb53",
+         "2e640202-477b-446b-b4dc-de684660b9ae",
+         "1cbcb4f5-ef7d-4ae7-b4cc-80ba9ec2576e",
          "863b6874-4cd0-46e3-b2e9-08865c77343b",
          "e05401f9-4e4d-4685-b2e7-1385d89c9746",
          "7b0a6cf6-ecbb-4d5a-892a-b70e22b9bd98",
+         "2fae3386-6e06-456e-bb5f-0924602c220f",
          "e13401c8-429d-4899-acb3-1da1b6794386",
          "33c2bc2f-7ff6-4482-ba44-cde81f7f6196",
          "8fdf511f-2464-43eb-85bf-da3b9be423fc",
@@ -345,54 +370,87 @@
          "8617234c-e25d-4c0f-81a2-2511c80570ed"
         ]
        },
-       "7e420b06-da17-4580-9c82-0f3368c0386d": {
+       "95b45fed-d0f8-4cb5-b73e-a5fead61bfbc": {
         "title": "Opsætning og integration",
-        "id": "7e420b06-da17-4580-9c82-0f3368c0386d",
+        "id": "95b45fed-d0f8-4cb5-b73e-a5fead61bfbc",
         "references": [
          "8bb4d68f-2e10-4938-8ae8-9b594501d71f",
          "d9dc50d7-4ee2-40ac-b4c7-e18ec9a9058b",
          "27a151cb-e4d0-482b-87cf-40f266de1a1e",
+         "123da7b6-4797-4af1-ae70-dcf37844c037",
          "3eb6c8d5-fa9f-4c65-8d20-87a867c14d2b",
-         "6f9ac95a-fc00-45f2-b310-73a379d0f981",
          "fa796878-61dc-49a3-a962-fa67e4aed6f2",
          "7f632d36-b047-48fa-ae7c-c57c897cd70d",
-         "123da7b6-4797-4af1-ae70-dcf37844c037",
-         "5b2d1b1f-b42e-453e-9d96-6e1e639f7b0f",
-         "57087143-c3da-451d-93fe-1d0e6e1d7784",
-         "f2a81222-fe27-4f92-83ea-e033aef6d3ab",
-         "869e7f62-ebba-4914-bce0-a585364d9645",
-         "a0c28fb0-a6cb-4961-98d6-a397b83b63cf",
-         "57f6f595-c2ce-4088-be26-740e0a814219",
+         "6f9ac95a-fc00-45f2-b310-73a379d0f981",
          "a786ebcc-cf38-4273-a8aa-2d6e9c2be43d",
+         "9a7c8412-606d-44db-a136-177b523b6dbe",
+         "7bfaff71-af1e-479f-9d98-cd299aba7da1",
+         "f6150870-dce5-4229-a13b-32a1bbfd1bfe",
+         "3aed9a1c-f15c-45f8-b0c5-6e04e99a8f58",
          "b28ce466-af40-4ee3-9c5e-01005c104042",
-         "c28dd9f9-ff0b-48d3-9eeb-b9c4ee5f47cc",
-         "5470219b-892f-4276-83c6-c4d4d2bfccb5",
+         "869e7f62-ebba-4914-bce0-a585364d9645",
          "4e72ec76-108f-42df-adca-013ff3c9957e",
-         "27617649-1a7e-4cdf-953b-e5c8615b14c7",
-         "c928f733-b651-4dda-98c1-cadbaa10e2cf",
-         "1cbcb4f5-ef7d-4ae7-b4cc-80ba9ec2576e",
+         "af845ecb-cb4b-4251-b564-09d7237f2213",
+         "3b75332d-4b8e-4487-9c00-68aae2f31ebe",
          "3039af31-d34c-4ed2-a770-9e55ac53d637",
          "1b2b62a0-3c54-4db1-942a-f4a1f8efeb6d",
-         "3b75332d-4b8e-4487-9c00-68aae2f31ebe",
          "99f13977-5326-4104-9d38-24ec2deaad59",
          "eb2f6d45-9508-430f-a18f-4a5d392f3235",
          "4e312312-cf94-44b6-adfe-912a66a3c55c",
          "c28dd9f9-ff0b-48d3-9eeb-b9c4ee5f47cc",
-         "af845ecb-cb4b-4251-b564-09d7237f2213",
-         "d1b886c1-3b8f-4c93-bace-12f26fa36930",
-         "8617234c-e25d-4c0f-81a2-2511c80570ed"
+         "5470219b-892f-4276-83c6-c4d4d2bfccb5",
+         "1cbcb4f5-ef7d-4ae7-b4cc-80ba9ec2576e",
+         "27617649-1a7e-4cdf-953b-e5c8615b14c7",
+         "ad90c427-3751-462f-8cba-72a1f9c8381a",
+         "d886c512-86a5-4736-88fd-166d03e3cb9a",
+         "fc36dc8c-03fb-41b0-a153-a8d95e1dba40",
+         "bee8e254-2614-419b-af3c-2a5afbb9bfd2",
+         "2e640202-477b-446b-b4dc-de684660b9ae",
+         "36698058-c98e-46d3-afa6-390128b6cfea",
+         "84aeb69a-4e62-4188-9da2-c80b80768cd4",
+         "d1b886c1-3b8f-4c93-bace-12f26fa36930"
+        ]
+       },
+       "38e35f77-cf98-4d1a-b527-bf5cd1f4cf91": {
+        "title": "Størrelse og design",
+        "id": "38e35f77-cf98-4d1a-b527-bf5cd1f4cf91",
+        "references": [
+         "e94e0dd8-5377-4a33-b8f9-1dbd95e5103d",
+         "27a151cb-e4d0-482b-87cf-40f266de1a1e",
+         "27daa63c-80d9-45e6-aaa0-603d27e09d6d",
+         "62b1abb1-e9b6-4bc3-8fd2-4a71c3dd90b6",
+         "70f127cd-8fd9-48da-99ee-4c05436c97fd",
+         "dd7e0caf-c77c-44f0-af4f-72df94e29ad2",
+         "445b0e49-caf3-4f7e-ab64-80b1060ac5e8",
+         "90a0ccdf-c1de-47d3-b4d4-08c9713d0fdc",
+         "b3fc4e66-8f85-43cb-90cf-b6401cb67fad",
+         "e0252055-9861-4dbb-bb7b-0fb2cc0be089",
+         "442b95a9-fcdf-4e13-bcf1-0c25d99754aa",
+         "15aae121-4599-4db3-b2c6-d067b580034d",
+         "271f385b-4a4f-4034-becd-29c0ede6a955",
+         "e6fd036d-fdca-461d-9f1e-5063b556d7cf",
+         "3224841f-fb12-4c87-9644-e2cabadf56f1",
+         "816d9922-8efa-4205-893d-b0b50dcf9290",
+         "887874e2-c483-486a-80a6-53fa9da15464",
+         "f0ca1895-7b05-4901-9339-02825e75e31d",
+         "e13401c8-429d-4899-acb3-1da1b6794386",
+         "33c2bc2f-7ff6-4482-ba44-cde81f7f6196",
+         "8fdf511f-2464-43eb-85bf-da3b9be423fc",
+         "710bee82-2033-44ff-b4d3-d18bb9dc7ebd",
+         "84aeb69a-4e62-4188-9da2-c80b80768cd4",
+         "95c89d65-0cd1-4f61-b6ad-26f318143746"
         ]
        }
       },
-      "rating": 4.7752380952381,
-      "count": 525,
-      "reviewCount": 220,
+      "rating": 4.77504725897921,
+      "count": 529,
+      "reviewCount": 222,
       "distribution": {
        "1": 2,
        "2": 3,
        "3": 12,
-       "4": 77,
-       "5": 431
+       "4": 78,
+       "5": 434
       }
      }
     },
@@ -416,7 +474,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 450,
+        "availableQuantity": 438,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.690,-",
@@ -439,7 +497,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 254,
+        "availableQuantity": 252,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.690,-",
@@ -449,7 +507,61 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "SONBEAMULTRA"
+     "parentProductCode": "SONBEAMULTRA",
+     "reviews": {
+      "summary": "SONBEAMULTRA leverer en varm, kraftfuld og omsluttende lyd, der føles bemærkelsesværdigt stærk for en så kompakt soundbar. Film og TV får overbevisende bas og et markant løft i forhold til flere tidligere løsninger, mens installationen er enkel. Dolby Atmos-oplevelsen kan for nogle lyttere være mindre imponerende end forventet, men den samlede værdi og biografeffekt er fremragende.",
+      "headlines": {
+       "powerful, immersive sound for TV and films": {
+        "sentimentAnalysis": "Lyden roses bredt som usædvanligt kraftfuld, klar og biograflignende for en kompakt soundbar, især til film og TV.",
+        "simpleTitle": "Kraftfuld, omsluttende lyd til TV og film",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "4d859104-a071-4fab-b139-31672769463d"
+       },
+       "a major improvement over previous audio systems": {
+        "sentimentAnalysis": "Produktet beskrives konsekvent som et markant løft i forhold til tidligere soundbars, TV-højttalere eller hjemmebiografsystemer.",
+        "simpleTitle": "En markant forbedring i forhold til tidligere lydsystemer",
+        "bias": "positive",
+        "key": "upgrade",
+        "groupId": "2cba334e-64e2-4d7e-97a2-a8cf42549b6a"
+       }
+      },
+      "grouping": {
+       "4d859104-a071-4fab-b139-31672769463d": {
+        "title": "Lydkvalitet",
+        "id": "4d859104-a071-4fab-b139-31672769463d",
+        "references": [
+         "bcb0b2ac-09a1-4832-87d3-ce1838626059",
+         "8031dd24-4448-4886-8051-7eb928f80e72",
+         "9482a661-8958-489b-8ce2-3fcd4b0ac764",
+         "b6b144fc-8431-4a2e-8c85-70813a30b4d2",
+         "4c0f88fc-4a00-4dfd-931f-15134ac74b5b",
+         "e715cce6-b517-4ddf-86be-88eb90ca3cfc",
+         "5057b138-b928-4afa-b1f6-55c82d432c6e"
+        ]
+       },
+       "2cba334e-64e2-4d7e-97a2-a8cf42549b6a": {
+        "title": "Opgraderingsoplevelse",
+        "id": "2cba334e-64e2-4d7e-97a2-a8cf42549b6a",
+        "references": [
+         "8031dd24-4448-4886-8051-7eb928f80e72",
+         "b6b144fc-8431-4a2e-8c85-70813a30b4d2",
+         "4c0f88fc-4a00-4dfd-931f-15134ac74b5b",
+         "e715cce6-b517-4ddf-86be-88eb90ca3cfc"
+        ]
+       }
+      },
+      "rating": 4.64705882352941,
+      "count": 17,
+      "reviewCount": 7,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 2,
+       "4": 2,
+       "5": 13
+      }
+     }
     }
    ],
    "sellableOnWeb": true,
@@ -457,21 +569,21 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 17
+    "numberOfStoresExperience": 19
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.77037037037037,
-   "count": 540,
-   "reviewCount": 225,
+   "rating": 4.77106227106227,
+   "count": 546,
+   "reviewCount": 229,
    "distribution": {
     "1": 2,
     "2": 3,
     "3": 14,
-    "4": 79,
-    "5": 442
+    "4": 80,
+    "5": 447
    }
   },
   "boxContent": [
