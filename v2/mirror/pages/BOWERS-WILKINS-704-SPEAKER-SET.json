@@ -27,10 +27,10 @@
    "productCodes": [
     "BWFS700S3",
     "DENAVCX4800H",
-    "DENAVCX6800",
-    "MARACINEMA40",
     "MARACINEMA30",
-    "NADT778"
+    "NADT778",
+    "DENAVCX6800",
+    "MARACINEMA40"
    ],
    "isOutlet": "false"
   },
@@ -187,7 +187,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 23,
+        "availableQuantity": 20,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "17.999,-",
@@ -239,10 +239,11 @@
         "productCode": "BWHTM72S3WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 3-4 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "10.499,-",
        "priceRaw": 10499,
@@ -264,7 +265,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 3,
+        "availableQuantity": 5,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "10.499,-",
@@ -274,7 +275,75 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BWHTM72S3"
+     "parentProductCode": "BWHTM72S3",
+     "reviews": {
+      "summary": "Bowers & Wilkins HTM72 S3 leverer en varm, klar og dynamisk lyd med særligt imponerende gengivelse af stemmer i film. Den kompakte centerhøjttaler integrerer fremragende i 7-serien og fungerer overbevisende sammen med modeller som 704 og 804. Den solide konstruktion, de pladsvenlige mål og den fremragende værdi gør højttaleren til et meget tilfredsstillende valg.",
+      "headlines": {
+       "clear, powerful overall sound": {
+        "sentimentAnalysis": "Anmeldelserne roser gennemgående den fremragende, kraftfulde og meget gode lyd.",
+        "simpleTitle": "Klar og kraftfuld lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "095326c5-5331-4760-811f-80a3012ef35a"
+       },
+       "excellent match with 7 Series systems": {
+        "sentimentAnalysis": "Flere anmeldelser fremhæver den problemfri integration med højttalere fra 7-serien, herunder 704 og 804.",
+        "simpleTitle": "Fremragende match til 7-serien",
+        "bias": "positive",
+        "key": "compatibility",
+        "groupId": "1a2258a0-ac88-4061-ada6-03166025cebc"
+       },
+       "exceptional vocal and dialogue clarity": {
+        "sentimentAnalysis": "Stemmer i film og vokaler beskrives som exceptionelt klare og meget letforståelige.",
+        "simpleTitle": "Fremragende stemme- og dialogklarhed",
+        "bias": "positive",
+        "key": "voices",
+        "groupId": "4d468f3c-15f7-4e9e-b609-efe59053b1d5"
+       }
+      },
+      "grouping": {
+       "095326c5-5331-4760-811f-80a3012ef35a": {
+        "title": "Lydkvalitet",
+        "id": "095326c5-5331-4760-811f-80a3012ef35a",
+        "references": [
+         "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
+         "26d1fef4-4da4-4777-b419-50b391a6e62f",
+         "dc14974a-877d-409e-8897-5ec5306acef7",
+         "dfdb698e-afb5-4ae1-8a74-5788ff7ac49e",
+         "63cd04ca-606f-4666-83c4-47ea328ba840"
+        ]
+       },
+       "1a2258a0-ac88-4061-ada6-03166025cebc": {
+        "title": "Systemkompatibilitet",
+        "id": "1a2258a0-ac88-4061-ada6-03166025cebc",
+        "references": [
+         "1074c727-4969-477c-a336-bc7f4c8c7c63",
+         "e7652a01-87ed-4e3a-8050-2a2182e7c103",
+         "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
+         "a798bb7e-3dc4-4dd0-8e17-9d8edf56d592",
+         "87719f46-8890-4fd6-9480-53af76cec1d4"
+        ]
+       },
+       "4d468f3c-15f7-4e9e-b609-efe59053b1d5": {
+        "title": "Dialogklarhed",
+        "id": "4d468f3c-15f7-4e9e-b609-efe59053b1d5",
+        "references": [
+         "e7652a01-87ed-4e3a-8050-2a2182e7c103",
+         "63cd04ca-606f-4666-83c4-47ea328ba840"
+        ]
+       }
+      },
+      "rating": 4.82608695652174,
+      "count": 23,
+      "reviewCount": 11,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 4,
+       "5": 19
+      }
+     }
     },
     {
      "brand": "Bowers & Wilkins",
@@ -296,7 +365,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 6,
+        "availableQuantity": 4,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -319,7 +388,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 18,
+        "availableQuantity": 36,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -342,7 +411,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 46,
+        "availableQuantity": 44,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "28.998,-",
@@ -397,7 +466,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 44,
+        "availableQuantity": 40,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -420,7 +489,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 46,
+        "availableQuantity": 58,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -443,15 +512,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.83128834355828,
-   "count": 326,
+   "rating": 4.83282674772036,
+   "count": 329,
    "reviewCount": 155,
    "distribution": {
     "1": 4,
     "2": 1,
     "3": 3,
     "4": 30,
-    "5": 288
+    "5": 291
    }
   },
   "boxContent": [],

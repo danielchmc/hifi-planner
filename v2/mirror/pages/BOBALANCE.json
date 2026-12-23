@@ -33,8 +33,8 @@
   "brandPage": "/marker/bang-olufsen/",
   "recommendedProducts": {
    "productCodes": [
-    "BOA5",
-    "BOEXPLORE"
+    "BOEXPLORE",
+    "BOA5"
    ],
    "isOutlet": "false"
   },
@@ -179,8 +179,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 22490,
-     "unitPriceBefore": 21990
+     "unitPrice": 22490
     },
     "techSpecs": [
      {
@@ -224,7 +223,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 6,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -468,37 +467,45 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "BOBALANCE leverer en varm, klar og meget detaljeret lyd med en omsluttende, rumforbedrende tilstedeværelse, der føles imponerende kraftfuld i forhold til størrelsen. Raffinerede diskanttoner, tydelig klarhed og dynamisk musikalitet får velkendte optagelser til at fremstå helt nye. Det elegante design giver ekstra visuel appel, mens appen og softwaren kan være frustrerende ved opsætning og daglig brug.",
+   "summary": "BOBALANCE leverer varm, klar og medrivende lyd med imponerende fylde i forhold til den kompakte størrelse, pakket ind i et elegant design, der løfter ethvert rum. Raffinerede detaljer og en rummelig, engagerende gengivelse får musikken til at føles frisk og levende. Opsætning via app og software kan være frustrerende, men den fremragende lydkvalitet er stadig den største styrke.",
    "headlines": {
-    "clear, detailed and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående højttaleren for klar, detaljeret, fremragende og kraftfuld lyd samt imponerende output i forhold til størrelsen.",
-     "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
+    "rich, detailed sound with impressive clarity": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, raffinerede og meget detaljerede gengivelse med en medrivende karakter, der afslører nye sider af velkendt musik.",
+     "simpleTitle": "Fyldig, detaljeret lyd med imponerende klarhed",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "6dedc3f8-e8f6-46f9-a4a6-8120b95147a9"
+     "groupId": "c384269d-865b-4211-a4cb-b0cb32cb8acc"
     },
-    "elegant, room-enhancing design": {
-     "sentimentAnalysis": "Anmeldelserne beskriver produktet som smukt, stilfuldt og i stand til at løfte rummet visuelt.",
-     "simpleTitle": "Elegant design, der løfter rummet",
+    "elegant design enhances the room": {
+     "sentimentAnalysis": "Højttaleren beskrives gentagne gange som visuelt attraktiv og stilfuld og som noget, der løfter stemningen i rummet.",
+     "simpleTitle": "Elegant design løfter rummet",
      "bias": "positive",
      "key": "design",
-     "groupId": "14a0b26c-2ccd-443f-93ac-7a0c461649d1"
+     "groupId": "30e9a3f1-f39c-428d-a164-d84c03fe4c8a"
     },
-    "app and software setup can be troublesome": {
-     "sentimentAnalysis": "Flere anmeldelser nævner manglende software, en utilstrækkelig appoplevelse eller fejl under opsætningen, som især i starten skaber frustration.",
-     "simpleTitle": "Opsætning af app og software kan være besværlig",
+    "big, powerful sound for a compact speaker": {
+     "sentimentAnalysis": "Det kompakte kabinet leverer en rumfyldende og slagkraftig lyd, der overgår forventningerne til størrelsen.",
+     "simpleTitle": "Stor og kraftfuld lyd fra en kompakt højttaler",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "c384269d-865b-4211-a4cb-b0cb32cb8acc"
+    },
+    "app setup has glitches and is difficult to use": {
+     "sentimentAnalysis": "Appens funktion og opsætning kritiseres for vanskeligheder og fejl, der skaber frustration i begyndelsen.",
+     "simpleTitle": "Appopsætningen har fejl og er besværlig",
      "bias": "negative",
      "key": "app-software",
-     "groupId": "a2f6bb7c-f14a-48e8-9c68-62d622086570"
+     "groupId": "046465f2-5b5d-40d8-bb71-f7ac95f62340"
     }
    },
    "grouping": {
-    "6dedc3f8-e8f6-46f9-a4a6-8120b95147a9": {
+    "c384269d-865b-4211-a4cb-b0cb32cb8acc": {
      "title": "Lydkvalitet",
-     "id": "6dedc3f8-e8f6-46f9-a4a6-8120b95147a9",
+     "id": "c384269d-865b-4211-a4cb-b0cb32cb8acc",
      "references": [
       "0ec150d6-67e3-454f-ae7b-287f27ab62f3",
       "e3cf6166-20fa-472f-b2bc-06d72e78477a",
+      "8794fb72-4fd8-459f-8c68-142682ee629f",
       "01e79c26-286a-423b-95f4-e676bd0538f5",
       "17835e94-74a4-46af-8179-48a3a814b6ee",
       "4d828605-606f-45a2-9c39-c6ab012f52aa",
@@ -510,20 +517,21 @@
       "80852450-e21c-456c-bd06-68f7a8f0950a"
      ]
     },
-    "14a0b26c-2ccd-443f-93ac-7a0c461649d1": {
+    "30e9a3f1-f39c-428d-a164-d84c03fe4c8a": {
      "title": "Design",
-     "id": "14a0b26c-2ccd-443f-93ac-7a0c461649d1",
+     "id": "30e9a3f1-f39c-428d-a164-d84c03fe4c8a",
      "references": [
       "8794fb72-4fd8-459f-8c68-142682ee629f",
       "17835e94-74a4-46af-8179-48a3a814b6ee",
       "4d828605-606f-45a2-9c39-c6ab012f52aa",
       "91f6a09e-a328-415a-ab97-185542a4f3b6",
+      "69aa314f-25a9-479e-ae4e-be5d18bb972a",
       "7f320d3f-5f2e-44ac-bc47-3f9aca82fbc9"
      ]
     },
-    "a2f6bb7c-f14a-48e8-9c68-62d622086570": {
+    "046465f2-5b5d-40d8-bb71-f7ac95f62340": {
      "title": "App og software",
-     "id": "a2f6bb7c-f14a-48e8-9c68-62d622086570",
+     "id": "046465f2-5b5d-40d8-bb71-f7ac95f62340",
      "references": [
       "8794fb72-4fd8-459f-8c68-142682ee629f",
       "f397828b-a877-476a-9659-70b489fbf5c6",
