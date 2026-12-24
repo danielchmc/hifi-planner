@@ -153,10 +153,10 @@
         "productCode": "BWISW6WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "12.599,-",
        "priceRaw": 12599,
@@ -170,8 +170,7 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 26. december",
-    "deliveryDate": "2026-12-26T00:00:00Z",
+    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
     "canBuyOnline": true
    }
   },

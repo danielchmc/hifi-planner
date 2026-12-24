@@ -19,7 +19,7 @@
    "fddb5d94-a0be-429e-946c-08b38be5192c",
    "3de4e3a3-245b-47e2-9776-3ce0c873a0f7"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 395,
@@ -55,11 +55,11 @@
     "DALIPHANTOMK60",
     "DALIPHANTOME60",
     "BWCCM662",
-    "BWCCM663RD",
     "BWCCM664",
     "BWCCM683",
     "BWCCM684",
-    "DALIPHANTOMK80"
+    "DALIPHANTOMK80",
+    "BWCCM663RD"
    ],
    "isOutlet": "false"
   },
@@ -208,12 +208,11 @@
      "productCode": "BWCCM663WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 6,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

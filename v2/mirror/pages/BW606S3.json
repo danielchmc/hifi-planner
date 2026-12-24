@@ -232,7 +232,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 38,
+     "availableQuantity": 60,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -332,7 +332,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 204,
+     "availableQuantity": 232,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -439,7 +439,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 30,
+     "availableQuantity": 42,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -568,55 +568,48 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "B&W 606 S3 leverer en imponerende ren, detaljeret og rummelig lyd fra det kompakte kabinet med varm musikalitet, slagkraftig og kontrolleret bas samt klare diskanttoner. Højttalerne fungerer særligt godt til musik, tv og film og giver fremragende værdi ved omhyggelig placering og en passende forstærker. Nogle lyttere finder den analytiske diskant eller fremtrædende mellemtone trættende, mens vurderingen af bassen varierer fra helt tilstrækkelig til behov for en subwoofer.",
+   "summary": "B&W 606 S3 leverer en imponerende klar, detaljeret og rummelig lyd fra et kompakt kabinet med slagkraftig, kontrolleret bas, som ofte gør en subwoofer overflødig. Gengivelsen er dynamisk, præcis og medrivende til både musik og film, især sammen med en kompetent forstærker og korrekt placering. Samlet set er værdien fremragende, selv om nogle lyttere oplever diskanten eller de øvre mellemtoner som lyse, analytiske eller til tider trættende, og enkelte systemer kan have gavn af ekstra basstøtte.",
    "headlines": {
-    "clean, detailed sound with impressive clarity": {
-     "sentimentAnalysis": "Det dominerende indtryk er en usædvanligt klar, detaljeret og engagerende gengivelse over hele frekvensområdet.",
-     "simpleTitle": "Ren og detaljeret lyd med imponerende klarhed",
+    "powerful bass for a compact speaker": {
+     "sentimentAnalysis": "Mange anmeldelser beskriver bassen som dyb, stram, kontrolleret og overraskende fyldig i forhold til kabinettets størrelse, ofte uden behov for en subwoofer.",
+     "simpleTitle": "Kraftig bas fra en kompakt højttaler",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "8fffba72-dc37-4db0-b800-c152cdb72478"
+     "key": "bass_punch",
+     "groupId": "6d77c5ad-cdcb-408b-9130-f1d619b3ae75"
     },
-    "punchy bass beyond the cabinet size": {
-     "sentimentAnalysis": "Bassen beskrives gentagne gange som dyb, kontrolleret og overraskende fyldig for en kompakt standerhøjttaler.",
-     "simpleTitle": "Slagkraftig bas trods den kompakte størrelse",
+    "clear, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den rene, klare, detaljerede og brede gengivelse med høj tydelighed til både musik og film.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "234453a6-f69a-4d75-8af0-4cf246f42adb"
+     "key": "sound_clear",
+     "groupId": "277ba072-610a-4d34-ac70-17e6c66d8101"
     },
-    "analytical treble can sound tiring or unnatural": {
-     "sentimentAnalysis": "Et mindretal oplever diskanten som for skarp, mellemtonen som for fremtrædende eller gengivelsen som utilstrækkeligt lineær.",
-     "simpleTitle": "Analytisk diskant kan virke trættende eller unaturlig",
+    "premium appearance and solid construction": {
+     "sentimentAnalysis": "Anmeldelserne roser det attraktive, kompakte udseende og den generelt høje byggekvalitet, mens matchende standere løfter helhedsindtrykket.",
+     "simpleTitle": "Flot design og solid konstruktion",
+     "bias": "positive",
+     "key": "build_design",
+     "groupId": "daae43f6-271e-4173-92c1-e98bef8ad3c7"
+    },
+    "bright treble can become tiring": {
+     "sentimentAnalysis": "En mindre del af anmeldelserne oplever diskanten eller de øvre mellemtoner som fremtrædende, analytiske, kølige eller trættende med visse stemmer og genrer.",
+     "simpleTitle": "Lys diskant kan blive trættende",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "8fffba72-dc37-4db0-b800-c152cdb72478"
+     "key": "treble_brightness",
+     "groupId": "277ba072-610a-4d34-ac70-17e6c66d8101"
     },
-    "wide, immersive soundstage and precise imaging": {
-     "sentimentAnalysis": "Omhyggelig placering skaber en bred, tredimensionel gengivelse, hvor stemmer og instrumenter er nemme at lokalisere.",
-     "simpleTitle": "Bredt, omsluttende lydbillede og præcis placering",
-     "bias": "positive",
-     "key": "soundstage",
-     "groupId": "ae3a07a1-5912-4884-9329-ada786e26481"
-    },
-    "attractive, well-finished compact design": {
-     "sentimentAnalysis": "De kompakte kabinetter roses ofte for deres flotte udseende og solide finish.",
-     "simpleTitle": "Flot, veludført kompakt design",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "deb9b063-155d-464d-a13d-f24773687276"
-    },
-    "a subwoofer may be needed for heavier bass": {
-     "sentimentAnalysis": "Selvom bassen fra den kompakte højttaler ofte roses, har nogle anlæg stadig brug for en subwoofer for mere tyngde og fylde.",
-     "simpleTitle": "En subwoofer kan være nødvendig for tung bas",
+    "subwoofer may be useful for heavier bass": {
+     "sentimentAnalysis": "Nogle systemer og lyttere foretrækker en subwoofer for mere tyngde, slagkraft eller dybere bas, selv om mange anmeldelser finder den indbyggede bas tilstrækkelig.",
+     "simpleTitle": "En subwoofer kan være nyttig til mere dybbas",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "234453a6-f69a-4d75-8af0-4cf246f42adb"
+     "key": "subwoofer_need",
+     "groupId": "6d77c5ad-cdcb-408b-9130-f1d619b3ae75"
     }
    },
    "grouping": {
-    "8fffba72-dc37-4db0-b800-c152cdb72478": {
+    "277ba072-610a-4d34-ac70-17e6c66d8101": {
      "title": "Lydkvalitet",
-     "id": "8fffba72-dc37-4db0-b800-c152cdb72478",
+     "id": "277ba072-610a-4d34-ac70-17e6c66d8101",
      "references": [
       "1d15a0b0-33c5-4a79-8e9e-ad2c0383134a",
       "f993ab24-593d-4e91-928b-2f60e8ddc953",
@@ -630,10 +623,10 @@
       "3feaa0f4-bbc7-4e13-b2f0-bd9d46188f22",
       "74b9f3c2-9611-420d-b868-699b9c43cb27",
       "4e43bd8e-6117-4b67-9d8e-819c03e1ddd2",
-      "5882884f-1e69-4aac-8598-472d0c3583d7",
       "8be468ea-6615-4051-9b91-bd3e0957345e",
       "54ea777f-1b9c-4045-af4c-2ee423c31341",
       "00cf72c8-7595-4c6b-a370-3f06c5b75fac",
+      "bdc5adb0-21c8-4ae4-881a-5a474db2ab49",
       "1796a4af-7dde-4f08-adb8-ffbb24977fea",
       "d0be0d41-1b8c-44cc-beec-06c7d5945f40",
       "9d281970-7058-40c3-a019-6b77b0284963",
@@ -694,6 +687,7 @@
       "2960b1c8-f980-47bf-9107-5a81e62e6531",
       "faa7dbab-be42-4200-a5fc-d05b8831112c",
       "0077b812-0312-4be9-9e45-b8bf9cff95ed",
+      "d41b9318-d6c8-46ed-99ed-3d61a02ae9e9",
       "34cbe2a0-635f-487e-9ca6-53afef4d237f",
       "45c48872-cdaa-4a47-8d24-3f8ba4c3e742",
       "b1ac2363-6e89-4f22-845d-54f596c5f837",
@@ -711,9 +705,9 @@
       "231b53be-bd78-4aa3-b07b-e9b90d4bcd33"
      ]
     },
-    "234453a6-f69a-4d75-8af0-4cf246f42adb": {
+    "6d77c5ad-cdcb-408b-9130-f1d619b3ae75": {
      "title": "Basgengivelse",
-     "id": "234453a6-f69a-4d75-8af0-4cf246f42adb",
+     "id": "6d77c5ad-cdcb-408b-9130-f1d619b3ae75",
      "references": [
       "1d15a0b0-33c5-4a79-8e9e-ad2c0383134a",
       "f4c5b49f-873b-410c-8ca7-3c54fa7659b0",
@@ -722,10 +716,6 @@
       "47ad251a-df56-41f0-95a2-64d62388dafe",
       "74b9f3c2-9611-420d-b868-699b9c43cb27",
       "5882884f-1e69-4aac-8598-472d0c3583d7",
-      "00cf72c8-7595-4c6b-a370-3f06c5b75fac",
-      "1796a4af-7dde-4f08-adb8-ffbb24977fea",
-      "7a17b46c-72d0-4049-a09f-00f22770c74c",
-      "9b3f41f5-1491-4199-807b-93c92bba97bb",
       "667bced8-7ecd-4923-b849-0df4e30639bc",
       "ec5ae678-6e64-4898-aec6-fbf4e0a06a4f",
       "863625a6-fd37-4eba-ab58-f80dcec0674a",
@@ -739,25 +729,27 @@
       "5d89862b-7cf7-4f2f-980b-59eaa1551a4b",
       "1f7ad966-b15b-4aec-81fd-837eff7bac2f",
       "853bc544-3a9b-4bb1-bf03-51c93bfd031c",
+      "369aaf3d-570e-48dc-90b3-2467b79aa190",
       "2a64d9f3-a71f-4769-a686-b2c09ac846fa",
       "e19a7ac5-6735-434f-85d0-5b7c797dc342",
+      "d24b124d-624a-4ed5-935d-7723d0aa9dfd",
       "3a9be9ef-0b77-4b4b-ac2f-588fc67fd335",
       "125f9dce-ee6e-4389-b278-0aa626638f0e",
       "2960b1c8-f980-47bf-9107-5a81e62e6531",
       "3a1a7208-e023-4c2b-89a1-9206199a0fc7",
       "e63e6e95-d833-4d1a-aca7-6da161e20845",
-      "c425c5e5-8513-4e2f-b139-ad7e85ff5b7b",
       "fc685359-0004-4dfd-87c0-c52fe71c7aaa",
-      "b5c17d26-a519-4644-a1fb-052a37707bb6"
+      "b5c17d26-a519-4644-a1fb-052a37707bb6",
+      "9b3f41f5-1491-4199-807b-93c92bba97bb"
      ]
     },
-    "deb9b063-155d-464d-a13d-f24773687276": {
+    "daae43f6-271e-4173-92c1-e98bef8ad3c7": {
      "title": "Design og konstruktion",
-     "id": "deb9b063-155d-464d-a13d-f24773687276",
+     "id": "daae43f6-271e-4173-92c1-e98bef8ad3c7",
      "references": [
       "3feaa0f4-bbc7-4e13-b2f0-bd9d46188f22",
-      "d0be0d41-1b8c-44cc-beec-06c7d5945f40",
       "bdc5adb0-21c8-4ae4-881a-5a474db2ab49",
+      "d0be0d41-1b8c-44cc-beec-06c7d5945f40",
       "2960b1c8-f980-47bf-9107-5a81e62e6531",
       "ebc3a8f6-3ab0-4983-9602-ac599cd680a6",
       "481a3cf5-5e45-4fb8-9c81-33a359538e39",
@@ -765,34 +757,19 @@
       "fc685359-0004-4dfd-87c0-c52fe71c7aaa",
       "8199198b-d81e-4f42-9c29-24f12f6794d0",
       "231b53be-bd78-4aa3-b07b-e9b90d4bcd33",
-      "369aaf3d-570e-48dc-90b3-2467b79aa190",
-      "806861a0-745e-40fa-9f70-63a7dda84470"
-     ]
-    },
-    "ae3a07a1-5912-4884-9329-ada786e26481": {
-     "title": "Lydbillede og perspektiv",
-     "id": "ae3a07a1-5912-4884-9329-ada786e26481",
-     "references": [
-      "fa6badb3-7a77-427e-b4dc-1a4b07d505db",
-      "4e43bd8e-6117-4b67-9d8e-819c03e1ddd2",
-      "fc61d463-204b-4f9d-8e1f-1809d5f57623",
-      "863625a6-fd37-4eba-ab58-f80dcec0674a",
-      "853bc544-3a9b-4bb1-bf03-51c93bfd031c",
-      "125f9dce-ee6e-4389-b278-0aa626638f0e",
-      "231b53be-bd78-4aa3-b07b-e9b90d4bcd33",
-      "47ad251a-df56-41f0-95a2-64d62388dafe"
+      "369aaf3d-570e-48dc-90b3-2467b79aa190"
      ]
     }
    },
-   "rating": 4.9009009009009,
-   "count": 222,
+   "rating": 4.90178571428571,
+   "count": 224,
    "reviewCount": 102,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 18,
-    "5": 202
+    "5": 204
    }
   },
   "displayDecadeWarranty": true,
