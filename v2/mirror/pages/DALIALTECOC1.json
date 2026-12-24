@@ -306,7 +306,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 42,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -344,73 +344,89 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIALTECOC1 giver en varm, slagkraftig og omsluttende opgradering af hjemmebiografsystemer, især til Dolby Atmos- og surroundeffekter. Det kompakte, vinklede design gør placeringen fleksibel og diskret, mens lydkvaliteten roses bredt i forhold til størrelse og pris. Nogle brugere oplever, at højttalerne kræver omhyggelig justering af forstærkeren, har begrænset præcision ved placering af lydeffekter og har upraktisk små terminaler, som ikke passer til almindelige bananstik eller tykke kabler.",
+   "summary": "DALIALTECOC1 roses bredt som en kompakt og alsidig højttaler, der tilfører hjemmebiografer en rummelig, omsluttende og overbevisende højdeoplevelse. Lyden beskrives generelt som klar, varm, slagkraftig og særdeles effektiv til Dolby Atmos, surroundeffekter og endda musik, med et fremragende forhold mellem pris og kvalitet. Det kompakte design, den vinklede konstruktion og de fleksible placeringsmuligheder er store styrker, mens de små højttalerterminaler og til tider beskedne lydstyrke alene er de primære kritikpunkter.",
    "headlines": {
-    "warm, detailed sound for the size": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klar, fyldig og engagerende gengivelse med tydelige stemmer, nærværende mellemtone og stor filmeffekt.",
-     "simpleTitle": "Varm og detaljeret lyd i forhold til størrelsen",
+    "immersive, cinematic height effects": {
+     "sentimentAnalysis": "Højttalerne udvider lydbilledet markant og får højde- og surroundeffekter til at virke overbevisende, omsluttende og filmiske.",
+     "simpleTitle": "Omsluttende, filmiske højdeffekter",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "e1cb019b-cf23-4371-8353-8acff3fce563"
+     "key": "atmos",
+     "groupId": "b0e649b3-c554-41c2-ade4-6dd124c24e40"
     },
-    "immersive, room-filling Atmos effects": {
-     "sentimentAnalysis": "Højttalerne skaber et mærkbart større og mere omsluttende lydbillede med overbevisende overhead- og filmeffekter.",
-     "simpleTitle": "Omsluttende, rumfyldende Atmos-effekter",
+    "clear, warm and versatile sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver en præcis, klar og varm gengivelse med tydelige stemmer, filmisk dynamik, musikalitet og imponerende ydelse i forhold til størrelsen.",
+     "simpleTitle": "Klar, varm og alsidig lyd",
      "bias": "positive",
-     "key": "atmos-surround",
-     "groupId": "6fcb4cfc-8774-4908-a09c-b2d58be47b53"
+     "key": "sound",
+     "groupId": "95bc1a86-c0ad-4dcf-8ab9-de2181181bbf"
     },
-    "compact angled design simplifies placement": {
-     "sentimentAnalysis": "Det kompakte format, det flotte udseende og det vinklede kabinet gør placering på væg, loft eller andre højttalere nem.",
-     "simpleTitle": "Kompakt, vinklet design gør placeringen nem",
+    "compact and easy to place": {
+     "sentimentAnalysis": "Det kompakte, vinklede kabinet passer til trange rum og gør væg-, lofts- eller placering oven på andre højttalere enkel uden kompliceret monteringsudstyr.",
+     "simpleTitle": "Kompakt og nem at placere",
      "bias": "positive",
-     "key": "design-placement",
-     "groupId": "9a829915-4961-4d5e-95fc-2b2bf318295f"
+     "key": "design",
+     "groupId": "454d2e67-f7f0-4cc7-9605-59bba041be9d"
     },
-    "small terminals limit cable compatibility": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer de skrøbelige og for små fjederterminaler, fordi tykke højttalerkabler og almindelige bananstik er svære at bruge.",
-     "simpleTitle": "Små terminaler begrænser kabelkompatibiliteten",
+    "small terminals limit cable choice": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer de spinkle og små fjederterminaler, fordi tykke højttalerkabler og almindelige bananstik er vanskelige at bruge.",
+     "simpleTitle": "Små terminaler begrænser kabelvalget",
      "bias": "negative",
-     "key": "speaker-terminals",
-     "groupId": "e2e00897-3b7a-4c0d-885f-b3b3a04328ef"
+     "key": "terminals",
+     "groupId": "985a6a93-c8b3-4467-ad73-61d2d54d2521"
+    },
+    "modest output and limited object placement": {
+     "sentimentAnalysis": "Nogle lyttere oplever, at højttalerne kræver mere forstærkerlydstyrke og ikke placerer Atmos-objekter lige så præcist som større eller dedikerede lofthøjttalere.",
+     "simpleTitle": "Begrænset lydstyrke og objektplacering",
+     "bias": "negative",
+     "key": "sound",
+     "groupId": "95bc1a86-c0ad-4dcf-8ab9-de2181181bbf"
     }
    },
    "grouping": {
-    "6fcb4cfc-8774-4908-a09c-b2d58be47b53": {
-     "title": "Atmos- og surroundydelse",
-     "id": "6fcb4cfc-8774-4908-a09c-b2d58be47b53",
+    "b0e649b3-c554-41c2-ade4-6dd124c24e40": {
+     "title": "Dolby Atmos og surround",
+     "id": "b0e649b3-c554-41c2-ade4-6dd124c24e40",
      "references": [
       "daf3b993-668c-464b-a514-e85eeba8d512",
-      "bec56c60-c587-426c-9869-be1f54866a54",
       "740b649c-95ac-4024-a705-278017df6335",
       "85c6747b-edd3-45d6-b92b-7062f17addeb",
       "49f849e9-7612-4586-bc85-de4d7932300c",
+      "5c52e226-6251-486d-bff1-b8a98394a199",
+      "6841823c-8ce0-419e-84ad-f5a2e3c456e4",
+      "cd2ac910-618d-479a-a823-7e6d705ab5d6",
+      "0593d307-0dd6-486f-965b-ac2fce008845",
       "9974688c-a999-4c74-8f91-b83e798bbe16",
       "0d18c631-cc27-42f5-8963-ce5a5e2453cb",
+      "4d1766a8-02ec-464b-b441-470085f7b916",
+      "7a83adde-801a-400a-94e7-51c73247d69e",
+      "6ede01f3-01bc-4d4a-99d9-c743515d6b72",
+      "fb659c70-5b1a-474e-a8dc-136721797936",
+      "5aeb3f6c-854c-402d-ba06-e40a1cd82bb6",
       "f4b7bbc4-23c4-42d6-8911-6792ee1b5db4",
+      "0d1b433b-3666-463f-9ec0-c18be1a8020b",
       "7d220b5e-6a99-4464-bf8f-8d40be3372a5",
-      "d9d9f0df-c645-41bc-8fcb-6a23133f7a91",
+      "d9d9f0df-c645-41bc-8f91-b83e798bbe16",
       "cef0145d-6262-4f70-aa76-a52f0cf4cc0e",
       "734276fb-0da1-439d-b19a-f5a5c35b9480",
       "5a2a2e75-34a0-4142-86d8-44efb1a84399",
       "f00644b9-f645-40b8-8f65-c83b3ad827a5",
-      "7d220b5e-6a99-4464-bf8f-8d40be3372a5",
+      "4fcdc2fa-f750-4072-b376-8e5690faf40e",
       "8391cb3e-27e4-4a2c-8f96-ce29440df17f",
       "1a02909e-b88e-46c5-b2ff-3930ffce6770",
       "3feff2d0-228c-4abb-b4b7-8f73aeea50f3",
       "ccd8f316-dcda-41c3-b247-e62bc8908e0f",
       "1c5934e6-5653-48b7-9472-6953645be0e9",
-      "e0b218ea-7762-4bfd-a40c-c1068ebd3db8",
-      "91dd678b-b5dd-408c-bb14-f8d1cb18a0e4",
       "654b5380-cf88-4e93-94b5-46a025847a46",
+      "c88006f6-f62d-4841-93ec-38a25570315e",
       "4875c06e-5dd9-448a-8c63-b1134ac85239",
       "fbba53b0-a15a-490f-ae17-751800b248c6",
-      "f69e7b0e-0c77-4139-a7a8-b7764f266e31"
+      "f69e7b0e-0c77-4139-a7a8-b7764f266e31",
+      "ac0f88e6-4a04-47da-a07c-fcd32793d849"
      ]
     },
-    "e1cb019b-cf23-4371-8353-8acff3fce563": {
+    "95bc1a86-c0ad-4dcf-8ab9-de2181181bbf": {
      "title": "Lydkvalitet",
-     "id": "e1cb019b-cf23-4371-8353-8acff3fce563",
+     "id": "95bc1a86-c0ad-4dcf-8ab9-de2181181bbf",
      "references": [
       "daf3b993-668c-464b-a514-e85eeba8d512",
       "d6303f8f-54b8-4701-8e43-1062a494481e",
@@ -421,6 +437,7 @@
       "004a21bf-f9c7-458c-82e9-95b6af7aba19",
       "cd2ac910-618d-479a-a823-7e6d705ab5d6",
       "0593d307-0dd6-486f-965b-ac2fce008845",
+      "9974688c-a999-4c74-8f91-b83e798bbe16",
       "0d18c631-cc27-42f5-8963-ce5a5e2453cb",
       "4418368f-a7e6-490b-9108-ce6ad8de1761",
       "fb659c70-5b1a-474e-a8dc-136721797936",
@@ -429,27 +446,31 @@
       "c06d04f7-2170-49e5-93af-df4f27ba7b77",
       "734276fb-0da1-439d-b19a-f5a5c35b9480",
       "ad762637-ce8f-4284-8afa-2e32fdb6b256",
+      "8391cb3e-27e4-4a2c-8f96-ce29440df17f",
+      "dd92a73d-aaf6-4b2a-b8b7-9dddf6c24c67",
+      "3feff2d0-228c-4abb-b4b7-8f73aeea50f3",
+      "ccd8f316-dcda-41c3-b247-e62bc8908e0f",
+      "f44494a0-b6ec-4e7a-81b6-8522242fdcaa",
       "d8000bcf-c97e-4636-86d9-8ede51c7258b",
       "e0b218ea-7762-4bfd-a40c-c1068ebd3db8",
       "c41f18e6-ffb8-4437-9f5c-a563b2c8072a",
+      "91dd678b-b5dd-408c-bb14-f8d1cb18a0e4",
       "8b863bc3-f429-4ba7-a9c1-9e8af12404e3",
       "d867daac-6bbc-4312-8b4e-c844049643b7",
+      "fbba53b0-a15a-490f-ae17-751800b248c6",
       "ac0f88e6-4a04-47da-a07c-fcd32793d849"
      ]
     },
-    "9a829915-4961-4d5e-95fc-2b2bf318295f": {
-     "title": "Design og placering",
-     "id": "9a829915-4961-4d5e-95fc-2b2bf318295f",
+    "454d2e67-f7f0-4cc7-9605-59bba041be9d": {
+     "title": "Design og montering",
+     "id": "454d2e67-f7f0-4cc7-9605-59bba041be9d",
      "references": [
       "2fe0b3e4-4211-4d4f-b820-e4db6cd741b7",
       "49f849e9-7612-4586-bc85-de4d7932300c",
-      "85c6747b-edd3-45d6-b92b-7062f17addeb",
+      "0d18c631-cc27-42f5-8963-ce5a5e2453cb",
       "12876e94-1e80-4b49-9796-5bcfa859ff1c",
       "537c2f8d-746b-413b-a930-df52ab99af49",
       "004a21bf-f9c7-458c-82e9-95b6af7aba19",
-      "0d18c631-cc27-42f5-8963-ce5a5e2453cb",
-      "4418368f-a7e6-490b-9108-ce6ad8de1761",
-      "fe39cf0b-3107-4d8e-b42b-16df8dd7c2ee",
       "ad762637-ce8f-4284-8afa-2e32fdb6b256",
       "8391cb3e-27e4-4a2c-8f96-ce29440df17f",
       "418d15e3-3324-4c6f-9bcd-4bc7310dbf84",
@@ -457,12 +478,13 @@
       "51729f25-eb64-4de0-b774-ac29b10cd9c6",
       "d867daac-6bbc-4312-8b4e-c844049643b7",
       "fbba53b0-a15a-490f-ae17-751800b248c6",
-      "4875c06e-5dd9-448a-8c63-b1134ac85239"
+      "4875c06e-5dd9-448a-8c63-b1134ac85239",
+      "f69e7b0e-0c77-4139-a7a8-b7764f266e31"
      ]
     },
-    "e2e00897-3b7a-4c0d-885f-b3b3a04328ef": {
+    "985a6a93-c8b3-4467-ad73-61d2d54d2521": {
      "title": "Højttalerterminaler",
-     "id": "e2e00897-3b7a-4c0d-885f-b3b3a04328ef",
+     "id": "985a6a93-c8b3-4467-ad73-61d2d54d2521",
      "references": [
       "bec56c60-c587-426c-9869-be1f54866a54",
       "0d18c631-cc27-42f5-8963-ce5a5e2453cb",

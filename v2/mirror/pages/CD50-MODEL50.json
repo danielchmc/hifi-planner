@@ -22,7 +22,7 @@
    "9457bf55-e8d8-4d51-b476-b8d9ddfa1469",
    "e25defb3-ee1d-4493-bb0a-4628c8d8cf81"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 232873,
@@ -228,7 +228,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 1,
+        "availableQuantity": 2,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.490,-",
@@ -251,7 +251,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 10,
+        "availableQuantity": 9,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.490,-",
@@ -280,10 +280,11 @@
         "productCode": "MARACD50NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 1,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "13.475,-",
        "priceRaw": 13475,
@@ -302,10 +303,10 @@
         "productCode": "MARACD50NBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "13.500,-",
        "priceRaw": 13500,
@@ -319,8 +320,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 26. december",
-    "deliveryDate": "2026-12-26T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true
    }
   },
