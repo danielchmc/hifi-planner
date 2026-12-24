@@ -209,11 +209,12 @@
      "productCode": "BWHTM72S3WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -385,7 +386,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 3,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -461,53 +462,45 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bowers & Wilkins HTM72 S3 roses bredt for klare, fremtrædende dialoger, fremragende lyd og sømløs matching med andre højttalere i 7-serien. Den kompakte centerhøjttaler fungerer især godt sammen med modeller som 704 og 804 og tilbyder samtidig et attraktivt forhold mellem pris og ydelse. En varm, slagkraftig og omsluttende gengivelse gør film medrivende, med tydelige stemmer og en overbevisende integration i hjemmebiografen.",
+   "summary": "Bowers & Wilkins HTM72 S3 leverer en varm, klar og dynamisk lyd med særligt imponerende gengivelse af stemmer i film. Den kompakte centerhøjttaler integrerer fremragende i 7-serien og fungerer overbevisende sammen med modeller som 704 og 804. Den solide konstruktion, de pladsvenlige mål og den fremragende værdi gør højttaleren til et meget tilfredsstillende valg.",
    "headlines": {
-    "excellent overall sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent højttaleren som meget vellydende og roser den samlede lydpræstation.",
-     "simpleTitle": "Fremragende lyd",
+    "clear, powerful overall sound": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående den fremragende, kraftfulde og meget gode lyd.",
+     "simpleTitle": "Klar og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "779d82a6-c55f-4f86-b8db-c6541c0ca028"
+     "key": "sound",
+     "groupId": "095326c5-5331-4760-811f-80a3012ef35a"
     },
-    "seamless match with 7 Series systems": {
-     "sentimentAnalysis": "Centerhøjttaleren roses gentagne gange for at integrere problemfrit med 704, 804 og andre højttalere i 7-serien.",
-     "simpleTitle": "Sømløs matchning med 7-seriens systemer",
+    "excellent match with 7 Series systems": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver den problemfri integration med højttalere fra 7-serien, herunder 704 og 804.",
+     "simpleTitle": "Fremragende match til 7-serien",
      "bias": "positive",
-     "key": "system-matching",
-     "groupId": "522e13e3-a318-428f-95a5-2dab3ac1a5b6"
+     "key": "compatibility",
+     "groupId": "1a2258a0-ac88-4061-ada6-03166025cebc"
     },
-    "clear and prominent voices": {
-     "sentimentAnalysis": "Stemmer og filmdialog gengives med enestående klarhed og tydelighed.",
-     "simpleTitle": "Klare og fremtrædende stemmer",
+    "exceptional vocal and dialogue clarity": {
+     "sentimentAnalysis": "Stemmer i film og vokaler beskrives som exceptionelt klare og meget letforståelige.",
+     "simpleTitle": "Fremragende stemme- og dialogklarhed",
      "bias": "positive",
-     "key": "dialogue-clarity",
-     "groupId": "661feafd-54e9-47d6-a65c-f7889b564798"
-    },
-    "good value for the price": {
-     "sentimentAnalysis": "Højttaleren vurderes til at levere stærk lydkvalitet til en attraktiv pris.",
-     "simpleTitle": "God værdi for pengene",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "779d82a6-c55f-4f86-b8db-c6541c0ca028"
+     "key": "voices",
+     "groupId": "4d468f3c-15f7-4e9e-b609-efe59053b1d5"
     }
    },
    "grouping": {
-    "779d82a6-c55f-4f86-b8db-c6541c0ca028": {
+    "095326c5-5331-4760-811f-80a3012ef35a": {
      "title": "Lydkvalitet",
-     "id": "779d82a6-c55f-4f86-b8db-c6541c0ca028",
+     "id": "095326c5-5331-4760-811f-80a3012ef35a",
      "references": [
       "036cd4a9-603a-4cd5-bd9c-1e089f6b2887",
       "26d1fef4-4da4-4777-b419-50b391a6e62f",
       "dc14974a-877d-409e-8897-5ec5306acef7",
       "dfdb698e-afb5-4ae1-8a74-5788ff7ac49e",
-      "63cd04ca-606f-4666-83c4-47ea328ba840",
-      "e7652a01-87ed-4e3a-8050-2a2182e7c103"
+      "63cd04ca-606f-4666-83c4-47ea328ba840"
      ]
     },
-    "522e13e3-a318-428f-95a5-2dab3ac1a5b6": {
-     "title": "Systemmatchning",
-     "id": "522e13e3-a318-428f-95a5-2dab3ac1a5b6",
+    "1a2258a0-ac88-4061-ada6-03166025cebc": {
+     "title": "Systemkompatibilitet",
+     "id": "1a2258a0-ac88-4061-ada6-03166025cebc",
      "references": [
       "1074c727-4969-477c-a336-bc7f4c8c7c63",
       "e7652a01-87ed-4e3a-8050-2a2182e7c103",
@@ -516,24 +509,24 @@
       "87719f46-8890-4fd6-9480-53af76cec1d4"
      ]
     },
-    "661feafd-54e9-47d6-a65c-f7889b564798": {
+    "4d468f3c-15f7-4e9e-b609-efe59053b1d5": {
      "title": "Dialogklarhed",
-     "id": "661feafd-54e9-47d6-a65c-f7889b564798",
+     "id": "4d468f3c-15f7-4e9e-b609-efe59053b1d5",
      "references": [
       "e7652a01-87ed-4e3a-8050-2a2182e7c103",
       "63cd04ca-606f-4666-83c4-47ea328ba840"
      ]
     }
    },
-   "rating": 4.81818181818182,
-   "count": 22,
-   "reviewCount": 11,
+   "rating": 4.83333333333333,
+   "count": 24,
+   "reviewCount": 12,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 18
+    "5": 20
    }
   },
   "displayDecadeWarranty": true,

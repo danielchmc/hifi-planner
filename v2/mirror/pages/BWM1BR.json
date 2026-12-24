@@ -170,7 +170,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 30,
+     "availableQuantity": 29,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -322,41 +322,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "B&W M-1-højttalerne leverer en bemærkelsesværdig klar, detaljeret og rummelig lyd fra et kompakt og stilfuldt kabinet. De fungerer især godt i surround-, Dolby Atmos- og stereosystemer, passer diskret ind i stuen og giver god værdi for pengene. Bassen er begrænset af det lille kabinet, så en subwoofer anbefales ofte for en fyldigere og kraftigere gengivelse.",
+   "summary": "B&W M-1 roses bredt for klar, detaljeret, varm og kraftfuld lyd fra en bemærkelsesværdigt kompakt højttaler. Det elegante design, de fleksible placeringsmuligheder og den stærke præstation i stereo-, surround- og Dolby Atmos-systemer gør M-1 meget alsidig. Bassen er begrænset af det lille kabinet, så en subwoofer anbefales ofte for en fyldigere, mere balanceret og mere slagkraftig gengivelse.",
    "headlines": {
-    "clear, powerful and detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som ren, klar, varm, kraftfuld, detaljeret og rummelig med stor tilfredshed.",
-     "simpleTitle": "Klar, kraftfuld og detaljeret lyd",
+    "compact, stylish design fits easily into the room": {
+     "sentimentAnalysis": "Det kompakte format og attraktive design roses for at kunne erstatte store højttalere og falde diskret ind ved tv og i boligen.",
+     "simpleTitle": "Kompakt og stilfuldt design passer nemt ind i rummet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "2628668c-635f-46c9-8adf-0305ddd58baf"
+     "key": "design-size",
+     "groupId": "a8a16c1f-d474-486c-9cea-a8655989ada7"
     },
-    "a compact and stylish design": {
-     "sentimentAnalysis": "Højttalerne roses gentagne gange for deres lille størrelse, attraktive og diskrete design samt nemme placering i hjemmet eller ved fjernsynet.",
-     "simpleTitle": "Kompakt og stilfuldt design",
+    "clear, detailed and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, ren, detaljeret, varm, kraftfuld og imponerende fyldig for så lille en højttaler.",
+     "simpleTitle": "Klar, detaljeret og kraftfuld lyd",
      "bias": "positive",
-     "key": "design",
-     "groupId": "0a0c7cdf-49ef-4fd3-b87f-3e8b65daf19a"
+     "key": "sound-quality",
+     "groupId": "944769fe-cccf-44ff-a6f2-02fc2ce93501"
     },
-    "excellent for surround and Dolby Atmos setups": {
-     "sentimentAnalysis": "M-1 værdsættes som en effektiv satellit- og surroundhøjttaler til Dolby Atmos-anlæg og komplette hjemmebiografsystemer.",
-     "simpleTitle": "Fremragende til surround- og Dolby Atmos-anlæg",
+    "effective for surround and Dolby Atmos setups": {
+     "sentimentAnalysis": "M-1 bruges gentagne gange med succes som baghøjttaler, satellit, 5.1- eller Dolby Atmos-højttaler og skaber et omsluttende, rumfyldende lydbillede.",
+     "simpleTitle": "Velegnet til surround- og Dolby Atmos-systemer",
      "bias": "positive",
-     "key": "surround",
-     "groupId": "50b301b0-de41-4caa-951d-d085ee0265d3"
+     "key": "surround-installation",
+     "groupId": "65f58a7b-b622-4a37-b546-d9e6436568c1"
     },
-    "a subwoofer adds essential low-end depth": {
-     "sentimentAnalysis": "Flere anmeldelser oplever, at højttalerne alene mangler kraft i de lave frekvenser, og anbefaler en subwoofer for en fyldigere, dybere og mere afbalanceret bas.",
-     "simpleTitle": "En subwoofer tilfører vigtig dybde i bassen",
+    "bass improves substantially with a subwoofer": {
+     "sentimentAnalysis": "En subwoofer fremhæves gentagne gange som en effektiv partner, der tilfører fylde, balance, mere bas og en mere omsluttende gengivelse.",
+     "simpleTitle": "Bassen forbedres markant med en subwoofer",
+     "bias": "positive",
+     "key": "subwoofer",
+     "groupId": "571e43d7-bcbc-4740-8969-e04e77ab63fa"
+    },
+    "thin and underpowered without a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser oplever alene basgengivelsen som tynd eller utilstrækkeligt kraftfuld, hvilket gør en subwoofer vigtig for tilfredsstillende bas.",
+     "simpleTitle": "Tynd og kraftløs lyd uden subwoofer",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "ef39e6b8-7ab6-47aa-a5b2-be3dadf1444c"
+     "key": "subwoofer",
+     "groupId": "571e43d7-bcbc-4740-8969-e04e77ab63fa"
     }
    },
    "grouping": {
-    "2628668c-635f-46c9-8adf-0305ddd58baf": {
+    "944769fe-cccf-44ff-a6f2-02fc2ce93501": {
      "title": "Lydkvalitet",
-     "id": "2628668c-635f-46c9-8adf-0305ddd58baf",
+     "id": "944769fe-cccf-44ff-a6f2-02fc2ce93501",
      "references": [
       "b4e6001d-8a3f-4f27-b541-1e524aed9315",
       "37e944d4-3910-49b2-a74e-eb35d2eceea2",
@@ -372,8 +379,6 @@
       "3722ed4d-a2a9-46ad-a67d-4e9e11ac9351",
       "5537e082-e6ce-4a69-abb6-22145434ca59",
       "a7e38fbf-167b-468a-b662-dd42f69a758c",
-      "80ed775e-32df-431e-afa1-0f8c846d2221",
-      "6a256c51-cc64-4168-81b9-365a074a4be5",
       "49efc281-da18-4a96-b21e-e5082755d24f",
       "9162eb0c-e089-4c2e-9682-f331ca830c9c",
       "c0981e77-216e-4bdc-9622-66b3bf824ec7",
@@ -390,7 +395,6 @@
       "a9a4b7da-f28f-4cd9-99ee-a0f730664ee1",
       "02d38eee-6a3c-4439-8dfe-32f99003f5bc",
       "78869383-10c5-408d-8a03-33f646fdc432",
-      "3d6f7e94-81ed-4ea6-a075-1e1b4619b1ad",
       "d29f2cbf-23aa-42a0-8704-124dba88c1b7",
       "df4011ed-26db-4bbe-8fe4-004f600ecca8",
       "1872826d-7809-4399-9f64-69ca546a6d65",
@@ -398,9 +402,9 @@
       "5da658d2-3ebc-448c-bc05-af0f835ce63e"
      ]
     },
-    "0a0c7cdf-49ef-4fd3-b87f-3e8b65daf19a": {
+    "a8a16c1f-d474-486c-9cea-a8655989ada7": {
      "title": "Design og kompakt størrelse",
-     "id": "0a0c7cdf-49ef-4fd3-b87f-3e8b65daf19a",
+     "id": "a8a16c1f-d474-486c-9cea-a8655989ada7",
      "references": [
       "fbb59783-61a3-4d75-8847-7fa8101c6fc4",
       "bd95944f-90bb-4c5b-8250-57b3f180db78",
@@ -417,29 +421,35 @@
       "bd022f54-3657-4e1f-bbf4-31dff56ed5b5",
       "eee90095-7041-4625-b905-612b5a03db08",
       "b2dbf623-af5f-43a3-99b6-4dc1240107bb",
+      "98b2a919-0c47-4e54-9012-02eebfdeb485",
       "c8601fa1-59c9-4454-945a-762919e49f35",
       "a9a4b7da-f28f-4cd9-99ee-a0f730664ee1",
+      "02d38eee-6a3c-4439-8dfe-32f99003f5bc",
+      "78869383-10c5-408d-8a03-33f646fdc432",
       "d29f2cbf-23aa-42a0-8704-124dba88c1b7",
       "07c2133d-4c16-4f2a-a67e-4092902fd1c3"
      ]
     },
-    "50b301b0-de41-4caa-951d-d085ee0265d3": {
-     "title": "Surround og hjemmebiograf",
-     "id": "50b301b0-de41-4caa-951d-d085ee0265d3",
+    "65f58a7b-b622-4a37-b546-d9e6436568c1": {
+     "title": "Surroundbrug og installation",
+     "id": "65f58a7b-b622-4a37-b546-d9e6436568c1",
      "references": [
       "a431942d-68b2-4a5c-821b-6a7cc355fe4f",
+      "bd95944f-90bb-4c5b-8250-57b3f180db78",
       "d68c46bd-861e-4b56-82af-f55383aecc78",
+      "1dc04405-3f00-46f7-bb2d-c9f4d68fb860",
       "d16a0ebb-9327-440a-a53d-f1a52fd09ef5",
       "a27e1a1d-b5f9-46b3-ac65-8ef1b944e464",
       "888f7ca4-c5fd-4ef5-b807-d8b54f26370c",
       "5e323eb1-7d81-413c-a3ef-f47466a408d8",
       "e85a1c50-0748-40bf-8837-9f663c454f93",
-      "02d38eee-6a3c-4439-8dfe-32f99003f5bc"
+      "02d38eee-6a3c-4439-8dfe-32f99003f5bc",
+      "5da658d2-3ebc-448c-bc05-af0f835ce63e"
      ]
     },
-    "ef39e6b8-7ab6-47aa-a5b2-be3dadf1444c": {
-     "title": "Bas og subwoofer",
-     "id": "ef39e6b8-7ab6-47aa-a5b2-be3dadf1444c",
+    "571e43d7-bcbc-4740-8969-e04e77ab63fa": {
+     "title": "Kombination med subwoofer",
+     "id": "571e43d7-bcbc-4740-8969-e04e77ab63fa",
      "references": [
       "90ae75d6-80ad-4a78-b0a9-a0e26188170e",
       "3722ed4d-a2a9-46ad-a67d-4e9e11ac9351",
@@ -452,15 +462,15 @@
      ]
     }
    },
-   "rating": 4.81521739130435,
-   "count": 92,
+   "rating": 4.81720430107527,
+   "count": 93,
    "reviewCount": 48,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 17,
-    "5": 75
+    "5": 76
    }
   },
   "displayDecadeWarranty": true,

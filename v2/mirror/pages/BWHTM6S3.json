@@ -208,7 +208,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 21,
+     "availableQuantity": 41,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -379,7 +379,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 4,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -445,75 +445,94 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "B&W HTM6 S3 leverer varm, klar og detaljeret lyd med særligt stærk gengivelse af dialoger i film- og surroundanlæg. Den kompakte centerhøjttaler passer fremragende ind i B&W 600-seriens systemer og giver en omsluttende, dynamisk opgradering fra ældre udstyr. Høj byggekvalitet, flot design og god værdi gør højttaleren til et meget tilfredsstillende valg, selv om kombinationen med et tv kan være mindre vellykket i nogle opsætninger.",
+   "summary": "B&W HTM6 S3 roses bredt for sin klare, detaljerede og varme lyd, især den tydelige gengivelse af tale i film. Den kompakte centerhøjttaler integrerer fremragende med B&W 600-serien og leverer en medrivende og veldefineret hjemmebiografoplevelse. Opgraderingen giver stor værdi, selv om kombinationen med et fjernsyn ikke fungerer optimalt i alle opsætninger.",
    "headlines": {
-    "warm, clear and detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne roser gennemgående den klare, detaljerede, varme og velafbalancerede gengivelse til musik og film.",
-     "simpleTitle": "Varm, klar og detaljeret lyd",
+    "clear, detailed and warm sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende lyden som klar, detaljeret, varm og behagelig til både musik og film.",
+     "simpleTitle": "Klar, detaljeret og varm lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "4bbc28c0-8507-44e1-8704-5d2762a2cb5a"
+     "key": "sound-quality",
+     "groupId": "582f44c4-8f03-4746-86e8-148299da374b"
     },
-    "clearer dialogue in films": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver den særligt tydelige og detaljerede talegengivelse samt den markante forbedring af filmdialoger.",
-     "simpleTitle": "Klarere dialoger i film",
+    "a substantial improvement over older speakers": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en markant forbedring i forhold til tidligere generationer eller systemer, med større effekt og tydeligere filmgengivelse.",
+     "simpleTitle": "En markant forbedring i forhold til ældre højttalere",
+     "bias": "positive",
+     "key": "upgrade-value",
+     "groupId": "e25a6de2-6939-4b11-91b7-a0cbcecbf838"
+    },
+    "excellent match for B&W systems": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den problemfri integration med B&W-højttalersystemer, især 600-serien S3.",
+     "simpleTitle": "Fremragende match til B&W-systemer",
+     "bias": "positive",
+     "key": "system-fit",
+     "groupId": "c5256449-ef5a-4c75-87c9-2b61af5b683a"
+    },
+    "dialogue is especially clear": {
+     "sentimentAnalysis": "Centerhøjttaleren roses gentagne gange for skarp, detaljeret og langt tydeligere tale i film.",
+     "simpleTitle": "Tale gengives særligt tydeligt",
      "bias": "positive",
      "key": "dialogue",
-     "groupId": "44b387c8-ca04-4b6c-86ec-cea595a3a7ac"
+     "groupId": "2041526c-0770-430a-b23d-225fb04ae2bf"
     },
-    "a convincing upgrade from older speakers": {
-     "sentimentAnalysis": "Ejere beskriver tydelige generationsforbedringer og en markant bedre hjemmebiografoplevelse efter opgraderingen.",
-     "simpleTitle": "En overbevisende opgradering fra ældre højttalere",
+    "compact design fits easily into furniture": {
+     "sentimentAnalysis": "Det kompakte kabinet og det attraktive udseende værdsættes for praktisk placering og systemets æstetik.",
+     "simpleTitle": "Kompakt design passer nemt i møbler",
      "bias": "positive",
-     "key": "upgrade",
-     "groupId": "2a43494a-9743-4f63-89fa-ee26f4c6dcf2"
-    },
-    "compact, attractive cabinet": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter den kompakte størrelse, det flotte udseende og den nemme integration i eksisterende møbler og systemer.",
-     "simpleTitle": "Kompakt og flot kabinet",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "854cfca5-cdb9-49a4-9e37-f3f8dcf36742"
+     "key": "design-size",
+     "groupId": "52b949ea-2d75-442a-8364-d7234722bf68"
     }
    },
    "grouping": {
-    "4bbc28c0-8507-44e1-8704-5d2762a2cb5a": {
+    "582f44c4-8f03-4746-86e8-148299da374b": {
      "title": "Lydkvalitet",
-     "id": "4bbc28c0-8507-44e1-8704-5d2762a2cb5a",
+     "id": "582f44c4-8f03-4746-86e8-148299da374b",
      "references": [
       "19088b57-f118-42ef-b07c-7dd592af5caf",
       "8a91426f-3f10-4e18-8fb2-52c55f59f45b",
       "9523a05c-1c33-431b-bbc0-90aa842b5f72",
       "0f8f15ae-a297-4b23-8deb-30a7429ed315",
+      "d9845e61-d128-49ba-a6ef-ae3bf045bb50",
       "b99db6e2-a8fc-40e8-a6eb-1138d11db72e",
       "3aa9c876-7a00-4382-a37d-4726aa8181a8",
-      "491e57ff-18ab-41f0-82e5-e4cb84414f71",
       "799f47cd-ba82-42b8-aa22-50fb7a8fe00a",
       "a88dedb0-abd1-44d7-8cd9-0a6a54648b70",
+      "e958deed-ff27-4441-a307-9841b8c610dc",
       "f3849d87-22bd-4f62-932b-5e8fbb77c706",
       "4e3e3d5b-450d-4076-af8e-5ffd4082725b",
       "0f978bad-16d6-4efc-a836-62b64fdb2ef5",
       "904ad7ec-19b2-4a94-b623-595c3cb0a6a8",
       "0a5c04b8-4741-4002-a725-3d73ee1f209b",
+      "3002a7ae-de75-4c19-8013-ccdc101f23da"
+     ]
+    },
+    "c5256449-ef5a-4c75-87c9-2b61af5b683a": {
+     "title": "Systemintegration",
+     "id": "c5256449-ef5a-4c75-87c9-2b61af5b683a",
+     "references": [
+      "19088b57-f118-42ef-b07c-7dd592af5caf",
+      "a3c2c424-6319-4f99-9d4d-27543ecc89fe",
+      "0f8f15ae-a297-4b23-8deb-30a7429ed315",
+      "f3849d87-22bd-4f62-932b-5e8fbb77c706",
       "d620b2a1-68ed-4ce7-85d1-91fb61215f0c",
-      "3002a7ae-de75-4c19-8013-ccdc101f23da",
       "76c316ce-2452-465d-bf6a-b91c38b021b7"
      ]
     },
-    "2a43494a-9743-4f63-89fa-ee26f4c6dcf2": {
-     "title": "Opgraderingsoplevelse",
-     "id": "2a43494a-9743-4f63-89fa-ee26f4c6dcf2",
+    "e25a6de2-6939-4b11-91b7-a0cbcecbf838": {
+     "title": "Opgraderingsværdi",
+     "id": "e25a6de2-6939-4b11-91b7-a0cbcecbf838",
      "references": [
       "a3c2c424-6319-4f99-9d4d-27543ecc89fe",
       "b99db6e2-a8fc-40e8-a6eb-1138d11db72e",
       "f4d0ad95-8940-4ec0-815b-41acafb7bfbf",
-      "d620b2a1-68ed-4ce7-85d1-91fb61215f0c",
-      "f3849d87-22bd-4f62-932b-5e8fbb77c706"
+      "a9cbf50a-440c-4d2c-8d81-269ea98f3dbf",
+      "491e57ff-18ab-41f0-82e5-e4cb84414f71",
+      "d620b2a1-68ed-4ce7-85d1-91fb61215f0c"
      ]
     },
-    "44b387c8-ca04-4b6c-86ec-cea595a3a7ac": {
-     "title": "Dialogklarhed",
-     "id": "44b387c8-ca04-4b6c-86ec-cea595a3a7ac",
+    "2041526c-0770-430a-b23d-225fb04ae2bf": {
+     "title": "Tydelig tale",
+     "id": "2041526c-0770-430a-b23d-225fb04ae2bf",
      "references": [
       "111bd63c-bcb4-4b9e-b976-57c94524d81f",
       "e958deed-ff27-4441-a307-9841b8c610dc",
@@ -521,12 +540,12 @@
       "76c316ce-2452-465d-bf6a-b91c38b021b7"
      ]
     },
-    "854cfca5-cdb9-49a4-9e37-f3f8dcf36742": {
+    "52b949ea-2d75-442a-8364-d7234722bf68": {
      "title": "Design og størrelse",
-     "id": "854cfca5-cdb9-49a4-9e37-f3f8dcf36742",
+     "id": "52b949ea-2d75-442a-8364-d7234722bf68",
      "references": [
+      "3aa9c876-7a00-4382-a37d-4726aa8181a8",
       "a88dedb0-abd1-44d7-8cd9-0a6a54648b70",
-      "0a5c04b8-4741-4002-a725-3d73ee1f209b",
       "76c316ce-2452-465d-bf6a-b91c38b021b7"
      ]
     }

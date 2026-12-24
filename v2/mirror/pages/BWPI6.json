@@ -200,8 +200,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 1999,
-     "unitPriceBefore": 1199
+     "unitPrice": 1999
     },
     "techSpecs": [
      {
@@ -237,8 +236,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 25,
-     "availableQuantity": 43,
+     "numberOfStoresExperience": 26,
+     "availableQuantity": 83,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -318,8 +317,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 1999,
-     "unitPriceBefore": 1199
+     "unitPrice": 1999
     },
     "techSpecs": [
      {
@@ -356,7 +354,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 24,
+     "availableQuantity": 22,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -436,8 +434,7 @@
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "unitPrice": 1999,
-     "unitPriceBefore": 1199
+     "unitPrice": 1999
     },
     "techSpecs": [
      {
@@ -474,7 +471,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 24,
-     "availableQuantity": 7,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -620,73 +617,71 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bowers & Wilkins Pi6 leverer en imponerende klar, detaljeret og rummelig lyd med fyldig bas, stærk musikalitet og en komfortabel, sikker pasform. Den aktive støjreduktion er generelt effektiv, mens batteritiden ofte er tilfredsstillende til hverdagsbrug. De største forbehold gælder en begrænset app, lejlighedsvise Bluetooth- og forbindelsesproblemer, ustabil touch-betjening og batteritid, der for nogle brugere er kortere end forventet.",
+   "summary": "BWPI6 leverer en imponerende klar, detaljeret og rummelig lyd med kraftig bas, behagelig pasform og generelt effektiv støjreduktion. Den førsteklasses lydoplevelse og attraktive pris bliver bredt værdsat, men den begrænsede app, forbindelsesproblemer, problemer med touchstyringen og svingende batterirapporter trækker ned for nogle brugere.",
    "headlines": {
-    "comfortable, secure fit": {
-     "sentimentAnalysis": "Øretelefonerne beskrives bredt som komfortable, stabile og velegnede til lang tids brug, sport og mindre ører.",
-     "simpleTitle": "Komfortabel og sikker pasform",
-     "bias": "positive",
-     "key": "fit",
-     "groupId": "e332a434-007c-41ca-83ee-dbd1c1166720"
-    },
-    "effective noise cancellation": {
-     "sentimentAnalysis": "De fleste anmeldelser oplever støjreduktionen som effektiv i hverdagen, på rejser og under træning, men enkelte rapporterer forvrængning eller ustabil funktion.",
-     "simpleTitle": "Effektiv støjreduktion",
-     "bias": "positive",
-     "key": "anc",
-     "groupId": "68f4c95c-d2db-4e37-9309-209552aff045"
-    },
-    "bluetooth and pairing can be unreliable": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver forbindelsesudfald, fejl hvor kun én øretelefon parres, hakken og begrænset rækkevidde, især ved forstyrrelser, bevægelse eller forhindringer.",
-     "simpleTitle": "Bluetooth og parring kan være ustabil",
+    "limited app and control options": {
+     "sentimentAnalysis": "Ledsagerappen beskrives gentagne gange som enkel, reklamefyldt og begrænset med få muligheder for equalizer og betjening.",
+     "simpleTitle": "Begrænset app og betjening",
      "bias": "negative",
-     "key": "connectivity",
-     "groupId": "d1c033b2-cfc8-4b5f-b97d-ab79787f75de"
-    },
-    "the app and controls feel limited": {
-     "sentimentAnalysis": "Appen kritiseres gentagne gange for få equalizer-muligheder, reklamer, begrænsede indstillinger og manglende funktioner, mens touch-betjeningen også kan være ustabil.",
-     "simpleTitle": "App og betjening føles begrænset",
-     "bias": "negative",
-     "key": "app",
-     "groupId": "e7d325e0-fd12-46d4-93b5-be081b85e1e0"
-    },
-    "battery life is good for some but inconsistent for others": {
-     "sentimentAnalysis": "Batteriydelsen spænder fra tilstrækkelig eller god batteritid i hverdagen til rapporter om kort spilletid, afladning i etuiet og ladefejl.",
-     "simpleTitle": "Batteritiden er god for nogle, men ustabil for andre",
-     "bias": "meh",
-     "key": "battery",
-     "groupId": "91c84e81-f6d6-45b0-a96a-556634072ba7"
+     "key": "controls_limited",
+     "groupId": "a5e99be9-7b91-4ff5-8c48-9a8fb4cec4a7"
     },
     "clear, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent Pi6 for klar, detaljeret, afbalanceret og rummelig lyd med kraftig bas og overbevisende separation.",
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som klar, detaljeret, afbalanceret og rummelig med kraftig bas og god separation.",
      "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "0152c937-421b-4fff-8fa2-7da61c0a087d"
+     "key": "sound_clear",
+     "groupId": "038d421b-3053-4b1d-a020-8b3169293eda"
+    },
+    "connection reliability can be inconsistent": {
+     "sentimentAnalysis": "Flere brugere rapporterer om parringsfejl, udfald, lyd i kun én side eller interferens, især under bevægelse, på afstand eller i områder med mange trådløse enheder.",
+     "simpleTitle": "Forbindelsen kan være ustabil",
+     "bias": "negative",
+     "key": "connection_issues",
+     "groupId": "a5e99be9-7b91-4ff5-8c48-9a8fb4cec4a7"
+    },
+    "comfortable and secure fit": {
+     "sentimentAnalysis": "Mange brugere oplever, at øretelefonerne er behagelige ved lang tids brug og sidder stabilt under motion.",
+     "simpleTitle": "Behagelig og sikkert fit",
+     "bias": "positive",
+     "key": "fit_secure",
+     "groupId": "03f39a9a-2669-4c0e-88f5-a537432eeeb5"
+    },
+    "effective everyday noise cancellation": {
+     "sentimentAnalysis": "Støjreduktionen roses bredt for at dæmpe hverdagsstøj i transport, udendørs og på arbejde.",
+     "simpleTitle": "Effektiv støjreduktion i hverdagen",
+     "bias": "positive",
+     "key": "anc_effective",
+     "groupId": "77a05278-c5f5-4f38-93ab-4b41e4cd7a29"
+    },
+    "battery results are mixed": {
+     "sentimentAnalysis": "Nogle brugere oplever lang batteritid, mens andre oplever kortere driftstid end annonceret, afladning i etuiet eller ladeproblemer.",
+     "simpleTitle": "Blandede batterierfaringer",
+     "bias": "meh",
+     "key": "battery_mixed",
+     "groupId": "1366e884-5014-4b41-b593-11bbf966c727"
     }
    },
    "grouping": {
-    "0152c937-421b-4fff-8fa2-7da61c0a087d": {
+    "038d421b-3053-4b1d-a020-8b3169293eda": {
      "title": "Lydkvalitet",
-     "id": "0152c937-421b-4fff-8fa2-7da61c0a087d",
+     "id": "038d421b-3053-4b1d-a020-8b3169293eda",
      "references": [
+      "7efe67fd-0ea3-47b0-af9c-cb641c395ce0",
       "ab904130-d92c-48a3-90a8-4002f4464055",
       "1e5b36a7-5384-470a-be50-65d2239ab4c5",
-      "82d30dca-8ca6-43eb-be56-dabf0c7fe3c5",
       "afe186d1-5d26-4137-a65b-9af098d8d8b0",
-      "064a511f-761f-4a27-8c87-3c5b16acb4cb",
       "8b66b798-a1bf-4c7f-a7b2-713f070e47fe",
       "60f214ca-23be-40c3-86a3-50f4ab5db35d",
       "7e9e6710-e15d-4d1d-b354-2e69b8e6bd77",
       "669d15ab-c822-48bd-a3e6-cebb4bf39091",
       "c1c0cf2c-8f22-4347-842a-76c0736aea33",
+      "b9924f31-067e-432b-a96d-4d957683fe94",
       "7757dc3b-a760-4673-b8f6-682871c93c58",
-      "b32a279f-733b-44ab-86c1-6c30d4525bad",
       "b67b6b11-73ea-4a69-81e2-bdb485a08972",
       "6adf0243-232b-435a-9d40-c037f5871c65",
-      "89243b8e-54a3-4ede-9ec8-b1ee24702974",
       "1f6cebd4-a33f-4b9a-b62f-32b03ab911ef",
-      "3e515d4a-71b1-48a3-9360-7de265367962",
+      "6c0dae86-2880-4365-bf41-27afdf3ce91b",
       "08d8d927-f442-4dd4-9ecb-706302552790",
       "b86dd1fb-47a2-4f52-805c-b35f7eea4eb6",
       "aae76e79-3685-48b5-ad14-cabdde6c2a9b",
@@ -752,7 +747,6 @@
       "1eba071b-5f7a-49bc-a655-6070191fc11d",
       "ac0d05f6-38a7-4050-95ef-7e49d7a610df",
       "04ddba1a-7341-4001-956b-6f85e0765115",
-      "fe1cec8f-229a-4f06-945f-2774b3167f4e",
       "220c4494-0b2e-4f6a-8d75-6bc9b82e804c",
       "45e423d4-ac0d-4239-b42d-2aa393c98eea",
       "f1f69f0e-9728-458b-9f3a-3fc664e45c7d",
@@ -799,10 +793,11 @@
       "ed76508e-82fb-403d-abf3-cb1153273257"
      ]
     },
-    "e332a434-007c-41ca-83ee-dbd1c1166720": {
+    "03f39a9a-2669-4c0e-88f5-a537432eeeb5": {
      "title": "Pasform og komfort",
-     "id": "e332a434-007c-41ca-83ee-dbd1c1166720",
+     "id": "03f39a9a-2669-4c0e-88f5-a537432eeeb5",
      "references": [
+      "7efe67fd-0ea3-47b0-af9c-cb641c395ce0",
       "ab904130-d92c-48a3-90a8-4002f4464055",
       "afe186d1-5d26-4137-a65b-9af098d8d8b0",
       "8b66b798-a1bf-4c7f-a7b2-713f070e47fe",
@@ -825,49 +820,77 @@
       "ebcd101f-1cab-4525-91a0-e4e7af88dfa4",
       "ca30fe89-5e5d-4577-8efd-8efe8b3bef53",
       "3667f35e-b747-41ba-a55d-8eae9aa81355",
-      "2957f33c-db96-40c2-8856-e410ca3c698f",
+      "05dde084-3d7d-432c-962a-f6ee7e71240e",
       "10a8eedc-0e05-41fe-897a-f2170448947c",
       "a8f0c3f2-19b9-48b4-aa2a-af6cb889eeff",
-      "f539c6cd-b39b-4428-955f-774db5a2bcee",
-      "bcf8a7e8-8ee9-43f5-adb1-e85022f533b7",
-      "db9935f3-f974-4c2e-8e0b-bc4d88c664c8",
-      "d4d50f60-8a73-43a8-a565-58eeb47a3022",
+      "a9e45cd0-d556-4610-b689-d0d25a798df8",
       "f5c588cf-f2e3-43cc-b5fa-0036411b42bf",
-      "bef78191-8b0f-4c0f-9168-a98b8673aec2",
+      "f539c6cd-b39b-4428-955f-774db5a2bcee",
+      "e5d3cfb3-4e05-41c4-9e84-ff58f5cd24cf",
+      "bcf8a7e8-8ee9-43f5-adb1-e85022f533b7",
+      "2364b980-b464-4e80-9b3e-eba2ffd60ed4",
+      "d4d50f60-8a73-43a8-a565-58eeb47a3022",
       "ac0d05f6-38a7-4050-95ef-7e49d7a610df",
       "220c4494-0b2e-4f6a-8d75-6bc9b82e804c",
       "45e423d4-ac0d-4239-b42d-2aa393c98eea",
       "f1f69f0e-9728-458b-9f3a-3fc664e45c7d",
-      "631d80fe-9698-4464-b3c2-448b1415b302",
       "8d9a72e1-2618-411c-98d7-5fc77187db21",
       "e2050a9c-62b9-4805-adc0-6058ff579fa7",
       "eb092fbc-1aa1-48a1-bfbf-fca66fe1dd74",
       "5c0391d4-3a52-444c-876f-2afba97f065d",
+      "d5f95877-6c9f-45a1-882c-58dbf8dff27c",
       "27b9fc8c-6091-42ce-b76f-e3db7a4d8d4c",
-      "89e3d5a4-ee19-4fcc-896e-37262d54fa36",
       "90d7bf23-478c-421b-a6a9-43047bcf7c15",
       "9c07c786-52bf-4abb-8b76-fa49330fbde2",
-      "520307b9-fd6a-46de-aa0e-8f5dcfee5564",
       "6ea65f01-dc69-4c10-9095-fd20a6d90041",
       "8ecba1c5-a4a5-4b7a-9219-58dbe7c1abfb",
       "0bdada7d-067e-42f1-a64f-9e2fee2481b2",
       "ae83dfb9-7901-4f14-b66f-177fd4355e7b",
       "fec95801-00ea-43de-a4d0-4292e315ce1c",
       "41fdf365-5204-4657-a124-9fcf1c363fd2",
-      "507225d4-b5e9-48dc-8b14-9c9dce45d542",
-      "c7b5b85b-03b8-4904-9c95-f530dfbc35f5",
-      "e3b52e0a-dbf0-445c-9e3d-897afd2076d0",
-      "5aa71874-d6e6-4b7a-8044-e61a3ce0b96a",
+      "0852da70-1edd-4b0e-aa66-445754441004",
       "445d6db1-b8db-4917-a2ff-09e15d2fd9fe",
-      "ed76508e-82fb-403d-abf3-cb1153273257"
+      "961af0a1-cbf2-4550-93b1-11d441c18c64"
      ]
     },
-    "68f4c95c-d2db-4e37-9309-209552aff045": {
+    "a5e99be9-7b91-4ff5-8c48-9a8fb4cec4a7": {
+     "title": "Forbindelse og betjening",
+     "id": "a5e99be9-7b91-4ff5-8c48-9a8fb4cec4a7",
+     "references": [
+      "7efe67fd-0ea3-47b0-af9c-cb641c395ce0",
+      "82d30dca-8ca6-43eb-be56-dabf0c7fe3c5",
+      "669d15ab-c822-48bd-a3e6-cebb4bf39091",
+      "7757dc3b-a760-4673-b8f6-682871c93c58",
+      "b32a279f-733b-44ab-86c1-6c30d4525bad",
+      "9367fb1c-86de-4b3f-a794-6c5694b74045",
+      "d6579497-c309-4ab5-8182-dbd403c95efb",
+      "76d3e45e-fa36-4645-b002-c052ec898cd3",
+      "fdcf8c35-5a5c-4db8-bb72-d10048d7d4e5",
+      "39236d45-a877-45d9-97f2-7801fb3765c9",
+      "2364b980-b464-4e80-9b3e-eba2ffd60ed4",
+      "31579976-baf7-45c5-9272-775239107684",
+      "bef78191-8b0f-4c0f-9168-a98b8673aec2",
+      "45e423d4-ac0d-4239-b42d-2aa393c98eea",
+      "631d80fe-9698-4464-b3c2-448b1415b302",
+      "8d9a72e1-2618-411c-98d7-5fc77187db21",
+      "5870b404-a3a9-4f8f-8c8c-30fe3f2fdf1d",
+      "89e3d5a4-ee19-4fcc-896e-37262d54fa36",
+      "90d7bf23-478c-421b-a6a9-43047bcf7c15",
+      "31f061aa-469a-4108-95bd-9adf0af87f5a",
+      "f300b478-30b3-4883-a8e0-78a3730d55f6",
+      "c0d80e71-d6da-45f9-9173-b8895a6d5f0e",
+      "a9e45cd0-d556-4610-b689-d0d25a798df8",
+      "49365f0a-1690-4aa5-b4a1-9f902345b510",
+      "e3b52e0a-dbf0-445c-9e3d-897afd2076d0",
+      "961af0a1-cbf2-4550-93b1-11d441c18c64",
+      "41fdf365-5204-4657-a124-9fcf1c363fd2"
+     ]
+    },
+    "77a05278-c5f5-4f38-93ab-4b41e4cd7a29": {
      "title": "Støjreduktion",
-     "id": "68f4c95c-d2db-4e37-9309-209552aff045",
+     "id": "77a05278-c5f5-4f38-93ab-4b41e4cd7a29",
      "references": [
       "7e9e6710-e15d-4d1d-b354-2e69b8e6bd77",
-      "6adf0243-232b-435a-9d40-c037f5871c65",
       "aae76e79-3685-48b5-ad14-cabdde6c2a9b",
       "480b5cf3-eb4e-4823-9bc7-7a7c05393189",
       "63e4ead9-f47c-42e2-9197-c9823eab9464",
@@ -877,107 +900,53 @@
       "d6579497-c309-4ab5-8182-dbd403c95efb",
       "a8f0c3f2-19b9-48b4-aa2a-af6cb889eeff",
       "44713633-a84d-4b84-a653-560a812a1b6f",
+      "e5d3cfb3-4e05-41c4-9e84-ff58f5cd24cf",
       "9a10a34b-b275-4df2-a72c-2d71a4e52006",
       "bcf8a7e8-8ee9-43f5-adb1-e85022f533b7",
       "d66e4026-838d-4e79-87ce-405594d29a92",
-      "520307b9-fd6a-46de-aa0e-8f5dcfee5564",
+      "04ddba1a-7341-4001-956b-6f85e0765115",
       "a76dee05-aa07-4245-b929-5be04e115ed2",
       "41fdf365-5204-4657-a124-9fcf1c363fd2",
       "ba15c624-9d09-4e97-8994-bf0591425cd9",
       "0852da70-1edd-4b0e-aa66-445754441004",
       "791c2691-c587-495a-8eef-b1d01a7eeb8a",
+      "520307b9-fd6a-46de-aa0e-8f5dcfee5564",
       "e3b52e0a-dbf0-445c-9e3d-897afd2076d0",
       "5aa71874-d6e6-4b7a-8044-e61a3ce0b96a",
-      "961af0a1-cbf2-4550-93b1-11d441c18c64",
-      "04ddba1a-7341-4001-956b-6f85e0765115"
-     ]
-    },
-    "d1c033b2-cfc8-4b5f-b97d-ab79787f75de": {
-     "title": "Forbindelse",
-     "id": "d1c033b2-cfc8-4b5f-b97d-ab79787f75de",
-     "references": [
-      "82d30dca-8ca6-43eb-be56-dabf0c7fe3c5",
-      "7757dc3b-a760-4673-b8f6-682871c93c58",
-      "b32a279f-733b-44ab-86c1-6c30d4525bad",
-      "d6579497-c309-4ab5-8182-dbd403c95efb",
-      "9367fb1c-86de-4b3f-a794-6c5694b74045",
-      "8bf2beaa-2eba-4c72-a301-406985b3996c",
-      "76d3e45e-fa36-4645-b002-c052ec898cd3",
-      "2364b980-b464-4e80-9b3e-eba2ffd60ed4",
-      "45e423d4-ac0d-4239-b42d-2aa393c98eea",
-      "631d80fe-9698-4464-b3c2-448b1415b302",
-      "8d9a72e1-2618-411c-98d7-5fc77187db21",
-      "bef78191-8b0f-4c0f-9168-a98b8673aec2",
-      "31579976-baf7-45c5-9272-775239107684",
-      "5870b404-a3a9-4f8f-8c8c-30fe3f2fdf1d",
-      "39236d45-a877-45d9-97f2-7801fb3765c9",
-      "89e3d5a4-ee19-4fcc-896e-37262d54fa36",
-      "90d7bf23-478c-421b-a6a9-43047bcf7c15",
-      "31f061aa-469a-4108-95bd-9adf0af87f5a",
-      "f300b478-30b3-4883-a8e0-78a3730d55f6",
-      "e3b52e0a-dbf0-445c-9e3d-897afd2076d0",
       "961af0a1-cbf2-4550-93b1-11d441c18c64"
      ]
     },
-    "e7d325e0-fd12-46d4-93b5-be081b85e1e0": {
-     "title": "App og betjening",
-     "id": "e7d325e0-fd12-46d4-93b5-be081b85e1e0",
-     "references": [
-      "669d15ab-c822-48bd-a3e6-cebb4bf39091",
-      "7757dc3b-a760-4673-b8f6-682871c93c58",
-      "b32a279f-733b-44ab-86c1-6c30d4525bad",
-      "d6579497-c309-4ab5-8182-dbd403c95efb",
-      "9367fb1c-86de-4b3f-a794-6c5694b74045",
-      "85a897f8-c645-4118-8117-3bc06ce579de",
-      "9a10a34b-b275-4df2-a72c-2d71a4e52006",
-      "49365f0a-1690-4aa5-b4a1-9f902345b510",
-      "2364b980-b464-4e80-9b3e-eba2ffd60ed4",
-      "d66e4026-838d-4e79-87ce-405594d29a92",
-      "631d80fe-9698-4464-b3c2-448b1415b302",
-      "39236d45-a877-45d9-97f2-7801fb3765c9",
-      "de6e69b5-fd2f-45a3-9789-9411484a34c6",
-      "41fdf365-5204-4657-a124-9fcf1c363fd2",
-      "a9e45cd0-d556-4610-b689-d0d25a798df8",
-      "b2259319-84b6-4d0b-bb52-d7b8aef26fcd",
-      "e3b52e0a-dbf0-445c-9e3d-897afd2076d0",
-      "961af0a1-cbf2-4550-93b1-11d441c18c64",
-      "fdcf8c35-5a5c-4db8-bb72-d10048d7d4e5",
-      "d5f95877-6c9f-45a1-882c-58dbf8dff27c"
-     ]
-    },
-    "91c84e81-f6d6-45b0-a96a-556634072ba7": {
+    "1366e884-5014-4b41-b593-11bbf966c727": {
      "title": "Batteritid",
-     "id": "91c84e81-f6d6-45b0-a96a-556634072ba7",
+     "id": "1366e884-5014-4b41-b593-11bbf966c727",
      "references": [
-      "32a80d4f-2764-489c-b4e8-89fac5e15060",
       "63e4ead9-f47c-42e2-9197-c9823eab9464",
+      "32a80d4f-2764-489c-b4e8-89fac5e15060",
       "d6579497-c309-4ab5-8182-dbd403c95efb",
-      "b47c4745-c73e-49f9-a715-fa162356e461",
-      "10a8eedc-0e05-41fe-897a-f2170448947c",
       "1aadf9af-6048-4472-be27-4acf65aedb3f",
       "f9db81ca-1b83-4954-b0f2-91d0d05f8cde",
       "db9fbdea-da53-46d0-a2ed-f51386244639",
       "ad2e9fdb-4faf-49a8-aca8-a8ca05ee18fc",
-      "f5c588cf-f2e3-43cc-b5fa-0036411b42bf",
-      "791c2691-c587-495a-8eef-b1d01a7eeb8a",
-      "ac0d05f6-38a7-4050-95ef-7e49d7a610df",
+      "10a8eedc-0e05-41fe-897a-f2170448947c",
+      "b47c4745-c73e-49f9-a715-fa162356e461",
       "8ecba1c5-a4a5-4b7a-9219-58dbe7c1abfb",
-      "e2050a9c-62b9-4805-adc0-6058ff579fa7",
-      "b2259319-84b6-4d0b-bb52-d7b8aef26fcd",
+      "ac0d05f6-38a7-4050-95ef-7e49d7a610df",
+      "f9db81ca-1b83-4954-b0f2-91d0d05f8cde",
+      "791c2691-c587-495a-8eef-b1d01a7eeb8a",
       "0852da70-1edd-4b0e-aa66-445754441004",
-      "c7b5b85b-03b8-4904-9c95-f530dfbc35f5",
-      "f9db81ca-1b83-4954-b0f2-91d0d05f8cde"
+      "e2050a9c-62b9-4805-adc0-6058ff579fa7",
+      "b2259319-84b6-4d0b-bb52-d7b8aef26fcd"
      ]
     }
    },
-   "rating": 4.42307692307692,
-   "count": 234,
-   "reviewCount": 140,
+   "rating": 4.41525423728814,
+   "count": 236,
+   "reviewCount": 141,
    "distribution": {
     "1": 3,
     "2": 10,
-    "3": 24,
-    "4": 45,
+    "3": 25,
+    "4": 46,
     "5": 152
    }
   },
