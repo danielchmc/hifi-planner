@@ -27,7 +27,7 @@
    "dab3cdb8-4914-4224-bd49-547108dda9d1",
    "9dccc2d4-a994-4b6a-bbf1-4d4dff340a04"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 205446,
@@ -190,11 +190,12 @@
      "productCode": "DENDNP2000NEBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 5,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -305,11 +306,12 @@
      "productCode": "DENDNP2000NEPS"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -450,48 +452,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon DNP-2000NE er en særdeles kompetent netværksafspiller og DAC i premiumklassen, rost for varm, detaljeret, rummelig og meget medrivende lyd. Streaming, digitale indgange, HDMI ARC, USB-afspilning og hovedtelefonmuligheder gør enheden bemærkelsesværdigt alsidig, mens solid konstruktion og stabilt netværk styrker helhedsoplevelsen. HEOS-betjeningen og det gammeldags display uden farver møder kritik, men den fremragende lyd gør afspilleren til en varm anbefaling.",
+   "summary": "Denon DNP-2000NE roses bredt som en førsteklasses og alsidig streamer og DAC med varm, detaljeret, rummelig og meget medrivende lyd. De mange tilslutninger, HDMI ARC, streamingunderstøttelsen og den stabile netværksafspilning gør enheden velegnet til mange forskellige hi-fi-anlæg. De største forbehold gælder det forældede display, enkelte HEOS- og betjeningsproblemer, det begrænsede TuneIn-udvalg samt manglen på subwooferudgang og Roon-understøttelse.",
    "headlines": {
-    "detailed, immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver gengivelsen som rummelig, tredimensionel, detaljeret, levende og overvældende.",
-     "simpleTitle": "Detaljeret, medrivende lyd",
+    "excellent, spacious and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en markant opgradering i forhold til tidligere streamere med kraftfuld, tredimensionel, detaljeret og medrivende gengivelse.",
+     "simpleTitle": "Fremragende, rummelig og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "e7308c34-6cc9-4239-8cc4-b8b6b6e19da4"
+     "groupId": "ee030ae0-3e35-4b3e-9b1b-e3c0ec4ddc5a"
     },
-    "versatile streaming and digital connections": {
-     "sentimentAnalysis": "Ejerne værdsætter det brede udvalg af kilder, herunder streamingtjenester, internet-radio, USB, HDMI ARC og flere digitale indgange.",
-     "simpleTitle": "Alsidig streaming og digitale tilslutninger",
+    "versatile connections and streaming features": {
+     "sentimentAnalysis": "HDMI ARC, USB, digitale indgange, Bluetooth, internetradio og flere streamingtjenester gør afspilleren meget alsidig.",
+     "simpleTitle": "Alsidige tilslutninger og streamingfunktioner",
      "bias": "positive",
      "key": "streaming",
-     "groupId": "ab97dad4-5797-4fad-8484-8f815e2d1317"
+     "groupId": "d7d1bf57-6f7d-4760-9c1b-f81be9ea37c9"
     },
-    "a major upgrade in sound quality": {
-     "sentimentAnalysis": "Flere ejere oplever et tydeligt løft i forhold til tidligere streamere og en mærkbart rigere musikoplevelse.",
-     "simpleTitle": "Et stort løft i lydkvalitet",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "e7308c34-6cc9-4239-8cc4-b8b6b6e19da4"
-    },
-    "heos and controls require improvement": {
-     "sentimentAnalysis": "Anmeldelserne nævner en indlæringskurve, besværlig betjening på selve enheden og en HEOS-løsning, der kunne være mere intuitiv, selv om appen fungerer godt efter tilvænning.",
-     "simpleTitle": "HEOS og betjening kan forbedres",
+    "heos and controls require some adjustment": {
+     "sentimentAnalysis": "HEOS samt betjening på selve enheden eller via fjernbetjeningen opleves som mindre intuitiv end ønsket, selv om appen fungerer godt efter tilvænning.",
+     "simpleTitle": "HEOS og betjeningen kræver tilvænning",
      "bias": "negative",
-     "key": "operation",
-     "groupId": "cdcdbbd0-7fbc-48eb-9781-328a19b475d5"
+     "key": "usability",
+     "groupId": "3299c8b3-8f1d-4aa1-9655-97de89088ed0"
     },
-    "the display feels dated": {
-     "sentimentAnalysis": "Flere anmeldelser efterlyser et større farvedisplay med albumcovers, selv om det nuværende display er tydeligt og diskret.",
-     "simpleTitle": "Displayet virker forældet",
+    "the display feels dated and lacks album art": {
+     "sentimentAnalysis": "Flere anmeldelser efterlyser et større farvedisplay med covervisning og opfatter det nuværende display og betjeningen på enheden som forældet.",
+     "simpleTitle": "Displayet virker forældet og mangler albumcovers",
      "bias": "negative",
      "key": "display",
-     "groupId": "73970d38-54f0-48e9-ae8e-041d3e343bdf"
+     "groupId": "9f21aa5c-4ba0-490f-927c-d17f3fc9a3b7"
+    },
+    "a few streaming limitations remain": {
+     "sentimentAnalysis": "Anmeldelserne bemærker et ufuldstændigt TuneIn-udvalg, manglende Roon-understøttelse og fraværet af en dedikeret subwooferudgang.",
+     "simpleTitle": "Nogle begrænsninger ved streaming består",
+     "bias": "negative",
+     "key": "streaming",
+     "groupId": "d7d1bf57-6f7d-4760-9c1b-f81be9ea37c9"
     }
    },
    "grouping": {
-    "e7308c34-6cc9-4239-8cc4-b8b6b6e19da4": {
+    "ee030ae0-3e35-4b3e-9b1b-e3c0ec4ddc5a": {
      "title": "Lydkvalitet",
-     "id": "e7308c34-6cc9-4239-8cc4-b8b6b6e19da4",
+     "id": "ee030ae0-3e35-4b3e-9b1b-e3c0ec4ddc5a",
      "references": [
       "cf5184bf-511a-4ba7-a2e0-cf333fee4ca7",
       "d4058f9c-4e08-4811-89f3-c214911b00d7",
@@ -500,19 +502,19 @@
       "defc7076-5b56-4bae-acc2-de7aa66a96cd",
       "3b244472-e382-446a-83c3-6eea8818d1c9",
       "b1bd91bd-3d5a-423b-bf14-1479d1c3368b",
-      "98945275-2c57-4e90-aed3-995e27f4b29e",
       "ed0bfeb0-29cb-4bc2-82f3-51ef90e737bd",
+      "98945275-2c57-4e90-aed3-995e27f4b29e",
       "3697ae00-5c3d-4d5b-9491-28de77443ef6",
       "df61aa2f-9872-4e06-ae20-ca7857e6c801",
       "44437a0f-87c7-421e-91b6-1b276987b09f",
       "001ba0bc-f7b8-40c9-998b-21162bb8bb86",
       "ec955217-681a-4a44-8575-3d850c7022da",
-      "649d5096-b66a-4186-b7b4-a27268572c37"
+      "cfb0995f-028d-4678-8036-bbcbbb8ee16c"
      ]
     },
-    "ab97dad4-5797-4fad-8484-8f815e2d1317": {
+    "d7d1bf57-6f7d-4760-9c1b-f81be9ea37c9": {
      "title": "Streaming og tilslutning",
-     "id": "ab97dad4-5797-4fad-8484-8f815e2d1317",
+     "id": "d7d1bf57-6f7d-4760-9c1b-f81be9ea37c9",
      "references": [
       "09552785-a729-43c5-8cac-5bac2d56cf4b",
       "37cf619c-882f-47bb-9342-e80d0a0e302d",
@@ -520,31 +522,31 @@
       "a6bd1913-ddbd-4a36-8af9-9756b94569b8",
       "cfad6d63-be62-4964-8a81-e13648fa02c9",
       "defc7076-5b56-4bae-acc2-de7aa66a96cd",
+      "98945275-2c57-4e90-aed3-995e27f4b29e",
+      "5c0395dd-b61a-4c0e-93ca-25a1f88cb01b",
       "df61aa2f-9872-4e06-ae20-ca7857e6c801",
       "0cc983ee-7fa6-4db7-b3f5-aa6eebca53c9",
-      "cfb0995f-028d-4678-8036-bbcbbb8ee16c",
-      "ec955217-681a-4a44-8575-3d850c7022da"
+      "cfb0995f-028d-4678-8036-bbcbbb8ee16c"
      ]
     },
-    "cdcdbbd0-7fbc-48eb-9781-328a19b475d5": {
-     "title": "Opsætning og betjening",
-     "id": "cdcdbbd0-7fbc-48eb-9781-328a19b475d5",
+    "3299c8b3-8f1d-4aa1-9655-97de89088ed0": {
+     "title": "Brugervenlighed",
+     "id": "3299c8b3-8f1d-4aa1-9655-97de89088ed0",
      "references": [
       "09552785-a729-43c5-8cac-5bac2d56cf4b",
       "37cf619c-882f-47bb-9342-e80d0a0e302d",
       "7fa2e9bf-7a16-461a-8c09-067e792aca14",
+      "4e49f942-ca3b-45a0-854b-6985d6aefd3a",
       "cfad6d63-be62-4964-8a81-e13648fa02c9",
       "defc7076-5b56-4bae-acc2-de7aa66a96cd",
-      "4e49f942-ca3b-45a0-854b-6985d6aefd3a",
       "b1bd91bd-3d5a-423b-bf14-1479d1c3368b",
       "98945275-2c57-4e90-aed3-995e27f4b29e",
-      "df61aa2f-9872-4e06-ae20-ca7857e6c801",
-      "5c0395dd-b61a-4c0e-93ca-25a1f88cb01b"
+      "df61aa2f-9872-4e06-ae20-ca7857e6c801"
      ]
     },
-    "73970d38-54f0-48e9-ae8e-041d3e343bdf": {
+    "9f21aa5c-4ba0-490f-927c-d17f3fc9a3b7": {
      "title": "Display",
-     "id": "73970d38-54f0-48e9-ae8e-041d3e343bdf",
+     "id": "9f21aa5c-4ba0-490f-927c-d17f3fc9a3b7",
      "references": [
       "defc7076-5b56-4bae-acc2-de7aa66a96cd",
       "b1bd91bd-3d5a-423b-bf14-1479d1c3368b",
@@ -553,15 +555,15 @@
      ]
     }
    },
-   "rating": 4.8421052631579,
-   "count": 38,
-   "reviewCount": 25,
+   "rating": 4.84615384615385,
+   "count": 39,
+   "reviewCount": 26,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 6,
-    "5": 32
+    "5": 33
    }
   },
   "brandName": "Denon",

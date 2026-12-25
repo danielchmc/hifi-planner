@@ -35,7 +35,7 @@
    "a0285252-b3cc-48d8-823a-1570a6d2bc6c",
    "8fa46eff-22a8-4a6b-9a30-138de05e3105"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 233955,
@@ -304,11 +304,12 @@
      "productCode": "DENAVRX580BTBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 23. januar",
-     "deliveryDate": "2027-01-23T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 81,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -415,48 +416,55 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENAVRX580BT roses bredt som en prisvenlig og brugervenlig receiver med varm, klar og slagkraftig lyd til surroundanlæg og almindelig brug i stuen. Opsætning, automatisk højttalerkalibrering og tv-styring er generelt enkel, mens det kompakte design, den solide kvalitet og de nyttige tilslutninger øger attraktiviteten. Begrænsningerne er lejlighedsvise HDMI- eller Bluetooth-problemer, begrænset software og få tilslutninger, manglende Wi-Fi eller radio samt mindre overbevisende stereo- og subwoofergengivelse for krævende lyttere.",
+   "summary": "DENAVRX580BT roses bredt som en varm, kraftfuld og medrivende indgangsreceiver med klar lyd, stærk surroundgengivelse og fremragende værdi for pengene. Nem installation, automatisk højttalerkalibrering og enkel betjening gør receiveren velegnet til både eksisterende 5.1-systemer og almindelige stuer. Enkelte begrænsninger består dog, blandt andet begrænset software og få tilslutninger, lejlighedsvise HDMI- eller Bluetooth-problemer samt manglende funktioner som Wi-Fi, DAB/FM og et mere synligt display.",
    "headlines": {
+    "easy installation and operation": {
+     "sentimentAnalysis": "Opsætning, kompatibilitet og daglig betjening beskrives gentagne gange som nem og overskuelig.",
+     "simpleTitle": "Nem opsætning og betjening",
+     "bias": "positive",
+     "key": "setup",
+     "groupId": "1181dabb-f5ec-42c0-bebc-306da0ceb62c"
+    },
     "clear, powerful surround sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, kraftfulde og medrivende lyd, især til 5.1-surround og hjemmebiograf.",
+     "sentimentAnalysis": "Den klare, kraftfulde og medrivende lyd roses til musik, tv og hjemmebiograf.",
      "simpleTitle": "Klar og kraftfuld surroundlyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "e0bb36e0-7207-4b7b-940b-8444a8521a1d"
+     "groupId": "b03cbfab-6467-4a9b-b973-4a6cb2b7144a"
     },
-    "excellent value for a surround receiver": {
-     "sentimentAnalysis": "Receiveren betragtes gentagne gange som et stærkt køb med overbevisende ydelse og funktioner til en overkommelig pris.",
-     "simpleTitle": "Fremragende værdi for en surroundreceiver",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Lyd, kvalitet og funktionalitet vurderes som meget konkurrencedygtige til prisen.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "c9a410d9-d7a8-4f41-bdc9-a09dab705afe"
+     "groupId": "13b47e89-7a5e-403d-b29e-c908e0560aa9"
     },
-    "simple setup and convenient automatic control": {
-     "sentimentAnalysis": "Anmeldelserne beskriver installation og daglig betjening som enkel, mens automatisk tv-styring og højttalerkalibrering gør opsætningen ekstra bekvem.",
-     "simpleTitle": "Enkel opsætning og praktisk automatisk styring",
-     "bias": "positive",
-     "key": "setup",
-     "groupId": "778014c6-ad76-4253-90b8-b2744281e86d"
-    },
-    "useful connectivity, but some expected features are missing": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter HDMI, Bluetooth og surroundudvidelse, men kritiserer manglende analoge indgange, Wi-Fi, DAB/FM og mere omfattende softwaremuligheder.",
-     "simpleTitle": "Nyttige tilslutninger, men nogle forventede funktioner mangler",
+    "limited features and connectivity": {
+     "sentimentAnalysis": "Anmeldelserne nævner få analoge indgange, manglende Wi-Fi- eller radiofunktioner, begrænset software og menu-baserede indstillinger.",
+     "simpleTitle": "Begrænsede funktioner og tilslutninger",
      "bias": "negative",
-     "key": "features",
-     "groupId": "c636f8ba-7d87-48c6-8f9d-eadbc592e8e5"
+     "key": "connectivity",
+     "groupId": "fd5e97a7-cbe1-42cc-9a56-31036d9b681f"
     },
-    "stereo and subwoofer performance can be less convincing": {
-     "sentimentAnalysis": "En anmeldelse finder biograflyden fremragende, men stereolyden middelmådig, mens en anden bemærker, at helhedsindtrykket afhænger af højttalersættet.",
-     "simpleTitle": "Stereo- og subwoofergengivelsen er ikke altid overbevisende",
+    "bluetooth and HDMI can be unreliable": {
+     "sentimentAnalysis": "Nogle opsætninger oplever udfald i Bluetooth-lyden eller forsinket HDMI-opstart, og lejlighedsvis kræves en genstart.",
+     "simpleTitle": "Bluetooth og HDMI kan være ustabile",
+     "bias": "negative",
+     "key": "connectivity",
+     "groupId": "fd5e97a7-cbe1-42cc-9a56-31036d9b681f"
+    },
+    "adequate stereo, but stronger in cinema use": {
+     "sentimentAnalysis": "En anmeldelse finder biograflyden fremragende, men stereolyden middelmådig; en anden beskriver lyden som meget god i hjemmebiografen.",
+     "simpleTitle": "Fin stereolyd, men stærkere til hjemmebiograf",
      "bias": "negative",
      "key": "sound",
-     "groupId": "e0bb36e0-7207-4b7b-940b-8444a8521a1d"
+     "groupId": "b03cbfab-6467-4a9b-b973-4a6cb2b7144a"
     }
    },
    "grouping": {
-    "e0bb36e0-7207-4b7b-940b-8444a8521a1d": {
+    "b03cbfab-6467-4a9b-b973-4a6cb2b7144a": {
      "title": "Lydkvalitet",
-     "id": "e0bb36e0-7207-4b7b-940b-8444a8521a1d",
+     "id": "b03cbfab-6467-4a9b-b973-4a6cb2b7144a",
      "references": [
       "c95c1c98-bdc0-42d5-a3c9-abfaa8a610c6",
       "04fe58c8-b634-4dd4-b1b4-d352a4a4ab4e",
@@ -465,57 +473,64 @@
       "8563afd9-f63f-4c11-9a38-963a1c072e92",
       "3e42e006-f06a-4beb-a623-9d0ca2dbb037",
       "a31cda0b-c3bf-4720-a131-974aa77e35dc",
-      "1d36e7a2-6b9f-4e3b-9c80-000000000001",
+      "1d36b4e8-b845-4686-bd90-115e7a52a719",
       "534f794e-2a1b-4a01-952b-daf1df681f8c",
       "30d69b9b-c5c4-41f1-9248-8b7c66138b41",
       "16ee4242-6b31-45b9-b65a-e4c8d9d1d81c",
       "3287cb47-0d44-4e6a-bca4-cd766e750c30",
+      "a2f9f25a-c4d4-4d3e-849b-bac26b67a0d8",
+      "fc8e6378-f83f-4ab1-86c2-5d3fc4bc49d0",
       "dcc0063f-b2c0-4b6b-8fbb-62d592f3c095",
       "04000aba-7139-41f7-ae00-b5b98d975627",
       "3e935a89-b3ca-4cb9-8c70-8862438d25d3",
       "94a62413-9869-4fc8-897f-7dc18f6e8f3f",
+      "83a4c18c-274a-4503-a83c-b0dfc2a2d223",
       "2442f655-1752-4492-b25b-7d358badc369",
       "218f647f-a59a-4705-9c81-eb573b5001fa",
       "3b6608de-f162-402a-8993-b8a02b49c2e2",
       "be04c823-33fd-44b2-9ea6-a6a44cebf769",
+      "866cb51f-b011-47f1-a92f-820509dbdf72",
+      "9139d6a5-3b17-4f18-82c7-a6ad2a9c5f85",
       "14309388-33d7-4fde-a1dd-d28266ed7ba4"
      ]
     },
-    "778014c6-ad76-4253-90b8-b2744281e86d": {
-     "title": "Opsætning og brugervenlighed",
-     "id": "778014c6-ad76-4253-90b8-b2744281e86d",
+    "1181dabb-f5ec-42c0-bebc-306da0ceb62c": {
+     "title": "Opsætning og betjening",
+     "id": "1181dabb-f5ec-42c0-bebc-306da0ceb62c",
      "references": [
       "f2810e05-3bc8-4fcd-92b2-67b850cd8d32",
       "8563afd9-f63f-4c11-9a38-963a1c072e92",
+      "c5f01fbc-4e33-4de3-8e2d-ea0b0196a319",
       "a31cda0b-c3bf-4720-a131-974aa77e35dc",
       "534f794e-2a1b-4a01-952b-daf1df681f8c",
       "3287cb47-0d44-4e6a-bca4-cd766e750c30",
       "4be2e328-7a4e-4976-b316-9a64803d5261",
       "a2f9f25a-c4d4-4d3e-849b-bac26b67a0d8",
       "fc8e6378-f83f-4ab1-86c2-5d3fc4bc49d0",
-      "94a62413-9869-4fc8-897f-7dc18f6e8f3f",
+      "4c637b24-1169-464b-9a06-8d9d4a59fa79",
       "7f4940d0-04c6-40cd-9f1c-6f22dfb1c2c7",
       "22373ea2-ceb4-4ffa-b55a-73eb7e4f296b",
+      "3b6608de-f162-402a-8993-b8a02b49c2e2",
       "78f2efb9-5f8f-478e-8e0d-01816bd869fc",
       "9139d6a5-3b17-4f18-82c7-a6ad2a9c5f85",
       "8f6ad23f-d333-45a1-951d-385adecced58",
-      "4c637b24-1169-464b-9a06-8d9d4a59fa79",
-      "3b6608de-f162-402a-8993-b8a02b49c2e2"
+      "94a62413-9869-4fc8-897f-7dc18f6e8f3f"
      ]
     },
-    "c9a410d9-d7a8-4f41-bdc9-a09dab705afe": {
+    "13b47e89-7a5e-403d-b29e-c908e0560aa9": {
      "title": "Værdi for pengene",
-     "id": "c9a410d9-d7a8-4f41-bdc9-a09dab705afe",
+     "id": "13b47e89-7a5e-403d-b29e-c908e0560aa9",
      "references": [
       "04fe58c8-b634-4dd4-b1b4-d352a4a4ab4e",
       "8a329ff5-daee-443a-ad0b-6dde0f84b44a",
-      "3e42e006-f06a-4beb-a623-9d0ca2dbb037",
       "3287cb47-0d44-4e6a-bca4-cd766e750c30",
       "851c0a32-fd10-46da-a0a9-6daaad34cac0",
       "6b9a84bb-f5b8-4be7-b0cb-c879f596a723",
       "a2f9f25a-c4d4-4d3e-849b-bac26b67a0d8",
       "65217797-9310-4d40-805f-6b097a6744cf",
+      "04000aba-7139-41f7-ae00-b5b98d975627",
       "8ee781c2-955f-4e1a-969f-04a84597ba08",
+      "3e935a89-b3ca-4cb9-8c70-8862438d25d3",
       "350a390c-31c8-40b1-bfc8-b45b8de9978c",
       "94a62413-9869-4fc8-897f-7dc18f6e8f3f",
       "cacce36f-2fc8-42e3-94f3-3755d0301fc5",
@@ -523,36 +538,36 @@
       "54e92373-c202-4849-a306-6e8316351ddf"
      ]
     },
-    "c636f8ba-7d87-48c6-8f9d-eadbc592e8e5": {
-     "title": "Funktioner og tilslutninger",
-     "id": "c636f8ba-7d87-48c6-8f9d-eadbc592e8e5",
+    "fd5e97a7-cbe1-42cc-9a56-31036d9b681f": {
+     "title": "Tilslutninger og funktioner",
+     "id": "fd5e97a7-cbe1-42cc-9a56-31036d9b681f",
      "references": [
       "49670448-abf9-4ff9-b5c1-9d29cc7195ee",
       "c5f01fbc-4e33-4de3-8e2d-ea0b0196a319",
       "3e42e006-f06a-4beb-a623-9d0ca2dbb037",
-      "ac834939-04cf-466e-984e-8b5a7649a5bd",
       "30d69b9b-c5c4-41f1-9248-8b7c66138b41",
-      "1d36e7a2-6b9f-4e3b-9c80-000000000001",
+      "ac834939-04cf-466e-984e-8b5a7649a5bd",
+      "1d36b4e8-b845-4686-bd90-115e7a52a719",
       "fc8e6378-f83f-4ab1-86c2-5d3fc4bc49d0",
       "521195d0-909f-40f6-8d31-d19343e2f5da",
       "a2f9f25a-c4d4-4d3e-849b-bac26b67a0d8",
       "8ee781c2-955f-4e1a-969f-04a84597ba08",
-      "7f4940d0-04c6-40cd-9f1c-6f22dfb1c2c7",
-      "83a4c18c-274a-4503-a83c-b0dfc2a2d223",
       "866cb51f-b011-47f1-a92f-820509dbdf72",
-      "214f8575-4ba8-4b55-864b-716cd0a703fc"
+      "214f8575-4ba8-4b55-864b-716cd0a703fc",
+      "83a4c18c-274a-4503-a83c-b0dfc2a2d223",
+      "9139d6a5-3b17-4f18-82c7-a6ad2a9c5f85"
      ]
     }
    },
-   "rating": 4.64210526315789,
-   "count": 95,
+   "rating": 4.64583333333333,
+   "count": 96,
    "reviewCount": 53,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 6,
     "4": 15,
-    "5": 72
+    "5": 73
    }
   },
   "brandName": "Denon",

@@ -231,7 +231,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 170,
+        "availableQuantity": 154,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.790,-",
@@ -254,7 +254,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 38,
+        "availableQuantity": 91,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.790,-",
@@ -266,40 +266,56 @@
      ],
      "parentProductCode": "DENPMA900HNE",
      "reviews": {
-      "summary": "DENON PMA900HNE leverer en varm, klar og medrivende stereogengivelse med fyldig bas, fine detaljer og god kontrol med mange forskellige højttalere. De mange analoge og digitale tilslutninger, HEOS-streaming, AirPlay og phono-understøttelse gør forstærkeren til et alsidigt moderne centrum, mens solid konstruktion, enkel betjening og god værdi for pengene bliver værdsat. HEOS-opsætning og software, det lille display, manglen på HDMI samt enkelte begrænsninger med kilder og TV-synkronisering er de vigtigste forbehold, men den samlede præstation er stadig meget overbevisende.",
+      "summary": "DENON PMA900HNE roses bredt som en varm, detaljeret og kraftfuldt klingende stereoforstærker med et stærkt forhold mellem pris og kvalitet. Streaming, HEOS, AirPlay, digitale indgange og phono-understøttelse gør forstærkeren alsidig, mens enkel betjening og solid konstruktion øger appellen. Enkelte anmeldelser kritiserer det lille display, begrænsninger ved HEOS eller Bluetooth, opsætningen, den manglende HDMI-indgang samt lejlighedsvise problemer med driftssikkerhed eller synkronisering.",
       "headlines": {
        "warm, detailed and powerful sound": {
-        "sentimentAnalysis": "Lyden beskrives gentagne gange som varm, klar, detaljeret, rummelig og kraftfuld med kontrolleret bas og stor musikalitet.",
+        "sentimentAnalysis": "Anmeldelserne beskriver en varm, klar og medrivende gengivelse med god baskontrol, fine detaljer, musikalsk dynamik og tilstrækkelig effekt til mange forskellige højttalere.",
         "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
         "bias": "positive",
-        "key": "sound_quality",
-        "groupId": "3096f63a-6a63-4876-97ac-3e4676498e35"
+        "key": "sound_warm_detailed",
+        "groupId": "ff2cc554-33b3-47e5-97af-4ac76ea64088"
        },
-       "versatile streaming and source support": {
-        "sentimentAnalysis": "HEOS, AirPlay, Spotify, Tidal, internetradio samt de mange analoge og digitale tilslutninger roses som praktiske og fleksible.",
-        "simpleTitle": "Alsidig streaming og kildeunderstøttelse",
+       "versatile streaming and input options": {
+        "sentimentAnalysis": "Forstærkeren værdsættes som et fleksibelt centrum for HEOS, AirPlay, Spotify, Tidal, netradio, digitale kilder og ældre analogt udstyr.",
+        "simpleTitle": "Alsidig streaming og mange indgange",
         "bias": "positive",
-        "key": "streaming_support",
-        "groupId": "fb0e9c5c-a5af-48ae-8a62-7c216859e51e"
+        "key": "streaming_versatile",
+        "groupId": "f834f534-4889-42f1-bd6e-3581632c1baf"
        },
-       "heos and setup can be demanding": {
-        "sentimentAnalysis": "Flere anmeldelser nævner vanskelig HEOS-opsætning, forvirrende app-adfærd, begrænset understøttelse af netværksbiblioteker eller en stejl indlæringskurve.",
-        "simpleTitle": "HEOS og opsætning kan være krævende",
+       "simple everyday operation": {
+        "sentimentAnalysis": "Mange ejere oplever opsætning, kildevalg, lydstyrke og daglig betjening som enkel, mens appen og fjernbetjeningen gør systemet tilgængeligt for forskellige brugere.",
+        "simpleTitle": "Enkel betjening i hverdagen",
+        "bias": "positive",
+        "key": "easy_operation",
+        "groupId": "6ca892d5-c863-4b52-ac18-d3bf622d4c15"
+       },
+       "heos and Bluetooth limitations": {
+        "sentimentAnalysis": "Kritiske anmeldelser nævner besværlig HEOS-opsætning, begrænset NAS- og playlistestyring, ufuldstændig Tidal-integration, Bluetooth kun i én retning og problemer med at styre kompatible HEOS-højttalere.",
+        "simpleTitle": "Begrænsninger ved HEOS og Bluetooth",
         "bias": "negative",
-        "key": "setup_issues",
-        "groupId": "5d76c569-40c7-4b8f-81d4-1c4a045a0022"
+        "key": "streaming_limitations",
+        "groupId": "f834f534-4889-42f1-bd6e-3581632c1baf"
+       },
+       "small display and missing HDMI": {
+        "sentimentAnalysis": "Flere anmeldelser synes, at frontdisplayet er for lille eller begrænset til kilde- og streaminginformation, og nogle savner HDMI til TV-baserede systemer.",
+        "simpleTitle": "Lille display og manglende HDMI",
+        "bias": "negative",
+        "key": "display_hdmi",
+        "groupId": "b8730eb0-e4b9-4854-a064-b477cf6aaa60"
        }
       },
       "grouping": {
-       "fb0e9c5c-a5af-48ae-8a62-7c216859e51e": {
+       "f834f534-4889-42f1-bd6e-3581632c1baf": {
         "title": "Streaming og tilslutning",
-        "id": "fb0e9c5c-a5af-48ae-8a62-7c216859e51e",
+        "id": "f834f534-4889-42f1-bd6e-3581632c1baf",
         "references": [
          "002acd49-776f-4898-b244-a684225ce9d7",
+         "d7cb7acc-02ef-4639-b152-9f9a0337bb45",
          "07063a5c-bc6e-45d9-aa1f-a6b0d5a63465",
          "31939473-5a93-4b12-a854-ee6aa885060d",
          "fb6ab5ac-11ac-455e-aee8-7c3f5dfa5990",
          "9654d0e8-c505-47be-b798-adc51d734636",
+         "116041fd-a990-40cf-8624-4873395a2cfe",
          "48ba853b-74f4-4970-b12c-8ead330e2b37",
          "7187321b-3c98-40eb-a955-8527827596a3",
          "975cd88a-539a-4058-9975-c889b4420532",
@@ -313,108 +329,126 @@
          "d2121ebd-2338-4ebb-b4e0-58b5f011a287",
          "2f99fa39-d770-486b-b9ab-18c5ba145437",
          "d032e896-6d8e-4e24-9bc4-0b03d40de7cf",
-         "a0501975-5a4f-44e5-b2aa-03360211e058",
+         "3a87020a-ae0b-4e72-8725-1f9b7717c5ee",
          "564624e0-f0e4-4d71-80db-f547ff01c962",
          "15b87aa4-8ab8-4694-8011-d5093230b8bd",
-         "3a87020a-ae0b-4e72-8725-1f9b7717c5ee",
-         "8ebafb87-2a5a-4855-8a44-e9588bf7bdd8",
-         "9d4eafb4-9222-412b-afae-828a94756dcf",
-         "6e95d608-57a4-4b47-a36b-1a61e5f9baec",
-         "8f2d122d-bf2c-4548-8908-3ac5a22044b8",
-         "acb654b9-8103-40a6-bae5-bfdf07c393e4",
-         "21bae2d1-fc99-4ce1-933c-4a13ff58348b",
-         "114549c2-b6a8-44a6-9ca3-58dec650e426",
-         "c81c2963-8f55-4bd1-bf3d-dab21331f189",
-         "2f899878-7f6a-42f5-b373-6b03d40de7cf",
-         "137b9276-e7fb-40e5-b610-5e603644dbbd",
-         "8f45de92-aedd-4410-865a-5c97867281f4",
-         "c9a69fbd-f22f-4f51-978e-d1c78b45a181",
-         "a46c5d80-5719-432e-87ec-e06c7052e28e",
+         "55da2e8c-5bf8-43a4-a7e6-fd83243f6da6",
          "410cec9d-1a1f-46cd-bc1b-0745ef5be87a",
          "bf6f3288-e416-4249-8eb3-150adecfa4d1",
-         "7db47863-94cc-4576-bfa4-8c0b5f64a3e9",
-         "77e142f0-07fa-4233-8a6d-6680e99e5108",
+         "114549c2-b6a8-44a6-9ca3-58dec650e426",
+         "9d4eafb4-9222-412b-afae-828a94756dcf",
+         "6037cb39-296e-43a1-a3da-2190fc315217",
+         "2f899878-7f6a-42f5-b373-6b2248a509d4",
+         "137b9276-e7fb-40e5-b610-5e603644dbbd",
+         "a22a0e81-f2ec-4b13-85cf-4f5b765f7ad9",
+         "c9a69fbd-f22f-4f51-978e-d1c78b45a181",
+         "a46c5d80-5719-432e-87ec-e06c7052e28e",
+         "8f2d122d-bf2c-4548-8908-3ac5a22044b8",
          "898ca6fa-bb04-44ad-b48e-f92ac103086f",
          "64413478-d2b7-4aff-be96-4187ae603be3",
          "9f565e40-ce58-4961-9f02-f4466f9546f0",
          "0e5a4b71-9b44-4234-80dc-50f6563abfa9",
-         "756e46aa-a5dd-43de-a062-50d4d8d2334f",
-         "a22a0e81-f2ec-4b13-85cf-4f5b765f7ad9"
+         "77e142f0-07fa-4233-8a6d-6680e99e5108",
+         "9a8246bb-946c-4d2e-ae3a-e5397e7f30c2",
+         "0765b263-cbff-4219-b1d0-0d565767f514",
+         "e56c026e-31b0-4f28-9886-b5425f98c845",
+         "9491826b-d026-4fe8-877c-14fa38770d87"
         ]
        },
-       "3096f63a-6a63-4876-97ac-3e4676498e35": {
+       "ff2cc554-33b3-47e5-97af-4ac76ea64088": {
         "title": "Lydkvalitet",
-        "id": "3096f63a-6a63-4876-97ac-3e4676498e35",
+        "id": "ff2cc554-33b3-47e5-97af-4ac76ea64088",
         "references": [
-         "002acd49-776f-4898-b244-a684225ce9d7",
          "d7cb7acc-02ef-4639-b152-9f9a0337bb45",
          "fa77ed81-7212-44ba-a058-4b302a000192",
-         "3eff47ae-a010-47c3-a9d1-096b51673da3",
          "2a4394a3-30a4-439c-856e-6b4285a17737",
          "57c1afc8-918b-40f5-a818-e4c14c8a77a6",
          "e9ff62bf-0897-47b6-8bf6-eda0fae7db17",
          "fb6ab5ac-11ac-455e-aee8-7c3f5dfa5990",
-         "9f8d9985-29f5-4ac6-9401-32c1b8cc3e30",
-         "116041fd-a990-40cf-8624-4873395a2cfe",
-         "a8d7ca83-ca9a-4f4f-9a01-7acd6604f1d3",
          "5e525c5c-5491-43e6-8a05-c3c81bd6e584",
-         "7187321b-3c98-40eb-a955-8527827596a3",
+         "cd3161b9-292c-4c3b-a363-766350ac8d6b",
          "17bbd0d6-6705-4f04-a67d-e657320bcf57",
          "aa5229c0-613d-46dd-a55f-7fb08383d4fe",
          "2175cf82-2d71-40b7-b5d7-87ec5be6d9c5",
-         "d857c68d-06b3-43e7-80a0-7cc82c10884a",
-         "55da2e8c-5bf8-43a4-a7e6-fd83243f6da6",
-         "3a87020a-ae0b-4e72-8725-1f9b7717c5ee",
-         "81b53352-9cd7-43ae-8f23-e696d7789dd5",
+         "7053cd3c-f4a8-4dfe-a304-b424063c4b3b",
+         "8b65cbf3-03bc-4bcc-a3d4-def0c17000ff",
+         "279e161f-71c6-45ab-a23c-cbe145242108",
+         "d032e896-6d8e-4e24-9bc4-0b03d40de7cf",
+         "b3b0c939-dff5-4db3-af96-c5acf528867d",
          "0840a3b7-145e-4cb7-9776-904d6f5279cb",
-         "6037cb39-296e-43a1-a3da-2190fc315217",
-         "a2142c36-0afa-407c-b771-5adb62b4a571",
-         "0765b263-cbff-4219-b1d0-0d565767f514",
-         "66ceabae-15a0-4e9a-b242-961fdf2ba95b",
+         "510d847d-9de0-4dad-a4dd-a32fceda08ff",
+         "9ba98e04-09c2-4f0e-b208-a13215e0194c",
+         "09bfa188-9fef-4941-be36-e8b5270c2578",
+         "a22a0e81-f2ec-4b13-85cf-4f5b765f7ad9",
          "69617943-9c2e-4bdd-b0f5-112ba1ff3880",
          "c7584fc7-0b8c-4d87-88d1-a34e98bd4ea0",
+         "66ceabae-15a0-4e9a-b242-961fdf2ba95b",
          "3999f67c-b67d-48d8-98b9-dcebb37368e6",
          "d603a01b-248a-412c-a11e-c35e50ea8fae",
          "ac8ac1c3-51ea-4cd1-b305-deb5357ba88f",
          "67ca7cc8-eea9-4d8d-87f4-7437ed4b16f8",
-         "bf6f3288-e416-4249-8eb3-150adecfa4d1",
-         "9a32ec6d-fd23-48cf-9836-ba58eb507030",
-         "9f565e40-ce58-4961-9f02-f4466f9546f0"
+         "a9bcc975-f9cf-41f7-8665-2ee4f6754a8d",
+         "418a48de-8b27-46dc-8e33-05ae972c4f9b",
+         "e4541428-56c7-4348-9cdd-aab1b76069af",
+         "b96c25de-ab41-45bc-b843-182789f62714"
         ]
        },
-       "5d76c569-40c7-4b8f-81d4-1c4a045a0022": {
+       "6ca892d5-c863-4b52-ac18-d3bf622d4c15": {
         "title": "Betjening og opsætning",
-        "id": "5d76c569-40c7-4b8f-81d4-1c4a045a0022",
+        "id": "6ca892d5-c863-4b52-ac18-d3bf622d4c15",
         "references": [
          "3360b952-4596-4421-9d87-269951d44446",
-         "d7cb7acc-02ef-4639-b152-9f9a0337bb45",
          "07063a5c-bc6e-45d9-aa1f-a6b0d5a63465",
-         "9654d0e8-c505-47be-b798-adc51d734636",
-         "15d180b0-bc7e-4730-ac62-3d9ea5aec96d",
-         "3bb6e415-2ef1-428d-a5ec-9263c52545c9",
          "d7b49862-fe42-45f8-a5c5-07154687d152",
          "27af804a-4e7d-4734-9b9a-0ddd12bf9dc3",
+         "3bb6e415-2ef1-428d-a5ec-9263c52545c9",
+         "d7cb7acc-02ef-4639-b152-9f9a0337bb45",
+         "9654d0e8-c505-47be-b798-adc51d734636",
+         "15d180b0-bc7e-4730-ac62-3d9ea5aec96d",
          "076b6c48-ce7f-4e2a-bde2-d00fdedf45e8",
+         "918c511a-8c84-4209-a699-0108145a2080",
+         "7053cd3c-f4a8-4dfe-a304-b424063c4b3b",
          "5d3da5ec-b9a5-4679-b759-99b2947fbfa3",
+         "0765b263-cbff-4219-b1d0-0d565767f514",
+         "5958a5b4-1f94-4d95-a10e-ba6bc4000aaa",
+         "292e7ade-9874-4eff-b237-ae07cc180e07",
+         "5d8d38c3-5908-48ce-a0bc-345faec60442",
          "22a39c36-a369-4202-8263-d42292f7aef1",
          "497a5967-0734-4640-b6c9-d62858b73793",
-         "0765b263-cbff-4219-b1d0-0d565767f514",
-         "5cf78a76-b927-48ef-b6e3-62fc467bb630",
+         "3a87020a-ae0b-4e72-8725-1f9b7717c5ee",
+         "076b6c48-ce7f-4e2a-bde2-d00fdedf45e8",
          "21bae2d1-fc99-4ce1-933c-4a13ff58348b",
-         "a84128a6-3d5f-4143-90d2-b9d1c5e882bb",
          "e5924004-747a-47ab-b53d-538d1241c583",
-         "292e7ade-9874-4eff-b237-ae07cc180e07",
-         "518aa71e-ff4f-40d9-9957-5c95f27c9169",
-         "ad56a8f5-68e8-4ab7-a541-e6857b17a621",
+         "617c7232-bc74-467c-8340-5fc3814361a4",
          "e660fb1a-5cfe-417d-8bb7-7054725c4e00",
-         "5958a5b4-1f94-4d95-a10e-ba6bc4000aaa",
+         "518aa71e-ff4f-40d9-9957-5c95f27c9169"
+        ]
+       },
+       "b8730eb0-e4b9-4854-a064-b477cf6aaa60": {
+        "title": "Funktioner og tilslutninger",
+        "id": "b8730eb0-e4b9-4854-a064-b477cf6aaa60",
+        "references": [
+         "4e66d498-ef0d-4c5c-adb8-6afc845fd716",
+         "07063a5c-bc6e-45d9-aa1f-a6b0d5a63465",
+         "116041fd-a990-40cf-8624-4873395a2cfe",
+         "a8d7ca83-ca9a-4f4f-9a01-7acd6604f1d3",
+         "cc2f0b92-22b4-44d2-8dc8-0faea44e8003",
+         "975cd88a-539a-4058-9975-c889b4420532",
+         "4158897f-b684-4b71-b88b-290952fd76dd",
+         "d857c68d-06b3-43e7-80a0-7cc82c10884a",
          "d92e9002-058f-4b70-893b-3d57e85dfbfd",
-         "418a48de-8b27-46dc-8e33-05ae972c4f9b",
-         "acb654b9-8103-40a6-bae5-bfdf07c393e4",
-         "54ee3aff-17ba-4af0-bc09-a43f53fe32b",
-         "e56c026e-31b0-4f28-9886-b5425f98c845",
-         "9491826b-d026-4fe8-877c-14fa38770d87",
-         "9d4eafb4-9222-412b-afae-828a94756dcf"
+         "bf48b99d-d65b-477c-9c61-d7cb0971e0e0",
+         "3a87020a-ae0b-4e72-8725-1f9b7717c5ee",
+         "d82554b3-6102-4e38-8789-f7ab2bbf9730",
+         "2e506ae3-4ec1-4ae2-bddc-6ff65f4b8cd2",
+         "c9a69fbd-f22f-4f51-978e-d1c78b45a181",
+         "8f2d122d-bf2c-4548-8908-3ac5a22044b8",
+         "47a5d0a7-004b-488e-9d87-71b6ac73c5ff",
+         "5263b546-c6c0-4459-9392-b4514d863ea9",
+         "9f565e40-ce58-4961-9f02-f4466f9546f0",
+         "59ed05d8-db9e-459b-985c-d4f545c373f1",
+         "410cec9d-1a1f-46cd-bc1b-0745ef5be87a",
+         "9491826b-d026-4fe8-877c-14fa38770d87"
         ]
        }
       },
@@ -450,7 +484,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 195,
+        "availableQuantity": 185,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "9.998,-",
@@ -473,7 +507,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 62,
+        "availableQuantity": 37,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "9.998,-",
@@ -485,76 +519,75 @@
      ],
      "parentProductCode": "VESTV12C",
      "reviews": {
-      "summary": "VESTLYD V12C leverer en varm, kraftfuld og omsluttende fuldtonegengivelse med punchy bas, livlig dynamik og imponerende klarhed ved høj lydstyrke. Højttalerne skaber en overbevisende koncert- og feststemning, samtidig med at de er behagelige ved lavere niveauer, og retrodesignet får ofte ros. De store kabinetter, valget af forstærker og lejlighedsvis kritik af afdæmpede detaljer eller diskant er de største forbehold, men den samlede værdi og musikalske fornøjelse er usædvanligt stærk.",
+      "summary": "VESTLYD V12C leverer en begejstret, varm og slagkraftig lytteoplevelse med imponerende skala, ren dynamik og dyb bas. Højttalerne excellerer med rock, elektronisk musik, fester og koncertlignende gengivelse, mens mange også nyder en afbalanceret og detaljeret lyd ved lavere niveauer. Retrodesignet og den stærke værdi bliver rost bredt, selv om de store kabinetter, behovet for forstærkerkraft og lejlighedsvis kritik af tilbagetrukne øvre mellemtoner viser, at klangen ikke passer til alle.",
       "headlines": {
-       "detailed and clear presentation": {
-        "sentimentAnalysis": "Flere anmeldelser fremhæver god detaljegengivelse, separation, opløsning og klarhed, også med krævende musikgenrer.",
-        "simpleTitle": "Detaljeret og klar gengivelse",
+       "detailed and balanced enough for quieter listening": {
+        "sentimentAnalysis": "Flere anmeldelser beskriver klare detaljer, god separation og afbalanceret gengivelse ved både lav og høj lydstyrke.",
+        "simpleTitle": "Detaljeret og afbalanceret ved lavere lydstyrke",
         "bias": "positive",
-        "key": "sound-detail",
-        "groupId": "e370926d-ef80-43d6-a698-dbe83c9b0d7d"
+        "key": "sound",
+        "groupId": "52fe3462-7f4b-4f6b-95ed-c1c43787b154"
        },
-       "warm, full and engaging sound": {
-        "sentimentAnalysis": "Anmelderne roser V12C for en varm, fyldig og levende gengivelse, der fungerer godt på tværs af musikgenrer og lydstyrker.",
-        "simpleTitle": "Varm, fyldig og medrivende lyd",
+       "powerful, clean bass and concert-level dynamics": {
+        "sentimentAnalysis": "De store basenheder leverer dyb, stram bas, høj lydstyrke og et stærkt fysisk tryk, samtidig med at musikken forbliver klar.",
+        "simpleTitle": "Kraftig, ren bas og koncertdynamik",
         "bias": "positive",
-        "key": "sound-warm",
-        "groupId": "e370926d-ef80-43d6-a698-dbe83c9b0d7d"
+        "key": "bass",
+        "groupId": "e84874b3-e53c-48c4-9cf7-d50b8a38e3b8"
        },
-       "concert-level volume stays clean and exciting": {
-        "sentimentAnalysis": "Anmeldelserne beskriver gentagne gange høj lydstyrke som ren, slagkraftig og koncertagtig med stærk festappel og uden tydelig anstrengelse.",
-        "simpleTitle": "Koncertniveauet forbliver rent og medrivende",
+       "striking retro design with substantial cabinets": {
+        "sentimentAnalysis": "Det klassiske retrodesign anses bredt for attraktivt og særpræget, men de store kabinetter kræver tilstrækkelig plads.",
+        "simpleTitle": "Markant retrodesign med store kabinetter",
         "bias": "positive",
-        "key": "dynamics-loud",
-        "groupId": "efb4830f-8130-4d78-a97b-8cb99515a019"
+        "key": "design",
+        "groupId": "9798c0e5-f5ac-48b9-a8a5-bffa731b6341"
        },
-       "large retro cabinets make a strong visual statement": {
-        "sentimentAnalysis": "Det klassiske retrodesign opfattes bredt som attraktivt og særpræget, selv om de betydelige dimensioner kræver passende plads.",
-        "simpleTitle": "Store retrokabinetter gør et markant visuelt indtryk",
-        "bias": "positive",
-        "key": "design-retro",
-        "groupId": "0d7ba718-5c33-43c5-b06c-26dbb89ba017"
-       },
-       "deep, powerful bass with no subwoofer needed": {
-        "sentimentAnalysis": "De store basenheder roses for dyb, blød og slagkraftig bas, der kan fylde rummet og ofte gør en subwoofer overflødig.",
-        "simpleTitle": "Dyb og kraftfuld bas uden subwoofer",
-        "bias": "positive",
-        "key": "bass-deep",
-        "groupId": "935b8023-61d9-46fd-a06e-d0caca620cc1"
-       },
-       "amplifier choice matters for full performance": {
-        "sentimentAnalysis": "Anmeldelserne viser vellykkede kombinationer med rør-, NAD- og andre forstærkere, mens en anmelder understreger, at der kræves rigelig effekt for at udnytte højttalerne fuldt ud.",
-        "simpleTitle": "Valget af forstærker er vigtigt for den fulde ydelse",
+       "a capable amplifier is important for full performance": {
+        "sentimentAnalysis": "Anmeldelserne viser, at forstærkermatchning betyder noget: Mere effekt frigiver den kraftigste dynamik, mens nogle opsætninger også fungerer tilfredsstillende med moderat effekt eller rørforstærkere.",
+        "simpleTitle": "En kraftig forstærker er vigtig for fuld ydelse",
         "bias": "meh",
-        "key": "amplification-match",
-        "groupId": "34e63fdc-b0c0-469a-b27a-a710d103ae6a"
+        "key": "amplification",
+        "groupId": "fa79beaf-8588-4ca6-abc1-6e01816a52da"
        },
-       "some listeners find the treble and detail subdued": {
-        "sentimentAnalysis": "Et mindretal foretrækker en mere åben eller lys balance og oplever især ved normal lydstyrke mindre diskant, øvre mellemtone eller detaljering.",
-        "simpleTitle": "Nogle lyttere oplever afdæmpet diskant og detaljering",
+       "warm, full and immersive sound": {
+        "sentimentAnalysis": "Højttalerne roses gentagne gange for en varm, fyldig og engagerende gengivelse, der fungerer godt med mange musikgenrer.",
+        "simpleTitle": "Varm, fyldig og omsluttende lyd",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "52fe3462-7f4b-4f6b-95ed-c1c43787b154"
+       },
+       "upper mids can sound subdued or lacking in detail": {
+        "sentimentAnalysis": "En mindre del af anmeldelserne kritiserer gengivelsen ved normal lydstyrke som lidt dunkel med for få detaljer eller tilbagetrukne øvre mellemtoner.",
+        "simpleTitle": "De øvre mellemtoner kan virke tilbagetrukne eller mindre detaljerede",
         "bias": "negative",
-        "key": "sound-subdued",
-        "groupId": "e370926d-ef80-43d6-a698-dbe83c9b0d7d"
+        "key": "sound",
+        "groupId": "52fe3462-7f4b-4f6b-95ed-c1c43787b154"
        }
       },
       "grouping": {
-       "e370926d-ef80-43d6-a698-dbe83c9b0d7d": {
+       "52fe3462-7f4b-4f6b-95ed-c1c43787b154": {
         "title": "Lydkvalitet",
-        "id": "e370926d-ef80-43d6-a698-dbe83c9b0d7d",
+        "id": "52fe3462-7f4b-4f6b-95ed-c1c43787b154",
         "references": [
+         "a47fcb51-cf2a-48a2-b990-e0540f634a43",
          "ec9c65ee-9361-4564-9970-2d1a35bf43d1",
-         "e1ff4287-caae-43d3-8759-316fb2ea2239",
+         "28b07ecb-b416-473d-9d48-73a70565bc20",
          "51c790bd-0f10-4aea-a7a5-228b94656b40",
+         "e1ff4287-caae-43d3-8759-316fb2ea2239",
          "16783ca1-857e-4d41-b0c1-93885094ff00",
          "37a1ceb0-9e33-433f-81cf-97a7126ce9d4",
          "c55a42a1-5a4a-4b9e-ab73-7afc5b471ed2",
          "2b7babbc-192c-4e09-a748-0b4c28778bd9",
          "7291e588-75b4-4ece-a4c2-66a0900c4c4d",
          "591b662f-d669-44fd-92de-d52db51b976b",
+         "4d2a6458-6315-41a5-b73b-d19cc674535c",
+         "2c51d73c-136c-441e-b11b-7b1da23048d5",
+         "9c412900-c020-4a4f-8de8-bcc1e5129b86",
          "d2493a15-d726-4d38-82e8-97b6069b93ad",
          "57543120-922c-4b67-9460-b4bcea23485b",
          "0c69e363-2a0f-4548-a9d3-badb1fa49e31",
          "916cdad0-3058-46e9-b8a7-2b4c85b9878c",
+         "c244b77d-a4f6-4d08-8012-1293efbf075e",
          "4380b65d-7357-4bc3-8bcf-dcb5eab851d4",
          "cc4740ee-2c53-464e-8b25-4a79783e185d",
          "a8bbd87a-8f17-445b-9bcd-a3699d1b9d59",
@@ -572,105 +605,103 @@
          "e1ec9a61-9752-431c-ba63-97b1bc061ecf",
          "94fee200-3657-4ef6-846d-ba5cc0362488",
          "062ca6f2-4437-439a-8bc9-4d283d5ff0c2",
+         "3dab5ba7-a2f3-4923-b687-63dd58547536",
          "347af3f1-f306-47a2-90e1-9ccc6f4f4719",
          "903b8ac9-4154-4294-94f2-b332e81c9e53",
          "8ecbf2ae-d302-463a-9719-37156d44fa49",
+         "474212b9-fd62-4392-a247-06fcbfb90022",
          "4e04c555-9281-4b8d-bbdb-d7cf151ec71d",
          "fb7c12fe-dd46-48e9-82b6-44e695cad0c9",
          "9a7bec9d-28df-42bf-9074-4b05c405a5c2",
          "53253331-cb8f-4383-a856-27937abe4f34",
          "8f07bfad-b4e9-44aa-9c3b-c89f9072adbf",
          "46cd0f0d-279c-4809-9cd8-e2bf2938b228",
+         "dfaecfde-1602-4518-a8d2-40648ef78f63",
          "a10dc551-c799-4c63-b2a6-bbf02a5a4605",
          "61b482fa-69f5-4134-99f6-8631fee46317",
          "cd87769c-439b-44f4-b806-1b604403980f",
+         "3af00cd4-dad4-4cc0-aaab-557af7e60dd2",
          "6e006068-7d4f-49fc-9664-89cd6d241adc",
          "a4fabf13-bee9-47df-8bfc-be5dae3fc983",
          "dee1b43c-67f7-459f-adc5-c3234ff085af"
         ]
        },
-       "0d7ba718-5c33-43c5-b06c-26dbb89ba017": {
-        "title": "Design og størrelse",
-        "id": "0d7ba718-5c33-43c5-b06c-26dbb89ba017",
+       "e84874b3-e53c-48c4-9cf7-d50b8a38e3b8": {
+        "title": "Bas og dynamik",
+        "id": "e84874b3-e53c-48c4-9cf7-d50b8a38e3b8",
         "references": [
-         "51c790bd-0f10-4aea-a7a5-228b94656b40",
-         "497ed821-f853-4701-b269-be8eb1138162",
+         "22c720fd-3ed9-413b-9948-7b0aab7327bb",
+         "b7794c01-1c20-4296-83f5-f2ab0f393def",
+         "16783ca1-857e-4d41-b0c1-93885094ff00",
          "c55a42a1-5a4a-4b9e-ab73-7afc5b471ed2",
+         "2b7babbc-192c-4e09-a748-0b4c28778bd9",
+         "4d2a6458-6315-41a5-b73b-d19cc674535c",
+         "2c51d73c-136c-441e-b11b-7b1da23048d5",
+         "506c534e-0ad9-4e9c-a73f-35e189cec803",
+         "57543120-922c-4b67-9460-b4bcea23485b",
+         "cb5b08e5-b92e-4544-bd06-48633fd774c8",
+         "5490e875-854f-48ba-a5f2-d99fbb2f2eba",
+         "e1ec9a61-9752-431c-ba63-97b1bc061ecf",
+         "aad54a9f-a0ea-4028-9479-0d4a9611b9d9",
+         "f4a4ffcf-6081-488c-9d09-67124c318951",
+         "fb7c12fe-dd46-48e9-82b6-44e695cad0c9",
+         "dfaecfde-1602-4518-a8d2-40648ef78f63",
+         "a10dc551-c799-4c63-b2a6-bbf02a5a4605",
+         "a4fabf13-bee9-47df-8bfc-be5dae3fc983"
+        ]
+       },
+       "9798c0e5-f5ac-48b9-a8a5-bffa731b6341": {
+        "title": "Design og størrelse",
+        "id": "9798c0e5-f5ac-48b9-a8a5-bffa731b6341",
+        "references": [
+         "a47fcb51-cf2a-48a2-b990-e0540f634a43",
+         "51c790bd-0f10-4aea-a7a5-228b94656b40",
+         "c55a42a1-5a4a-4b9e-ab73-7afc5b471ed2",
+         "497ed821-f853-4701-b269-be8eb1138162",
          "4d2a6458-6315-41a5-b73b-d19cc674535c",
          "c244b77d-a4f6-4d08-8012-1293efbf075e",
          "19df2282-d10d-491a-bdef-f925791a152a",
          "328735a8-aafa-4253-bb6d-f36cbb3a0563",
          "5269b9ed-9e25-4b79-8806-d01e29ce6088",
+         "33f8a1c2-9a51-42e4-9b7b-3c0f786ef048",
+         "3dab5ba7-a2f3-4923-b687-63dd58547536",
+         "347af3f1-f306-47a2-90e1-9ccc6f4f4719",
          "63c9263c-e6cf-4b5c-af2a-da900a4296e9",
          "903b8ac9-4154-4294-94f2-b332e81c9e53",
          "2ad0f11b-d8f2-4969-bdca-6c7f1053f779",
-         "fb7c12fe-dd46-48e9-82b6-44e695cad0c9",
-         "3dab5ba7-a2f3-4923-b687-63dd58547536",
-         "347af3f1-f306-47a2-90e1-9ccc6f4f4719",
-         "a4fabf13-bee9-47df-8bfc-be5dae3fc983"
+         "61b482fa-69f5-4134-99f6-8631fee46317",
+         "4e04c555-9281-4b8d-bbdb-d7cf151ec71d"
         ]
        },
-       "935b8023-61d9-46fd-a06e-d0caca620cc1": {
-        "title": "Bas",
-        "id": "935b8023-61d9-46fd-a06e-d0caca620cc1",
-        "references": [
-         "16783ca1-857e-4d41-b0c1-93885094ff00",
-         "c55a42a1-5a4a-4b9e-ab73-7afc5b471ed2",
-         "57543120-922c-4b67-9460-b4bcea23485b",
-         "4d2a6458-6315-41a5-b73b-d19cc674535c",
-         "2c51d73c-136c-441e-b11b-7b1da23048d5",
-         "dacd8cc0-27a7-4006-a7ce-dd4c7628d31e",
-         "e1ec9a61-9752-431c-ba63-97b1bc061ecf",
-         "5490e875-854f-48ba-a5f2-d99fbb2f2eba",
-         "062ca6f2-4437-439a-8bc9-4d283d5ff0c2",
-         "fb7c12fe-dd46-48e9-82b6-44e695cad0c9",
-         "a10dc551-c799-4c63-b2a6-bbf02a5a4605"
-        ]
-       },
-       "efb4830f-8130-4d78-a97b-8cb99515a019": {
-        "title": "Lydstyrke og dynamik",
-        "id": "efb4830f-8130-4d78-a97b-8cb99515a019",
+       "fa79beaf-8588-4ca6-abc1-6e01816a52da": {
+        "title": "Forstærkning",
+        "id": "fa79beaf-8588-4ca6-abc1-6e01816a52da",
         "references": [
          "22c720fd-3ed9-413b-9948-7b0aab7327bb",
          "b7794c01-1c20-4296-83f5-f2ab0f393def",
-         "506c534e-0ad9-4e9c-a73f-35e189cec803",
-         "4d2a6458-6315-41a5-b73b-d19cc674535c",
-         "2c51d73c-136c-441e-b11b-7b1da23048d5",
-         "d9a0b7bb-02af-4988-bd35-bf64befa92aa",
-         "cb5b08e5-b92e-4544-bd06-48633fd774c8",
-         "5490e875-854f-48ba-a5f2-d99fbb2f2eba",
-         "062ca6f2-4437-439a-8bc9-4d283d5ff0c2",
-         "dfaecfde-1602-4518-a8d2-40648ef78f63",
-         "61b482fa-69f5-4134-99f6-8631fee46317"
-        ]
-       },
-       "34e63fdc-b0c0-469a-b27a-a710d103ae6a": {
-        "title": "Forstærkermatch",
-        "id": "34e63fdc-b0c0-469a-b27a-a710d103ae6a",
-        "references": [
-         "b7794c01-1c20-4296-83f5-f2ab0f393def",
          "16783ca1-857e-4d41-b0c1-93885094ff00",
-         "22c720fd-3ed9-413b-9948-7b0aab7327bb",
+         "37a1ceb0-9e33-433f-81cf-97a7126ce9d4",
          "506c534e-0ad9-4e9c-a73f-35e189cec803",
          "4d2a6458-6315-41a5-b73b-d19cc674535c",
          "2c51d73c-136c-441e-b11b-7b1da23048d5",
-         "474212b9-fd62-4392-a247-06fcbfb90022",
-         "9a7bec9d-28df-42bf-9074-4b05c405a5c2",
-         "dfaecfde-1602-4518-a8d2-40648ef78f63",
+         "d2493a15-d726-4d38-82e8-97b6069b93ad",
          "328735a8-aafa-4253-bb6d-f36cbb3a0563",
-         "916cdad0-3058-46e9-b8a7-2b4c85b9878c"
+         "474212b9-fd62-4392-a247-06fcbfb90022",
+         "dfaecfde-1602-4518-a8d2-40648ef78f63",
+         "9a7bec9d-28df-42bf-9074-4b05c405a5c2",
+         "0c69e363-2a0f-4548-a9d3-badb1fa49e31"
         ]
        }
       },
-      "rating": 4.83443708609272,
-      "count": 151,
-      "reviewCount": 76,
+      "rating": 4.83552631578947,
+      "count": 152,
+      "reviewCount": 77,
       "distribution": {
        "1": 2,
        "2": 0,
        "3": 5,
        "4": 7,
-       "5": 137
+       "5": 138
       }
      }
     }
@@ -686,15 +717,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.78119349005425,
-   "count": 553,
-   "reviewCount": 282,
+   "rating": 4.78158844765343,
+   "count": 554,
+   "reviewCount": 283,
    "distribution": {
     "1": 5,
     "2": 2,
     "3": 16,
     "4": 63,
-    "5": 467
+    "5": 468
    }
   },
   "boxContent": [],

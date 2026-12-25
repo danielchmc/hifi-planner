@@ -215,8 +215,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 5499,
-     "unitPriceBefore": 4999
+     "unitPrice": 5499
     },
     "techSpecs": [
      {
@@ -256,7 +255,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 46,
+     "availableQuantity": 35,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -299,8 +298,7 @@
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 5499,
-     "unitPriceBefore": 4999
+     "unitPrice": 5499
     },
     "techSpecs": [
      {
@@ -340,7 +338,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 12,
+     "availableQuantity": 65,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -504,55 +502,48 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENHOME600 leverer en varm, fyldig og medrivende lyd med imponerende rumfornemmelse, dyb bas og stærk ydelse selv som enkelt højttaler. Stereoparring giver en bredere, fyldigere og mindre trættende lytteoplevelse, mens streaming og betjening på selve enheden giver god bekvemmelighed. Det stilfulde design og den nemme udvidelse gør produktet endnu mere attraktivt, selv om appens brugervenlighed, forbindelsesstabilitet og lejlighedsvise lydvariationer ikke er fejlfri.",
+   "summary": "DENHOME600 leverer en varm, detaljeret og omsluttende lyd med imponerende klarhed, dybde og bredde i rummet. Streaming- og udvidelsesmuligheder giver stor komfort i hverdagen, mens det stilfulde design og de praktiske betjeningsknapper på enheden løfter oplevelsen. Appens stabilitet, Bluetooth-forbindelsen og lejlighedsvis begrænset bas forhindrer fuldkommen perfektion, men helhedsindtrykket er stadig særdeles begejstret.",
    "headlines": {
-    "rich, spacious and powerful sound": {
-     "sentimentAnalysis": "Lyden roses gentagne gange som autentisk, fremragende, basrig, dyb og meget behagelig.",
-     "simpleTitle": "Fyldig, rummelig og kraftfuld lyd",
+    "warm, powerful and immersive sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som fremragende, autentisk, fyldig og behagelig med god dybde og indlevelse.",
+     "simpleTitle": "Varm, kraftfuld og omsluttende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
+     "key": "sound-quality",
+     "groupId": "8f584426-5818-4489-8158-635d1f02b311"
     },
-    "wide, immersive soundstage": {
-     "sentimentAnalysis": "Stereoparring og enkelt højttaler roses for et bredt, dybt og mindre trættende lyttebillede.",
-     "simpleTitle": "Bredt og medrivende lydbillede",
+    "wide stereo image and convincing depth": {
+     "sentimentAnalysis": "En bred og rumfyldende gengivelse roses både fra én højttaler og et stereosæt, især på grund af den forbedrede dybde.",
+     "simpleTitle": "Bredt stereoperspektiv og overbevisende dybde",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
+     "key": "sound-quality",
+     "groupId": "8f584426-5818-4489-8158-635d1f02b311"
     },
-    "app and connections can be unreliable": {
-     "sentimentAnalysis": "Anmeldelserne nævner vanskelig appkontakt, en equalizer der ikke virker, uklar navigation, udfald og ustabil Bluetooth-søgning.",
-     "simpleTitle": "App og forbindelser kan være ustabile",
+    "app and Bluetooth connections can be unreliable": {
+     "sentimentAnalysis": "Flere anmeldelser nævner vanskelig kontakt med appen, en uintuitiv brugerflade, forbindelsesudfald eller ustabil Bluetooth trods en positiv streamingoplevelse.",
+     "simpleTitle": "App- og Bluetooth-forbindelser kan være ustabile",
      "bias": "negative",
-     "key": "app_connectivity",
-     "groupId": "0dc96783-a2bc-451b-a32d-70aba31d310e"
+     "key": "app-connectivity",
+     "groupId": "f8b1544c-496c-49f6-81d7-01750b85cf0f"
     },
-    "bass can fall short": {
-     "sentimentAnalysis": "I nogle situationer mangler der bastryk, eller enkelte numre lyder ubalancerede.",
-     "simpleTitle": "Bassen kan være for svag",
-     "bias": "negative",
-     "key": "sound",
-     "groupId": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae"
-    },
-    "streaming works conveniently": {
-     "sentimentAnalysis": "HEOS, AirPlay og generel streaming beskrives som problemfri og bekvem.",
-     "simpleTitle": "Streaming fungerer bekvemt",
+    "streaming works smoothly and adds convenience": {
+     "sentimentAnalysis": "Streaming via HEOS-appen og AirPlay opleves som praktisk og generelt problemfrit, selv om enkelte numre lejlighedsvis lyder mindre godt.",
+     "simpleTitle": "Streaming fungerer problemfrit og giver bekvemmelighed",
      "bias": "positive",
-     "key": "app_connectivity",
-     "groupId": "0dc96783-a2bc-451b-a32d-70aba31d310e"
+     "key": "app-connectivity",
+     "groupId": "f8b1544c-496c-49f6-81d7-01750b85cf0f"
     },
-    "attractive design": {
-     "sentimentAnalysis": "Højttalerens udseende roses konsekvent.",
-     "simpleTitle": "Flot design",
+    "stylish design": {
+     "sentimentAnalysis": "Udseendet roses som attraktivt og veludført sammen med den stærke lyd.",
+     "simpleTitle": "Stilfuldt design",
      "bias": "positive",
      "key": "design",
-     "groupId": "0eafa2db-c68e-4c7c-a853-4efc4eff0095"
+     "groupId": "c4e6ba97-e729-457b-9e95-89255317e818"
     }
    },
    "grouping": {
-    "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae": {
+    "8f584426-5818-4489-8158-635d1f02b311": {
      "title": "Lydkvalitet",
-     "id": "c0ba6aad-ea1d-4e36-8989-c41e6bca93ae",
+     "id": "8f584426-5818-4489-8158-635d1f02b311",
      "references": [
       "d200624c-b2bc-49a0-8b34-ea8e9c305364",
       "6ad3b4aa-c947-480e-9b34-8ea6d9238dde",
@@ -567,19 +558,20 @@
       "44fe5ce7-b39c-486f-a647-74025e3e1a52"
      ]
     },
-    "0dc96783-a2bc-451b-a32d-70aba31d310e": {
+    "f8b1544c-496c-49f6-81d7-01750b85cf0f": {
      "title": "App og forbindelse",
-     "id": "0dc96783-a2bc-451b-a32d-70aba31d310e",
+     "id": "f8b1544c-496c-49f6-81d7-01750b85cf0f",
      "references": [
+      "a1f079e0-aa7a-49c7-8e4f-8f805c8de695",
       "eed91e49-0dc5-4df4-a454-8db167b5621e",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61",
       "90b8ba1e-489c-4f9f-8594-75b64c72c5f7",
       "d73e2396-e208-4034-bc79-d584f0f0565c"
      ]
     },
-    "0eafa2db-c68e-4c7c-a853-4efc4eff0095": {
+    "c4e6ba97-e729-457b-9e95-89255317e818": {
      "title": "Design",
-     "id": "0eafa2db-c68e-4c7c-a853-4efc4eff0095",
+     "id": "c4e6ba97-e729-457b-9e95-89255317e818",
      "references": [
       "43d9c6c8-3271-432d-bd9e-a6c9270d04e4",
       "72d249d3-9a24-47c7-8cc2-4d4930af6c61"

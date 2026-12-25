@@ -1,3 +1,3 @@
 /* Written by tools/price-sync.js. */
 window.HP_DATA = window.HP_DATA || {};
-window.HP_DATA.priceSync = {"date":"2026-12-25T09:11:17.300Z","products":846,"changed":102,"discounts":16,"added":3,"gone":102,"review":198};
+window.HP_DATA.priceSync = {"date":"2026-12-25T16:42:01.613Z","products":845,"changed":102,"discounts":16,"added":2,"gone":102,"review":197};

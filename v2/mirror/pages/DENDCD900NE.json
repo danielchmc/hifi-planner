@@ -68,15 +68,6 @@
   },
   "techSpecs": [
    {
-    "index": 125,
-    "title": "Generelle egenskaber",
-    "content": [
-     {
-      "value": "Frontplade i aluminium\nAudio formater: CD, CD-R/RW, MP3, WMA, DSD 2.8/5.6 MHz*, WAV*, FLAC/HD* MPEG-4*, AAC*, AIFF*, Apple Lossless*\nAdvanced AL32 Processing Plus signalbehandling\nDAC Master Clock Design\nPure Direct Mode\nRC-1246 systemfjernbetjening medfølger\n* Kun via USB "
-     }
-    ]
-   },
-   {
     "index": 9,
     "title": "Tilslutninger",
     "content": [
@@ -91,6 +82,15 @@
      {
       "term": "Indgang (andet)",
       "value": "IR"
+     }
+    ]
+   },
+   {
+    "index": 125,
+    "title": "Generelle egenskaber",
+    "content": [
+     {
+      "value": "Frontplade i aluminium\nAudio formater: CD, CD-R/RW, MP3, WMA, DSD 2.8/5.6 MHz*, WAV*, FLAC/HD* MPEG-4*, AAC*, AIFF*, Apple Lossless*\nAdvanced AL32 Processing Plus signalbehandling\nDAC Master Clock Design\nPure Direct Mode\nRC-1246 systemfjernbetjening medfølger\n* Kun via USB "
      }
     ]
    },
@@ -205,11 +205,12 @@
      "productCode": "DENDCD900NEBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 20,
+     "availableQuantity": 80,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -319,7 +320,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 18,
-     "availableQuantity": 5,
+     "availableQuantity": 17,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -381,42 +382,43 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon DCD-900NE roses bredt for sin varme, klare og detaljerede lyd, punchy bas, åbne stereoperspektiv og fremragende værdi for pengene. Enkel betjening, stille mekanik, solid konstruktion og et design, der passer smukt sammen med Denon-forstærkere, gør afspilleren særligt attraktiv til daglig lytning. USB-afspilning af højopløselige filer er en værdifuld bonus, mens det lille display, den begrænsede fjernbetjening og lejlighedsvis langsom indlæsning er de primære kritikpunkter.",
+   "summary": "Denon DCD-900NE bliver bredt betragtet som en CD-afspiller med fremragende værdi for pengene, klar, detaljeret, varm og dynamisk lyd, støjsvag drift, solid konstruktion og enkel betjening. USB-afspilning, nem integration med Denon-anlæg og bred filunderstøttelse giver ekstra fleksibilitet. De største kritikpunkter er det lille, mørke display, langsom indlæsning og manglende eject-knap på fjernbetjeningen. Den varme, kontante og medrivende gengivelse giver nyt liv til velkendte CD-samlinger.",
    "headlines": {
-    "excellent value for money": {
-     "sentimentAnalysis": "Afspilleren opleves gentagne gange som bedre end forventet i prisklassen og som en usædvanligt stærk kombination af lyd, funktioner og konstruktion.",
-     "simpleTitle": "Fremragende værdi for pengene",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "16b3bf34-9ab2-476f-b8f8-4f92f3863ef8"
-    },
-    "warm, detailed and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klar, varm og transparent gengivelse med kraftig bas, fine detaljer, god separation og et engagerende stereoperspektiv.",
-     "simpleTitle": "Varm, detaljeret og dynamisk lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "16b3bf34-9ab2-476f-b8f8-4f92f3863ef8"
-    },
-    "small display and limited remote controls": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer det svære aflæselige display og den manglende eject-knap på fjernbetjeningen; nogle nævner også manglende lydstyrkeregulering, begrænsede sporoplysninger eller en ubelyst fjernbetjening.",
-     "simpleTitle": "Lille display og begrænset fjernbetjening",
+    "display and remote controls are limited": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer det lille eller mørke display samt den manglende eject-knap på fjernbetjeningen; nogle nævner også begrænset nummerinformation og enkle funktioner.",
+     "simpleTitle": "Display og fjernbetjening har begrænsninger",
      "bias": "negative",
-     "key": "usability",
-     "groupId": "0381d7cb-4a68-4e30-a51f-3552677a9985"
+     "key": "control_limits",
+     "groupId": "e2cb8264-f658-4095-bc63-eb10c7fb9efc"
     },
-    "useful USB high-resolution playback": {
-     "sentimentAnalysis": "USB-afspilning gør afspilleren mere alsidig, og understøttelse af blandt andet FLAC, MP3, WAV, DSD og højopløselige filer værdsættes ofte.",
-     "simpleTitle": "Praktisk USB-afspilning i høj opløsning",
+    "usb playback adds useful flexibility": {
+     "sentimentAnalysis": "USB-understøttelsen værdsættes til FLAC-, WAV-, MP3-, DSD- og high-res-filer og gør afspilleren mere alsidig end en ren CD-afspiller.",
+     "simpleTitle": "USB-afspilning giver ekstra fleksibilitet",
      "bias": "positive",
-     "key": "usb",
-     "groupId": "557cf874-3df3-4ec9-be66-634a8d1beb94"
+     "key": "usb_flexibility",
+     "groupId": "7afc2367-41c5-45f0-b303-1fdedfdad9e2"
+    },
+    "excellent value and solid design": {
+     "sentimentAnalysis": "Afspilleren roses gentagne gange for solid udførelse, flot design og usædvanlige evner til prisen og beskrives ofte som en overbevisende erstatning for ældre afspillere.",
+     "simpleTitle": "Fremragende værdi og solidt design",
+     "bias": "positive",
+     "key": "value_build",
+     "groupId": "7ae1a64a-a2c7-45a0-8a28-b26aaf72b1f0"
+    },
+    "clear, detailed and dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående en ren, transparent og meget detaljeret gengivelse med god stereoseparation, kontrolleret bas og et engagerende lydbillede.",
+     "simpleTitle": "Klar, detaljeret og dynamisk lyd",
+     "bias": "positive",
+     "key": "sound_detail",
+     "groupId": "65a9dbf6-1956-48da-8ee0-0e6635525663"
     }
    },
    "grouping": {
-    "16b3bf34-9ab2-476f-b8f8-4f92f3863ef8": {
+    "65a9dbf6-1956-48da-8ee0-0e6635525663": {
      "title": "Lydkvalitet",
-     "id": "16b3bf34-9ab2-476f-b8f8-4f92f3863ef8",
+     "id": "65a9dbf6-1956-48da-8ee0-0e6635525663",
      "references": [
+      "bd2079e3-32f1-498d-bb87-93e12d4b4fa1",
       "101ae75c-9dd2-46c5-8a9f-d233bdf3ce46",
       "d2a50ded-36c6-49cf-b420-2387953b879d",
       "28b5e2c1-a4b4-4b7e-bbcf-48a6fd37bce8",
@@ -425,10 +427,12 @@
       "da832b7b-de1e-4929-9845-03f9154c9e9f",
       "620505bc-0d73-4baa-8f7c-3acc25ded62e",
       "3891cb30-3fc2-4181-b023-fd538ec33d5d",
+      "63ffb858-eccb-4b9e-82d4-75a29167bc6e",
       "d83fef2f-b3ad-4bf6-83f9-c173c9d5d318",
       "64d197bb-0e8e-4f76-ad64-5178b506519f",
       "ccfc67a1-b4af-4dd1-a36e-1b2dfd420ab4",
       "951aab2e-e929-4123-88b5-8cab5d3ad2c4",
+      "23396e70-dd23-4e1b-9f24-6456aa9f3a45",
       "420570ae-f81d-4146-81d1-41dc163242c0",
       "42d77430-6cc3-4a6c-acab-53409e061621",
       "00f5f736-9c12-4a5a-85fc-b89b7ecf8862",
@@ -443,14 +447,13 @@
       "971409eb-bf6b-4292-9e96-5c16277784d5",
       "e95628e3-6b12-48e0-9198-d9f1d86abe3c",
       "681ec6aa-0992-40cb-8eb4-bc5b6816c5e2",
-      "727e0aeb-0a75-4a38-ad0c-2608a4147f86",
-      "9316031f-fd07-42fc-839e-2b1e27cca95b",
-      "e7027798-2ed6-4dfa-b761-61fb7b807c01",
       "fb9c70ec-54d5-4fff-8db0-b40e53b7b01a",
       "3f7c099f-c3dc-4787-9dc9-f055bbe5075d",
       "bbc50fab-b508-400c-9e0f-26944c6ce2b8",
       "f2cdeb47-f273-484f-99f5-c46a02ae33d4",
       "391503b1-127e-4f27-b268-fe3b1808a26e",
+      "4d20e08d-a800-4bf8-b87f-d0e1cee5c6c1",
+      "8e22cb70-1a21-433d-a4d7-bce608ebecb1",
       "627df8bd-18a9-475f-96f5-ff66b097bba0",
       "42e9babc-c27d-434f-8dec-2d72ebfaa25c",
       "adcd4ad2-95dd-411a-bc3e-8fa16d4e8bca",
@@ -460,29 +463,56 @@
       "517a0216-ff14-4b66-af32-b6bb5b561380",
       "a69febd3-10bc-4993-9143-207b30139416",
       "618ed209-6661-40ec-b921-8b7f51faf84b",
-      "cd3e8f51-664a-49f5-9a62-15d7678c9f98",
       "2b00c54d-a779-4421-9cf8-5f13c74d01d3",
       "21bb46b1-aa4b-46dc-80fb-183d6898f133",
+      "f93096b1-5808-41fd-b024-d746b6faeef0",
+      "5e351cbe-9719-42ae-a8ff-36537d9ea6ac",
       "fb921192-afc7-4bab-bb79-5979c25c1b98",
       "60255ae0-243a-4ffa-842e-5b305cd8b186",
       "fdff31a8-efcc-45bd-94de-b62cd1c6d28e",
       "9df507bc-4059-49eb-8601-4ca48c0b01b8",
       "81658b68-627f-4962-8cb2-c91067dc6234",
       "5565a0e5-d415-40c8-af2b-1ce3b1a693d4",
+      "9a83434b-0309-4473-ac1e-f40d136823b3",
       "9bae7130-695b-4bfe-b25e-6d77f0b619b2",
       "a97398ed-540a-4283-b296-a33ff001dc5a",
       "c5363387-17bb-44f1-8463-8017c5d25dd7",
       "552bf2ef-88e9-4216-9fd8-c5d076618491",
-      "fba8fb92-6b40-4dd5-a652-78f18676239d",
-      "6c331c04-9fd0-4e19-8d6c-f907ad3c5d34",
+      "8233a90a-43b6-455e-83d3-74afb78a29a0",
+      "d0846d48-f2cc-451e-86ec-ab5a50b7f04b",
+      "0db95869-f7e2-4521-b760-edab0d616ba7",
+      "aa686ac5-ec19-49e6-b7cf-998fd0a1ffea",
+      "b77fc895-41a2-41af-a8a9-bc70986b892e",
+      "37b6cdfc-f70f-4a70-ba76-81891f2367ea",
+      "9f6a73cd-d924-4956-91d9-532ee9a1b4e5",
+      "5196b523-8f14-4462-bd86-ea481bc12640",
+      "87a198b3-12b5-4c63-ba7d-5752bc184eab",
+      "bc55f59a-9f83-495f-8e6d-da01eff2e8c2",
+      "5a937b3a-5d04-4c67-b431-d5646b2f4c77",
+      "1acb32b4-fc92-42ae-9515-fc0dfc71aaaf",
+      "696491cb-ff4d-4482-b334-d070730ad04a",
+      "34259152-4544-4fce-865b-14cb816800ce",
+      "176a65c7-efd1-454d-ad62-c45d45465546",
+      "11d712ab-eaba-45d1-8347-58bd75a8fd66",
+      "629b32e9-1e52-4305-94ef-bc26aeeb2a9d",
+      "fdd2ff04-09f0-414d-a8d6-2c59ede90718",
+      "3ef95733-59a8-4d7e-af2d-f6b6b553963b",
+      "e3a71b21-f9fa-42e9-99b6-6ac5c7435a82",
+      "7962bbf1-607b-494a-b718-97816e8d1bab",
+      "deccd486-33b3-48c2-b828-03be4d9c90c2",
+      "708dcfe5-62da-4055-940c-26dc51b61e2a",
       "8c15484c-4d92-491a-90c3-bc6506b38e4b",
       "7a48ac81-ee63-4311-9737-28625e342dbc",
+      "4a9dcc0c-da74-4235-a4c9-0b713d5d4265",
       "fb39103d-a1d8-4a45-8cc0-7686aa2fdf4f",
+      "652e9d6c-9e60-4369-8e3e-2f2fdf215f26",
+      "03a12e77-3b9c-4412-aa48-aacf285f01cc",
+      "efe214f1-1c3a-4b5f-939d-b96a166853c8",
+      "4342de4f-b807-4ff6-be7b-46b56dabeb61",
       "656e0550-acf5-46a4-812a-35fb495eb519",
       "f58cb7a6-e625-4fa2-84bf-af5a41bf14de",
       "bf1ac0d1-0ee2-45fb-860e-217deebe69c3",
       "da8c95e8-d462-4ec2-9782-437ec88b7db5",
-      "277abcc9-d2cc-4286-94dc-8cac70a093af",
       "700be2c4-8c38-4c72-859f-c65c2a2dd15f",
       "acb8f16c-5888-46d4-bc10-332f30c2a784",
       "45d5bce1-08b7-4ff8-bb7e-a2fc149c1fc8",
@@ -490,68 +520,97 @@
       "e8b861b9-d693-43f7-89b7-e660e3544e1c",
       "edc2b0f5-f8e1-4e29-9221-f1e0e193b3b4",
       "fba8fb92-6b40-4dd5-a652-78f18676239d",
-      "03a12e77-3b9c-4412-aa48-aacf285f01cc",
-      "862ec38a-4ff5-436a-9402-6ab9b395e659",
-      "efe214f1-1c3a-4b5f-939d-b96a166853c8",
-      "4342de4f-b807-4ff6-be7b-46b56dabeb61",
-      "d9e4b757-0b87-409d-afb9-5edb8a0707df",
-      "629b32e9-1e52-4305-94ef-bc26aeeb2a9d",
-      "fdd2ff04-09f0-414d-a8d6-2c59ede90718",
-      "3ef95733-59a8-4d3e-af2d-f6b6b553963b",
-      "e3a71b21-f9fa-42e9-99b6-6ac5c7435a82",
-      "7962bbf1-607b-494a-b718-97816e8d1bab",
-      "deccd486-33b3-48c2-b828-03be4d9c90c2",
-      "708dcfe5-62da-4055-940c-26dc51b61e2a",
-      "84525d9f-e237-4acd-9577-02c42885545e",
-      "5ee9d3aa-ad1e-4aee-b626-0c58c7109695",
-      "0450c20b-e687-4d2f-8ab9-15f5bb6feb74",
-      "3a666f4f-cd14-4183-9145-883eee529da1",
-      "652e9d6c-9e60-4369-8e3e-2f2fdf215f26",
-      "5780db54-4457-43da-a117-f81175734028",
-      "1046e402-c4af-4f27-8645-6d20c16684ea",
-      "700be2c4-8c38-4c72-859f-c65c2a2dd15f",
-      "acb8f16c-5888-46d4-bc10-332f30c2a784"
+      "6c331c04-9fd0-4e19-8d6c-f907ad3c5d34",
+      "03a416aa-6979-4baa-99c7-fb16e0fc3d7c",
+      "a8b50f3f-bcdd-4335-a128-5b399cc849e9"
      ]
     },
-    "0381d7cb-4a68-4e30-a51f-3552677a9985": {
-     "title": "Betjening",
-     "id": "0381d7cb-4a68-4e30-a51f-3552677a9985",
+    "7ae1a64a-a2c7-45a0-8a28-b26aaf72b1f0": {
+     "title": "Design og værdi",
+     "id": "7ae1a64a-a2c7-45a0-8a28-b26aaf72b1f0",
      "references": [
-      "a9184704-1092-4cb2-92ca-0a89894256cd",
-      "28b5e2c1-a4b4-4b7e-bbcf-48a6fd37bce8",
+      "01cd9b7f-726e-43b8-b679-baabf36df2bf",
+      "2415f53f-3442-4564-9442-f2008f0d664d",
+      "fd1788c5-d14c-4edb-8cca-e59168edafa3",
+      "a8589565-dd74-4218-bd86-e0e341e77054",
+      "83bb8910-33d0-44f9-af47-bb978e2c7e01",
+      "370b3896-1d80-4341-936e-a3c1692c900b",
+      "b8ca647b-8612-4b2b-904c-6fa3cbfa0092",
+      "5d4698b4-c854-493b-8f13-18cbb02ec117",
+      "e31a4867-197e-4f0e-b23c-fa51d3f88432",
+      "c531bdf7-d160-4b9d-8e68-2b5681cfc37a",
+      "bdbbccba-c560-4567-ac05-d6238edf699f",
+      "0b303e3e-e059-46c2-89bd-01b1a13fd4da",
+      "09b10c56-0a7f-494c-a34d-96e797cc102a",
+      "3db00aac-d274-4310-b776-ff063763ea04",
+      "dc9529ea-f401-4cb7-a827-0998c8dd51ae",
+      "e7027798-2ed6-4dfa-b761-61fb7b807c01",
+      "5f393c0f-1267-448f-bc6c-58e92b399295",
+      "c82c9290-ab92-4571-9709-3d53db2adab8",
+      "30cb9f42-bfca-4633-b75c-adcad042fb15",
+      "e560ce64-500e-41dc-b67b-96f6adf52b78",
+      "d82447b3-2f51-4da0-bd9b-9925ee5e10ee",
+      "c2413b51-e9aa-4cbf-875b-13f0cd1154b8",
+      "7f89e8f5-2a4f-4fd2-b179-24232d79f7b4",
+      "7448a279-df49-4183-8855-a71718ac360c",
+      "d84c1909-3423-4233-b921-7c0a4588a83b",
+      "b10b65d1-e0f1-453a-8470-fe2c9579a038",
+      "dba72cd5-ac44-4e64-b335-c67540007472",
+      "7d93668c-ebc3-47f1-88e3-6e916f317e8c",
+      "27a9b516-0370-4970-9b25-e6207c0d8254",
+      "93c3700e-0242-4dd6-adef-d325712102d3",
+      "3d3378fe-61ef-4576-b411-52de6cf054ee",
+      "7d642f32-9da1-417d-9383-a6fe6f62adca",
+      "10e8dbc8-86ca-4aea-a962-00e4e4a7bcc1",
+      "62c9bcd3-a5d7-4645-a9e8-2b9e49c1a0d0",
+      "994492b2-85ed-47a6-940f-391e7981db30",
+      "84525d9f-e237-4acd-9577-02c42885545e",
+      "3ed25f79-21d7-41db-917f-4ccf40f6f2a4",
+      "c38c803e-5f9d-47fd-be61-bcd55efcf0c6",
+      "286d6864-89d1-4a39-876c-ec1a154f3f25",
+      "60915a5d-a96c-4fb3-8183-6002cb8518b1",
+      "989bf97d-4711-4f98-b7a0-54a452f52ce7",
+      "171f0232-ea74-4dc3-a6dc-0f413775a7a5"
+     ]
+    },
+    "e2cb8264-f658-4095-bc63-eb10c7fb9efc": {
+     "title": "Betjening og styring",
+     "id": "e2cb8264-f658-4095-bc63-eb10c7fb9efc",
+     "references": [
+      "101ae75c-9dd2-46c5-8a9f-d233bdf3ce46",
       "746126cb-1ee1-4b09-8cd6-95e4e3fea100",
       "da832b7b-de1e-4929-9845-03f9154c9e9f",
       "f23c5b16-de90-4673-8cf7-08ffcf5e16bc",
-      "620505bc-0d73-4baa-8f7c-3acc25ded62e",
-      "2ed3d8f5-3444-4511-acb2-1f795b2ad95a",
+      "17c78804-87e6-4cdc-9b4f-e41217b9b573",
+      "d7a29e46-f70a-45aa-8b50-ada028649692",
+      "37c82fa6-f7da-4c07-93ab-be7b90a57e8a",
       "306d6cf8-00da-4b6a-986b-f1366d94f476",
-      "dc9529ea-f401-4cb7-a827-0998c8dd51ae",
       "5fc600a1-2f40-4e17-906d-1c2de845a6c6",
       "ff938f1e-afd3-4782-89ae-baa8b36aba20",
-      "5c78f150-cebb-4541-a134-1a29bfa02648",
-      "e7d941a1-22df-427d-a0b7-3d8d847564f2",
-      "a7053cda-1542-4fe7-9836-1efa78036565",
-      "e251c5bc-fd1f-4717-94c5-bbf79f69f8da",
       "493cd8f1-a2a9-414a-963d-c6ff30cc3096",
+      "039f09a5-2ac6-4ae3-86ae-1cca85a331c1",
       "9d42ac45-ffed-4993-8b01-88d06e7a1fe5",
-      "38397eb7-57f2-4eef-bb1b-956e07998e6a",
-      "9ed2d578-c258-403c-a688-7c4c68d62bf2",
+      "e251c5bc-fd1f-4717-94c5-bbf79f69f8da",
+      "669d92d2-5cf2-4b28-8502-1fcea2a3ec51",
       "e9efc687-86bc-43fb-8228-64940a2a4937",
-      "3cae298d-1e18-4736-bd2c-03728461d48b",
-      "03a12e77-3b9c-4412-aa48-aacf285f01cc",
-      "4fcfb3bf-7877-42ce-8bd2-b9fd06fc55ea",
-      "5fc600a1-2f40-4e17-906d-1c2de845a6c6",
-      "c38c803e-5f9d-47fd-be61-bcd55efcf0c6",
-      "5780db54-4457-43da-a117-f81175734028",
+      "c8f3dd9f-2496-4241-b51d-f2790fa5d04d",
+      "688b4638-65f9-4595-9976-bc2e1cb8760a",
+      "b3efa27d-9470-4c7c-8b8d-10a073d58d71",
       "afc85d1a-c405-4b7e-9c50-55f2662be8a5",
-      "499bdd57-3536-4ce6-9c73-15f0f157a54f",
-      "e42694d2-9ba0-405a-989d-4d6cb6734402",
-      "3db00aac-d274-4310-b776-ff063763ea04"
+      "9fdbaae7-4f35-48d2-81e8-2e7f9b7fc248",
+      "3cae298d-1e18-4736-bd2c-03728461d48b",
+      "9f6a73cd-d924-4956-91d9-532ee9a1b4e5",
+      "5f62d558-af72-4699-9e13-fe383554df2d",
+      "5780db54-4457-43da-a117-f81175734028",
+      "4fcfb3bf-7877-42ce-8bd2-b9fd06fc55ea",
+      "03a12e77-3b9c-4412-aa48-aacf285f01cc",
+      "e7d941a1-22df-427d-a0b7-3d8d847564f2",
+      "5fc600a1-2f40-4e17-906d-1c2de845a6c6"
      ]
     },
-    "557cf874-3df3-4ec9-be66-634a8d1beb94": {
+    "7afc2367-41c5-45f0-b303-1fdedfdad9e2": {
      "title": "USB- og filafspilning",
-     "id": "557cf874-3df3-4ec9-be66-634a8d1beb94",
+     "id": "7afc2367-41c5-45f0-b303-1fdedfdad9e2",
      "references": [
       "715e8673-d328-4627-8114-f0e162f42677",
       "42d77430-6cc3-4a6c-acab-53409e061621",
@@ -564,29 +623,29 @@
       "fdff31a8-efcc-45bd-94de-b62cd1c6d28e",
       "9df507bc-4059-49eb-8601-4ca48c0b01b8",
       "5196b523-8f14-4462-bd86-ea481bc12640",
-      "88df0b18-316d-43e6-9ac2-4914c275ace9",
+      "87a198b3-12b5-4c63-ba7d-5752bc184eab",
       "176a65c7-efd1-454d-ad62-c45d45465546",
-      "11d712ab-eaba-45d1-8347-58bd75a8fd66",
-      "deccd486-33b3-48c2-b828-03be4d9c90c2",
       "552bf2ef-88e9-4216-9fd8-c5d076618491",
       "5073bc3a-ee72-4699-ac2c-527da796ee8b",
-      "b3efa27d-9470-4c7c-8b8d-10a073d58d71",
+      "88df0b18-316d-43e6-9ac2-4914c275ace9",
+      "deccd486-33b3-48c2-b828-03be4d9c90c2",
       "bbfa6b6b-6dc8-459b-bf88-22d7b98c6ada",
-      "d27393b4-8bff-49b7-96ee-e220a7b2a05e",
-      "669d92d2-5cf2-4b28-8502-1fcea2a3ec51",
-      "708dcfe5-62da-4055-940c-26dc51b61e2a"
+      "b3efa27d-9470-4c7c-8b8d-10a073d58d71",
+      "e9efc687-86bc-43fb-8228-64940a2a4937",
+      "11d712ab-eaba-45d1-8347-58bd75a8fd66",
+      "669d92d2-5cf2-4b28-8502-1fcea2a3ec51"
      ]
     }
    },
-   "rating": 4.79296066252588,
-   "count": 483,
-   "reviewCount": 279,
+   "rating": 4.79674796747968,
+   "count": 492,
+   "reviewCount": 283,
    "distribution": {
     "1": 3,
     "2": 0,
     "3": 6,
     "4": 76,
-    "5": 398
+    "5": 407
    }
   },
   "brandName": "Denon",
