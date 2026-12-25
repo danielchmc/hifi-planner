@@ -287,7 +287,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 19,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -400,48 +400,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIRUBICONLCR leverer varm, krystalklar og detaljeret lyd med imponerende dynamik, godt tryk og tydelig instrumentadskillelse. Den dybe og kontrollerede bas gør ofte en subwoofer overflødig, selv om de allerdybeste toner i nogle systemer kan have gavn af ekstra støtte. Det elegante, pladsbesparende vægdesign samt den stærke stereo- og surroundydelse gør DALIRUBICONLCR til et fremragende valg til medrivende hjemmeaudio.",
+   "summary": "DALIRUBICONLCR leverer en varm, dynamisk og meget detaljeret lyd med imponerende klarhed, dynamik og dybde for en væghøjttaler. Gengivelsen fungerer fremragende i stereo, surround og som del af Rubicon-systemer, mens den kraftige bas ofte gør en subwoofer overflødig. Den elegante udførelse, den pladsbesparende placering og den medrivende musikalitet gør DALIRUBICONLCR til en stærk anbefaling, selv om en subwoofer kan være en fordel til den dybeste bas.",
    "headlines": {
-    "deep bass can eliminate the need for a subwoofer": {
-     "sentimentAnalysis": "Flere anmeldelser oplever bassen som tilstrækkeligt dyb og tilfredsstillende uden behov for en subwoofer.",
-     "simpleTitle": "Dybbas kan gøre en subwoofer overflødig",
+    "clear, detailed and dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den krystalklare og ikke-skarpe gengivelse, den høje detaljegrad, instrumentadskillelsen og den levende dynamik.",
+     "simpleTitle": "Klar, detaljeret og dynamisk lyd",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "b0d6fee7-ded4-4ba4-a8c1-84122a8e2efa"
+     "key": "sound-detail-dynamics",
+     "groupId": "cfce0ce5-9172-473c-b1e7-0bcf39039b11"
     },
-    "detailed, dynamic sound with strong punch": {
-     "sentimentAnalysis": "Anmeldelserne roser den detaljerede, dynamiske og kraftfulde gengivelse med tydelig adskillelse mellem instrumenterne.",
-     "simpleTitle": "Detaljeret og dynamisk lyd med godt tryk",
+    "powerful bass can eliminate the need for a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som kraftig eller dyb og savner ikke en subwoofer.",
+     "simpleTitle": "Kraftig bas kan gøre en subwoofer overflødig",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "383cb2aa-c38b-4d2f-b860-3efc8148350d"
+     "key": "strong-bass",
+     "groupId": "65e43751-f0bb-42ad-b5d9-543be859c240"
     },
-    "clear, refined sound beyond typical wall speakers": {
-     "sentimentAnalysis": "Højttalerne beskrives som krystalklare uden at være skarpe og med en dyb og raffineret klang efter opsætning og kalibrering.",
-     "simpleTitle": "Klar og raffineret lyd langt ud over normale væghøjttalere",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "383cb2aa-c38b-4d2f-b860-3efc8148350d"
-    },
-    "extra support may help the very lowest frequencies": {
-     "sentimentAnalysis": "Nogle systemer kan have gavn af en subwoofer, fordi der mangler lidt fylde i den dybeste bas.",
-     "simpleTitle": "Ekstra støtte kan hjælpe på de allerdybeste frekvenser",
+    "the deepest bass may need subwoofer support": {
+     "sentimentAnalysis": "Nogle anmeldelser bemærker, at de dybeste frekvenser mangler lidt fylde, eller anbefaler at supplere med en subwoofer.",
+     "simpleTitle": "Den dybeste bas kan kræve støtte fra en subwoofer",
      "bias": "negative",
-     "key": "bass",
-     "groupId": "b0d6fee7-ded4-4ba4-a8c1-84122a8e2efa"
+     "key": "deep-bass-limit",
+     "groupId": "65e43751-f0bb-42ad-b5d9-543be859c240"
     },
-    "elegant wall-mounted design saves floor space": {
-     "sentimentAnalysis": "Det slanke vægformat roses for den flotte finish og for at frigøre gulvplads.",
-     "simpleTitle": "Elegant vægdesign frigør gulvplads",
+    "elegant, space-saving wall-mounted design": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter den flotte udførelse, udseendet på væggen og muligheden for at frigøre gulvplads eller erstatte gulvhøjttalere.",
+     "simpleTitle": "Elegant og pladsbesparende vægdesign",
      "bias": "positive",
-     "key": "design-installation",
-     "groupId": "15183f60-6635-4e8e-b863-308aad628bfc"
+     "key": "elegant-wall-design",
+     "groupId": "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5"
     }
    },
    "grouping": {
-    "383cb2aa-c38b-4d2f-b860-3efc8148350d": {
+    "cfce0ce5-9172-473c-b1e7-0bcf39039b11": {
      "title": "Lydkvalitet",
-     "id": "383cb2aa-c38b-4d2f-b860-3efc8148350d",
+     "id": "cfce0ce5-9172-473c-b1e7-0bcf39039b11",
      "references": [
       "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "4b4315dc-a862-4ace-b281-ff30577ae9cb",
@@ -457,21 +450,20 @@
       "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     },
-    "b0d6fee7-ded4-4ba4-a8c1-84122a8e2efa": {
-     "title": "Bas",
-     "id": "b0d6fee7-ded4-4ba4-a8c1-84122a8e2efa",
+    "65e43751-f0bb-42ad-b5d9-543be859c240": {
+     "title": "Basgengivelse",
+     "id": "65e43751-f0bb-42ad-b5d9-543be859c240",
      "references": [
-      "36f459d5-0676-4d3f-b934-79f07f90dbac",
+      "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",
       "b89f4365-b0a3-40ef-b89c-44f8976e8b6e",
-      "443dcf2d-a828-49fa-9245-247b5237f9f2",
-      "6fb4cd48-8d32-4214-9984-be3469d284c2"
+      "443dcf2d-a828-49fa-9245-247b5237f9f2"
      ]
     },
-    "15183f60-6635-4e8e-b863-308aad628bfc": {
+    "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5": {
      "title": "Design og installation",
-     "id": "15183f60-6635-4e8e-b863-308aad628bfc",
+     "id": "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5",
      "references": [
       "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",

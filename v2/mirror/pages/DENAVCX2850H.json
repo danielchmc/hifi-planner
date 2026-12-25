@@ -35,7 +35,7 @@
    "f7ceca7d-6c2c-4f84-ae4e-e0131fa8c252",
    "99f778d0-e08a-49e6-94d0-1e74df9c0420"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 260587,
@@ -274,7 +274,7 @@
   "stockItemAlternative": {
    "save": "400,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=DENAVCX2850H",
-   "availableQuantity": 2,
+   "availableQuantity": 3,
    "lowestPrice": "5.990,-"
   },
   "variants": [
@@ -328,11 +328,12 @@
      "productCode": "DENAVCX2850HBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 9,
+     "availableQuantity": 16,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -437,48 +438,48 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon AVC-X2850H roses bredt som en kraftfuld AV-receiver med pålidelig lyd, der giver en markant opgradering til hjemmebiograf og musik. Lyden beskrives ofte som klar, dynamisk, fyldig, varm og medrivende, med kraftig bas og overbevisende Dolby Atmos-gengivelse. Opsætning og daglig betjening er generelt enkel, selv om enkelte anmeldelser nævner problemer med HDMI-pålidelighed, lydstyringen på fjernbetjeningen og et system med påfaldende tynd lyd.",
+   "summary": "DENAVCX2850H leverer en varm, kraftfuld og meget dynamisk lyd med imponerende effekt til hjemmebio og musik. Dolby Atmos, dyb bas og omsluttende effekter giver en markant opgradering i forhold til mange ældre receivere, mens opsætning og daglig betjening generelt er enkel. HDMI-stabiliteten og enkelte betjeningsdetaljer skuffer nogle brugere, men helhedsindtrykket er særdeles positivt og pengene værd.",
    "headlines": {
-    "clear, powerful and dynamic sound": {
-     "sentimentAnalysis": "Receiveren roses gentagne gange for klar, fyldig, dynamisk og kraftfuld lyd og opleves ofte som en markant opgradering i forhold til ældre udstyr.",
-     "simpleTitle": "Klar, kraftfuld og dynamisk lyd",
+    "warm, dynamic and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en fyldigere, klarere, varmere og mere dynamisk gengivelse med stærk indlevelse til film og musik.",
+     "simpleTitle": "Varm, dynamisk og omsluttende lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "0ebb53e4-4aad-4fe4-ab76-ff16a8af3364"
+     "groupId": "bb20bfbf-bbd1-4f66-9aee-56a5718a2e45"
     },
-    "easy installation and operation": {
-     "sentimentAnalysis": "Opsætning, menuer, Audyssey-kalibrering og daglig betjening opfattes generelt som enkel og pålidelig.",
-     "simpleTitle": "Nem opsætning og betjening",
+    "powerful bass and home-cinema performance": {
+     "sentimentAnalysis": "Dyb LFE-effekt, tydelige dialoger, præcise effekter og Dolby Atmos gør receiveren særligt overbevisende til hjemmebio.",
+     "simpleTitle": "Kraftig bas og hjemmebioydelse",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "bb20bfbf-bbd1-4f66-9aee-56a5718a2e45"
+    },
+    "easy installation and familiar controls": {
+     "sentimentAnalysis": "Opsætning, menuer, rumkorrektion og integration med eksisterende udstyr opleves generelt som enkelt og pålideligt.",
+     "simpleTitle": "Nem opsætning og velkendt betjening",
      "bias": "positive",
      "key": "setup",
-     "groupId": "5c69f090-83d1-4050-905f-153d4283f2d5"
+     "groupId": "f594c32a-1e43-4c31-ae01-7ec1a5a23225"
     },
-    "immersive Dolby Atmos and surround": {
-     "sentimentAnalysis": "Dolby Atmos og flerkanalsbehandlingen fremhæves for et mere rummeligt, medrivende og biograflignende lydbillede.",
-     "simpleTitle": "Medrivende Dolby Atmos og surround",
-     "bias": "positive",
-     "key": "atmos",
-     "groupId": "746ef710-dd9f-48a9-bea2-ee8466454347"
-    },
-    "strong value for money": {
-     "sentimentAnalysis": "Receiveren vurderes at tilbyde omfattende funktioner og stærk forstærkerydelse til prisen.",
-     "simpleTitle": "God værdi for pengene",
-     "bias": "positive",
-     "key": "value",
-     "groupId": "5e389797-a1c9-43bf-93d1-bb5880283670"
-    },
-    "thin, harsh sound in one setup": {
-     "sentimentAnalysis": "En mindretalsvurdering beskriver for tynd lyd, skærende diskant og for lidt bas, mens en anden efterlyser bedre bas- og diskantfiltre.",
-     "simpleTitle": "Tynd og skarp lyd i ét setup",
+    "thin and harsh sound with weak bass": {
+     "sentimentAnalysis": "En mindretalsopfattelse kritiserer klangbalancen som tynd og for lys med for lidt bas og begrænsede filtermuligheder.",
+     "simpleTitle": "Tynd og skarp lyd med svag bas",
      "bias": "negative",
      "key": "sound",
-     "groupId": "0ebb53e4-4aad-4fe4-ab76-ff16a8af3364"
+     "groupId": "bb20bfbf-bbd1-4f66-9aee-56a5718a2e45"
+    },
+    "excellent value for the performance": {
+     "sentimentAnalysis": "Kombinationen af god lyd, effekt og funktioner opleves gentagne gange som meget attraktiv i forhold til prisen.",
+     "simpleTitle": "Fremragende værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "d5b09b54-6dc5-4afb-bb90-82f4eb37fff0"
     }
    },
    "grouping": {
-    "0ebb53e4-4aad-4fe4-ab76-ff16a8af3364": {
+    "bb20bfbf-bbd1-4f66-9aee-56a5718a2e45": {
      "title": "Lydkvalitet",
-     "id": "0ebb53e4-4aad-4fe4-ab76-ff16a8af3364",
+     "id": "bb20bfbf-bbd1-4f66-9aee-56a5718a2e45",
      "references": [
       "652004b2-0cdd-4884-ae77-40279fd32d5b",
       "946e6d3e-85f2-4ca7-b9ab-3fa01ef3a2f0",
@@ -498,9 +499,9 @@
       "7446d485-8c12-4670-95a4-dec8ce4c6413"
      ]
     },
-    "5c69f090-83d1-4050-905f-153d4283f2d5": {
+    "f594c32a-1e43-4c31-ae01-7ec1a5a23225": {
      "title": "Opsætning og betjening",
-     "id": "5c69f090-83d1-4050-905f-153d4283f2d5",
+     "id": "f594c32a-1e43-4c31-ae01-7ec1a5a23225",
      "references": [
       "dd96d9cb-526b-44c8-b28e-ad4eeebe65fd",
       "01f2f719-69ed-45b1-ae49-cfa9849e19a0",
@@ -512,23 +513,13 @@
       "ee156a62-4b56-4c49-bfa4-dd1fdc735164"
      ]
     },
-    "746ef710-dd9f-48a9-bea2-ee8466454347": {
-     "title": "Dolby Atmos og surround",
-     "id": "746ef710-dd9f-48a9-bea2-ee8466454347",
-     "references": [
-      "01f2f719-69ed-45b1-ae49-cfa9849e19a0",
-      "1b37c93b-403d-4911-ab26-44c476dd481b",
-      "5dfa45dd-4088-41c8-b8f1-39cb220101ae",
-      "e4e52983-301a-45cb-a613-e3f6908b7cb3"
-     ]
-    },
-    "5e389797-a1c9-43bf-93d1-bb5880283670": {
+    "d5b09b54-6dc5-4afb-bb90-82f4eb37fff0": {
      "title": "Værdi for pengene",
-     "id": "5e389797-a1c9-43bf-93d1-bb5880283670",
+     "id": "d5b09b54-6dc5-4afb-bb90-82f4eb37fff0",
      "references": [
       "270c7bf5-2b0e-4d13-8278-dda6b16c1d50",
       "70a67f70-0a8a-4eb9-99ba-fd817ab80e03",
-      "f82c32d3-a147-4b6c-ba92-b6f6bed0a3b9"
+      "f82c32d3-a147-4b1f-ae49-cfa9849e19a0"
      ]
     }
    },
