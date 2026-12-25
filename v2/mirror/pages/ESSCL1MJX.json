@@ -285,7 +285,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
-     "availableQuantity": 71,
+     "availableQuantity": 65,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -363,8 +363,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 12,
-     "availableQuantity": 103,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 102,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -442,8 +442,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 261,
+     "numberOfStoresExperience": 12,
+     "availableQuantity": 251,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,41 +465,51 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette alsidige kabel roses generelt for pålidelige forbindelser, solid konstruktion, klar lyd og god værdi for pengene. Triggerforbindelser fungerer problemfrit med aktive subwoofere og kompatibelt hi-fi-udstyr, mens den gode længde gør det særligt bekvemt at lytte med hovedtelefoner fra sofaen. Kompatibiliteten er dog ikke universel, da én forbindelse til en Denon Home 150 ikke fungerede.",
+   "summary": "Et alsidigt kabel i god kvalitet, som giver pålidelige forbindelser til tv, hovedtelefoner og trigger-anvendelser. De forgyldte stik, den sikre kontakt, den klare lyd og den generøse længde får stor ros, og de fleste praktiske anvendelser fungerer præcis som forventet. Kompatibiliteten er dog ikke universel, da et Denon 150 Home-setup ikke fungerede som forventet.",
    "headlines": {
-    "reliable trigger switching": {
-     "sentimentAnalysis": "Kablet tænder og slukker pålideligt kompatibelt udstyr, herunder en aktiv subwoofer og et NAD-forstærkersystem.",
-     "simpleTitle": "Pålidelig triggerstyring",
+    "convenient cable for TV headphones": {
+     "sentimentAnalysis": "Kablet roses for at tilslutte hovedtelefoner til et tv og give mulighed for behagelig lytning på afstand.",
+     "simpleTitle": "Praktisk kabel til tv-hovedtelefoner",
      "bias": "positive",
-     "key": "trigger",
-     "groupId": "17339eb4-619b-4805-9ebe-86016e150e9b"
+     "key": "headphone_tv_use",
+     "groupId": "2ff3144c-fe70-41f7-a316-b3cf34a1f540"
     },
-    "useful length for sofa listening": {
-     "sentimentAnalysis": "Kablet giver god bevægelsesfrihed ved tilslutning af hovedtelefoner til tv eller radio, så man kan sidde afslappet på afstand af enheden.",
-     "simpleTitle": "Praktisk længde til lytning fra sofaen",
+    "reliable trigger performance": {
+     "sentimentAnalysis": "Kablet fungerer pålideligt mellem lydkomponenter og tænder og slukker korrekt for en aktiv subwoofer.",
+     "simpleTitle": "Pålidelig trigger-funktion",
      "bias": "positive",
-     "key": "headphone",
-     "groupId": "9d7536c6-869c-4ade-9f72-cc311785448f"
+     "key": "trigger_compatibility",
+     "groupId": "dde2fd41-8a2f-49c0-8d79-18a8405d3a07"
     },
-    "clearer sound than budget cables": {
-     "sentimentAnalysis": "Kablet forbindes med klarere og forbedret lyd sammenlignet med billige medfølgende kabler samt solid konstruktion og forgyldte stik.",
-     "simpleTitle": "Klarere lyd end med budgetkabler",
+    "sturdy, corrosion-resistant connectors": {
+     "sentimentAnalysis": "Den robuste konstruktion, de forgyldte stik og den sikre kontakt værdsættes, fordi de forebygger forbindelsesproblemer og oxidation.",
+     "simpleTitle": "Robuste, korrosionsbestandige stik",
      "bias": "positive",
-     "key": "build_sound",
-     "groupId": "e5f4646b-4f89-4c0a-a024-72857edc8855"
+     "key": "build_connectors",
+     "groupId": "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609"
     },
-    "secure, corrosion-resistant connection": {
-     "sentimentAnalysis": "Forgyldte stik værdsættes for at bevare sikker kontakt og undgå forbindelsesproblemer på grund af oxidation.",
-     "simpleTitle": "Sikker, korrosionsbestandig forbindelse",
+    "clearer sound than basic cables": {
+     "sentimentAnalysis": "Kablet forbindes med en klarere gengivelse, samtidig med at bedre udstyr også anerkendes for at gøre en tydelig forskel.",
+     "simpleTitle": "Klarere lyd end med standardkabler",
      "bias": "positive",
-     "key": "build_sound",
-     "groupId": "e5f4646b-4f89-4c0a-a024-72857edc8855"
+     "key": "sound_quality",
+     "groupId": "6843c3ea-a3fe-432a-ae7f-8829425d85e3"
     }
    },
    "grouping": {
-    "17339eb4-619b-4805-9ebe-86016e150e9b": {
-     "title": "Triggerforbindelser",
-     "id": "17339eb4-619b-4805-9ebe-86016e150e9b",
+    "2ff3144c-fe70-41f7-a316-b3cf34a1f540": {
+     "title": "Hovedtelefon- og tv-tilslutning",
+     "id": "2ff3144c-fe70-41f7-a316-b3cf34a1f540",
+     "references": [
+      "60a45b73-e8d7-491b-9548-e7d5d7f3c9c1",
+      "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
+      "2d51c547-d871-4b05-b6f0-fe2d926e9c41",
+      "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
+     ]
+    },
+    "dde2fd41-8a2f-49c0-8d79-18a8405d3a07": {
+     "title": "Trigger-tilslutning og kompatibilitet",
+     "id": "dde2fd41-8a2f-49c0-8d79-18a8405d3a07",
      "references": [
       "13b89225-e469-40f1-8071-ecffd49d9579",
       "82807d53-1dff-476b-9a60-2d1cc440cb7b",
@@ -507,34 +517,32 @@
       "54a35c32-7d97-426a-9435-58cb51228057"
      ]
     },
-    "9d7536c6-869c-4ade-9f72-cc311785448f": {
-     "title": "Brug af hovedtelefoner",
-     "id": "9d7536c6-869c-4ade-9f72-cc311785448f",
-     "references": [
-      "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
-      "2d51c547-d871-4b05-b6f0-fe2d926e9c41",
-      "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
-     ]
-    },
-    "e5f4646b-4f89-4c0a-a024-72857edc8855": {
-     "title": "Byggekvalitet og lyd",
-     "id": "e5f4646b-4f89-4c0a-a024-72857edc8855",
+    "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609": {
+     "title": "Byggekvalitet og stik",
+     "id": "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609",
      "references": [
       "b5226068-2bfb-40ef-9406-c807122d1023",
-      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
-      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4"
+      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b"
+     ]
+    },
+    "6843c3ea-a3fe-432a-ae7f-8829425d85e3": {
+     "title": "Lydkvalitet",
+     "id": "6843c3ea-a3fe-432a-ae7f-8829425d85e3",
+     "references": [
+      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4",
+      "26ae7a73-a782-495e-b5a3-1709267a509e"
      ]
     }
    },
-   "rating": 4.7948717948718,
-   "count": 39,
-   "reviewCount": 23,
+   "rating": 4.8,
+   "count": 40,
+   "reviewCount": 24,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 4,
-    "5": 33
+    "5": 34
    }
   },
   "brandName": "Essentials",

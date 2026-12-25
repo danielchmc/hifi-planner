@@ -139,7 +139,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
+     "numberOfStoresExperience": 8,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -180,74 +180,79 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "Disse bananstik er en smart og solid opgradering til højttalertilslutninger med en førsteklasses fornemmelse og et sikkert greb. Det vinklede, pladsbesparende design gør kabelføringen pæn og praktisk, især i trange opsætninger. Kompatibiliteten bør kontrolleres først, da de klodsede stik og den begrænsede kabelkapacitet kan gøre tykke højttalerkabler eller visse terminaler svære at få plads til.",
+   "summary": "ESSPR1BANANAANGLEX betragtes generelt som et vellavet, solidt og attraktivt bananstik, der giver pæne og sikre højttalertilslutninger. Det vinklede design hjælper ved trange installationer og giver kablerne en mere naturlig føring, mens den faste montering og det gode greb i terminalerne ofte fremhæves. Kompatibilitet med tykke højttalerkabler og visse højttalerterminaler er den største bekymring, og nogle brugere synes, at stikkene er klodsede eller svære at sætte i.",
    "headlines": {
     "solid, premium construction": {
-     "sentimentAnalysis": "Stikkene roses gentagne gange for at være solide, veludførte, attraktive og eksklusive.",
+     "sentimentAnalysis": "Stikkene roses gentagne gange for at være solide, veludførte og eksklusive.",
      "simpleTitle": "Solid konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "solid_premium_build",
-     "groupId": "cc971eef-7a91-49cc-b76f-e592014f7932"
+     "key": "build-quality",
+     "groupId": "2f956945-9ae9-4c1f-b7a1-6468f289deb9"
     },
-    "neat angled design saves space": {
-     "sentimentAnalysis": "Den vinklede form gør det muligt at placere højttalere tættere på væggen og føre kablerne pænt på lidt plads.",
-     "simpleTitle": "Vinklet design sparer plads",
+    "useful angled routing for tight spaces": {
+     "sentimentAnalysis": "Den vinklede form gør det muligt at placere højttalere tættere på væggen og føre kablerne naturligt mod gulvet eller stativet.",
+     "simpleTitle": "Praktisk vinklet kabelføring på trange steder",
      "bias": "positive",
-     "key": "angled_space_saving_design",
-     "groupId": "9fb09b57-258b-4a0c-ada6-9a7812bf701d"
+     "key": "angled-design",
+     "groupId": "e6e7fb29-929a-4162-b008-9c2c9751b33b"
     },
-    "thick cables and terminals can be difficult to fit": {
-     "sentimentAnalysis": "Flere anmeldelser advarer om, at stikkene er klodsede eller kun kan tage en begrænset kabeltykkelse, hvilket giver problemer med tykke kabler eller trange terminaler.",
-     "simpleTitle": "Tykke kabler og terminaler kan være svære at få plads til",
+    "secure grip and fastening": {
+     "sentimentAnalysis": "Stikkene sidder fast i terminalerne og holder kablet sikkert med sætskruer.",
+     "simpleTitle": "Sikkert greb og fastgørelse",
+     "bias": "positive",
+     "key": "fit-compatibility",
+     "groupId": "589acb26-3d15-47fa-8bdc-cad2fce0bb15"
+    },
+    "limited support for thick cables": {
+     "sentimentAnalysis": "Nogle brugere oplever, at tykke højttalerkabler ikke passer, og manglende oplysninger om kabelkapaciteten gør kompatibiliteten sværere at vurdere.",
+     "simpleTitle": "Begrænset understøttelse af tykke kabler",
      "bias": "negative",
-     "key": "thick_cable_fit_issues",
-     "groupId": "334ac7f8-a0ce-4357-8cda-2be5f87952d5"
+     "key": "fit-compatibility",
+     "groupId": "589acb26-3d15-47fa-8bdc-cad2fce0bb15"
     },
-    "secure hold in speaker terminals": {
-     "sentimentAnalysis": "Stikkene sidder fast i terminalerne, mens kablet holdes sikkert af skruerne.",
-     "simpleTitle": "Sikkert greb i højttalerterminaler",
-     "bias": "positive",
-     "key": "secure_terminal_hold",
-     "groupId": "9fb09b57-258b-4a0c-ada6-9a7812bf701d"
+    "bulky fit in some terminals": {
+     "sentimentAnalysis": "Den store konstruktion kan gøre det svært at sætte stikkene i visse højttalerterminaler, især med kraftigere kabler.",
+     "simpleTitle": "Klodset pasform i visse terminaler",
+     "bias": "negative",
+     "key": "fit-compatibility",
+     "groupId": "589acb26-3d15-47fa-8bdc-cad2fce0bb15"
     }
    },
    "grouping": {
-    "cc971eef-7a91-49cc-b76f-e592014f7932": {
+    "2f956945-9ae9-4c1f-b7a1-6468f289deb9": {
      "title": "Byggekvalitet",
-     "id": "cc971eef-7a91-49cc-b76f-e592014f7932",
+     "id": "2f956945-9ae9-4c1f-b7a1-6468f289deb9",
      "references": [
       "84a6f2fb-7c9d-4f67-83a5-343fd91c78e6",
-      "a540970f-954c-4daf-afe1-73617eb47413",
-      "4933e1cd-f09f-4f48-ba0f-2cbe0178bc5d",
       "5f4e1874-ecfc-4733-bb69-35c135e815c9",
-      "deebfbdf-32d4-41cf-8de7-c2aa9e994465",
+      "4933e1cd-f09f-4f48-ba0f-2cbe0178bc5d",
+      "34645fc3-3553-40df-9563-caac28c6625c",
       "4c171a21-6b76-4c21-ac74-2f08cdfb01f3",
       "8b740c5a-effd-4980-ae3a-c2b78a012657",
       "d17bf1eb-17ca-4425-bfb2-1f0e4df634d2",
       "44403746-da2a-4ba3-b68b-1dead85ac15c"
      ]
     },
-    "334ac7f8-a0ce-4357-8cda-2be5f87952d5": {
-     "title": "Kabelkompatibilitet",
-     "id": "334ac7f8-a0ce-4357-8cda-2be5f87952d5",
+    "589acb26-3d15-47fa-8bdc-cad2fce0bb15": {
+     "title": "Pasform og kabelkompatibilitet",
+     "id": "589acb26-3d15-47fa-8bdc-cad2fce0bb15",
      "references": [
       "4d50f9aa-2ddc-4beb-a433-32d9559779dc",
-      "cd39e939-94f6-4cae-8e2b-5eaa2c40c096",
       "5418ea21-7d2e-4936-828a-202c35936fbb",
       "34645fc3-3553-40df-9563-caac28c6625c",
       "9f6e26e4-806a-4a2b-aec0-a80c47c5a8e1",
+      "0274d460-4fed-4a7e-be85-f6b101b4ce5d",
+      "d17bf1eb-17ca-4425-bfb2-1f0e4df634d2",
       "44403746-da2a-4ba3-b68b-1dead85ac15c"
      ]
     },
-    "9fb09b57-258b-4a0c-ada6-9a7812bf701d": {
-     "title": "Pasform og kabelføring",
-     "id": "9fb09b57-258b-4a0c-ada6-9a7812bf701d",
+    "e6e7fb29-929a-4162-b008-9c2c9751b33b": {
+     "title": "Vinklet design og kabelføring",
+     "id": "e6e7fb29-929a-4162-b008-9c2c9751b33b",
      "references": [
       "cd39e939-94f6-4cae-8e2b-5eaa2c40c096",
-      "34645fc3-3553-40df-9563-caac28c6625c",
       "4a4c34c7-681d-4551-a602-ffce1db3e83d",
-      "94fb96c5-da44-4e27-a5c0-72b7b0ef5148",
-      "d17bf1eb-17ca-4425-bfb2-1f0e4df634d2"
+      "94fb96c5-da44-4e27-a5c0-72b7b0ef5148"
      ]
     }
    },

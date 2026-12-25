@@ -111,8 +111,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 467,
+     "numberOfStoresExperience": 23,
+     "availableQuantity": 424,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -192,7 +192,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 428,
+     "availableQuantity": 406,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -269,7 +269,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 19,
-     "availableQuantity": 173,
+     "availableQuantity": 169,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -299,48 +299,62 @@
   "variantNavigationTypeHeader": "Type",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSACOFEETX leverer en varm, slagkraftig og mere kontrolleret lyd med tydeligere bas og en mere medrivende gengivelse. Den effektive vibrationsdæmpning beskytter gulve og møbler og får højttalerne til at lyde mere åbne og præcise. Monteringen er generelt enkel og effektiv, men den høje pris og enkelte vanskeligheder ved placeringen trækker ned.",
+   "summary": "ESSACOFEETX giver varme, slagkraftige og medrivende forbedringer af højttalernes ydelse med klarere detaljer, strammere bas og mindre vibrationsoverførsel. Den enkle montering, effektive afkobling og beskyttelse af møbler gør fødderne til en praktisk opgradering af mange højttaleropsætninger. God værdi og fremragende resultater præger tilbagemeldingerne, selv om den høje pris og den til tider vanskelige fjernelse af klæbefolien dæmper begejstringen lidt.",
    "headlines": {
-    "effective vibration damping": {
-     "sentimentAnalysis": "Puderene roses bredt for effektiv og pålidelig vibrationsdæmpning.",
-     "simpleTitle": "Effektiv vibrationsdæmpning",
-     "bias": "positive",
-     "key": "vibration",
-     "groupId": "97478981-2d65-4212-b731-5fd62920a6e8"
-    },
-    "easy to install and position": {
-     "sentimentAnalysis": "Enkel montering og lettere placering af højttalerne fremhæves gentagne gange som fordele.",
-     "simpleTitle": "Nem montering og placering",
+    "installation is simple and practical": {
+     "sentimentAnalysis": "Fødderne opleves som nemme at montere, effektive og praktiske i daglig brug.",
+     "simpleTitle": "Monteringen er enkel og praktisk",
      "bias": "positive",
      "key": "installation",
-     "groupId": "34665d2f-3f85-43cf-85f8-f260729f6e7b"
+     "groupId": "e30ab713-a5b5-425a-afca-f57211c287f2"
     },
-    "clearer, more open sound": {
-     "sentimentAnalysis": "Puderene reducerer uklarhed og forbedrer klarhed, definition og separation.",
-     "simpleTitle": "Klarere og mere åben lyd",
+    "vibrations are damped effectively": {
+     "sentimentAnalysis": "Fødderne reducerer vibrationsoverførslen markant og fungerer særdeles godt til afkobling af højttalere.",
+     "simpleTitle": "Vibrationer dæmpes effektivt",
+     "bias": "positive",
+     "key": "vibration",
+     "groupId": "5da4f3a2-5d04-482a-92a7-9e461dbd0314"
+    },
+    "bass and clarity improve noticeably": {
+     "sentimentAnalysis": "Afkoblingen giver en klarere og mere præcis lyd samt en markant forbedring af basgengivelsen.",
+     "simpleTitle": "Bas og klarhed forbedres mærkbart",
      "bias": "positive",
      "key": "sound",
-     "groupId": "aee1cb7b-dafe-4db5-bfd8-31c508b3fbab"
+     "groupId": "ee02a048-44d0-4099-8ad8-72f08bdf8790"
     },
-    "stronger bass response": {
-     "sentimentAnalysis": "Produktet forbedrer basgengivelsen mærkbart og gør lytteoplevelsen mere engagerende.",
-     "simpleTitle": "Kraftigere basgengivelse",
+    "furniture is protected from marks and scratches": {
+     "sentimentAnalysis": "Fødderne forhindrer ridser, mærker og resonansoverførsel til møblet og giver samtidig et svævende udtryk.",
+     "simpleTitle": "Møbler beskyttes mod mærker og ridser",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "aee1cb7b-dafe-4db5-bfd8-31c508b3fbab"
+     "key": "surface",
+     "groupId": "aba5ef1f-ebb3-4d41-a81f-b27cf15ce388"
     },
-    "high price": {
-     "sentimentAnalysis": "Produktet fungerer efter hensigten, men prisen opleves som for høj.",
-     "simpleTitle": "Høj pris",
+    "adhesive removal can be difficult": {
+     "sentimentAnalysis": "Nogle monteringer kræver tålmodighed, fordi klæbefolien er svær at fjerne, eller placeringen er besværlig.",
+     "simpleTitle": "Fjernelse af klæbefolien kan være vanskelig",
      "bias": "negative",
-     "key": "value",
-     "groupId": "b89eba9b-3faa-42f3-a9e7-e1378a19419c"
+     "key": "installation",
+     "groupId": "e30ab713-a5b5-425a-afca-f57211c287f2"
+    },
+    "value is strong for the performance": {
+     "sentimentAnalysis": "Flere oplevelser beskriver produktet som overkommeligt eller pengene værd på grund af de praktiske og lydmæssige fordele.",
+     "simpleTitle": "Pris og ydelse hænger godt sammen",
+     "bias": "positive",
+     "key": "price",
+     "groupId": "28572ad6-8853-44d0-8021-725f1808bb22"
+    },
+    "the price feels too high": {
+     "sentimentAnalysis": "Produktet fungerer som tilsigtet, men købsprisen opleves som for høj i nogle tilbagemeldinger.",
+     "simpleTitle": "Prisen føles for høj",
+     "bias": "negative",
+     "key": "price",
+     "groupId": "28572ad6-8853-44d0-8021-725f1808bb22"
     }
    },
    "grouping": {
-    "97478981-2d65-4212-b731-5fd62920a6e8": {
+    "5da4f3a2-5d04-482a-92a7-9e461dbd0314": {
      "title": "Vibrationsdæmpning",
-     "id": "97478981-2d65-4212-b731-5fd62920a6e8",
+     "id": "5da4f3a2-5d04-482a-92a7-9e461dbd0314",
      "references": [
       "0925e397-ec47-46bf-a2b9-1233d31eb1dc",
       "5dd37a9d-9d95-4c20-b12b-7473f0e18f26",
@@ -352,53 +366,60 @@
       "2f5f3b0a-b8c7-4968-a80f-795ed234d105"
      ]
     },
-    "aee1cb7b-dafe-4db5-bfd8-31c508b3fbab": {
+    "e30ab713-a5b5-425a-afca-f57211c287f2": {
+     "title": "Montering",
+     "id": "e30ab713-a5b5-425a-afca-f57211c287f2",
+     "references": [
+      "7be9cbfb-7c93-4d4e-9bd5-0d83aacf08fd",
+      "ee2db6a1-8159-4d4b-8781-35b10565ffc2",
+      "6ed87963-a464-48fc-af68-753169cdbf68",
+      "078c9664-548a-4e98-a381-df2b25a33c53",
+      "aa81cdda-e710-4f23-a6ec-093b4a102fb3",
+      "7ebf6ef7-2118-42ce-9473-ffec6842ed56",
+      "cb15a775-0311-4d21-b2a3-47404459dfd2"
+     ]
+    },
+    "ee02a048-44d0-4099-8ad8-72f08bdf8790": {
      "title": "Lydkvalitet",
-     "id": "aee1cb7b-dafe-4db5-bfd8-31c508b3fbab",
+     "id": "ee02a048-44d0-4099-8ad8-72f08bdf8790",
      "references": [
       "7be9cbfb-7c93-4d4e-9bd5-0d83aacf08fd",
       "5dd37a9d-9d95-4c20-b12b-7473f0e18f26",
       "47910490-b089-40b8-a353-3a393cebe3cc",
       "32c3ea6c-4f3a-44f0-9c31-4773edd5b6c5",
       "75818ab9-2735-40e8-8585-09ad3838f2e0",
-      "990017f9-3ee1-4fb7-9966-7115f4c3d1b7",
-      "d03c4f26-1774-4946-9cf9-2b10df65fa83"
+      "990017f9-3ee1-4fb7-9966-7115f4c3d1b7"
      ]
     },
-    "34665d2f-3f85-43cf-85f8-f260729f6e7b": {
-     "title": "Montering",
-     "id": "34665d2f-3f85-43cf-85f8-f260729f6e7b",
-     "references": [
-      "7be9cbfb-7c93-4d4e-9bd5-0d83aacf08fd",
-      "ee2db6a1-8159-4d4b-8781-35b10565ffc2",
-      "6ed87963-a464-48fc-af68-753169cdbf68",
-      "7ebf6ef7-2111-42ce-9473-ffec6842ed56",
-      "078c9664-548a-4e98-a381-df2b25a33c53",
-      "aa81cdda-e710-4f23-a6ec-093b4a102fb3",
-      "cb15a775-0311-4d21-b2a3-47404459dfd2"
-     ]
-    },
-    "b89eba9b-3faa-42f3-a9e7-e1378a19419c": {
-     "title": "Pris og værdi",
-     "id": "b89eba9b-3faa-42f3-a9e7-e1378a19419c",
+    "28572ad6-8853-44d0-8021-725f1808bb22": {
+     "title": "Pris",
+     "id": "28572ad6-8853-44d0-8021-725f1808bb22",
      "references": [
       "b632a691-0671-4ff4-8718-6c20cd343eb2",
       "ea736058-171c-4316-9269-dcb79179b90a",
       "18bab8cd-e51a-413b-a16e-c98ba0db934a",
-      "cb15a775-0311-4d21-b2a3-47404459dfd2",
+      "2f5f3b0a-b8c7-4968-a80f-795ed234d105"
+     ]
+    },
+    "aba5ef1f-ebb3-4d41-a81f-b27cf15ce388": {
+     "title": "Overfladebeskyttelse",
+     "id": "aba5ef1f-ebb3-4d41-a81f-b27cf15ce388",
+     "references": [
+      "47910490-b089-40b8-a353-3a393cebe3cc",
+      "75818ab9-2735-40e8-8585-09ad3838f2e0",
       "2f5f3b0a-b8c7-4968-a80f-795ed234d105"
      ]
     }
    },
-   "rating": 4.71171171171171,
-   "count": 111,
+   "rating": 4.71681415929204,
+   "count": 113,
    "reviewCount": 47,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 7,
     "4": 15,
-    "5": 88
+    "5": 90
    }
   },
   "brandName": "Essentials",

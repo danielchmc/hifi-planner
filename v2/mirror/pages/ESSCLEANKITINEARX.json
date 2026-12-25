@@ -108,7 +108,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 467,
+     "availableQuantity": 444,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -138,34 +138,50 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCLEANKITINEARX er et stærkt anbefalelsesværdigt rensesæt, der gør rengøring af in-ear-høretelefoner nem og effektiv. Sættet roses for grundig, praktisk rengøring og for at gøre præcis det, det skal. Begejstringen er samlet set stor, selv om enkelte anmeldelser bemærker, at sættet endnu ikke er blevet brugt, eller at det kun passer til bestemte hovedtelefoner.",
+   "summary": "ESSCLEANKITINEARX er et praktisk og effektivt rengøringssæt til in-ear-høretelefoner, som giver gode resultater ved forskellige rengøringsopgaver. Sættet roses for pålidelig ydeevne og enkel rengøring. ESSCLEANKITINEARX er en nyttig løsning til at holde lydudstyr friskt og velholdt.",
    "headlines": {
-    "effective and thorough cleaning": {
-     "sentimentAnalysis": "Rensesættet anses for effektivt, nyttigt og i stand til at give en grundig rengøring af in-ear-høretelefoner.",
-     "simpleTitle": "Effektiv og grundig rengøring",
+    "effective cleaning": {
+     "sentimentAnalysis": "Sættet beskrives som effektivt og nyttigt og rengør in-ear-høretelefoner og tilbehør godt.",
+     "simpleTitle": "Effektiv rengøring",
      "bias": "positive",
-     "key": "cleaning-effectiveness",
-     "groupId": "c61c1ad1-deb3-43fe-bdb7-c53342c788b1"
+     "key": "effective-cleaning",
+     "groupId": "4a8ecfa9-3d5f-4a94-bd7f-c36b9b621144"
     },
-    "does exactly what it should": {
-     "sentimentAnalysis": "Produktet opfylder pålideligt sit formål og lever op til de grundlæggende forventninger.",
-     "simpleTitle": "Gør præcis det, det skal",
+    "does what it should": {
+     "sentimentAnalysis": "Produktet opfattes som pålideligt og funktionelt og lever op til de grundlæggende forventninger uden problemer.",
+     "simpleTitle": "Gør det, den skal",
      "bias": "positive",
-     "key": "cleaning-effectiveness",
-     "groupId": "c61c1ad1-deb3-43fe-bdb7-c53342c788b1"
+     "key": "reliable-function",
+     "groupId": "4a8ecfa9-3d5f-4a94-bd7f-c36b9b621144"
+    },
+    "limited hands-on experience": {
+     "sentimentAnalysis": "Noget af feedbacken bygger på forventet ydeevne snarere end faktisk brug, så den praktiske erfaring er endnu ikke bekræftet.",
+     "simpleTitle": "Begrænset praktisk erfaring",
+     "bias": "meh",
+     "key": "limited-use",
+     "groupId": "2074b3ac-d9b8-4a4e-9cf3-86010d4a9de1"
     }
    },
    "grouping": {
-    "c61c1ad1-deb3-43fe-bdb7-c53342c788b1": {
-     "title": "Rengøringseffektivitet",
-     "id": "c61c1ad1-deb3-43fe-bdb7-c53342c788b1",
+    "4a8ecfa9-3d5f-4a94-bd7f-c36b9b621144": {
+     "title": "Rengøringsevne",
+     "id": "4a8ecfa9-3d5f-4a94-bd7f-c36b9b621144",
      "references": [
       "24c0299d-25d0-429a-83c6-b9ee13f3f8fc",
       "c7b47a54-7689-47ca-9229-4c7811339cc8",
       "ad7072e4-9d67-4b24-a09f-5fcb4047d91f",
+      "80811fa0-5a24-43bc-ab9c-d51582948a1e",
       "31beb8f8-6309-4012-93ee-04c2adf1ad1f",
       "304490a2-d12a-4a7c-9d41-4c28c0ba0f62",
       "401e2024-b7e1-4fda-abeb-c0572f747056"
+     ]
+    },
+    "2074b3ac-d9b8-4a4e-9cf3-86010d4a9de1": {
+     "title": "Brugserfaring",
+     "id": "2074b3ac-d9b8-4a4e-9cf3-86010d4a9de1",
+     "references": [
+      "8848beaa-477f-4357-b09f-734317785f2f",
+      "aca0ee34-5c3e-420b-9db5-97120c3fa3e5"
      ]
     }
    },
