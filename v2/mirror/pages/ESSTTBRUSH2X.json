@@ -117,7 +117,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 19,
+     "numberOfStoresExperience": 16,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -142,51 +142,71 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTBRUSH2X er en pålidelig pladebørste, der effektivt fjerner støv og er nem at bruge før afspilning. Børsten virker praktisk og velegnet til regelmæssig vinylpleje, så en klar, varm, fyldig og omsluttende lyd kan bevares. Enkelte bekymringer gælder det uhåndterlige design, den vanskelige rengøring og risikoen for ridser, men det samlede indtryk er meget positivt.",
+   "summary": "ESSTTBRUSH2X roses bredt som en effektiv og praktisk pladebørste, der hurtigt fjerner støv og holder vinyl ren før afspilning. De fine børster og fløjlsstriben virker sikre til de fleste plader, selv om nogle synes, at designet er uhåndterligt, og én anmeldelse rapporterer ridser og ubehagelig støj. Rene og velholdte plader bevarer en varm, slagkraftig og omsluttende lyd, hvilket gør børsten til et nyttigt tilbehør i hverdagen.",
    "headlines": {
-    "effectively removes dust from records": {
-     "sentimentAnalysis": "Børsten roses for pålideligt at fjerne støv og holde plader rene.",
-     "simpleTitle": "Fjerner effektivt støv fra plader",
+    "simple and effective to use": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en pålidelig funktion og enkel brug, der opfylder formålet.",
+     "simpleTitle": "Enkel og effektiv at bruge",
      "bias": "positive",
-     "key": "cleaning-performance",
-     "groupId": "a398acdf-c208-4e25-82b8-3e9f46f056ab"
+     "key": "effectiveness",
+     "groupId": "e28b57ec-7c38-44f9-9e0b-bcb730ad46c5"
     },
-    "awkward design and handling": {
-     "sentimentAnalysis": "Børsten udfører sin grundfunktion, men designet vurderes som uhåndterligt og besværligt at bruge.",
-     "simpleTitle": "Uhåndterligt design og besværlig håndtering",
+    "removes dust effectively": {
+     "sentimentAnalysis": "Børsten roses for hurtigt at fjerne støv fra plader og holde dem rene før afspilning.",
+     "simpleTitle": "Fjerner støv effektivt",
+     "bias": "positive",
+     "key": "dust-removal",
+     "groupId": "2cc262b8-9a7d-4681-be71-a39fe2eba260"
+    },
+    "the design feels awkward": {
+     "sentimentAnalysis": "Børsten fungerer, men det fysiske design opleves som lidt uhåndterligt eller mindre gennemtænkt.",
+     "simpleTitle": "Designet føles uhåndterligt",
      "bias": "negative",
      "key": "design-handling",
-     "groupId": "1249d2ed-afe0-46f4-a142-79ec6743c4b3"
+     "groupId": "55ed3a45-8e88-47c1-bfb2-52e9f29580f1"
     }
    },
    "grouping": {
-    "a398acdf-c208-4e25-82b8-3e9f46f056ab": {
-     "title": "Rengøringsevne",
-     "id": "a398acdf-c208-4e25-82b8-3e9f46f056ab",
+    "e28b57ec-7c38-44f9-9e0b-bcb730ad46c5": {
+     "title": "Effektivitet",
+     "id": "e28b57ec-7c38-44f9-9e0b-bcb730ad46c5",
      "references": [
-      "6a7f460a-5b49-47ce-9b6e-fce3ddefc874",
+      "03fc029e-2fa8-46a2-aa37-86a180e7686e",
+      "ab2c178f-8377-453c-a08f-626b86b5ff6d",
       "43445785-face-4539-aa78-da9eae0c662b",
-      "f7fd5359-cbac-44bc-bf36-978da594c3bd",
-      "bee6a9a0-aeab-4929-a1bf-6745dac5a3d0",
+      "9bfc0aa0-96a1-4255-abc4-610a61e2a112",
+      "7f735bf5-94da-4242-a08b-d8874797037a",
       "07535321-69b3-420d-9f41-1df70556e77f",
-      "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
-      "3e6cb399-db00-4ff5-976e-7c7d005d438b",
-      "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
+      "43589f66-a5e7-4ead-b3cf-e194e9a0d358",
       "ee1619b7-3707-4432-be66-245bfba34346",
-      "2d300419-d18d-42c1-9e6c-aeac1a604e14",
-      "093f9726-d462-43da-8535-54172da5b42a",
+      "9def5f37-a2d0-4fdc-8dab-8a14589b76b2",
       "f5f03f57-8732-454e-ba38-d3d7e408ecb4",
       "88a8c12d-253b-452a-ac22-c27c13861ea7",
       "610ee2de-f24e-465c-ac14-d851b1d3d4c8",
       "0db9f794-f5f3-46f6-8f7c-fe34d839d0a0",
-      "eabec193-0600-41d5-9881-d1772cf28e62",
+      "d512d611-f7bc-4e45-87b1-0a9a853121f6",
+      "98821a89-85f7-4ebc-85ea-65bc465494ee",
+      "31f787ad-aaaf-410d-8945-87c0bc138dcc",
       "a753d7c3-7979-4c1c-93cc-d5168f82ce87",
       "ea92ba23-40c5-4891-9820-7d48ee065fa5"
      ]
     },
-    "1249d2ed-afe0-46f4-a142-79ec6743c4b3": {
+    "2cc262b8-9a7d-4681-be71-a39fe2eba260": {
+     "title": "Støvfjernelse",
+     "id": "2cc262b8-9a7d-4681-be71-a39fe2eba260",
+     "references": [
+      "6a7f460a-5b49-47ce-9b6e-fce3ddefc874",
+      "f7fd5359-cbac-44bc-bf36-978da594c3bd",
+      "3e6cb399-db00-4ff5-976e-7c7d005d438b",
+      "5f54f24c-5d1f-4b7a-b592-d1c4e738a448",
+      "093f9726-d462-43da-8535-54172da5b42a",
+      "eabec193-0600-41d5-9881-d1772cf28e62",
+      "a753d7c3-7979-4c1c-93cc-d5168f82ce87"
+     ]
+    },
+    "55ed3a45-8e88-47c1-bfb2-52e9f29580f1": {
      "title": "Design og håndtering",
-     "id": "1249d2ed-afe0-46f4-a142-79ec6743c4b3",
+     "id": "55ed3a45-8e88-47c1-bfb2-52e9f29580f1",
      "references": [
       "6108745d-c44f-4f45-b3e4-01379ba7bc0c",
       "61dbe3fc-fba9-410d-9761-2226d8067ee3",
@@ -194,15 +214,15 @@
      ]
     }
    },
-   "rating": 4.4368932038835,
-   "count": 103,
+   "rating": 4.44230769230769,
+   "count": 104,
    "reviewCount": 37,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 13,
     "4": 24,
-    "5": 64
+    "5": 65
    }
   },
   "brandName": "Essentials",
