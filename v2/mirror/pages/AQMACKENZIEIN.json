@@ -20,7 +20,7 @@
   "gallery": [
    "6571f518-7c10-479f-9b75-637622f61560"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 31866,
@@ -140,11 +140,12 @@
      "productCode": "AQMACKENZIEIN0,5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -217,11 +218,11 @@
      "productCode": "AQMACKENZIEIN0,75"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -372,11 +373,11 @@
      "productCode": "AQMACKENZIEIN1,5"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -691,47 +692,45 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEIN er et fremragende fremstillet RCA-kabel, der giver en varm, slagkraftig og omsluttende lydforbedring. Musikken får dybere bas, større præcision, mere fylde i stemmer og instrumenter samt en mere tredimensionel gengivelse. Kablet føles eksklusivt og er pengene værd for lyttere, der ønsker en tydeligt hørbar forbedring.",
+   "summary": "AQMACKENZIEIN betragtes som et fremragende RCA-kabel med flot konstruktion og en tydelig hørbar opgradering i forhold til standardkabler. Gengivelsen er varm, præcis, rummelig og detaljeret med slagkraftig bas, mere fyldige stemmer og instrumenter samt overbevisende tredimensionel placering. Premiumprisen virker berettiget af den medrivende og raffinerede ydeevne.",
    "headlines": {
-    "deep, spacious and engaging sound": {
-     "sentimentAnalysis": "Kablet roses for dyb bas, et bredt lydbillede og en tydeligt hørbar samlet forbedring.",
-     "simpleTitle": "Dyb, rummelig og engagerende lyd",
+    "clear upgrade over standard cables": {
+     "sentimentAnalysis": "Kablet giver en hørbar forbedring og bedre systemydelse sammenlignet med tidligere eller standardkabler.",
+     "simpleTitle": "Tydelig opgradering i forhold til standardkabler",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "19b4baa3-1895-412f-acbb-ea3e1b977bb9"
+     "groupId": "1d314094-0ffd-4e60-a10c-1e9722365a07"
     },
-    "more precise, three-dimensional and lifelike detail": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver forbedret præcision, instrumentadskillelse, fylde, kontur og tredimensionel realisme sammenlignet med tidligere kabler.",
-     "simpleTitle": "Mere præcise, tredimensionelle og naturtro detaljer",
+    "precise, spacious and full-bodied presentation": {
+     "sentimentAnalysis": "Lydbilledet udvides overbevisende, mens bas, stemmer og instrumenter får mere fylde, kontur og tredimensionel stabilitet.",
+     "simpleTitle": "Præcis, rummelig og fyldig gengivelse",
      "bias": "positive",
      "key": "sound-quality",
-     "groupId": "19b4baa3-1895-412f-acbb-ea3e1b977bb9"
+     "groupId": "1d314094-0ffd-4e60-a10c-1e9722365a07"
     },
-    "premium construction": {
-     "sentimentAnalysis": "Kablet roses konsekvent for sin flotte og høje konstruktionskvalitet.",
-     "simpleTitle": "Eksklusiv konstruktion",
+    "premium, well-finished construction": {
+     "sentimentAnalysis": "Kablet roses for sit flotte udseende og solide konstruktion i høj kvalitet.",
+     "simpleTitle": "Førsteklasses og veludført konstruktion",
      "bias": "positive",
      "key": "build-quality",
-     "groupId": "2b51ea52-5d77-4a93-9c98-f393e95dc6c3"
+     "groupId": "1231da2a-c493-4ad3-a11e-d424d205faaa"
     }
    },
    "grouping": {
-    "19b4baa3-1895-412f-acbb-ea3e1b977bb9": {
+    "1d314094-0ffd-4e60-a10c-1e9722365a07": {
      "title": "Lydkvalitet",
-     "id": "19b4baa3-1895-412f-acbb-ea3e1b977bb9",
+     "id": "1d314094-0ffd-4e60-a10c-1e9722365a07",
      "references": [
       "3a6ced73-7431-49fa-a2df-4cd306f07f2f",
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "032f2b16-162e-4a50-ac3f-29e436478956",
-      "75f07582-a85f-4a08-bf68-51cdd6533fd2",
       "0425b082-08ed-4a94-80bb-b8babf10b968",
-      "5d5f53bc-98ae-4318-bdc6-3cf099fcdad3",
-      "e227fd76-7521-414a-9c74-a28df3216811"
+      "5d5f53bc-98ae-4318-bdc6-3cf099fcdad3"
      ]
     },
-    "2b51ea52-5d77-4a93-9c98-f393e95dc6c3": {
+    "1231da2a-c493-4ad3-a11e-d424d205faaa": {
      "title": "Byggekvalitet",
-     "id": "2b51ea52-5d77-4a93-9c98-f393e95dc6c3",
+     "id": "1231da2a-c493-4ad3-a11e-d424d205faaa",
      "references": [
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "43a1ae99-12bf-470b-8d81-9d101c825250"

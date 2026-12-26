@@ -143,8 +143,8 @@
      "productCode": "AQROCKET33SC"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 01. april",
-     "deliveryDate": "2027-04-01T00:00:00Z",
+     "description": "Forventes på lager søndag den 17. januar",
+     "deliveryDate": "2027-01-17T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 14,
      "inventoryStatusType": "notInStockAtpDate"
@@ -168,34 +168,34 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQROCKET33SCX leverer en klar, varm og dynamisk lyd med mærkbare forbedringer i diskant og mellemtonedetaljer. Kablet fungerer pålideligt, også efter forlængelse, og understøtter bi-wiring uden signaltab eller forstyrrelser. Den høje pris er den største ulempe, men den musikalske forbedring og den medrivende gengivelse gør kablet pengene værd.",
+   "summary": "AQROCKET33SCX leverer en varm, klar og medrivende lyd med hørbare forbedringer i diskant og mellemtone. Kablet fungerer pålideligt i krævende opsætninger, inklusive bi-wiring og forlængede kabler, uden at skabe forstyrrelser. Den stærke musikgengivelse og fleksible installation gør kablet attraktivt, selv om den høje pris flere gange nævnes som en ulempe.",
    "headlines": {
-    "clear, improved sound": {
-     "sentimentAnalysis": "Kablet roses for god lyd og en tydelig forbedring, især i diskant og mellemtoner.",
-     "simpleTitle": "Klarere og forbedret lyd",
+    "clearer, more detailed sound": {
+     "sentimentAnalysis": "Kablet roses for god og klar lyd samt hørbare forbedringer i diskant og mellemtone.",
+     "simpleTitle": "Klarere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "sound-improvement",
-     "groupId": "5ed71676-0f2a-400a-ae41-a40ea0cf1e44"
-    },
-    "reliable, interference-free performance": {
-     "sentimentAnalysis": "Kablet bevarer kvaliteten efter forlængelse og fungerer uden forstyrrelser.",
-     "simpleTitle": "Pålidelig og forstyrrelsesfri ydeevne",
-     "bias": "positive",
-     "key": "reliable-performance",
-     "groupId": "d0995fba-ef68-4f0b-88c1-c56145bc3127"
+     "key": "sound-quality",
+     "groupId": "dc09ee3e-7886-47aa-a252-17ae32b75431"
     },
     "high price": {
-     "sentimentAnalysis": "Købsprisen anses for høj trods den oplevede værdi og ydeevne.",
+     "sentimentAnalysis": "Produktet anses for dyrt trods den musikalske værdi og gode ydeevne.",
      "simpleTitle": "Høj pris",
      "bias": "negative",
-     "key": "high-price",
-     "groupId": "2a7aec3c-2b1d-4605-9b55-8a731721376a"
+     "key": "price",
+     "groupId": "dce6fff9-98eb-425b-9b51-090f86f842c9"
+    },
+    "reliable cable for flexible setups": {
+     "sentimentAnalysis": "Kablet bevarer kvaliteten efter forlængelse og betragtes som et godt valg til bi-wiring.",
+     "simpleTitle": "Pålideligt kabel til fleksible opsætninger",
+     "bias": "positive",
+     "key": "cable-performance",
+     "groupId": "7c8dcccb-e2fe-4711-8f4d-5da7b800a11a"
     }
    },
    "grouping": {
-    "5ed71676-0f2a-400a-ae41-a40ea0cf1e44": {
+    "dc09ee3e-7886-47aa-a252-17ae32b75431": {
      "title": "Lydkvalitet",
-     "id": "5ed71676-0f2a-400a-ae41-a40ea0cf1e44",
+     "id": "dc09ee3e-7886-47aa-a252-17ae32b75431",
      "references": [
       "490f1466-9d37-49f5-b4d5-3e86d470025d",
       "b5e3ba17-9ce3-4516-8627-c0bee2b3985f",
@@ -203,19 +203,19 @@
       "dda91082-f286-44ff-9057-e91ed0c64b35"
      ]
     },
-    "d0995fba-ef68-4f0b-88c1-c56145bc3127": {
-     "title": "Kabelydelse",
-     "id": "d0995fba-ef68-4f0b-88c1-c56145bc3127",
-     "references": [
-      "609e2441-68ab-4247-a47e-76bfa8940bf4",
-      "b5e3ba17-9ce3-4516-8627-c0bee2b3985f"
-     ]
-    },
-    "2a7aec3c-2b1d-4605-9b55-8a731721376a": {
-     "title": "Pris og værdi",
-     "id": "2a7aec3c-2b1d-4605-9b55-8a731721376a",
+    "dce6fff9-98eb-425b-9b51-090f86f842c9": {
+     "title": "Pris",
+     "id": "dce6fff9-98eb-425b-9b51-090f86f842c9",
      "references": [
       "b5e3ba17-9ce3-4516-8627-c0bee2b3985f",
+      "5479c191-9e1e-491f-9c19-c07538902e08"
+     ]
+    },
+    "7c8dcccb-e2fe-4711-8f4d-5da7b800a11a": {
+     "title": "Kabelydelse",
+     "id": "7c8dcccb-e2fe-4711-8f4d-5da7b800a11a",
+     "references": [
+      "609e2441-68ab-4247-a47e-76bfa8940bf4",
       "5479c191-9e1e-491f-9c19-c07538902e08"
      ]
     }

@@ -134,7 +134,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 62,
+     "availableQuantity": 522,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -162,8 +162,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 299,
-       "unitPriceBefore": 249
+       "unitPrice": 299
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -179,47 +178,61 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTMATRUBCORK er en varmt anbefalet slipmat, som fungerer pålideligt med flere pladespillere og opleves som en værdifuld opgradering. Korkkonstruktionen giver effektiv dæmpning og kan få lyden til at virke tungere, mere punchy og mere omsluttende. Den antistatiske ydeevne vurderes forskelligt: Nogle brugere oplever mindre statisk støj, mens andre rapporterer statisk elektricitet eller ufuldstændig antistatisk beskyttelse.",
+   "summary": "En varm og effektiv slipmat, der fungerer godt på flere pladespillere, dæmper vibrationer effektivt og kan give lyden mere tyngde og fylde. Statisk støj bliver ofte reduceret, men fuld antistatisk effekt er ikke garanteret, og den første afspilning kan nogle gange gøre vinylen mere statisk. Det samlede indtryk er meget positivt med en solid, punchy og omsluttende opgradering i forhold til en enkel stofmåtte.",
    "headlines": {
-    "effective damping": {
-     "sentimentAnalysis": "Slipmatten roses for at dæmpe vibrationer og bidrage til en tungere, mere kontrolleret lyd.",
-     "simpleTitle": "Effektiv dæmpning",
+    "works well on different turntables": {
+     "sentimentAnalysis": "Slipmatten fungerer ifølge anmeldelserne godt på både en pladetallerken af glas og en Argon Audio TT4.",
+     "simpleTitle": "Fungerer godt på forskellige pladespillere",
      "bias": "positive",
-     "key": "effective-damping",
-     "groupId": "6cfb6747-81e4-4466-a936-01c47b92bcce"
+     "key": "turntable-fit",
+     "groupId": "779b58fa-22b8-4a38-a8ec-b3001f33d73f"
     },
-    "static control is incomplete": {
-     "sentimentAnalysis": "Statisk elektricitet er fortsat et problem, da vinyl kan blive statisk opladet, og måtten ikke er helt antistatisk.",
-     "simpleTitle": "Den antistatiske kontrol er ufuldstændig",
+    "provides effective damping": {
+     "sentimentAnalysis": "Måtten roses for at dæmpe godt og give en tungere og mere fyldig lyd.",
+     "simpleTitle": "Giver effektiv dæmpning",
+     "bias": "positive",
+     "key": "damping",
+     "groupId": "4c6309ee-5c67-4389-bdcf-be192c95bb3c"
+    },
+    "reduces static noise": {
+     "sentimentAnalysis": "Anmeldelserne beskriver generelt mindre statisk støj og nævner, at rengøring af pladen kan afhjælpe resterende statisk elektricitet.",
+     "simpleTitle": "Reducerer statisk støj",
+     "bias": "positive",
+     "key": "static-control",
+     "groupId": "4c7fb947-7cff-42e1-8ff7-e4ae63d9e4f6"
+    },
+    "not completely antistatic": {
+     "sentimentAnalysis": "Nogle tilbagemeldinger viser, at måtten ikke fjerner statisk elektricitet helt og i begyndelsen endda kan gøre vinylen mere statisk.",
+     "simpleTitle": "Ikke fuldstændig antistatisk",
      "bias": "negative",
-     "key": "incomplete-static-control",
-     "groupId": "6cfb6747-81e4-4466-a936-01c47b92bcce"
-    },
-    "reliable turntable performance": {
-     "sentimentAnalysis": "Slipmatten beskrives konsekvent som velfungerende med forskellige pladespilleropsætninger.",
-     "simpleTitle": "Pålidelig funktion på pladespillere",
-     "bias": "positive",
-     "key": "reliable-turntable-performance",
-     "groupId": "51ac7ab1-f88e-424a-9177-4a5fe238ffbd"
+     "key": "static-control",
+     "groupId": "4c7fb947-7cff-42e1-8ff7-e4ae63d9e4f6"
     }
    },
    "grouping": {
-    "6cfb6747-81e4-4466-a936-01c47b92bcce": {
-     "title": "Dæmpning og antistatisk kontrol",
-     "id": "6cfb6747-81e4-4466-a936-01c47b92bcce",
+    "4c6309ee-5c67-4389-bdcf-be192c95bb3c": {
+     "title": "Dæmpning",
+     "id": "4c6309ee-5c67-4389-bdcf-be192c95bb3c",
      "references": [
       "c8b7f004-8281-4817-8b31-d5e30237526e",
+      "0eeec714-cdbf-49ea-9344-762695673a6e",
+      "e1a1d16c-5efd-4deb-8412-b527a8286c53"
+     ]
+    },
+    "4c7fb947-7cff-42e1-8ff7-e4ae63d9e4f6": {
+     "title": "Statisk kontrol",
+     "id": "4c7fb947-7cff-42e1-8ff7-e4ae63d9e4f6",
+     "references": [
       "0eeec714-cdbf-49ea-9344-762695673a6e",
       "400e7e21-7537-4861-ac5a-96bd081a5012",
       "e1a1d16c-5efd-4deb-8412-b527a8286c53"
      ]
     },
-    "51ac7ab1-f88e-424a-9177-4a5fe238ffbd": {
+    "779b58fa-22b8-4a38-a8ec-b3001f33d73f": {
      "title": "Kompatibilitet med pladespillere",
-     "id": "51ac7ab1-f88e-424a-9177-4a5fe238ffbd",
+     "id": "779b58fa-22b8-4a38-a8ec-b3001f33d73f",
      "references": [
       "1fe200a7-3127-4e7b-bd56-688e73a66a18",
-      "936f9ae1-c7fa-429b-aaad-eb5e30237526",
       "e80fb73b-3b58-4b68-839d-5c00c33cd1c4"
      ]
     }

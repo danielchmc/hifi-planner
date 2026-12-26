@@ -137,7 +137,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 15,
+     "availableQuantity": 14,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -211,8 +211,8 @@
      "productCode": "AQREDRIVERIN1,5X"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 10. januar",
-     "deliveryDate": "2027-01-10T00:00:00Z",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
      "inventoryStatusType": "notInStockAtpDate"
@@ -442,11 +442,11 @@
      "productCode": "AQREDRIVERIN5,0X"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -543,41 +543,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQREDRIVERINX leverer en varm, krystalklar og medrivende lyd, hvor balancerede forbindelser giver større transparens, bredde og kontrol. Byggekvaliteten føles solid og raffineret, mens ydelsen vurderes som overraskende stærk i prisklassen. Den afslappede, men samtidig slagkraftige gengivelse gør kablerne til en overbevisende opgradering fra simple alternativer.",
+   "summary": "AQREDRIVERINX får stor ros for en klar, transparent og medrivende lyd, hvor balancerede forbindelser åbner lydbilledet og giver mere kontrol. Kvaliteten opleves som pålidelig, og kablerne fremstår både optisk og teknisk meget veludførte. Fremragende værdi for pengene, hurtig levering og en præstation over forventning gør AQREDRIVERINX til en særligt overbevisende opgradering.",
    "headlines": {
-    "solid, refined construction": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver kablerne som pålidelige, af høj kvalitet og godt udført både teknisk og visuelt.",
-     "simpleTitle": "Solid og raffineret konstruktion",
+    "reliable, well-made construction": {
+     "sentimentAnalysis": "Kablerne får gennemgående ros for pålidelig kvalitet samt god optisk og teknisk udførelse.",
+     "simpleTitle": "Pålidelig og veludført konstruktion",
      "bias": "positive",
-     "key": "solid-construction",
-     "groupId": "efd5b906-3c9a-4615-929d-372fc6d7434e"
+     "key": "reliable-construction",
+     "groupId": "4373f6ad-05e6-451e-b428-0f3ceefa20b4"
     },
-    "clearer, more open sound": {
-     "sentimentAnalysis": "De balancerede kabler roses for en krystalklar, transparent og rummelig lyd med god kontrol.",
-     "simpleTitle": "Klarere og mere åben lyd",
+    "clear and transparent sound": {
+     "sentimentAnalysis": "Balancerede forbindelser roses for krystalklar, transparent lyd med en mere åben og kontrolleret gengivelse.",
+     "simpleTitle": "Klar og transparent lyd",
      "bias": "positive",
-     "key": "clearer-open-sound",
-     "groupId": "31aef46e-c413-4acb-b69e-72a7a350593e"
+     "key": "clear-and-transparent-sound",
+     "groupId": "b04585ea-3dec-41cd-8b35-37be05a76dd3"
     },
-    "a relaxed upgrade over cheaper cables": {
-     "sentimentAnalysis": "Kablerne ses som en god lydmæssig investering, der giver en mere afslappet og bedre gengivelse end simple alternativer.",
-     "simpleTitle": "En mere afslappet opgradering end billigere kabler",
+    "a major upgrade over RCA and cheaper cables": {
+     "sentimentAnalysis": "De balancerede kabler beskrives som en god investering, der kan få anlægget til at lyde markant bedre end med RCA- eller billige alternativer.",
+     "simpleTitle": "En stor opgradering fra RCA og billige kabler",
      "bias": "positive",
-     "key": "relaxed-upgrade",
-     "groupId": "31aef46e-c413-4acb-b69e-72a7a350593e"
+     "key": "upgrade-over-cheaper-connections",
+     "groupId": "b04585ea-3dec-41cd-8b35-37be05a76dd3"
     },
-    "strong value for the price": {
-     "sentimentAnalysis": "Produktet vurderes som overraskende godt til prisen, hvilket understøttes af et positivt prisindtryk.",
-     "simpleTitle": "God værdi for pengene",
+    "excellent value": {
+     "sentimentAnalysis": "Produktet vurderes som overraskende godt til prisen, og købsoplevelsen får også ros.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "strong-value",
-     "groupId": "1ee95b4e-0d1d-48eb-9289-35d524422567"
+     "key": "excellent-value",
+     "groupId": "54714edd-1e47-4db8-9238-cab93d69c611"
     }
    },
    "grouping": {
-    "31aef46e-c413-4acb-b69e-72a7a350593e": {
+    "b04585ea-3dec-41cd-8b35-37be05a76dd3": {
      "title": "Lydkvalitet",
-     "id": "31aef46e-c413-4acb-b69e-72a7a350593e",
+     "id": "b04585ea-3dec-41cd-8b35-37be05a76dd3",
      "references": [
       "8467b76d-b564-4cbb-9368-fd0c046836dc",
       "f5485b16-dfed-42d2-a858-9f21ad6ccd0d",
@@ -585,19 +585,18 @@
       "38670e21-d961-4ca9-b9eb-ac535d83ed34"
      ]
     },
-    "efd5b906-3c9a-4615-929d-372fc6d7434e": {
+    "4373f6ad-05e6-451e-b428-0f3ceefa20b4": {
      "title": "Byggekvalitet",
-     "id": "efd5b906-3c9a-4615-929d-372fc6d7434e",
+     "id": "4373f6ad-05e6-451e-b428-0f3ceefa20b4",
      "references": [
       "f36d1ca0-cce2-461e-8985-2248977e873d",
       "dde68325-5e72-42c8-a314-f12805d3a9a7",
-      "351b1c35-4a5f-47ce-90be-47557333f6c1",
       "76f438ab-078f-4fcd-9ab4-d6efc1967b90"
      ]
     },
-    "1ee95b4e-0d1d-48eb-9289-35d524422567": {
+    "54714edd-1e47-4db8-9238-cab93d69c611": {
      "title": "Værdi for pengene",
-     "id": "1ee95b4e-0d1d-48eb-9289-35d524422567",
+     "id": "54714edd-1e47-4db8-9238-cab93d69c611",
      "references": [
       "351b1c35-4a5f-47ce-90be-47557333f6c1",
       "c5512928-6137-42ea-a541-bddcba7bca06"

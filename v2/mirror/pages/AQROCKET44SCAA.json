@@ -217,12 +217,11 @@
      "productCode": "AQROCKET44SC2,5AA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -783,6 +782,27 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
+   "summary": "AQROCKET44SCAA leverer en varm, slagkraftig og rummelig lyd med en engagerende og behagelig gengivelse. Kablet kan tilføre mere fylde og blødhed til lyst klingende højttalere, mens den overordnede klangkarakter får stor ros. Krævende gulvhøjttalere kan dog have brug for et større ledertværsnit for at undgå hård lyd og tab af kontrol ved høj lydstyrke.",
+   "headlines": {
+    "warm, spacious and enjoyable sound": {
+     "sentimentAnalysis": "Anmeldelserne roser en varm, fyldig, rummelig og behagelig gengivelse, især sammen med lyst klingende højttalere.",
+     "simpleTitle": "Varm, rummelig og behagelig lyd",
+     "bias": "positive",
+     "key": "warm-spacious-enjoyable-sound",
+     "groupId": "7622d55d-32b8-4b27-8660-6166b11c3d7f"
+    }
+   },
+   "grouping": {
+    "7622d55d-32b8-4b27-8660-6166b11c3d7f": {
+     "title": "Lydkvalitet",
+     "id": "7622d55d-32b8-4b27-8660-6166b11c3d7f",
+     "references": [
+      "c253dab3-28c6-41bd-adfb-24f6926edbcd",
+      "871145f3-dff5-49be-8ea8-fde1d05f5342",
+      "98e01e59-9b33-44df-8bbd-add41c8e93b1"
+     ]
+    }
+   },
    "rating": 4.8,
    "count": 15,
    "reviewCount": 6,

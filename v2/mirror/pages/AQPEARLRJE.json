@@ -141,7 +141,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 7,
+     "availableQuantity": 6,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -299,7 +299,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 4,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -374,8 +374,8 @@
      "productCode": "AQPEARLRJE5,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 10. januar",
-     "deliveryDate": "2027-01-10T00:00:00Z",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
      "inventoryStatusType": "notInStockAtpDate"
@@ -553,44 +553,58 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQPEARLRJE er et solidt og velbygget netværkskabel, der pålideligt genopretter eller forbedrer internet- og streamingydelsen. Flere anmeldelser beskriver en klarere lyd af højere kvalitet og en mere behagelig streamingoplevelse, også til krævende anlæg. Den robuste konstruktion, den fornuftige pris og den pålidelige funktion gør kablet til en overbevisende opgradering, selv om hørbare forskelle ikke bekræftes af alle.",
+   "summary": "AQPEARLRJE er et solidt og velbygget netværkskabel, der leverer stabil ydeevne og i flere opsætninger en mærkbart renere, mere direkte og slagkraftig streaminglyd. Kablet føles som en værdifuld opgradering til bedre internet eller audiostreaming med kvalitet og holdbarhed, der retfærdiggør prisen. Hørbare forbedringer er ikke altid tydelige uden direkte sammenligning, men driftssikkerhed, robust konstruktion og en medrivende lydoplevelse giver et meget positivt helhedsindtryk.",
    "headlines": {
-    "solid construction and dependable operation": {
-     "sentimentAnalysis": "Anmeldelserne beskriver samstemmende kablet som robust, velbygget, funktionelt og pålideligt med god kvalitet uden en urimelig pris.",
-     "simpleTitle": "Solid konstruktion og pålidelig funktion",
+    "clearer, more immediate streaming performance": {
+     "sentimentAnalysis": "Kablet får æren for at give godt internet tilbage samt en øjeblikkelig forbedring af streaming- og lydkvaliteten.",
+     "simpleTitle": "Klarere og mere direkte streamingydelse",
      "bias": "positive",
-     "key": "build_reliability",
-     "groupId": "e6030de2-a87f-4b46-b0de-2f5c630205e4"
+     "key": "clearer-streaming",
+     "groupId": "9cce178d-bf48-417b-be62-b333550e7768"
     },
-    "clearer, higher-quality streaming sound": {
-     "sentimentAnalysis": "Kablet roses for en fyldigere, klarere og umiddelbart forbedret streaminggengivelse med punchy lyd og tilstrækkelig kraft til livlig lytning.",
-     "simpleTitle": "Klarere streaminglyd i højere kvalitet",
+    "reliable everyday operation": {
+     "sentimentAnalysis": "Kablet udfører pålideligt sin grundlæggende netværksfunktion uden rapporterede problemer.",
+     "simpleTitle": "Stabil drift i hverdagen",
      "bias": "positive",
-     "key": "audio_streaming",
-     "groupId": "e2e37c39-eae6-4aed-bc38-b8a1dd831f8c"
+     "key": "reliable-operation",
+     "groupId": "9cce178d-bf48-417b-be62-b333550e7768"
+    },
+    "sturdy construction and good value": {
+     "sentimentAnalysis": "Kablet opfattes som solidt, velbygget og rimeligt prissat for en kvalitetsforbindelse i CAT7-standard.",
+     "simpleTitle": "Robust konstruktion og god værdi",
+     "bias": "positive",
+     "key": "sturdy-value",
+     "groupId": "b6d42d28-4a1a-4da7-bdd3-b5529a647124"
+    },
+    "audible gains are uncertain without comparison": {
+     "sentimentAnalysis": "Nogle vurderinger er i tvivl om, hvorvidt kablet giver en tydeligt hørbar forskel, især uden et direkte sammenligningsprodukt.",
+     "simpleTitle": "Hørbare forbedringer er usikre uden sammenligning",
+     "bias": "negative",
+     "key": "uncertain-audible-gains",
+     "groupId": "9cce178d-bf48-417b-be62-b333550e7768"
     }
    },
    "grouping": {
-    "e6030de2-a87f-4b46-b0de-2f5c630205e4": {
-     "title": "Byggekvalitet og pålidelighed",
-     "id": "e6030de2-a87f-4b46-b0de-2f5c630205e4",
+    "9cce178d-bf48-417b-be62-b333550e7768": {
+     "title": "Ydeevne",
+     "id": "9cce178d-bf48-417b-be62-b333550e7768",
      "references": [
       "6cc4657e-bb33-42c0-bf22-31f1cb375bbf",
+      "2917d8fc-003e-4f14-be4d-5e166556ac2f",
+      "05868cad-255d-4c3e-ae85-82395cc7d87a",
+      "ccbd06ec-886b-469b-8bc6-d5828c67b9f0",
+      "c982469b-908a-4cd4-9294-1902ba95e87c",
+      "56a8a2d9-6f26-4021-a847-ed7b8771c29f"
+     ]
+    },
+    "b6d42d28-4a1a-4da7-bdd3-b5529a647124": {
+     "title": "Byggekvalitet",
+     "id": "b6d42d28-4a1a-4da7-bdd3-b5529a647124",
+     "references": [
       "05868cad-255d-4c3e-ae85-82395cc7d87a",
       "a70b32e4-0289-49a0-a0c0-7ced30e89935",
       "ccbd06ec-886b-469b-8bc6-d5828c67b9f0",
-      "70b1c3e0-18c9-4419-bd7a-22fe39c5a1f7",
-      "c982469b-908a-4cd4-9294-1902ba95e87c"
-     ]
-    },
-    "e2e37c39-eae6-4aed-bc38-b8a1dd831f8c": {
-     "title": "Lyd- og streamingydelse",
-     "id": "e2e37c39-eae6-4aed-bc38-b8a1dd831f8c",
-     "references": [
-      "03a69a14-6614-4124-abfe-a321bc18c872",
-      "c4b81f4b-43d5-40e2-b67b-c4d10c08ea53",
-      "2917d8fc-003e-4f14-be4d-5e166556ac2f",
-      "56a8a2d9-6f26-4021-a847-ed7b8771c29f"
+      "70b1c3e0-18c9-4419-bd7a-22fe39c5a1f7"
      ]
     }
    },

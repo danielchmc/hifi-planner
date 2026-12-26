@@ -113,8 +113,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 68,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 1008,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -136,8 +136,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 299,
-       "unitPriceBefore": 249
+       "unitPrice": 299
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -153,48 +152,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSTTSTYLUSGAUGEX er et meget nyttigt og præcist værktøj til indstilling af nåletrykket, som erstatter gætterier med nøjagtige målinger og ofte forbedrer pladespillerens ydeevne. Den kompakte digitale vægt er generelt nem at bruge, prisvenlig og pålidelig, og korrekt opsætning giver en varm og fyldig lyd. Mindre ulemper omfatter uklare instruktioner, lejlighedsvise problemer med batterier eller byggekvalitet samt klager over en højere pris end tilsvarende alternativer.",
+   "summary": "ESSTTSTYLUSGAUGEX er et meget nyttigt, præcist og prisvenligt værktøj til indstilling af nåletrykket, som erstatter gætteri med nøjagtige målinger. Den kompakte digitalvægt er generelt nem at bruge og optimerer pladespillerens sporing og lyd, selv om kalibrering, batterikontakter, byggekvalitet og vejledning lejlighedsvis giver problemer. Samlet set leverer produktet stor praktisk værdi og skaber tillid til korrekt pickup-opsætning. Varm, slagkraftig og medrivende gengivelse bliver lettere at opnå med korrekt nåletryk. Præcise målinger erstatter gætterier og hjælper pickup'en med at spore rent. ESSTTSTYLUSGAUGEX er en stærk anbefaling til omhyggelig vinyljustering.",
    "headlines": {
-    "simple and convenient to use": {
-     "sentimentAnalysis": "Den enkle betjening og det kompakte design gør den daglige justering af nåletrykket nem.",
-     "simpleTitle": "Nem og praktisk at bruge",
+    "simple and easy to use": {
+     "sentimentAnalysis": "De fleste brugere oplever vægten som enkel, hurtig og let at forstå.",
+     "simpleTitle": "Enkel og nem at bruge",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "d1148b27-62fe-4eae-9b82-97432b48fb72"
+     "key": "ease_of_use",
+     "groupId": "f9080ecf-1cb9-4a23-b933-f0c9c0909671"
     },
-    "good value for the money": {
-     "sentimentAnalysis": "Mange anmeldelser finder vægten prisvenlig og pengene værd på grund af nøjagtigheden og bekvemmeligheden.",
+    "accurate measurements eliminate guesswork": {
+     "sentimentAnalysis": "Vægten giver præcise nåletryksmålinger og korrigerer unøjagtige manuelle indstillinger.",
+     "simpleTitle": "Præcise målinger erstatter gætterier",
+     "bias": "positive",
+     "key": "tracking_force",
+     "groupId": "3b81d4b3-2635-490e-915c-1a54932682d6"
+    },
+    "good value for the price": {
+     "sentimentAnalysis": "Vægten anses generelt for prisvenlig og pengene værd til præcis opsætning.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "86028933-feef-4bfd-b769-7bdfedba0511"
+     "key": "value_for_money",
+     "groupId": "0c80d7d4-62cb-4cba-a2a0-22cc06a0ed0c"
     },
-    "accurate tracking-force measurement": {
-     "sentimentAnalysis": "Vægten roses for præcise og pålidelige målinger, der eliminerer gætterier ved indstilling af pickup.",
-     "simpleTitle": "Præcis måling af nåletryk",
-     "bias": "positive",
-     "key": "accuracy",
-     "groupId": "d5cb30af-754c-4e48-b39e-ba7b7c946a70"
+    "calibration and handling can be fiddly": {
+     "sentimentAnalysis": "En mindre del rapporterer om besværlig håndtering, vanskelig indledende kalibrering eller startproblemer.",
+     "simpleTitle": "Kalibrering og håndtering kan være besværlig",
+     "bias": "negative",
+     "key": "ease_of_use",
+     "groupId": "f9080ecf-1cb9-4a23-b933-f0c9c0909671"
+    },
+    "build and battery quality are inconsistent": {
+     "sentimentAnalysis": "Flere anmeldelser nævner tvivlsom finish, løse eller svage batterikontakter og uklar batteriretning.",
+     "simpleTitle": "Byggekvalitet og batteri er uensartet",
+     "bias": "negative",
+     "key": "build_and_battery",
+     "groupId": "e604b6e2-bbfc-4ec4-82d5-9cc8c64c5d55"
     },
     "instructions could be clearer": {
-     "sentimentAnalysis": "Flere brugere fandt vejledningen mangelfuld eller uklar og måtte selv finde ud af opsætningen.",
-     "simpleTitle": "Brugsanvisningen kunne være tydeligere",
+     "sentimentAnalysis": "Flere brugere ønskede en tydeligere eller medfølgende vejledning og måtte selv finde oplysninger.",
+     "simpleTitle": "Vejledningen kunne være tydeligere",
      "bias": "negative",
-     "key": "instructions",
-     "groupId": "9633e5f9-faf0-42c1-a1fd-8ad3850f4129"
-    },
-    "price higher than comparable alternatives": {
-     "sentimentAnalysis": "Nogle anmeldelser kritiserer prisen, fordi lignende vægte kan fås billigere andre steder.",
-     "simpleTitle": "Højere pris end tilsvarende alternativer",
-     "bias": "negative",
-     "key": "value",
-     "groupId": "86028933-feef-4bfd-b769-7bdfedba0511"
+     "key": "instructions_and_accessories",
+     "groupId": "7c11b360-1bb6-4351-81d4-f1de681f539f"
     }
    },
    "grouping": {
-    "d5cb30af-754c-4e48-b39e-ba7b7c946a70": {
-     "title": "Målenøjagtighed",
-     "id": "d5cb30af-754c-4e48-b39e-ba7b7c946a70",
+    "3b81d4b3-2635-490e-915c-1a54932682d6": {
+     "title": "Nåletrykspræcision",
+     "id": "3b81d4b3-2635-490e-915c-1a54932682d6",
      "references": [
       "a6d730f9-2361-44ca-98b6-6ba4454730af",
       "670b7622-5729-4ae6-8b70-67ee58fe387e",
@@ -202,17 +208,21 @@
       "6020b0ad-6537-402e-88a3-e4efa02abf2a",
       "5e76299e-0512-4d62-8062-3f988db70d07",
       "1387afe1-dddb-4766-a8cf-8fafc6ff7411",
-      "c7b53daa-ba64-4f50-af74-9682830dccba",
       "2932b5ff-2510-477a-9a0b-752c4c663206",
       "21ccfebc-764a-4bc0-8e90-f79fe191aab8",
+      "3629c96f-9709-4fad-af06-273e191c3b84",
+      "d223ccda-c346-4062-99df-21d4b71484e2",
       "27086bf5-9ea7-43ed-8983-8dfca28366d4",
       "fae73a59-2d1b-4047-8b93-fe9941585562",
       "d9655ac8-ec34-498d-9f85-6f9dd3af43d0",
       "7c4ecfee-60df-4b6f-b4c3-4994272034dd",
       "fd6dccfc-18a3-45df-8fe1-51483f3295c4",
-      "35f8ba64-3484-43d3-98c8-0d412e13ff54",
       "7943fe98-7f3d-45b0-a1b8-116212163072",
+      "33342d4d-7b3a-4285-95a3-7e7a5f2f3230",
+      "b84ea617-58b1-4e10-9105-aedc399234d",
+      "5bf00e79-d410-4e1c-94b9-58cd450f60c3",
       "5be3eab6-1ffd-480a-b36b-8407e8c52282",
+      "315bdb29-fc2f-48ea-95ab-b952ad64f04d",
       "783312f9-76cf-4952-961d-242f197dc1aa",
       "7c2ca10c-91f5-4463-bca4-6c89b7e48655",
       "94589da3-0c30-48bf-80b7-55d4347c23b1",
@@ -220,37 +230,30 @@
       "97a22e0d-860d-4c54-9474-277c4d7370b4"
      ]
     },
-    "d1148b27-62fe-4eae-9b82-97432b48fb72": {
+    "f9080ecf-1cb9-4a23-b933-f0c9c0909671": {
      "title": "Brugervenlighed",
-     "id": "d1148b27-62fe-4eae-9b82-97432b48fb72",
+     "id": "f9080ecf-1cb9-4a23-b933-f0c9c0909671",
      "references": [
-      "bb324a06-a2b3-4f6e-ae16-9816ab581468",
       "c7b53daa-ba64-4f50-af74-9682830dccba",
       "cb0a1257-d2d6-48be-8b91-2bc44703553f",
       "85dac210-18c1-4631-901c-1162360bd68c",
       "37ec2a8b-d25b-4823-a1c1-10fa6b7aa46f",
-      "27086bf5-9ea7-43ed-8983-8dfca28366d4",
       "6f649562-81ae-49b8-a7f9-314652d22521",
       "7e02bdf4-b0cd-4377-8a38-b21703d92665",
-      "9d3ae789-7d94-4bee-ae45-7bff155ee495",
-      "33342d4d-7b3a-4285-95a3-7e7a5f2f3230",
       "3e30cad0-5e15-4753-88f5-6f73d39610ea",
-      "315bdb29-fc2f-48ea-95ab-b952ad64f04d",
-      "f6bdbef8-5bdf-403d-873a-92fe9e66b45f",
       "c2bb0fc2-d393-4701-9afb-cf4421ed9243",
       "fdfa94a1-1ffa-4a81-8025-1ab40db62d19",
-      "77f1cef6-6925-4f28-9035-914df415730e",
       "058c8a03-8d8a-4679-b56f-16c408b1dc32",
-      "7c2ca10c-91f5-4463-bca4-6c89b7e48655",
-      "94589da3-0c30-48bf-80b7-55d4347c23b1"
+      "77f1cef6-6925-4f28-9035-914df415730e",
+      "9d3ae789-7d94-4bee-ae45-7bff155ee495",
+      "c7b53daa-ba64-4f50-af74-9682830dccba"
      ]
     },
-    "86028933-feef-4bfd-b769-7bdfedba0511": {
-     "title": "Pris og værdi",
-     "id": "86028933-feef-4bfd-b769-7bdfedba0511",
+    "0c80d7d4-62cb-4cba-a2a0-22cc06a0ed0c": {
+     "title": "Værdi for pengene",
+     "id": "0c80d7d4-62cb-4cba-a2a0-22cc06a0ed0c",
      "references": [
       "c7b53daa-ba64-4f50-af74-9682830dccba",
-      "21ccfebc-764a-4bc0-8e90-f79fe191aab8",
       "7e02bdf4-b0cd-4377-8a38-b21703d92665",
       "0fe8901a-e470-4c6a-a9dd-fc6b9e5b8a58",
       "35f8ba64-3484-43d3-98c8-0d412e13ff54",
@@ -260,30 +263,42 @@
       "7c2ca10c-91f5-4463-bca4-6c89b7e48655",
       "75cbb864-5dc5-4164-9273-78799c9f9f61",
       "0bb92bf0-e030-4e03-ac00-f8d40ef3d693",
-      "75000215-1750-4313-8070-c25041e87122",
+      "75000215-1750-4313-8070-c25041e87122"
+     ]
+    },
+    "e604b6e2-bbfc-4ec4-82d5-9cc8c64c5d55": {
+     "title": "Byggekvalitet og batteri",
+     "id": "e604b6e2-bbfc-4ec4-82d5-9cc8c64c5d55",
+     "references": [
+      "bb324a06-a2b3-4f6e-ae16-9816ab581468",
+      "168f54cb-bb6a-43d3-8bf1-ab525c9e2d6a",
+      "57976ce5-9c8e-46f7-81c0-b6a3bcfe7468",
+      "42f6a7b9-0a57-4fce-b7e6-ee4b357bb0c6",
+      "da0cb380-1e18-46e9-a08f-ce4660eee278",
       "97a22e0d-860d-4c54-9474-277c4d7370b4"
      ]
     },
-    "9633e5f9-faf0-42c1-a1fd-8ad3850f4129": {
-     "title": "Brugsanvisning",
-     "id": "9633e5f9-faf0-42c1-a1fd-8ad3850f4129",
+    "7c11b360-1bb6-4351-81d4-f1de681f539f": {
+     "title": "Vejledning og tilbehør",
+     "id": "7c11b360-1bb6-4351-81d4-f1de681f539f",
      "references": [
       "a53ac16e-ca74-4263-9a0b-17916cbc6ab2",
       "d3e6d5aa-19c9-4c0f-b145-41fc89d65899",
       "6c14a90e-b46c-4417-9f17-a828c8668e64",
-      "783312f9-76cf-4952-961d-242f197dc1aa"
+      "783312f9-76cf-4952-961d-242f197dc1aa",
+      "735c22eb-a20d-45d4-b973-126bfc588c2e"
      ]
     }
    },
-   "rating": 4.65873015873016,
-   "count": 126,
+   "rating": 4.65384615384615,
+   "count": 130,
    "reviewCount": 61,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 8,
+    "3": 9,
     "4": 27,
-    "5": 91
+    "5": 94
    }
   },
   "brandName": "Essentials",
