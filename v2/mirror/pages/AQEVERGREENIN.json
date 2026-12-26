@@ -148,8 +148,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 71,
+     "numberOfStoresExperience": 10,
+     "availableQuantity": 66,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -227,7 +227,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 9,
+     "numberOfStoresExperience": 8,
      "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -303,12 +303,11 @@
      "productCode": "AQEVERGREENIN2"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -460,12 +459,11 @@
      "productCode": "AQEVERGREENIN5"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -793,100 +791,101 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQ Evergreen roses bredt som et vellavet og pålideligt kabel med ren, neutral til varm og rummelig lyd. Den gode værdi for pengene, de sikre forbindelser og de hørbare forbedringer i forhold til standardkabler fremhæves ofte, mens det misvisende stikdesign og et rapporteret brumproblem er bemærkelsesværdige forbehold. Samlet leverer kablet en slagkraftig, afbalanceret og medrivende lyd samt fremragende hverdagsydelse til prisen.",
+   "summary": "AQ Evergreen-kablerne roses bredt for ren, afbalanceret, varm og rummelig lyd samt solid konstruktion og god værdi for pengene. Byggekvalitet og daglig funktion vurderes gennemgående som pålidelige med sikre forbindelser og pæn finish. Den væsentligste reservation gælder misvisende billeder af stik og i ét anlæg brum med en pladespiller, men den samlede vurdering er stadig meget positiv.",
    "headlines": {
-    "clear, balanced and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som god, neutral, afbalanceret, ren, varm, rummelig og klar, og nogle hører en forbedring i forhold til standardkabler.",
-     "simpleTitle": "Klar, afbalanceret og rummelig lyd",
+    "warm, spacious and balanced sound": {
+     "sentimentAnalysis": "Kablerne beskrives som neutrale, afbalancerede, varme, rummelige og klare med tydeligere diskant og en medrivende gengivelse.",
+     "simpleTitle": "Varm, rummelig og afbalanceret lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "38499d37-dfc6-4a6f-b280-20575e5a0c3b"
+     "key": "warm-spacious-balanced-sound",
+     "groupId": "45f0615b-e179-4384-97fe-ecd0a7dda6a2"
     },
-    "well-made and dependable cable": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver kablet som solidt, pænt udført og pålideligt, mens sikre forbindelser også fremhæves som en styrke.",
-     "simpleTitle": "Velbygget og pålideligt kabel",
+    "solid construction and secure connections": {
+     "sentimentAnalysis": "Anmelderne opfatter gennemgående kablet som solidt, pænt udført, pålideligt og med sikre forbindelser.",
+     "simpleTitle": "Solid konstruktion og sikre forbindelser",
      "bias": "positive",
-     "key": "build",
-     "groupId": "b34a133d-1df6-462f-b8fc-d75daa9a47a4"
+     "key": "solid-secure-construction",
+     "groupId": "01fe72dd-573a-4e57-960d-679852392fdc"
     },
     "good value for the price": {
-     "sentimentAnalysis": "Anmeldelserne vurderer kablet som pengene værd, prisvenligt og tilfredsstillende i forhold til den leverede ydelse.",
+     "sentimentAnalysis": "Kablet anses for pengene værd og overkommeligt, med en ydelse der retfærdiggør prisen.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "cae82411-b919-4fbe-ad70-61aa9ae7bedc"
+     "key": "good-value",
+     "groupId": "eca6813c-59e3-4858-b898-cffe15763b39"
     },
-    "plug appearance does not match the images": {
-     "sentimentAnalysis": "Begge anmeldelser kritiserer de mørke plastikstik, fordi hjemmeside og emballage viser lysere grønmetallic stik, hvilket får produktet til at se mindre attraktivt ud end forventet.",
-     "simpleTitle": "Stikkenes udseende matcher ikke billederne",
+    "plug appearance does not match the product images": {
+     "sentimentAnalysis": "De faktiske mørke plastikhætter skuffer, fordi website og emballage viser lyse grønmetallic-stik.",
+     "simpleTitle": "Stikkenes udseende matcher ikke produktbillederne",
      "bias": "negative",
-     "key": "appearance",
-     "groupId": "1ca5b4e7-3d62-47b8-b748-12fab0956936"
+     "key": "misleading-plug-appearance",
+     "groupId": "a3381891-6b90-41ab-9684-d3ef12c2c6a4"
     }
    },
    "grouping": {
-    "b34a133d-1df6-462f-b8fc-d75daa9a47a4": {
+    "01fe72dd-573a-4e57-960d-679852392fdc": {
      "title": "Byggekvalitet",
-     "id": "b34a133d-1df6-462f-b8fc-d75daa9a47a4",
+     "id": "01fe72dd-573a-4e57-960d-679852392fdc",
      "references": [
+      "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "17ac1969-338b-4021-ba0e-16fe147aa15f",
       "d4426b3c-8a8d-47b3-aa72-a17a64bc39a2",
       "1ddb52e1-1662-4a13-ab60-b082974a0e26",
-      "8c81cc3a-2c9f-49c5-9eaf-e5c4269c2972",
       "44f8e460-5208-4100-9585-b54177985171",
-      "dd6ea5cd-73b3-48ce-ad03-dff67452eee2",
       "30e85871-9ee0-4c1f-99a3-1108ee5a1b54",
-      "3da9b309-7ba1-4af9-9e75-1c6f3cd900e6",
+      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
       "fed1c471-356d-4c4c-aa3a-8fb7e75d9075",
       "80c79558-bb32-4d4d-b907-85c261f01d51",
-      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
-      "0c153137-40ba-44c5-a88f-ef049fce00b4"
+      "0c153137-40ba-44c5-a88f-ef049fce00b4",
+      "ced5d733-96f5-45cc-9e16-a5390ac89f57",
+      "03521839-084f-4bb2-9d55-926573efb434",
+      "861dd9a8-241c-4937-9aa7-1d6a35170d23"
      ]
     },
-    "38499d37-dfc6-4a6f-b280-20575e5a0c3b": {
+    "45f0615b-e179-4384-97fe-ecd0a7dda6a2": {
      "title": "Lydkvalitet",
-     "id": "38499d37-dfc6-4a6f-b280-20575e5a0c3b",
+     "id": "45f0615b-e179-4384-97fe-ecd0a7dda6a2",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
       "6a7f2690-5e61-491f-ad35-8e2f9f9bad34",
-      "5fa29e30-ba07-428b-a79b-05053376eec5",
       "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
-      "e95be396-9ce8-4439-bfac-4fff280ba1d7",
       "f12075ee-8207-471d-8cb3-8fcf8f8743c0",
       "03521839-084f-4bb2-9d55-926573efb434",
-      "861dd9a8-241c-4937-9aa7-1d6a35170d23"
+      "861dd9a8-241c-4937-9aa7-1d6a35170d23",
+      "e95be396-9ce8-4439-bfac-4fff280ba1d7"
      ]
     },
-    "cae82411-b919-4fbe-ad70-61aa9ae7bedc": {
+    "eca6813c-59e3-4858-b898-cffe15763b39": {
      "title": "Værdi for pengene",
-     "id": "cae82411-b919-4fbe-ad70-61aa9ae7bedc",
+     "id": "eca6813c-59e3-4858-b898-cffe15763b39",
      "references": [
       "7eb882ed-c157-4ad7-ae6e-2d5336cc649e",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
+      "5e16b891-4f12-410c-83b8-fd7e47181158",
       "23c1f521-5dfc-4f66-9689-771bfde147b5",
       "e95be396-9ce8-4439-bfac-4fff280ba1d7"
      ]
     },
-    "1ca5b4e7-3d62-47b8-b748-12fab0956936": {
+    "a3381891-6b90-41ab-9684-d3ef12c2c6a4": {
      "title": "Udseende",
-     "id": "1ca5b4e7-3d62-47b8-b748-12fab0956936",
+     "id": "a3381891-6b90-41ab-9684-d3ef12c2c6a4",
      "references": [
       "69bc3c73-6f68-42b9-ad4d-709ae424e418",
       "cda1577c-4698-4625-8729-7ee1b45499ae"
      ]
     }
    },
-   "rating": 4.82278481012658,
-   "count": 79,
+   "rating": 4.825,
+   "count": 80,
    "reviewCount": 33,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 10,
-    "5": 67
+    "5": 68
    }
   },
   "brandName": "AudioQuest",

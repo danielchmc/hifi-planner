@@ -346,11 +346,12 @@
      "productCode": "AQCARBONCOX2,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -423,11 +424,12 @@
      "productCode": "AQCARBONCOX3,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -438,6 +440,7 @@
     "energySpecifications": {},
     "url": "/audioquest-carbon-coaxial-kabel/aqcarboncox3,0/",
     "canonicalUrl": "/audioquest-carbon-coaxial-kabel/aqcarboncox3,0/",
+    "lowestShippingPriceRaw": 69,
     "addOns": []
    },
    {

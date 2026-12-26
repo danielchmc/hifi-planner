@@ -137,7 +137,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 11,
+     "availableQuantity": 10,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -294,7 +294,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -546,41 +546,56 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQCINNRJE roses bredt som et velbygget og pålideligt kabel, der leverer en klar, varm og slagkraftig lyd med flere detaljer og en strammere bas. Kablet fungerer stabilt efter hensigten, giver god værdi for pengene og egner sig til high-res-streaming og andre lydanvendelser. AudioQuests kvalitet og konstruktion skaber tillid og gør produktet til en stærk anbefaling for en levende og medrivende opgradering.",
+   "summary": "AQCINNRJE betragtes generelt som et vellavet og pålideligt kabel, der leverer en klar, varm og detaljeret lyd med strammere bas og mere åbne diskanttoner. Kablet udfører sin funktion pålideligt og vurderes som et godt køb uden behov for en dyrere opgradering. Flere anmeldelser nævner en øjeblikkeligt hørbar eller tydelig forbedring, som giver en mere slagkraftig, rummelig og medrivende gengivelse.",
    "headlines": {
-    "strong AudioQuest quality and value": {
-     "sentimentAnalysis": "AudioQuest-brandet, byggekvaliteten og prisen vurderes meget positivt, og en dyrere opgradering virker ikke nødvendig.",
-     "simpleTitle": "Høj AudioQuest-kvalitet og god værdi",
+    "reliable construction and performance": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som solidt, veludført og pålideligt i daglig brug.",
+     "simpleTitle": "Pålidelig konstruktion og ydeevne",
      "bias": "positive",
-     "key": "quality-value",
-     "groupId": "d8acc965-a45a-47aa-846f-41c7e90c3c60"
+     "key": "reliable-construction-performance",
+     "groupId": "345df615-cf49-4948-8e32-8dc57e066746"
     },
-    "reliable cable that works as intended": {
-     "sentimentAnalysis": "Kablet beskrives konsekvent som solidt, funktionelt og pålideligt i daglig brug.",
-     "simpleTitle": "Pålideligt kabel, der fungerer som det skal",
-     "bias": "positive",
-     "key": "reliable-function",
-     "groupId": "0755c3c2-967d-4e30-8be2-99debc1603d5"
-    },
-    "clearer sound with brighter highs and tighter bass": {
-     "sentimentAnalysis": "Kablet forbindes med en klarere, varmere og mere detaljeret gengivelse samt lysere top og strammere bas.",
-     "simpleTitle": "Klarere lyd med lysere top og strammere bas",
-     "bias": "positive",
-     "key": "clearer-tighter-sound",
-     "groupId": "84017a14-ee5a-4b0e-8aa6-b9d7ac6511c0"
-    },
-    "audible improvement for high-resolution audio": {
-     "sentimentAnalysis": "Kablet beskrives som en umiddelbart hørbar forbedring, især i high-res-streamingsystemer.",
-     "simpleTitle": "Hørbar forbedring til high-res-lyd",
+    "audible improvement to the presentation": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som mere tydelig i rummet, forbedret ved high-res-streaming og straks hørbart bedre.",
+     "simpleTitle": "Hørbar forbedring af gengivelsen",
      "bias": "positive",
      "key": "audible-improvement",
-     "groupId": "84017a14-ee5a-4b0e-8aa6-b9d7ac6511c0"
+     "groupId": "5cf25dd5-1254-4f15-8f1b-a19833d55af2"
+    },
+    "clearer, tighter and more detailed sound": {
+     "sentimentAnalysis": "Kablet roses for tydeligere detaljer, lysere diskant, varmere klang og strammere bas.",
+     "simpleTitle": "Klarere, strammere og mere detaljeret lyd",
+     "bias": "positive",
+     "key": "clearer-tighter-detailed-sound",
+     "groupId": "5cf25dd5-1254-4f15-8f1b-a19833d55af2"
+    },
+    "strong value without needing a pricier cable": {
+     "sentimentAnalysis": "Kablet vurderes til at være pengene værd, da kvalitet og ydeevne gør et dyrere alternativ overflødigt.",
+     "simpleTitle": "God værdi uden behov for et dyrere kabel",
+     "bias": "positive",
+     "key": "value-without-upgrade",
+     "groupId": "345df615-cf49-4948-8e32-8dc57e066746"
     }
    },
    "grouping": {
-    "84017a14-ee5a-4b0e-8aa6-b9d7ac6511c0": {
+    "345df615-cf49-4948-8e32-8dc57e066746": {
+     "title": "Byggekvalitet og pålidelighed",
+     "id": "345df615-cf49-4948-8e32-8dc57e066746",
+     "references": [
+      "674b2840-21e4-454c-9833-1bd53833860d",
+      "698df432-e842-4ba8-9728-27e27fb390eb",
+      "ad7e6c8a-1829-4816-a66b-22437381da81",
+      "82af36ca-aaba-4655-8818-97fe56aca1b1",
+      "194eb34e-eaa7-449b-b94e-2f69f928dc36",
+      "c598f6e4-9be2-4fbb-8084-7410f5f1c4db",
+      "671d351d-fe5d-46ae-9cf9-b3177603f96e",
+      "0c82cdcd-5f88-4452-9268-97af1715d782",
+      "1d9e9c01-23eb-417c-9f6f-18a80555720b"
+     ]
+    },
+    "5cf25dd5-1254-4f15-8f1b-a19833d55af2": {
      "title": "Lydkvalitet",
-     "id": "84017a14-ee5a-4b0e-8aa6-b9d7ac6511c0",
+     "id": "5cf25dd5-1254-4f15-8f1b-a19833d55af2",
      "references": [
       "9a42494e-800c-4605-8c94-f006f1ab4846",
       "03cd8798-c970-4a80-be05-51c820d742bf",
@@ -588,29 +603,6 @@
       "6cee61a2-cf38-43fa-aee6-6e4af5ceed02",
       "529e6387-5412-4f11-b575-2b637478d490",
       "49d91f52-c40b-4f3a-a275-253eee4af535"
-     ]
-    },
-    "d8acc965-a45a-47aa-846f-41c7e90c3c60": {
-     "title": "Byggekvalitet og værdi",
-     "id": "d8acc965-a45a-47aa-846f-41c7e90c3c60",
-     "references": [
-      "674b2840-21e4-454c-9833-1bd53833860d",
-      "698df432-e842-4ba8-9728-27e27fb390eb",
-      "ad7e6c8a-1829-4816-a66b-22437381da81",
-      "82af36ca-aaba-4655-8818-97fe56aca1b1",
-      "2a8aa5e2-5f2a-43dd-a0ce-6965feec20d5",
-      "1d9e9c01-23eb-417c-9f6f-18a80555720b"
-     ]
-    },
-    "0755c3c2-967d-4e30-8be2-99debc1603d5": {
-     "title": "Funktionalitet og pålidelighed",
-     "id": "0755c3c2-967d-4e30-8be2-99debc1603d5",
-     "references": [
-      "9a42494e-800c-4605-8c94-f006f1ab4846",
-      "194eb34e-eaa7-449b-b94e-2f69f928dc36",
-      "c598f6e4-9be2-4fbb-8084-7410f5f1c4db",
-      "671d351d-fe5d-46ae-9cf9-b3177603f96e",
-      "0c82cdcd-5f88-4452-9268-97af1715d782"
      ]
     }
    },

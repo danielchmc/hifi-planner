@@ -147,7 +147,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 21,
+     "availableQuantity": 19,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -301,12 +301,11 @@
      "productCode": "AQCINNOPT3,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -634,32 +633,31 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQCINNOPT leverer en varm, klar og detaljeret lydforbedring, som får CD'er til at virke mere medrivende og nuancerede. Kablet giver en mere dynamisk og raffineret gengivelse og kan få en velkendt CD-afspiller til at lyde markant bedre. Den stærke værdi for pengene og den fremragende kvalitet fuldender den begejstrede vurdering.",
+   "summary": "AQCINNOPT giver en klar, detaljeret og medrivende opgradering af cd-afspilningen. Musikken får en varmere, mere raffineret og dynamisk gengivelse med tydeligt flere detaljer og indtrykket af en bedre cd-afspiller. Den stærke værdi for pengene og den fremragende kabelkvalitet gør forbedringen særligt overbevisende.",
    "headlines": {
-    "clear and detailed sound": {
-     "sentimentAnalysis": "Kablet gør gengivelsen klarere og afslører markant flere musikalske detaljer.",
-     "simpleTitle": "Klar og detaljeret lyd",
+    "noticeable upgrade to CD playback": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som en tydelig forbedring i forhold til standardkabler, der får cd'er til at lyde smukkere og giver indtryk af bedre kildeudstyr.",
+     "simpleTitle": "Mærkbar opgradering af cd-afspilningen",
      "bias": "positive",
-     "key": "clear-detailed-sound",
-     "groupId": "1600ad90-2055-46f4-9b7c-27b6f0d020e8"
+     "key": "cd-upgrade",
+     "groupId": "9ddeb341-a5a4-4617-a8fe-6c91880b7e8f"
     },
-    "noticeable CD playback upgrade": {
-     "sentimentAnalysis": "CD'er lyder mærkbart bedre, og forbedringen er så tydelig, at den kan minde om en bedre afspiller.",
-     "simpleTitle": "Mærkbar forbedring af CD-gengivelsen",
+    "clearer and more detailed sound": {
+     "sentimentAnalysis": "Kablet roses for klarere gengivelse og markant flere hørbare musikalske detaljer.",
+     "simpleTitle": "Klarere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "cd-playback-upgrade",
-     "groupId": "1600ad90-2055-46f4-9b7c-27b6f0d020e8"
+     "key": "sound-detail",
+     "groupId": "9ddeb341-a5a4-4617-a8fe-6c91880b7e8f"
     }
    },
    "grouping": {
-    "1600ad90-2055-46f4-9b7c-27b6f0d020e8": {
+    "9ddeb341-a5a4-4617-a8fe-6c91880b7e8f": {
      "title": "Lydkvalitet",
-     "id": "1600ad90-2055-46f4-9b7c-27b6f0d020e8",
+     "id": "9ddeb341-a5a4-4617-a8fe-6c91880b7e8f",
      "references": [
       "3314fffb-2b8c-438a-90ee-806ef6f992bb",
       "a00d4acb-9f27-42a6-808e-409a6ea5280a",
       "19eaaca2-2fdb-4063-a104-9ef871e97c4c",
-      "07caca52-7cf0-49fa-b64a-17b1d094b5ae",
       "46c75b5b-f321-438c-bb59-6e0b03f512b8"
      ]
     }

@@ -249,7 +249,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 8,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -327,7 +327,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 5,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -401,8 +401,8 @@
      "productCode": "AQCARBON48HDMI2,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
      "inventoryStatusType": "notInStockAtpDate"
@@ -478,12 +478,11 @@
      "productCode": "AQCARBON48HDMI3,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -502,54 +501,55 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQCarbon48HDMI roses bredt for at levere en klarere, mere detaljeret og medrivende lyd- og billedoplevelse, især i avancerede 4K-systemer. Kablet vurderes som flot fremstillet og som en værdifuld opgradering, når det tilsluttede udstyr kan afsløre forbedringen, selv om den høje pris og den stive konstruktion ikke passer til alle. AQCarbon48HDMI giver varm, slagkraftig lyd og et synligt skarpere billede, så opgraderingen føles virkelig værdifuld i kompetente systemer.",
+   "summary": "AQ Carbon 48 roses bredt som et førsteklasses HDMI-kabel, der giver mere levende og detaljeret lyd og billedgengivelse, især i high-end-systemer og sammen med kompetent 4K-udstyr. Byggekvalitet og finish er fremragende, men kablet er dyrt og kan være stift eller sidde usikkert i visse opsætninger. Kablet vurderes som en værdifuld opgradering, når det øvrige udstyr kan synliggøre fordelene.",
    "headlines": {
-    "clearer, more detailed sound and picture": {
-     "sentimentAnalysis": "Anmeldelserne beskriver hørbare og synlige forbedringer, herunder flere detaljer og en stærkere helhedsoplevelse.",
-     "simpleTitle": "Klarere og mere detaljeret lyd og billede",
+    "clearer, more powerful sound and picture": {
+     "sentimentAnalysis": "Kablet forbindes gentagne gange med hørbare og synlige forbedringer samt en større og mere omsluttende gengivelse.",
+     "simpleTitle": "Klarere og kraftigere lyd og billede",
      "bias": "positive",
-     "key": "audio_video",
-     "groupId": "0ccebbd5-49fc-4192-baa3-8a462bf7e472"
+     "key": "performance",
+     "groupId": "424202bb-e624-4198-be54-e97a084f790a"
     },
     "good value despite the premium price": {
-     "sentimentAnalysis": "Selv om kablet er dyrt, vurderer flere anmeldelser, at resultaterne og kvaliteten prisen berettiger.",
-     "simpleTitle": "God værdi trods den høje pris",
+     "sentimentAnalysis": "Trods den høje pris føles kablet berettiget for købere, der søger kvalitet, på grund af de synlige og hørbare resultater.",
+     "simpleTitle": "God værdi trods premiumprisen",
      "bias": "positive",
-     "key": "price_value",
-     "groupId": "5ac9dee0-6f55-4e3b-848c-99285cb09a94"
+     "key": "value",
+     "groupId": "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc"
     },
-    "best results in capable high-end systems": {
-     "sentimentAnalysis": "Forbedringen er tydeligst, når det øvrige udstyr er avanceret nok til at afsløre kablets fordele.",
-     "simpleTitle": "Bedste resultater i kompetente high-end-systemer",
+    "best results with revealing equipment": {
+     "sentimentAnalysis": "De største forbedringer ses i high-end- eller nyere 4K-systemer, mens mindre kompetent udstyr kun viser små forskelle.",
+     "simpleTitle": "Bedste resultater med kompetent udstyr",
      "bias": "positive",
-     "key": "audio_video",
-     "groupId": "0ccebbd5-49fc-4192-baa3-8a462bf7e472"
+     "key": "performance",
+     "groupId": "424202bb-e624-4198-be54-e97a084f790a"
     },
-    "premium construction and finish": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som førsteklasses og flot udført.",
-     "simpleTitle": "Førsteklasses konstruktion og finish",
+    "premium finish and construction": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en kabel med førsteklasses konstruktion og flot finish.",
+     "simpleTitle": "Førsteklasses finish og konstruktion",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "91392f66-bea4-4f06-81b1-999211cddbcc"
+     "key": "build",
+     "groupId": "8e530b9a-b07b-42dd-8d2a-14afbfb1362c"
     }
    },
    "grouping": {
-    "0ccebbd5-49fc-4192-baa3-8a462bf7e472": {
+    "424202bb-e624-4198-be54-e97a084f790a": {
      "title": "Lyd- og billedkvalitet",
-     "id": "0ccebbd5-49fc-4192-baa3-8a462bf7e472",
+     "id": "424202bb-e624-4198-be54-e97a084f790a",
      "references": [
       "baaed9e8-1b37-439a-a620-b0284d77074a",
       "e862afcc-662e-4175-bff3-ff1720fb110a",
+      "cd57a536-8793-4044-a28b-36e90cba290a",
+      "3c8bfa44-19eb-4872-8e0e-95321317da98",
+      "7bd5cec7-0943-4796-acc9-b37da3e1c478",
       "42635ea8-d920-452f-afea-e6f224d736de",
-      "9628574b-4564-4530-a71e-b20bfe0fbe7c",
       "65aaf2be-17ea-463f-8bf1-585be0783d13",
-      "8cdad242-854d-4794-987f-0352dd46f726",
-      "7bd5cec7-0943-4796-acc9-b37da3e1c478"
+      "8cdad242-854d-4794-987f-0352dd46f726"
      ]
     },
-    "5ac9dee0-6f55-4e3b-848c-99285cb09a94": {
+    "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc": {
      "title": "Pris og værdi",
-     "id": "5ac9dee0-6f55-4e3b-848c-99285cb09a94",
+     "id": "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc",
      "references": [
       "c3a6b3c6-fc49-4100-9111-74486e62da50",
       "cd57a536-8793-4044-a28b-36e90cba290a",
@@ -557,9 +557,9 @@
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     },
-    "91392f66-bea4-4f06-81b1-999211cddbcc": {
+    "8e530b9a-b07b-42dd-8d2a-14afbfb1362c": {
      "title": "Byggekvalitet",
-     "id": "91392f66-bea4-4f06-81b1-999211cddbcc",
+     "id": "8e530b9a-b07b-42dd-8d2a-14afbfb1362c",
      "references": [
       "7e95c6a3-afd8-4261-82bc-4e2f1150db64",
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"

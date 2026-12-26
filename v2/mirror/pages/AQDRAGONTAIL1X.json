@@ -21,7 +21,7 @@
    "1121103b-08f9-4dbb-9edd-24a237cbc8a7",
    "294ae61b-e30a-46f9-aa68-097c6dfe2dd3"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 52800,
@@ -30,8 +30,8 @@
   "brandPage": "/marker/audioquest/",
   "recommendedProducts": {
    "productCodes": [
-    "AQDRAGONFLYC",
-    "AQJITTERBUG1X"
+    "AQJITTERBUG1X",
+    "AQDRAGONFLYC"
    ],
    "isOutlet": "false"
   },
@@ -121,12 +121,11 @@
      "productCode": "AQDRAGONTAIL1"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {

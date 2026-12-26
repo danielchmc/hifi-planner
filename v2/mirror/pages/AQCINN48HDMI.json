@@ -253,7 +253,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 18,
+     "availableQuantity": 17,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -331,7 +331,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 24,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -409,7 +409,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 9,
+     "availableQuantity": 28,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -584,72 +584,59 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQCINN48HDMI giver en markant forbedring af billede og lyd med skarpere billeder, dybere farver, renere detaljer, kontant bas og mere dynamisk lyd. HDMI 2.1-funktioner, ARC/eARC-understøttelse og stabil signaloverførsel gør kablet velegnet til krævende hjemmebiograf- og gamingopsætninger. Den førsteklasses konstruktion virker overbevisende, men kablet er bemærkelsesværdigt stift, og den høje pris deler vurderingerne af værdien.",
+   "summary": "AQCINN48HDMI leverer et klart og skarpt billede samt renere og mere dynamisk lyd med varme detaljer, punchy bas og en medrivende opgradering i forhold til standardkabler. Stabil drift, solid konstruktion og bred HDMI 2.1-kompatibilitet gør kablet særligt velegnet til krævende hjemmebio-, gaming- og eARC-opsætninger. De største forbehold er den høje pris og den meget stive konstruktion, som kan gøre installation vanskelig.",
    "headlines": {
-    "sharper images and richer colours": {
-     "sentimentAnalysis": "Kablet roses gentagne gange for skarpere og renere billeder med dybere farver og en synligt forbedret billedkvalitet.",
-     "simpleTitle": "Skarpere billeder og dybere farver",
+    "cleaner, more dynamic sound with stronger bass": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående en renere, mere detaljeret og mere dynamisk lyd med dybere bas og forbedret eARC-ydeevne.",
+     "simpleTitle": "Renere og mere dynamisk lyd med kraftigere bas",
      "bias": "positive",
-     "key": "picture-quality",
-     "groupId": "15b72fc6-a0ee-4d22-8be0-d21286a99cb5"
+     "key": "sound-improvement",
+     "groupId": "a20c52a2-b003-436f-8f1e-4d89241ae744"
     },
-    "cleaner, deeper and more dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver renere lyd, kraftigere bas, større dynamik og en tydelig forbedring i forhold til billigere eller almindelige kabler.",
-     "simpleTitle": "Renere, dybere og mere dynamisk lyd",
+    "sharper picture with deeper, richer colors": {
+     "sentimentAnalysis": "Anmeldelserne beskriver et synligt skarpere og klarere billede med større farvedybde end tidligere kabler eller standardkabler.",
+     "simpleTitle": "Skarpere billede med dybere og fyldigere farver",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "18d1a6ef-8b25-46a5-8b46-51bf69698721"
+     "key": "picture-sharpness",
+     "groupId": "5d99bc95-0f9b-4419-9e1d-346126afc457"
     },
-    "stiff and difficult to route": {
-     "sentimentAnalysis": "Den gennemgående kritik handler om den meget stive konstruktion, som gør bøjning, installation og skjult kabelføring vanskelig.",
-     "simpleTitle": "Stift og svært at føre",
+    "stiff cable is difficult to bend and hide": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver den usædvanlige stivhed som den største praktiske ulempe, fordi skarpe bøjninger og kabelføring bliver vanskelige.",
+     "simpleTitle": "Stift kabel er svært at bøje og skjule",
      "bias": "negative",
-     "key": "cable-flexibility",
-     "groupId": "05c7350a-2158-4a0f-aad3-836c2881fce6"
+     "key": "stiff-design",
+     "groupId": "174fcd8e-82c4-4666-a13d-525f9ca54e5a"
     },
-    "high price, but worthwhile performance": {
-     "sentimentAnalysis": "Flere anmeldelser accepterer merprisen på grund af kablets ydeevne, kvalitet eller samlede resultater.",
-     "simpleTitle": "Høj pris, men pengene værd",
-     "bias": "positive",
-     "key": "price-value",
-     "groupId": "d1a66171-cd06-43e5-8c49-70a87f32aca9"
-    },
-    "full HDMI 2.1 and ARC/eARC support": {
-     "sentimentAnalysis": "Kablet værdsættes for bred moderne HDMI-kompatibilitet, herunder HDMI 2.1-funktioner og pålidelig ARC/eARC-brug.",
-     "simpleTitle": "Fuld HDMI 2.1- og ARC/eARC-understøttelse",
-     "bias": "positive",
-     "key": "hdmi-features",
-     "groupId": "b3a660cf-ff79-41c1-85e8-8757eb8e286d"
-    },
-    "the premium price is not always justified": {
-     "sentimentAnalysis": "Nogle anmeldelser opfatter kablet som dyrt og stiller spørgsmål ved, om digital signalydelse kræver så stor en merpris.",
-     "simpleTitle": "Merprisen er ikke altid berettiget",
+    "premium price is difficult to justify": {
+     "sentimentAnalysis": "Flere anmeldelser opfatter kablet som dyrt, og nogle tvivler på, om ydelsen retfærdiggør merprisen i forhold til billigere digitale kabler.",
+     "simpleTitle": "Premiumprisen er svær at retfærdiggøre",
      "bias": "negative",
-     "key": "price-value",
-     "groupId": "d1a66171-cd06-43e5-8c49-70a87f32aca9"
+     "key": "high-price",
+     "groupId": "f5ea41aa-0d1a-4243-9e48-f8538eaef936"
     }
    },
    "grouping": {
-    "15b72fc6-a0ee-4d22-8be0-d21286a99cb5": {
+    "5d99bc95-0f9b-4419-9e1d-346126afc457": {
      "title": "Billedkvalitet",
-     "id": "15b72fc6-a0ee-4d22-8be0-d21286a99cb5",
+     "id": "5d99bc95-0f9b-4419-9e1d-346126afc457",
      "references": [
       "f5926654-0230-4a8d-9b9b-bf2c937403f6",
       "69b50f09-5db8-4f8a-a387-1bf952d127a6",
+      "eb01d27a-acfc-4145-9ac7-6426abbcd838",
       "a62739b0-d9b2-4feb-9f44-c1d2ddc31574",
       "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
       "ad4251d7-7249-4dd6-905d-4c48dadc9f5f",
       "203ab4fe-e66e-4f91-b6e2-db0cb9b9c6bd",
       "10ec694e-15eb-4771-b4de-61c3e8758ddd",
       "981b49aa-52e5-4795-b048-afa4f86711d0",
-      "32eb8392-c671-4404-83ca-985b2d756f0b",
       "9da9d38c-542a-4025-97e0-efdd9744e6b0",
-      "b7d01aac-89d1-4363-8d81-306b81aadfeb"
+      "b7d01aac-89d1-4363-8d81-306b81aadfeb",
+      "32eb8392-c671-4404-83ca-985b2d756f0b"
      ]
     },
-    "18d1a6ef-8b25-46a5-8b46-51bf69698721": {
+    "a20c52a2-b003-436f-8f1e-4d89241ae744": {
      "title": "Lydkvalitet",
-     "id": "18d1a6ef-8b25-46a5-8b46-51bf69698721",
+     "id": "a20c52a2-b003-436f-8f1e-4d89241ae744",
      "references": [
       "f5926654-0230-4a8d-9b9b-bf2c937403f6",
       "a62739b0-d9b2-4feb-9f44-c1d2ddc31574",
@@ -664,23 +651,11 @@
       "b7d01aac-89d1-4363-8d81-306b81aadfeb"
      ]
     },
-    "05c7350a-2158-4a0f-aad3-836c2881fce6": {
-     "title": "Kablets fleksibilitet",
-     "id": "05c7350a-2158-4a0f-aad3-836c2881fce6",
-     "references": [
-      "75c3f26d-b4e0-4ebf-a0f5-b3c596b102a8",
-      "83bceff0-ec2b-4e99-acca-4ed2c3697b9b",
-      "f5926654-0230-4a8d-9b9b-bf2c937403f6",
-      "a88f7778-cd51-45c4-84c2-1dcbb8364662",
-      "a11aa77f-5eb8-45cc-9bf7-a483238503c3",
-      "2bd3f4b7-e091-4f42-838d-3a526988cf85",
-      "1c39a0e8-7363-43c0-98ef-8ee72faba6b2"
-     ]
-    },
-    "d1a66171-cd06-43e5-8c49-70a87f32aca9": {
+    "f5ea41aa-0d1a-4243-9e48-f8538eaef936": {
      "title": "Pris og værdi",
-     "id": "d1a66171-cd06-43e5-8c49-70a87f32aca9",
+     "id": "f5ea41aa-0d1a-4243-9e48-f8538eaef936",
      "references": [
+      "c7e64063-cb1d-4256-ad58-eb2d7c801c93",
       "702bcf20-d502-48a6-94ae-b59367687be7",
       "2bd3f4b7-e091-4f42-838d-3a526988cf85",
       "1c39a0e8-7363-43c0-98ef-8ee72faba6b2",
@@ -690,14 +665,17 @@
       "ed46a95e-ea39-46ea-97fc-dbd4eacc48c9"
      ]
     },
-    "b3a660cf-ff79-41c1-85e8-8757eb8e286d": {
-     "title": "HDMI-funktioner og kompatibilitet",
-     "id": "b3a660cf-ff79-41c1-85e8-8757eb8e286d",
+    "174fcd8e-82c4-4666-a13d-525f9ca54e5a": {
+     "title": "Kablets fleksibilitet",
+     "id": "174fcd8e-82c4-4666-a13d-525f9ca54e5a",
      "references": [
-      "0b8bead3-41d0-464d-88be-dd4d1d3d8a62",
-      "c07ab382-3957-4b1e-b544-6623b5d2acfb",
+      "75c3f26d-b4e0-4ebf-a0f5-b3c596b102a8",
+      "83bceff0-ec2b-4e99-acca-4ed2c3697b9b",
+      "f5926654-0230-4a8d-9b9b-bf2c937403f6",
+      "a88f7778-cd51-45c4-84c2-1dcbb8364662",
+      "a11aa77f-5eb8-45cc-9bf7-a483238503c3",
       "2bd3f4b7-e091-4f42-838d-3a526988cf85",
-      "063dbd9b-2af7-461f-b164-4a3094a446b9"
+      "1c39a0e8-7363-43c0-98ef-8ee72faba6b2"
      ]
     }
    },

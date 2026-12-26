@@ -137,8 +137,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 10,
+     "numberOfStoresExperience": 2,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -236,7 +236,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 3,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -330,12 +330,11 @@
      "productCode": "AQGGBKHOLE225"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -428,11 +427,11 @@
      "productCode": "AQGGBKHOLE300"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager torsdag den 31. december",
+     "deliveryDate": "2026-12-31T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -569,52 +568,36 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Jordkablet opfattes som en førsteklasses, godt afskærmet opgradering, der hjælper med at holde pladespillersystemer fri for støj. Korrekt jordforbindelse og stjerneforbundet kabling fremhæves som vigtigt for det bedste resultat. Kundeservice og installation i hjemmet beskrives også som fremragende, hvilket giver en tryg og problemfri oplevelse.",
+   "summary": "AQGGBKHOLE beskrives som et førsteklasses, godt afskærmet jordkabel, der hjælper med at holde pladespillersystemer fri for støj. Køberne fremhæver også fremragende hjælp, fra betjeningen i butikken til tilslutningen derhjemme. Den højere pris anses som rimelig på grund af kvaliteten og afskærmningen, hvilket gør kablet til et sikkert valg til krævende vinylanlæg.",
    "headlines": {
-    "high-quality, well-shielded cable": {
-     "sentimentAnalysis": "Kablet roses for at være førsteklasses, godt afskærmet og generelt fremragende.",
-     "simpleTitle": "Førsteklasses, godt afskærmet kabel",
+    "well-shielded construction helps reduce noise": {
+     "sentimentAnalysis": "Kablet roses for kvalitet og afskærmning, som forbindes med mere støjsvag drift af pladespilleren.",
+     "simpleTitle": "God afskærmning hjælper med at reducere støj",
      "bias": "positive",
-     "key": "cable-quality",
-     "groupId": "33ce94d5-b1ff-4c6a-b057-835de3e926ec"
+     "key": "grounding-cable",
+     "groupId": "1d1961f4-e840-4f9c-a72a-12ae02e88969"
     },
-    "correct grounding helps prevent noise": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver, at ordentlig jording og passende kabling er vigtigt for at undgå brum og støj.",
-     "simpleTitle": "Korrekt jording hjælper med at forhindre støj",
+    "helpful support from purchase to home connection": {
+     "sentimentAnalysis": "Kundeservicen beskrives som fantastisk, inklusive hjælp i butikken og ved tilslutning af udstyret derhjemme.",
+     "simpleTitle": "God hjælp fra køb til tilslutning derhjemme",
      "bias": "positive",
-     "key": "grounding",
-     "groupId": "f4e69f85-a92f-442f-a378-26938f4ea62d"
-    },
-    "excellent service and home installation": {
-     "sentimentAnalysis": "Købsoplevelsen, hjælpen og tilslutningen i hjemmet beskrives som fantastisk.",
-     "simpleTitle": "Fremragende service og installation i hjemmet",
-     "bias": "positive",
-     "key": "service-installation",
-     "groupId": "a669832d-1bf6-4ea6-8d22-c9aa616a1d4f"
+     "key": "customer-service",
+     "groupId": "5daea057-b2ab-4dc1-9cc5-11b912a569f4"
     }
    },
    "grouping": {
-    "33ce94d5-b1ff-4c6a-b057-835de3e926ec": {
-     "title": "Kabelkvalitet",
-     "id": "33ce94d5-b1ff-4c6a-b057-835de3e926ec",
+    "1d1961f4-e840-4f9c-a72a-12ae02e88969": {
+     "title": "Jordkablets kvalitet",
+     "id": "1d1961f4-e840-4f9c-a72a-12ae02e88969",
      "references": [
       "b4d91df6-ca41-4e92-97c5-e2b930795f9c",
-      "562789f7-be80-4d98-85c2-c36d14ed3e82",
-      "e82f77b5-37f0-4c97-bdd5-24832561ecf2",
-      "0db74255-cf02-4f7c-80d0-d690dcff29b5"
-     ]
-    },
-    "f4e69f85-a92f-442f-a378-26938f4ea62d": {
-     "title": "Jording",
-     "id": "f4e69f85-a92f-442f-a378-26938f4ea62d",
-     "references": [
       "562789f7-be80-4d98-85c2-c36d14ed3e82",
       "e82f77b5-37f0-4c97-bdd5-24832561ecf2"
      ]
     },
-    "a669832d-1bf6-4ea6-8d22-c9aa616a1d4f": {
-     "title": "Service og installation",
-     "id": "a669832d-1bf6-4ea6-8d22-c9aa616a1d4f",
+    "5daea057-b2ab-4dc1-9cc5-11b912a569f4": {
+     "title": "Kundeservice og installation",
+     "id": "5daea057-b2ab-4dc1-9cc5-11b912a569f4",
      "references": [
       "9228d439-352b-4ca1-910c-d57bead6a6b6",
       "b61ade23-8265-4171-b00d-44b476c4ab64"
