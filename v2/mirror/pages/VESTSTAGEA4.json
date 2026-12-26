@@ -192,14 +192,29 @@
     "productCode": "VESTSTAGEA4BK",
     "ean": "5706957018932",
     "priceDetails": {
-     "priceValueId": 951044,
-     "price": 2699,
-     "priceFormatted": "2.699,-",
+     "priceValueId": 1359039,
+     "price": 1999,
+     "priceFormatted": "1.999,-",
+     "priceBefore": 2699,
+     "priceBeforeFormatted": "2.699,-",
+     "priceSavingsFormatted": "700,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 2699
+     "unitPrice": 1999,
+     "unitPriceBefore": 2699
     },
+    "ribbons": [
+     {
+      "text": "Spar 26%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -238,7 +253,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 674,
+     "availableQuantity": 658,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -328,70 +343,64 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "VESTSTAGEA4 roses bredt for varm, fyldig, klar og kraftfuld lyd fra en kompakt bærbar højttaler, især den stærke bas og den imponerende lydstyrke. Den lange batteritid, gode mobilitet, attraktive retrodesign og solide byggekvalitet gør den endnu mere overbevisende. Enkelte anmeldelser nævner dog for kraftig eller dunkel bas, manglende diskantkontrol, lejlighedsvise Bluetooth-problemer og en bærestrop, der kunne være mere robust.",
+   "summary": "VESTSTAGEA4 leverer en bemærkelsesværdigt varm, slagkraftig og detaljeret lyd fra et kompakt monokabinet med dyb bas og imponerende lydstyrke for størrelsen. Batteritid, mobilitet og byggekvalitet får meget ros, og højttaleren fungerer godt både inde, ude og på farten. Bassen kan være for kraftig for nogle, Bluetooth har enkelte begrænsninger, og bærestroppen kunne være mere robust, men lyden er stadig særdeles engagerende og giver stor værdi for pengene.",
    "headlines": {
-    "warm, full and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en fyldig, klar, varm og kraftfuld gengivelse med stærk bas og overbevisende detaljer for en så kompakt monohøjttaler.",
-     "simpleTitle": "Varm, fyldig og kraftfuld lyd",
+    "deep, powerful bass and strong volume": {
+     "sentimentAnalysis": "Anmeldelserne oplever den kompakte højttaler som usædvanligt slagkraftig, dyb og høj med kontrolleret bas og rigelige reserver til udendørs brug og mindre sammenkomster.",
+     "simpleTitle": "Dyb, kraftfuld bas og høj lydstyrke",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "74327c2c-75f6-42f9-9405-c9691469cd2f"
+     "key": "sound_quality",
+     "groupId": "8570969a-3019-4393-a91c-1ad956fc7364"
     },
-    "impressive battery endurance": {
-     "sentimentAnalysis": "Den lange batteritid er en gennemgående styrke, blandt andet med flere dages afspilning ved lav lydstyrke og pålidelig drift under lange sessioner.",
-     "simpleTitle": "Imponerende batteritid",
+    "warm, full and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den varme, fyldige, klare og meget detaljerede gengivelse, især taget det kompakte monoformat i betragtning.",
+     "simpleTitle": "Varm, fyldig og detaljeret lyd",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "8570969a-3019-4393-a91c-1ad956fc7364"
+    },
+    "excellent battery life": {
+     "sentimentAnalysis": "Anmeldelserne roser samstemmende den lange driftstid, herunder afspilning i flere døgn og stærk udholdenhed ved lange lyttesessioner.",
+     "simpleTitle": "Fremragende batteritid",
      "bias": "positive",
      "key": "battery",
-     "groupId": "7986827b-a84e-4d01-bd89-412148bea4b4"
+     "groupId": "7a5aa579-b3c2-4ca8-bebf-50332d6da38f"
     },
-    "easy to move indoors and outdoors": {
-     "sentimentAnalysis": "Mobiliteten roses for fleksibel brug i hjemmet, haven, udendørs og på rejser.",
-     "simpleTitle": "Nem at tage med indenfor og udenfor",
+    "portable, attractive and well built": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter det kompakte, bærbare format, det nostalgiske eller fede design og den solide konstruktion til brug inde og ude.",
+     "simpleTitle": "Bærbar, flot og solidt bygget",
      "bias": "positive",
      "key": "portability",
-     "groupId": "8f5ff075-e786-407f-9e63-e7519d3bf240"
+     "groupId": "2658fa83-a340-4ded-b184-8fed0aab7e6d"
     },
-    "high volume with controlled clarity": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver gentagne gange den overraskende høje lydstyrke i forhold til størrelsen, med nok tryk til udendørs brug og små sammenkomster uden at miste klarheden.",
-     "simpleTitle": "Høj lydstyrke med god klarhed",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "74327c2c-75f6-42f9-9405-c9691469cd2f"
-    },
-    "strong bass can become excessive": {
-     "sentimentAnalysis": "Flere anmeldelser værdsætter den dybe bas, men påpeger, at basreguleringen kan skulle skrues ned, fordi de lave frekvenser kan dominere eller lyde for dæmpede.",
-     "simpleTitle": "Den kraftige bas kan blive for meget",
+    "bass can be too prominent": {
+     "sentimentAnalysis": "Flere anmeldelser oplever bassen som for kraftig eller svær at dæmpe nok, selv om den bageste regulering giver mulighed for justering.",
+     "simpleTitle": "Bassen kan være for dominerende",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "74327c2c-75f6-42f9-9405-c9691469cd2f"
+     "key": "sound_quality",
+     "groupId": "8570969a-3019-4393-a91c-1ad956fc7364"
     },
-    "bluetooth is generally convenient": {
-     "sentimentAnalysis": "Bluetooth beskrives i flere anmeldelser som let at sætte op, pålideligt og med god rækkevidde.",
-     "simpleTitle": "Bluetooth er generelt praktisk",
-     "bias": "positive",
-     "key": "bluetooth",
-     "groupId": "386b086f-fb30-4ec8-a2da-9f2cb27519f9"
+    "bluetooth is generally reliable but not flawless": {
+     "sentimentAnalysis": "Bluetooth-rækkevidde og grundlæggende parring roses i nogle anmeldelser, mens andre nævner kompatibilitetsproblemer eller lejlighedsvise forbindelsesproblemer.",
+     "simpleTitle": "Bluetooth er generelt stabilt, men ikke fejlfrit",
+     "bias": "meh",
+     "key": "connectivity",
+     "groupId": "4e76f2ef-6194-46a6-8125-f866dba2fc57"
     },
-    "carry strap needs stronger hardware": {
-     "sentimentAnalysis": "To anmeldelser peger på bæreløsningen som den største designsvaghed og beskriver en eftergivende eller løsnet strop ved skæv bæring.",
-     "simpleTitle": "Bærestroppen har brug for stærkere beslag",
+    "carry strap could be sturdier": {
+     "sentimentAnalysis": "To anmeldelser peger på bæreløsningen som et svagt punkt med for meget eftergivelighed og tendens til at løsne sig fra beslagene.",
+     "simpleTitle": "Bærestroppen kunne være mere robust",
      "bias": "negative",
      "key": "portability",
-     "groupId": "8f5ff075-e786-407f-9e63-e7519d3bf240"
-    },
-    "bluetooth compatibility can be inconsistent": {
-     "sentimentAnalysis": "To anmeldelser rapporterer forbindelsesproblemer, blandt andet vanskeligheder med at forbinde til en computer og lejlighedsvise problemer med enheder.",
-     "simpleTitle": "Bluetooth-kompatibiliteten kan være ustabil",
-     "bias": "negative",
-     "key": "bluetooth",
-     "groupId": "386b086f-fb30-4ec8-a2da-9f2cb27519f9"
+     "groupId": "2658fa83-a340-4ded-b184-8fed0aab7e6d"
     }
    },
    "grouping": {
-    "74327c2c-75f6-42f9-9405-c9691469cd2f": {
+    "8570969a-3019-4393-a91c-1ad956fc7364": {
      "title": "Lydkvalitet",
-     "id": "74327c2c-75f6-42f9-9405-c9691469cd2f",
+     "id": "8570969a-3019-4393-a91c-1ad956fc7364",
      "references": [
+      "84f75a89-0842-4919-86cb-f0a1543dde02",
       "c41ad2c4-dbfe-43db-8ac5-1a244377406d",
       "18fa998a-2340-4c1f-b760-7041cd123a52",
       "fa564a2f-344b-4226-add7-cdac2142eb9a",
@@ -405,6 +414,7 @@
       "27db5c59-23ee-4bd2-b5c7-c77dafb061e0",
       "e9a4a1da-0d89-4f87-b23a-db6cf2e73e17",
       "c944feed-ae34-434f-af8b-cfe037713003",
+      "f31ac4c7-e932-45d0-a2f6-1451b7f0df47",
       "c709595b-abdb-436a-85da-12bccc9013a2",
       "d3a378ca-1945-4870-a14e-bd9f3f55e05b",
       "d38a0b51-e2d2-4818-babf-20f299d67506",
@@ -424,7 +434,6 @@
       "fd7211d7-e582-4c21-ad8d-41726f38fc62",
       "9401abc2-7a9d-4dc2-997e-1a42770c9af0",
       "6aa67881-3eac-4f5b-ba60-0813c3d3a6c5",
-      "58ed81ea-be9a-49ef-8a46-703727166d0d",
       "e0f602ca-a3c3-43fa-91f0-6917b5c6af84",
       "44de5f0a-87fa-40f4-bb47-1c6195e9a444",
       "05114eba-e731-4ed4-a84f-4f5f39a43c53",
@@ -432,16 +441,15 @@
       "37359f65-8d31-4be7-82df-cdbccd1cc12b"
      ]
     },
-    "8f5ff075-e786-407f-9e63-e7519d3bf240": {
+    "2658fa83-a340-4ded-b184-8fed0aab7e6d": {
      "title": "Mobilitet og design",
-     "id": "8f5ff075-e786-407f-9e63-e7519d3bf240",
+     "id": "2658fa83-a340-4ded-b184-8fed0aab7e6d",
      "references": [
       "18fa998a-2340-4c1f-b760-7041cd123a52",
       "37f8ac9c-52d3-4e0b-a875-e58f03045841",
-      "93e61035-b779-4bb0-b7b1-779de7b6c6fc",
       "7bdd1750-3960-4eda-a48a-a19ec01e04f9",
-      "e9a4a1da-0d89-4f87-b23a-db6cf2e73e17",
-      "fd1824c6-5172-4b43-83ff-31c5a3cd7861",
+      "93e61035-b779-4bb0-b7b1-779de7b6c6fc",
+      "f31ac4c7-e932-45d0-a2f6-1451b7f0df47",
       "f876fc53-7c36-426f-b3ac-8280fbcc58cb",
       "79c7c8cc-07fe-441e-bb81-9a838f4abbd7",
       "f89c8918-051d-4c0b-854d-488790340129",
@@ -450,41 +458,44 @@
       "37359f65-8d31-4be7-82df-cdbccd1cc12b"
      ]
     },
-    "7986827b-a84e-4d01-bd89-412148bea4b4": {
+    "7a5aa579-b3c2-4ca8-bebf-50332d6da38f": {
      "title": "Batteritid",
-     "id": "7986827b-a84e-4d01-bd89-412148bea4b4",
+     "id": "7a5aa579-b3c2-4ca8-bebf-50332d6da38f",
      "references": [
       "c05adf2b-3116-4e0e-8466-aa7331847186",
       "27db5c59-23ee-4bd2-b5c7-c77dafb061e0",
       "c944feed-ae34-434f-af8b-cfe037713003",
       "d15fd2eb-d406-4142-9227-87e7e79bf26a",
       "3e465ddc-bc8a-4185-9809-3960d68052dc",
+      "fd7211d7-e582-4c21-ad8d-41726f38fc62",
       "f89c8918-051d-4c0b-854d-488790340129",
       "05114eba-e731-4ed4-a84f-4f5f39a43c53",
       "9401abc2-7a9d-4dc2-997e-1a42770c9af0"
      ]
     },
-    "386b086f-fb30-4ec8-a2da-9f2cb27519f9": {
-     "title": "Bluetooth-forbindelse",
-     "id": "386b086f-fb30-4ec8-a2da-9f2cb27519f9",
+    "4e76f2ef-6194-46a6-8125-f866dba2fc57": {
+     "title": "Bluetooth og tilslutning",
+     "id": "4e76f2ef-6194-46a6-8125-f866dba2fc57",
      "references": [
       "fa564a2f-344b-4226-add7-cdac2142eb9a",
+      "0c5f0ced-95ed-4139-9149-e8dec6ba68aa",
       "d15fd2eb-d406-4142-9227-87e7e79bf26a",
       "e2953937-b9c1-40fd-a02f-4562792c2cec",
-      "58ed81ea-be9a-49ef-8a46-703727166d0d",
+      "fd7211d7-e582-4c21-ad8d-41726f38fc62",
       "6aa67881-3eac-4f5b-ba60-0813c3d3a6c5",
+      "58ed81ea-be9a-49ef-8a46-703727166d0d",
       "9401abc2-7a9d-4dc2-997e-1a42770c9af0"
      ]
     }
    },
-   "rating": 4.82666666666667,
-   "count": 75,
-   "reviewCount": 51,
+   "rating": 4.81578947368421,
+   "count": 76,
+   "reviewCount": 52,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 2,
-    "4": 6,
+    "4": 7,
     "5": 66
    }
   },

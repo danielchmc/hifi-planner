@@ -21,7 +21,7 @@
    "08298b05-d5e3-4c14-9168-37a13abb47fe",
    "bbefb4de-76b8-430f-8185-f778a77bb310"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 227344,
@@ -120,11 +120,10 @@
         "productCode": "BOLEVELGOX"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Forventes på lager søndag den 10. januar",
+        "deliveryDate": "2027-01-10T00:00:00Z",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "26.980,-",
        "priceRaw": 13490,
@@ -173,8 +172,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 1-2 hverdage",
+    "description": "Forventes på lager søndag den 10. januar",
+    "deliveryDate": "2027-01-10T00:00:00Z",
     "canBuyOnline": true,
     "numberOfStoresExperience": 1
    }
