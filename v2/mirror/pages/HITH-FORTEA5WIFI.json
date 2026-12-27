@@ -22,7 +22,7 @@
    "d588f8c2-0971-4bce-b52d-920753e6b911",
    "91f397b8-48df-471b-9f79-ba42d97e4f40"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 288091,
@@ -177,7 +177,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 148,
+        "availableQuantity": 134,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.499,-",
@@ -200,7 +200,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 186,
+        "availableQuantity": 185,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.499,-",
@@ -223,7 +223,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 120,
+        "availableQuantity": 115,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "6.499,-",
@@ -252,10 +252,11 @@
         "productCode": "HITH231WH"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager tirsdag den 29. december",
-        "deliveryDate": "2026-12-29T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 2-3 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 33,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.998,-",
        "priceRaw": 5998,
@@ -280,24 +281,24 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager tirsdag den 29. december",
-    "deliveryDate": "2026-12-29T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperiencePartly": 16
+    "numberOfStoresExperiencePartly": 17
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.61306532663317,
-   "count": 199,
+   "rating": 4.615,
+   "count": 200,
    "reviewCount": 97,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 16,
     "4": 35,
-    "5": 145
+    "5": 146
    }
   },
   "boxContent": [

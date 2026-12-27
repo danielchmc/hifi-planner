@@ -234,7 +234,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 42,
+     "availableQuantity": 33,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -299,17 +299,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -383,7 +379,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 10,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -445,17 +441,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -529,7 +521,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 35,
+     "availableQuantity": 31,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -585,17 +577,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -616,50 +604,62 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "JBL Tour Pro 3 leverer en varm, fyldig og medrivende lyd med effektiv støjreduktion, behagelig pasform til hverdagsbrug samt en funktionsrig app og etui. Musikgengivelsen får især stor ros, mens batteritid, forbindelse og samtalekvalitet generelt er gode. Der er stadig enkelte problemer med software, touchbetjening og opkald udendørs, og ørepropperne kan sidde mindre sikkert under sport, men helheden føles eksklusiv og stærkt anbefalelsesværdig.",
+   "summary": "JBL Tour Pro 3 leverer en varm, kraftfuld og meget detaljeret lyd med en medrivende gengivelse, effektiv støjreduktion og mange nyttige funktioner. Komfort, alsidige app-indstillinger og det intelligente opladningsetui får bred ros, mens batteritid og forbindelse bidrager til produktets attraktivitet. Pasformen under bevægelse, touch-betjeningen, softwarestabiliteten og opkaldskvaliteten udendørs er de største forbehold.",
    "headlines": {
-    "rich, powerful and immersive sound": {
-     "sentimentAnalysis": "Musikgengivelsen beskrives gentagne gange som fremragende, detaljeret, fyldig og medrivende med kraftig bas og klare diskanttoner.",
-     "simpleTitle": "Fyldig, kraftfuld og medrivende lyd",
+    "comfortable fit for everyday use": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver øretelefonerne som komfortable, sikre og velsiddende til almindelig brug.",
+     "simpleTitle": "Komfortabel pasform til hverdagsbrug",
+     "bias": "positive",
+     "key": "comfort_fit",
+     "groupId": "fe3179f7-4256-48b7-8f5a-04e8f7491027"
+    },
+    "effective noise cancellation": {
+     "sentimentAnalysis": "Støjreduktionen betragtes generelt som effektiv til at lukke omgivende lyde ude.",
+     "simpleTitle": "Effektiv støjreduktion",
+     "bias": "positive",
+     "key": "noise_cancellation",
+     "groupId": "ba9de8fa-fda8-459c-a050-c96b4fa5c502"
+    },
+    "feature-rich app and case": {
+     "sentimentAnalysis": "Appen og det intelligente etui roses for omfattende indstillinger, praktisk betjening og nyttige forbindelsesmuligheder som tv-lyd.",
+     "simpleTitle": "Funktionsrig app og etui",
+     "bias": "positive",
+     "key": "app_controls",
+     "groupId": "bc6553e9-64d6-4e44-900f-4110fa34cd60"
+    },
+    "touch controls need more flexibility": {
+     "sentimentAnalysis": "Touch-betjeningen er til tider besværlig, begrænset tilpasningsbar eller følsom over for utilsigtede tryk, og direkte lydstyrkeregulering mangler.",
+     "simpleTitle": "Touch-betjeningen bør være mere fleksibel",
+     "bias": "negative",
+     "key": "app_controls",
+     "groupId": "bc6553e9-64d6-4e44-900f-4110fa34cd60"
+    },
+    "rich, detailed and powerful sound": {
+     "sentimentAnalysis": "Lyden roses bredt som usædvanligt klar, dynamisk, fyldig og medrivende med kraftig bas og rene diskanttoner.",
+     "simpleTitle": "Fyldig, detaljeret og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd"
+     "groupId": "f4c6bcac-d4a1-49bf-a685-295b49df9e4d"
     },
-    "noise cancellation blocks the outside world": {
-     "sentimentAnalysis": "Støjreduktionen roses bredt for effektivt at dæmpe omgivelserne og tilbyde nyttige lyttetilstande.",
-     "simpleTitle": "Støjreduktionen lukker omverdenen ude",
-     "bias": "positive",
-     "key": "noise-cancellation",
-     "groupId": "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4"
-    },
-    "comfortable fit for everyday listening": {
-     "sentimentAnalysis": "Flere anmeldelser roser ørepropperne for at være behagelige og sidde godt ved normal brug.",
-     "simpleTitle": "Behagelig pasform til hverdagsbrug",
-     "bias": "positive",
-     "key": "comfort-fit",
-     "groupId": "056f6496-dea8-4263-b157-79f9b9c42330"
-    },
-    "app and touch controls need refinement": {
-     "sentimentAnalysis": "Appen og etuiet tilbyder mange funktioner, men der ønskes mere tilpasningsmulig betjening, færre utilsigtede berøringer og softwareforbedringer.",
-     "simpleTitle": "App og touchbetjening trænger til forbedringer",
+    "fit can be unreliable during movement": {
+     "sentimentAnalysis": "Nogle brugere oplever, at øretelefonerne løsner sig eller falder ud under sport eller bevægelse trods forskellige størrelser.",
+     "simpleTitle": "Pasformen kan være usikker under bevægelse",
      "bias": "negative",
-     "key": "app-controls",
-     "groupId": "7babb562-0c50-412c-acc0-92cc88771d8b"
-    },
-    "outdoor calls can trigger problematic adaptive filtering": {
-     "sentimentAnalysis": "Samtaleydeevnen kritiseres for ustabil Bluetooth og adaptiv støjfiltrering, som udendørs kan gøre stemmen svær eller umulig for modtageren at høre.",
-     "simpleTitle": "Opkald udendørs kan udløse problematisk adaptiv filtrering",
-     "bias": "negative",
-     "key": "calls",
-     "groupId": "cf671012-73c4-4446-b881-06f86b95aa48"
+     "key": "comfort_fit",
+     "groupId": "fe3179f7-4256-48b7-8f5a-04e8f7491027"
     }
    },
    "grouping": {
-    "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd": {
+    "f4c6bcac-d4a1-49bf-a685-295b49df9e4d": {
      "title": "Lydkvalitet",
-     "id": "9dfa7bfe-f399-4617-8308-f8ece1e4f0cd",
+     "id": "f4c6bcac-d4a1-49bf-a685-295b49df9e4d",
      "references": [
+      "6fde9e72-4534-4a4f-9c3b-e4d145ab44ee",
+      "d7dbb0ff-f644-43a7-ba9e-6d340b7e1a",
+      "6cfad0ce-04fb-4aeb-a9a5-70d4d6a7a565",
+      "d2cc82ab-4a3b-48f4-8fdb-5a6ee5cc93a1",
       "0fd58661-aa70-4be1-93e8-cdf31763b421",
+      "9df370cb-a63f-408e-aef6-321e0ab7e59f",
       "a62c5f25-1314-40cd-8a09-024f2f8b6c26",
       "cdf80376-12c1-4454-91ca-03fec1643768",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
@@ -670,13 +670,12 @@
       "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
       "892dfff9-3d48-4843-9486-d18b4fbb8886",
       "76b36945-4309-41fa-b7ea-ed63f4aa7c52",
-      "90cf786f-d923-42f9-be25-7954613f6907",
       "ea1ce0c3-3437-4a53-8384-39664fda7009",
       "34446543-ca0e-4523-aa2b-d060dea6e2f3",
-      "27343dcc-ca3b-4515-b81a-e8595508e192",
       "c4ca8dee-e82b-459d-bc8a-908e38ce5d9f",
       "f4dac86c-7a23-4e50-8806-ef335660937f",
       "84f6100d-6339-4b04-85a5-cc32df21b9fc",
+      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
       "83e15f8d-97a2-488c-ac9c-a6a4faf8cf8c",
       "e25ad365-ddca-4885-98fa-01bd081babfd",
       "62fe5b3e-ebe9-4163-8500-4848efdd2f75",
@@ -685,70 +684,66 @@
       "17ccef48-0c1d-4826-a109-17f0fdf2f66a"
      ]
     },
-    "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4": {
-     "title": "Støjreduktion",
-     "id": "e2f9ec64-cd0e-40b7-b64d-7e93095b4dd4",
+    "bc6553e9-64d6-4e44-900f-4110fa34cd60": {
+     "title": "App og betjening",
+     "id": "bc6553e9-64d6-4e44-900f-4110fa34cd60",
      "references": [
-      "9df370cb-a63f-408e-aef6-321e0ab7e59f",
+      "6cfad0ce-04fb-4aeb-a9a5-70d4d6a7a565",
+      "d2cc82ab-4a3b-48f4-8fdb-5a6ee5cc93a1",
       "cdf80376-12c1-4454-91ca-03fec1643768",
-      "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
-      "76b36945-4309-41fa-b7ea-ed63f4aa7c52",
+      "642455fd-991e-4d60-97fb-6d3fd50662ef",
+      "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
       "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
-      "83e15f8d-97a2-488c-ac9c-a6a4faf8cf8c",
-      "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
-      "00b686eb-ec7d-4e1e-88a2-9e37dc1b2f75"
+      "90cf786f-d923-42f9-be25-7954613f6907",
+      "84f6100d-6339-4b04-85a5-cc32df21b9fc",
+      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
+      "e25ad365-ddca-4885-98fa-01bd081babfd",
+      "7e1bbcf8-ac68-4b0e-aadd-76014a0b0ea8",
+      "1e0b5c27-b53a-4bc4-9d5d-8d95610e27bd",
+      "9e5ba5d9-76e2-4298-8f2b-a381728d848b"
      ]
     },
-    "056f6496-dea8-4263-b157-79f9b9c42330": {
+    "fe3179f7-4256-48b7-8f5a-04e8f7491027": {
      "title": "Komfort og pasform",
-     "id": "056f6496-dea8-4263-b157-79f9b9c42330",
+     "id": "fe3179f7-4256-48b7-8f5a-04e8f7491027",
      "references": [
+      "2fd5527a-379c-4434-9c2b-a89ae374ad0b",
       "cdf80376-12c1-4454-91ca-03fec1643768",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
-      "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
       "34446543-ca0e-4523-aa2b-d060dea6e2f3",
       "c4ca8dee-e82b-459d-bc8a-908e38ce5d9f",
       "b2901966-1e36-4da7-bbb4-8557bf842644",
       "62fe5b3e-ebe9-4163-8500-4848efdd2f75",
-      "17ccef48-0c1d-4826-a109-17f0fdf2f66a"
+      "767dc1d5-fd2c-4ec3-95a4-70ef6dc8e270",
+      "17ccef48-0c1d-4826-a109-17f0fdf2f66a",
+      "84f6100d-6339-4b04-85a5-cc32df21b9fc"
      ]
     },
-    "7babb562-0c50-412c-acc0-92cc88771d8b": {
-     "title": "App og betjening",
-     "id": "7babb562-0c50-412c-acc0-92cc88771d8b",
+    "ba9de8fa-fda8-459c-a050-c96b4fa5c502": {
+     "title": "Støjreduktion",
+     "id": "ba9de8fa-fda8-459c-a050-c96b4fa5c502",
      "references": [
+      "9df370cb-a63f-408e-aef6-321e0ab7e59f",
       "cdf80376-12c1-4454-91ca-03fec1643768",
-      "90cf786f-d923-42f9-be25-7954613f6907",
-      "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
-      "84f6100d-6339-4b04-85a5-cc32df21b9fc",
-      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
-      "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
-      "7e1bbcf8-ac68-4b0e-aadd-76014a0b0ea8",
-      "1e0b5c27-b53a-4bc4-9d5d-8d95610e27bd"
-     ]
-    },
-    "cf671012-73c4-4446-b881-06f86b95aa48": {
-     "title": "Samtalekvalitet",
-     "id": "cf671012-73c4-4446-b881-06f86b95aa48",
-     "references": [
-      "80a23373-933c-4335-ac98-28f225e622d9",
       "fc03fd09-7b82-4cf6-b91f-2b2b25890f97",
       "3a0bdbc2-003a-4c53-8cbf-9b0ce623ab9f",
       "53b41dbe-3cdb-4fcb-b2f0-6711aa0f8729",
-      "a0a8c454-4cb3-463c-ac85-44beb098ab13",
-      "f4dac86c-7a23-4e50-8806-ef335660937f"
+      "76b36945-4309-41fa-b7ea-ed63f4aa7c52",
+      "83e15f8d-97a2-488c-ac9c-a6a4faf8cf8c",
+      "9e5ba5d9-76e2-4298-8f2b-a381728d848b",
+      "00b686eb-ec7d-4e1e-88a2-9e37dc1b2f75"
      ]
     }
    },
-   "rating": 4.59701492537313,
-   "count": 67,
-   "reviewCount": 41,
+   "rating": 4.6027397260274,
+   "count": 73,
+   "reviewCount": 45,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 1,
-    "4": 15,
-    "5": 48
+    "4": 17,
+    "5": 52
    }
   },
   "brandName": "JBL",

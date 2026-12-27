@@ -22,7 +22,7 @@
    "3feccbd8-1cc6-41d8-ba37-d1d6ba9312e4",
    "d538ff0b-54b6-4b78-9b0d-b4bf165da718"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 279245,
@@ -137,11 +137,12 @@
      "productCode": "HITH231WH"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 29. december",
-     "deliveryDate": "2026-12-29T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-3 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 33,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
