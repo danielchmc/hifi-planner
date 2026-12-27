@@ -32,7 +32,7 @@
    "1609e29d-6909-4c1c-abd4-f0537569c902",
    "0ba26697-2e72-49e2-a46e-7fef7896eced"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 230485,
@@ -79,12 +79,12 @@
   "recommendedAlternatives": {
    "productCodes": [
     "MARAAMP20",
+    "MARAAMP30",
     "NADM28",
     "LYNGMXA8400",
     "HEGELC55",
     "HEGELC54",
-    "HEGELC53",
-    "MARAAMP30"
+    "HEGELC53"
    ],
    "isOutlet": "false"
   },
@@ -217,10 +217,11 @@
      "productCode": "MARAAMP10BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

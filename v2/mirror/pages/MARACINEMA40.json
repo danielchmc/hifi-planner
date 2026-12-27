@@ -42,7 +42,7 @@
    "376abe10-93ab-4bdc-b493-8a69b8bd9410",
    "29e497e5-f60c-4484-b0b6-0cbace2d2cfa"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 229918,
@@ -360,12 +360,11 @@
      "productCode": "MARACINEMA40BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 3,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -586,61 +585,61 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marantz Cinema 40 roses bredt som en kraftfuld og raffineret AV-receiver med varm, detaljeret og omsluttende lyd til både stereomusik og hjemmebiograf. Den stærke forstærkning, den brede formatunderstøttelse, den eksklusive konstruktion og den ofte nemme opsætning gør den til en værdifuld opgradering og en velafbalanceret high-end-investering. Nogle ejere synes, at menuer, indgangsskift og avanceret kalibrering er mindre intuitive, mens HEOS har enkelte begrænsninger.",
+   "summary": "Marantz Cinema 40 roses bredt som en kraftfuld, varm og meget detaljeret forstærker med en medrivende og slagkraftig lyd til både stereomusik og hjemmebio. Byggekvalitet, design, tilslutninger og den samlede ydelse føles overbevisende high-end, og mange ejere beskriver receiveren som en markant opgradering. Opsætningen er ofte enkel med hjælpefunktionerne, selv om menuer, fjernbetjeningsintegration og visse avancerede indstillinger kan være unødigt komplekse.",
    "headlines": {
-    "immersive home-cinema surround": {
-     "sentimentAnalysis": "Film- og serieafspilning roses konsekvent for en rummelig, biograflignende og omsluttende surroundpræstation.",
-     "simpleTitle": "Omsluttende hjemmebiograflyd",
+    "immersive home cinema performance": {
+     "sentimentAnalysis": "Hjemmebiografgengivelsen beskrives som kraftfuld, rummelig og koncert- eller biograflignende med stærk surroundeffekt på forskellige højttalersystemer.",
+     "simpleTitle": "Medrivende hjemmebiografoplevelse",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "376ba111-180f-43df-a279-0ea028e29b2b"
+     "key": "cinema",
+     "groupId": "1ed3bf88-f349-4b1b-a315-103f03e596ac"
+    },
+    "straightforward assisted setup": {
+     "sentimentAnalysis": "Flere ejere oplever opsætningen som enkel, veldokumenteret eller effektivt hjulpet af opsætningsassistenten og kalibreringsværktøjerne.",
+     "simpleTitle": "Enkel opsætning med hjælpefunktioner",
+     "bias": "positive",
+     "key": "setup",
+     "groupId": "6c131ea2-dda4-4b24-94f4-cc69eb46ae4b"
     },
     "premium design and construction": {
-     "sentimentAnalysis": "Receiveren beskrives gentagne gange som attraktiv, solid og eksklusivt bygget.",
-     "simpleTitle": "Eksklusivt design og konstruktion",
+     "sentimentAnalysis": "Receiveren beskrives gentagne gange som attraktiv, imponerende, velbygget og lækker at betjene, hvilket understøtter den eksklusive positionering.",
+     "simpleTitle": "Eksklusivt design og solid konstruktion",
      "bias": "positive",
      "key": "design",
-     "groupId": "81292bfa-cd79-404b-aed6-a3805874a2e4"
+     "groupId": "008ffbcd-1318-4c46-9061-aebc24185625"
     },
-    "warm, detailed and powerful music reproduction": {
-     "sentimentAnalysis": "Musikgengivelsen beskrives gentagne gange som varm, fyldig, detaljeret og kraftfuld med tydelige forbedringer i forhold til tidligere udstyr.",
-     "simpleTitle": "Varm, detaljeret og kraftfuld musikgengivelse",
+    "warm, detailed stereo sound": {
+     "sentimentAnalysis": "Receiveren roses for varm, fyldig, detaljeret og musikalsk stereogengivelse, ofte som en klar opgradering i forhold til tidligere udstyr.",
+     "simpleTitle": "Varm og detaljeret stereolyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "376ba111-180f-43df-a279-0ea028e29b2b"
+     "groupId": "213e8ce3-a100-4db4-9520-848a39d6df19"
     },
-    "easy setup for many systems": {
-     "sentimentAnalysis": "Flere ejere rapporterer om enkel opsætning, god vejledning og en overskuelig opsætningsmenu.",
-     "simpleTitle": "Nem opsætning til mange systemer",
-     "bias": "positive",
-     "key": "setup",
-     "groupId": "bd3e564c-3a44-43dc-8f80-af2ae0c7e0ae"
-    },
-    "menus and advanced controls can be confusing": {
-     "sentimentAnalysis": "Trods positive erfaringer med opsætningen kritiserer flere anmeldelser den uintuitive navigation, komplekse arbejdsgange for indgange og højttalerindstillinger samt vanskelig Dirac-kalibrering.",
-     "simpleTitle": "Menuer og avancerede funktioner kan være forvirrende",
+    "menus and advanced controls can be complex": {
+     "sentimentAnalysis": "Navigation gennem lydformater, indgange, højttalerkonfigurationer og Dirac-kalibrering opleves af flere ejere som uintuitiv eller for omstændelig.",
+     "simpleTitle": "Menuer og avanceret betjening kan være kompleks",
      "bias": "negative",
      "key": "setup",
-     "groupId": "bd3e564c-3a44-43dc-8f80-af2ae0c7e0ae"
+     "groupId": "6c131ea2-dda4-4b24-94f4-cc69eb46ae4b"
     },
-    "high-quality streaming and multiroom music": {
-     "sentimentAnalysis": "Streamingkvalitet og musikdistribution i hele hjemmet roses som nyttige funktioner i høj kvalitet.",
-     "simpleTitle": "Streaming i høj kvalitet og multiroom-musik",
+    "high-quality music streaming": {
+     "sentimentAnalysis": "Streaming roses for klar musikgengivelse i høj kvalitet og praktisk musik i hele hjemmet via HEOS og Wi-Fi.",
+     "simpleTitle": "Musikstreaming i høj kvalitet",
      "bias": "positive",
      "key": "streaming",
-     "groupId": "e8082dbe-0081-463c-ae67-fc242fdce076"
+     "groupId": "c74a0c59-bcab-4974-b41c-38818f9afc2c"
     }
    },
    "grouping": {
-    "376ba111-180f-43df-a279-0ea028e29b2b": {
+    "213e8ce3-a100-4db4-9520-848a39d6df19": {
      "title": "Lydkvalitet",
-     "id": "376ba111-180f-43df-a279-0ea028e29b2b",
+     "id": "213e8ce3-a100-4db4-9520-848a39d6df19",
      "references": [
+      "720c7f4f-76c6-41e1-b773-ecc8d0c93884",
       "1f5974c2-55f8-4cb7-a7af-f8625a46bb50",
       "c8a31b16-50c3-408c-84e4-362e337408a2",
       "5019e6b9-168a-4e25-98ad-7840906ce9db",
       "e2233825-80da-46ac-af5d-69d1e28cefed",
-      "ac3836d5-7855-4ca2-bff3-d40837beb7a6",
       "3206dcb2-fc94-4120-87b9-7775a3318a23",
       "88ebe8fb-b693-4479-a4ef-1c79da3920f5",
       "2dd905b1-7f33-4828-a4b7-19f921b7c051",
@@ -661,15 +660,15 @@
       "05b9964a-57e2-48a1-a13e-b2f48166730b",
       "c630e1fa-2055-4922-b367-8d5d1ba5201e",
       "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a",
-      "6ff17ba5-2f18-40ed-974e-e532c1b0d6b7",
-      "b947ef8d-2761-4b9b-a9f8-2ad2947f36e7"
+      "6ff17ba5-2f18-40ed-974e-e532c1b0d6b7"
      ]
     },
-    "bd3e564c-3a44-43dc-8f80-af2ae0c7e0ae": {
+    "6c131ea2-dda4-4b24-94f4-cc69eb46ae4b": {
      "title": "Opsætning og betjening",
-     "id": "bd3e564c-3a44-43dc-8f80-af2ae0c7e0ae",
+     "id": "6c131ea2-dda4-4b24-94f4-cc69eb46ae4b",
      "references": [
       "1f5974c2-55f8-4cb7-a7af-f8625a46bb50",
+      "93100269-247e-428d-9700-0cce1bb4cbfb",
       "88ebe8fb-b693-4479-a4ef-1c79da3920f5",
       "2dd905b1-7f33-4828-a4b7-19f921b7c051",
       "7c5733c3-f522-4fd2-a967-d83ba912b2fd",
@@ -678,42 +677,60 @@
       "2295de48-bfb7-4d03-99cc-4f9a2a0efbb2",
       "65d8f1ba-555e-4789-b5a2-09e56579f378",
       "45895124-1eb9-4c83-8d59-9716c88e1e5e",
+      "1a95ace1-5be9-48c4-9f28-a27c9e80ce18",
+      "5bb8346d-eaef-4aed-9183-724c96a2056f",
       "ca348462-5e4f-4746-aeab-df7648f454e9",
       "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
      ]
     },
-    "81292bfa-cd79-404b-aed6-a3805874a2e4": {
+    "1ed3bf88-f349-4b1b-a315-103f03e596ac": {
+     "title": "Hjemmebiograf",
+     "id": "1ed3bf88-f349-4b1b-a315-103f03e596ac",
+     "references": [
+      "1f5974c2-55f8-4cb7-a7af-f8625a46bb50",
+      "c8a31b16-50c3-408c-84e4-362e337408a2",
+      "5019e6b9-168a-4e25-98ad-7840906ce9db",
+      "3206dcb2-fc94-4120-87b9-7775a3318a23",
+      "6ab821f5-e23c-4617-b724-441839a286d4",
+      "8bb8b035-c038-4c65-8bc0-6d1471d18cad",
+      "8040ff8c-6e61-4238-9faa-16514f9692a6",
+      "2295de48-bfb7-4d03-99cc-4f9a2a0efbb2",
+      "c630e1fa-2055-4922-b367-8d5d1ba5201e",
+      "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
+     ]
+    },
+    "008ffbcd-1318-4c46-9061-aebc24185625": {
      "title": "Design og byggekvalitet",
-     "id": "81292bfa-cd79-404b-aed6-a3805874a2e4",
+     "id": "008ffbcd-1318-4c46-9061-aebc24185625",
      "references": [
       "c8a31b16-50c3-408c-84e4-362e337408a2",
       "5019e6b9-168a-4e25-98ad-7840906ce9db",
       "1f7c8643-5c9f-468e-af20-5336785d29f4",
       "644e0c7a-f50b-49e0-b18a-997f59463158",
-      "6ab821f5-e23c-4617-b724-441839a286d4",
       "dd9acb9d-bac9-4707-a388-ef9fef8cda70",
-      "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a",
-      "05b9964a-57e2-48a1-a13e-b2f48166730b"
+      "6ab821f5-e23c-4617-b724-441839a286d4",
+      "05b9964a-57e2-48a1-a13e-b2f48166730b",
+      "e9f35763-aaa3-49f0-bfd6-3cca10c7a22a"
      ]
     },
-    "e8082dbe-0081-463c-ae67-fc242fdce076": {
+    "c74a0c59-bcab-4974-b41c-38818f9afc2c": {
      "title": "Streaming og tilslutning",
-     "id": "e8082dbe-0081-463c-ae67-fc242fdce076",
+     "id": "c74a0c59-bcab-4974-b41c-38818f9afc2c",
      "references": [
       "ac3836d5-7855-4ca2-bff3-d40837beb7a6",
       "8bb8b035-c038-4c65-8bc0-6d1471d18cad"
      ]
     }
    },
-   "rating": 4.81034482758621,
-   "count": 58,
-   "reviewCount": 34,
+   "rating": 4.8135593220339,
+   "count": 59,
+   "reviewCount": 35,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 7,
-    "5": 49
+    "5": 50
    }
   },
   "brandName": "Marantz",

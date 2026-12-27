@@ -37,7 +37,7 @@
    "b610197c-fc7a-43e7-9301-06ac3d99369f",
    "c9f73a2e-2947-438f-9c21-95b10777ad9a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 290563,
@@ -253,11 +253,12 @@
      "productCode": "MARACD70BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 4,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -350,12 +351,11 @@
      "productCode": "MARACD70SI"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager fredag den 19. februar",
+     "deliveryDate": "2027-02-19T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -410,49 +410,51 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACD70 roses bredt for varm, klar og engagerende CD-lyd samt en stærk værdi for pengene og et attraktivt design. Funktionaliteten vurderes positivt, og den kapable hovedtelefonforstærker giver ekstra alsidighed. Byggekvaliteten virker dog lidt budgetpræget nogle steder, især sammenlignet med dyrere Marantz-komponenter, men den musikalske ydelse er stadig meget overbevisende.",
+   "summary": "MARACD70 leverer varm, detaljeret og meget musikalsk CD-gengivelse, der giver samlinger nyt liv med en slagkraftig og omsluttende lyd. Solid konstruktion, flot design og god værdi gør afspilleren til en særdeles tilfredsstillende partner til kompatible Marantz-systemer. Byggekvaliteten er generelt god, selv om CD-skuffen og knapperne kunne føles mere robuste.",
    "headlines": {
-    "warm, clear and highly musical sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent lyden som meget god, musikalsk og engagerende, hvor CD-afspilningen tydeligt overgår mindre specialiserede kilder.",
-     "simpleTitle": "Varm, klar og meget musikalsk lyd",
+    "clear, musical sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent den klare, behagelige og meget musikalske lyd, og flere beskriver en markant forbedring i forhold til andre afspillere.",
+     "simpleTitle": "Klar og musikalsk lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "af67a984-8507-420a-9d57-744eb3bbd2cf"
+     "groupId": "adffb7ba-c965-4ec9-95a1-862eed2596cd"
     },
-    "strong value at the price": {
-     "sentimentAnalysis": "Kombinationen af musikalsk ydelse og en overkommelig pris fremhæves gentagne gange som en stor styrke.",
-     "simpleTitle": "Stærk værdi til prisen",
+    "good-looking, solid construction": {
+     "sentimentAnalysis": "Afspilleren opfattes generelt som velbygget og attraktiv, og den solide konstruktion samt det flotte design får tydelig ros.",
+     "simpleTitle": "Flot og solid konstruktion",
+     "bias": "positive",
+     "key": "build",
+     "groupId": "57387ac0-5958-41d9-8127-2b4699dc72e8"
+    },
+    "excellent value": {
+     "sentimentAnalysis": "Den stærke lyd og de gode funktioner imponerer især til prisen og gør afspilleren til et særdeles godt køb.",
+     "simpleTitle": "Fremragende værdi",
      "bias": "positive",
      "key": "value",
-     "groupId": "7b6900b8-0161-4383-8b36-6695241c9c68"
+     "groupId": "9340949e-d5f6-4bef-ba27-a6c16a1af64c"
     },
-    "attractive design and solid overall presentation": {
-     "sentimentAnalysis": "Afspilleren vurderes som visuelt attraktiv med god overordnet byggekvalitet og et raffineret udtryk.",
-     "simpleTitle": "Attraktivt design og solid helhedsindtryk",
+    "pairs especially well with Marantz systems": {
+     "sentimentAnalysis": "Afspilleren integrerer problemfrit med Marantz Stereo 70-systemer og fungerer godt i komplette stereoopsætninger.",
+     "simpleTitle": "Passer særligt godt til Marantz-systemer",
      "bias": "positive",
-     "key": "design",
-     "groupId": "adb259a8-dd6a-4eec-81a2-c28b2b915e57"
+     "key": "compatibility",
+     "groupId": "a1f097a1-48a0-4c8a-93c7-2b81de5b960f"
     },
-    "some construction feels budget-oriented": {
-     "sentimentAnalysis": "To anmeldelser bemærker, at konstruktionen virker mindre solid eller mindre eksklusiv end tilhørende Marantz-udstyr.",
-     "simpleTitle": "Dele af konstruktionen virker budgetprægede",
+    "cd tray feels less substantial": {
+     "sentimentAnalysis": "Trods overvejende positive indtryk af byggekvaliteten bemærker to anmeldelser, at CD-skuffen eller den samlede konstruktion virker mindre eksklusiv end forventet.",
+     "simpleTitle": "CD-skuffen føles mindre robust",
      "bias": "negative",
-     "key": "design",
-     "groupId": "adb259a8-dd6a-4eec-81a2-c28b2b915e57"
-    },
-    "useful features and capable headphone amplification": {
-     "sentimentAnalysis": "De tilgængelige funktioner værdsættes, især hovedtelefonforstærkeren får ros.",
-     "simpleTitle": "Nyttige funktioner og kapabel hovedtelefonforstærker",
-     "bias": "positive",
-     "key": "features",
-     "groupId": "e641eb3e-794b-4400-9409-384837582284"
+     "key": "build",
+     "groupId": "57387ac0-5958-41d9-8127-2b4699dc72e8"
     }
    },
    "grouping": {
-    "af67a984-8507-420a-9d57-744eb3bbd2cf": {
+    "adffb7ba-c965-4ec9-95a1-862eed2596cd": {
      "title": "Lydkvalitet",
-     "id": "af67a984-8507-420a-9d57-744eb3bbd2cf",
+     "id": "adffb7ba-c965-4ec9-95a1-862eed2596cd",
      "references": [
+      "95877dce-c291-46ed-af66-1d6ae81846b0",
+      "e64dfed0-0b33-4cb5-b863-0e92f4930d6a",
       "6ddf52b6-6408-4ad0-8818-0ca87ba145e9",
       "7f649eb9-7451-4e93-a148-dca173b6f34e",
       "db0d23b9-2586-4e14-967f-5de47f79f93d",
@@ -463,49 +465,46 @@
       "5ba0fe4a-1b3d-47a4-a940-85edac835ccc",
       "d3631b2f-a9f8-4709-b1b7-866f5abb8d1d",
       "a4589e6c-344f-43bd-a41b-893411c216c7",
-      "cd492a76-b6a5-4cef-9fe6-4b3ba40f30de",
-      "b69a2d4d-f608-4872-9eb9-fc16d018171e",
       "7f216b47-5bea-48b2-b328-4243e567a11c"
      ]
     },
-    "adb259a8-dd6a-4eec-81a2-c28b2b915e57": {
-     "title": "Design og byggekvalitet",
-     "id": "adb259a8-dd6a-4eec-81a2-c28b2b915e57",
+    "57387ac0-5958-41d9-8127-2b4699dc72e8": {
+     "title": "Konstruktion og design",
+     "id": "57387ac0-5958-41d9-8127-2b4699dc72e8",
      "references": [
-      "db0d23b9-2586-4e14-967f-5de47f79f93d",
+      "e64dfed0-0b33-4cb5-b863-0e92f4930d6a",
       "7e225265-3880-4cd5-8f0d-6b869d54a0f4",
       "48561060-f9d5-46a9-a48d-2ef66cc8169e",
       "2c106cc6-291f-4b0d-8b33-0e91b224c46a"
      ]
     },
-    "7b6900b8-0161-4383-8b36-6695241c9c68": {
+    "9340949e-d5f6-4bef-ba27-a6c16a1af64c": {
      "title": "Værdi for pengene",
-     "id": "7b6900b8-0161-4383-8b36-6695241c9c68",
+     "id": "9340949e-d5f6-4bef-ba27-a6c16a1af64c",
      "references": [
       "48561060-f9d5-46a9-a48d-2ef66cc8169e",
-      "d3631b2f-a9f8-4709-b1b7-866f5abb8d1d",
       "cd492a76-b6a5-4cef-9fe6-4b3ba40f30de",
       "b69a2d4d-f608-4872-9eb9-fc16d018171e"
      ]
     },
-    "e641eb3e-794b-4400-9409-384837582284": {
-     "title": "Funktioner og betjening",
-     "id": "e641eb3e-794b-4400-9409-384837582284",
+    "a1f097a1-48a0-4c8a-93c7-2b81de5b960f": {
+     "title": "Systemkompatibilitet",
+     "id": "a1f097a1-48a0-4c8a-93c7-2b81de5b960f",
      "references": [
-      "48561060-f9d5-46a9-a48d-2ef66cc8169e",
-      "7f216b47-5bea-48b2-b328-4243e567a11c"
+      "5dafbacb-870d-4742-8297-1d517c5068d0",
+      "2c106cc6-291f-4b0d-8b33-0e91b224c46a"
      ]
     }
    },
-   "rating": 4.85714285714286,
-   "count": 28,
-   "reviewCount": 16,
+   "rating": 4.87096774193548,
+   "count": 31,
+   "reviewCount": 17,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 24
+    "5": 27
    }
   },
   "boxContent": [

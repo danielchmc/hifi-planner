@@ -44,7 +44,7 @@
    "1a32ca18-3f2a-4346-a691-e353fd304b85",
    "115c8f44-bad2-40d4-9ad0-10b0049c5234"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 294025,
@@ -355,11 +355,12 @@
      "productCode": "MARACINEMA50S2BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -462,11 +463,12 @@
      "productCode": "MARACINEMA50S2SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -559,14 +561,14 @@
   "displayBookDemo": true,
   "reviews": {
    "rating": 5,
-   "count": 3,
+   "count": 4,
    "reviewCount": 1,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 3
+    "5": 4
    }
   },
   "boxContent": [

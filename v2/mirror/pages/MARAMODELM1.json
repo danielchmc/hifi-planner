@@ -217,7 +217,7 @@
   "stockItemAlternative": {
    "save": "200,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=MARAMODELM1",
-   "availableQuantity": 4,
+   "availableQuantity": 3,
    "lowestPrice": "6.495,-"
   },
   "variants": [
@@ -274,8 +274,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 24,
+     "numberOfStoresExperience": 14,
+     "availableQuantity": 84,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -497,71 +497,58 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marantz Model M1 roses bredt som en kompakt, men kraftfuld streamingforstærker med varm, klar, detaljeret og omsluttende lyd. Den driver ubesværet mange forskellige højttalere, fungerer særligt godt til tv og musik og har nyttige funktioner som Dirac-rumkorrektion, subwoofer-integration og flere streamingmuligheder. De største forbehold gælder den til tider besværlige eller fejlbehæftede HEOS-app, upålidelig netværks- eller HDMI-funktion for nogle brugere samt manglen på en fysisk fjernbetjening og et display.",
+   "summary": "Marantz M1 er en bemærkelsesværdigt kompakt og kraftfuld streamingforstærker med varm, klar og detaljeret lyd samt fremragende kontrol over krævende højttalere. TV-gengivelsen er særligt stærk med tydelige stemmer og nyttige forbedringsfunktioner, mens musik lyder kraftfuld, transparent og rummelig. De største ulemper er en lejlighedsvis ustabil eller besværlig HEOS-app, manglende fysiske betjeningsmuligheder samt enkelte meldinger om netværks-, støj- eller HDMI-ARC-problemer.",
    "headlines": {
-    "warm, clear and powerful sound": {
-     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som varm, klar, åben, detaljeret og musikalsk med fremragende lydkvalitet.",
-     "simpleTitle": "Varm, klar og kraftfuld lyd",
+    "warm, clear and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent lyden som varm, klar, detaljeret, musikalsk og transparent.",
+     "simpleTitle": "Varm, klar og detaljeret lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "ada779e5-f891-4c2b-87ab-312c1cdc8347"
+     "key": "sound",
+     "groupId": "10a1d3e8-45eb-479d-9e3d-e68377872426"
     },
-    "heos app experience is inconsistent": {
-     "sentimentAnalysis": "Flere anmeldelser oplever HEOS som fejlbehæftet, besværlig eller begrænset, mens andre finder appen nem, effektiv eller endda bedre end alternativer.",
-     "simpleTitle": "Uensartet oplevelse med HEOS-appen",
-     "bias": "negative",
-     "key": "app-controls",
-     "groupId": "24008c18-845c-48da-b713-983e2ab61f91"
-    },
-    "exceptional power from a compact format": {
-     "sentimentAnalysis": "Det lille kabinet leverer stor effekt, driver ubesværet gulvstående og krævende højttalere og bevarer klarheden ved høj lydstyrke.",
-     "simpleTitle": "Imponerende kraft i kompakt format",
+    "powerful performance in a compact format": {
+     "sentimentAnalysis": "Forstærkeren roses gentagne gange for ubesværet lydstyrke, stærk baskontrol og evnen til at drive gulvstående eller krævende højttalere uden anstrengelse.",
+     "simpleTitle": "Kraftfuld ydelse i et kompakt format",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "ada779e5-f891-4c2b-87ab-312c1cdc8347"
+     "key": "power",
+     "groupId": "9710bd90-3a1d-42c4-bde3-59ad1ddaef47"
     },
-    "strong TV integration and useful sound modes": {
-     "sentimentAnalysis": "Tv-brug forbedres af HDMI-integration, dialogforbedring, virtuelle tilstande, nattilstand og praktisk standby-adfærd.",
-     "simpleTitle": "God tv-integration og nyttige lydtilstande",
+    "heos is useful but can be awkward": {
+     "sentimentAnalysis": "Appen har mange funktioner og fungerer godt for nogle ejere, men andre kalder den ustabil, middelmådig eller besværlig og savner computerstyring.",
+     "simpleTitle": "HEOS er nyttig, men kan være besværlig",
+     "bias": "meh",
+     "key": "app_control",
+     "groupId": "a49217f4-cc9c-4421-a5d8-b005564bdd15"
+    },
+    "tv sound and dialogue are especially strong": {
+     "sentimentAnalysis": "TV-gengivelsen roses for tydelig tale, nyttig dialogforbedring, engagerende filmlyd og praktisk TV-integration.",
+     "simpleTitle": "TV-lyd og dialog er særligt stærk",
      "bias": "positive",
-     "key": "tv-features",
-     "groupId": "259792a0-324d-4b81-8c87-0a518d7768b0"
+     "key": "sound",
+     "groupId": "10a1d3e8-45eb-479d-9e3d-e68377872426"
     },
-    "dirac improves bass and room response": {
-     "sentimentAnalysis": "Dirac-rumkorrektion værdsættes for effektiv equalizer, forbedrede basniveauer og fleksibel klangbalance.",
-     "simpleTitle": "Dirac forbedrer bas og rumsgengivelse",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "ada779e5-f891-4c2b-87ab-312c1cdc8347"
-    },
-    "physical remote control is missed": {
-     "sentimentAnalysis": "Betjening udelukkende via app opleves som besværlig, fordi en smartphone skal bruges til lydstyrke og input; en lille fjernbetjening ville være enklere.",
-     "simpleTitle": "En fysisk fjernbetjening savnes",
-     "bias": "negative",
-     "key": "app-controls",
-     "groupId": "24008c18-845c-48da-b713-983e2ab61f91"
-    },
-    "network and HDMI reliability can be problematic": {
-     "sentimentAnalysis": "Nogle brugere rapporterer følsomhed over for Wi-Fi-forstyrrelser, dårlig forbindelse eller upålidelig ARC-lydstyring, selv om kablet netværk kan løse problemerne.",
-     "simpleTitle": "Netværks- og HDMI-stabilitet kan give problemer",
+    "network and HDMI connections can be unreliable": {
+     "sentimentAnalysis": "Flere anmeldelser nævner Wi-Fi-følsomhed, generelle forbindelsesproblemer, ustabilitet eller upålidelig lydstyring via ARC, selv om kablet netværk kan løse nogle problemer.",
+     "simpleTitle": "Netværks- og HDMI-forbindelser kan være ustabile",
      "bias": "negative",
      "key": "connectivity",
-     "groupId": "9dc220fa-27bc-4dba-9a77-b5b6d0b4790f"
+     "groupId": "ea117f70-ad97-4631-9e1f-ae5bb80fc7cb"
     }
    },
    "grouping": {
-    "ada779e5-f891-4c2b-87ab-312c1cdc8347": {
+    "10a1d3e8-45eb-479d-9e3d-e68377872426": {
      "title": "Lydkvalitet",
-     "id": "ada779e5-f891-4c2b-87ab-312c1cdc8347",
+     "id": "10a1d3e8-45eb-479d-9e3d-e68377872426",
      "references": [
+      "d916c6d2-ed0f-4a75-8473-98747000f33a",
       "c2a28e56-d0c7-4700-bca0-98e353376f0f",
       "48b45ea8-b0f4-4de5-b11d-4d8ea6ac398a",
       "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
+      "286ca771-90ad-458b-a936-c6161d664d6f",
       "b089b3f8-8fb4-46b1-821f-263dd7719401",
       "4d8cc9ed-cedd-4830-8161-d5e5aa6363b1",
       "ad74c544-88a3-4067-b082-4397d3580254",
       "d86fb055-4904-4afb-843d-faedf5930624",
-      "286ca771-90ad-458b-a936-c6161d664d6f",
       "624fa1af-6ff4-41b4-a39d-82b636cb5266",
       "c04b80b6-70f5-4287-8d95-674a93c86d92",
       "708664a6-bbaf-4a8f-ba43-d4873d69fb01",
@@ -578,15 +565,15 @@
       "e164a8f2-15f4-4689-a5b4-14f9be1b488e"
      ]
     },
-    "24008c18-845c-48da-b713-983e2ab61f91": {
+    "a49217f4-cc9c-4421-a5d8-b005564bdd15": {
      "title": "App og betjening",
-     "id": "24008c18-845c-48da-b713-983e2ab61f91",
+     "id": "a49217f4-cc9c-4421-a5d8-b005564bdd15",
      "references": [
+      "c2a28e56-d0c7-4700-bca0-98e353376f0f",
       "7f04b08e-81d8-4ed2-bff4-bf46ff4f4e99",
       "4d39979b-a326-4c62-9c78-15090c91aafe",
       "a2e712f5-8670-4590-8305-dcf21372f519",
       "9b97025b-e813-465e-bc51-4a6ab86d406d",
-      "ad74c544-88a3-4067-b082-4397d3580254",
       "d86fb055-4904-4afb-843d-faedf5930624",
       "624fa1af-6ff4-41b4-a39d-82b636cb5266",
       "92f7d025-c7cd-440b-8aa6-053c6031aae1",
@@ -598,43 +585,46 @@
       "03d40b72-ae16-451f-a89e-8db0ef29086b"
      ]
     },
-    "9dc220fa-27bc-4dba-9a77-b5b6d0b4790f": {
-     "title": "Forbindelse",
-     "id": "9dc220fa-27bc-4dba-9a77-b5b6d0b4790f",
+    "9710bd90-3a1d-42c4-bde3-59ad1ddaef47": {
+     "title": "Effekt og højttalerstyring",
+     "id": "9710bd90-3a1d-42c4-bde3-59ad1ddaef47",
      "references": [
-      "4d39979b-a326-4c62-9c78-15090c91aafe",
+      "d916c6d2-ed0f-4a75-8473-98747000f33a",
+      "b089b3f8-8fb4-46b1-821f-263dd7719401",
+      "624fa1af-6ff4-41b4-a39d-82b636cb5266",
+      "c04b80b6-70f5-4287-8d95-674a93c86d92",
+      "4d8cc9ed-cedd-4830-8161-d5e5aa6363b1",
+      "a48f468b-b284-432b-8684-1cae3a0c5c4f",
+      "c3c5cf34-0883-4783-9e99-1d6151431cf9",
+      "5ac8527a-3a6b-435f-9a3d-fff2fe1e1ccf",
+      "e164a8f2-15f4-4689-a5b4-14f9be1b488e"
+     ]
+    },
+    "ea117f70-ad97-4631-9e1f-ae5bb80fc7cb": {
+     "title": "Forbindelse og stabilitet",
+     "id": "ea117f70-ad97-4631-9e1f-ae5bb80fc7cb",
+     "references": [
+      "7f04b08e-81d8-4ed2-bff4-bf46ff4f4e99",
       "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
+      "286ca771-90ad-458b-a936-c6161d664d6f",
       "9d30853b-34ef-4aab-aa3f-06fafe20544e",
       "30d0efc7-6178-4ec1-9b1b-bbd8ddf1eb1d",
       "92f7d025-c7cd-440b-8aa6-053c6031aae1",
       "0ef22825-99c1-4172-af70-1b33312e693d",
       "a48f468b-b284-432b-8684-1cae3a0c5c4f",
-      "03d40b72-ae16-451f-a89e-8db0ef29086b",
-      "c3c5cf34-0883-4783-9e99-1d6151431cf9"
-     ]
-    },
-    "259792a0-324d-4b81-8c87-0a518d7768b0": {
-     "title": "TV-funktioner",
-     "id": "259792a0-324d-4b81-8c87-0a518d7768b0",
-     "references": [
-      "4d8cc9ed-cedd-4830-8161-d5e5aa6363b1",
-      "d3ff33fe-ecee-4fc2-a01b-8cdeb2aa1908",
-      "c04b80b6-70f5-4287-8d95-674a93c86d92",
-      "30d0efc7-6178-4ec1-9b1b-bbd8ddf1eb1d",
-      "c3c5cf34-0883-4783-9e99-1d6151431cf9",
       "03d40b72-ae16-451f-a89e-8db0ef29086b"
      ]
     }
    },
-   "rating": 4.55223880597015,
-   "count": 67,
-   "reviewCount": 38,
+   "rating": 4.55882352941176,
+   "count": 68,
+   "reviewCount": 39,
    "distribution": {
     "1": 0,
     "2": 2,
     "3": 3,
     "4": 18,
-    "5": 44
+    "5": 45
    }
   },
   "brandName": "Marantz",

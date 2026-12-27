@@ -34,7 +34,7 @@
    "b9b5485c-7d7d-45f7-b8f1-5587e947252d",
    "d455f276-0988-44cb-b300-12aec6feb230"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 238576,
@@ -279,11 +279,12 @@
      "productCode": "MARAMODEL60NBK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 6,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -374,11 +375,12 @@
      "productCode": "MARAMODEL60NSI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 26. december",
-     "deliveryDate": "2026-12-26T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 6,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -489,58 +491,57 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Marantz MARAMODEL60N får stor ros for en varm, detaljeret, rummelig og slagkraftig lyd ved både musik og tv-lyd. De mange tilslutningsmuligheder, velfungerende streaming og fleksible indgange gør forstærkeren særdeles alsidig. Betjeningen opleves generelt som tilgængelig, og designet bliver værdsat, selv om opsætningen kan udfordre nye brugere, og HEOS-appen samt lydstyrkekontrollen lejlighedsvis giver problemer.",
+   "summary": "Marantz MARAMODEL60N får bred ros for varm, detaljeret, rummelig og kraftfuld lyd med en særligt engagerende musikgengivelse. De mange tilslutningsmuligheder til streaming, tv, vinyl og digitale kilder gør forstærkeren meget alsidig. Opsætning og HEOS-betjening er generelt praktisk, selv om enkelte anmeldelser nævner forvirrende tilslutninger, ustabil app og potentielt pludselige lydstyrkeændringer.",
    "headlines": {
-    "powerful, clear and immersive playback": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en ren, fyldig, dyb og energisk gengivelse, der kan løfte lytteoplevelsen markant.",
-     "simpleTitle": "Kraftfuld, klar og medrivende gengivelse",
+    "warm, powerful and detailed sound": {
+     "sentimentAnalysis": "Anmelderne roser en varm og fyldig gengivelse med godt tryk, rummelighed og fine detaljer.",
+     "simpleTitle": "Varm, kraftfuld og detaljeret lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "3fe4e990-9ef8-42ae-9a2f-0f192acf5ca7"
+     "groupId": "0e69f525-0e19-4866-97af-33f100753a10"
     },
-    "warm, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmelderne roser den varme, afbalancerede, rummelige og detaljerede gengivelse.",
-     "simpleTitle": "Varm, detaljeret og rummelig lyd",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "3fe4e990-9ef8-42ae-9a2f-0f192acf5ca7"
-    },
-    "versatile inputs and reliable streaming": {
-     "sentimentAnalysis": "Spotify, Tidal, HDMI, phono, Bluetooth, Wi-Fi og andre indgange beskrives gentagne gange som velfungerende.",
-     "simpleTitle": "Alsidige tilslutninger og stabil streaming",
+    "broad support for streaming, TV and physical sources": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter kombinationen af streamingtjenester, HDMI-lyd fra tv samt phono- og flere digitale og analoge indgange.",
+     "simpleTitle": "Omfattende understøttelse af streaming, tv og fysiske kilder",
      "bias": "positive",
      "key": "connectivity",
-     "groupId": "21f17297-7cfb-400f-9687-07a9b7480fb8"
+     "groupId": "41c886dc-f120-4e3e-8257-9c1703b2e4f1"
     },
-    "simple operation for everyday listening": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver forstærkeren som tilgængelig, praktisk og nem at betjene.",
-     "simpleTitle": "Enkel betjening til hverdagsbrug",
+    "convenient operation and HEOS control": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver enkel betjening, praktisk HEOS-styring og responsiv brug i hverdagen.",
+     "simpleTitle": "Praktisk betjening og HEOS-styring",
      "bias": "positive",
      "key": "usability",
-     "groupId": "4d8db336-8cf2-4f71-8766-ade90e626503"
+     "groupId": "5a3a092e-885c-4997-986f-41dab845166c"
     },
-    "stylish, well-finished appearance": {
-     "sentimentAnalysis": "Anmeldelserne roser det attraktive, stilfulde og flot forarbejdede ydre.",
-     "simpleTitle": "Stilfuldt design med flot finish",
+    "stylish, solid-looking design": {
+     "sentimentAnalysis": "Anmeldelserne roser forstærkerens attraktive design, finish og markante premiumudtryk.",
+     "simpleTitle": "Stilfuldt design med solidt indtryk",
      "bias": "positive",
      "key": "design",
-     "groupId": "106984be-4728-4c3f-9aef-3a116f4d80e4"
+     "groupId": "36ace13b-cd21-42b5-8cda-9305b1014973"
     },
-    "setup and volume control can be risky": {
-     "sentimentAnalysis": "En anmeldelse oplevede kabler og indstillinger som overvældende, mens en anden rapporterede om HEOS-udfald og utilsigtet maksimal lydstyrke.",
-     "simpleTitle": "Opsætning og lydstyrkekontrol kan give problemer",
+    "clear and well-separated musical presentation": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver krystalklar gengivelse, tydelig instrumentadskillelse og særligt god gengivelse af klassisk musik.",
+     "simpleTitle": "Klar musikgengivelse med god separation",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "0e69f525-0e19-4866-97af-33f100753a10"
+    },
+    "setup and volume control can be frustrating": {
+     "sentimentAnalysis": "Nogle anmeldelser beskriver vanskelig førstegangsopsætning og risikable lydstyrkespring ved kildeskift eller manglende apprespons.",
+     "simpleTitle": "Opsætning og lydstyrkekontrol kan være besværlig",
      "bias": "negative",
      "key": "usability",
-     "groupId": "4d8db336-8cf2-4f71-8766-ade90e626503"
+     "groupId": "5a3a092e-885c-4997-986f-41dab845166c"
     }
    },
    "grouping": {
-    "3fe4e990-9ef8-42ae-9a2f-0f192acf5ca7": {
+    "0e69f525-0e19-4866-97af-33f100753a10": {
      "title": "Lydkvalitet",
-     "id": "3fe4e990-9ef8-42ae-9a2f-0f192acf5ca7",
+     "id": "0e69f525-0e19-4866-97af-33f100753a10",
      "references": [
       "affb4259-9c04-4deb-bca5-f6023fbd581b",
-      "1c28bb97-c8a8-4131-a54b-6654b06110ba",
       "431a8e20-2be4-4b29-bc12-9574b6ddc4e2",
       "23cc7fd3-9504-41af-964a-f2f869cf5c76",
       "a920df8f-b48b-484f-ba52-921ab0cfa1a9",
@@ -564,56 +565,59 @@
       "fa2f565a-4e85-4868-bfd4-c1cf9f0b35df"
      ]
     },
-    "4d8db336-8cf2-4f71-8766-ade90e626503": {
+    "5a3a092e-885c-4997-986f-41dab845166c": {
      "title": "Betjening og opsætning",
-     "id": "4d8db336-8cf2-4f71-8766-ade90e626503",
+     "id": "5a3a092e-885c-4997-986f-41dab845166c",
      "references": [
       "1c28bb97-c8a8-4131-a54b-6654b06110ba",
       "431a8e20-2be4-4b29-bc12-9574b6ddc4e2",
       "2ad86966-b68b-4b03-912b-23054b88960f",
       "792dbf36-4aab-42c9-9c39-52f74439445e",
-      "e8bb2b92-2d56-4b9f-8d0e-f5683f1789d2",
+      "c9c77b43-6714-4af3-a9ab-defba7bc9d5c",
+      "133eaf7c-b25c-435c-8616-97c3cd08dde5",
       "b4aef528-000e-4b92-a92a-7075667a32cf",
       "fa445063-4716-4fab-ad9d-1c922e79e292",
-      "3a84f013-f688-41b4-aeb2-8929fb72bcea",
       "f16e038f-ea2a-4fc4-bc92-888730bb5d02",
+      "3a84f013-f688-41b4-aeb2-8929fb72bcea",
       "fa2f565a-4e85-4868-bfd4-c1cf9f0b35df"
      ]
     },
-    "21f17297-7cfb-400f-9687-07a9b7480fb8": {
-     "title": "Tilslutninger og streaming",
-     "id": "21f17297-7cfb-400f-9687-07a9b7480fb8",
+    "41c886dc-f120-4e3e-8257-9c1703b2e4f1": {
+     "title": "Tilslutning og streaming",
+     "id": "41c886dc-f120-4e3e-8257-9c1703b2e4f1",
      "references": [
       "1c28bb97-c8a8-4131-a54b-6654b06110ba",
       "23cc7fd3-9504-41af-964a-f2f869cf5c76",
+      "2ae3919b-38e5-4c3d-b2de-8cf9e263042a",
+      "e8bb2b92-2d56-4b9f-8d0e-f5683f1789d2",
       "2893d2eb-f7b0-49d8-870e-293cf35125d1",
       "c9c77b43-6714-4af3-a9ab-defba7bc9d5c",
       "133eaf7c-b25c-435c-8616-97c3cd08dde5",
       "fa445063-4716-4fab-ad9d-1c922e79e292",
-      "e8bb2b92-2d56-4b9f-8d0e-f5683f1789d2",
+      "f16e038f-ea2a-4fc4-bc92-888730bb5d02",
       "fa2f565a-4e85-4868-bfd4-c1cf9f0b35df"
      ]
     },
-    "106984be-4728-4c3f-9aef-3a116f4d80e4": {
-     "title": "Design",
-     "id": "106984be-4728-4c3f-9aef-3a116f4d80e4",
+    "36ace13b-cd21-42b5-8cda-9305b1014973": {
+     "title": "Design og byggekvalitet",
+     "id": "36ace13b-cd21-42b5-8cda-9305b1014973",
      "references": [
       "23cc7fd3-9504-41af-964a-f2f869cf5c76",
+      "34457bea-3d0c-49d9-baa6-21e9ce58f6c8",
       "2893d2eb-f7b0-49d8-870e-293cf35125d1",
-      "b64f688a-daf0-4651-9c4f-f7967760af7e",
-      "34457bea-3d0c-49d9-baa6-21e9ce58f6c8"
+      "b64f688a-daf0-4651-9c4f-f7967760af7e"
      ]
     }
    },
-   "rating": 4.96969696969697,
-   "count": 33,
+   "rating": 4.97058823529412,
+   "count": 34,
    "reviewCount": 26,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 32
+    "5": 33
    }
   },
   "brandName": "Marantz",

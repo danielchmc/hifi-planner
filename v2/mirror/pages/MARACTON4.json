@@ -220,8 +220,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 20,
-     "availableQuantity": 281,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 264,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -274,56 +274,42 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARACTON4 leverer en varm, engagerende og overraskende fyldig lyd i et kompakt og attraktivt format med stor værdi for pengene. Den enkle betjening og stabile hverdagsydelse gør højttaleren nem at nyde, især via AUX. Basdybden kan være en anelse begrænset for lyttere, der ønsker helt dyb bas, men helhedsindtrykket er stadig slagkraftigt, musikalsk og medrivende.",
+   "summary": "MARACTON4 leverer en varm, kraftfuld og omsluttende lyd, der kan måle sig med et mindre stereoanlæg, med klare detaljer og tilfredsstillende bas. Det kompakte, flotte format og den enkle betjening gør den nem at bruge i hverdagen, mens AUX fungerer særligt godt. Samlet set er værdien god, selv om nogle savner mere dybde i bassen og Wi-Fi.",
    "headlines": {
-    "rich and powerful sound": {
-     "sentimentAnalysis": "Højttaleren roses konsekvent for klar, engagerende og overraskende fyldig lyd.",
-     "simpleTitle": "Fyldig og kraftfuld lyd",
+    "warm, powerful and engaging sound": {
+     "sentimentAnalysis": "Højttaleren roses for en usædvanligt fyldig, engagerende og kraftfuld lyd, der kan supplere eller erstatte et stereoanlæg.",
+     "simpleTitle": "Varm, kraftfuld og engagerende lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "96bbe172-bd77-43eb-8ce2-da4dab27c05a"
+     "key": "sound_quality",
+     "groupId": "26e27b92-ce30-4b09-803c-e69d81cd065a"
     },
-    "easy, straightforward controls": {
-     "sentimentAnalysis": "De fysiske betjeningsknapper vurderes som tilstrækkelige, og betjeningen er enkel uden behov for omfattende app- eller equalizerjusteringer.",
-     "simpleTitle": "Enkel og ligetil betjening",
+    "clear, balanced sound with controlled bass": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver klarhed, god balance og en bas, der understøtter lyden uden at dominere.",
+     "simpleTitle": "Klar og velafbalanceret lyd med kontrolleret bas",
      "bias": "positive",
-     "key": "ease-of-use",
-     "groupId": "acfdde26-5e91-4bb8-9fdc-0be4487fddd0"
+     "key": "sound_quality",
+     "groupId": "26e27b92-ce30-4b09-803c-e69d81cd065a"
     },
-    "good value for the price": {
-     "sentimentAnalysis": "Produktet vurderes som særligt attraktivt i denne prisklasse.",
-     "simpleTitle": "God værdi for pengene",
-     "bias": "positive",
-     "key": "value",
-     "groupId": "6d237b91-96fa-4fe2-86e7-f3e867b4c1cf"
+    "bass lacks some depth": {
+     "sentimentAnalysis": "Basgengivelsen vurderes samlet positivt, men nogle kommentarer peger på, at den dybe bas kunne være bedre.",
+     "simpleTitle": "Bassen mangler lidt dybde",
+     "bias": "negative",
+     "key": "sound_quality",
+     "groupId": "26e27b92-ce30-4b09-803c-e69d81cd065a"
     }
    },
    "grouping": {
-    "96bbe172-bd77-43eb-8ce2-da4dab27c05a": {
+    "26e27b92-ce30-4b09-803c-e69d81cd065a": {
      "title": "Lydkvalitet",
-     "id": "96bbe172-bd77-43eb-8ce2-da4dab27c05a",
+     "id": "26e27b92-ce30-4b09-803c-e69d81cd065a",
      "references": [
+      "38daacbe-d891-4ed6-8a26-7e36a9362e49",
+      "e5e2ad66-0f13-48fc-a999-34cf797dec14",
       "4716cc0c-e0e4-4c6c-9c64-979a03dffcf5",
       "dc23e609-5003-48b1-b50a-f37cc037694c",
       "c8bc1629-7d6c-4369-a3bc-b035b682e172",
       "3b2c317e-811c-4898-a174-9a6453aa89d1",
       "2776108a-9a8f-40a7-882c-933f505c4fa9"
-     ]
-    },
-    "acfdde26-5e91-4bb8-9fdc-0be4487fddd0": {
-     "title": "Brugervenlighed",
-     "id": "acfdde26-5e91-4bb8-9fdc-0be4487fddd0",
-     "references": [
-      "dc23e609-5003-48b1-b50a-f37cc037694c",
-      "3b2c317e-811c-4898-a174-9a6453aa89d1"
-     ]
-    },
-    "6d237b91-96fa-4fe2-86e7-f3e867b4c1cf": {
-     "title": "Værdi for pengene",
-     "id": "6d237b91-96fa-4fe2-86e7-f3e867b4c1cf",
-     "references": [
-      "4716cc0c-e0e4-4c6c-9c64-979a03dffcf5",
-      "c8bc1629-7d6c-4369-a3bc-b035b682e172"
      ]
     }
    },

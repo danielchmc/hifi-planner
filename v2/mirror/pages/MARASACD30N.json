@@ -338,11 +338,11 @@
      "productCode": "MARASACD30NSI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager lørdag den 23. januar",
-     "deliveryDate": "2027-01-23T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -493,48 +493,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARASACD30N leverer en varm, detaljeret og medrivende lyd fra SACD'er, CD'er og streaming med særligt stærke mellemtoner, diskant og rumfornemmelse. Streaming er fleksibel og bekvem via HEOS, Roon, Qobuz og Tidal, mens fysiske discs får et imponerende lydmæssigt løft. Den solide konstruktion, det elegante design og den gode forhandlerservice styrker helhedsindtrykket, selv om basdybde, varme i mellemtonen og den langsomme ilægning af discs kan forbedres.",
+   "summary": "MARASACD30N leverer varm, detaljeret og medrivende lyd fra SACD, CD og streaming med særlig klarhed, rumfornemmelse og musikalitet. Streaming via tjenester som Roon, Qobuz og Tidal er alsidigt og meget bekvemt, mens den eksisterende CD-samling får nyt liv. Den solide kvalitet og enkle betjening gør afspilleren til et overbevisende centrum i anlægget, selv om enkelte lyttere savner varme i mellemtonen eller mere bas-substans på allerhøjeste niveau.",
    "headlines": {
-    "detailed, warm and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent afspillerens fremragende detaljer, varme, rummelighed og musikalske gengivelse.",
-     "simpleTitle": "Detaljeret, varm og rummelig lyd",
+    "rich, detailed and spacious sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver lyden som fremragende, detaljeret, varm, rummelig og meget musikalsk fra både discs og streaming.",
+     "simpleTitle": "Fyldig, detaljeret og rummelig lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "d13367f2-43f7-44c1-b44e-e2c41408afa2"
+     "groupId": "962a8b12-a8d4-447d-868e-d769c02fd7b8"
     },
-    "streaming is flexible and sounds excellent": {
-     "sentimentAnalysis": "HEOS, Roon, Qobuz og andre streamingmuligheder opleves som praktiske, kompetente og meget fornøjelige.",
-     "simpleTitle": "Fleksibel streaming med fremragende lyd",
+    "simple, user-friendly operation": {
+     "sentimentAnalysis": "Afspilleren opfattes som nem at betjene både via egen betjening og netværksapps.",
+     "simpleTitle": "Enkel og brugervenlig betjening",
      "bias": "positive",
-     "key": "playback",
-     "groupId": "bf7273cf-c923-4c05-b424-f268c6c06bb5"
+     "key": "usability",
+     "groupId": "6f8619eb-a0f6-489c-900f-5ae60426bbd7"
     },
-    "physical discs receive a major sonic upgrade": {
-     "sentimentAnalysis": "DAC'en og disc-afspilningen får æren for at få eksisterende CD-samlinger til at lyde markant bedre.",
-     "simpleTitle": "Fysiske discs får et markant lydløft",
+    "old CDs and streaming sound significantly better": {
+     "sentimentAnalysis": "Afspilleren roses for at give eksisterende CD-samlinger og streamingkilder et markant lydløft.",
+     "simpleTitle": "Gamle CD'er og streaming lyder markant bedre",
      "bias": "positive",
-     "key": "playback",
-     "groupId": "bf7273cf-c923-4c05-b424-f268c6c06bb5"
-    },
-    "bass depth and midrange warmth are not class-leading": {
-     "sentimentAnalysis": "To anmeldelser peger på et relativt begrænset basfundament eller mindre varme i mellemtonen trods stærk ydelse på andre områder.",
-     "simpleTitle": "Basdybde og varme i mellemtonen er ikke i absolut topklasse",
-     "bias": "negative",
      "key": "sound",
-     "groupId": "d13367f2-43f7-44c1-b44e-e2c41408afa2"
+     "groupId": "962a8b12-a8d4-447d-868e-d769c02fd7b8"
     },
-    "premium design complements the setup": {
-     "sentimentAnalysis": "Produktet opleves som velbygget og flot, mens kun discsléden af plast får kritik.",
-     "simpleTitle": "Eksklusivt design passer godt ind i anlægget",
+    "wide streaming support with convenient operation": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver direkte betjening og appstyring, bred tjenesteunderstøttelse og bekvem streaming i høj opløsning uden kablet LAN-forbindelse.",
+     "simpleTitle": "Omfattende streamingunderstøttelse med nem betjening",
      "bias": "positive",
-     "key": "design",
-     "groupId": "c0c76d15-a72f-4045-892c-cedd29d4b16c"
+     "key": "streaming",
+     "groupId": "65581651-8c61-4d11-a532-18b00635804b"
     }
    },
    "grouping": {
-    "d13367f2-43f7-44c1-b44e-e2c41408afa2": {
+    "962a8b12-a8d4-447d-868e-d769c02fd7b8": {
      "title": "Lydkvalitet",
-     "id": "d13367f2-43f7-44c1-b44e-e2c41408afa2",
+     "id": "962a8b12-a8d4-447d-868e-d769c02fd7b8",
      "references": [
       "f6326bda-9da8-4c11-8035-0b5c54946b7b",
       "3293e639-9d32-4ae4-b5bb-ef71c8805388",
@@ -548,23 +541,23 @@
       "23443b24-b46d-4034-8ced-d869e36f1325"
      ]
     },
-    "bf7273cf-c923-4c05-b424-f268c6c06bb5": {
-     "title": "Afspilning og streaming",
-     "id": "bf7273cf-c923-4c05-b424-f268c6c06bb5",
+    "65581651-8c61-4d11-a532-18b00635804b": {
+     "title": "Streaming og tilslutning",
+     "id": "65581651-8c61-4d11-a532-18b00635804b",
      "references": [
       "b5a16c0d-c40c-4d29-8d27-3a6aa044803c",
       "002122d0-14fc-4519-9d4b-25a7f0433ba2",
       "6f4a99d0-68c6-4bd8-92c7-1184b2039d3a",
-      "0cd2e9c4-eef4-477b-a72c-a354ddff0726",
       "23443b24-b46d-4034-8ced-d869e36f1325"
      ]
     },
-    "c0c76d15-a72f-4045-892c-cedd29d4b16c": {
-     "title": "Design og konstruktion",
-     "id": "c0c76d15-a72f-4045-892c-cedd29d4b16c",
+    "6f8619eb-a0f6-489c-900f-5ae60426bbd7": {
+     "title": "Brugervenlighed",
+     "id": "6f8619eb-a0f6-489c-900f-5ae60426bbd7",
      "references": [
       "b5a16c0d-c40c-4d29-8d27-3a6aa044803c",
-      "5c0c9200-2f05-4b94-a472-201e37889ca3"
+      "6f4a99d0-68c6-4bd8-92c7-1184b2039d3a",
+      "0cd2e9c4-eef4-477b-a72c-a354ddff0726"
      ]
     }
    },

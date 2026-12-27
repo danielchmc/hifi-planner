@@ -21,7 +21,7 @@
    "6e2acc74-2d7e-4f7c-b924-99a62043a03f",
    "6055503b-99f1-4ff9-b6d8-e0ea58dc107e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 248308,
@@ -174,7 +174,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 46,
+        "availableQuantity": 56,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -197,7 +197,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 44,
+        "availableQuantity": 40,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "12.598,-",
@@ -249,10 +249,11 @@
         "productCode": "MARAMODEL60NBK"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 6,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "11.430,-",
        "priceRaw": 11430,
@@ -271,10 +272,11 @@
         "productCode": "MARAMODEL60NSI"
        },
        "inventoryStatus": {
-        "description": "Forventes på lager lørdag den 26. december",
-        "deliveryDate": "2026-12-26T00:00:00Z",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "inventoryStatusType": "notInStockAtpDate"
+        "availableQuantity": 6,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "11.490,-",
        "priceRaw": 11490,
@@ -288,8 +290,8 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "description": "Forventes på lager lørdag den 26. december",
-    "deliveryDate": "2026-12-26T00:00:00Z",
+    "inStock": true,
+    "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
     "numberOfStoresExperience": 1
    }
@@ -297,15 +299,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.8421052631579,
-   "count": 171,
+   "rating": 4.84302325581395,
+   "count": 172,
    "reviewCount": 81,
    "distribution": {
     "1": 3,
     "2": 1,
     "3": 2,
     "4": 8,
-    "5": 157
+    "5": 158
    }
   },
   "boxContent": [],
