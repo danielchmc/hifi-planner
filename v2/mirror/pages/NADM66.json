@@ -271,7 +271,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 18,
+     "availableQuantity": 47,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -337,100 +337,95 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD M66 leverer en begejstrende audiofil oplevelse med varm, klar og meget detaljeret lyd, kontrolleret bas med godt punch og et omsluttende stereoperspektiv. Dirac Live og baskorrektion giver især markante forbedringer i klarhed, dybde og præcision i de dybe frekvenser, mens BluOS-streaming og den daglige betjening generelt er praktisk. Den førsteklasses konstruktion og det elegante design bliver bredt værdsat, men softwarebegrænsninger, mangelfuld opsætning og fejl i styringen forhindrer en ubetinget anbefaling til alle brugere.",
+   "summary": "NAD M66 leverer en varm, yderst detaljeret og medrivende lyd med slagkraftig, kontrolleret bas, et stort stereoperspektiv og særligt imponerende forbedringer fra Dirac Live-rumkorrektion. Den elegante konstruktion, den nemme betjening i hverdagen og den problemfri BluOS-streaming gør den attraktiv i et eksklusivt stereoanlæg. Softwarebegrænsninger, manglende kontrolfunktioner og ujævn support til Dirac-installation dæmper begejstringen for den ellers fremragende forforstærker.",
    "headlines": {
-    "detailed, immersive sound with tighter bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den klare, detaljerede og rummelige gengivelse med strammere bas og et mere komplet stereoperspektiv.",
-     "simpleTitle": "Detaljeret, omsluttende lyd med strammere bas",
+    "clear, detailed and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den klare, meget detaljerede lyd, den større dybde, det mere komplette stereoperspektiv og den blødere diskantgengivelse.",
+     "simpleTitle": "Klar, detaljeret og medrivende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "0f95d189-cda8-4e1a-9599-4afc20a8c393"
+     "key": "sound-quality",
+     "groupId": "770f7e50-15bd-4745-b543-85ae4fdef2b7"
     },
-    "dirac correction transforms bass and depth": {
-     "sentimentAnalysis": "Dirac Live og baskontrol beskrives som markante opgraderinger, der giver større klarhed, dybde og præcis kontrol over de dybe frekvenser.",
-     "simpleTitle": "Dirac-korrektion forvandler bas og dybde",
+    "tight, precise and smoother bass": {
+     "sentimentAnalysis": "Bassen beskrives gentagne gange som strammere, mere præcis, kontrolleret og smidigere, især i de dybeste frekvenser.",
+     "simpleTitle": "Stram, præcis og mere smidig bas",
      "bias": "positive",
-     "key": "dirac",
-     "groupId": "c3a851f3-3e34-47ed-95d7-44ee8b6a98e2"
+     "key": "sound-quality",
+     "groupId": "770f7e50-15bd-4745-b543-85ae4fdef2b7"
     },
-    "premium, elegant construction": {
-     "sentimentAnalysis": "Produktet roses gentagne gange for det attraktive udseende, den høje byggekvalitet og den gennemførte fysiske udformning.",
-     "simpleTitle": "Førsteklasses, elegant konstruktion",
+    "dirac Live brings major clarity and depth gains": {
+     "sentimentAnalysis": "Dirac Live og baskontrol beskrives som transformative funktioner, der forbedrer klarhed, dybde og præcision i de lave frekvenser.",
+     "simpleTitle": "Dirac Live giver markant mere klarhed og dybde",
      "bias": "positive",
-     "key": "design",
-     "groupId": "a9a3dadd-1d38-429c-b1a1-2688d46d91aa"
+     "key": "room-correction",
+     "groupId": "4e5cd4e1-7665-437f-a045-82013012aaa4"
     },
-    "bluOS and control software feel underdeveloped": {
-     "sentimentAnalysis": "Kritikken fokuserer på en svag BluOS-implementering, manglende netværksstyring og flere frustrerende begrænsninger i brugerflade og automatisering.",
-     "simpleTitle": "BluOS og kontrolsoftwaren virker ufærdige",
+    "elegant, high-quality construction": {
+     "sentimentAnalysis": "Produktet betragtes konsekvent som attraktivt, velbygget og visuelt raffineret.",
+     "simpleTitle": "Elegant konstruktion i høj kvalitet",
+     "bias": "positive",
+     "key": "design-build",
+     "groupId": "bc8e9560-a338-49dd-94db-4e41cf69f28b"
+    },
+    "bluOS and control software need refinement": {
+     "sentimentAnalysis": "BluOS kritiseres for at være uintuitivt og ufuldstændigt med manglende eller reducerede netværksfunktioner og flere frustrerende begrænsninger i betjeningen.",
+     "simpleTitle": "BluOS og kontrolsoftwaren bør forbedres",
      "bias": "negative",
-     "key": "software",
-     "groupId": "776c1102-10b3-425c-868a-2120c82b92ae"
-    },
-    "easy to operate in everyday use": {
-     "sentimentAnalysis": "Positive kommentarer beskriver enkel betjening trods avancerede indstillingsmuligheder og god praktisk anvendelighed.",
-     "simpleTitle": "Nem at betjene i hverdagen",
-     "bias": "positive",
-     "key": "usability",
-     "groupId": "c19b98a4-6aa7-4d9e-bc83-145fb27ebed7"
+     "key": "software-streaming",
+     "groupId": "2892f244-69a1-4fd7-8cd0-83bdf9b13e2b"
     }
    },
    "grouping": {
-    "0f95d189-cda8-4e1a-9599-4afc20a8c393": {
+    "770f7e50-15bd-4745-b543-85ae4fdef2b7": {
      "title": "Lydkvalitet",
-     "id": "0f95d189-cda8-4e1a-9599-4afc20a8c393",
+     "id": "770f7e50-15bd-4745-b543-85ae4fdef2b7",
      "references": [
       "9d322b5b-cbb3-4bbe-9a6e-cf83c09f8e7a",
-      "40884d67-56b1-487a-b5b3-9028e9dee7c0",
       "65e15e23-7b53-4e57-b39a-3672947357fe",
       "2e1c1905-2835-4a43-b5b3-21d552cbf54d",
+      "1c3be274-e611-49c8-8852-b171f0e06cde",
       "ac648575-f923-40a1-9e6e-c42303d3d735",
       "06b561bf-da3e-43c1-9f87-5082cfcda03d",
       "fd499432-63d3-4752-a6cf-5367b5362c05",
       "432fc28f-a960-483f-b5a3-50f0e1e05943",
       "f4eb3c85-b8d5-47ab-bd89-f9d9c89db6cc",
       "348f777e-62d4-4e07-b990-be50f78a1373",
-      "476f1458-374f-4960-9324-9dcc533b8618"
+      "476f1458-374f-4960-9324-9dcc533b8618",
+      "40884d67-56b1-487a-b5b3-9028e9dee7c0"
      ]
     },
-    "c3a851f3-3e34-47ed-95d7-44ee8b6a98e2": {
+    "4e5cd4e1-7665-437f-a045-82013012aaa4": {
      "title": "Rumkorrektion",
-     "id": "c3a851f3-3e34-47ed-95d7-44ee8b6a98e2",
+     "id": "4e5cd4e1-7665-437f-a045-82013012aaa4",
      "references": [
       "1c3be274-e611-49c8-8852-b171f0e06cde",
       "fd499432-63d3-4752-a6cf-5367b5362c05",
+      "2e1c1905-2835-4a43-b5b3-21d552cbf54d",
+      "2d84c2c3-dc33-4275-b320-777ce93f2669",
       "432fc28f-a960-483f-b5a3-50f0e1e05943",
-      "8c31c00f-1693-4339-8bde-16b36fd7b1bb",
-      "2d84c2c3-dc33-4275-b320-777ce93f2669"
-     ]
-    },
-    "776c1102-10b3-425c-868a-2120c82b92ae": {
-     "title": "Software og streaming",
-     "id": "776c1102-10b3-425c-868a-2120c82b92ae",
-     "references": [
-      "9d322b5b-cbb3-4bbe-9a6e-cf83c09f8e7a",
-      "fd499432-63d3-4752-a6cf-5367b5362c05",
-      "2d84c2c3-dc33-4275-b320-777ce93f2669",
-      "476f1458-374f-4960-9324-9dcc533b8618"
-     ]
-    },
-    "a9a3dadd-1d38-429c-b1a1-2688d46d91aa": {
-     "title": "Design og byggekvalitet",
-     "id": "a9a3dadd-1d38-429c-b1a1-2688d46d91aa",
-     "references": [
-      "9d322b5b-cbb3-4bbe-9a6e-cf83c09f8e7a",
-      "65e15e23-7b53-4e57-b39a-3672947357fe",
-      "2d84c2c3-dc33-4275-b320-777ce93f2669",
       "8c31c00f-1693-4339-8bde-16b36fd7b1bb"
      ]
     },
-    "c19b98a4-6aa7-4d9e-bc83-145fb27ebed7": {
-     "title": "Brugervenlighed",
-     "id": "c19b98a4-6aa7-4d9e-bc83-145fb27ebed7",
+    "bc8e9560-a338-49dd-94db-4e41cf69f28b": {
+     "title": "Design og byggekvalitet",
+     "id": "bc8e9560-a338-49dd-94db-4e41cf69f28b",
      "references": [
+      "9d322b5b-cbb3-4bbe-9a6e-cf83c09f8e7a",
       "65e15e23-7b53-4e57-b39a-3672947357fe",
-      "1c3be274-e611-49c8-8852-b171f0e06cde",
-      "2d84c2c3-dc33-4275-b320-777ce93f2669"
+      "2d84c2c3-dc33-4275-b320-777ce93f2669",
+      "8c31c00f-1693-4339-8bde-16b36fd7b1bb",
+      "40884d67-56b1-487a-b5b3-9028e9dee7c0"
+     ]
+    },
+    "2892f244-69a1-4fd7-8cd0-83bdf9b13e2b": {
+     "title": "Software og streaming",
+     "id": "2892f244-69a1-4fd7-8cd0-83bdf9b13e2b",
+     "references": [
+      "9d322b5b-cbb3-4bbe-9a6e-cf83c09f8e7a",
+      "fd499432-63d3-4752-a6cf-5367b5362c05",
+      "2d84c2c3-dc33-4275-b320-777ce93f2669",
+      "476f1458-374f-4960-9324-9dcc533b8618",
+      "8c31c00f-1693-4339-8bde-16b36fd7b1bb"
      ]
     }
    },

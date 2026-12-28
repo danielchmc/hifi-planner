@@ -255,7 +255,7 @@
    "id": 69783
   },
   "stockItemAlternative": {
-   "save": "4.000,-",
+   "save": "2.000,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=NADT758V3I",
    "availableQuantity": 2,
    "lowestPrice": "9.999,-"
@@ -269,14 +269,30 @@
     "productCode": "NADT758V3IGR",
     "ean": "786357000312",
     "priceDetails": {
-     "priceValueId": 1323217,
-     "price": 13999,
-     "priceFormatted": "13.999,-",
+     "priceValueId": 1356878,
+     "price": 11999,
+     "priceFormatted": "11.999,-",
+     "priceBefore": 13999,
+     "priceBeforeFormatted": "13.999,-",
+     "priceSavingsFormatted": "2.000,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 13999
+     "offerExpiryDate": "2027-01-23T22:59:00Z",
+     "unitPrice": 11999,
+     "unitPriceBefore": 13999
     },
+    "ribbons": [
+     {
+      "text": "Spar 14%",
+      "ribbonType": "discount",
+      "link": {
+       "title": "",
+       "target": "_blank",
+       "kind": "LinkInfo"
+      }
+     }
+    ],
     "techSpecs": [
      {
       "index": 37,
@@ -315,7 +331,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 5,
-     "availableQuantity": 139,
+     "availableQuantity": 138,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -375,48 +391,55 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NAD T758V3i roses især for en varm, kraftfuld og detaljeret lyd, der gør både musik og film mere medrivende. BluOS-streaming og Dirac-rumkorrektion giver værdifuld fleksibilitet, men BluOS-netværket kan være ustabilt, og opsætningen kan kræve tålmodighed. Samlet set leverer forstærkeren en meget engagerende og alsidig præstation trods enkelte software- og forbindelsesproblemer.",
+   "summary": "NAD T758V3I roses generelt for varm, kraftfuld og medrivende lyd til både musik og film med fremragende klarhed, dynamik og forstærkerstyrke. BluOS, Tidal og NAS-integration giver stor alsidighed, mens Dirac Live kan forbedre systemets ydelse markant. Stabiliteten i BluOS via trådløst netværk og den indledende opsætning skaber dog frustration hos nogle ejere, selv om en kablet netværksforbindelse tilsyneladende løser forbindelsesproblemerne.",
    "headlines": {
-    "powerful, detailed sound": {
-     "sentimentAnalysis": "Anmelderne roser konsekvent den høje effekt, den afbalancerede gengivelse og de fine detaljer.",
-     "simpleTitle": "Kraftfuld, detaljeret lyd",
+    "powerful, immersive sound": {
+     "sentimentAnalysis": "Forstærkeren leverer kraftfuld, biograflignende og medrivende lyd med masser af smæk til både musik og film.",
+     "simpleTitle": "Kraftfuld, medrivende lyd",
      "bias": "positive",
-     "key": "power",
-     "groupId": "911caa11-d45a-4b7a-a4fa-b099488395f4"
+     "key": "powerful_immersive_sound",
+     "groupId": "2376cfd3-ba72-48a7-8f9b-414291952e1d"
     },
-    "immersive music and cinema": {
-     "sentimentAnalysis": "Gengivelsen beskrives som fornøjelig til musik og overbevisende biografagtig til film.",
-     "simpleTitle": "Medrivende musik og biograflyd",
+    "excellent for music": {
+     "sentimentAnalysis": "Musikafspilningen opleves som en daglig fornøjelse med fremragende detaljer og en meget behagelig gengivelse.",
+     "simpleTitle": "Fremragende til musik",
      "bias": "positive",
-     "key": "cinema",
-     "groupId": "911caa11-d45a-4b7a-a4fa-b099488395f4"
+     "key": "music_playback",
+     "groupId": "2376cfd3-ba72-48a7-8f9b-414291952e1d"
     },
-    "bluOS enables convenient streaming": {
-     "sentimentAnalysis": "BluOS værdsættes for integration med Tidal, NAS-musiksamlinger og andre Bluesound-produkter.",
-     "simpleTitle": "BluOS giver praktisk streaming",
+    "bluOS streaming is versatile": {
+     "sentimentAnalysis": "BluOS giver praktisk alsidighed via Tidal, NAS-musikbiblioteker og integration med andre Bluesound-produkter.",
+     "simpleTitle": "BluOS-streaming er alsidig",
      "bias": "positive",
-     "key": "streaming",
-     "groupId": "847cadfb-44c7-41cb-b482-c603709c52d0"
+     "key": "bluos_streaming",
+     "groupId": "cc4a0bb1-67b9-4719-9e6b-b869c3d01cd3"
     },
-    "bluOS connectivity can be unreliable": {
-     "sentimentAnalysis": "BluOS-brugere rapporterer om sporadisk drift, Wi-Fi-udfald og behov for nulstilling eller kablet netværk.",
-     "simpleTitle": "BluOS-forbindelsen kan være ustabil",
+    "bluOS wireless operation is unreliable": {
+     "sentimentAnalysis": "Den trådløse BluOS-forbindelse kan være ustabil med udfald og behov for nulstillinger; en kablet forbindelse giver en mere pålidelig løsning.",
+     "simpleTitle": "Trådløs BluOS-drift er ustabil",
      "bias": "negative",
-     "key": "network_issues",
-     "groupId": "847cadfb-44c7-41cb-b482-c603709c52d0"
+     "key": "bluos_wireless_reliability",
+     "groupId": "cc4a0bb1-67b9-4719-9e6b-b869c3d01cd3"
     },
-    "setup may require patience": {
-     "sentimentAnalysis": "Nogle ejere oplever den første opsætning og Dirac-justeringen som krævende frem for enkel.",
-     "simpleTitle": "Opsætningen kan kræve tålmodighed",
+    "dirac Live can transform the sound": {
+     "sentimentAnalysis": "Dirac Live betragtes som en stor forbedring, mens en afbalanceret lyd allerede er mulig før rumkorrektion.",
+     "simpleTitle": "Dirac Live kan forvandle lyden",
+     "bias": "positive",
+     "key": "dirac_improvement",
+     "groupId": "f9e013e9-e865-44aa-95cc-67a4e806d72d"
+    },
+    "initial setup can be challenging": {
+     "sentimentAnalysis": "Opsætning af systemet og Dirac-appen kan kræve tålmodighed og fejlfinding, før alt fungerer problemfrit.",
+     "simpleTitle": "Den indledende opsætning kan være udfordrende",
      "bias": "negative",
-     "key": "setup_challenge",
-     "groupId": "a22c9966-e224-47fd-a17c-f978b5e841dc"
+     "key": "setup_difficulty",
+     "groupId": "421e95b8-bd19-4738-81e0-2887c6d1b82b"
     }
    },
    "grouping": {
-    "911caa11-d45a-4b7a-a4fa-b099488395f4": {
+    "2376cfd3-ba72-48a7-8f9b-414291952e1d": {
      "title": "Lydkvalitet",
-     "id": "911caa11-d45a-4b7a-a4fa-b099488395f4",
+     "id": "2376cfd3-ba72-48a7-8f9b-414291952e1d",
      "references": [
       "4ba09058-531a-4a4c-ae7b-b204b631db5e",
       "b5ed1d19-93d8-4f3f-96f6-5d9989f6644b",
@@ -425,6 +448,7 @@
       "e08a1e7b-d469-428c-abc5-f3d263670662",
       "14ff1661-b5f3-4239-94da-310b6398df6a",
       "6f385cf3-d373-4bef-a6ef-b54058634167",
+      "dd986ace-843c-4e80-8086-732e18db94de",
       "562aa3d4-8c8e-4698-bbb6-831dafb73dd9",
       "6c3801de-2259-4241-b3a8-469f28451358",
       "4cc8b456-405f-4c8a-a55b-08529a4d06aa",
@@ -432,25 +456,31 @@
       "44d4bbb2-e74c-478b-b33e-f1ab6b61565d"
      ]
     },
-    "a22c9966-e224-47fd-a17c-f978b5e841dc": {
-     "title": "Opsætning og rumkorrektion",
-     "id": "a22c9966-e224-47fd-a17c-f978b5e841dc",
-     "references": [
-      "4039a07a-335a-4100-90f3-d6a6bd1b1c2d",
-      "b667b1cb-c475-42b0-8ff4-ec11b29c8c14",
-      "14ff1661-b5f3-4239-94da-310b6398df6a",
-      "b8c6e146-53e5-4207-a140-5399ea33dc55",
-      "e1b57609-7f15-42cc-bc4b-4c4d74312eca"
-     ]
-    },
-    "847cadfb-44c7-41cb-b482-c603709c52d0": {
+    "cc4a0bb1-67b9-4719-9e6b-b869c3d01cd3": {
      "title": "BluOS og tilslutning",
-     "id": "847cadfb-44c7-41cb-b482-c603709c52d0",
+     "id": "cc4a0bb1-67b9-4719-9e6b-b869c3d01cd3",
      "references": [
       "b5ed1d19-93d8-4f3f-96f6-5d9989f6644b",
       "b667b1cb-c475-42b0-8ff4-ec11b29c8c14",
       "b8c6e146-53e5-4207-a140-5399ea33dc55",
       "6f385cf3-d373-4bef-a6ef-b54058634167"
+     ]
+    },
+    "f9e013e9-e865-44aa-95cc-67a4e806d72d": {
+     "title": "Rumkorrektion",
+     "id": "f9e013e9-e865-44aa-95cc-67a4e806d72d",
+     "references": [
+      "4039a07a-335a-4100-90f3-d6a6bd1b1c2d",
+      "b667b1cb-c475-42b0-8ff4-ec11b29c8c14",
+      "b8c6e146-53e5-4207-a140-5399ea33dc55"
+     ]
+    },
+    "421e95b8-bd19-4738-81e0-2887c6d1b82b": {
+     "title": "Opsætning",
+     "id": "421e95b8-bd19-4738-81e0-2887c6d1b82b",
+     "references": [
+      "14ff1661-b5f3-4239-94da-310b6398df6a",
+      "b8c6e146-53e5-4207-a140-5399ea33dc55"
      ]
     }
    },

@@ -91,11 +91,11 @@
      "productCode": "NADMDCDDHDMI2"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 24. juli",
+     "deliveryDate": "2027-07-24T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -131,58 +131,73 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NADMDCDDHDMIX2 giver en kraftfuld, varm og dynamisk forbedring af TV-lyden med klar, detaljeret lyd og praktisk HDMI-tilslutning. Opsætningen roses for at gøre tilslutninger enklere og reducere behovet for ekstra kabler og bokse. Kompatibiliteten er dog ikke universel, da der rapporteres om ustabilitet samt 4K- eller systemspecifikke problemer i visse opsætninger.",
+   "summary": "NADMDCDDHDMIX2 er en meget effektiv HDMI-opgradering med varm, detaljeret og slagkraftig TV-lyd samt enkel tilslutning til kompatibelt NAD-udstyr. Adapteren gør opsætninger med flere enheder mere overskuelige og praktiske og forbedrer lyden i forhold til TV-højttalere og optiske forbindelser. Kompatibiliteten kan være begrænset i visse konfigurationer, og enkelte rapporter nævner ustabilitet eller begrænset understøttelse af bestemte kilder.",
    "headlines": {
-    "convenient HDMI connection for TV audio and multiple devices": {
-     "sentimentAnalysis": "Modulet værdsættes for enkel integration med TV og for at gøre forbindelsen mellem flere enheder lettere.",
-     "simpleTitle": "Praktisk HDMI-tilslutning til TV-lyd og flere enheder",
+    "works as intended with minimal effort": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver produktet som præcis det nødvendige og som pålideligt fungerende.",
+     "simpleTitle": "Fungerer som forventet uden større besvær",
      "bias": "positive",
-     "key": "easy-hdmi-connection",
-     "groupId": "675dee7c-7499-4779-8f3b-a3565bf9b846"
+     "key": "ease-of-use",
+     "groupId": "88925219-f27e-439b-aee2-fb30839d41d2"
     },
-    "compatibility and stability problems occur in some setups": {
-     "sentimentAnalysis": "Visse installationer oplever inkompatibilitet, forsinkede eller manglende signaler samt behov for at udskifte et ældre modul for at få 4K-understøttelse.",
-     "simpleTitle": "Kompatibilitets- og stabilitetsproblemer forekommer i visse opsætninger",
+    "clearer, better sound than alternative connections": {
+     "sentimentAnalysis": "Adapteren roses for at forbedre TV-lyden og gengive flere detaljer end optisk forbindelse eller TV-lyd.",
+     "simpleTitle": "Klarere og bedre lyd end med alternative forbindelser",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "1e8d1a4c-7107-4b87-ac47-6fe0431073a5"
+    },
+    "simple connection for a cleaner setup": {
+     "sentimentAnalysis": "HDMI-modulet værdsættes for at gøre TV- og fler-enhedsforbindelser enkle og reducere kabel- og boksrod.",
+     "simpleTitle": "Enkel tilslutning til et mere overskueligt setup",
+     "bias": "positive",
+     "key": "hdmi-connectivity",
+     "groupId": "769db89b-997c-42c2-8d8c-241fa43bc7da"
+    },
+    "compatibility can limit usefulness": {
+     "sentimentAnalysis": "Nogle opsætninger kræver en kompatibel konfiguration eller et nyere modul, hvilket gør købet skuffende, når det eksisterende udstyr ikke understøttes.",
+     "simpleTitle": "Kompatibilitet kan begrænse anvendeligheden",
      "bias": "negative",
-     "key": "setup-compatibility-issues",
-     "groupId": "50ac7f0c-cc0f-4ffe-838c-0bafd6057b2c"
-    },
-    "clearer, more detailed sound than optical connection or TV speakers": {
-     "sentimentAnalysis": "Lyden opleves som en klar forbedring med flere detaljer end fra TV-højttalere eller via en optisk forbindelse.",
-     "simpleTitle": "Klarere og mere detaljeret lyd end via optisk forbindelse eller TV-højttalere",
-     "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "90a74346-836a-4beb-ba9e-b80318351941"
+     "key": "compatibility",
+     "groupId": "4d83ca6d-d36d-4a77-bfd4-c847ba676f02"
     }
    },
    "grouping": {
-    "675dee7c-7499-4779-8f3b-a3565bf9b846": {
-     "title": "HDMI-tilslutning",
-     "id": "675dee7c-7499-4779-8f3b-a3565bf9b846",
+    "88925219-f27e-439b-aee2-fb30839d41d2": {
+     "title": "Brugervenlighed",
+     "id": "88925219-f27e-439b-aee2-fb30839d41d2",
      "references": [
-      "f4944468-e134-4100-b55a-e4273b87733d",
-      "7599560b-fe56-4e27-8c83-9cba9392653f",
+      "4fd3bcd6-97f3-4ba7-9aad-48843718df8c",
+      "ef17fdf0-45e9-47a6-8117-5d70a54b966a",
       "faba9e79-44fe-4262-b0ce-b83baf05faf4",
-      "fa431ed5-c0c2-405c-a7d0-1dd0f674bdcc"
+      "fa431ed5-c0c2-405c-a7d0-1dd0f674bdcc",
+      "f58d025f-69ce-4c23-b317-0fd3fba801a9"
      ]
     },
-    "50ac7f0c-cc0f-4ffe-838c-0bafd6057b2c": {
-     "title": "Kompatibilitet og stabilitet",
-     "id": "50ac7f0c-cc0f-4ffe-838c-0bafd6057b2c",
-     "references": [
-      "34bb4aae-09fa-4d55-92fe-e84f50fbaff0",
-      "8d7edbf8-75ac-4d58-837a-fb8c36f464c3",
-      "e481e0e2-b4dd-4adf-8008-94c930cb5d58",
-      "4491f547-6ba4-4796-8141-fe03a011637d"
-     ]
-    },
-    "90a74346-836a-4beb-ba9e-b80318351941": {
+    "1e8d1a4c-7107-4b87-ac47-6fe0431073a5": {
      "title": "Lydkvalitet",
-     "id": "90a74346-836a-4beb-ba9e-b80318351941",
+     "id": "1e8d1a4c-7107-4b87-ac47-6fe0431073a5",
      "references": [
       "f4944468-e134-4100-b55a-e4273b87733d",
       "642a3161-59a4-4b6f-99b4-660dbfa7034c",
       "a8b7e8e7-2ba4-4832-8aa7-2b97eb7aac92"
+     ]
+    },
+    "769db89b-997c-42c2-8d8c-241fa43bc7da": {
+     "title": "HDMI-tilslutning",
+     "id": "769db89b-997c-42c2-8d8c-241fa43bc7da",
+     "references": [
+      "f4944468-e134-4100-b55a-e4273b87733d",
+      "faba9e79-44fe-4262-b0ce-b83baf05faf4",
+      "fa431ed5-c0c2-405c-a7d0-1dd0f674bdcc"
+     ]
+    },
+    "4d83ca6d-d36d-4a77-bfd4-c847ba676f02": {
+     "title": "Kompatibilitet",
+     "id": "4d83ca6d-d36d-4a77-bfd4-c847ba676f02",
+     "references": [
+      "34bb4aae-09fa-4d55-92fe-e84f50fbaff0",
+      "4491f547-6ba4-4796-8141-fe03a011637d"
      ]
     }
    },
