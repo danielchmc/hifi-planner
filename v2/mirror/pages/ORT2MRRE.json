@@ -21,7 +21,7 @@
    "e53ab7bc-53a3-4ccb-965d-004e3e58f955",
    "7c1848fa-af20-4bae-bd10-c4909e3d5dfd"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 217901,
@@ -115,12 +115,11 @@
      "productCode": "ORT2MRRED"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -154,8 +153,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 299,
-       "unitPriceBefore": 249
+       "unitPrice": 299
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -171,41 +169,41 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORT2MRRE er en begejstrende opgradering, der leverer en varm, slagkraftig og mærkbart klarere lyd fra vinyl. Flere detaljer, kraftigere bas og en meget fornøjelig lytteoplevelse gør pickup'en til et fremragende køb. Den nemme gendannelse af pladespillerens funktion og de gennemgående positive lydindtryk fuldender en overbevisende helhed.",
+   "summary": "ORT2MRRE leverer en varm, slagkraftig og meget detaljeret opgradering til Rega-, Denon- og andre pladespillere. Den tydelige lydforbedring, den levende detaljegengivelse og de kraftigere basfrekvenser bliver konsekvent rost, og flere lyttere genopdager deres plader og hører instrumenter, som tidligere var skjult. Den stærke lydkvalitet, den attraktive pris og den pålidelige service gør pickup’en til en særdeles overbevisende vinylopgradering.",
    "headlines": {
-    "a clearly audible sound upgrade": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver en markant og umiddelbart hørbar forbedring i forhold til den tidligere lyd.",
-     "simpleTitle": "En tydeligt hørbar lydforbedring",
+    "clearly improved sound": {
+     "sentimentAnalysis": "Pickup’en roses bredt for en tydeligt hørbar og betydelig forbedring i forhold til tidligere opsætninger.",
+     "simpleTitle": "Tydeligt forbedret lyd",
      "bias": "positive",
-     "key": "sound-upgrade",
-     "groupId": "9dfc0a79-5706-419f-984e-7e78313393b4"
+     "key": "sound-improvement",
+     "groupId": "bb473618-a975-402e-8d7a-0ee79d336e8d"
     },
-    "strong overall sound quality": {
-     "sentimentAnalysis": "Korte, men konsekvent positive anmeldelser beskriver den samlede lyd som fremragende, god eller af høj kvalitet.",
-     "simpleTitle": "Stærk lydkvalitet samlet set",
+    "strong, clear sound": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som fremragende, flot, super eller af høj kvalitet.",
+     "simpleTitle": "Kraftig, klar lyd",
      "bias": "positive",
-     "key": "overall-sound",
-     "groupId": "9dfc0a79-5706-419f-984e-7e78313393b4"
+     "key": "strong-clear-sound",
+     "groupId": "bb473618-a975-402e-8d7a-0ee79d336e8d"
     },
-    "more revealing detail and stronger bass": {
-     "sentimentAnalysis": "Pickup'en roses for at gøre tidligere uhørte instrumenter hørbare og gengive de lave frekvenser tydeligere.",
-     "simpleTitle": "Flere detaljer og kraftigere bas",
+    "helpful service and fast delivery": {
+     "sentimentAnalysis": "Servicen roses for gode råd, problemfri håndtering, hurtig levering og sikker emballage.",
+     "simpleTitle": "God service og hurtig levering",
      "bias": "positive",
-     "key": "detail-and-bass",
-     "groupId": "9dfc0a79-5706-419f-984e-7e78313393b4"
+     "key": "helpful-service-delivery",
+     "groupId": "b0ec790b-db5e-4ec2-8226-5e3c9e6c23fe"
     },
-    "excellent value for money": {
-     "sentimentAnalysis": "Produktet vurderes som meget prisvenligt og kombinerer stærk ydeevne med en lav eller rimelig pris.",
-     "simpleTitle": "Fremragende værdi for pengene",
+    "excellent value": {
+     "sentimentAnalysis": "Anmeldelserne fremstiller pickup’en som et prisbilligt køb med stærk ydeevne.",
+     "simpleTitle": "Fremragende værdi",
      "bias": "positive",
-     "key": "value-for-money",
-     "groupId": "5203c478-0a31-4116-ae37-1f28b16758f3"
+     "key": "excellent-value",
+     "groupId": "78701012-f18d-4151-abce-e4761a01c07a"
     }
    },
    "grouping": {
-    "9dfc0a79-5706-419f-984e-7e78313393b4": {
+    "bb473618-a975-402e-8d7a-0ee79d336e8d": {
      "title": "Lydkvalitet",
-     "id": "9dfc0a79-5706-419f-984e-7e78313393b4",
+     "id": "bb473618-a975-402e-8d7a-0ee79d336e8d",
      "references": [
       "e6ba51f5-e18c-4613-8853-cd6ad570ff9a",
       "eda0acfa-2ae5-4ae7-a863-840455ae82e9",
@@ -219,9 +217,18 @@
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"
      ]
     },
-    "5203c478-0a31-4116-ae37-1f28b16758f3": {
+    "b0ec790b-db5e-4ec2-8226-5e3c9e6c23fe": {
+     "title": "Service og levering",
+     "id": "b0ec790b-db5e-4ec2-8226-5e3c9e6c23fe",
+     "references": [
+      "01d52f6e-abc3-4b16-a66b-839b5c4e174b",
+      "38898b61-617a-45cd-912e-57ba327c17b9",
+      "6aee5f41-6fae-446d-9712-90212b851b0d"
+     ]
+    },
+    "78701012-f18d-4151-abce-e4761a01c07a": {
      "title": "Værdi for pengene",
-     "id": "5203c478-0a31-4116-ae37-1f28b16758f3",
+     "id": "78701012-f18d-4151-abce-e4761a01c07a",
      "references": [
       "9d948991-5cd4-4dff-b3d1-ec64300f9019",
       "d20c7f8d-e17e-4932-a0f9-b3e2d37ae887"

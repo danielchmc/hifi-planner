@@ -27,7 +27,7 @@
    "f3a56a00-f0c3-49f3-b418-7debcae49b01",
    "97d3af08-df29-4665-a62d-4436ea4a0fa7"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 258071,
@@ -165,12 +165,11 @@
      "productCode": "ORTCONCOM5S"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 2,
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -212,8 +211,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 299,
-       "unitPriceBefore": 249
+       "unitPrice": 299
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",

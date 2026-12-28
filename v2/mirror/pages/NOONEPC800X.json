@@ -136,30 +136,14 @@
     "productCode": "NOONEPC800BK",
     "ean": "5706957016549",
     "priceDetails": {
-     "priceValueId": 1352061,
-     "price": 199,
-     "priceFormatted": "199,-",
-     "priceBefore": 299,
-     "priceBeforeFormatted": "299,-",
-     "priceSavingsFormatted": "100,-",
+     "priceValueId": 1323941,
+     "price": 299,
+     "priceFormatted": "299,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-24T22:59:00Z",
-     "unitPrice": 199,
-     "unitPriceBefore": 299
+     "unitPrice": 299
     },
-    "ribbons": [
-     {
-      "text": "Spar 33%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -193,8 +177,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 3205,
+     "numberOfStoresExperience": 24,
+     "availableQuantity": 3180,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -235,74 +219,70 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "NOONEPC800X giver god værdi for pengene, tydelig samtalekvalitet, enkel brug med kabel og generelt behagelig lyd, men lydoplevelsen deler vandene markant. Flere anmeldelser roser den afbalancerede og behagelige gengivelse til prisen, mens andre kritiserer svag bas, et tyndt eller lukket lydbillede samt skarp eller indelukket lyd. Pålidelighed, pasform og kabelhåndtering er svage punkter, med gentagne meldinger om defekte ørestykker og støj fra kabelbevægelser.",
+   "summary": "NOONEPC800X giver god værdi for pengene med tydelig samtalekvalitet, en god mikrofon og generelt behagelig lyd til prisen. Lydkvaliteten opleves dog forskelligt: Flere roser gengivelsen, mens andre kritiserer svag bas, en tynd eller skarp lyd og et lukket lydbillede. Holdbarhed og pasform er tydelige svagheder, selv om den enkle ledningsforbindelse er praktisk.",
    "headlines": {
-    "weak bass and thin, closed sound": {
-     "sentimentAnalysis": "Flere anmeldelser kritiserer utilstrækkelig bas og en tynd, indelukket gengivelse.",
-     "simpleTitle": "Svag bas og tynd, lukket lyd",
+    "weak bass and thin or harsh sound": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver svag bas samt en tynd, indelukket eller for skarp gengivelse.",
+     "simpleTitle": "Svag bas og tynd eller skarp lyd",
      "bias": "negative",
      "key": "weak-bass",
-     "groupId": "6342a9af-08b5-467d-bcf8-c3f940c0b734"
+     "groupId": "a6cc362d-0521-4e79-8d56-441161c5cb71"
     },
-    "pleasant sound for the price": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver lyden som klar, behagelig og god til prisen.",
-     "simpleTitle": "Behagelig lyd til prisen",
+    "clear, pleasant sound for the price": {
+     "sentimentAnalysis": "Lyden roses som klar, behagelig og god til prisen med en varm og fornøjelig gengivelse.",
+     "simpleTitle": "Klar og behagelig lyd til prisen",
      "bias": "positive",
      "key": "sound-value",
-     "groupId": "6342a9af-08b5-467d-bcf8-c3f940c0b734"
+     "groupId": "a6cc362d-0521-4e79-8d56-441161c5cb71"
     },
-    "clear calls and capable microphone": {
-     "sentimentAnalysis": "Stemmesamtaler roses gentagne gange for tydelighed, og mikrofonerne fungerer godt.",
+    "strong call clarity and microphone performance": {
+     "sentimentAnalysis": "Samtalekvaliteten roses konsekvent for tydelig tale og god mikrofonoptagelse.",
      "simpleTitle": "Tydelige samtaler og god mikrofon",
      "bias": "positive",
-     "key": "clear-calls",
-     "groupId": "8931a0b4-8d69-4ac3-b6b8-68376915569f"
+     "key": "call-clarity",
+     "groupId": "208cf33d-6edd-4769-a964-ff23b02ecffc"
     },
-    "repeated earbud failures": {
-     "sentimentAnalysis": "Flere anmeldelser fortæller, at ét ørestykke stopper efter kort tid, hvilket tyder på tvivlsom holdbarhed.",
-     "simpleTitle": "Gentagne fejl på ørestykker",
+    "recurring one-sided failures and connection issues": {
+     "sentimentAnalysis": "Pålidelighedsproblemerne omfatter ustabil kontakt og tidligt svigt af den ene øretelefon.",
+     "simpleTitle": "Gentagne fejl i den ene side og kontaktproblemer",
      "bias": "negative",
-     "key": "earbud-failures",
-     "groupId": "6b679695-7913-433b-ae7a-b78de7cbb390"
+     "key": "failures",
+     "groupId": "602fa9e6-f4d6-4a1e-b0bf-55412208bec1"
     },
-    "cable tangles and transmits movement noise": {
-     "sentimentAnalysis": "Kablet kritiseres for at filtre under opbevaring og overføre håndteringsstøj til ørerne.",
-     "simpleTitle": "Kablet filtrer og overfører bevægelsesstøj",
+    "comfort and fit can be inconsistent": {
+     "sentimentAnalysis": "Pasformen kritiseres som dårlig, og kabelstøj ved bevægelse øger ubehaget for nogle brugere.",
+     "simpleTitle": "Pasform og komfort er ikke altid overbevisende",
      "bias": "negative",
-     "key": "cable-noise",
-     "groupId": "7c40cc7c-57e3-4e03-b102-9acada761cc5"
+     "key": "fit-issues",
+     "groupId": "eb73f53a-f300-45e5-b5da-d391445de3d9"
     }
    },
    "grouping": {
-    "6342a9af-08b5-467d-bcf8-c3f940c0b734": {
+    "a6cc362d-0521-4e79-8d56-441161c5cb71": {
      "title": "Lydkvalitet",
-     "id": "6342a9af-08b5-467d-bcf8-c3f940c0b734",
+     "id": "a6cc362d-0521-4e79-8d56-441161c5cb71",
      "references": [
       "267074b3-fb06-4236-9a35-e02f22a0b9b7",
       "007a8f83-ec1c-41e1-8250-a27dcc232f25",
       "2b3a4ec1-df0a-4e96-9b96-98230d543079",
       "c75f6d87-0076-4d63-9989-b7c91bc7c639",
-      "e97e34bc-047c-42d7-aeec-5983c7f670ca",
       "d683f7e7-7bba-4947-8659-706725d585ed",
       "82ebdc3e-8dce-4bf7-aac2-f323b6c36d1f",
       "43c20458-aec0-4101-92e2-03de80bc7bbe",
       "dc3e0872-6ba4-4d91-959d-67ee748aa8be",
       "b7e0d084-d39e-4921-93f3-3916df6e0d78",
       "f1117b62-4be2-4169-9264-f6033e0956cd",
-      "2deded41-c718-454a-a48b-0bed252280f2",
-      "8fa29ea3-cd1f-4cd8-b002-96718c118026",
       "1ff06507-8ff7-4481-9f68-c8c352108e47",
       "cd8367fc-9682-44c2-9439-20a828d1e13d",
       "0552855d-38b2-4ba5-8395-b00b8d076e3a",
       "6ee8abf4-c614-4233-bed6-99adca9dfe47",
       "e85b1591-0f45-491c-971b-77555bd020d1",
-      "1b2f74ea-dd9f-415f-945d-075ebe1ed8e2",
       "de0d58fa-51ed-45e1-89a0-196e713a710e"
      ]
     },
-    "8931a0b4-8d69-4ac3-b6b8-68376915569f": {
-     "title": "Samtalekvalitet",
-     "id": "8931a0b4-8d69-4ac3-b6b8-68376915569f",
+    "208cf33d-6edd-4769-a964-ff23b02ecffc": {
+     "title": "Samtalekvalitet og mikrofon",
+     "id": "208cf33d-6edd-4769-a964-ff23b02ecffc",
      "references": [
       "e97e34bc-047c-42d7-aeec-5983c7f670ca",
       "2deded41-c718-454a-a48b-0bed252280f2",
@@ -310,9 +290,9 @@
       "6ee8abf4-c614-4233-bed6-99adca9dfe47"
      ]
     },
-    "6b679695-7913-433b-ae7a-b78de7cbb390": {
-     "title": "Driftssikkerhed",
-     "id": "6b679695-7913-433b-ae7a-b78de7cbb390",
+    "602fa9e6-f4d6-4a1e-b0bf-55412208bec1": {
+     "title": "Pålidelighed",
+     "id": "602fa9e6-f4d6-4a1e-b0bf-55412208bec1",
      "references": [
       "747a09f3-2d69-4c84-bd63-497e70b720e3",
       "9116d4dc-e2c4-4074-b93e-671692e48fa8",
@@ -320,11 +300,11 @@
       "56c1160d-1765-483a-be48-41970185390f"
      ]
     },
-    "7c40cc7c-57e3-4e03-b102-9acada761cc5": {
-     "title": "Kabelhåndtering",
-     "id": "7c40cc7c-57e3-4e03-b102-9acada761cc5",
+    "eb73f53a-f300-45e5-b5da-d391445de3d9": {
+     "title": "Pasform og komfort",
+     "id": "eb73f53a-f300-45e5-b5da-d391445de3d9",
      "references": [
-      "60b13ac1-cb93-46d0-a891-66324f114d4b",
+      "f1e7f980-ddbf-4acb-a73d-2c361f7717f7",
       "e85b1591-0f45-491c-971b-77555bd020d1"
      ]
     }

@@ -162,7 +162,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 91,
+        "availableQuantity": 89,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.499,-",
@@ -195,7 +195,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 1,
+        "availableQuantity": 2,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "9.998,-",
@@ -218,7 +218,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 40,
+        "availableQuantity": 38,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "9.998,-",
@@ -228,7 +228,101 @@
        "quantity": 2
       }
      ],
-     "parentProductCode": "DALIOBERONONWALLC"
+     "parentProductCode": "DALIOBERONONWALLC",
+     "reviews": {
+      "summary": "DALIOBERONONWALLC leverer overraskende fyldig, naturlig og omsluttende lyd fra et slankt og diskret vægmonteret design. De kompakte mål passer flot ind i mindre rum og fungerer især godt som surroundhøjttalere. De korte strømkabler er den vigtigste tilbagevendende ulempe, mens tilslutning til SoundHub beskrives som nem.",
+      "headlines": {
+       "rich, natural and immersive sound": {
+        "sentimentAnalysis": "Anmeldelserne beskriver en overraskende fyldig, behagelig, naturlig og bred lyd med imponerende stereoperspektiv og god klarhed.",
+        "simpleTitle": "Fyldig, naturlig og omsluttende lyd",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "ab2b7863-d1df-48db-92fc-f73a7927a779"
+       },
+       "slim and discreet wall integration": {
+        "sentimentAnalysis": "Den flade, kompakte form værdsættes gentagne gange for diskret vægmontering, installation på begrænset plads og flot visuel integration.",
+        "simpleTitle": "Slank og diskret vægintegration",
+        "bias": "positive",
+        "key": "design-and-size",
+        "groupId": "507be636-1577-4992-9827-0289934bd147"
+       },
+       "excellent for surround effects": {
+        "sentimentAnalysis": "Højttalerne roses som særdeles kompetente bag- eller surroundkanaler, der leverer de nødvendige effekter i et hjemmebiografsystem.",
+        "simpleTitle": "Fremragende til surroundeffekter",
+        "bias": "positive",
+        "key": "sound-quality",
+        "groupId": "ab2b7863-d1df-48db-92fc-f73a7927a779"
+       },
+       "power cables are too short": {
+        "sentimentAnalysis": "Begge anmeldelser kritiserer de medfølgende strømkabler som for korte og peger på behovet for længere kabler eller en alternativ installationsløsning.",
+        "simpleTitle": "Strømkablerne er for korte",
+        "bias": "negative",
+        "key": "power-cables",
+        "groupId": "e6c928a3-da98-4833-9be6-6b063cb9af48"
+       },
+       "easy SoundHub pairing": {
+        "sentimentAnalysis": "SoundHub-integrationen beskrives som enkel, og højttalerne forbindes problemfrit med SoundHub Compact.",
+        "simpleTitle": "Nem SoundHub-tilslutning",
+        "bias": "positive",
+        "key": "soundhub-connection",
+        "groupId": "5cc91601-8537-4580-842f-5d8cb8357d57"
+       }
+      },
+      "grouping": {
+       "ab2b7863-d1df-48db-92fc-f73a7927a779": {
+        "title": "Lydkvalitet",
+        "id": "ab2b7863-d1df-48db-92fc-f73a7927a779",
+        "references": [
+         "34ac1dfe-006c-4c28-9ac4-be83ebe7ccdb",
+         "41979d0f-84c3-42cf-a08c-be4767f74cc1",
+         "1d40da23-670e-40a2-8fa9-a44d21cbb44f",
+         "b52804be-cf95-4ab5-a522-6d4fbe22ee50",
+         "562506a8-f753-4014-bb15-bf9bf887a68f",
+         "cf58a151-3a2a-404d-aaa4-99371d0fdf0c",
+         "d23e3a6d-0bb7-45d8-bd1e-ad1a759366e4",
+         "176584b1-419d-44af-9397-84fb05ee72ee",
+         "a35667bf-6106-41b6-9cf0-ed57328b5abd",
+         "14c1b5cd-2450-476d-96be-48e0e59a064d"
+        ]
+       },
+       "507be636-1577-4992-9827-0289934bd147": {
+        "title": "Design og størrelse",
+        "id": "507be636-1577-4992-9827-0289934bd147",
+        "references": [
+         "34ac1dfe-006c-4c28-9ac4-be83ebe7ccdb",
+         "1d40da23-670e-40a2-8fa9-a44d21cbb44f",
+         "562506a8-f753-4014-bb15-bf9bf887a68f",
+         "176584b1-419d-44af-9397-84fb05ee72ee"
+        ]
+       },
+       "e6c928a3-da98-4833-9be6-6b063cb9af48": {
+        "title": "Strømkabler",
+        "id": "e6c928a3-da98-4833-9be6-6b063cb9af48",
+        "references": [
+         "41979d0f-84c3-42cf-a08c-be4767f74cc1",
+         "b52804be-cf95-4ab5-a522-6d4fbe22ee50"
+        ]
+       },
+       "5cc91601-8537-4580-842f-5d8cb8357d57": {
+        "title": "SoundHub-forbindelse",
+        "id": "5cc91601-8537-4580-842f-5d8cb8357d57",
+        "references": [
+         "d23e3a6d-0bb7-45d8-bd1e-ad1a759366e4",
+         "176584b1-419d-44af-9397-84fb05ee72ee"
+        ]
+       }
+      },
+      "rating": 4.82758620689655,
+      "count": 29,
+      "reviewCount": 12,
+      "distribution": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 5,
+       "5": 24
+      }
+     }
     },
     {
      "brand": "DALI",
@@ -250,7 +344,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 159,
+        "availableQuantity": 157,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.999,-",
@@ -274,15 +368,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.59411764705882,
-   "count": 170,
-   "reviewCount": 69,
+   "rating": 4.58620689655172,
+   "count": 174,
+   "reviewCount": 70,
    "distribution": {
     "1": 4,
     "2": 3,
     "3": 8,
-    "4": 28,
-    "5": 127
+    "4": 31,
+    "5": 128
    }
   },
   "boxContent": [],
