@@ -218,8 +218,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 18,
-     "availableQuantity": 96,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 74,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -291,17 +291,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -415,17 +411,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -477,68 +469,62 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "MARMINOR4 leverer en varm, kraftfuld og ofte omsluttende lyd, lang batteritid, et attraktivt design og generelt god værdi for pengene. Komfort og stabilitet afhænger mere af ørets form: Mange brugere finder pasformen behagelig, mens andre oplever et stort kabinet og øretelefoner, der let falder ud. App-tilpasning og betjening giver nyttig fleksibilitet, selv om der lejlighedsvis er problemer med forbindelse og lydstyrke.",
+   "summary": "MARMINOR4 leverer en varm, kraftfuld og ofte omsluttende lyd kombineret med et stilfuldt design, der føles eksklusivt, samt god batteritid. Komfort og stabilitet afhænger i høj grad af ørets form: Nogle brugere roser pasformen, mens andre oplever smerter eller at de ofte falder ud. Samlet set tilbyder høretelefonerne imponerende kvalitet til prisen, selv om lyd, pasform og lejlighedsvise betjenings- eller forbindelsesproblemer ikke overbeviser alle.",
    "headlines": {
-    "warm, powerful sound": {
-     "sentimentAnalysis": "Lyden roses bredt som klar, kraftfuld og behagelig, men enkelte anmeldelser finder den kun acceptabel eller dårlig.",
-     "simpleTitle": "Varm og kraftfuld lyd",
+    "rich, powerful sound": {
+     "sentimentAnalysis": "Lyden roses bredt som klar, behagelig og kraftfuld, og flere anmeldelser beskriver en særligt god lytteoplevelse.",
+     "simpleTitle": "Fyldig og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "77a69372-8fd4-4498-8797-1125bcb1cb96"
+     "key": "sound-quality",
+     "groupId": "fc4f5fb9-2a77-4c77-ae85-08beb71fde18"
     },
-    "comfortable fit for many": {
-     "sentimentAnalysis": "Flere brugere finder øretelefonerne behagelige, stabile og nemme at have på.",
-     "simpleTitle": "Behagelig pasform for mange",
+    "earbuds fall out or cause discomfort": {
+     "sentimentAnalysis": "Pasformen er den største svaghed: Flere anmeldelser nævner for store ørestykker, ubehag eller at høretelefonerne gentagne gange falder ud, selv når man sidder stille.",
+     "simpleTitle": "Høretelefonerne falder ud eller giver ubehag",
+     "bias": "negative",
+     "key": "fit-comfort",
+     "groupId": "6ee728ca-0b87-454a-8297-b6147c634e0e"
+    },
+    "stylish, premium-feeling design": {
+     "sentimentAnalysis": "Design, materialer og etuiet roses ofte som flotte, kompakte eller eksklusive.",
+     "simpleTitle": "Stilfuldt design med eksklusivt indtryk",
      "bias": "positive",
-     "key": "fit",
-     "groupId": "acb11acc-1fab-45e0-9194-e3a03dbaa417"
+     "key": "design",
+     "groupId": "7fb8b875-882d-467a-b555-914d9007a54e"
     },
-    "earbuds fall out easily": {
-     "sentimentAnalysis": "Flere brugere oplever dårlig stabilitet, fordi øretelefonerne glider eller falder ud i hverdagen og under træning.",
-     "simpleTitle": "Øretelefonerne falder let ud",
-     "bias": "negative",
-     "key": "fit",
-     "groupId": "acb11acc-1fab-45e0-9194-e3a03dbaa417"
+    "comfortable and secure for some ears": {
+     "sentimentAnalysis": "Flere brugere oplever en behagelig pasform, der sidder sikkert og fungerer godt til hverdagsbrug.",
+     "simpleTitle": "Behagelige og sikre for nogle ører",
+     "bias": "positive",
+     "key": "fit-comfort",
+     "groupId": "6ee728ca-0b87-454a-8297-b6147c634e0e"
     },
-    "sound quality criticised": {
-     "sentimentAnalysis": "En minoritet oplever meget dårlig lyd, herunder skuffende kvalitet ved samtaler og musik.",
-     "simpleTitle": "Kritik af lydkvaliteten",
+    "sound quality is inconsistent": {
+     "sentimentAnalysis": "Et mindretal kritiserer lyden som skuffende, for diskantpræget eller dårlig, inklusive klager over samtalekvaliteten.",
+     "simpleTitle": "Uensartet lydkvalitet",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "77a69372-8fd4-4498-8797-1125bcb1cb96"
+     "key": "sound-quality",
+     "groupId": "fc4f5fb9-2a77-4c77-ae85-08beb71fde18"
     },
     "long battery life": {
-     "sentimentAnalysis": "Batteritiden roses konsekvent som en stærk praktisk funktion.",
+     "sentimentAnalysis": "Alle anmeldelser, der nævner batteritiden, er positive, og især den lange driftstid roses.",
      "simpleTitle": "Lang batteritid",
      "bias": "positive",
-     "key": "battery",
-     "groupId": "1cb0cc49-df06-463f-9a06-30e0084a1479"
-    },
-    "control and connection annoyances": {
-     "sentimentAnalysis": "Lejlighedsvise forbindelsesudfald, uventet lydstyrke og følsomme touchkontroller gør betjeningen mindre enkel.",
-     "simpleTitle": "Irritationer ved betjening og forbindelse",
-     "bias": "negative",
-     "key": "controls",
-     "groupId": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411"
-    },
-    "useful app customisation": {
-     "sentimentAnalysis": "Appen giver værdsatte muligheder for lydjustering, selv om udvalget ikke er førende.",
-     "simpleTitle": "Nyttig tilpasning via appen",
-     "bias": "positive",
-     "key": "controls",
-     "groupId": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411"
+     "key": "battery-life",
+     "groupId": "fd799d2a-7c5e-44cc-b36e-8ef86e167579"
     }
    },
    "grouping": {
-    "77a69372-8fd4-4498-8797-1125bcb1cb96": {
+    "fc4f5fb9-2a77-4c77-ae85-08beb71fde18": {
      "title": "Lydkvalitet",
-     "id": "77a69372-8fd4-4498-8797-1125bcb1cb96",
+     "id": "fc4f5fb9-2a77-4c77-ae85-08beb71fde18",
      "references": [
       "27361363-113e-4cfc-b738-dc860111c4f7",
       "7cf9b986-304d-479e-bd97-ca845068f47b",
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
-      "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
+      "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
       "b8742313-02dc-48f0-b8b4-35eceba29d8d",
+      "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
       "0530104a-925e-4e10-af4d-f5a9519bb8b4",
       "ea55516a-a10e-441c-9ca0-8f6193eaa5b8",
       "34410a8f-52e7-478c-b014-7dc2f9375955",
@@ -560,9 +546,9 @@
       "f76773f0-eddc-4918-bc5b-d0d3269d3aee"
      ]
     },
-    "acb11acc-1fab-45e0-9194-e3a03dbaa417": {
+    "6ee728ca-0b87-454a-8297-b6147c634e0e": {
      "title": "Pasform og komfort",
-     "id": "acb11acc-1fab-45e0-9194-e3a03dbaa417",
+     "id": "6ee728ca-0b87-454a-8297-b6147c634e0e",
      "references": [
       "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
       "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
@@ -581,21 +567,26 @@
       "de8ba144-c957-4f08-9c09-c49db33aba6e"
      ]
     },
-    "bce6bab7-0e6d-4342-8115-3cfc5eb9a411": {
-     "title": "Betjening og app",
-     "id": "bce6bab7-0e6d-4342-8115-3cfc5eb9a411",
+    "7fb8b875-882d-467a-b555-914d9007a54e": {
+     "title": "Design",
+     "id": "7fb8b875-882d-467a-b555-914d9007a54e",
      "references": [
-      "4f8ad6ed-3a3d-4540-86f8-7df22c1ab669",
-      "34410a8f-52e7-478c-b014-7dc2f9375955",
-      "f480b4b0-c713-412d-9f02-6cccfb96fe41",
-      "a634baad-2d0d-4674-bad9-eafe35d30008",
+      "fe8cff3f-b43b-4943-ac28-144dd68c0f0b",
+      "172888c1-2c0f-41ee-a98e-6983f37f6dcb",
+      "4df3fce0-bc8c-47d2-84be-fa8bd2239066",
+      "eafb17c6-0066-43fc-b484-7a0d6dfa96b9",
+      "0530104a-925e-4e10-af4d-f5a9519bb8b4",
+      "b8742313-02dc-48f0-b8b4-35eceba29d8d",
+      "d2a76d7c-9828-477d-90ac-9ee113d9a829",
+      "339a0f83-19f1-4635-9c93-13183705ae70",
+      "2bc9544e-3854-487f-a79b-077cec7ed19b",
       "c1c5ebc8-d02d-41bf-893a-a7a320ef2420",
-      "840ba9f3-6d82-4bb6-a9c5-5156120c1ce3"
+      "2783a289-c004-4aa1-add7-2f70d4a81568"
      ]
     },
-    "1cb0cc49-df06-463f-9a06-30e0084a1479": {
+    "fd799d2a-7c5e-44cc-b36e-8ef86e167579": {
      "title": "Batteritid",
-     "id": "1cb0cc49-df06-463f-9a06-30e0084a1479",
+     "id": "fd799d2a-7c5e-44cc-b36e-8ef86e167579",
      "references": [
       "f480b4b0-c713-412d-9f02-6cccfb96fe41",
       "de8ba144-c957-4f08-9c09-c49db33aba6e",
@@ -603,15 +594,15 @@
      ]
     }
    },
-   "rating": 4.26136363636364,
-   "count": 88,
-   "reviewCount": 44,
+   "rating": 4.26086956521739,
+   "count": 92,
+   "reviewCount": 46,
    "distribution": {
     "1": 7,
     "2": 5,
-    "3": 5,
-    "4": 12,
-    "5": 59
+    "3": 6,
+    "4": 13,
+    "5": 61
    }
   },
   "brandName": "Marshall",
