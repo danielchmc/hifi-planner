@@ -159,7 +159,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 4,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -180,8 +180,7 @@
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "unitPrice": 299,
-       "unitPriceBefore": 249
+       "unitPrice": 299
       },
       "url": "/essentials-tt-vinyl-kit-100-pladespiller-vedligeholdelse/essttvinylkit100/",
       "imageUrl": "https://images.hifiklubben.com/image/a071f028-d295-4a12-9537-22f3a7a36755",
@@ -197,27 +196,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ORTSTYLUS2MBR leverer en markant lydforbedring med varm, kraftfuld og meget detaljeret gengivelse, god kanalseparation og en medrivende lytteoplevelse. Kompatibiliteten med Technics SL 1500C, MoFi StudioDeck og Ortofon 2M Bronze-systemer fremhæves. Hurtig, hjælpsom service og enkel support ved udskiftning af nålen fuldender den overvældende positive vurdering.",
+   "summary": "ORTSTYLUS2MBR leverer en varm, kraftfuld og omsluttende lytteoplevelse med imponerende detaljer, god kanalseparation og en markant opgradering i forhold til enklere pickupper. Nålen yder fremragende på både Technics- og MoFi-pladespillere og får musikken til at virke mere raffineret og engagerende. Hurtig og hjælpsom service samt enkel hjælp ved udskiftning styrker det allerede fremragende produkt.",
    "headlines": {
-    "dramatic improvement in sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en markant forbedring i forhold til tidligere nåle eller pickupper med en særdeles tilfredsstillende gengivelse.",
-     "simpleTitle": "Markant lydforbedring",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "58456093-619c-4b99-9ac3-c7a9e27ab56c"
-    },
-    "fast and helpful service": {
-     "sentimentAnalysis": "Servicen roses konsekvent som hurtig, hjælpsom og professionelt håndteret, inklusive hjælp med udskiftningsnålen.",
+    "fast, helpful service": {
+     "sentimentAnalysis": "Servicen roses konsekvent som hurtig, hjælpsom og effektiv, herunder hjælp med udskiftning af nålen.",
      "simpleTitle": "Hurtig og hjælpsom service",
      "bias": "positive",
-     "key": "service",
-     "groupId": "4b84f2e9-2f79-47f2-85a4-9705bb2ffa23"
+     "key": "helpful-service",
+     "groupId": "6c1b6641-7131-4087-be75-5c640d1dd175"
+    },
+    "a major sound upgrade": {
+     "sentimentAnalysis": "Nålen roses som en markant forbedring i forhold til Ortofon Blue- og Red-nålene og giver en væsentligt bedre lytteoplevelse.",
+     "simpleTitle": "En markant lydopgradering",
+     "bias": "positive",
+     "key": "sound-upgrade",
+     "groupId": "30929906-180e-4ff8-880a-56340ea1d237"
+    },
+    "detailed, well-separated sound": {
+     "sentimentAnalysis": "Lyden beskrives som fantastisk og meget detaljeret og skiller sig positivt ud på forskellige anlæg.",
+     "simpleTitle": "Detaljeret lyd med god kanalseparation",
+     "bias": "positive",
+     "key": "detailed-sound",
+     "groupId": "30929906-180e-4ff8-880a-56340ea1d237"
     }
    },
    "grouping": {
-    "58456093-619c-4b99-9ac3-c7a9e27ab56c": {
+    "30929906-180e-4ff8-880a-56340ea1d237": {
      "title": "Lydkvalitet",
-     "id": "58456093-619c-4b99-9ac3-c7a9e27ab56c",
+     "id": "30929906-180e-4ff8-880a-56340ea1d237",
      "references": [
       "c1bf8f2d-f85a-439d-9a38-2ed7bb3c3627",
       "5579c0b4-64be-459c-a7fa-b6bcd1315ebc",
@@ -225,9 +231,9 @@
       "21bb277c-18e0-4de5-b053-1ccd656e776e"
      ]
     },
-    "4b84f2e9-2f79-47f2-85a4-9705bb2ffa23": {
+    "6c1b6641-7131-4087-be75-5c640d1dd175": {
      "title": "Service",
-     "id": "4b84f2e9-2f79-47f2-85a4-9705bb2ffa23",
+     "id": "6c1b6641-7131-4087-be75-5c640d1dd175",
      "references": [
       "f3e21c67-7d94-4161-b764-3b9e01bf33fb",
       "930976aa-5399-47fc-b547-8bed35eab47c",
@@ -236,14 +242,14 @@
     }
    },
    "rating": 5,
-   "count": 10,
+   "count": 11,
    "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 10
+    "5": 11
    }
   },
   "brandName": "Ortofon",

@@ -20,7 +20,7 @@
   "gallery": [
    "d1724f9c-946c-42c3-bf75-343b1fb4f24a"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 129355,
@@ -133,11 +133,12 @@
      "productCode": "AQYUKONIN0,5X"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager søndag den 17. januar",
-     "deliveryDate": "2027-01-17T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -292,7 +293,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 7,
-     "availableQuantity": 1,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -304,6 +305,7 @@
     "energySpecifications": {},
     "url": "/audioquest-yukon-xlr-signalkabel/aqyukonin1,0x/",
     "canonicalUrl": "/audioquest-yukon-xlr-signalkabel/aqyukonin1,0x/",
+    "lowestShippingPriceRaw": 59,
     "addOns": []
    },
    {
