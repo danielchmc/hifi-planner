@@ -224,7 +224,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 19,
+     "availableQuantity": 65,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -282,58 +282,61 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PANDPUB820 roses bredt som en 4K Blu-ray-afspiller i høj kvalitet med fremragende, detaljeret billede og varm, kraftfuld lyd. Nem opsætning, problemfri betjening, støjsvag afspilning og effektiv opskalering giver en meget biografagtig oplevelse til en god pris. Enkelte forbehold gælder fjernbetjeningen, langsomme internetfunktioner, begrænsede menusprog og lejlighedsvise problemer med CD'er eller MKV-filer.",
+   "summary": "PANDPUB820 leverer et varmt, detaljeret og medrivende 4K-billede med imponerende opskalering, HDR-ydeevne og stærk lyd. Nem installation, støjsvag drift og enkel betjening gør afspilleren særdeles velegnet til filmelskere. Streaming samt visse fil- og cd-afspilningsfunktioner er mindre overbevisende, men samlet set er pakken et fremragende køb og en markant opgradering i forhold til streaming.",
    "headlines": {
-    "excellent picture and sound": {
-     "sentimentAnalysis": "Anmeldelserne roser konsekvent det klare, detaljerede billede og den kraftfulde, omsluttende lyd.",
-     "simpleTitle": "Fremragende billede og lyd",
+    "detailed 4K picture with impressive upscaling": {
+     "sentimentAnalysis": "Anmeldelserne roser den skarpe, detaljerede 4K-gengivelse, de stærke HDR-funktioner og forbedringen af ældre Blu-ray-film gennem opskalering.",
+     "simpleTitle": "Detaljeret 4K-billede med imponerende opskalering",
      "bias": "positive",
-     "key": "picture_sound",
-     "groupId": "85b26a82-2e7b-4561-9ca3-0dc80b2c2bb0"
+     "key": "picture-quality",
+     "groupId": "5469ad66-3805-45ff-992a-9e5e75e959a2"
     },
-    "easy setup and operation": {
-     "sentimentAnalysis": "Afspilleren beskrives gentagne gange som nem at installere, hurtig at sætte op og enkel at betjene.",
-     "simpleTitle": "Nem opsætning og betjening",
+    "rich, powerful sound that beats streaming": {
+     "sentimentAnalysis": "Lyden beskrives som kraftfuld, behagelig og klart bedre end streaming, med nok gennemslagskraft til at give højttalersystemer nyt liv.",
+     "simpleTitle": "Fyldig og kraftfuld lyd, der overgår streaming",
      "bias": "positive",
-     "key": "setup_use",
-     "groupId": "b24a6d4a-538f-4c1a-94e4-7d1f67f95f7c"
+     "key": "sound-quality",
+     "groupId": "3b588492-860f-4aed-8044-9cbb4f34256e"
     },
-    "upscaling and HDR enhance viewing": {
-     "sentimentAnalysis": "Afspilleren får ros for at forbedre billedkvaliteten på ældre Blu-rays og tilbyde imponerende opskalering og HDR.",
-     "simpleTitle": "Opskalering og HDR forbedrer billedet",
+    "simple installation and easy operation": {
+     "sentimentAnalysis": "Installation, opsætning, indlæsning og daglig betjening beskrives gentagne gange som enkel og bekvem.",
+     "simpleTitle": "Nem installation og betjening",
      "bias": "positive",
-     "key": "picture_sound",
-     "groupId": "85b26a82-2e7b-4561-9ca3-0dc80b2c2bb0"
+     "key": "ease-of-use",
+     "groupId": "493eeca0-4edf-431f-ae7e-41e313dfafb9"
     },
-    "better sound and picture than streaming": {
-     "sentimentAnalysis": "Afspilning af fysiske 4K- og Blu-ray-medier beskrives som en markant forbedring i forhold til streaming, især på lydsiden.",
-     "simpleTitle": "Bedre lyd og billede end streaming",
+    "quiet during film playback": {
+     "sentimentAnalysis": "Afspilleren roses for at være støjsvag og diskret, når afspilningen er startet.",
+     "simpleTitle": "Støjsvag under filmafspilning",
      "bias": "positive",
+     "key": "operation",
+     "groupId": "487f689e-5bcc-4a4f-af6c-f1f348c9a582"
+    },
+    "limited support for some media and CDs": {
+     "sentimentAnalysis": "MKV-kompatibiliteten beskrives som svag, mens tilbagevendende problemer med musik-cd'er begrænser afspillerens alsidighed.",
+     "simpleTitle": "Begrænset understøttelse af visse medier og cd'er",
+     "bias": "negative",
+     "key": "media-playback",
+     "groupId": "ca019efa-44a1-465e-bc25-e0d189ab5a62"
+    },
+    "slow and less useful online features": {
+     "sentimentAnalysis": "Onlinefunktionerne får blandede vurderinger: YouTube og lignende tjenester er velkomne, men den langsomme ydelse gør internetdelen mindre praktisk.",
+     "simpleTitle": "Langsomme og mindre nyttige onlinefunktioner",
+     "bias": "negative",
      "key": "streaming",
-     "groupId": "0b31fb7e-68c8-4cce-9493-68c8904ff962"
-    },
-    "quiet during playback": {
-     "sentimentAnalysis": "Det lave driftsstøjniveau værdsættes, og støjen bemærkes næsten ikke, når afspilningen er startet.",
-     "simpleTitle": "Støjsvag under afspilning",
-     "bias": "positive",
-     "key": "noise",
-     "groupId": "2fba4716-7292-4ef6-9145-ebca75281118"
+     "groupId": "cbfaf4fe-3b3b-41f5-b80d-3402124791ac"
     }
    },
    "grouping": {
-    "85b26a82-2e7b-4561-9ca3-0dc80b2c2bb0": {
-     "title": "Billed- og lydkvalitet",
-     "id": "85b26a82-2e7b-4561-9ca3-0dc80b2c2bb0",
+    "5469ad66-3805-45ff-992a-9e5e75e959a2": {
+     "title": "Billedkvalitet",
+     "id": "5469ad66-3805-45ff-992a-9e5e75e959a2",
      "references": [
       "0784caf1-976f-4108-b5fe-a75528281104",
       "3ac00205-0de3-4f7a-89b7-f07400974419",
-      "e8fe0a76-1f9f-4d4a-8a88-ea387bc57f83",
-      "2f795f08-60c4-4e7e-924a-844e235c360a",
       "5ae0d7dc-49c0-45d2-9835-0e4a846bde76",
-      "b143869b-1b2a-4721-9928-e27c3a0cfd8b",
       "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
       "ece90b60-4716-4643-abb5-f61bd40d7eb1",
-      "a9d49fe7-919d-4bcf-aef1-090175875e85",
       "cc1a7996-0775-44b9-8a76-9d2f628d06a4",
       "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a",
       "654b4fa0-af88-4b93-b1f7-42945014dc8f",
@@ -343,42 +346,70 @@
       "8e54500a-6d58-4d0a-943d-3da9ac1e6cbb"
      ]
     },
-    "b24a6d4a-538f-4c1a-94e4-7d1f67f95f7c": {
-     "title": "Opsætning og betjening",
-     "id": "b24a6d4a-538f-4c1a-94e4-7d1f67f95f7c",
+    "3b588492-860f-4aed-8044-9cbb4f34256e": {
+     "title": "Lydkvalitet",
+     "id": "3b588492-860f-4aed-8044-9cbb4f34256e",
+     "references": [
+      "0784caf1-976f-4108-b5fe-a75528281104",
+      "5ae0d7dc-49c0-45d2-9835-0e4a846bde76",
+      "b143869b-1b2a-4721-9928-e27c3a0cfd8b",
+      "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
+      "cc1a7996-0775-44b9-8a76-9d2f628d06a4",
+      "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a",
+      "a258e091-8ea0-4b61-ac41-a1521b42cb36",
+      "f7758566-c107-4b9e-b9d7-2bd6677efc65",
+      "8e54500a-6d58-4d0a-943d-3da9ac1e6cbb",
+      "a9d49fe7-919d-4bcf-aef1-090175875e85"
+     ]
+    },
+    "493eeca0-4edf-431f-ae7e-41e313dfafb9": {
+     "title": "Brugervenlighed",
+     "id": "493eeca0-4edf-431f-ae7e-41e313dfafb9",
      "references": [
       "0784caf1-976f-4108-b5fe-a75528281104",
       "654b4fa0-af88-4b93-b1f7-42945014dc8f",
       "e8aefb5e-3cdc-42ec-a360-708b4f79d78b",
-      "996f373b-f606-4014-87dc-bccacb497555"
+      "996f373b-f606-4014-87dc-bccacb497555",
+      "f7758566-c107-4b9e-b9d7-2bd6677efc65",
+      "8e54500a-6d58-4d0a-943d-3da9ac1e6cbb"
      ]
     },
-    "0b31fb7e-68c8-4cce-9493-68c8904ff962": {
-     "title": "Sammenligning med streaming",
-     "id": "0b31fb7e-68c8-4cce-9493-68c8904ff962",
-     "references": [
-      "b143869b-1b2a-4721-9928-e27c3a0cfd8b",
-      "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c"
-     ]
-    },
-    "2fba4716-7292-4ef6-9145-ebca75281118": {
-     "title": "Driftsstøj",
-     "id": "2fba4716-7292-4ef6-9145-ebca75281118",
+    "487f689e-5bcc-4a4f-af6c-f1f348c9a582": {
+     "title": "Betjening og støjniveau",
+     "id": "487f689e-5bcc-4a4f-af6c-f1f348c9a582",
      "references": [
       "4aa988c8-6910-4cf0-b5bd-49cd5cbfe34c",
-      "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a"
+      "daa8c5d6-2209-464e-bdd5-d5d91e8deb4a",
+      "654b4fa0-af88-4b93-b1f7-42945014dc8f",
+      "e8aefb5e-3cdc-42ec-a360-708b4f79d78b"
+     ]
+    },
+    "ca019efa-44a1-465e-bc25-e0d189ab5a62": {
+     "title": "Medieafspilning",
+     "id": "ca019efa-44a1-465e-bc25-e0d189ab5a62",
+     "references": [
+      "6737fad5-0801-4f77-bb14-d4c558156498",
+      "ac270873-e5e9-44ac-8e24-ec2adae76f3c"
+     ]
+    },
+    "cbfaf4fe-3b3b-41f5-b80d-3402124791ac": {
+     "title": "Streaming og onlinefunktioner",
+     "id": "cbfaf4fe-3b3b-41f5-b80d-3402124791ac",
+     "references": [
+      "cc1a7996-0775-44b9-8a76-9d2f628d06a4",
+      "ac270873-e5e9-44ac-8e24-ec2adae76f3c"
      ]
     }
    },
-   "rating": 4.77777777777778,
-   "count": 54,
-   "reviewCount": 29,
+   "rating": 4.78571428571429,
+   "count": 56,
+   "reviewCount": 30,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 10,
-    "5": 43
+    "5": 45
    }
   },
   "brandName": "Panasonic",

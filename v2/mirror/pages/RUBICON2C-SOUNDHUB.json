@@ -153,7 +153,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 90,
+        "availableQuantity": 88,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.499,-",
@@ -163,7 +163,127 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "DALISOUNDHUB"
+     "parentProductCode": "DALISOUNDHUB",
+     "reviews": {
+      "summary": "DALISOUNDHUB leverer en varm, naturlig og medrivende lyd med fleksibel trådløs forbindelse, især sammen med aktive DALI-højttalere og 5.1-systemer. Det kompakte design, den enkle betjening og de mange tilslutningsmuligheder gør hubben attraktiv til minimalistiske hi-fi-anlæg. Forbindelsesstabiliteten og fjernbetjeningens driftssikkerhed kan dog være svingende, og opsætning samt firmwareunderstøttelse kunne være mere gennemarbejdet.",
+      "headlines": {
+       "natural, immersive sound": {
+        "sentimentAnalysis": "Anmelderne beskriver lyden som god, naturlig, fremragende og særligt behagelig sammen med aktive DALI-højttalere.",
+        "simpleTitle": "Naturlig og medrivende lyd",
+        "bias": "positive",
+        "key": "sound_quality",
+        "groupId": "1a648ba9-484a-43ea-a591-f7771680643a"
+       },
+       "wireless connections can drop or be difficult to establish": {
+        "sentimentAnalysis": "Flere anmeldelser nævner forbindelsesudfald, vanskelig parring eller appudfald, som nogle gange kræver en genstart ved at afbryde strømmen, selv om streaming kan være stabil.",
+        "simpleTitle": "Trådløse forbindelser kan falde ud eller være svære at oprette",
+        "bias": "negative",
+        "key": "connectivity",
+        "groupId": "a60f12d2-5ebf-4cdb-b8ac-45f0fbbca5f0"
+       },
+       "simple controls and compact wireless design": {
+        "sentimentAnalysis": "Hubben roses gentagne gange for at være enkel, praktisk, attraktiv og velegnet til kompakte trådløse anlæg med nyttige fysiske betjeningselementer.",
+        "simpleTitle": "Enkel betjening og kompakt trådløst design",
+        "bias": "positive",
+        "key": "ease_of_use",
+        "groupId": "288123c8-968b-431a-a51c-b85559abb805"
+       },
+       "remote control is unreliable and poor quality": {
+        "sentimentAnalysis": "Anmeldelserne kritiserer ofte Bluetooth-fjernbetjeningen for ustabil funktion, interferens, svigt efter en opdatering og generelt dårlig kvalitet.",
+        "simpleTitle": "Fjernbetjeningen er ustabil og af dårlig kvalitet",
+        "bias": "negative",
+        "key": "remote_control",
+        "groupId": "3aad87e6-2696-498d-a217-76d3392842c9"
+       },
+       "flexible multi-room and 5.1 expansion": {
+        "sentimentAnalysis": "Hubben værdsættes for udvidelse med flere højttalere og multiroom, BluOS-streaming samt stærk 5.1-funktionalitet og stor systemfleksibilitet.",
+        "simpleTitle": "Fleksibel multiroom- og 5.1-udvidelse",
+        "bias": "positive",
+        "key": "flexibility",
+        "groupId": "e6dfba29-49f6-4edf-aff6-c4014a4345de"
+       }
+      },
+      "grouping": {
+       "1a648ba9-484a-43ea-a591-f7771680643a": {
+        "title": "Lydkvalitet",
+        "id": "1a648ba9-484a-43ea-a591-f7771680643a",
+        "references": [
+         "917be56d-3a2a-4454-b187-750ed856f690",
+         "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
+         "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
+         "f60bcd36-164b-49f1-873f-9823d8715067",
+         "934f998a-7107-4000-b259-b3f4ca45409e",
+         "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
+         "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
+         "948e612f-b373-4102-aa12-db11873c2e42",
+         "c92167eb-17dc-486b-85b6-03564661930d"
+        ]
+       },
+       "a60f12d2-5ebf-4cdb-b8ac-45f0fbbca5f0": {
+        "title": "Forbindelse",
+        "id": "a60f12d2-5ebf-4cdb-b8ac-45f0fbbca5f0",
+        "references": [
+         "ee2de7c9-96f7-4564-8934-f5c20b83fd36",
+         "917be56d-3a2a-4454-b187-750ed856f690",
+         "da58f1a3-75ca-4dc6-9fb3-17f47bed2177",
+         "71492704-01d2-427c-a7ba-1bd6ae640416",
+         "f60bcd36-164b-49f1-873f-9823d8715067",
+         "0df57e6b-6d7a-4d80-9b53-01d33e9b2c3d",
+         "948e612f-b373-4102-aa12-db11873c2e42",
+         "c92167eb-17dc-486b-85b6-03564661930d",
+         "8e5e3744-93da-468d-8788-3e9064c36467"
+        ]
+       },
+       "288123c8-968b-431a-a51c-b85559abb805": {
+        "title": "Brugervenlighed",
+        "id": "288123c8-968b-431a-a51c-b85559abb805",
+        "references": [
+         "e1df2262-e532-44a5-92ce-34d898f2d1f3",
+         "527e832f-e75a-45b6-a677-d709d8319fc4",
+         "ebcd8654-9ae2-4e0e-be8c-d3d0d9749aef",
+         "81dc3ee2-f5ee-446d-b467-48e4e5a54d56",
+         "8e5e3744-93da-468d-8788-3e9064c36467",
+         "9f01830c-8758-4d1a-a49f-2651286d0356",
+         "2a468d66-8edb-4f1d-a0af-e9d0fe80ac8c"
+        ]
+       },
+       "3aad87e6-2696-498d-a217-76d3392842c9": {
+        "title": "Fjernbetjening",
+        "id": "3aad87e6-2696-498d-a217-76d3392842c9",
+        "references": [
+         "71492704-01d2-427c-a7ba-1bd6ae640416",
+         "f60bcd36-164b-49f1-873f-9823d8715067",
+         "934f998a-7107-4000-b259-b3f4ca45409e",
+         "527e832f-e75a-45b6-a677-d709d8319fc4",
+         "3cae16c4-4e50-42fb-b1d6-a5258e8eb226",
+         "8e5e3744-93da-468d-8788-3e9064c36467",
+         "049dd02b-43b1-4ab6-ba50-be8ecc9503ce"
+        ]
+       },
+       "e6dfba29-49f6-4edf-aff6-c4014a4345de": {
+        "title": "Funktioner og fleksibilitet",
+        "id": "e6dfba29-49f6-4edf-aff6-c4014a4345de",
+        "references": [
+         "ee2de7c9-96f7-4564-8934-f5c20b83fd36",
+         "c5c1ca40-8258-4978-9cfb-999b5e6810b2",
+         "8b962cfa-7bf1-4bc4-a1b6-a4dcba6dbb3a",
+         "71492704-01d2-427c-a7ba-1bd6ae640416",
+         "948e612f-b373-4102-aa12-db11873c2e42",
+         "8e5e3744-93da-468d-8788-3e9064c36467"
+        ]
+       }
+      },
+      "rating": 4.46153846153846,
+      "count": 78,
+      "reviewCount": 28,
+      "distribution": {
+       "1": 3,
+       "2": 1,
+       "3": 5,
+       "4": 17,
+       "5": 52
+      }
+     }
     },
     {
      "brand": "DALI",
@@ -185,7 +305,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 8,
+        "availableQuantity": 6,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "32.798,-",
@@ -217,7 +337,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 158,
+        "availableQuantity": 156,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.999,-",
@@ -241,15 +361,15 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.59876543209877,
-   "count": 162,
-   "reviewCount": 64,
+   "rating": 4.59880239520958,
+   "count": 167,
+   "reviewCount": 65,
    "distribution": {
     "1": 4,
     "2": 3,
     "3": 8,
-    "4": 24,
-    "5": 123
+    "4": 26,
+    "5": 126
    }
   },
   "boxContent": [],

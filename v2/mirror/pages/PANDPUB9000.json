@@ -194,17 +194,6 @@
      "salesQuantity": 1,
      "unitPrice": 12549
     },
-    "ribbons": [
-     {
-      "text": "Nyhed",
-      "ribbonType": "new",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -243,7 +232,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 11,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -305,55 +294,41 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PANDPUB9000 leverer varm, slagkraftig og omsluttende lyd samt skarpe, meget detaljerede billeder, også ved DVD-afspilning. Den førsteklasses konstruktion, det elegante design, den støjsvage drift og den enkle betjening gør afspilleren til en ægte high-end-komponent. Lejlighedsvis langsom opstart, frysninger og manglende billede dæmper en ellers begejstret oplevelse.",
+   "summary": "PANDPUB9000 leverer en førsteklasses, varm og kraftfuld audiovisuel oplevelse med skarpt, medrivende billede og fremragende lyd på Blu-ray, 4K og endda almindelige dvd'er. Den solide, elegante konstruktion, støjsvage drift og nemme betjening passer til den eksklusive placering. Enkelte forbehold gælder langsom opstart, lejlighedsvise frysninger og manglende MP3-understøttelse, men den samlede ydelse begejstrer.",
    "headlines": {
-    "excellent picture and sound quality": {
-     "sentimentAnalysis": "Afspilleren roses gentagne gange for skarpe billeder i høj kvalitet og kraftfuld, fremragende lyd.",
-     "simpleTitle": "Fremragende billed- og lydkvalitet",
+    "sharp, immersive picture and rich, powerful sound": {
+     "sentimentAnalysis": "Billed- og lydkvaliteten roses konsekvent som fremragende, skarp og eksklusiv, også med særligt gode resultater fra almindelige dvd'er.",
+     "simpleTitle": "Skarpt, medrivende billede og fyldig, kraftfuld lyd",
      "bias": "positive",
-     "key": "audio-video",
-     "groupId": "1e1c3954-bf84-4962-a9d1-4c6e782f30af"
+     "key": "picture_sound",
+     "groupId": "8a56d2bb-1a15-4908-b1a2-332f458b5dd6"
     },
-    "premium construction and attractive design": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver det solide, flotte og omhyggeligt udførte kabinet.",
-     "simpleTitle": "Førsteklasses konstruktion og flot design",
+    "premium, solid and attractive construction": {
+     "sentimentAnalysis": "Kabinet, finish og udseende giver et tydeligt eksklusivt indtryk.",
+     "simpleTitle": "Eksklusiv, solid og attraktiv konstruktion",
      "bias": "positive",
-     "key": "build-design",
-     "groupId": "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f"
+     "key": "build_design",
+     "groupId": "4270d680-30d1-4f95-9029-8a67ce5df01f"
     },
-    "simple and intuitive operation": {
-     "sentimentAnalysis": "Afspilleren beskrives som nem at installere, betjene og håndtere selvstændigt.",
-     "simpleTitle": "Enkel og intuitiv betjening",
+    "simple and pleasant to operate": {
+     "sentimentAnalysis": "Installation og daglig betjening beskrives som enkel og tilgængelig.",
+     "simpleTitle": "Enkel og behagelig betjening",
      "bias": "positive",
      "key": "usability",
-     "groupId": "03fdc567-49df-47ae-a267-5f573c8899a5"
+     "groupId": "0de1e52e-c018-4337-a10c-d23c2f505e16"
     },
-    "dvd playback is especially impressive": {
-     "sentimentAnalysis": "Almindelige DVD'er siges at se bemærkelsesværdigt godt ud på denne afspiller.",
-     "simpleTitle": "DVD-afspilning er særligt imponerende",
+    "very quiet during playback": {
+     "sentimentAnalysis": "Lav driftsstøj og få forstyrrende lyde er tydelige styrker.",
+     "simpleTitle": "Meget støjsvag under afspilning",
      "bias": "positive",
-     "key": "audio-video",
-     "groupId": "1e1c3954-bf84-4962-a9d1-4c6e782f30af"
-    },
-    "very quiet operation": {
-     "sentimentAnalysis": "Flere anmeldelser roser de meget få forstyrrende driftslyde.",
-     "simpleTitle": "Meget støjsvag drift",
-     "bias": "positive",
-     "key": "noise",
-     "groupId": "b29600f6-780a-4a8f-a0b2-50170ffe1058"
-    },
-    "slow starts and occasional freezes": {
-     "sentimentAnalysis": "Nogle anmeldelser nævner langsom opstart, frysninger og lejlighedsvis manglende billede, som muligvis kan løses med firmwareforbedringer.",
-     "simpleTitle": "Langsom opstart og lejlighedsvise frysninger",
-     "bias": "negative",
-     "key": "reliability",
-     "groupId": "3dfeb8dc-8b0c-4520-9003-41f2ec368c65"
+     "key": "operating_noise",
+     "groupId": "16aee655-b8df-4cc3-9082-c75982ff52e4"
     }
    },
    "grouping": {
-    "1e1c3954-bf84-4962-a9d1-4c6e782f30af": {
-     "title": "Billede og lyd",
-     "id": "1e1c3954-bf84-4962-a9d1-4c6e782f30af",
+    "8a56d2bb-1a15-4908-b1a2-332f458b5dd6": {
+     "title": "Billed- og lydkvalitet",
+     "id": "8a56d2bb-1a15-4908-b1a2-332f458b5dd6",
      "references": [
       "1e0a30db-c32e-48a0-b0cb-5d5b5d6bcc83",
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
@@ -364,38 +339,30 @@
       "1398a365-df7a-484b-b478-ca19a30796ea"
      ]
     },
-    "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f": {
+    "4270d680-30d1-4f95-9029-8a67ce5df01f": {
      "title": "Byggekvalitet og design",
-     "id": "8d96e9d0-ce73-4764-83a0-e8cdb593fb3f",
+     "id": "4270d680-30d1-4f95-9029-8a67ce5df01f",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "21a5551b-b098-4aec-8b9f-b8b693c6b415",
       "f1a87054-4953-4ccf-8ece-ae54ac716675"
      ]
     },
-    "03fdc567-49df-47ae-a267-5f573c8899a5": {
+    "0de1e52e-c018-4337-a10c-d23c2f505e16": {
      "title": "Brugervenlighed",
-     "id": "03fdc567-49df-47ae-a267-5f573c8899a5",
+     "id": "0de1e52e-c018-4337-a10c-d23c2f505e16",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "21a5551b-b098-4aec-8b9f-b8b693c6b415",
       "26d9d2b5-c8c5-4a8a-a185-8ad17a8d2ef6"
      ]
     },
-    "b29600f6-780a-4a8f-a0b2-50170ffe1058": {
+    "16aee655-b8df-4cc3-9082-c75982ff52e4": {
      "title": "Driftsstøj",
-     "id": "b29600f6-780a-4a8f-a0b2-50170ffe1058",
+     "id": "16aee655-b8df-4cc3-9082-c75982ff52e4",
      "references": [
       "65c26cad-faf8-455c-b01d-de04bf4efa46",
       "3c8161d4-e20f-423c-85db-07d08d002cf9"
-     ]
-    },
-    "3dfeb8dc-8b0c-4520-9003-41f2ec368c65": {
-     "title": "Driftssikkerhed og ydeevne",
-     "id": "3dfeb8dc-8b0c-4520-9003-41f2ec368c65",
-     "references": [
-      "43e3e254-56d0-4b9f-b618-197f6eb255b4",
-      "03f3e8c6-5920-4079-8030-52d18373c165"
      ]
     }
    },
