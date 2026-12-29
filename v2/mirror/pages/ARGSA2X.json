@@ -200,10 +200,10 @@
    "id": 69671
   },
   "stockItemAlternative": {
-   "save": "600,-",
+   "save": "400,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=ARGSA2X",
-   "availableQuantity": 3,
-   "lowestPrice": "3.199,-"
+   "availableQuantity": 1,
+   "lowestPrice": "3.399,-"
   },
   "variants": [
    {
@@ -260,7 +260,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 23,
-     "availableQuantity": 12,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -374,7 +374,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 150,
+     "availableQuantity": 136,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -493,12 +493,11 @@
      "productCode": "ARGSA2BK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 09. januar",
+     "deliveryDate": "2027-01-09T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 25,
-     "availableQuantity": 8,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -715,56 +714,51 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ARGSA2X roses bredt som en kompakt og stilfuld forstærker med varm, detaljeret og slagkraftig lyd, rigelig effekt, nyttige tilslutninger og et fremragende forhold mellem pris og kvalitet. Automatisk kildeskift, TV-integration, streaming, Bluetooth og mulighed for subwoofer gør funktionerne alsidige og praktiske. De største ulemper er langsom opstart, ustabil eller kompliceret Wi-Fi- og Play-Fi-opsætning, lejlighedsvise problemer med HDMI eller kildeskift samt manglende tonekontroller eller equalizer. Samlet leverer forstærkeren en imponerende, fyldig lytteoplevelse og stærk ydelse til prisen, især når netværksopsætningen er på plads.",
+   "summary": "ARGSA2X er en kompakt og stilfuld forstærker med varm, detaljeret og slagkraftig lyd samt imponerende effekt til prisen. De enkle tilslutninger, automatiske indgangsskift og brede understøttelse af streaming, TV og pladespiller gør den alsidig og nem at bruge. De største svagheder er langsom opstart, svingende Wi-Fi-/Play-Fi-opsætning og streamingstabilitet samt manglende tonekontroller, men lyd og værdi er stadig stærke.",
    "headlines": {
-    "wireless setup and streaming can be frustrating": {
-     "sentimentAnalysis": "Flere anmeldelser rapporterer om ustabilt Wi-Fi, vanskelig Play-Fi- eller AirPlay-opsætning, udfald og afhængighed af app eller telefonens nærhed, mens andre oplever stabil streaming efter opsætning eller firmwareopdatering.",
-     "simpleTitle": "Trådløs opsætning og streaming kan være frustrerende",
+    "streaming and wireless setup can be frustrating": {
+     "sentimentAnalysis": "Wi-Fi, Play-Fi, AirPlay og Bluetooth fungerer godt for nogle, men andre oplever vanskelig opsætning, udfald, upålidelig registrering og en besværlig app.",
+     "simpleTitle": "Streaming og trådløs opsætning kan være frustrerende",
      "bias": "negative",
-     "key": "streaming",
-     "groupId": "a3ad3dcd-79af-4c74-af21-a296a5acb7ec"
+     "key": "streaming-connectivity",
+     "groupId": "92d72655-42f3-415a-9162-94e1df7de411"
     },
-    "slow startup and occasional source-switching problems": {
-     "sentimentAnalysis": "En tilbagevendende kritik er, at opstarten tager cirka 5-30 sekunder, mens HDMI ARC og automatisk kildeskift nogle gange svigter eller skifter uventet.",
-     "simpleTitle": "Langsom opstart og lejlighedsvise problemer med kildeskift",
-     "bias": "negative",
-     "key": "startup",
-     "groupId": "dd47cfe2-ebad-45f8-bb33-a1671b0204ab"
-    },
-    "no equalizer or tone controls": {
-     "sentimentAnalysis": "Flere anmeldelser ser manglen på bas-, diskant- eller equalizerindstillinger som en væsentlig begrænsning, især for lyttere der vil tilpasse lyden til højttalere eller personlig smag.",
-     "simpleTitle": "Ingen equalizer eller tonekontroller",
-     "bias": "negative",
-     "key": "features",
-     "groupId": "fa794900-23ff-4fdb-b78c-d0251a12f08b"
+    "compact, attractive and versatile design": {
+     "sentimentAnalysis": "Det lille skandinaviske kabinet, den solide fornemmelse, de nyttige indgange og det automatiske kildeskift fremhæves gentagne gange som styrker.",
+     "simpleTitle": "Kompakt, attraktivt og alsidigt design",
+     "bias": "positive",
+     "key": "design-features",
+     "groupId": "e17a1a74-5213-4c2e-b48b-4b6df9b31e4a"
     },
     "warm, detailed and powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som varm, detaljeret, dynamisk, balanceret, slagkraftig og kraftfuld med stærk ydelse til TV, streaming og stereolytning.",
+     "sentimentAnalysis": "Forstærkeren roses bredt for fyldig, detaljeret, balanceret og kraftfuld lyd med god bas, dynamik og rumfyldende gengivelse.",
      "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "589160b3-4d2d-4246-9ab4-020da611b128"
+     "key": "sound-quality",
+     "groupId": "c683f47e-16d9-489a-9051-479b072f368d"
     },
-    "compact Scandinavian design": {
-     "sentimentAnalysis": "Det kompakte format, det rene design, den flotte finish og den solide fornemmelse fremhæves gentagne gange, især til mindre rum og minimalistiske systemer.",
-     "simpleTitle": "Kompakt skandinavisk design",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "a0b65a85-0e56-4b30-b0db-2e95f8e67472"
+    "no tone controls or equalizer": {
+     "sentimentAnalysis": "Flere brugere savner justering af bas, diskant eller equalizer, hvilket begrænser muligheden for at tilpasse den ellers stærke lyd.",
+     "simpleTitle": "Ingen tonekontroller eller equalizer",
+     "bias": "negative",
+     "key": "design-features",
+     "groupId": "e17a1a74-5213-4c2e-b48b-4b6df9b31e4a"
     },
-    "good power for compact systems": {
-     "sentimentAnalysis": "Forstærkeren beskrives gentagne gange som et lille kraftværk, der kan drive forskellige højttalersystemer og fylde rum med sikker lyd.",
-     "simpleTitle": "God effekt til kompakte systemer",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "589160b3-4d2d-4246-9ab4-020da611b128"
+    "startup is noticeably slow": {
+     "sentimentAnalysis": "Gentagne anmeldelser beskriver 5-30 sekunders forsinkelse ved opstart eller reaktion, især når forstærkeren vågner fra standby eller forbinder til TV-lyd.",
+     "simpleTitle": "Opstarten er mærkbart langsom",
+     "bias": "negative",
+     "key": "startup-response",
+     "groupId": "fa34678d-04c0-49e9-ba58-995466bfac18"
     }
    },
    "grouping": {
-    "589160b3-4d2d-4246-9ab4-020da611b128": {
+    "c683f47e-16d9-489a-9051-479b072f368d": {
      "title": "Lydkvalitet",
-     "id": "589160b3-4d2d-4246-9ab4-020da611b128",
+     "id": "c683f47e-16d9-489a-9051-479b072f368d",
      "references": [
+      "86725201-c304-4163-87ab-b67b109fd6ad",
+      "27b92058-c884-4948-a81c-f94d348ef47c",
       "f86e2e6c-48a3-41f3-a10f-447326fe8c31",
       "7e90795a-7c27-4636-89f1-b87923773aa5",
       "f657f20b-1b8d-4b0d-b761-077e3b91b83c",
@@ -772,6 +766,12 @@
       "fb3b0278-dd97-4f0d-ad1a-14d46f66883b",
       "10bb912a-3ec1-4d3c-9244-33cc91388a2f",
       "7ae240ca-5c82-4432-8c9b-1cb887cfebb5",
+      "9c311e4b-4904-4889-a0ea-868f7e941511",
+      "86fefd37-4a2b-4eba-b6c6-1790b2ed5785",
+      "64205f48-d22b-44a1-b371-b32c7a9cde8a",
+      "5c2a2810-a69b-44f1-914e-7db2986a2f86",
+      "e4ac753b-bf8a-44f1-b903-9f51cab7f787",
+      "41fbd673-9ff3-487b-af35-108902f9d93a",
       "5e5f3ba4-6073-46b0-a68b-65bdac07cd6f",
       "438e0df3-9601-457c-b0b9-d35af2c6a081",
       "9cc1f2a8-87ef-4bc8-923d-f0f90038904c",
@@ -780,11 +780,22 @@
       "f9a517fc-0469-4f95-b659-c27499241a3f",
       "06b386a3-d99c-4603-8f81-d194180d8cf9",
       "defa5a5b-d267-4159-9b6f-1449e939b7e9",
+      "c7488c6e-d7bb-44a5-88bb-0faf90ff73e0",
+      "6946e754-b6ee-473a-b2d0-5abeef908581",
+      "cb59a41e-a8b5-413d-a9d3-6256738b9300",
       "540cc8e1-4869-4e19-91a3-de8dcdb14fdd",
+      "58d0df23-fc3c-4073-8e8e-2708b2621f37",
       "cba2464d-7386-4718-8f15-f0b0000a8fe0",
+      "cbc5681e-dc1f-4267-b7b8-d96e0ed333d3",
+      "e6725680-788f-4318-a626-1d2ca2631f91",
+      "3d2913cb-1380-4d9a-b596-9acab832fdc8",
       "4c586a35-df91-4570-8f78-801360f7b6ba",
       "b54538ab-1f35-4e68-878d-b7945ae4e720",
       "e013dc8b-6700-45fb-a796-9e7946f5510b",
+      "e4c3c0fc-cda0-4ab2-ac1a-bdb3cf225601",
+      "44139145-1a7a-4390-8f3b-99c4e612c3d8",
+      "f1efa4e0-9797-4e25-8152-687f168cd536",
+      "e5f44a11-c2d8-42f6-93e6-46a9ceea5d73",
       "33cdef83-9338-4e93-b807-902228000329",
       "0ed207a6-e368-4852-a719-994409ce7b1c",
       "26d702fa-ff70-49aa-80b9-e0e8bf8e35af",
@@ -795,27 +806,23 @@
       "235cd29b-d059-41f3-9ad4-1fb4e9d0a036",
       "dd9686c2-39c9-4957-91a7-5c425e574b01",
       "6ab37519-f181-4e15-a193-e4a6634cea03",
-      "00add30a-a6e8-4396-8acf-be37cdd3e474",
-      "d5364086-cb9e-4d54-b6b2-59f1e993155a",
       "2d97633e-9556-4d3f-8a67-67abcb8562ff",
       "24389cbd-a9ac-4fac-8308-fc2865885d67",
       "a25a357e-ef8e-4835-b40b-ad1ade51449d",
-      "c41f40e5-028f-4827-81c4-5b302bbe47b5",
-      "ca80a924-52e7-44ea-bb50-cc716dbf9c3a",
-      "e5f44a11-c2d8-42f6-93e6-46a9ceea5d73"
+      "00add30a-a6e8-4396-8acf-be37cdd3e474"
      ]
     },
-    "a3ad3dcd-79af-4c74-af21-a296a5acb7ec": {
-     "title": "Streaming og trådløs forbindelse",
-     "id": "a3ad3dcd-79af-4c74-af21-a296a5acb7ec",
+    "92d72655-42f3-415a-9162-94e1df7de411": {
+     "title": "Streaming og tilslutning",
+     "id": "92d72655-42f3-415a-9162-94e1df7de411",
      "references": [
       "f86e2e6c-48a3-41f3-a10f-447326fe8c31",
+      "656305a1-801d-44f0-9f32-09a5301a4bb3",
       "57a6daec-43e1-431c-be86-6e6aae49cd7e",
       "036808f8-554f-44e1-8f66-d47bfc3d4216",
       "10bb912a-3ec1-4d3c-9244-33cc91388a2f",
       "7ae240ca-5c82-4432-8c9b-1cb887cfebb5",
       "f51d4031-8ee4-43ab-a553-d67c4b31447f",
-      "41fbd673-9ff3-487b-af35-108902f9d93a",
       "1abf5344-451f-4b76-a0fb-acabacb96dba",
       "5aab72c5-6d35-4770-94ae-3da8112e12f3",
       "17d916f6-d7ee-4628-a9e5-603674575dda",
@@ -828,88 +835,62 @@
       "5a295fe9-a18c-4948-a46d-3d83c252120e",
       "eeff68a2-7673-48e8-98e5-80797c503b85",
       "5102403b-defb-48d0-9bd7-0a03cd344f15",
-      "d6d827f0-b773-42bd-9eb1-4e7c310e505e",
       "c8788a7a-4b7f-4cd2-b687-d8e0c78b7fbd",
       "e4c3c0fc-cda0-4ab2-ac1a-bdb3cf225601",
+      "88143c53-5ed7-4713-9b6d-62f7baf90f56",
       "cc2fa9d1-8893-4001-8128-da77a2d93c38",
-      "1b6f13f6-1b92-42a4-8f82-0bf52c5e6e7e",
+      "61dad35d-4030-44c3-8c87-3612c40bc94f",
       "f1efa4e0-9797-4e25-8152-687f168cd536",
       "a3618e8b-e660-43b6-96b3-f348fdb315e6",
       "4bf037d2-346f-4092-a04b-25ab62679326",
-      "4c4f0776-d70d-4d5a-9791-25a4ea425ac9",
       "f4c0538f-0085-43a0-a005-1f593e4b64b5",
+      "ca80a924-52e7-44ea-bb50-cc716dbf9c3a",
       "e5f44a11-c2d8-42f6-93e6-46a9ceea5d73",
-      "b97e7c0b-e237-46f2-9232-15a5ec640c4a",
-      "ba2976fc-a56d-4657-95d1-afa90e4ad011",
-      "a25a357e-ef8e-4835-b40b-ad1ade51449d",
+      "235cd29b-d059-41f3-9ad4-1fb4e9d0a036",
       "dd9686c2-39c9-4957-91a7-5c425e574b01",
-      "b54538ab-1f35-4e68-878d-b7945ae4e720"
+      "6ab37519-f181-4e15-a193-e4a6634cea03"
      ]
     },
-    "a0b65a85-0e56-4b30-b0db-2e95f8e67472": {
-     "title": "Design og størrelse",
-     "id": "a0b65a85-0e56-4b30-b0db-2e95f8e67472",
+    "e17a1a74-5213-4c2e-b48b-4b6df9b31e4a": {
+     "title": "Design og funktioner",
+     "id": "e17a1a74-5213-4c2e-b48b-4b6df9b31e4a",
      "references": [
       "7cdff17e-fb92-4edd-a13c-8080bb0642e9",
-      "5da3bbe7-6a5f-4925-92db-4fe27d361203",
       "10bb912a-3ec1-4d3c-9244-33cc91388a2f",
+      "5e5f3ba4-6073-46b0-a68b-65bdac07cd6f",
       "f517b7f4-be36-4959-a319-bde511de6f06",
       "528b81ac-e328-4604-a8f4-7f1c93f568f2",
-      "4c4f0776-d70d-4d5a-9791-25a4ea425ac9",
+      "a70c0a78-4322-49c0-b372-4b6f383b35d1",
       "318a67a0-48cd-4bc0-8969-a8d8b17f699b",
       "438e0df3-9601-457c-b0b9-d35af2c6a081",
-      "ee404944-5fb1-447f-9267-67ad6a85d895",
+      "9cc1f2a8-87ef-4bc8-923d-f0f90038904c",
       "80e1fbed-72e5-493c-acfa-719c680658aa",
       "7f4b747f-6f4d-4c84-9877-9c623f6fc88b",
-      "f9a517fc-0469-4f95-b659-c27499241a3f",
-      "defa5a5b-d267-4159-9b6f-1449e939b7e9",
+      "06b386a3-d99c-4603-8f81-d194180d8cf9",
       "c7488c6e-d7bb-44a5-88bb-0faf90ff73e0",
-      "3157c8d6-bcba-4473-803f-856cc0f41910",
+      "d6d827f0-b773-42bd-9eb1-4e7c310e505e",
       "ab0b162b-de4d-4b28-a0ef-e73f1e4937f6",
+      "540cc8e1-4869-4e19-91a3-de8dcdb14fdd",
+      "58d0df23-fc3c-4073-8e8e-2708b2621f37",
+      "3157c8d6-bcba-4473-803f-856cc0f41910",
       "cba2464d-7386-4718-8f15-f0b0000a8fe0",
       "44139145-1a7a-4390-8f3b-99c4e612c3d8",
-      "33cdef83-9338-4e93-b807-902228000329",
-      "e013dc8b-6700-45fb-a796-9e7946f5510b",
-      "1b6f13f6-1b92-42a4-8f82-0bf52c5e6e7e",
-      "cab3b6a3-20c9-4c5e-b98d-3567741d2a84",
+      "b54538ab-1f35-4e68-878d-b7945ae4e720",
+      "c41f40e5-028f-4827-81c4-5b302bbe47b5",
       "6ab37519-f181-4e15-a193-e4a6634cea03",
+      "a25a357e-ef8e-4835-b40b-ad1ade51449d",
       "00add30a-a6e8-4396-8acf-be37cdd3e474"
      ]
     },
-    "fa794900-23ff-4fdb-b78c-d0251a12f08b": {
-     "title": "Funktioner og betjening",
-     "id": "fa794900-23ff-4fdb-b78c-d0251a12f08b",
-     "references": [
-      "9c311e4b-4904-4889-a0ea-868f7e941511",
-      "5e5f3ba4-6073-46b0-a68b-65bdac07cd6f",
-      "318a67a0-48cd-4bc0-8969-a8d8b17f699b",
-      "438e0df3-9601-457c-b0b9-d35af2c6a081",
-      "a70c0a78-4322-49c0-b372-4b6f383b35d1",
-      "a74200b7-6048-4aa3-9644-222f54c0f759",
-      "a25a357e-ef8e-4835-b40b-ad1ade51449d",
-      "c41f40e5-028f-4827-81c4-5b302bbe47b5",
-      "ca80a924-52e7-44ea-bb50-cc716dbf9c3a",
-      "c7054ae7-0b61-490a-8f17-d25b63a87983",
-      "b54538ab-1f35-4e68-878d-b7945ae4e720",
-      "6ab37519-f181-4e15-a193-e4a6634cea03",
-      "00add30a-a6e8-4396-8acf-be37cdd3e474",
-      "107f1cef-b6e9-43f7-8ec0-97f96c1be55d",
-      "dd9686c2-39c9-4957-91a7-5c425e574b01",
-      "9cc1f2a8-87ef-4bc8-923d-f0f90038904c"
-     ]
-    },
-    "dd47cfe2-ebad-45f8-bb33-a1671b0204ab": {
-     "title": "Opstart og kildeskift",
-     "id": "dd47cfe2-ebad-45f8-bb33-a1671b0204ab",
+    "fa34678d-04c0-49e9-ba58-995466bfac18": {
+     "title": "Opstart og reaktionstid",
+     "id": "fa34678d-04c0-49e9-ba58-995466bfac18",
      "references": [
       "656305a1-801d-44f0-9f32-09a5301a4bb3",
       "5a8cb8eb-4039-4dbf-9326-b870fa8d2684",
-      "7ae240ca-5c82-4432-8c9b-1cb887cfebb5",
-      "438e0df3-9601-457c-b0b9-d35af2c6a081",
-      "a70c0a78-4322-49c0-b372-4b6f383b35d1",
-      "eeff68a2-7673-48e8-98e5-80797c503b85",
+      "10bb912a-3ec1-4d3c-9244-33cc91388a2f",
+      "e4ac753b-bf8a-44f1-b903-9f51cab7f787",
       "c7c5b8e0-ebfb-4c0e-97fa-1d39f4b52fea",
-      "88143c53-5ed7-4713-9b6d-62f7baf90f56",
       "e15d9524-cc65-410f-85e6-fe5c44240bad",
       "ca80a924-52e7-44ea-bb50-cc716dbf9c3a",
       "cb337999-fff9-43bb-9eae-333d102775c6",
@@ -919,15 +900,15 @@
      ]
     }
    },
-   "rating": 4.42801556420234,
-   "count": 257,
-   "reviewCount": 120,
+   "rating": 4.42911877394636,
+   "count": 261,
+   "reviewCount": 122,
    "distribution": {
     "1": 5,
     "2": 1,
     "3": 29,
-    "4": 66,
-    "5": 156
+    "4": 68,
+    "5": 158
    }
   },
   "brandName": "Argon Audio",
