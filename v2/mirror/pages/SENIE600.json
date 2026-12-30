@@ -27,7 +27,7 @@
    "fa51b4ae-68e4-441e-9fb0-26d2ec4f636d",
    "fd19ad76-d1a6-4c08-b8d6-2c9043f2af7e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 175534,
@@ -172,30 +172,14 @@
     "productCode": "SENIE600SI",
     "ean": "4260752330381",
     "priceDetails": {
-     "priceValueId": 1350905,
-     "price": 3790,
-     "priceFormatted": "3.790,-",
-     "priceBefore": 5599,
-     "priceBeforeFormatted": "5.599,-",
-     "priceSavingsFormatted": "1.809,-",
+     "priceValueId": 1348038,
+     "price": 5599,
+     "priceFormatted": "5.599,-",
      "salesUnit": "sæt",
      "rawSalesUnit": "set",
      "salesQuantity": 1,
-     "offerExpiryDate": "2026-12-27T22:59:00Z",
-     "unitPrice": 3790,
-     "unitPriceBefore": 5599
+     "unitPrice": 5599
     },
-    "ribbons": [
-     {
-      "text": "Spar 32%",
-      "ribbonType": "discount",
-      "link": {
-       "title": "",
-       "target": "_blank",
-       "kind": "LinkInfo"
-      }
-     }
-    ],
     "techSpecs": [
      {
       "index": 37,
@@ -226,11 +210,12 @@
      "productCode": "SENIE600SI"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 30. december",
-     "deliveryDate": "2026-12-30T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 9,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -334,46 +319,46 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SENIE600 leverer en medrivende, meget detaljeret og omsluttende lytteoplevelse med klare mellemtoner og diskant, stram bas og fremragende komfort for mange lyttere. Med de rigtige ørepropper kan pasformen føles næsten usynlig, mens lyden forbliver engagerende og trættende på tværs af genrer. De største svagheder er det middelmådige standardtilbehør og kabel, herunder tydelig mikrofonisk støj samt lejlighedsvise problemer med pasform eller holdbarhed, men den fremragende lydkvalitet gør produktet til en stærk anbefaling.",
+   "summary": "SENIE600 leverer en enestående detaljeret, klar og omsluttende lyd med stram, velkontrolleret bas og en engagerende nærværsfornemmelse. Komforten er generelt fremragende ved lange lytte­sessioner, selv om den rigtige pasform kan kræve afprøvning af forskellige ørepropper, og nogle ørebøjler kan glide. Det medfølgende kabel og ørepropperne er de største svagheder, men den fremragende lydgengivelse gør IEM'en stærkt anbefalelsesværdig.",
    "headlines": {
     "detailed, immersive sound": {
-     "sentimentAnalysis": "Lyden beskrives gentagne gange som enestående, meget detaljeret og omsluttende, med evnen til at afsløre nye musikalske detaljer samt klare mellemtoner og diskant og stram bas.",
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som fænomenal, detaljeret, klar og omsluttende med evnen til at afsløre nye musikalske detaljer.",
      "simpleTitle": "Detaljeret, omsluttende lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "f4826ed1-795b-43a1-b298-8b9017ac9db0"
+     "groupId": "b0b88421-667b-4dfe-abe2-291cacceecc8"
     },
-    "comfortable and fatigue-free fit": {
-     "sentimentAnalysis": "Flere anmeldelser roser komforten, den ubesværede brug over længere tid og den næsten usynlige pasform uden lyttetræthed.",
-     "simpleTitle": "Komfortabel og træthedsfri pasform",
+    "comfortable for extended listening": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver høj komfort, minimal lyttetræthed og en næsten umærkelig pasform.",
+     "simpleTitle": "Komfortable ved lang tids lytning",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "b1103243-454c-44d6-a7c7-3b7ea434f445"
+     "key": "comfort-fit",
+     "groupId": "c0c7d67f-3239-4e44-97cc-ec7c67c5b42b"
     },
-    "stock accessories need improvement": {
-     "sentimentAnalysis": "De medfølgende ørepropper og øvrige tilbehør vurderes som skuffende, og tredjeparts- eller specialtilpassede løsninger anbefales for bedre forsegling og pasform.",
-     "simpleTitle": "Standardtilbehøret bør forbedres",
-     "bias": "negative",
-     "key": "accessories",
-     "groupId": "527b641b-af29-4c90-ad82-2ad750725427"
+    "tight, well-controlled bass": {
+     "sentimentAnalysis": "Bassen roses for at være kontrolleret, veldefineret og stram, mens den samlede balance fremhæver klare mellemtoner og diskant.",
+     "simpleTitle": "Stram, velkontrolleret bas",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "b0b88421-667b-4dfe-abe2-291cacceecc8"
     },
-    "cable quality and handling are inconsistent": {
-     "sentimentAnalysis": "Kablet kritiseres som skuffende i denne prisklasse på grund af kraftig mikrofonisk støj og et uhensigtsmæssigt stik, selv om andre anmeldelser beskriver det som robust eller forbedret og fleksibelt.",
-     "simpleTitle": "Kabelkvalitet og håndtering er ujævn",
+    "cable quality falls short": {
+     "sentimentAnalysis": "Det medfølgende kabel vurderes som skuffende til prisen med kritik af billig konstruktion og kraftig mikrofonisk støj.",
+     "simpleTitle": "Kabelkvaliteten skuffer",
      "bias": "negative",
      "key": "cable",
-     "groupId": "cd9154f8-9938-421d-a442-c689016dc88e"
+     "groupId": "e96a99bd-ef5b-435b-8b62-821376784aae"
     }
    },
    "grouping": {
-    "f4826ed1-795b-43a1-b298-8b9017ac9db0": {
+    "b0b88421-667b-4dfe-abe2-291cacceecc8": {
      "title": "Lydkvalitet",
-     "id": "f4826ed1-795b-43a1-b298-8b9017ac9db0",
+     "id": "b0b88421-667b-4dfe-abe2-291cacceecc8",
      "references": [
+      "c39977ef-3c19-4184-954b-02c2876c23f6",
       "e5230c1d-e001-49b4-a428-e365972a8400",
       "3212118a-4b45-4d26-ba23-7e97d01db956",
       "495d8b87-671a-4f4d-8898-650b04a390bf",
-      "24837787-e27f-4740-aadd-52268aac81af",
       "2f5c406c-50ee-463a-85b8-3cc5284f100b",
       "16a3a01f-5452-4938-86b0-fdaec27be6fc",
       "1771a3cf-b79e-480d-a72c-a09e2f4718e3",
@@ -385,46 +370,40 @@
       "10a79560-28bc-420f-ab6f-70f625d3d4bc"
      ]
     },
-    "b1103243-454c-44d6-a7c7-3b7ea434f445": {
+    "c0c7d67f-3239-4e44-97cc-ec7c67c5b42b": {
      "title": "Komfort og pasform",
-     "id": "b1103243-454c-44d6-a7c7-3b7ea434f445",
+     "id": "c0c7d67f-3239-4e44-97cc-ec7c67c5b42b",
      "references": [
       "495d8b87-671a-4f4d-8898-650b04a390bf",
       "24837787-e27f-4740-aadd-52268aac81af",
       "1771a3cf-b79e-480d-a72c-a09e2f4718e3",
       "69779970-20f7-49cb-ba69-147c410a9b9f",
       "f9ce3eab-4863-4257-b049-bce7ea0d18f2",
-      "ae998607-82f8-439a-b06d-f8931f725cdd"
+      "ae998607-82f8-439a-b06d-f8931f725cdd",
+      "b29223c5-537d-4d96-819d-12b83a0f8f07"
      ]
     },
-    "cd9154f8-9938-421d-a442-c689016dc88e": {
+    "e96a99bd-ef5b-435b-8b62-821376784aae": {
      "title": "Kabel",
-     "id": "cd9154f8-9938-421d-a442-c689016dc88e",
+     "id": "e96a99bd-ef5b-435b-8b62-821376784aae",
      "references": [
+      "c39977ef-3c19-4184-954b-02c2876c23f6",
       "3212118a-4b45-4d26-ba23-7e97d01db956",
       "495d8b87-671a-4f4d-8898-650b04a390bf",
       "69779970-20f7-49cb-ba69-147c410a9b9f",
       "d48d84a4-0d13-4c48-ac7a-3e1830dc1a1a",
       "f9ce3eab-4863-4257-b049-bce7ea0d18f2"
      ]
-    },
-    "527b641b-af29-4c90-ad82-2ad750725427": {
-     "title": "Tilbehør",
-     "id": "527b641b-af29-4c90-ad82-2ad750725427",
-     "references": [
-      "d48d84a4-0d13-4c48-ac7a-3e1830dc1a1a",
-      "b29223c5-537d-4d96-819d-12b83a0f8f07"
-     ]
     }
    },
-   "rating": 4.75,
-   "count": 40,
-   "reviewCount": 16,
+   "rating": 4.73170731707317,
+   "count": 41,
+   "reviewCount": 17,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 0,
-    "4": 6,
+    "4": 7,
     "5": 33
    }
   },

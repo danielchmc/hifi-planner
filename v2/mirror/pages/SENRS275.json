@@ -215,7 +215,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 13,
-     "availableQuantity": 81,
+     "availableQuantity": 77,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -270,17 +270,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -296,14 +292,59 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.85714285714286,
-   "count": 7,
-   "reviewCount": 4,
+   "summary": "SENRS275 leverer varm, klar og fyldig TV-lyd, som gør dialoger lettere at følge og musik mere behagelig. God batteritid, lav vægt og enkel tilslutning giver imponerende komfort i hverdagen. Lejlighedsvise forbindelsesproblemer, en billig virkende konstruktion og varme ved brug trækker ned i en ellers meget overbevisende anbefaling.",
+   "headlines": {
+    "clear, enjoyable TV sound": {
+     "sentimentAnalysis": "Anmeldelserne roser lyden som god til TV og fremhæver den klare gengivelse til TV og musik.",
+     "simpleTitle": "Klar og behagelig TV-lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "ff211b9b-eb4f-41b8-8726-ad3422c0f358"
+    },
+    "dialogue becomes easier to understand": {
+     "sentimentAnalysis": "Systemet gør tale og dialog mere forståelig, selv når film har høj baggrundsmusik.",
+     "simpleTitle": "Dialoger bliver lettere at forstå",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "ff211b9b-eb4f-41b8-8726-ad3422c0f358"
+    },
+    "connection errors interrupt listening": {
+     "sentimentAnalysis": "Gentagne forbindelsesfejl og valg af forkert lydkanal kan føre til stilhed og kræve genstart af de tilsluttede enheder.",
+     "simpleTitle": "Forbindelsesfejl afbryder lytningen",
+     "bias": "negative",
+     "key": "connectivity",
+     "groupId": "dcb2a8cb-ded6-467c-9306-a2f148426619"
+    }
+   },
+   "grouping": {
+    "ff211b9b-eb4f-41b8-8726-ad3422c0f358": {
+     "title": "Lydkvalitet",
+     "id": "ff211b9b-eb4f-41b8-8726-ad3422c0f358",
+     "references": [
+      "8f4b6d25-67fa-4a15-b1f0-2262d7aa1f1b",
+      "b25594ed-c334-4784-a196-06d5eb6df90a",
+      "82764aa6-b2b4-4e3e-b6c1-4c3fd382ec61",
+      "e5f3eb3b-f427-4a73-b02a-1969ce9271c6",
+      "1f779fb4-b350-4fa2-a1bb-90db9bfe629c"
+     ]
+    },
+    "dcb2a8cb-ded6-467c-9306-a2f148426619": {
+     "title": "Forbindelse",
+     "id": "dcb2a8cb-ded6-467c-9306-a2f148426619",
+     "references": [
+      "8f4b6d25-67fa-4a15-b1f0-2262d7aa1f1b",
+      "e5f3eb3b-f427-4a73-b02a-1969ce9271c6"
+     ]
+    }
+   },
+   "rating": 4.5,
+   "count": 10,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
-    "3": 0,
-    "4": 1,
+    "3": 1,
+    "4": 3,
     "5": 6
    }
   },
