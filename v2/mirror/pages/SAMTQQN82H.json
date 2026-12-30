@@ -112,7 +112,7 @@
   "stockItemAlternative": {
    "save": "5.000,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=SAMTQQN82H",
-   "availableQuantity": 2,
+   "availableQuantity": 1,
    "lowestPrice": "9.999,-"
   },
   "variants": [
@@ -121,7 +121,6 @@
     "displayName": "50\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ50QN82H",
     "ean": "8806099127688",
     "priceDetails": {
@@ -327,10 +326,11 @@
      "productCode": "SAMTQ50QN82H"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
+     "description": "Forventes på lager søndag den 17. januar",
+     "deliveryDate": "2027-01-17T11:44:00Z",
+     "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -400,7 +400,6 @@
     "displayName": "55\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ55QN82H",
     "ean": "8806099127732",
     "priceDetails": {
@@ -610,7 +609,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 48,
+     "availableQuantity": 46,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -681,7 +680,6 @@
     "displayName": "65\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ65QN82H",
     "ean": "8806099127763",
     "priceDetails": {
@@ -891,7 +889,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 34,
+     "availableQuantity": 70,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -962,7 +960,6 @@
     "displayName": "75\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ75QN82H",
     "ean": "8806099127770",
     "priceDetails": {
@@ -1172,7 +1169,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 32,
+     "availableQuantity": 62,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1243,7 +1240,6 @@
     "displayName": "85\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ85QN82H",
     "ean": "8806099127800",
     "priceDetails": {
@@ -1469,12 +1465,10 @@
      "productCode": "SAMTQ85QN82H"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 5–6 hverdage",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 9,
-     "availableQuantity": 14,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -1546,51 +1540,35 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "TV’et leverer en stærk og meget tilfredsstillende seeroplevelse med et klart billede og et imponerende potentiale efter kalibrering. Det føles som en fantastisk opgradering, mens Tizen-operativsystemet kan være lidt svært at navigere i. Professionel eller nemmere kalibreringshjælp ville gøre oplevelsen endnu bedre.",
+   "summary": "TV'et leverer et skarpt og levende billede og føles som en fantastisk opgradering fra en ældre Samsung-model. Omhyggelig kalibrering giver en mere medrivende og kraftfuld seeroplevelse, mens helhedsindtrykket er meget positivt. Tizen-operativsystemet kan føles mindre intuitivt, men billedkvaliteten er stadig den største styrke.",
    "headlines": {
-    "highly satisfying upgrade": {
-     "sentimentAnalysis": "TV’et lever op til forventningerne, føles som en stor opgradering og giver høj samlet tilfredshed.",
-     "simpleTitle": "Meget tilfredsstillende opgradering",
+    "crisp, impressive picture": {
+     "sentimentAnalysis": "Billedet beskrives som meget godt, især efter korrekt kalibrering.",
+     "simpleTitle": "Skarpt og imponerende billede",
      "bias": "positive",
-     "key": "overall-experience",
-     "groupId": "49dcb9ea-df42-4a58-9438-786b68ad9d9b"
-    },
-    "clear picture with strong calibration potential": {
-     "sentimentAnalysis": "Billedet roses som godt og leverer især stærke resultater efter korrekt kalibrering.",
-     "simpleTitle": "Klart billede med stort kalibreringspotentiale",
-     "bias": "positive",
-     "key": "picture-quality",
-     "groupId": "d84966f5-8a06-4559-817f-93c92c809618"
+     "key": "picture_quality",
+     "groupId": "9616a919-253d-4007-b89a-326a4ed38a4f"
     }
    },
    "grouping": {
-    "49dcb9ea-df42-4a58-9438-786b68ad9d9b": {
-     "title": "Samlet oplevelse",
-     "id": "49dcb9ea-df42-4a58-9438-786b68ad9d9b",
-     "references": [
-      "79fa84e2-0948-4994-9501-be538ecc2064",
-      "f9e1d8ab-3b08-481d-b672-106c81c020b4",
-      "d946c0ad-f6b5-47e4-9ba5-7784d4dd3b3f"
-     ]
-    },
-    "d84966f5-8a06-4559-817f-93c92c809618": {
+    "9616a919-253d-4007-b89a-326a4ed38a4f": {
      "title": "Billedkvalitet",
-     "id": "d84966f5-8a06-4559-817f-93c92c809618",
+     "id": "9616a919-253d-4007-b89a-326a4ed38a4f",
      "references": [
       "2b4dae63-e809-4431-aac1-2c538acf9a73",
       "0ec20602-7090-4863-b3fa-67e4d3d7dae2"
      ]
     }
    },
-   "rating": 4.55555555555556,
-   "count": 9,
-   "reviewCount": 6,
+   "rating": 4.63636363636364,
+   "count": 11,
+   "reviewCount": 7,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 4,
-    "5": 5
+    "5": 7
    }
   },
   "brandName": "Samsung",

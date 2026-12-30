@@ -117,7 +117,6 @@
     "displayName": "115\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ115QN90F",
     "ean": "8806097212324",
     "priceDetails": {
@@ -464,41 +463,48 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SAMTQQN90F leverer et fremragende, skarpt 4K-billede med flotte farver, dyb sort og bemærkelsesværdigt få refleksioner, så film og sport føles medrivende selv i lyse rum. Menuer og smartfunktioner er generelt velfungerende og hurtige, selv om det nye system og fjernbetjeningen kan kræve tilvænning. Lydvurderingerne spænder fra kraftig bas til en dåseagtig lyd, mens installation og den samlede tilfredshed er meget positiv.",
+   "summary": "Dette TV får stor ros for et skarpt og farverigt 4K-billede, imponerende sortniveauer og en mat skærm, der håndterer refleksioner usædvanligt godt. Menuer og smartfunktioner er generelt velfungerende og hurtige, selv om styresystemet kræver tilvænning, og fjernbetjeningen ikke altid er intuitiv. Lydoplevelserne er blandede, fra overraskende fyldig bas til en mere dåseagtig gengivelse, mens installation og værdi vurderes positivt.",
    "headlines": {
-    "sharp, vivid picture": {
-     "sentimentAnalysis": "Anmeldelserne roser billedet som skarpt, farverigt og af høj kvalitet samt særligt velegnet til sport.",
-     "simpleTitle": "Skarpt og levende billede",
+    "sharp, vivid picture with deep blacks": {
+     "sentimentAnalysis": "Anmeldelserne roser gennemgående det skarpe, detaljerede og farverige billede samt de gode sortniveauer, også til sport og 4K-indhold.",
+     "simpleTitle": "Skarpt og levende billede med dyb sort",
      "bias": "positive",
-     "key": "sharp_vivid_picture",
-     "groupId": "27df4a5c-15ed-4863-8fc6-4c57d83a2dae"
+     "key": "picture",
+     "groupId": "f55e3bf6-3114-4b01-bf72-6736ee514e38"
     },
-    "minimal screen glare": {
-     "sentimentAnalysis": "Den matte skærm håndterer refleksioner særdeles godt, også ved sollys og visning i lyse rum.",
-     "simpleTitle": "Minimalt skærmgenskin",
+    "matte screen greatly reduces reflections": {
+     "sentimentAnalysis": "Det matte panel roses gentagne gange for at begrænse genskin, selv i rum med stærkt sollys.",
+     "simpleTitle": "Mat skærm reducerer refleksioner markant",
      "bias": "positive",
-     "key": "minimal_glare",
-     "groupId": "d4eeabdd-6e19-47cf-9635-74d8d71091b6"
+     "key": "screen_finish",
+     "groupId": "bdfc2fca-d99f-41c9-91fe-4fec739be0b3"
     },
-    "interface takes time to learn": {
-     "sentimentAnalysis": "Fjernbetjeningen og den nye brugerflade opleves som lidt komplicerede og kræver mærkbar tilvænning.",
-     "simpleTitle": "Brugerfladen kræver tilvænning",
-     "bias": "negative",
-     "key": "interface_learning_curve",
-     "groupId": "1e721d2e-e49c-419f-8a41-e98d076d61b0"
+    "menus and smart features are capable but need learning": {
+     "sentimentAnalysis": "Brugerfladen har mange nyttige funktioner, men det nye styresystem og de mange muligheder kræver tilvænning.",
+     "simpleTitle": "Menuer og smartfunktioner er gode, men kræver tilvænning",
+     "bias": "meh",
+     "key": "interface",
+     "groupId": "4ce588f9-2585-4970-b474-67ed1d64b537"
     },
-    "menus are easy to navigate": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver menuerne som enkle, overskuelige og nemme at navigere i.",
-     "simpleTitle": "Menuerne er nemme at navigere i",
+    "sound can be punchy, but may also sound boxy": {
+     "sentimentAnalysis": "Lydindtrykkene er modsatrettede: En anmeldelse oplever en dåseagtig lyd trods forstærker, mens en anden roser den indbyggede bas.",
+     "simpleTitle": "Lyden kan være fyldig, men også dåseagtig",
+     "bias": "meh",
+     "key": "sound",
+     "groupId": "2124b4d6-634d-4c90-a026-3e424c148ca9"
+    },
+    "installation is straightforward": {
+     "sentimentAnalysis": "Anmeldelserne beskriver TV'et som nemt at installere og montere.",
+     "simpleTitle": "Installationen er enkel",
      "bias": "positive",
-     "key": "easy_menus",
-     "groupId": "1e721d2e-e49c-419f-8a41-e98d076d61b0"
+     "key": "installation",
+     "groupId": "3c19f153-ebfa-4b4e-b129-061870468d55"
     }
    },
    "grouping": {
-    "27df4a5c-15ed-4863-8fc6-4c57d83a2dae": {
+    "f55e3bf6-3114-4b01-bf72-6736ee514e38": {
      "title": "Billedkvalitet",
-     "id": "27df4a5c-15ed-4863-8fc6-4c57d83a2dae",
+     "id": "f55e3bf6-3114-4b01-bf72-6736ee514e38",
      "references": [
       "fc98544a-436a-47e9-83b8-d74cba95c17d",
       "8722da30-38d3-4e6c-981d-c2ced609b85a",
@@ -511,32 +517,46 @@
       "a38fc387-e760-4fa0-aae5-e339bd7dc113",
       "2b55e09a-187e-469f-a864-a6257de08dba",
       "b27b97db-50ee-4dc9-9f29-37745d0aa348",
-      "9b57ff4f-59cd-4147-b780-afe52c641ffb",
-      "68ed520d-7fa9-4524-9687-e8ee73b2b7c1"
+      "9b57ff4f-59cd-4147-b780-afe52c641ffb"
      ]
     },
-    "1e721d2e-e49c-419f-8a41-e98d076d61b0": {
-     "title": "Brugervenlighed",
-     "id": "1e721d2e-e49c-419f-8a41-e98d076d61b0",
+    "4ce588f9-2585-4970-b474-67ed1d64b537": {
+     "title": "Menuer og smartfunktioner",
+     "id": "4ce588f9-2585-4970-b474-67ed1d64b537",
      "references": [
-      "fc98544a-436a-47e9-83b8-d74cba95c17d",
       "8722da30-38d3-4e6c-981d-c2ced609b85a",
       "c99d8e9a-e750-4fc3-b3e3-998e78877e1e",
       "13143017-7bd7-43c0-b4b4-992291cbaee2",
       "4f154f12-2b36-4b7a-ac2e-6fe183c7cbb6",
       "b9ea481e-349a-4cea-abad-b1f9fefd4903",
-      "dea11154-df44-490f-b91c-6ecc84f1b060"
+      "9b57ff4f-59cd-4147-b780-afe52c641ffb"
      ]
     },
-    "d4eeabdd-6e19-47cf-9635-74d8d71091b6": {
-     "title": "Skærmrefleksioner",
-     "id": "d4eeabdd-6e19-47cf-9635-74d8d71091b6",
+    "bdfc2fca-d99f-41c9-91fe-4fec739be0b3": {
+     "title": "Skærmoverflade og refleksioner",
+     "id": "bdfc2fca-d99f-41c9-91fe-4fec739be0b3",
      "references": [
       "13143017-7bd7-43c0-b4b4-992291cbaee2",
       "fd46e140-e4ac-4695-b865-82e879c4ed4c",
       "2b55e09a-187e-469f-a864-a6257de08dba",
       "b27b97db-50ee-4dc9-9f29-37745d0aa348",
       "9b57ff4f-59cd-4147-b780-afe52c641ffb"
+     ]
+    },
+    "2124b4d6-634d-4c90-a026-3e424c148ca9": {
+     "title": "Lydkvalitet",
+     "id": "2124b4d6-634d-4c90-a026-3e424c148ca9",
+     "references": [
+      "fc98544a-436a-47e9-83b8-d74cba95c17d",
+      "b9ea481e-349a-4cea-abad-b1f9fefd4903"
+     ]
+    },
+    "3c19f153-ebfa-4b4e-b129-061870468d55": {
+     "title": "Installation og montering",
+     "id": "3c19f153-ebfa-4b4e-b129-061870468d55",
+     "references": [
+      "13143017-7bd7-43c0-b4b4-992291cbaee2",
+      "2c66d3bc-d161-42e9-9135-cdcee4f5ee88"
      ]
     }
    },

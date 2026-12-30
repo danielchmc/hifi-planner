@@ -23,7 +23,7 @@
    "26b447e3-ba60-4569-9ac4-54086eeb6c26",
    "be7dab67-e10a-4183-8cc4-acfb5a7aaab8"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 298974,
@@ -106,10 +106,11 @@
      "productCode": "SENBTA1BK"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager onsdag den 30. december",
-     "deliveryDate": "2026-12-30T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 8,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

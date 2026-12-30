@@ -26,7 +26,7 @@
    "d78bfad2-4391-461e-8c3f-3335cc04336a",
    "de4f03ff-3424-48fa-b816-24debe0582d1"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 251516,
@@ -158,13 +158,13 @@
     "productCode": "SAMLFF3C",
     "ean": "8806094951240",
     "priceDetails": {
-     "priceValueId": 1354505,
-     "price": 3999,
-     "priceFormatted": "3.999,-",
+     "priceValueId": 1338115,
+     "price": 7499,
+     "priceFormatted": "7.499,-",
      "salesUnit": "stk",
      "rawSalesUnit": "piece",
      "salesQuantity": 1,
-     "unitPrice": 3999
+     "unitPrice": 7499
     },
     "techSpecs": [
      {
@@ -210,9 +210,12 @@
      "productCode": "SAMLFF3C"
     },
     "inventoryStatus": {
-     "description": "Ukendt leveringstid",
-     "soldOut": true,
-     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
+     "inStock": true,
+     "description": "På lager. Levering om 2–5 hverdage",
+     "canBuyOnline": true,
+     "numberOfStoresExperience": 1,
+     "availableQuantity": 17,
+     "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
      {

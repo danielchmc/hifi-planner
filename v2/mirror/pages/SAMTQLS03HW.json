@@ -36,7 +36,7 @@
    "68060a23-e983-4441-9237-8ee62b417d96",
    "9161e1d7-4aa2-42be-ab9a-b464f234e3c8"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 285194,
@@ -125,7 +125,6 @@
     "displayName": "55\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ55LS03HW",
     "ean": "8806099063436",
     "priceDetails": {
@@ -351,12 +350,10 @@
      "productCode": "SAMTQ55LS03HW"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Levering om 5–6 hverdage",
-     "canBuyOnline": true,
+     "description": "Ukendt leveringstid",
      "numberOfStoresExperience": 14,
-     "availableQuantity": 99,
-     "inventoryStatusType": "dropshippingInStock"
+     "soldOut": true,
+     "inventoryStatusType": "notInStockStockedItemOrDropshippingOrLeftOver"
     },
     "images": [
      {
@@ -434,7 +431,6 @@
     "displayName": "65\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ65LS03HW",
     "ean": "8806099063443",
     "priceDetails": {
@@ -664,7 +660,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 55,
+     "availableQuantity": 52,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -743,7 +739,6 @@
     "displayName": "75\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ75LS03HW",
     "ean": "8806099063450",
     "priceDetails": {
@@ -973,7 +968,7 @@
      "description": "På lager. Levering om 5–6 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 63,
+     "availableQuantity": 61,
      "inventoryStatusType": "dropshippingInStock"
     },
     "images": [
@@ -1052,7 +1047,6 @@
     "displayName": "85\"",
     "condition": "NewNeverUsedAndNotOpened",
     "sellableOnWeb": true,
-    "collectOnly": true,
     "productCode": "SAMTQ85LS03HW",
     "ean": "8806099063467",
     "priceDetails": {
@@ -1364,15 +1358,83 @@
   "variantNavigationTypeHeader": "Skærmstørrelse",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.625,
-   "count": 8,
-   "reviewCount": 4,
+   "summary": "SAMTQLS03HW får ros for god service, klar og naturlig billedkvalitet samt effektiv reduktion af refleksioner fra vinduer. Den matte skærm, det vægmonterede design, smartfunktionerne og den nemme Bluetooth-forbindelse til hovedtelefoner giver imponerende komfort i hverdagen. Lyden kan fylde et helt hjem med varm og medrivende nydelse, selv om lejlighedsvise lydskift eller forsinkelser samt lidt udvaskede mediebilleder forhindrer fuldkommenhed.",
+   "headlines": {
+    "friendly, praised service": {
+     "sentimentAnalysis": "Servicen i butikken beskrives gentagne gange som god og vigtig.",
+     "simpleTitle": "Venlig og rost service",
+     "bias": "positive",
+     "key": "service",
+     "groupId": "495c832c-1e76-495f-8a25-013f55ff05e8"
+    },
+    "matte screen limits reflections": {
+     "sentimentAnalysis": "Den matte skærm værdsættes for at reducere genskin og samtidig vise flotte billeder.",
+     "simpleTitle": "Mat skærm begrænser refleksioner",
+     "bias": "positive",
+     "key": "reflection",
+     "groupId": "9c9d6416-6390-4153-9dd5-e8da529a2733"
+    },
+    "clear, natural picture": {
+     "sentimentAnalysis": "Billedkvaliteten roses som klar, naturlig og fremragende.",
+     "simpleTitle": "Klart, naturligt billede",
+     "bias": "positive",
+     "key": "picture",
+     "groupId": "4f460b6d-8f44-4c39-ad7e-ad5ab08da8cd"
+    },
+    "smart features work well": {
+     "sentimentAnalysis": "Tv'ets funktioner og smarte økosystem får positive vurderinger.",
+     "simpleTitle": "Smartfunktioner fungerer godt",
+     "bias": "positive",
+     "key": "features",
+     "groupId": "ad78ca8c-c7e8-4939-841b-04448f07ff0b"
+    }
+   },
+   "grouping": {
+    "495c832c-1e76-495f-8a25-013f55ff05e8": {
+     "title": "Service",
+     "id": "495c832c-1e76-495f-8a25-013f55ff05e8",
+     "references": [
+      "5aad537c-80e3-4255-8b5b-c416dc8c5fd5",
+      "e7f6e887-2b18-4513-a259-a13a7c1bd07c",
+      "5abf458f-4d20-4e73-b8b7-ceb5902078e1"
+     ]
+    },
+    "4f460b6d-8f44-4c39-ad7e-ad5ab08da8cd": {
+     "title": "Billedkvalitet",
+     "id": "4f460b6d-8f44-4c39-ad7e-ad5ab08da8cd",
+     "references": [
+      "9c03d96c-d933-4ea3-8978-dbe0e8933132",
+      "dbdab7aa-b42c-4f75-8c1d-83299f301e5c",
+      "18fdbeb5-ce3c-4460-ba43-d4428b9598d2"
+     ]
+    },
+    "9c9d6416-6390-4153-9dd5-e8da529a2733": {
+     "title": "Reduktion af refleksioner",
+     "id": "9c9d6416-6390-4153-9dd5-e8da529a2733",
+     "references": [
+      "9c03d96c-d933-4ea3-8978-dbe0e8933132",
+      "6f2b9c70-b415-44be-a5bc-5dd0b6fbeadf",
+      "18fdbeb5-ce3c-4460-ba43-d4428b9598d2"
+     ]
+    },
+    "ad78ca8c-c7e8-4939-841b-04448f07ff0b": {
+     "title": "Smartfunktioner",
+     "id": "ad78ca8c-c7e8-4939-841b-04448f07ff0b",
+     "references": [
+      "dbdab7aa-b42c-4f75-8c1d-83299f301e5c",
+      "18fdbeb5-ce3c-4460-ba43-d4428b9598d2"
+     ]
+    }
+   },
+   "rating": 4.75,
+   "count": 16,
+   "reviewCount": 9,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
-    "4": 1,
-    "5": 6
+    "4": 2,
+    "5": 13
    }
   },
   "brandName": "Samsung",
