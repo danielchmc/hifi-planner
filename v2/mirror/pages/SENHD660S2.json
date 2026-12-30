@@ -209,7 +209,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 17,
-     "availableQuantity": 15,
+     "availableQuantity": 92,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -336,49 +336,64 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Sennheiser HD 660S2 leverer en varm, rummelig og meget detaljeret hi-fi-lyd med kraftig, kontrolleret bas, klare mellemtoner og en naturlig gengivelse. Den lave vægt gør lange lytte-sessioner behagelige, mens det åbne design skaber en luftig og medrivende oplevelse til musik, gaming og film. Den fremragende værdi for pengene og den brede kompatibilitet med forskellige kilder bliver rost, selv om det korte kabel, det beskedne tilbehør og lejlighedsvis kritik af spændet trækker lidt ned i et ellers begejstret helhedsindtryk.",
+   "summary": "SENHD660S2 leverer en varm, luftig og meget detaljeret lyd med kraftig bas, klare mellemtoner og en medrivende åben gengivelse til musik, gaming og film. Komforten under lange lyttepas får stor ros, da den lette konstruktion og de behagelige ørepuder gør lang tids lytning nem. Samlet føles pakken eksklusiv og alsidig, selv om det åbne design begrænser afskærmningen, standardkablet kan føles kort, og enkelte foretrækker HD650’s pasform og lydkarakter.",
    "headlines": {
-    "warm, detailed and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den luftige, naturlige og meget opløste gengivelse med tydelige detaljer og overbevisende rumfornemmelse.",
-     "simpleTitle": "Varm, detaljeret og rummelig lyd",
-     "bias": "positive",
-     "key": "warm_detailed_sound",
-     "groupId": "72cb4d7f-0ba1-466b-87ed-0c8bd2489a6f"
-    },
-    "strong, controlled bass": {
-     "sentimentAnalysis": "Bassen beskrives som kraftig, til stede og stram uden at blive overdreven, selv om én sammenligning oplever den dybeste bas som mindre markant.",
-     "simpleTitle": "Kraftig, kontrolleret bas",
-     "bias": "positive",
-     "key": "controlled_bass",
-     "groupId": "72cb4d7f-0ba1-466b-87ed-0c8bd2489a6f"
-    },
     "comfortable for long listening": {
-     "sentimentAnalysis": "Den lette pasform roses gentagne gange for at forblive behagelig under lange lytte-sessioner, også med briller.",
-     "simpleTitle": "Behagelig ved lang tids lytning",
+     "sentimentAnalysis": "Den lette pasform beskrives gentagne gange som behagelig over længere tid, også for brillebrugere.",
+     "simpleTitle": "Komfortable ved lang tids lytning",
      "bias": "positive",
-     "key": "long_term_comfort",
-     "groupId": "518f6d95-1795-42b9-beb9-f2ead57046f5"
+     "key": "comfort_long",
+     "groupId": "a1d687f0-b617-4c1c-a0ab-10296ceeb7af"
     },
-    "good value for high-fidelity performance": {
-     "sentimentAnalysis": "Ydelsen vurderes ofte som fremragende i forhold til prisen, og nogle sammenligninger foretrækker HD 660S2 frem for betydeligt dyrere modeller.",
-     "simpleTitle": "God værdi for hi-fi-ydelsen",
+    "detailed, airy and balanced sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gengivelsen som luftig, klar, neutral eller afbalanceret med god separation og fine detaljer.",
+     "simpleTitle": "Detaljeret, luftig og afbalanceret lyd",
      "bias": "positive",
-     "key": "high_value",
-     "groupId": "0495663b-b8e8-43ae-97c2-2bd957ed9f0c"
+     "key": "sound_detail",
+     "groupId": "0197873f-23f9-4add-9c37-5e7214ab07d1"
     },
-    "the short cable limits couch use": {
-     "sentimentAnalysis": "To anmeldelser finder det medfølgende kabel for kort til afslappet lytning i sofaen og løser problemet med en forlænger eller et andet kabel.",
-     "simpleTitle": "Det korte kabel begrænser brug i sofaen",
+    "powerful, controlled bass": {
+     "sentimentAnalysis": "Flere anmeldelser roser den tilstedeværende, kontante og kontrollerede bas uden overdrivelse.",
+     "simpleTitle": "Kraftig og kontrolleret bas",
+     "bias": "positive",
+     "key": "sound_bass",
+     "groupId": "0197873f-23f9-4add-9c37-5e7214ab07d1"
+    },
+    "open design creates spacious realism": {
+     "sentimentAnalysis": "Den åbne gengivelse roses for et luftigt lydbillede, naturlig rumfornemmelse og en mindre indelukket oplevelse.",
+     "simpleTitle": "Det åbne design giver rumlig realisme",
+     "bias": "positive",
+     "key": "open_space",
+     "groupId": "6d6101f9-cddd-448a-98d4-830c91c940ea"
+    },
+    "strong value for the performance": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer lyd, komfort og samlet kvalitet som meget konkurrencedygtig til prisen.",
+     "simpleTitle": "Stærk værdi for pengene",
+     "bias": "positive",
+     "key": "value_performance",
+     "groupId": "4f9d3ca3-4079-445b-8bfa-c5486c3c1d1d"
+    },
+    "open construction provides little isolation": {
+     "sentimentAnalysis": "Det åbne format kræver tilvænning for brugere af lukkede hovedtelefoner og er mindre egnet, når afskærmning ønskes.",
+     "simpleTitle": "Åben konstruktion giver begrænset afskærmning",
      "bias": "negative",
-     "key": "short_cable",
-     "groupId": "72cb4d7f-0ba1-466b-87ed-0c8bd2489a6f"
+     "key": "open_isolation",
+     "groupId": "6d6101f9-cddd-448a-98d4-830c91c940ea"
+    },
+    "some listeners find the price high": {
+     "sentimentAnalysis": "Trods stor glæde ved produktet stiller nogle anmeldelser spørgsmålstegn ved, om prisen er fuldt ud berettiget.",
+     "simpleTitle": "Nogle synes, prisen er høj",
+     "bias": "negative",
+     "key": "value_price",
+     "groupId": "4f9d3ca3-4079-445b-8bfa-c5486c3c1d1d"
     }
    },
    "grouping": {
-    "72cb4d7f-0ba1-466b-87ed-0c8bd2489a6f": {
+    "0197873f-23f9-4add-9c37-5e7214ab07d1": {
      "title": "Lydkvalitet",
-     "id": "72cb4d7f-0ba1-466b-87ed-0c8bd2489a6f",
+     "id": "0197873f-23f9-4add-9c37-5e7214ab07d1",
      "references": [
+      "afbb1874-a243-4e32-a1fe-04afbd86cadf",
       "aecc2d61-acc4-4cab-88fb-b89de5283f02",
       "193a7932-d0af-4155-b777-d449a6b1c499",
       "7b257c69-82c2-4b01-9d8d-a6d73a088c9e",
@@ -390,11 +405,11 @@
       "ae250881-073f-4fb9-8416-30c5b1f6ece3",
       "ca82aea1-e5f6-4470-ac11-66193990fa26",
       "d8f99f04-cb4c-403f-a9ef-c2bf8fdef148",
+      "844e8286-1c09-4888-a1be-21eb700c9538",
       "70d9a87a-ad8a-49d5-b43b-41b51c4c5c61",
       "a0030fb9-4a5d-4e29-9579-30ff70562543",
       "a907ca7b-153f-4188-b401-8007eca589d8",
       "21ecb9b6-bd44-45da-bda8-748cd3ef8073",
-      "9f32ab9c-fe13-40f2-84a3-dff620ff3622",
       "7f4b0ea3-edda-4dfb-b296-85060872353d",
       "316e73dd-f954-418e-960c-f4713539f5c6",
       "35aa6056-3b0b-40b7-8cfb-62636017fbc4",
@@ -403,19 +418,23 @@
       "05761f9e-d796-46d3-884d-05d090e2ff13",
       "df9fd893-d79e-46b6-a264-0353c8e4fda1",
       "41534c1f-6756-481c-b1b6-8ef9371ccbc7",
-      "4d765523-37c0-40b5-8ac8-72cf00b9975e"
+      "4d765523-37c0-40b5-8ac8-72cf00b9975e",
+      "b1927a25-be88-48c2-b50a-a5d42910775f",
+      "90801ad6-a5eb-459c-aa80-7d28c52a639a",
+      "c001bcdd-2ddd-475e-9b76-db78464b4d6f",
+      "ec412f95-34d8-4971-b401-c570ab0918fd",
+      "e0bd425c-a388-401f-9a49-515d979e1f5c"
      ]
     },
-    "518f6d95-1795-42b9-beb9-f2ead57046f5": {
+    "a1d687f0-b617-4c1c-a0ab-10296ceeb7af": {
      "title": "Komfort",
-     "id": "518f6d95-1795-42b9-beb9-f2ead57046f5",
+     "id": "a1d687f0-b617-4c1c-a0ab-10296ceeb7af",
      "references": [
       "5915b523-85f4-42c0-b693-cc953548cc49",
       "193a7932-d0af-4155-b777-d449a6b1c499",
       "a7a88e9c-dbe1-4f11-a8aa-2d9fbe3d4a71",
       "244f914e-7c5e-4dce-99bd-4d0d083d84c5",
       "a75e87da-dec1-449e-a273-d99c5b005ab8",
-      "291e466d-02fe-4369-8e14-d1682111828d",
       "ae250881-073f-4fb9-8416-30c5b1f6ece3",
       "c68bbbf7-6af8-4333-a997-8209cb8e383f",
       "844e8286-1c09-4888-a1be-21eb700c9538",
@@ -423,31 +442,47 @@
       "9f32ab9c-fe13-40f2-84a3-dff620ff3622",
       "7ac03495-b35f-45ed-8005-dd5dd555400b",
       "e0bd425c-a388-401f-9a49-515d979e1f5c",
+      "778aafa9-3662-494d-9a31-3bf5c642e932",
       "4d765523-37c0-40b5-8ac8-72cf00b9975e"
      ]
     },
-    "0495663b-b8e8-43ae-97c2-2bd957ed9f0c": {
-     "title": "Pris og værdi",
-     "id": "0495663b-b8e8-43ae-97c2-2bd957ed9f0c",
+    "6d6101f9-cddd-448a-98d4-830c91c940ea": {
+     "title": "Åbent design",
+     "id": "6d6101f9-cddd-448a-98d4-830c91c940ea",
+     "references": [
+      "afbb1874-a243-4e32-a1fe-04afbd86cadf",
+      "244f914e-7c5e-4dce-99bd-4d0d083d84c5",
+      "439db2a6-0904-4a3a-ab9e-76b60c73e86d",
+      "ae250881-073f-4fb9-8416-30c5b1f6ece3",
+      "70d9a87a-ad8a-49d5-b43b-41b51c4c5c61",
+      "a0030fb9-4a5d-4e29-9579-30ff70562543",
+      "21ecb9b6-bd44-45da-bda8-748cd3ef8073"
+     ]
+    },
+    "4f9d3ca3-4079-445b-8bfa-c5486c3c1d1d": {
+     "title": "Værdi for pengene",
+     "id": "4f9d3ca3-4079-445b-8bfa-c5486c3c1d1d",
      "references": [
       "244f914e-7c5e-4dce-99bd-4d0d083d84c5",
       "d8f99f04-cb4c-403f-a9ef-c2bf8fdef148",
       "16727a9d-2d10-440a-bb3f-4afd8405f189",
-      "c68bbbf7-6af8-4333-a997-8209cb8e383f",
+      "c68bbbf7-6af8-4333-a997-8209cb8e383c",
       "35aa6056-3b0b-40b7-8cfb-62636017fbc4",
-      "9f32ab9c-fe13-40f2-84a3-dff620ff3622"
+      "9f32ab9c-fe13-40f2-84a3-dff620ff3622",
+      "e0bd425c-a388-401f-9a49-515d979e1f5c",
+      "7f4b0ea3-edda-4dfb-b296-85060872353d"
      ]
     }
    },
-   "rating": 4.85833333333333,
-   "count": 120,
-   "reviewCount": 53,
+   "rating": 4.86065573770492,
+   "count": 122,
+   "reviewCount": 55,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 13,
-    "5": 105
+    "5": 107
    }
   },
   "brandName": "Sennheiser",
