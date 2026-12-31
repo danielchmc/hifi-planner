@@ -81,10 +81,10 @@
         "productCode": "STE900100040"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "description": "Forventes på lager søndag den 17. januar",
+        "deliveryDate": "2027-01-17T00:00:00Z",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "inventoryStatusType": "notInStockAtpDate"
        },
        "priceFormatted": "95.709,-",
        "priceRaw": 95709,
@@ -191,7 +191,8 @@
    ],
    "disableCollectAtStore": true,
    "inventoryStatus": {
-    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+    "description": "Forventes på lager søndag den 17. januar",
+    "deliveryDate": "2027-01-17T00:00:00Z",
     "canBuyOnline": true
    }
   },

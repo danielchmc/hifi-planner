@@ -111,8 +111,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 27,
-     "availableQuantity": 221,
+     "numberOfStoresExperience": 26,
+     "availableQuantity": 209,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -190,54 +190,56 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "SOUNDCHARGERUSBC leverer hurtig og pålidelig opladning med en imponerende enkel brugeroplevelse. Et fuldt opladet batteri opnås på meget kort tid, hvilket gør opladeren effektiv og kraftfuld i hverdagen. Stabil grundydelse og god værdi gør SOUNDCHARGERUSBC til et attraktivt valg, trods en bekymring over et USB-C-stik, der er for følsomt.",
+   "summary": "SOUNDCHARGERUSBC leverer en ren og kraftfuld opladning med imponerende hurtige resultater. Pålidelig drift i hverdagen giver en jævn og stabil rytme. Samlet set er værdien god, selv om det følsomme USB-C-stik og den høje pris dæmper begejstringen lidt.",
    "headlines": {
-    "fast full charging": {
-     "sentimentAnalysis": "Opladningen roses konsekvent som meget hurtig, inklusive hurtig opladning til et fuldt batteri.",
-     "simpleTitle": "Hurtig fuld opladning",
-     "bias": "positive",
-     "key": "charging_speed",
-     "groupId": "d5594636-8337-49bf-81f5-b0c88ec67613"
-    },
-    "works as expected": {
-     "sentimentAnalysis": "Opladeren opfattes som pålidelig og i stand til at opfylde sit grundlæggende formål uden problemer.",
-     "simpleTitle": "Fungerer som forventet",
+    "reliable basic operation": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent opladeren som pålidelig og fungerende som forventet.",
+     "simpleTitle": "Pålidelig grundfunktion",
      "bias": "positive",
      "key": "functionality",
-     "groupId": "08ad7e23-a42f-4dba-a2cb-3aaeace96895"
+     "groupId": "0500ff54-144a-4a35-91d4-98fe34faeadd"
+    },
+    "fast charging": {
+     "sentimentAnalysis": "Opladeren roses gentagne gange for hurtig opladning og for at kunne lade batterier helt op på kort tid.",
+     "simpleTitle": "Hurtig opladning",
+     "bias": "positive",
+     "key": "charging-speed",
+     "groupId": "bf8d14cd-d007-4c18-b233-67bc42498544"
     }
    },
    "grouping": {
-    "d5594636-8337-49bf-81f5-b0c88ec67613": {
+    "0500ff54-144a-4a35-91d4-98fe34faeadd": {
+     "title": "Funktionalitet",
+     "id": "0500ff54-144a-4a35-91d4-98fe34faeadd",
+     "references": [
+      "a3d34381-aa7a-4801-8bb0-f5fa611835eb",
+      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
+      "999754a3-b7a4-4e9a-8bf9-121efabbe6cd",
+      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
+      "b24318b4-9d76-4897-a436-5875bfa571ea",
+      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
+     ]
+    },
+    "bf8d14cd-d007-4c18-b233-67bc42498544": {
      "title": "Ladehastighed",
-     "id": "d5594636-8337-49bf-81f5-b0c88ec67613",
+     "id": "bf8d14cd-d007-4c18-b233-67bc42498544",
      "references": [
       "8c0307e2-2263-4275-95a3-07b7a4843ced",
       "23e857b3-c0a8-4ff1-991a-373e690e44ba",
       "a264ab92-9ff6-4df8-9b21-916f7026843e",
       "bc0a7f28-02b6-473c-9fb6-081b021a4eb6"
      ]
-    },
-    "08ad7e23-a42f-4dba-a2cb-3aaeace96895": {
-     "title": "Funktionalitet",
-     "id": "08ad7e23-a42f-4dba-a2cb-3aaeace96895",
-     "references": [
-      "516365d7-e4e2-4dd2-9842-daff41ccdd4e",
-      "cec1b138-0fe5-4bdd-b540-aa3a0aa657d0",
-      "b24318b4-9d76-4897-a436-5875bfa571ea",
-      "053896de-48c5-4ab6-b15e-2da5d6109b4d"
-     ]
     }
    },
-   "rating": 4.77777777777778,
-   "count": 54,
-   "reviewCount": 18,
+   "rating": 4.78181818181818,
+   "count": 55,
+   "reviewCount": 19,
    "distribution": {
     "1": 2,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 49
+    "5": 50
    }
   },
   "brandName": "SOUNDBOKS",

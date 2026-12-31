@@ -4,15 +4,16 @@ Written by `tools/catalog-build.js`. Rules in `js/ports.js` (`plug`, `cablePlugs
 
 ## Cables
 
-59 from the website's cable type, 29 from the name, 5 guessed (stereo, male–male), 9 set by hand
+58 from the website's cable type, 29 from the name, 6 guessed (stereo, male–male), 9 set by hand
 
-### Cables that could not be decided (5)
+### Cables that could not be decided (6)
 
 - Essentials Wireless Audio Adapter (ESSWIRCONNECTBK): RCA ×2 M ↔ Minijack 3.5 mm stereo M — website type: Trådløs adapter
 - Essentials Classic Minijack1 2m (ESSCL1MJ200): Minijack 3.5 mm stereo M ↔ Minijack 3.5 mm stereo M — website type: none
 - Essentials Basic Minijack1 2m (essentials-basic-minijack1-2m): Minijack 3.5 mm stereo M ↔ Minijack 3.5 mm stereo M — website type: none
 - Essentials Basic Minijack1 1m (essentials-basic-minijack1-1m): Minijack 3.5 mm stereo M ↔ Minijack 3.5 mm stereo M — website type: none
 - Essentials Basic Minijack1 0.5m (essentials-basic-minijack1-0-5m): Minijack 3.5 mm stereo M ↔ Minijack 3.5 mm stereo M — website type: none
+- AudioQuest Black Beauty (RCA) (AQBLACKBEAUTYIN): RCA ×2 M ↔ RCA ×2 M — website type: none
 
 ## Device ports
 
