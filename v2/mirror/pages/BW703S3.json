@@ -141,10 +141,10 @@
    "id": 69677
   },
   "stockItemAlternative": {
-   "save": "11.000,-",
+   "save": "12.000,-",
    "url": "https://www.hifiklubben.dk/tilbud/outlet/?outletParent=BW703S3",
    "availableQuantity": 3,
-   "lowestPrice": "29.998,-"
+   "lowestPrice": "28.998,-"
   },
   "variants": [
    {
@@ -205,7 +205,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 24,
+     "availableQuantity": 16,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -371,12 +371,11 @@
      "productCode": "BW703S3WH"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 2-4 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 10,
-     "availableQuantity": 6,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -428,66 +427,59 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Bowers & Wilkins 703 S3 leverer en usædvanligt detaljeret, klar og omsluttende lyd med en varm og slagkraftig karakter, naturlig mellemtone og overbevisende bas. Elegante gulvhøjttalere, et bredt lydbillede og høj musikalsk opløsning gør højttalerne meget tilfredsstillende til både seriøs musiklytning og hjemmebio. Balancen i diskanten og basgengivelsen kan afhænge af rum, forstærker og placering, og nogle lyttere savner mere tyngde i bunden eller en mere centreret vokalgengivelse.",
+   "summary": "BW703S3 leverer en begejstrende, meget detaljeret og naturlig gengivelse med varm dybde, slagkraftig bas og et stort, omsluttende lydbillede. Et stærkt mellemregister, overbevisende vokalgengivelse, raffineret diskant og fremragende opløsning får musikken til at føles lagdelt og levende, mens den elegante finish også gør højttaleren visuelt imponerende. Balancen i bassen og centreringen af vokaler kan variere med rum, forstærker og musikstil, men helhedsindtrykket er overvældende positivt.",
    "headlines": {
-    "detailed, clear and natural sound": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmigt højttalerne for en usædvanligt detaljeret, ren, klar og naturlig gengivelse.",
-     "simpleTitle": "Detaljeret, klar og naturlig lyd",
+    "detailed, natural and immersive sound": {
+     "sentimentAnalysis": "Anmeldelserne roser højttalerne for fremragende detaljegrad, naturlig klang, ren gengivelse og et bredt, lagdelt lydbillede.",
+     "simpleTitle": "Detaljeret, naturlig og omsluttende lyd",
      "bias": "positive",
-     "key": "detailed-clear-sound",
-     "groupId": "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3"
+     "key": "sound",
+     "groupId": "e3c3b916-c30c-4c3d-9688-1d864f1ba26d"
     },
-    "elegant, solid cabinet design": {
-     "sentimentAnalysis": "Det fysiske udtryk roses gentagne gange for attraktivt design, førsteklasses finish og solid konstruktion.",
-     "simpleTitle": "Elegant og solid kabinetdesign",
+    "elegant and solid-looking finish": {
+     "sentimentAnalysis": "Anmeldelserne værdsætter konsekvent det attraktive udseende, den førsteklasses finish og den solide byggekvalitet.",
+     "simpleTitle": "Elegant og solid finish",
      "bias": "positive",
-     "key": "design-quality",
-     "groupId": "bd976f8a-1a61-4e70-8aa8-af5535608aac"
+     "key": "design",
+     "groupId": "6978a4cb-0aa7-43d9-858c-39bddf37c935"
     },
-    "wide, immersive soundstage": {
-     "sentimentAnalysis": "Højttalerne roses for en rummelig, tredimensionel gengivelse, der adskiller instrumenterne overbevisende.",
-     "simpleTitle": "Bredt og omsluttende lydbillede",
+    "strong, controlled and well-balanced bass": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som dyb, stram, stor og afbalanceret frem for overdreven.",
+     "simpleTitle": "Kraftfuld, kontrolleret og velafbalanceret bas",
      "bias": "positive",
-     "key": "soundstage",
-     "groupId": "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3"
+     "key": "sound",
+     "groupId": "e3c3b916-c30c-4c3d-9688-1d864f1ba26d"
     },
-    "balanced, full-range bass": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som dyb, stram, varm eller perfekt afstemt og som støtte for en fyldig musikgengivelse.",
-     "simpleTitle": "Balanceret bas med fuldt register",
+    "helpful and knowledgeable customer support": {
+     "sentimentAnalysis": "Kundeservicen roses for hjælpsom rådgivning, kompetent assistance og klare svar under køb og installation.",
+     "simpleTitle": "Hjælpsom og kompetent kundeservice",
      "bias": "positive",
-     "key": "bass",
-     "groupId": "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3"
+     "key": "service",
+     "groupId": "e68b8178-fd09-4d76-9d38-4e051309355a"
     },
-    "helpful and knowledgeable service": {
-     "sentimentAnalysis": "Kundeservicen beskrives som fremragende, kompetent og letforståelig ved køb, installation og support.",
-     "simpleTitle": "Hjælpsom og kompetent service",
-     "bias": "positive",
-     "key": "service-quality",
-     "groupId": "f66c7bc1-7d23-4518-bcc3-8f1a15d6feb4"
-    },
-    "treble can be too prominent and bass too light": {
-     "sentimentAnalysis": "Et mindretal oplever diskanten som for skarp og bassen som utilstrækkelig uden subwoofer eller en varm systemkombination.",
-     "simpleTitle": "Diskanten kan blive for fremtrædende og bassen for let",
+    "treble can sound too prominent and bass may need support": {
+     "sentimentAnalysis": "Nogle kritikpunkter handler om for dominerende diskant, for lidt dybbas og en ikke helt perfekt vokalcentrering med bestemte anlæg eller musikgenrer.",
+     "simpleTitle": "Diskanten kan virke for fremtrædende, og bassen kan kræve støtte",
      "bias": "negative",
-     "key": "tonal-balance",
-     "groupId": "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3"
+     "key": "sound",
+     "groupId": "e3c3b916-c30c-4c3d-9688-1d864f1ba26d"
     }
    },
    "grouping": {
-    "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3": {
+    "e3c3b916-c30c-4c3d-9688-1d864f1ba26d": {
      "title": "Lydkvalitet",
-     "id": "c7ac7bae-286a-4d40-b65b-2f5de5d26fa3",
+     "id": "e3c3b916-c30c-4c3d-9688-1d864f1ba26d",
      "references": [
       "5a8ee081-a29a-45f5-b5ef-22922a6b9453",
       "d90be74c-6000-48aa-99a3-0858baeeaa6d",
       "00b04975-01cc-4898-a7b4-6b159e6962dd",
       "23a48321-dc12-4058-b6d5-838689582d50",
       "614cdea0-71e3-4c4f-97f1-1b8a5f2309c8",
+      "00e4811d-9806-406d-92bc-8ada4f734448",
       "a7e9f2f0-8f01-4446-9bb9-7145e81387cc",
       "c7999556-ee94-43d7-993b-34f02456b24b",
       "301a784b-e273-4e22-a6ae-b642605850bb",
       "283afea5-eefe-4985-bf1f-58dd1fc0d7e4",
-      "b3100675-669f-4623-ace9-6260d6896cfe",
       "c7bf80bf-5eef-4498-8805-92df06179b96",
       "159a934a-c6a0-48cb-b38a-fbf0af9a8c26",
       "7b4bebfb-8e05-4725-9914-548a8f336450",
@@ -502,26 +494,25 @@
       "cc6d66d3-cedd-490d-a0f5-7d6c9b4cfd09"
      ]
     },
-    "bd976f8a-1a61-4e70-8aa8-af5535608aac": {
-     "title": "Design og byggekvalitet",
-     "id": "bd976f8a-1a61-4e70-8aa8-af5535608aac",
+    "6978a4cb-0aa7-43d9-858c-39bddf37c935": {
+     "title": "Design og konstruktion",
+     "id": "6978a4cb-0aa7-43d9-858c-39bddf37c935",
      "references": [
       "c7999556-ee94-43d7-993b-34f02456b24b",
       "283afea5-eefe-4985-bf1f-58dd1fc0d7e4",
       "c41689c1-1640-4c65-9364-81072eb2416f",
-      "29abddc0-3409-4dbc-8486-fd419740a9da",
       "d3266193-a12e-490c-9789-9a1a5a24240c",
-      "cc6d66d3-cedd-490d-a0f5-7d6c9b4cfd09",
-      "301a784b-e273-4e22-a6ae-b642605850bb"
+      "cc6d66d3-cedd-490d-a0f5-7d6c9b4cfd09"
      ]
     },
-    "f66c7bc1-7d23-4518-bcc3-8f1a15d6feb4": {
+    "e68b8178-fd09-4d76-9d38-4e051309355a": {
      "title": "Kundeservice",
-     "id": "f66c7bc1-7d23-4518-bcc3-8f1a15d6feb4",
+     "id": "e68b8178-fd09-4d76-9d38-4e051309355a",
      "references": [
       "43864687-f283-407f-95ed-32a2ad966b7d",
       "43e4abb6-a868-430c-be6f-7623e535b940",
-      "fc64ed9d-aa9e-4812-a384-508e1fa8774d"
+      "fc64ed9d-aa9e-4812-a384-508e1fa8774d",
+      "29abddc0-3409-4dbc-8486-fd419740a9da"
      ]
     }
    },

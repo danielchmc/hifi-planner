@@ -21,7 +21,7 @@
    "d378f4de-16ed-498e-83c9-5ce90407a032",
    "326376dd-289e-4327-8a74-8ff604baf511"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 288508,
@@ -234,12 +234,11 @@
      "productCode": "BW804D5DWA"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 2-4 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "availableQuantity": 2,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
