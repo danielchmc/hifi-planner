@@ -194,7 +194,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 49,
+     "availableQuantity": 48,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -274,17 +274,13 @@
      {
       "sku": "ESSPSUSBACWH",
       "priceDetails": {
-       "price": 99,
-       "priceFormatted": "99,-",
-       "priceBefore": 149,
-       "priceBeforeFormatted": "149,-",
-       "priceSavingsFormatted": "50,-",
+       "price": 149,
+       "priceFormatted": "149,-",
        "salesUnit": "stk",
        "rawSalesUnit": "piece",
        "salesQuantity": 1,
-       "offerExpiryDate": "2026-12-24T22:59:00Z",
-       "unitPrice": 99,
-       "unitPriceBefore": 149
+       "unitPrice": 149,
+       "unitPriceBefore": 99
       },
       "url": "/essentials-fast-charger-usb-c--a-stroemforsyning/esspsusbacwh/",
       "imageUrl": "https://images.hifiklubben.com/image/9b9f6ca5-f2a6-419f-acaf-9a652a39527c",
@@ -305,27 +301,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "PX8 S2 leverer en enestående, varm og dynamisk lytteoplevelse, der får velkendt musik til at føles frisk og omsluttende. Det eksklusive design, den flotte finish og den behagelige pasform understøtter indtrykket af en førsteklasses hovedtelefon, med kun mindre begrænsninger i opsætning og app. Samlet set fremstår PX8 S2 som en yderst tilfredsstillende og smukt fremstillet trådløs hovedtelefon.",
+   "summary": "PX8 S2 roses bredt som en førsteklasses hovedtelefon med fremragende finish og en enestående, varm og omsluttende lyd. Den punchy og detaljerede gengivelse kan få velkendt musik til at føles frisk igen, mens den komfortable pasform gør længere tids lytning behagelig for de fleste. Mindre forbehold gælder den stramme pasform i starten samt en enkel og lejlighedsvis besværlig app- og forbindelsesoplevelse.",
    "headlines": {
-    "exceptional, engaging sound": {
-     "sentimentAnalysis": "Lyden beskrives konsekvent som fantastisk, fremragende, førsteklasses og medrivende.",
-     "simpleTitle": "Enestående og medrivende lyd",
+    "outstanding, immersive sound": {
+     "sentimentAnalysis": "Lyden beskrives gentagne gange som fantastisk, fremragende eller enestående; en anmeldelse fremhæver især, hvordan velkendt musik føles frisk og engagerende igen.",
+     "simpleTitle": "Fremragende, omsluttende lyd",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "0ec5554b-a3e4-4fe9-b045-ab25ffe3a857"
+     "key": "sound",
+     "groupId": "71e2ce30-eb40-4bff-970b-1154b78e52b2"
     },
-    "striking design and finish": {
-     "sentimentAnalysis": "Hovedtelefonerne roses gentagne gange for deres flotte udseende, markante farver og eksklusive finish.",
-     "simpleTitle": "Flot design og finish",
+    "premium, stylish finish": {
+     "sentimentAnalysis": "Udseende, finish og farvemuligheder opfattes konsekvent som attraktive og eksklusive.",
+     "simpleTitle": "Førsteklasses, stilfuld finish",
      "bias": "positive",
      "key": "design",
-     "groupId": "972b2098-b49e-48ac-a019-c721b5b192b9"
+     "groupId": "9448ac70-0be9-4f69-91c0-11ffba194f7b"
+    },
+    "comfortable for long listening": {
+     "sentimentAnalysis": "Pasformen vurderes samlet set som god og forbliver behagelig i timevis, når den indledende stramhed har lagt sig.",
+     "simpleTitle": "Behagelige ved lang tids lytning",
+     "bias": "positive",
+     "key": "comfort",
+     "groupId": "f4cc801c-e6c5-4db7-9e39-7f31c65523be"
     }
    },
    "grouping": {
-    "0ec5554b-a3e4-4fe9-b045-ab25ffe3a857": {
+    "71e2ce30-eb40-4bff-970b-1154b78e52b2": {
      "title": "Lydkvalitet",
-     "id": "0ec5554b-a3e4-4fe9-b045-ab25ffe3a857",
+     "id": "71e2ce30-eb40-4bff-970b-1154b78e52b2",
      "references": [
       "988a7d7d-2890-4957-9ddb-84bb89f4be01",
       "c14d8bff-76cb-4147-b33d-683335e1204d",
@@ -337,14 +340,22 @@
       "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
      ]
     },
-    "972b2098-b49e-48ac-a019-c721b5b192b9": {
+    "9448ac70-0be9-4f69-91c0-11ffba194f7b": {
      "title": "Design og finish",
-     "id": "972b2098-b49e-48ac-a019-c721b5b192b9",
+     "id": "9448ac70-0be9-4f69-91c0-11ffba194f7b",
      "references": [
       "c14d8bff-76cb-4147-b33d-683335e1204d",
       "642530f6-c731-4750-9073-8b0b9ac1f059",
       "a300dbe0-22fa-4397-a19a-cc30b10ae742",
       "398945f8-cc13-4aab-98d0-fc8db0fc3eb8",
+      "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
+     ]
+    },
+    "f4cc801c-e6c5-4db7-9e39-7f31c65523be": {
+     "title": "Komfort og pasform",
+     "id": "f4cc801c-e6c5-4db7-9e39-7f31c65523be",
+     "references": [
+      "a300dbe0-22fa-4397-a19a-cc30b10ae742",
       "dea0b12a-bc4d-4b3f-abfc-a07214f1316c"
      ]
     }
