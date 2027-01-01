@@ -138,10 +138,11 @@
         "productCode": "CANVAS65BRACKETBK"
        },
        "inventoryStatus": {
-        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+        "inStock": true,
+        "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "hideNotificationOption": true,
-        "inventoryStatusType": "notInStockNonStockedItem"
+        "availableQuantity": 2,
+        "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "3.199,-",
        "priceRaw": 3199,
@@ -169,11 +170,10 @@
         "productCode": "CANVAS65FRONTBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 1,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "1.499,-",
        "priceRaw": 1499,
@@ -317,7 +317,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 2,
+        "availableQuantity": 1,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "23.499,-",

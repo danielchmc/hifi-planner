@@ -97,8 +97,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 7,
-     "availableQuantity": 38,
+     "numberOfStoresExperience": 6,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -258,67 +258,44 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse ørepropper giver en varm og omsluttende opgradering med bedre tætning, behagelig pasform og forbedret lyd, mens kompatibiliteten varierer fra hovedtelefonmodel til hovedtelefonmodel. Den tætte pasform bliver ofte rost, og nogle brugere oplever især en stor forbedring i forhold til de originale silikonepropper. Kompatibiliteten bør dog kontrolleres nøje, da propperne ikke passer til visse JBL- og andre hovedtelefoner trods rådgivning online.",
+   "summary": "Disse ørepropper giver en sikker og behagelig tætning og kan gøre lytteoplevelsen mere intens. Pasformen er særligt god til flere øreformer og kompatible øretelefonmodeller, med en tæt fornemmelse i øret, der kan forbedre lydoplevelsen. Kompatibiliteten er dog ikke universel, da nogle øretelefoner ikke passer trods rådgivning ved købet.",
    "headlines": {
     "secure sealing and comfortable fit": {
-     "sentimentAnalysis": "En tæt og behagelig pasform samt pålidelig tætning fremhæves gentagne gange, og for én bruger var det en markant forbedring i forhold til de originale silikonepropper.",
+     "sentimentAnalysis": "Ørepropperne beskrives som behagelige og tætsiddende og skaber en langt bedre tætning end de originale silikonetips.",
      "simpleTitle": "Sikker tætning og behagelig pasform",
      "bias": "positive",
-     "key": "secure_fit",
-     "groupId": "365b15ac-5aa6-462b-8ba4-80053c2b4e80"
+     "key": "secure-seal",
+     "groupId": "06f77c99-fdb6-41d6-ae0b-56dedd15dca1"
     },
-    "improved sound and noise cancellation": {
-     "sentimentAnalysis": "Propperne forbedrer ifølge anmeldelserne både støjreduktionen og den samlede lytteoplevelse.",
-     "simpleTitle": "Forbedret lyd og støjreduktion",
+    "good compatibility with some earbuds": {
+     "sentimentAnalysis": "Tipsene passer godt til bestemte øretelefonmodeller, både i etuiet og i øret.",
+     "simpleTitle": "God kompatibilitet med nogle øretelefoner",
      "bias": "positive",
-     "key": "sound_improvement",
-     "groupId": "ac8cbea1-e6d1-45ff-b4da-a01311be9709"
+     "key": "compatible-models",
+     "groupId": "06f77c99-fdb6-41d6-ae0b-56dedd15dca1"
     },
-    "fits several headphone models well": {
-     "sentimentAnalysis": "Positive kompatibilitetserfaringer omfatter perfekt pasform på AKG N5 Hybrid og vellykket brug med Nuraphones.",
-     "simpleTitle": "Passer godt til flere hovedtelefonmodeller",
-     "bias": "positive",
-     "key": "model_fit",
-     "groupId": "cfa869f2-65b4-4edf-8189-f5942861c013"
-    },
-    "does not fit some headphones": {
-     "sentimentAnalysis": "Der rapporteres om kompatibilitetsproblemer med JBL Tour 2 og et andet køb trods rådgivning online.",
-     "simpleTitle": "Passer ikke til visse hovedtelefoner",
+    "compatibility can be unreliable": {
+     "sentimentAnalysis": "Nogle kunder oplever, at tipsene ikke passer til deres øretelefoner, og i ét tilfælde forhindrede onlinekøbsrådgivning ikke et fejlkøb.",
+     "simpleTitle": "Kompatibiliteten kan være upålidelig",
      "bias": "negative",
-     "key": "incompatible_models",
-     "groupId": "cfa869f2-65b4-4edf-8189-f5942861c013"
+     "key": "incompatible-models",
+     "groupId": "06f77c99-fdb6-41d6-ae0b-56dedd15dca1"
     }
    },
    "grouping": {
-    "365b15ac-5aa6-462b-8ba4-80053c2b4e80": {
-     "title": "Pasform og tætning",
-     "id": "365b15ac-5aa6-462b-8ba4-80053c2b4e80",
+    "06f77c99-fdb6-41d6-ae0b-56dedd15dca1": {
+     "title": "Pasform og kompatibilitet",
+     "id": "06f77c99-fdb6-41d6-ae0b-56dedd15dca1",
      "references": [
       "4eee9ee5-3e71-44ba-b49c-ac460d862a5a",
+      "3c629893-4da6-4b91-b998-19473a77fcda",
       "7ee6aaf5-ff48-445f-bd8c-5ff300525b06",
       "9bb83137-8565-4d91-af4d-a7c2c11233c2",
-      "7c299b66-194d-44a6-9022-c461c791e18f",
-      "e7535ca3-67dd-4f21-8378-537ee82c1461",
-      "ca1ce6ae-88dc-4a5b-8b5b-986b4975c295",
-      "8ee1dee9-8806-467d-bd08-e07d018dfc79"
-     ]
-    },
-    "cfa869f2-65b4-4edf-8189-f5942861c013": {
-     "title": "Kompatibilitet",
-     "id": "cfa869f2-65b4-4edf-8189-f5942861c013",
-     "references": [
-      "3c629893-4da6-4b91-b998-19473a77fcda",
-      "9bb83137-8565-4d91-af4d-a7c2c11233c2",
       "3219a5bd-3b6a-4f37-a19a-42bced35faa3",
-      "e7535ca3-67dd-4f21-8378-537ee82c1461"
-     ]
-    },
-    "ac8cbea1-e6d1-45ff-b4da-a01311be9709": {
-     "title": "Lydkvalitet",
-     "id": "ac8cbea1-e6d1-45ff-b4da-a01311be9709",
-     "references": [
-      "4eee9ee5-3e71-44ba-b49c-ac460d862a5a",
-      "7c299b66-194d-44a6-9022-c461c791e18f"
+      "7c299b66-194d-44a6-9022-c461c791e18f",
+      "8ee1dee9-8806-467d-bd08-e07d018dfc79",
+      "e7535ca3-67dd-4f21-8378-537ee82c1461",
+      "ca1ce6ae-88dc-4a5b-8b5b-986b4975c295"
      ]
     }
    },

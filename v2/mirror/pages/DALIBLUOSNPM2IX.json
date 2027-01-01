@@ -103,8 +103,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 6,
-     "availableQuantity": 159,
+     "numberOfStoresExperience": 5,
+     "availableQuantity": 155,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -188,94 +188,98 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Modulet bliver i høj grad rost som en uundværlig tilføjelse til DALI Sound Hub og leverer fleksibel streaming i høj kvalitet med stærk multiroom- og surroundintegration. Musikafspilningen imponerer især med varm, detaljeret og slagkraftig lyd, som kan være langt bedre end Bluetooth-streaming. Første opsætning og forbindelser kan give problemer for nogle brugere, og manglen på tone- eller equalizerstyring er en tilbagevendende skuffelse.",
+   "summary": "Dette modul leverer varm, punchy og omsluttende streaming i høj opløsning og imponerer især med integrationen i DALI Sound Hub-systemer og trådløse surroundopsætninger. Fleksible BluOS-funktioner, multiroom-udvidelse, HDMI-integration og pålidelig musikstreaming gør modulet til en stærk opgradering af moderne lydsystemer. Første opsætning og højttalerforbindelser kan være frustrerende, og den manglende tonekontrol er en tydelig ulempe, men lyd og funktionalitet er stadig imponerende.",
    "headlines": {
-    "flexible streaming, multiroom and surround support": {
-     "sentimentAnalysis": "Brugerne værdsætter de mange afspilnings- og kontrolmuligheder, herunder BluOS-streaming, multiroom-udvidelse, surround, HDMI-integration og lokal musikadgang.",
-     "simpleTitle": "Fleksibel streaming samt multiroom- og surroundunderstøttelse",
+    "bluOS offers flexible streaming and expansion": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver mange muligheder for afspilning og styring, tabsfri streaming, multiroom- og surroundudvidelse, netværks- eller Wi-Fi-adgang samt USB-musikafspilning.",
+     "simpleTitle": "BluOS giver fleksibel streaming og udvidelsesmuligheder",
      "bias": "positive",
-     "key": "streaming_features",
-     "groupId": "9a73be1d-b7f0-4dec-bf4d-491613cb7ae7"
+     "key": "flexible-streaming-features",
+     "groupId": "7e0cb5e9-f7fc-4673-9b55-0e72d73e8293"
     },
-    "setup and connections can be troublesome": {
-     "sentimentAnalysis": "Flere brugere nævner besværlig førstegangsopsætning, udfald eller ustabile forbindelser mellem højttalerne og Sound Hub.",
-     "simpleTitle": "Opsætning og forbindelser kan give problemer",
+    "wireless connections can be unreliable": {
+     "sentimentAnalysis": "Flere anmeldelser rapporterer om forbindelsesudfald eller tilbagevendende parringsproblemer, især mellem højttalere og Sound Hub.",
+     "simpleTitle": "Trådløse forbindelser kan være ustabile",
      "bias": "negative",
-     "key": "connectivity",
-     "groupId": "3dace2a8-efd3-45be-80b1-18454b0eb9bf"
+     "key": "connection-issues",
+     "groupId": "8aceda04-0dbd-4d33-9975-b120b6bbcd3f"
     },
-    "streaming delivers excellent, detailed sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den førsteklasses, klare og immersive lyd, hvor tabsfri streaming eller Tidal afspilning overgår Bluetooth.",
-     "simpleTitle": "Streaming leverer fremragende og detaljeret lyd",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "da6dfc95-7e28-45b3-a584-12bf9ce97e42"
-    },
-    "wireless connections work well after setup": {
-     "sentimentAnalysis": "Efter den første opsætning oplever flere brugere stabile og effektive forbindelser til højttalerne og Sound Hub.",
-     "simpleTitle": "Trådløse forbindelser fungerer godt efter opsætning",
-     "bias": "positive",
-     "key": "connectivity",
-     "groupId": "3dace2a8-efd3-45be-80b1-18454b0eb9bf"
-    },
-    "missing tone and equalizer controls": {
-     "sentimentAnalysis": "Flere anmeldelser påpeger manglen på equalizer- eller tonekontroller, især ved brug med DALI Sound Hub eller Rubicon 8C-højttalere.",
-     "simpleTitle": "Manglende tone- og equalizerstyring",
+    "tone adjustment is missing": {
+     "sentimentAnalysis": "Flere anmeldelser kritiserer manglen på equalizer eller tonejustering samt den manglende information i produktbeskrivelsen.",
+     "simpleTitle": "Tonejustering mangler",
      "bias": "negative",
-     "key": "streaming_features",
-     "groupId": "9a73be1d-b7f0-4dec-bf4d-491613cb7ae7"
+     "key": "missing-tone-control",
+     "groupId": "c9c058c8-d973-422d-b29f-e20ad6b4b1dd"
+    },
+    "setup becomes easy after initial effort": {
+     "sentimentAnalysis": "Efter begyndelsesproblemer eller en nulstilling fungerer forbindelsen meget godt.",
+     "simpleTitle": "Opsætningen bliver nem efter den første indsats",
+     "bias": "positive",
+     "key": "setup-easy-afterwards",
+     "groupId": "8aceda04-0dbd-4d33-9975-b120b6bbcd3f"
+    },
+    "detailed streaming produces a major sound upgrade": {
+     "sentimentAnalysis": "Anmeldelserne roser den fremragende lyd i høj opløsning og den markante forbedring sammenlignet med Bluetooth eller almindelig streaming.",
+     "simpleTitle": "Streaming i høj kvalitet giver et markant lydløft",
+     "bias": "positive",
+     "key": "high-quality-streaming-sound",
+     "groupId": "d9c3ac5b-a518-4658-afc7-0952df08055a"
     }
    },
    "grouping": {
-    "9a73be1d-b7f0-4dec-bf4d-491613cb7ae7": {
-     "title": "Streaming og funktioner",
-     "id": "9a73be1d-b7f0-4dec-bf4d-491613cb7ae7",
-     "references": [
-      "9f760d9b-13d2-4ec3-b93e-8c6baf695209",
-      "2456ccaf-6de2-492c-a499-b6f2cbb5090a",
-      "22684bd9-6237-400c-a0da-bc4cf16c4c57",
-      "7ca1541c-2f64-4e62-a981-aa7d5b35b66f",
-      "cf6a0061-028f-43c1-bbff-b94f9f69ca1a",
-      "86105a35-0c70-4e1f-b179-b8abfb0ac940",
-      "21260d29-eb49-4d70-8bc1-da3088515538",
-      "fcefc475-cb7f-43a8-ba73-e3267099f595",
-      "39a27894-ff3b-4bff-bdb6-736bf1793b8d",
-      "cb28eb66-477e-4d1e-a881-511757d0bf94"
-     ]
-    },
-    "3dace2a8-efd3-45be-80b1-18454b0eb9bf": {
-     "title": "Forbindelse",
-     "id": "3dace2a8-efd3-45be-80b1-18454b0eb9bf",
+    "8aceda04-0dbd-4d33-9975-b120b6bbcd3f": {
+     "title": "Forbindelse og opsætning",
+     "id": "8aceda04-0dbd-4d33-9975-b120b6bbcd3f",
      "references": [
       "fd2bef97-c9e6-40dc-ba46-903eae1670a9",
-      "cddded41-884f-40fa-a907-a2d45f380063",
       "2352573b-888d-439b-a707-6218658aed8a",
+      "cddded41-884f-40fa-a907-a2d45f380063",
       "5b4a0186-5d97-46c7-bf8e-8c4351d1ad9b",
       "86d594f2-0408-431e-8a83-11809460870d",
       "ee06e59c-535f-416a-8a1b-75d9d2a4a1d3"
      ]
     },
-    "da6dfc95-7e28-45b3-a584-12bf9ce97e42": {
+    "7e0cb5e9-f7fc-4673-9b55-0e72d73e8293": {
+     "title": "Streaming og funktioner",
+     "id": "7e0cb5e9-f7fc-4673-9b55-0e72d73e8293",
+     "references": [
+      "2456ccaf-6de2-492c-a499-b6f2cbb5090a",
+      "22684bd9-6237-400c-a0da-bc4cf16c4c57",
+      "21260d29-eb49-4d70-8bc1-da3088515538",
+      "fcefc475-cb7f-43a8-ba73-e3267099f595",
+      "6535ae5a-2b60-471a-ae0a-dc5d8aa7efc1",
+      "9f760d9b-13d2-4ec3-b93e-8c6baf695209"
+     ]
+    },
+    "d9c3ac5b-a518-4658-afc7-0952df08055a": {
      "title": "Lydkvalitet",
-     "id": "da6dfc95-7e28-45b3-a584-12bf9ce97e42",
+     "id": "d9c3ac5b-a518-4658-afc7-0952df08055a",
      "references": [
       "92b1d835-34cc-4b3a-9dc3-5d1613a20c20",
       "2b210153-6790-45ca-9eb3-a0d65b279e6b",
       "ee06e59c-535f-416a-8a1b-75d9d2a4a1d3",
-      "69baca3f-9be1-4fef-be9c-3ab47e029799",
-      "6535ae5a-2b60-471a-ae0a-dc5d8aa7efc1"
+      "69baca3f-9be1-4fef-be9c-3ab47e029799"
+     ]
+    },
+    "c9c058c8-d973-422d-b29f-e20ad6b4b1dd": {
+     "title": "Tonejustering",
+     "id": "c9c058c8-d973-422d-b29f-e20ad6b4b1dd",
+     "references": [
+      "2456ccaf-6de2-492c-a499-b6f2cbb5090a",
+      "cf6a0061-028f-43c1-bbff-b94f9f69ca1a",
+      "86105a35-0c70-4e1f-b179-b8abfb0ac940"
      ]
     }
    },
-   "rating": 4.63636363636364,
-   "count": 66,
-   "reviewCount": 29,
+   "rating": 4.63768115942029,
+   "count": 69,
+   "reviewCount": 30,
    "distribution": {
     "1": 1,
     "2": 2,
     "3": 3,
-    "4": 8,
-    "5": 52
+    "4": 9,
+    "5": 54
    }
   },
   "brandName": "DALI",
