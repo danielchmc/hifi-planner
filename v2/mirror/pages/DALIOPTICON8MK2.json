@@ -223,7 +223,7 @@
      "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 6,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -359,76 +359,65 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIOPTICON8MK2 leverer en varm, slagkraftig og meget detaljeret lyd med et stort og medrivende lydbillede. Dyb, kontrolleret bas, klare diskanttoner og overbevisende dynamik gør højttalerne engagerende til musik, film og surroundsystemer, selv ved moderat lydstyrke. En kraftig forstærker og god plads i rummet hjælper med at frigive det fulde potentiale, mens prisværdi og musikalsk kvalitet får stor ros.",
+   "summary": "DALIOPTICON8MK2 leverer en åben, varm og bemærkelsesværdigt klar hi-fi-gengivelse med fremragende detaljer, tydelige stemmer og musikalsk åbenhed. Den punchy, dybe og stramt kontrollerede bas giver lyden imponerende tyngde, mens en afbalanceret diskant og et bredt lydbillede skaber en medrivende oplevelse ved alle lydstyrker. En kraftig forstærker og god plads i rummet frigiver det fulde potentiale og gør højttalerne til et fremragende valg for kræsne lyttere.",
    "headlines": {
-    "powerful, satisfying bass": {
-     "sentimentAnalysis": "Anmeldelserne beskriver bassen som fyldig, slagkraftig, dyb, stram og mere kraftfuld end forventet.",
-     "simpleTitle": "Kraftfuld og tilfredsstillende bas",
+    "powerful, deep bass with strong punch": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som dyb, fyldig, stram og kraftfuld med tilstrækkeligt tryk til musik og film uden behov for subwoofer.",
+     "simpleTitle": "Kraftig, dyb bas med masser af punch",
      "bias": "positive",
-     "key": "bass-impact",
-     "groupId": "0b016785-9287-4873-99e0-dc1968dfd706"
+     "key": "powerful-deep-bass",
+     "groupId": "5eb946bf-0487-41dd-819f-055e67b8f6e3"
     },
-    "detailed, clear and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser klarhed, detaljering, præcision, åbenhed og et bredt lydbillede.",
-     "simpleTitle": "Detaljeret, klar og rummelig lyd",
+    "clear, detailed and expansive sound": {
+     "sentimentAnalysis": "Anmeldelserne roser den rene, afbalancerede, detaljerede og rummelige gengivelse med klare diskanttoner og overbevisende stemmer.",
+     "simpleTitle": "Klar, detaljeret og rummelig lyd",
      "bias": "positive",
-     "key": "sound-detail",
-     "groupId": "c0a1bdd8-05c6-4d1f-af9d-9e0c13d8571a"
+     "key": "clear-detailed-sound",
+     "groupId": "8acce045-2ad4-4083-bcc6-e474b800fed0"
     },
-    "a powerful amplifier is recommended": {
-     "sentimentAnalysis": "Anmeldelserne peger samstemmende på, at de store højttalere kræver en kraftig forstærker for at nå deres fulde potentiale og højere lydstyrker.",
-     "simpleTitle": "En kraftig forstærker anbefales",
+    "needs a powerful amplifier": {
+     "sentimentAnalysis": "Anmeldelserne bemærker samstemmende, at de store højttalere kræver betydelig forstærkning for at spille højt og yde deres fulde potentiale.",
+     "simpleTitle": "Kræver en kraftig forstærker",
      "bias": "negative",
-     "key": "amplifier-demand",
-     "groupId": "83a48ab6-d6d9-433f-84e2-53c415949df3"
+     "key": "powerful-amplifier-needed",
+     "groupId": "ff2d0f76-0d16-4c75-99a7-a1ba451abdc6"
     },
-    "treble can sound prominent": {
-     "sentimentAnalysis": "To anmeldelser bemærker, at diskanten kan være for fremtrædende, mens en anden beskriver toppen som mere afdæmpet.",
-     "simpleTitle": "Diskanten kan virke fremtrædende",
+    "treble can sound too prominent": {
+     "sentimentAnalysis": "En anmeldelse oplever diskanten som for fremtrædende, mens en anden beskriver toppen som forholdsvis rolig, hvilket tyder på, at klangbalancen afhænger af systemmatch og smag.",
+     "simpleTitle": "Diskanten kan virke for fremtrædende",
      "bias": "negative",
-     "key": "treble-brightness",
-     "groupId": "c0a1bdd8-05c6-4d1f-af9d-9e0c13d8571a"
-    },
-    "strong value for the price": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lydkvaliteten som usædvanligt god i forhold til prisen.",
-     "simpleTitle": "Stærk værdi for pengene",
-     "bias": "positive",
-     "key": "value-praise",
-     "groupId": "df845c9c-33b7-419a-916d-4b90ee3d8c5a"
+     "key": "prominent-treble",
+     "groupId": "8acce045-2ad4-4083-bcc6-e474b800fed0"
     }
    },
    "grouping": {
-    "c0a1bdd8-05c6-4d1f-af9d-9e0c13d8571a": {
+    "8acce045-2ad4-4083-bcc6-e474b800fed0": {
      "title": "Lydkvalitet",
-     "id": "c0a1bdd8-05c6-4d1f-af9d-9e0c13d8571a",
+     "id": "8acce045-2ad4-4083-bcc6-e474b800fed0",
      "references": [
-      "2d1987ce-1103-4ff6-91fc-fec55c5a84bd",
+      "c06a2b3c-b1c9-4459-a4ce-39a7c0e1c908",
+      "e8d43d0d-3f73-4769-9fbe-a51a45088594",
       "57e8f00a-617b-42a5-8658-7f8f35315797",
-      "fc0b5935-85e4-4126-96dc-4e1bd5d557b3",
       "60eb876d-b29c-49c2-9e68-d6feae43875e",
       "6efb8f46-b49e-4df2-aab0-aa2c18ed4ac4",
-      "9e5e928e-6aa3-44f7-b8c3-7d8c979340ac",
       "bf381095-df37-4125-97d2-cae4fd47d1fc",
       "1456710d-be25-4d80-b0f0-8ccc65e459ad",
-      "b10b3ebd-f014-4c5c-8acf-30d835398567",
       "94300dc8-c227-410b-b40f-f571a918925f",
       "bb234fd6-6359-4027-a241-01136ce39a67",
       "9a2dc85c-b2a1-4fe8-a128-75905e1947e2",
-      "2291d73f-3da6-4384-8ae0-b045b14d636a",
       "569df56e-8b03-49c4-b627-fec52c2cb544",
-      "a0c696c5-ac4e-4540-ab72-61e7b5bca3e8",
       "b0135486-2add-4487-a72f-208942d42777",
       "c51ce962-9474-4aaa-90c1-53f3ca64430e",
       "45d6c397-8aaa-4299-b620-401b79bd7c47",
-      "aa3cc058-b7c9-4d1e-b33a-8194442334ba",
       "9c8dacd0-fb75-49d5-b2b2-32eec089f355",
-      "a8794344-3632-42e3-9f58-dd52ed11f96e"
+      "a0c696c5-ac4e-4540-ab72-61e7b5bca3e8"
      ]
     },
-    "0b016785-9287-4873-99e0-dc1968dfd706": {
+    "5eb946bf-0487-41dd-819f-055e67b8f6e3": {
      "title": "Basgengivelse",
-     "id": "0b016785-9287-4873-99e0-dc1968dfd706",
+     "id": "5eb946bf-0487-41dd-819f-055e67b8f6e3",
      "references": [
+      "e8d43d0d-3f73-4769-9fbe-a51a45088594",
       "2d1987ce-1103-4ff6-91fc-fec55c5a84bd",
       "57e8f00a-617b-42a5-8658-7f8f35315797",
       "fc0b5935-85e4-4126-96dc-4e1bd5d557b3",
@@ -438,38 +427,29 @@
       "9a2dc85c-b2a1-4fe8-a128-75905e1947e2",
       "2291d73f-3da6-4384-8ae0-b045b14d636a",
       "569df56e-8b03-49c4-b627-fec52c2cb544",
-      "a0c696c5-ac4e-4540-ab72-61e7b5bca3e8",
       "c51ce962-9474-4aaa-90c1-53f3ca64430e",
       "9c8dacd0-fb75-49d5-b2b2-32eec089f355"
      ]
     },
-    "83a48ab6-d6d9-433f-84e2-53c415949df3": {
+    "ff2d0f76-0d16-4c75-99a7-a1ba451abdc6": {
      "title": "Krav til forstærker",
-     "id": "83a48ab6-d6d9-433f-84e2-53c415949df3",
+     "id": "ff2d0f76-0d16-4c75-99a7-a1ba451abdc6",
      "references": [
       "9a2dc85c-b2a1-4fe8-a128-75905e1947e2",
       "c1b30359-1898-42e7-bf8e-38c1e753a004",
       "9c8dacd0-fb75-49d5-b2b2-32eec089f355"
      ]
-    },
-    "df845c9c-33b7-419a-916d-4b90ee3d8c5a": {
-     "title": "Pris og kvalitet",
-     "id": "df845c9c-33b7-419a-916d-4b90ee3d8c5a",
-     "references": [
-      "57e8f00a-617b-42a5-8658-7f8f35315797",
-      "9e5e928e-6aa3-44f7-b8c3-7d8c979340ac"
-     ]
     }
    },
-   "rating": 4.8,
-   "count": 45,
-   "reviewCount": 22,
+   "rating": 4.8125,
+   "count": 48,
+   "reviewCount": 24,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 7,
-    "5": 37
+    "5": 40
    }
   },
   "displayDecadeWarranty": true,

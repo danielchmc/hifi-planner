@@ -341,36 +341,7 @@ Guessed cable ends (check in the Editor: open the cable and set End A / End B):
 
 Stock pictures replaced by the website's photo (21): AudioQuest Rocket 33 Single-Wire - 1.5m, AudioQuest Rocket 33 Bi-Wire - 1.5m, AudioQuest Rocket 44 Bi-Wire - 1.5m, AudioQuest Rocket 44 - 1m, AudioQuest Rocket 33 - 1m, AudioQuest Slip XTRM 14/4 - 1m, AudioQuest Rocket 22 - 1m, AudioQuest Rocket 11 - 1m, AudioQuest Q2 - 1m, AudioQuest Slip 14/4 dB - 1m, AudioQuest Slip 14/2 dB - 1m, Essentials Excellence 1 Complete - 3.5m, Essentials Excellence 1 Complete - 2.5m, Essentials Wireless Audio Adapter, Essentials Prime Speaker Cable 2 - 1m, Essentials Prime Speaker Cable - 1m, Essentials Classic Speaker Cable 2 - 1m, Essentials CL1 SC Pro - 1m, Hegel C55, Hegel C54, Hegel C53.
 
-Since the previous build: 26 price changes, 0 products added, 0 removed.
-
-**Price changes**
-
-- KEF KUBE 12 MIE: 5295 → 6995
-- KEF KUBE 10 MIE: 4495 → 5990
-- KEF KUBE 8 MIE: 3795 → 4990
-- Marshall Woburn III: 4590 → 2999
-- Marshall Emberton III: 1390 → 999
-- Marshall Middleton II: 2290 → 1699
-- Marshall Bromley 750: 7799 → 5999
-- Sony Bravia 8 II: 19999 → 13999
-- Samsung The Frame Pro 2026: 11999 → 9999
-- Marshall Bromley 450: 4999 → 4499
-- Marshall Heston 60: 4699 → 3399
-- Marshall Heston 120: 7799 → 5499
-- Sony BRAVIA Theatre Bar 9: 8999 → 6999
-- Sony Bravia 7 II: 17999 → 12499
-- Samsung S90H: 10999 → 8888
-- Samsung S95H: 14999 → 10666
-- Sony VPL-XW5000ES: 29999 → 33499
-- Sony Bravia Projector 7 (VPL-XW5100ES): 44899 → 52499
-- JBL Live Flex 3: 807 → 1499
-- Marshall Major V: 1090 → 599
-- Marshall Milton A.N.C.: 1549 → 1249
-- Marshall Minor IV: 995 → 599
-- Marshall Monitor III A.N.C.: 2490 → 1649
-- Sony WF-1000XM6: 2299 → 1699
-- Sony WH-1000XM4C: 2299 → 1399
-- Sony WH-1000XM6: 3299 → 2499
+Since the previous build: 0 price changes, 0 products added, 0 removed.
 
 **Held prices** (a big price drop is not taken until checked: the old, higher price is shown without a discount; a price rise is always taken at once)
 

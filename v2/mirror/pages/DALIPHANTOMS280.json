@@ -23,7 +23,7 @@
    "59542074-a297-445d-8948-6543a2907a16",
    "db5ac555-822d-4af8-b7be-b0a8079b39ad"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 68032,
@@ -46,12 +46,12 @@
   },
   "recommendedAccessories": {
    "productCodes": [
+    "DALIFRAMES280",
     "ESSCL1SCPROX",
     "ESSPR1SCX",
     "ESSPR2SCX",
     "AQSLIPDB14-2SCX",
-    "AQSLIPXTREM14-4SCX",
-    "DALIFRAMES280"
+    "AQSLIPXTREM14-4SCX"
    ],
    "isOutlet": "false"
   },
@@ -204,11 +204,12 @@
      "productCode": "DALIPHANTOMS280WH"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "inStock": true,
+     "description": "På lager. Leveringstid 2-4 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {

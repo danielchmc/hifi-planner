@@ -287,7 +287,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "availableQuantity": 10,
+     "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -400,41 +400,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIRUBICONLCR leverer en varm, dynamisk og meget detaljeret lyd med imponerende klarhed, dynamik og dybde for en væghøjttaler. Gengivelsen fungerer fremragende i stereo, surround og som del af Rubicon-systemer, mens den kraftige bas ofte gør en subwoofer overflødig. Den elegante udførelse, den pladsbesparende placering og den medrivende musikalitet gør DALIRUBICONLCR til en stærk anbefaling, selv om en subwoofer kan være en fordel til den dybeste bas.",
+   "summary": "DALIRUBICONLCR leverer varm, slagkraftig og meget detaljeret lyd med imponerende klarhed, dynamik og dybde for en væghøjttaler. Den elegante finish og det pladsbesparende design gør højttaleren særligt attraktiv til diskrete stereo-, surround- og tv-opsætninger. Basgengivelsen opleves ofte som overraskende fyldig, selv om nogle systemer stadig kan have glæde af en subwoofer til de dybeste toner.",
    "headlines": {
-    "clear, detailed and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den krystalklare og ikke-skarpe gengivelse, den høje detaljegrad, instrumentadskillelsen og den levende dynamik.",
-     "simpleTitle": "Klar, detaljeret og dynamisk lyd",
+    "surprisingly full bass without a subwoofer": {
+     "sentimentAnalysis": "Flere anmeldelser oplever bassen som dyb og tilfredsstillende nok til at undvære en subwoofer.",
+     "simpleTitle": "Overraskende fyldig bas uden subwoofer",
      "bias": "positive",
-     "key": "sound-detail-dynamics",
-     "groupId": "cfce0ce5-9172-473c-b1e7-0bcf39039b11"
-    },
-    "powerful bass can eliminate the need for a subwoofer": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver bassen som kraftig eller dyb og savner ikke en subwoofer.",
-     "simpleTitle": "Kraftig bas kan gøre en subwoofer overflødig",
-     "bias": "positive",
-     "key": "strong-bass",
-     "groupId": "65e43751-f0bb-42ad-b5d9-543be859c240"
-    },
-    "the deepest bass may need subwoofer support": {
-     "sentimentAnalysis": "Nogle anmeldelser bemærker, at de dybeste frekvenser mangler lidt fylde, eller anbefaler at supplere med en subwoofer.",
-     "simpleTitle": "Den dybeste bas kan kræve støtte fra en subwoofer",
-     "bias": "negative",
-     "key": "deep-bass-limit",
-     "groupId": "65e43751-f0bb-42ad-b5d9-543be859c240"
+     "key": "full_bass",
+     "groupId": "c338cf55-18c3-407d-a7fb-87af28a499c2"
     },
     "elegant, space-saving wall-mounted design": {
-     "sentimentAnalysis": "Anmeldelserne værdsætter den flotte udførelse, udseendet på væggen og muligheden for at frigøre gulvplads eller erstatte gulvhøjttalere.",
-     "simpleTitle": "Elegant og pladsbesparende vægdesign",
+     "sentimentAnalysis": "Anmeldelserne værdsætter den elegante finish, det flotte udtryk på væggen og den frigivne gulvplads.",
+     "simpleTitle": "Elegant, pladsbesparende vægdesign",
      "bias": "positive",
-     "key": "elegant-wall-design",
-     "groupId": "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5"
+     "key": "elegant_space_saving_design",
+     "groupId": "f7eb1d24-d435-46f5-9d51-49aa89a83b16"
+    },
+    "detailed, dynamic and punchy sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den stærke dynamik, slagkraft, detaljegengivelse og instrumentseparation.",
+     "simpleTitle": "Detaljeret, dynamisk og slagkraftig lyd",
+     "bias": "positive",
+     "key": "detailed_dynamic_sound",
+     "groupId": "90a1a68c-9583-4855-b22e-119a72c445ef"
+    },
+    "clear and refined sound": {
+     "sentimentAnalysis": "Lyden beskrives som usædvanligt klar, stram og ikke skarp i både stereo- og surroundbrug.",
+     "simpleTitle": "Klar og raffineret lyd",
+     "bias": "positive",
+     "key": "clear_refined_sound",
+     "groupId": "90a1a68c-9583-4855-b22e-119a72c445ef"
+    },
+    "deepest bass can benefit from a subwoofer": {
+     "sentimentAnalysis": "Nogle opsætninger forventes at få glæde af en subwoofer for at tilføre de dybeste toner mere dybde og fylde.",
+     "simpleTitle": "De dybeste toner kan have glæde af en subwoofer",
+     "bias": "negative",
+     "key": "subwoofer_for_deepest_bass",
+     "groupId": "c338cf55-18c3-407d-a7fb-87af28a499c2"
     }
    },
    "grouping": {
-    "cfce0ce5-9172-473c-b1e7-0bcf39039b11": {
+    "90a1a68c-9583-4855-b22e-119a72c445ef": {
      "title": "Lydkvalitet",
-     "id": "cfce0ce5-9172-473c-b1e7-0bcf39039b11",
+     "id": "90a1a68c-9583-4855-b22e-119a72c445ef",
      "references": [
       "b8c78509-6f91-4b14-a058-5d78dcf61592",
       "4b4315dc-a862-4ace-b281-ff30577ae9cb",
@@ -450,23 +457,25 @@
       "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     },
-    "65e43751-f0bb-42ad-b5d9-543be859c240": {
+    "c338cf55-18c3-407d-a7fb-87af28a499c2": {
      "title": "Basgengivelse",
-     "id": "65e43751-f0bb-42ad-b5d9-543be859c240",
+     "id": "c338cf55-18c3-407d-a7fb-87af28a499c2",
      "references": [
-      "b8c78509-6f91-4b14-a058-5d78dcf61592",
+      "36f459d5-0676-4d3f-b934-79f07f90dbac",
       "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",
       "b89f4365-b0a3-40ef-b89c-44f8976e8b6e",
-      "443dcf2d-a828-49fa-9245-247b5237f9f2"
+      "443dcf2d-a828-49fa-9245-247b5237f9f2",
+      "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     },
-    "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5": {
-     "title": "Design og installation",
-     "id": "bbcb5adf-8cf8-46aa-8f29-e362bff27dd5",
+    "f7eb1d24-d435-46f5-9d51-49aa89a83b16": {
+     "title": "Design og placering",
+     "id": "f7eb1d24-d435-46f5-9d51-49aa89a83b16",
      "references": [
       "d56380fd-1022-4abe-b524-c1324f8e00df",
       "e579fb74-58d7-439c-89fc-3ae14d606951",
+      "abd32931-8e5f-4f7f-8b1b-b9b056cab40c",
       "6fb4cd48-8d32-4214-9984-be3469d284c2"
      ]
     }

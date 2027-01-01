@@ -21,7 +21,7 @@
    "6889b4dd-a92b-41e7-b6a5-a18ef669ac5f",
    "9d4d0e45-9c7c-48d1-8069-6c1e66824b82"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 283716,
@@ -244,11 +244,10 @@
         "productCode": "DALIKATCHG2IRONBK"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 201,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "2.999,-",
        "priceRaw": 2999,
@@ -268,11 +267,10 @@
         "productCode": "DALIKATCHG2CHILLYBL"
        },
        "inventoryStatus": {
-        "inStock": true,
-        "description": "På lager. Leveringstid 1-2 hverdage",
+        "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
         "canBuyOnline": true,
-        "availableQuantity": 58,
-        "inventoryStatusType": "warehouseInStock"
+        "hideNotificationOption": true,
+        "inventoryStatusType": "notInStockNonStockedItem"
        },
        "priceFormatted": "2.999,-",
        "priceRaw": 2999,
@@ -303,7 +301,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 2-4 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 30,
+        "availableQuantity": 25,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "4.499,-",
@@ -341,23 +339,22 @@
    ],
    "sellableOnWeb": true,
    "inventoryStatus": {
-    "inStock": true,
-    "description": "På lager. Leveringstid 2-4 hverdage",
+    "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 9
+    "numberOfStoresExperience": 10
    }
   },
   "variantNavigationType": "dropDown",
   "reviews": {
-   "rating": 4.76626506024096,
-   "count": 415,
-   "reviewCount": 255,
+   "rating": 4.76650943396226,
+   "count": 424,
+   "reviewCount": 261,
    "distribution": {
     "1": 4,
     "2": 3,
     "3": 9,
-    "4": 54,
-    "5": 345
+    "4": 56,
+    "5": 352
    }
   },
   "boxContent": [],
