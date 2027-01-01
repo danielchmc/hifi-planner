@@ -443,64 +443,80 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENAVRX1800HDAB er en alsidig receiver med varm, kraftfuld og omsluttende lyd, stærk surround-gengivelse og bred understøttelse af moderne hjemmebiograf og streaming. Opsætningen er ofte enkel med assistenten, men kalibrering, mange indstillinger og lejlighedsvise app- eller softwareproblemer kan gøre finjusteringen frustrerende. Den fremragende tilslutning med Dolby Atmos, HDMI 2.1, DAB og multiroom gør receiveren til en meget kapabel opgradering til musik, tv, film og gaming.",
+   "summary": "DENAVRX1800HDAB opfattes generelt som en meget alsidig receiver med varm, detaljeret og omsluttende lyd, stærk surroundgengivelse og mange tilslutningsmuligheder. Opsætningen er ofte nem med guiden, men kalibrering, avancerede indstillinger og visse app-funktioner kan kræve tålmodighed. DAB-modtagelsen er fremragende for nogle, men afhænger i høj grad af antenne og lokal dækning.",
    "headlines": {
-    "warm, detailed sound with strong surround performance": {
-     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent lyden som klar, detaljeret, kraftfuld og fornøjelig til musik, tv og film, med særligt god surround-gengivelse.",
-     "simpleTitle": "Varm, detaljeret lyd med stærk surround-gengivelse",
+    "warm, detailed and powerful sound": {
+     "sentimentAnalysis": "Lyden til musik, tv og film roses gentagne gange som klar, detaljeret, kraftfuld og omsluttende.",
+     "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "8c648010-abf6-4813-93f1-6f6ac080e845"
+     "key": "sound_quality",
+     "groupId": "bb77d6c3-8595-40ea-9b75-6485aac3048f"
     },
-    "easy setup with useful guidance": {
-     "sentimentAnalysis": "Mange ejere fandt installationen hurtig og ukompliceret, især ved brug af opsætningsassistenten, den medfølgende vejledning eller den automatiske måling.",
-     "simpleTitle": "Nem opsætning med nyttig vejledning",
+    "guided setup is usually straightforward": {
+     "sentimentAnalysis": "Skærmguiden, vejledningen og de enkle tilslutninger gør installationen let for mange ejere.",
+     "simpleTitle": "Den guidede opsætning er normalt enkel",
      "bias": "positive",
      "key": "setup",
-     "groupId": "a9d4a7a2-6d4e-4d8a-81cc-b915ec7a4b24"
+     "groupId": "e9df63c3-91cb-44c4-b502-d0ec29af44b9"
     },
-    "modern connections and flexible expansion": {
-     "sentimentAnalysis": "Anmeldelserne roser HDMI 2.1, 4K 120 Hz, Dolby Atmos, eARC, multi-zone- og multiroom-understøttelse samt muligheden for at udvide højttalersystemer og forbinde streamingtjenester.",
-     "simpleTitle": "Moderne tilslutninger og fleksibel udvidelse",
+    "streaming and multi-room features are versatile": {
+     "sentimentAnalysis": "HEOS, Spotify, netværksmusik og multiroom-integration værdsættes for fleksibel streaming og automatisering.",
+     "simpleTitle": "Streaming og multiroom-funktioner er alsidige",
      "bias": "positive",
-     "key": "features",
-     "groupId": "2726b7f7-39ed-474a-9bf3-5680f76ba6b9"
+     "key": "software_app",
+     "groupId": "96b0c0e6-f830-4ba8-b1ad-d423bc7bd2c8"
     },
-    "fine-tuning and calibration can be demanding": {
-     "sentimentAnalysis": "Flere anmeldelser nævner, at kabelføring, indstillinger og Audyssey-kalibrering kan kræve tålmodighed, erfaring eller hjælp udefra trods den generelt gode opsætningsassistent.",
-     "simpleTitle": "Finjustering og kalibrering kan være krævende",
+    "modern formats and flexible connections are a strong point": {
+     "sentimentAnalysis": "HDMI 2.1, 4K/120 Hz, HDR, Dolby Atmos, DTS:X, eARC, flere zoner og udvidelsesmuligheder understøtter mange hjemmebiografsystemer.",
+     "simpleTitle": "Moderne formater og fleksible tilslutninger er en stor fordel",
+     "bias": "positive",
+     "key": "features_connectivity",
+     "groupId": "945853cb-29a1-48d9-b04d-821dd215868e"
+    },
+    "advanced calibration and settings can be complicated": {
+     "sentimentAnalysis": "En mindre del af ejerne finder kabelføring, Audyssey-kalibrering og de mange indstillinger vanskelige uden hjælp.",
+     "simpleTitle": "Avanceret kalibrering og indstillinger kan være komplicerede",
      "bias": "negative",
      "key": "setup",
-     "groupId": "a9d4a7a2-6d4e-4d8a-81cc-b915ec7a4b24"
+     "groupId": "e9df63c3-91cb-44c4-b502-d0ec29af44b9"
     },
-    "app and software reliability could be better": {
-     "sentimentAnalysis": "Nogle ejere rapporterer om ustabile apps, lejlighedsvise streaming-nedbrud, besværlig software og uensartet styring med Alexa eller set-top-bokse.",
-     "simpleTitle": "App- og softwarestabilitet kunne være bedre",
-     "bias": "negative",
-     "key": "features",
-     "groupId": "2726b7f7-39ed-474a-9bf3-5680f76ba6b9"
+    "dab reception varies with antenna and location": {
+     "sentimentAnalysis": "DAB-ydeevnen varierer fra fremragende til ubrugelig, og forstærkede eller eksterne antenner forbedrer resultatet nogle steder.",
+     "simpleTitle": "DAB-modtagelsen afhænger af antenne og placering",
+     "bias": "meh",
+     "key": "dab_reception",
+     "groupId": "28386a61-0e10-4873-9dda-65ae2902bae7"
     },
-    "dialogue and volume balance can be difficult": {
-     "sentimentAnalysis": "Nogle anmeldelser nævner for lav dialog under film og problemer med at finde en naturlig bas- og lydstyrkebalance med Dynamic EQ og Dynamic Volume.",
-     "simpleTitle": "Dialog og lydstyrkebalance kan være vanskelig",
+    "dialogue and tonal balance can require adjustment": {
+     "sentimentAnalysis": "Nogle lydtilstande giver lav dialog, uensartet bas eller usædvanlige lydniveauer, så manuel justering bliver nødvendig.",
+     "simpleTitle": "Dialog og klangbalance kan kræve justering",
      "bias": "negative",
-     "key": "sound",
-     "groupId": "8c648010-abf6-4813-93f1-6f6ac080e845"
+     "key": "sound_quality",
+     "groupId": "bb77d6c3-8595-40ea-9b75-6485aac3048f"
+    },
+    "app stability and radio search need improvement": {
+     "sentimentAnalysis": "Nogle brugere oplever ustabile apps, Tidal-afbrydelser og en mindre effektiv søgning efter internetradio.",
+     "simpleTitle": "App-stabilitet og radiosøgning bør forbedres",
+     "bias": "negative",
+     "key": "software_app",
+     "groupId": "96b0c0e6-f830-4ba8-b1ad-d423bc7bd2c8"
     }
    },
    "grouping": {
-    "8c648010-abf6-4813-93f1-6f6ac080e845": {
+    "bb77d6c3-8595-40ea-9b75-6485aac3048f": {
      "title": "Lydkvalitet",
-     "id": "8c648010-abf6-4813-93f1-6f6ac080e845",
+     "id": "bb77d6c3-8595-40ea-9b75-6485aac3048f",
      "references": [
       "34b3bd46-579e-4b8c-bf7b-2f25f17ca436",
       "829cd028-f502-4909-9f2f-6d45833359b2",
       "922e9db0-023d-4dc0-bc4f-f6307a4661c9",
       "b5c71cdb-4db2-405f-a231-6cb7b2ce0654",
+      "0cc4218f-56e0-41db-a396-328aefa27aff",
       "050b39e6-0466-487b-931e-7cfe2e030685",
       "4ec4d693-7448-40e2-a6ea-8d678cfe2224",
       "ea65e147-1d69-4f40-8aa4-c17ffd498042",
       "f2d1fef1-7da7-44cc-838f-a2d00a99e496",
+      "3fa3b046-7b2c-42ef-860e-50618cd02137",
       "f91746f4-c4ad-4bbd-bd02-434f43b2d47a",
       "e8d4314c-f68d-4b8e-a6ff-77589f537adc",
       "87bfe9de-a37d-48d3-a669-082d3649bf9d",
@@ -508,20 +524,21 @@
       "9d08db46-b4f0-489a-ae6b-643cbd779643",
       "88fef556-88dc-4343-81a1-f67d8c75891b",
       "e77b04a8-ddb0-4b9b-be81-28ee07bfc03d",
-      "98a9063c-1ec5-43b2-93f4-a6f4181bf19d",
       "14fefe43-89ef-47ba-8fcc-cd722379c3ba",
       "ccb450c0-bb22-4310-a261-b34d8c1f725e",
       "56a65329-f0bc-4ecb-8792-9987bf893767",
       "8ab8256c-4e8a-4336-af95-b6adc8ef1fe2",
+      "f333bb32-e46a-4bdc-81f1-55712824fe1b",
       "91219feb-0b36-42f8-808c-1df63674adf8",
       "291ef5c6-9678-4f46-bacb-eb3ea70c29e1",
+      "3e951e59-02de-4223-b471-b457c2dd02f0",
       "153ed1b0-5a60-40ba-bf08-759c62b009fa",
       "0c0d6a89-abe5-4bac-b8db-98fb2b4362cf"
      ]
     },
-    "a9d4a7a2-6d4e-4d8a-81cc-b915ec7a4b24": {
+    "e9df63c3-91cb-44c4-b502-d0ec29af44b9": {
      "title": "Opsætning og installation",
-     "id": "a9d4a7a2-6d4e-4d8a-81cc-b915ec7a4b24",
+     "id": "e9df63c3-91cb-44c4-b502-d0ec29af44b9",
      "references": [
       "bb0312b1-9ec2-4a0c-a4fa-8e95e2ba9513",
       "4d8dd3c0-c141-4fde-8d4b-e9296f551f01",
@@ -534,44 +551,69 @@
       "3fa3b046-7b2c-42ef-860e-50618cd02137",
       "e8d4314c-f68d-4b8e-a6ff-77589f537adc",
       "cad90f09-a2e5-44a0-a323-9206048bb6eb",
-      "adbb6729-0085-43d4-92b9-264c5a5ac0aa",
       "9d08db46-b4f0-489a-ae6b-643cbd779643",
       "88fef556-88dc-4343-81a1-f67d8c75891b",
-      "ccb450c0-bb22-4310-a261-b34d8c1f725e",
-      "153ed1b0-5a60-40ba-bf08-759c62b009fa"
+      "3e951e59-02de-4223-b471-b457c2dd02f0",
+      "153ed1b0-5a60-40ba-bf08-759c62b009fa",
+      "91219feb-0b36-42f8-808c-1df63674adf8",
+      "291ef5c6-9678-4f46-bacb-eb3ea70c29e1"
      ]
     },
-    "2726b7f7-39ed-474a-9bf3-5680f76ba6b9": {
+    "945853cb-29a1-48d9-b04d-821dd215868e": {
      "title": "Funktioner og tilslutninger",
-     "id": "2726b7f7-39ed-474a-9bf3-5680f76ba6b9",
+     "id": "945853cb-29a1-48d9-b04d-821dd215868e",
      "references": [
       "fa2fab3c-8246-467c-9fc8-d4cecf253d04",
-      "0cc4218f-56e0-41db-a396-328aefa27aff",
-      "2f41eab4-5611-452f-869a-8b98b5e4c301",
       "84ed030f-5a26-4395-ac49-0837a0214774",
-      "adbb6729-0085-43d4-92b9-264c5a5ac0aa",
+      "f91746f4-c4ad-4bbd-bd02-434f43b2d47a",
       "c0190a96-a1cc-4cd5-9773-3f1eee0e485b",
-      "cad90f09-a2e5-44a0-a323-9206048bb6eb",
-      "c77a9365-5cf2-47bf-832f-d57a1d7b64c5",
+      "e8d4314c-f68d-4b8e-a6ff-77589f537adc",
       "88fef556-88dc-4343-81a1-f67d8c75891b",
+      "e77b04a8-ddb0-4b9b-be81-28ee07bfc03d",
       "98a9063c-1ec5-43b2-93f4-a6f4181bf19d",
       "8679dbaa-31e1-4240-b859-018206790fb4",
-      "8ab8256c-4e8a-4336-af95-b6adc8ef1fe2",
+      "91219feb-0b36-42f8-808c-1df63674adf8",
+      "0c0d6a89-abe5-4bac-b8db-98fb2b4362cf"
+     ]
+    },
+    "96b0c0e6-f830-4ba8-b1ad-d423bc7bd2c8": {
+     "title": "Software og app",
+     "id": "96b0c0e6-f830-4ba8-b1ad-d423bc7bd2c8",
+     "references": [
+      "2109e10f-361d-4a44-9569-7b4f97a13ccd",
+      "829cd028-f502-4909-9f2f-6d45833359b2",
+      "c0190a96-a1cc-4cd5-9773-3f1eee0e485b",
+      "adbb6729-0085-43d4-92b9-264c5a5ac0aa",
+      "98a9063c-1ec5-43b2-93f4-a6f4181bf19d",
+      "ccb450c0-bb22-4310-a261-b34d8c1f725e",
       "f333bb32-e46a-4bdc-81f1-55712824fe1b",
       "73a27fc5-20e9-4daf-84f0-c03dc8251a05",
       "0c0d6a89-abe5-4bac-b8db-98fb2b4362cf"
      ]
+    },
+    "28386a61-0e10-4873-9dda-65ae2902bae7": {
+     "title": "DAB-modtagelse",
+     "id": "28386a61-0e10-4873-9dda-65ae2902bae7",
+     "references": [
+      "2109e10f-361d-4a44-9569-7b4f97a13ccd",
+      "cad90f09-a2e5-44a0-a323-9206048bb6eb",
+      "c77a9365-5cf2-47bf-832f-d57a1d7b64c5",
+      "0aa17d25-279a-4084-b25e-5a99c7b4443b",
+      "14fefe43-89ef-47ba-8fcc-cd722379c3ba",
+      "3e951e59-02de-4223-b471-b457c2dd02f0",
+      "56a65329-f0bc-4ecb-8792-9987bf893767"
+     ]
     }
    },
-   "rating": 4.75,
-   "count": 104,
-   "reviewCount": 60,
+   "rating": 4.74766355140187,
+   "count": 107,
+   "reviewCount": 62,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 5,
-    "4": 16,
-    "5": 83
+    "4": 17,
+    "5": 85
    }
   },
   "brandName": "Denon",

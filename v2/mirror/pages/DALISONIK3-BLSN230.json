@@ -185,7 +185,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 83,
+        "availableQuantity": 76,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.699,-",
@@ -208,7 +208,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 120,
+        "availableQuantity": 99,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.699,-",
@@ -218,7 +218,165 @@
        "quantity": 1
       }
      ],
-     "parentProductCode": "BLSN230"
+     "parentProductCode": "BLSN230",
+     "reviews": {
+      "summary": "BLSN230 er en kompakt og alsidig forstærker med varm, klar og dynamisk lyd, stærke streamingfunktioner og fremragende værdi for pengene. Nem installation, appstyring, TV-integration og evnen til at give gamle højttalere nyt liv gør den meget attraktiv. Ustabil trådløs forbindelse, enkelte app-problemer, begrænset effekt til krævende højttalere og manglen på en fysisk tænd/sluk-knap er de største forbehold.",
+      "headlines": {
+       "easy app control and installation": {
+        "sentimentAnalysis": "De fleste anmeldelser oplever opsætning og daglig betjening som enkel; efter lidt tilvænning tilbyder appen mange funktioner.",
+        "simpleTitle": "Nem appstyring og installation",
+        "bias": "positive",
+        "key": "usability",
+        "groupId": "f6eeba1f-f355-4260-8d14-a88133cd3ff1"
+       },
+       "clear, powerful sound from a compact amplifier": {
+        "sentimentAnalysis": "Lyden beskrives gentagne gange som klar, varm, kraftfuld og meget behagelig og overgår ofte forventningerne til det kompakte format.",
+        "simpleTitle": "Klar og kraftfuld lyd fra en kompakt forstærker",
+        "bias": "positive",
+        "key": "sound",
+        "groupId": "c285ae48-f735-48e9-a67c-6e3343287d8b"
+       },
+       "reliable TV integration and remote control": {
+        "sentimentAnalysis": "HDMI ARC/eARC og integration med TV-fjernbetjeningen roses ofte, fordi enheden bliver en praktisk TV-løsning med høj lydkvalitet.",
+        "simpleTitle": "Pålidelig TV-integration og fjernbetjening",
+        "bias": "positive",
+        "key": "tv",
+        "groupId": "803d84d4-55a8-4a9f-b65b-7f5b2b678e8a"
+       },
+       "wireless connections can be inconsistent": {
+        "sentimentAnalysis": "En mindre gruppe oplever problemer med Wi-Fi-registrering, udfald eller netværksopsætning, som nogle gange kræver kabel eller genstart.",
+        "simpleTitle": "Trådløse forbindelser kan være ustabile",
+        "bias": "negative",
+        "key": "connectivity",
+        "groupId": "e6ee4475-4807-4249-b0eb-fda657014069"
+       },
+       "limited output for demanding speakers": {
+        "sentimentAnalysis": "Den kompakte effekt er tilstrækkelig i små rum og med effektive højttalere, men nogle savner lydstyrke eller kontrol med større eller tungtdrevne højttalere.",
+        "simpleTitle": "Begrænset effekt til krævende højttalere",
+        "bias": "negative",
+        "key": "sound",
+        "groupId": "c285ae48-f735-48e9-a67c-6e3343287d8b"
+       }
+      },
+      "grouping": {
+       "c285ae48-f735-48e9-a67c-6e3343287d8b": {
+        "title": "Lydkvalitet",
+        "id": "c285ae48-f735-48e9-a67c-6e3343287d8b",
+        "references": [
+         "1c537cb2-2a0a-47df-9c66-d5b7ca109253",
+         "0cf41a19-8cb8-4037-8936-6f202db5f918",
+         "f5ec7384-98c0-4c0d-8048-65e006aab10b",
+         "5625e1d3-9564-4177-a55b-27060744bc76",
+         "e13ef462-bb58-4630-bec0-5aca5286832b",
+         "605485cf-5ccf-40e9-87d1-88c2d8f1144e",
+         "e765510c-0bab-4e49-89cb-347e518c43cf",
+         "400ea483-8d02-4d37-8882-60f88c64ca03",
+         "f5414703-d727-4750-bd2f-ee59645b33b1",
+         "689fe789-b60d-4bb7-b45a-101344c0f56d",
+         "38ecdcfd-ff0e-4b3b-a892-6f84f17283c8",
+         "3719e6ec-e6ac-44c9-8f00-f96f74186473",
+         "99b477dc-96a5-416e-9e56-cb4c6157cad6",
+         "7e977d3d-35e1-4ccc-b940-b030a1c8e0e5",
+         "5affdc60-506a-4293-9209-2cedab34b695",
+         "74e0c238-8c5b-4128-a6e4-b81f9080e2c8",
+         "ba7d54ae-f16b-4ee7-ab6b-bfc9cbab437c",
+         "2262fa81-2dc2-4991-b96b-9eecc803a5e2",
+         "18cb9ec9-d770-4b84-9f50-d88785b7b3b4",
+         "3775ecff-f09c-446a-b3fc-413fe13b3e00",
+         "4f1396d3-bab7-4152-9cdb-8058d14c10d3",
+         "46721d03-a864-4afc-8905-135cb517b1ce",
+         "ce7f6c5a-ef2f-41ca-b4a4-993711c5f9e4",
+         "22ba61bf-e69f-4fb6-9093-619b56e2ba67",
+         "a2315386-a852-450b-8486-84fde14594c1"
+        ]
+       },
+       "f6eeba1f-f355-4260-8d14-a88133cd3ff1": {
+        "title": "App og brugervenlighed",
+        "id": "f6eeba1f-f355-4260-8d14-a88133cd3ff1",
+        "references": [
+         "1c537cb2-2a0a-47df-9c66-d5b7ca109253",
+         "860c07f4-694f-45cc-b115-f77face8d4e5",
+         "c75bd995-3bf8-4640-9bc0-b08785495b08",
+         "e13ef462-bb58-4630-bec0-5aca5286832b",
+         "02eba195-f394-4413-8e18-927ce9cb55fb",
+         "c824f9da-a010-4229-b965-3e3a641ab22d",
+         "82ec6ed9-c86a-4b67-94e2-9c9012a25e61",
+         "5b01163d-24cb-4303-bded-2d1fdd08289f",
+         "a31e0bf8-1e25-4b88-abaa-e423197653da",
+         "50e8d2e4-5597-4099-aa0a-1e631e4ab4a6",
+         "19289073-0753-4357-9784-8480913ea15c",
+         "9b1c104e-454a-47e3-8e38-c59fb052baa1",
+         "80a0eb2c-26d2-44de-878a-de496f108b0c",
+         "9478a3aa-d543-4779-af55-705bc74bd3db",
+         "aaf8e116-285b-4301-aa90-5801a80894cd",
+         "ae4c5e5d-47e8-47aa-bd45-03efbb35e432",
+         "65240aea-f9d7-4366-9740-42e85ba25996",
+         "997e415e-e55b-429b-b22a-1ffcfbc49490",
+         "ff23ac24-9dec-409a-b625-e44a3ee2bf0f",
+         "a48c6e50-2cf2-4cdd-95b0-13c2a0b76685",
+         "34e7b7d4-e441-4c2a-9f1a-df8dcffe6d9d",
+         "0040a4fb-abdc-4dee-8e41-9e6f025fac16",
+         "e9ea5cf0-0216-4c42-8e2b-c3db9bdbc3c9",
+         "821d9f36-d7bd-4067-b122-45fb393e85e4",
+         "78209372-41dc-44a6-9ca2-a7b58d8bfaae"
+        ]
+       },
+       "e6ee4475-4807-4249-b0eb-fda657014069": {
+        "title": "Forbindelse og streaming",
+        "id": "e6ee4475-4807-4249-b0eb-fda657014069",
+        "references": [
+         "c75bd995-3bf8-4640-9bc0-b08785495b08",
+         "6c0315de-e171-46a4-9d8d-25cb9fa5ade2",
+         "1964e76e-903a-458e-a97e-f185e7c871e3",
+         "55888dcd-bc52-4b85-a11d-e7ed745adc46",
+         "c3d353fb-f0f3-41f0-bf59-29943357a5b3",
+         "969920ef-4115-4ff5-9ea0-6635782af6d4",
+         "38ecdcfd-ff0e-4b3b-a892-6f84f17283c8",
+         "dd68926b-6da0-4aed-9e7a-dfd43bef952a",
+         "c689268a-7d27-497c-a89c-dacdecf6ece8",
+         "925c3684-5a7f-403d-a661-371e7a8d33b9",
+         "e9ed878e-f0fb-4b3c-95de-2decee2e9613",
+         "a488db78-a87a-4699-a6b9-8f1b8488124b",
+         "54388a55-b238-44df-873d-232a7a582924",
+         "37b63174-aea0-4f3f-8b2e-dcb21396aa93",
+         "ffa00f7e-3549-425f-bb1a-39b6d6ca8294",
+         "7cb88295-8706-4247-bdb9-89bf461867b7",
+         "c8730bf2-1440-4608-a6a1-4f8b47959bf5",
+         "b99799d8-674b-4e07-84fe-a310781e0e3c"
+        ]
+       },
+       "803d84d4-55a8-4a9f-b65b-7f5b2b678e8a": {
+        "title": "TV-integration",
+        "id": "803d84d4-55a8-4a9f-b65b-7f5b2b678e8a",
+        "references": [
+         "34c57f6e-1e1c-46a2-8270-ba73f20ab02e",
+         "860c07f4-694f-45cc-b115-f77face8d4e5",
+         "605485cf-5ccf-40e9-87d1-88c2d8f1144e",
+         "400ea483-8d02-4d37-8882-60f88c64ca03",
+         "d71a7c16-54ef-4c0b-a2ba-4c5158255d48",
+         "28cd2d16-cb6d-46b6-ab75-45afd2559d91",
+         "80a0eb2c-26d2-44de-878a-de496f108b0c",
+         "293a84b7-b2de-42f2-8340-8f354a7a5081",
+         "32609a67-f3f9-4f11-8dc3-fd9074ce9583",
+         "62c660d5-f756-4a40-acdc-c74e7711eefe",
+         "b464104e-5f2b-4e89-b53b-12ba82fb16b8",
+         "54388a55-b238-44df-873d-232a7a582924",
+         "19861035-44b2-48e1-ac0e-88989a526dae",
+         "e9a34023-09da-4c53-974f-f1404565277a"
+        ]
+       }
+      },
+      "rating": 4.68831168831169,
+      "count": 308,
+      "reviewCount": 138,
+      "distribution": {
+       "1": 3,
+       "2": 3,
+       "3": 10,
+       "4": 55,
+       "5": 237
+      }
+     }
     },
     {
      "brand": "DALI",
@@ -240,7 +398,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 2,
+        "availableQuantity": 34,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -263,7 +421,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 86,
+        "availableQuantity": 74,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -286,7 +444,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 114,
+        "availableQuantity": 110,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -309,7 +467,7 @@
         "inStock": true,
         "description": "På lager. Leveringstid 1-2 hverdage",
         "canBuyOnline": true,
-        "availableQuantity": 66,
+        "availableQuantity": 50,
         "inventoryStatusType": "warehouseInStock"
        },
        "priceFormatted": "5.696,-",
@@ -327,21 +485,21 @@
     "inStock": true,
     "description": "På lager. Leveringstid 1-2 hverdage",
     "canBuyOnline": true,
-    "numberOfStoresExperience": 9
+    "numberOfStoresExperience": 8
    }
   },
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "rating": 4.75286041189931,
-   "count": 437,
-   "reviewCount": 197,
+   "rating": 4.75446428571429,
+   "count": 448,
+   "reviewCount": 200,
    "distribution": {
     "1": 3,
     "2": 3,
     "3": 10,
-    "4": 67,
-    "5": 354
+    "4": 69,
+    "5": 363
    }
   },
   "boxContent": [

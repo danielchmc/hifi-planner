@@ -202,7 +202,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 19,
+     "availableQuantity": 18,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -270,48 +270,48 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon AH-D9200 leverer en varm, punchy og meget detaljeret lyd med en imponerende rummelig gengivelse for en lukket hovedtelefon. Præcis separation, energisk bas og engagerende musikalitet gør hovedtelefonen overbevisende på tværs af mange genrer, mens komforten og den førsteklasses konstruktion understøtter lange lyttesessioner. Resultatet er en medrivende, raffineret og særdeles fornøjelig opgradering til seriøs musiklytning.",
+   "summary": "Denon AH-D9200 er en fremragende lukket hovedtelefon med varm, slagkraftig og meget detaljeret lyd, et stort lydbillede og fremragende separation. Kraftig, kontrolleret bas, klare diskanttoner og medrivende musikalitet gør hovedtelefonen alsidig til alle musikgenrer, mens høj komfort ved lange lytninger og førsteklasses konstruktion øger appellen. Mindre forbehold gælder den høje pris, manglen på et balanceret 4,4 mm-kabel og en komfort, der ikke passer alle, men den samlede vurdering er overvældende positiv.",
    "headlines": {
-    "detailed, spacious and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver det usædvanligt brede lydbillede, den stærke instrumentseparation og de mange detaljer, også for en lukket hovedtelefon.",
+    "detailed, spacious and highly engaging sound": {
+     "sentimentAnalysis": "Anmeldelserne roser det store lydbillede, den præcise separation og den høje opløsning, mens musikaliteten bevarer en medrivende frem for analytisk gengivelse.",
      "simpleTitle": "Detaljeret, rummelig og medrivende lyd",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "b2c18601-285f-48b6-95b2-ca036a52b63f"
+     "key": "sound_detail",
+     "groupId": "3e297b0b-7752-4f66-b69a-95fc0a360188"
     },
-    "powerful, precise and controlled bass": {
-     "sentimentAnalysis": "Bassen beskrives gentagne gange som dyb, punchy, ren og stramt kontrolleret, hvilket tilfører energi uden at dominere gengivelsen.",
-     "simpleTitle": "Kraftfuld, præcis og kontrolleret bas",
+    "powerful, controlled and precise bass": {
+     "sentimentAnalysis": "Bassen beskrives gentagne gange som dyb, slagkraftig og energisk, samtidig med at den forbliver ren, struktureret og præcis.",
+     "simpleTitle": "Kraftig, kontrolleret og præcis bas",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "b2c18601-285f-48b6-95b2-ca036a52b63f"
+     "key": "sound_bass",
+     "groupId": "3e297b0b-7752-4f66-b69a-95fc0a360188"
     },
     "premium, durable construction": {
-     "sentimentAnalysis": "Anmeldelserne roser samstemmende den solide konstruktion, de flotte materialer og det førsteklasses japanske håndværk med forventning om lang holdbarhed.",
+     "sentimentAnalysis": "Konstruktion, materialer og japansk håndværk opfattes som førsteklasses, robuste og bygget til at holde.",
      "simpleTitle": "Førsteklasses og holdbar konstruktion",
      "bias": "positive",
-     "key": "build",
-     "groupId": "db02e408-f094-4a68-82d5-3870abdf0cfc"
+     "key": "build_premium",
+     "groupId": "20baf594-7681-4e04-a60f-2b321aab6cfc"
     },
-    "highly engaging musical presentation": {
-     "sentimentAnalysis": "Hovedtelefonen beskrives som livlig og musikalsk, med lyst til lange lyttesessioner og evne til at vise forskellige indspilningers karakter uden at miste kontrollen.",
-     "simpleTitle": "Meget engagerende musikgengivelse",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "b2c18601-285f-48b6-95b2-ca036a52b63f"
-    },
-    "comfortable for long listening": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver pasformen som komfortabel, tilpas let og egnet til flere timers lytning uden tryk.",
+    "comfortable for extended listening": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver komfort ved lange lytninger, lav vægt og fravær af tryk.",
      "simpleTitle": "Komfortabel ved lang tids lytning",
      "bias": "positive",
-     "key": "comfort",
-     "groupId": "b3adb38f-68db-4ba3-87c7-1952d86e4ba4"
+     "key": "comfort_long",
+     "groupId": "a8f0429c-9898-49a9-bfe8-e22455a750e0"
+    },
+    "comfort is acceptable but not universally ideal": {
+     "sentimentAnalysis": "Selvom komforten generelt roses, vurderer en sammenligning den kun som okay og mindre behagelig end et konkurrerende design.",
+     "simpleTitle": "Komforten er god, men ikke ideel for alle",
+     "bias": "negative",
+     "key": "comfort_limit",
+     "groupId": "a8f0429c-9898-49a9-bfe8-e22455a750e0"
     }
    },
    "grouping": {
-    "b2c18601-285f-48b6-95b2-ca036a52b63f": {
+    "3e297b0b-7752-4f66-b69a-95fc0a360188": {
      "title": "Lydkvalitet",
-     "id": "b2c18601-285f-48b6-95b2-ca036a52b63f",
+     "id": "3e297b0b-7752-4f66-b69a-95fc0a360188",
      "references": [
       "d1a2a861-e0fd-4fe2-97d6-a57109701c7a",
       "c2122ef1-1981-4633-a004-cddfcbbc21c6",
@@ -322,6 +322,7 @@
       "282d7a81-4339-4b21-ae79-74d0cc8601cf",
       "c9942f12-0ea2-4c84-a6da-b26885a37ba4",
       "7414b72a-8c93-486a-8662-6dc343b025db",
+      "b77d008e-0bad-4077-94d2-b34a7fe7191c",
       "8d1aa1d9-4f26-4838-afa6-3afeccf43990",
       "e99c1621-b7f7-4d8b-be8d-e45b715814dc",
       "a374d858-11f4-4c36-a54c-ffd960580ae0",
@@ -331,9 +332,9 @@
       "db7d57e2-a386-48f8-9be4-c8b7efd5b3e7"
      ]
     },
-    "b3adb38f-68db-4ba3-87c7-1952d86e4ba4": {
+    "a8f0429c-9898-49a9-bfe8-e22455a750e0": {
      "title": "Komfort",
-     "id": "b3adb38f-68db-4ba3-87c7-1952d86e4ba4",
+     "id": "a8f0429c-9898-49a9-bfe8-e22455a750e0",
      "references": [
       "da7232ee-8b7d-442f-b4db-4dfc8fad290d",
       "36cc69f8-12bb-4abb-be23-134b3aa4eb47",
@@ -343,13 +344,12 @@
       "a374d858-11f4-4c36-a54c-ffd960580ae0"
      ]
     },
-    "db02e408-f094-4a68-82d5-3870abdf0cfc": {
+    "20baf594-7681-4e04-a60f-2b321aab6cfc": {
      "title": "Byggekvalitet",
-     "id": "db02e408-f094-4a68-82d5-3870abdf0cfc",
+     "id": "20baf594-7681-4e04-a60f-2b321aab6cfc",
      "references": [
       "165e21c4-b26f-4446-baab-c8bc0bab1304",
       "282d7a81-4339-4b21-ae79-74d0cc8601cf",
-      "8d1aa1d9-4f26-4838-afa6-3afeccf43990",
       "a374d858-11f4-4c36-a54c-ffd960580ae0",
       "9cd65bbe-1d79-421c-94de-ca2f87d02833",
       "db7d57e2-a386-48f8-9be4-c8b7efd5b3e7"

@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 4,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -328,7 +328,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 2,
+     "availableQuantity": 3,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -447,34 +447,34 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALIRUBIKORECINEMA leverer en kraftfuld, detaljeret og omsluttende gengivelse fra centerkanalen med særligt klare stemmer og tilfredsstillende bas. Lyden integreres problemfrit i et flerkanalssystem og passer fremragende sammen med Rubikore-serien. Det kompakte kabinet er praktisk, selv om højttaleren kan lyde en smule dæmpet i nogle systemer og har gavn af en kraftig forstærker.",
+   "summary": "DALIRUBIKORECINEMA leverer en kraftfuld og detaljeret centerkanalgengivelse med klare stemmer og en fyldig bas. Lyden integreres naturligt i et flerkanals DALI-setup og giver film en imponerende, omsluttende skala. De kompakte mål og den stærke samlede ydelse gør højttaleren særdeles attraktiv, selv om enkelte tilbagemeldinger nævner et stort forstærkerbehov og en lidt dæmpet klang.",
    "headlines": {
     "clear, detailed voices with strong bass": {
-     "sentimentAnalysis": "Anmeldelserne roser den høje klarhed, de mange detaljer og bassen, der følger godt med gengivelsen.",
+     "sentimentAnalysis": "Anmeldelserne roser de meget tydelige, detaljerede stemmer og en bas, der forbliver kraftfuld sammen med klarheden.",
      "simpleTitle": "Klare, detaljerede stemmer med kraftig bas",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "bb8caf13-1304-4066-9f48-844e985d6390"
+     "key": "clear-detailed-voices",
+     "groupId": "fcd420f3-1234-4d73-af78-c943cfe26cc3"
     },
-    "big, immersive sound": {
-     "sentimentAnalysis": "Højttaleren beskrives som stor, overbevisende og meget effektiv i det samlede lydbillede.",
-     "simpleTitle": "Stor, omsluttende lyd",
+    "large, immersive presentation": {
+     "sentimentAnalysis": "Højttaleren beskrives som stor, kraftfuld og klangligt overbevisende og bidrager med en fyldig gengivelse til det samlede system.",
+     "simpleTitle": "Stor og omsluttende gengivelse",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "bb8caf13-1304-4066-9f48-844e985d6390"
+     "key": "large-immersive-presentation",
+     "groupId": "fcd420f3-1234-4d73-af78-c943cfe26cc3"
     },
-    "seamless system integration": {
-     "sentimentAnalysis": "Højttaleren integreres homogent med kompatible Rubikore-komponenter og fungerer overbevisende i det samlede system.",
-     "simpleTitle": "Problemfri systemintegration",
+    "natural integration in a DALI surround setup": {
+     "sentimentAnalysis": "Højttaleren opleves som særdeles homogen med kompatible DALI-komponenter og som en problemfri del af det samlede system.",
+     "simpleTitle": "Naturlig integration i et DALI-surroundsystem",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "bb8caf13-1304-4066-9f48-844e985d6390"
+     "key": "natural-surround-integration",
+     "groupId": "86041918-cfd2-4b77-b3e0-ef61e52d7268"
     }
    },
    "grouping": {
-    "bb8caf13-1304-4066-9f48-844e985d6390": {
+    "fcd420f3-1234-4d73-af78-c943cfe26cc3": {
      "title": "Lydkvalitet",
-     "id": "bb8caf13-1304-4066-9f48-844e985d6390",
+     "id": "fcd420f3-1234-4d73-af78-c943cfe26cc3",
      "references": [
       "159a6595-8ff1-4468-bad2-8ef88698f590",
       "9b2e951d-f6ab-43f3-8446-976baf276aec",
@@ -482,6 +482,15 @@
       "4bd8e15a-c10e-493f-925f-6b6075b1af1e",
       "419134b4-a1df-4b2c-82a4-8611297e0cb9",
       "a91abdf9-238c-4b00-bb27-21cdcf85c8b0"
+     ]
+    },
+    "86041918-cfd2-4b77-b3e0-ef61e52d7268": {
+     "title": "Systemintegration",
+     "id": "86041918-cfd2-4b77-b3e0-ef61e52d7268",
+     "references": [
+      "159a6595-8ff1-4468-bad2-8ef88698f590",
+      "9b2e951d-f6ab-43f3-8446-976baf276aec",
+      "4bd8e15a-c10e-493f-925f-6b6075b1af1e"
      ]
     }
    },

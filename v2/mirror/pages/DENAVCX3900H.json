@@ -38,7 +38,7 @@
    "a856bc9f-a7e2-4309-a3ca-6252fabb0931",
    "981a0e71-d470-4f50-a1a9-06d296710ad0"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 287521,
@@ -356,12 +356,11 @@
      "productCode": "DENAVCX3900HBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 22,
-     "availableQuantity": 10,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 21,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -470,46 +469,59 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENAVCX3900H er en kraftfuld surroundreceiver med mange funktioner, varm, kontant og meget detaljeret lyd, dyb bas, tydelig dialog og et omsluttende lydbillede. Dirac Live, avanceret signalbehandling og fleksible forstærkningsmuligheder gør receiveren til en særdeles stærk opgradering til seriøse hjemmebiograf- og musikopsætninger. Opsætningen kan være krævende for nogle brugere, men lydpræstationen vurderes generelt som fremragende og meget tilfredsstillende.",
+   "summary": "Denon AVC-X3900H får generelt ros for at være en kraftfuld AV-receiver med mange funktioner samt varm, detaljeret og dynamisk lyd. Rumkorrektion og moderne signalbehandling kan give tydeligere dialog, strammere bas, et større lydbillede og en mere omsluttende surroundoplevelse. Opsætning og kalibrering er som regel ligetil, selv om nogle brugere finder tv-konfigurationen og vejledningen udfordrende, og der stadig er enkelte begrænsninger med tuner og tilslutninger.",
    "headlines": {
-    "detailed, powerful and immersive sound": {
-     "sentimentAnalysis": "Anmeldelserne roser den detaljerede, kraftfulde og dynamiske gengivelse med klar surroundlyd og en engagerende hjemmebiografoplevelse.",
-     "simpleTitle": "Detaljeret, kraftfuld og omsluttende lyd",
+    "warm, detailed and powerful sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en varm, klar og dynamisk gengivelse med kraftig bas, detaljerede diskanttoner og stor forstærkerkraft.",
+     "simpleTitle": "Varm, detaljeret og kraftfuld lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "b3592af9-8943-40a9-b506-af528d36a889"
+     "groupId": "27e7e573-4fa1-4abb-92ad-47938b13fabf"
     },
-    "deeper bass and clearer dialogue after calibration": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver kraftigere bas, bedre tonal balance og tydeligere dialog, mens rumkorrektion yderligere forbedrer kontrol og timing.",
-     "simpleTitle": "Dybere bas og tydeligere dialog efter kalibrering",
+    "immersive surround and a wider soundstage": {
+     "sentimentAnalysis": "Brugerne oplever en mere åben lydscene, overbevisende surroundklarhed og en ekstra musikalsk dimension fra avancerede immersionsformater.",
+     "simpleTitle": "Omsluttende surround og større lydbillede",
      "bias": "positive",
      "key": "sound",
-     "groupId": "b3592af9-8943-40a9-b506-af528d36a889"
+     "groupId": "27e7e573-4fa1-4abb-92ad-47938b13fabf"
     },
-    "advanced features and plentiful processing options": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver mange funktioner, adskillige lydtilstande og moderne lydbehandling, inklusive understøttelse af fleksible systemkonfigurationer.",
-     "simpleTitle": "Avancerede funktioner og mange processeringsmuligheder",
+    "a broad feature set and flexible processing": {
+     "sentimentAnalysis": "Receiveren værdsættes for de mange funktioner, lydtilstande, behandlingsmuligheder og det stærke forhold mellem pris og ydelse.",
+     "simpleTitle": "Omfattende funktioner og fleksibel signalbehandling",
      "bias": "positive",
      "key": "features",
-     "groupId": "3edc6653-2b31-47c7-9092-0f500acc3011"
+     "groupId": "b3f81724-f538-4cf2-8f19-a7ff6e181beb"
     },
-    "setup and calibration can be demanding": {
-     "sentimentAnalysis": "Nogle anmeldelser beskriver en vanskelig tv-opsætning og en omfattende kalibreringsproces med begrænset vejledning og konfigurationsfleksibilitet.",
-     "simpleTitle": "Opsætning og kalibrering kan være krævende",
-     "bias": "negative",
+    "room correction improves bass, timing and dialogue": {
+     "sentimentAnalysis": "Audyssey og især Dirac tilskrives forbedret klangbalance, baskontrol, timing af effekter og tydeligere dialog.",
+     "simpleTitle": "Rumkorrektion forbedrer bas, timing og dialog",
+     "bias": "positive",
+     "key": "calibration",
+     "groupId": "7d376c66-4bfb-42d3-9a0a-09c42db1a502"
+    },
+    "guided setup is quick and accessible": {
+     "sentimentAnalysis": "Nogle brugere finder receiveren nem at tilslutte og betjene med en tydelig kalibreringsguide og en forbedret menu.",
+     "simpleTitle": "Guidet opsætning er hurtig og enkel",
+     "bias": "positive",
      "key": "setup",
-     "groupId": "1c7a4c8b-2697-4b37-8870-dbfe4639ea63"
+     "groupId": "546cb683-6936-4ab3-9846-838514a762b4"
     }
    },
    "grouping": {
-    "b3592af9-8943-40a9-b506-af528d36a889": {
+    "27e7e573-4fa1-4abb-92ad-47938b13fabf": {
      "title": "Lydkvalitet",
-     "id": "b3592af9-8943-40a9-b506-af528d36a889",
+     "id": "27e7e573-4fa1-4abb-92ad-47938b13fabf",
      "references": [
+      "55c320ed-bfb9-40f3-ac63-4ae8a0b155b2",
+      "3c9f31b1-99f4-4a5a-959e-714270e46e75",
+      "a504d4a4-8e15-4c12-a607-e6c07db61aa7",
+      "50ceee59-76d9-4f61-b82d-bb1417003820",
+      "81a33ab0-a525-48b2-bcc6-058941f996cf",
       "adc307a2-6749-405b-b4cd-0858c7ce8129",
       "c033fbba-a307-4d05-8b2c-9d280ff009d7",
       "957805f8-c92c-4eb7-aec3-63ae836d8373",
       "06ca9205-d72b-4da3-80af-4bd971f0b9c9",
+      "79e04b0c-06d4-4e09-8fc4-2bc8e0ee1455",
       "1ca29f9a-7750-48f9-9bb9-41acee176ec9",
       "98400810-f5fb-4d25-bb69-49e8bcdcd1ea",
       "29aac145-a113-497e-a2a7-c1621bd4cde2",
@@ -517,34 +529,52 @@
       "41f33456-165c-4664-9cd2-db3cb0010e91"
      ]
     },
-    "1c7a4c8b-2697-4b37-8870-dbfe4639ea63": {
-     "title": "Opsætning og kalibrering",
-     "id": "1c7a4c8b-2697-4b37-8870-dbfe4639ea63",
+    "7d376c66-4bfb-42d3-9a0a-09c42db1a502": {
+     "title": "Rumkorrektion og kalibrering",
+     "id": "7d376c66-4bfb-42d3-9a0a-09c42db1a502",
      "references": [
+      "3c9f31b1-99f4-4a5a-959e-714270e46e75",
+      "a504d4a4-8e15-4c12-a607-e6c07db61aa7",
       "93cf2ae8-994c-4af4-8f9d-9c956c6c6aac",
+      "29aac145-a113-497e-a2a7-c1621bd4cde2",
+      "41f33456-165c-4664-9cd2-db3cb0010e91",
       "3d0cdff9-ad1f-444c-a097-29df753f4f60",
       "79e04b0c-06d4-4e09-8fc4-2bc8e0ee1455"
      ]
     },
-    "3edc6653-2b31-47c7-9092-0f500acc3011": {
+    "b3f81724-f538-4cf2-8f19-a7ff6e181beb": {
      "title": "Funktioner og signalbehandling",
-     "id": "3edc6653-2b31-47c7-9092-0f500acc3011",
+     "id": "b3f81724-f538-4cf2-8f19-a7ff6e181beb",
      "references": [
+      "379d06fd-60a1-4ea9-9829-c1a3a96f93ae",
+      "adc307a2-6749-405b-b4cd-0858c7ce8129",
       "204dfc13-ca7d-4d3c-a8db-3c6b16bff220",
       "957805f8-c92c-4eb7-aec3-63ae836d8373",
-      "29aac145-a113-497e-a2a7-c1621bd4cde2"
+      "29aac145-a113-497e-a2a7-c1621bd4cde2",
+      "0dde59db-4d78-4499-bacf-e905cc082a14"
+     ]
+    },
+    "546cb683-6936-4ab3-9846-838514a762b4": {
+     "title": "Opsætning og brugervenlighed",
+     "id": "546cb683-6936-4ab3-9846-838514a762b4",
+     "references": [
+      "93cf2ae8-994c-4af4-8f9d-9c956c6c6aac",
+      "a504d4a4-8e15-4c12-a607-e6c07db61aa7",
+      "81a33ab0-a525-48b2-bcc6-058941f996cf",
+      "3d0cdff9-ad1f-444c-a097-29df753f4f60",
+      "79e04b0c-06d4-4e09-8fc4-2bc8e0ee1455"
      ]
     }
    },
-   "rating": 4.86666666666667,
-   "count": 30,
-   "reviewCount": 16,
+   "rating": 4.90243902439024,
+   "count": 41,
+   "reviewCount": 23,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 27
+    "5": 38
    }
   },
   "brandName": "Denon",

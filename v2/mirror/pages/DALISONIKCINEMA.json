@@ -219,7 +219,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 23,
-     "availableQuantity": 23,
+     "availableQuantity": 22,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -387,7 +387,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 4,
+     "availableQuantity": 5,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,7 +465,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 10,
+     "availableQuantity": 11,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -524,50 +524,44 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DALISONIKCINEMA roses bredt som en kraftfuld, varm og detaljeret centerhøjttaler, der gør filmoplevelsen mere medrivende. Tydelige dialoger og stemmer står frem, mens den dynamiske, fyldige lyd og den sømløse integration med matchende højttalere løfter hjemmebiografen. Det store kabinet kræver lidt plads, men den flotte finish og ydelse gør opgraderingen værdifuld.",
+   "summary": "DALISONIKCINEMA er en imponerende centerhøjttaler til hjemmebiografen med varm, klar og kraftfuld lyd, især til dialog og vokaler. Højttaleren tilfører film mere slagkraft, detaljer og indlevelse og passer sømløst ind i matchende DALI-systemer. Det store kabinet og kravene til placering er de eneste tilbagevendende forbehold, men den samlede vurdering er yderst begejstret.",
    "headlines": {
-    "warm, rich and punchy film sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en fyldig, kraftfuld og medrivende gengivelse med stærk dynamik og en tydelig forbedring i forhold til tv-lyd.",
-     "simpleTitle": "Varm, fyldig og slagkraftig filmlyd",
+    "warm, powerful and immersive film sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en fyldig, varm og kraftfuld gengivelse, der gør film mere underholdende og effektfulde.",
+     "simpleTitle": "Varm, kraftfuld og medrivende filmlyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "eca2ad62-8eb9-4cf6-a687-b91b2ae8c35f"
+     "key": "warm_powerful_sound",
+     "groupId": "cc78bff6-9bd7-48cb-86dc-8d5025225430"
     },
-    "seamless match with the rest of the system": {
-     "sentimentAnalysis": "Cent eren beskrives gentagne gange som en meget kompatibel opgradering, der falder naturligt sammen med matchende front-, højde- og surroundhøjttalere.",
-     "simpleTitle": "Sømløst samspil med resten af systemet",
+    "seamless match with DALI speaker systems": {
+     "sentimentAnalysis": "Højttaleren roses gentagne gange for at passe naturligt sammen med DALI-front-, surround- og højttalere, både visuelt og lydmæssigt.",
+     "simpleTitle": "Sømløs integration med DALI-systemer",
      "bias": "positive",
-     "key": "system-integration",
-     "groupId": "bdf16f60-a816-4093-b8ec-98e3864ccaf0"
+     "key": "seamless_matching",
+     "groupId": "636cacbf-739a-40a8-b22a-4a1a0e09f2f8"
     },
-    "clearer and more detailed than before": {
-     "sentimentAnalysis": "Højttaleren roses for en detaljeret, bred og klar gengivelse, der løser tidligere problemer med dump eller ubalanceret lyd.",
-     "simpleTitle": "Klarere og mere detaljeret end før",
+    "dialogue and vocals sound exceptionally clear": {
+     "sentimentAnalysis": "Centeren leverer klar og tydelig tale samt vokaler, reducerer muffled dialog og forbedrer balancen mellem stemmer og effekter.",
+     "simpleTitle": "Dialog og vokaler lyder usædvanligt klart",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "eca2ad62-8eb9-4cf6-a687-b91b2ae8c35f"
-    },
-    "extremely clear dialogue and vocals": {
-     "sentimentAnalysis": "Flere anmeldelser fremhæver en usædvanligt tydelig tale- og gengivelse af stemmer samt bedre balance mellem dialoger og effekter.",
-     "simpleTitle": "Ekstremt tydelige dialoger og stemmer",
-     "bias": "positive",
-     "key": "dialogue-clarity",
-     "groupId": "dbc2cbea-c350-4fc2-8cb0-21ba8dc48781"
+     "key": "clear_dialogue",
+     "groupId": "aa517143-bc9e-45bb-b109-9190bb77be4d"
     },
     "large cabinet needs careful placement": {
-     "sentimentAnalysis": "Den betydelige størrelse nævnes som muligvis vanskelig at placere, men accepteres generelt som det værd for lydens skyld.",
-     "simpleTitle": "Stort kabinet kræver omhyggelig placering",
+     "sentimentAnalysis": "Den betydelige størrelse kan gøre placeringen vanskelig, men den fysiske størrelse anses generelt som acceptabel, når der er gjort plads.",
+     "simpleTitle": "Det store kabinet kræver omhyggelig placering",
      "bias": "negative",
-     "key": "design-and-size",
-     "groupId": "c6440051-9a5e-48e3-988f-87fa1aa9782e"
+     "key": "large_cabinet",
+     "groupId": "677db78a-cb34-4103-931a-d60654e7a0c4"
     }
    },
    "grouping": {
-    "eca2ad62-8eb9-4cf6-a687-b91b2ae8c35f": {
+    "cc78bff6-9bd7-48cb-86dc-8d5025225430": {
      "title": "Lydkvalitet",
-     "id": "eca2ad62-8eb9-4cf6-a687-b91b2ae8c35f",
+     "id": "cc78bff6-9bd7-48cb-86dc-8d5025225430",
      "references": [
       "556d7553-f860-484b-9e1b-e5a664283b14",
+      "58741f4b-3b9c-46aa-b465-155e302523df",
       "d295c433-5fd1-4dc7-a46d-9d7889c2aab6",
       "9c15c412-a8be-4389-8339-f5de14133378",
       "011f7619-00bf-4505-8892-0a593fc8b3ea",
@@ -577,15 +571,16 @@
       "3e8c5891-c9ca-44fb-8a15-07359b898bc8",
       "d04d2c1f-ac13-44c5-8f4f-ddca2db65b4d",
       "545b2c52-c7ec-498a-9577-28f908b863ef",
-      "4b1d0474-7d66-49bc-b7a6-a0d0d4ceba76",
+      "39e1c611-c682-4363-980e-69d946dec78f",
       "40671280-57bb-40e6-abd7-902bfc717b33",
+      "4b1d0474-7d66-49bc-b7a6-a0d0d4ceba76",
       "dd7ebaec-49ab-446b-9597-d07ef8a0beae",
       "d3c6c6e2-454b-4a5d-9f94-00ee0cb4f271"
      ]
     },
-    "bdf16f60-a816-4093-b8ec-98e3864ccaf0": {
+    "636cacbf-739a-40a8-b22a-4a1a0e09f2f8": {
      "title": "Systemintegration",
-     "id": "bdf16f60-a816-4093-b8ec-98e3864ccaf0",
+     "id": "636cacbf-739a-40a8-b22a-4a1a0e09f2f8",
      "references": [
       "556d7553-f860-484b-9e1b-e5a664283b14",
       "faddd82b-2310-40b0-8be1-0f9c2b5d9e8c",
@@ -594,9 +589,9 @@
       "dd7ebaec-49ab-446b-9597-d07ef8a0beae"
      ]
     },
-    "dbc2cbea-c350-4fc2-8cb0-21ba8dc48781": {
+    "aa517143-bc9e-45bb-b109-9190bb77be4d": {
      "title": "Dialogklarhed",
-     "id": "dbc2cbea-c350-4fc2-8cb0-21ba8dc48781",
+     "id": "aa517143-bc9e-45bb-b109-9190bb77be4d",
      "references": [
       "52a9c4c3-5d8a-4cf6-b205-6238e8ba4df5",
       "8c45223e-234c-4552-967d-e45f66b6ba11",
@@ -604,25 +599,25 @@
       "40671280-57bb-40e6-abd7-902bfc717b33"
      ]
     },
-    "c6440051-9a5e-48e3-988f-87fa1aa9782e": {
-     "title": "Design og størrelse",
-     "id": "c6440051-9a5e-48e3-988f-87fa1aa9782e",
+    "677db78a-cb34-4103-931a-d60654e7a0c4": {
+     "title": "Størrelse og placering",
+     "id": "677db78a-cb34-4103-931a-d60654e7a0c4",
      "references": [
       "52a9c4c3-5d8a-4cf6-b205-6238e8ba4df5",
-      "dd7ebaec-49ab-446b-9597-d07ef8a0beae",
-      "813491ac-fc33-4a98-97d0-ec75f00ad72f"
+      "813491ac-fc33-4a98-97d0-ec75f00ad72f",
+      "dd7ebaec-49ab-446b-9597-d07ef8a0beae"
      ]
     }
    },
-   "rating": 4.96078431372549,
-   "count": 51,
+   "rating": 4.9622641509434,
+   "count": 53,
    "reviewCount": 18,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 49
+    "5": 51
    }
   },
   "displayDecadeWarranty": true,
