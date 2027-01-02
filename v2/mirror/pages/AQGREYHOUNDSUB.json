@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 23,
+     "availableQuantity": 20,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -296,7 +296,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 4,
+     "availableQuantity": 9,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -452,7 +452,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 2,
+     "availableQuantity": 1,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -526,11 +526,11 @@
      "productCode": "AQGREYHOUNDSUB16,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -628,34 +628,46 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGREYHOUNDSUB er et meget praktisk subwooferkabel med ren, veldefineret og punchy bas, der integreres problemfrit i mange forskellige anlæg. Den slanke og diskrete konstruktion gør det særligt nemt at føre og skjule kablet, mens signalet leveres pålideligt til en fornuftig pris. Enkelte lange installationer giver dog brum, så kabellængde og systemopsætning kan kræve opmærksomhed.",
+   "summary": "AQGREYHOUNDSUB betragtes generelt som et pålideligt subwooferkabel med god værdi for pengene, der leverer ren og kontant bas og fungerer godt med flere højttaler- og subwoofersystemer. Den slanke konstruktion gør installationen diskret og nem, især ved føring rundt i rummet eller bag paneler. Én anmeldelse nævner brummen ved længder på 8 og 12 meter, mens 3-meterkablerne ikke havde problemet.",
    "headlines": {
-    "clean, defined and punchy bass": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klar, veldefineret og behagelig basgengivelse med god integration af subwooferen.",
-     "simpleTitle": "Ren, veldefineret og punchy bas",
+    "reliable connection and broad compatibility": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som en enkel og pålidelig løsning til tilslutning af subwoofere og forstærkere.",
+     "simpleTitle": "Pålidelig forbindelse og bred kompatibilitet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "125cd76f-a1d2-4c6b-97b7-5026e12e9fe4"
+     "key": "functionality",
+     "groupId": "536543df-d9b3-4ed3-822b-d2b669c98c5c"
     },
-    "easy to hide and route": {
-     "sentimentAnalysis": "Det tynde kabel roses gentagne gange for diskret føring gennem rum, paneler og kabelkanaler.",
-     "simpleTitle": "Nem at føre og skjule",
+    "clean, punchy bass enhancement": {
+     "sentimentAnalysis": "Kablet roses for bedre basintegration og ren og detaljeret overførsel af bastoner.",
+     "simpleTitle": "Ren og kontant basforbedring",
      "bias": "positive",
-     "key": "design",
-     "groupId": "7ce9753a-f1c6-42d9-af8c-9b95931b73ca"
+     "key": "sound-quality",
+     "groupId": "c52cc4d7-5b1f-4c5b-9900-9e695676a171"
     },
-    "works reliably for basic connection": {
-     "sentimentAnalysis": "Flere anmeldelser siger, at kablet udfører den tilsigtede tilslutning pålideligt og leverer et godt signal.",
-     "simpleTitle": "Fungerer pålideligt til grundtilslutning",
+    "thin and easy to conceal": {
+     "sentimentAnalysis": "Det slanke kabel er nemt at føre diskret rundt i rummet eller bag paneler.",
+     "simpleTitle": "Tyndt kabel, der er nemt at skjule",
      "bias": "positive",
-     "key": "reliability",
-     "groupId": "607fac6a-19cf-4dd8-b0d1-d343e9c4e194"
+     "key": "design-installation",
+     "groupId": "aec0aece-d5b1-49cc-8769-5d8126157e25"
     }
    },
    "grouping": {
-    "125cd76f-a1d2-4c6b-97b7-5026e12e9fe4": {
+    "536543df-d9b3-4ed3-822b-d2b669c98c5c": {
+     "title": "Funktionalitet og kompatibilitet",
+     "id": "536543df-d9b3-4ed3-822b-d2b669c98c5c",
+     "references": [
+      "c07664c0-3f15-4b3d-b8fd-fa95d4b72f41",
+      "35b1e785-b357-4651-8bc7-6ba6369e6df5",
+      "5479466d-7232-4344-bc61-0f39a850d47a",
+      "009a7a3b-f457-4ba3-8bde-604689744419",
+      "ad903bf9-66d7-4345-924e-2343a4baae5e",
+      "d257f536-160c-42ec-bd7a-4a04baaa38d5"
+     ]
+    },
+    "c52cc4d7-5b1f-4c5b-9900-9e695676a171": {
      "title": "Lydkvalitet",
-     "id": "125cd76f-a1d2-4c6b-97b7-5026e12e9fe4",
+     "id": "c52cc4d7-5b1f-4c5b-9900-9e695676a171",
      "references": [
       "16be0f54-54c8-408f-928f-cb8b63bb9229",
       "a18d1fa9-7d6c-401b-9e78-e907a4bfbf5a",
@@ -664,19 +676,9 @@
       "c0f26709-87c7-4b46-849d-3a3c78ad4d9c"
      ]
     },
-    "607fac6a-19cf-4dd8-b0d1-d343e9c4e194": {
-     "title": "Signalpålidelighed",
-     "id": "607fac6a-19cf-4dd8-b0d1-d343e9c4e194",
-     "references": [
-      "5479466d-7232-4344-bc61-0f39a850d47a",
-      "009a7a3b-f457-4ba3-8bde-604689744419",
-      "ad903bf9-66d7-4345-924e-2343a4baae5e",
-      "0929eea2-1b60-4b3c-a6aa-6b98dfc6c5bf"
-     ]
-    },
-    "7ce9753a-f1c6-42d9-af8c-9b95931b73ca": {
-     "title": "Kabeldesign og skjulning",
-     "id": "7ce9753a-f1c6-42d9-af8c-9b95931b73ca",
+    "aec0aece-d5b1-49cc-8769-5d8126157e25": {
+     "title": "Design og installation",
+     "id": "aec0aece-d5b1-49cc-8769-5d8126157e25",
      "references": [
       "7b01bd4a-0ef1-4f26-b505-ee2d7309f97a",
       "ad903bf9-66d7-4345-924e-2343a4baae5e",

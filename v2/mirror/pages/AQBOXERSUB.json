@@ -368,11 +368,11 @@
      "productCode": "AQBOXERSUB8,0"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -623,42 +623,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQBOXERSUB leverer en ren signaloverførsel i høj kvalitet med kontant bas, dybere subwoofergengivelse og levende dynamik. Flere anmeldelser beskriver en tydeligt hørbar forbedring i forhold til enkle eller almindelige kabler med en varm, detaljeret og omsluttende gengivelse. Den høje pris nævnes som en ulempe, men den samlede vurdering af ydelse og værdi er meget positiv.",
+   "summary": "AQBOXERSUB leverer en varm, punchy og medrivende forbindelse til subwooferen med renere, dybere bas, kraftfuld dynamik og detaljer i høj kvalitet. Mærkbare forbedringer i forhold til standardkabler og stabil signaloverførsel gør kablet til en stærk opgradering af et vellydende anlæg. Den fremragende ydelse modsvares dog af en høj pris, mens fjernelse af irriterende brum giver ekstra praktisk værdi.",
    "headlines": {
-    "deeper bass and stronger dynamics": {
-     "sentimentAnalysis": "Kablet roses for renere og dybere bas, højere niveau, stærk dynamik og bedre detaljegengivelse.",
-     "simpleTitle": "Dybere bas og stærkere dynamik",
+    "cleaner, deeper and more powerful bass": {
+     "sentimentAnalysis": "Kablet roses for renere og dybere bas, kraftigere dynamik og flere detaljer.",
+     "simpleTitle": "Renere, dybere og kraftigere bas",
      "bias": "positive",
-     "key": "deeper_bass_dynamics",
-     "groupId": "8ed501f1-050a-4625-84f1-69f1a7f29cae"
+     "key": "sound-quality",
+     "groupId": "58044762-402f-4389-8be1-1d3a6748856c"
     },
-    "clearly audible improvement over basic cables": {
-     "sentimentAnalysis": "Kablet beskrives som en reel og mærkbar forbedring sammenlignet med et almindeligt kabel eller et begynderkabel.",
-     "simpleTitle": "Tydeligt hørbar forbedring i forhold til almindelige kabler",
+    "clearly better than basic cables": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver en mærkbar forskel og en tydelig forbedring i forhold til standardkabler.",
+     "simpleTitle": "Tydeligt bedre end standardkabler",
      "bias": "positive",
-     "key": "audible_improvement",
-     "groupId": "8ed501f1-050a-4625-84f1-69f1a7f29cae"
+     "key": "sound-quality",
+     "groupId": "58044762-402f-4389-8be1-1d3a6748856c"
     },
-    "reliable signal transfer to subwoofers": {
-     "sentimentAnalysis": "Kablet værdsættes for effektivt at overføre forstærkersignalet og bevare en subwoofergengivelse i høj kvalitet.",
-     "simpleTitle": "Pålidelig signaloverførsel til subwoofere",
-     "bias": "positive",
-     "key": "reliable_transfer",
-     "groupId": "8ed501f1-050a-4625-84f1-69f1a7f29cae"
+    "performance comes at a high price": {
+     "sentimentAnalysis": "Kablet anses for effektivt og pengene værd, men den høje pris er en væsentlig ulempe.",
+     "simpleTitle": "Ydelsen kommer med en høj pris",
+     "bias": "negative",
+     "key": "value",
+     "groupId": "7cc4f335-6c44-4ee1-897b-0fd53b9abdbc"
     }
    },
    "grouping": {
-    "8ed501f1-050a-4625-84f1-69f1a7f29cae": {
-     "title": "Signalkvalitet",
-     "id": "8ed501f1-050a-4625-84f1-69f1a7f29cae",
+    "58044762-402f-4389-8be1-1d3a6748856c": {
+     "title": "Lydkvalitet",
+     "id": "58044762-402f-4389-8be1-1d3a6748856c",
      "references": [
-      "8ea78870-9962-47a5-9925-5209c1126a41",
       "43680c1d-b06c-4182-b7f8-14735eff895e",
       "222bd407-f725-46cc-803f-467eff4d9f6b",
       "53e8fc6b-9ccd-4c8e-902c-f3ab76c8eda0",
       "272fd993-dab6-4ec9-baa5-013f84d1a1cb",
-      "ca984c2a-29b2-4f0b-b1da-27b37fafe1ca",
       "7ce067a4-63af-46c4-ba4b-f0af2806bd00"
+     ]
+    },
+    "7cc4f335-6c44-4ee1-897b-0fd53b9abdbc": {
+     "title": "Værdi for pengene",
+     "id": "7cc4f335-6c44-4ee1-897b-0fd53b9abdbc",
+     "references": [
+      "539c807a-1273-4884-bc3c-b61055b3d000",
+      "ca984c2a-29b2-4f0b-b1da-27b37fafe1ca"
      ]
     }
    },

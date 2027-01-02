@@ -150,7 +150,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 38,
+     "availableQuantity": 36,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -229,7 +229,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "availableQuantity": 25,
+     "availableQuantity": 23,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -304,11 +304,11 @@
      "productCode": "AQCINNCOX3,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 9,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -405,63 +405,49 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQCINNCOX roses bredt som et solidt digitalkabel, der leverer varm, slagkraftig og detaljeret lyd med et roligere og mere åbent lydbillede. Skift fra optiske eller analoge forbindelser forbindes ofte med større klarhed, kraftigere bas og en mere omsluttende gengivelse. Fleksibel konstruktion, nemme forbindelser og en fornuftig pris øger appellen, selv om én sammenligning placerer kablet under Carbon-modellen, og én anmelder tvivler på kablets lederetning.",
+   "summary": "AQCINNCOX roses bredt som et velbygget digitalt kabel, der leverer en varm, dynamisk og meget detaljeret lyd med et roligere og mere luftigt lydbillede. Kablet opleves som en hørbar opgradering i forhold til optiske forbindelser med bedre bas, opløsning og en medrivende, afbalanceret karakter. Solid konstruktion, flot finish, nem tilslutning og en fornuftig pris gør kablet til en stærk anbefaling til digitale lydsystemer.",
    "headlines": {
-    "clearer detail and a calmer soundstage": {
-     "sentimentAnalysis": "Kablet roses for at forbedre detaljer, opløsning og ro i gengivelsen.",
-     "simpleTitle": "Flere detaljer og et roligere lydbillede",
-     "bias": "positive",
-     "key": "clearer-detail",
-     "groupId": "0588c21f-1060-48f2-80da-df58e0b37375"
-    },
     "solid, attractive and flexible construction": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver solid konstruktion, flot finish og praktisk fleksibilitet.",
+     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående kablet som solidt, flot udført, attraktivt og fleksibelt.",
      "simpleTitle": "Solid, flot og fleksibel konstruktion",
      "bias": "positive",
-     "key": "solid-flexible-build",
-     "groupId": "52a538ce-0fa1-412c-93f9-3e3f6c2068b0"
+     "key": "solid-finish",
+     "groupId": "79e4c4af-97a8-4cb8-a78d-0c33f989b1fd"
     },
-    "strong performance for the price": {
-     "sentimentAnalysis": "Kablet opfattes som en overkommelig opgradering med imponerende ydelse i forhold til prisen.",
-     "simpleTitle": "Stærk ydelse til prisen",
+    "clearer detail and a more spacious soundstage": {
+     "sentimentAnalysis": "Kablet får gentagne gange ros for flere detaljer, bedre opløsning og en roligere, mere luftig gengivelse, især sammenlignet med optiske eller analoge alternativer.",
+     "simpleTitle": "Flere detaljer og et mere luftigt lydbillede",
      "bias": "positive",
-     "key": "value-performance",
-     "groupId": "96413a17-5680-4750-abbb-f6473fa9e50e"
+     "key": "detail-and-space",
+     "groupId": "c7126601-d914-41c4-b661-13644215cb11"
     },
-    "fuller bass and a more open presentation": {
-     "sentimentAnalysis": "Gengivelsen beskrives som mere rummelig og slagkraftig med en hørbar forbedring af bassen.",
-     "simpleTitle": "Fyldigere bas og en mere åben gengivelse",
+    "better bass and balanced, musical sound": {
+     "sentimentAnalysis": "Lyden beskrives som fremragende, meget god og afbalanceret med bedre bas og en engagerende helhedsoplevelse.",
+     "simpleTitle": "Bedre bas og afbalanceret, musikalsk lyd",
      "bias": "positive",
-     "key": "bass-and-space",
-     "groupId": "0588c21f-1060-48f2-80da-df58e0b37375"
+     "key": "bass-and-balance",
+     "groupId": "c7126601-d914-41c4-b661-13644215cb11"
     },
-    "easy connection and broad system compatibility": {
-     "sentimentAnalysis": "Kablet er nemt at tilslutte og fungerer problemfrit med forskellige lydkomponenter.",
-     "simpleTitle": "Nem tilslutning og bred systemkompatibilitet",
+    "easy connection with digital audio equipment": {
+     "sentimentAnalysis": "Kablet beskrives som nemt at tilslutte og driftssikkert med cd-afspillere, forstærkere og eksterne DAC'er.",
+     "simpleTitle": "Nem tilslutning til digitalt lydudstyr",
      "bias": "positive",
-     "key": "easy-compatibility",
-     "groupId": "222c6c32-70c1-4b40-9d6f-a95b0e45ddb1"
-    },
-    "not quite at Carbon level": {
-     "sentimentAnalysis": "Kablet vurderes som godt, men en sammenligning antyder, at Carbon-modellen i en højere klasse yder bedre.",
-     "simpleTitle": "Ikke helt på Carbon-niveau",
-     "bias": "negative",
-     "key": "below-carbon",
-     "groupId": "0588c21f-1060-48f2-80da-df58e0b37375"
+     "key": "easy-connection",
+     "groupId": "26f58250-a264-4007-8cc3-a996f1333553"
     }
    },
    "grouping": {
-    "0588c21f-1060-48f2-80da-df58e0b37375": {
+    "c7126601-d914-41c4-b661-13644215cb11": {
      "title": "Lydkvalitet",
-     "id": "0588c21f-1060-48f2-80da-df58e0b37375",
+     "id": "c7126601-d914-41c4-b661-13644215cb11",
      "references": [
       "f426078b-e28d-4cc9-934f-e962ae086ed1",
+      "739d574b-d39c-4d5a-a689-dfe85f048941",
       "6cd6945c-599a-48f9-a1b6-9d391643779b",
       "1ad9c8e9-b919-499c-84c2-278aab4def85",
       "7f3b7d75-725f-4a2b-b9d9-1c79e8c38866",
       "aa1b0e59-2ace-4d3a-940d-f6c03de7a5d3",
       "75a2bd70-c0d7-417a-aeb0-09bd3af4e532",
-      "6add7b18-7a72-4130-b348-61eb949cf0d2",
       "2fe2c4f1-82ac-4282-b023-0680c3808b3f",
       "65880789-7d1b-4e18-b007-ee4a8c159bd2",
       "28924c42-6055-4774-8022-ebd5129c0432",
@@ -470,9 +456,9 @@
       "b55220cc-3f48-4f85-969c-5512727e563d"
      ]
     },
-    "52a538ce-0fa1-412c-93f9-3e3f6c2068b0": {
-     "title": "Byggekvalitet og design",
-     "id": "52a538ce-0fa1-412c-93f9-3e3f6c2068b0",
+    "79e4c4af-97a8-4cb8-a78d-0c33f989b1fd": {
+     "title": "Byggekvalitet og finish",
+     "id": "79e4c4af-97a8-4cb8-a78d-0c33f989b1fd",
      "references": [
       "3d149c4d-7a9d-443f-9027-f915ce21c9e1",
       "cd9618f8-2818-420c-8b8f-adede9c3c21e",
@@ -481,35 +467,26 @@
       "7a2dadd6-09b8-4808-84c0-f3d8ae777585"
      ]
     },
-    "96413a17-5680-4750-abbb-f6473fa9e50e": {
-     "title": "Værdi for pengene",
-     "id": "96413a17-5680-4750-abbb-f6473fa9e50e",
-     "references": [
-      "270bac87-3fad-4476-b2b3-9cdc7925efee",
-      "ff0ffbf4-0250-45b1-bfef-34009f3c5727",
-      "41b2723d-4ab5-4fce-b5d9-d09caa0df4dd",
-      "c509836c-ab93-4d0b-9136-d25e4db26891"
-     ]
-    },
-    "222c6c32-70c1-4b40-9d6f-a95b0e45ddb1": {
-     "title": "Tilslutning og brugervenlighed",
-     "id": "222c6c32-70c1-4b40-9d6f-a95b0e45ddb1",
+    "26f58250-a264-4007-8cc3-a996f1333553": {
+     "title": "Tilslutning og kompatibilitet",
+     "id": "26f58250-a264-4007-8cc3-a996f1333553",
      "references": [
       "739d574b-d39c-4d5a-a689-dfe85f048941",
       "cc875664-3603-41c0-84b4-27e6e9c9b7ae",
+      "6add7b18-7a72-4130-b348-61eb949cf0d2",
       "28924c42-6055-4774-8022-ebd5129c0432"
      ]
     }
    },
-   "rating": 4.7027027027027,
-   "count": 74,
-   "reviewCount": 28,
+   "rating": 4.70666666666667,
+   "count": 75,
+   "reviewCount": 29,
    "distribution": {
     "1": 1,
     "2": 1,
     "3": 1,
     "4": 13,
-    "5": 58
+    "5": 59
    }
   },
   "brandName": "AudioQuest",

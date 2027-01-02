@@ -171,7 +171,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 5,
+     "availableQuantity": 2,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -327,7 +327,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 2,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -401,11 +401,12 @@
      "productCode": "AQCARBON48HDMI2,0"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -501,41 +502,41 @@
   "bundleRelations": [],
   "variantNavigationType": "sizeSelector",
   "reviews": {
-   "summary": "AQ Carbon 48 roses bredt som et førsteklasses HDMI-kabel, der giver mere levende og detaljeret lyd og billedgengivelse, især i high-end-systemer og sammen med kompetent 4K-udstyr. Byggekvalitet og finish er fremragende, men kablet er dyrt og kan være stift eller sidde usikkert i visse opsætninger. Kablet vurderes som en værdifuld opgradering, når det øvrige udstyr kan synliggøre fordelene.",
+   "summary": "AQCARBON48HDMI roses bredt som et førsteklasses HDMI-kabel, der giver en klarere, mere detaljeret og mere medrivende lyd- og billedoplevelse. Kablet virker især pengene værd i avancerede anlæg og sammen med gode 4K-kilder, hvor opgraderingen både kan høres og ses. Den høje kvalitet og ydelse har dog en høj pris, mens den stive konstruktion og et lejlighedsvist forbindelsesproblem mindsker brugervenligheden.",
    "headlines": {
-    "clearer, more powerful sound and picture": {
-     "sentimentAnalysis": "Kablet forbindes gentagne gange med hørbare og synlige forbedringer samt en større og mere omsluttende gengivelse.",
-     "simpleTitle": "Klarere og kraftigere lyd og billede",
+    "clearer, more detailed sound and picture": {
+     "sentimentAnalysis": "Kablet tilskrives gentagne gange hørbare og synlige forbedringer, herunder flere detaljer og en stærkere helhedsoplevelse.",
+     "simpleTitle": "Klarere og mere detaljeret lyd og billede",
      "bias": "positive",
-     "key": "performance",
-     "groupId": "424202bb-e624-4198-be54-e97a084f790a"
+     "key": "audio_video_quality",
+     "groupId": "d7051c87-451b-4204-ab5c-5a75bc048c7a"
     },
-    "good value despite the premium price": {
-     "sentimentAnalysis": "Trods den høje pris føles kablet berettiget for købere, der søger kvalitet, på grund af de synlige og hørbare resultater.",
-     "simpleTitle": "God værdi trods premiumprisen",
+    "best results with capable high-end equipment": {
+     "sentimentAnalysis": "Opgraderingen vurderes som mest meningsfuld, når resten af anlægget og kildens kvalitet kan afsløre kablets fordele.",
+     "simpleTitle": "Bedste resultater med avanceret udstyr",
      "bias": "positive",
-     "key": "value",
-     "groupId": "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc"
+     "key": "audio_video_quality",
+     "groupId": "d7051c87-451b-4204-ab5c-5a75bc048c7a"
     },
-    "best results with revealing equipment": {
-     "sentimentAnalysis": "De største forbedringer ses i high-end- eller nyere 4K-systemer, mens mindre kompetent udstyr kun viser små forskelle.",
-     "simpleTitle": "Bedste resultater med kompetent udstyr",
-     "bias": "positive",
-     "key": "performance",
-     "groupId": "424202bb-e624-4198-be54-e97a084f790a"
+    "premium quality comes at a high price": {
+     "sentimentAnalysis": "Kablet opfattes som dyrt, selv om den rapporterede ydelse og kvalitet gør prisen acceptabel for nogle brugere.",
+     "simpleTitle": "Premiumkvalitet til en høj pris",
+     "bias": "negative",
+     "key": "price_value",
+     "groupId": "c0deda1c-997a-41b0-993c-265da914e915"
     },
-    "premium finish and construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en kabel med førsteklasses konstruktion og flot finish.",
-     "simpleTitle": "Førsteklasses finish og konstruktion",
+    "well-finished, high-quality construction": {
+     "sentimentAnalysis": "Den fysiske konstruktion og finish opfattes konsekvent som førsteklasses og omhyggeligt udført.",
+     "simpleTitle": "Veludført konstruktion i høj kvalitet",
      "bias": "positive",
-     "key": "build",
-     "groupId": "8e530b9a-b07b-42dd-8d2a-14afbfb1362c"
+     "key": "build_quality",
+     "groupId": "f85353e5-d232-4f24-944d-a5b4d82f7850"
     }
    },
    "grouping": {
-    "424202bb-e624-4198-be54-e97a084f790a": {
+    "d7051c87-451b-4204-ab5c-5a75bc048c7a": {
      "title": "Lyd- og billedkvalitet",
-     "id": "424202bb-e624-4198-be54-e97a084f790a",
+     "id": "d7051c87-451b-4204-ab5c-5a75bc048c7a",
      "references": [
       "baaed9e8-1b37-439a-a620-b0284d77074a",
       "e862afcc-662e-4175-bff3-ff1720fb110a",
@@ -543,13 +544,14 @@
       "3c8bfa44-19eb-4872-8e0e-95321317da98",
       "7bd5cec7-0943-4796-acc9-b37da3e1c478",
       "42635ea8-d920-452f-afea-e6f224d736de",
+      "9628574b-4564-4530-a71e-b20bfe0fbe7c",
       "65aaf2be-17ea-463f-8bf1-585be0783d13",
       "8cdad242-854d-4794-987f-0352dd46f726"
      ]
     },
-    "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc": {
+    "c0deda1c-997a-41b0-993c-265da914e915": {
      "title": "Pris og værdi",
-     "id": "ceb9cfa9-24a8-4b0b-b9af-5401f35e38cc",
+     "id": "c0deda1c-997a-41b0-993c-265da914e915",
      "references": [
       "c3a6b3c6-fc49-4100-9111-74486e62da50",
       "cd57a536-8793-4044-a28b-36e90cba290a",
@@ -557,9 +559,9 @@
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"
      ]
     },
-    "8e530b9a-b07b-42dd-8d2a-14afbfb1362c": {
+    "f85353e5-d232-4f24-944d-a5b4d82f7850": {
      "title": "Byggekvalitet",
-     "id": "8e530b9a-b07b-42dd-8d2a-14afbfb1362c",
+     "id": "f85353e5-d232-4f24-944d-a5b4d82f7850",
      "references": [
       "7e95c6a3-afd8-4261-82bc-4e2f1150db64",
       "9628574b-4564-4530-a71e-b20bfe0fbe7c"

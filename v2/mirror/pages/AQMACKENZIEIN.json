@@ -218,11 +218,12 @@
      "productCode": "AQMACKENZIEIN0,75"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -299,7 +300,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 6,
-     "availableQuantity": 5,
+     "availableQuantity": 4,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -373,11 +374,11 @@
      "productCode": "AQMACKENZIEIN1,5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -692,47 +693,51 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQMACKENZIEIN betragtes som et fremragende RCA-kabel med flot konstruktion og en tydelig hørbar opgradering i forhold til standardkabler. Gengivelsen er varm, præcis, rummelig og detaljeret med slagkraftig bas, mere fyldige stemmer og instrumenter samt overbevisende tredimensionel placering. Premiumprisen virker berettiget af den medrivende og raffinerede ydeevne.",
+   "summary": "AQMACKENZIEIN leverer en varm, slagkraftig og omsluttende RCA-gengivelse med dybere bas, præcis placering og overbevisende krop i instrumenterne. Tydelige forbedringer i detaljer, konturer og rumlig stabilitet gør kablet til en spændende opgradering af mange hi-fi-anlæg. Solid konstruktion og høj kabelkvalitet fuldender den entusiastiske pakke.",
    "headlines": {
-    "clear upgrade over standard cables": {
-     "sentimentAnalysis": "Kablet giver en hørbar forbedring og bedre systemydelse sammenlignet med tidligere eller standardkabler.",
-     "simpleTitle": "Tydelig opgradering i forhold til standardkabler",
+    "clear audible upgrade": {
+     "sentimentAnalysis": "Lytterne oplever en tydeligt hørbar forbedring i forhold til tidligere eller standard RCA-kabler og en stærkere samlet anlægsydelse.",
+     "simpleTitle": "Tydeligt hørbar forbedring",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "1d314094-0ffd-4e60-a10c-1e9722365a07"
+     "key": "clear-audible-upgrade",
+     "groupId": "beff29ef-3166-48fc-b6ab-81e5f41a6661"
     },
-    "precise, spacious and full-bodied presentation": {
-     "sentimentAnalysis": "Lydbilledet udvides overbevisende, mens bas, stemmer og instrumenter får mere fylde, kontur og tredimensionel stabilitet.",
-     "simpleTitle": "Præcis, rummelig og fyldig gengivelse",
+    "premium, well-made cable": {
+     "sentimentAnalysis": "Anmeldelserne beskriver gennemgående kablet som attraktivt, eksklusivt og godt fremstillet.",
+     "simpleTitle": "Eksklusivt kabel med god forarbejdning",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "1d314094-0ffd-4e60-a10c-1e9722365a07"
+     "key": "premium-build",
+     "groupId": "e72bf9f6-ec23-4134-a7c8-d67e4af4526f"
     },
-    "premium, well-finished construction": {
-     "sentimentAnalysis": "Kablet roses for sit flotte udseende og solide konstruktion i høj kvalitet.",
-     "simpleTitle": "Førsteklasses og veludført konstruktion",
+    "deep, spacious and detailed presentation": {
+     "sentimentAnalysis": "Kablet roses for dyb bas, tredimensionel rumfornemmelse, stabil placering og naturtro instrumentteksturer.",
+     "simpleTitle": "Dybt, rummeligt og detaljeret lydbillede",
      "bias": "positive",
-     "key": "build-quality",
-     "groupId": "1231da2a-c493-4ad3-a11e-d424d205faaa"
+     "key": "deep-spacious-detailed-sound",
+     "groupId": "beff29ef-3166-48fc-b6ab-81e5f41a6661"
     }
    },
    "grouping": {
-    "1d314094-0ffd-4e60-a10c-1e9722365a07": {
+    "beff29ef-3166-48fc-b6ab-81e5f41a6661": {
      "title": "Lydkvalitet",
-     "id": "1d314094-0ffd-4e60-a10c-1e9722365a07",
+     "id": "beff29ef-3166-48fc-b6ab-81e5f41a6661",
      "references": [
       "3a6ced73-7431-49fa-a2df-4cd306f07f2f",
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
       "032f2b16-162e-4a50-ac3f-29e436478956",
+      "75f07582-a85f-4a08-bf68-51cdd6533fd2",
       "0425b082-08ed-4a94-80bb-b8babf10b968",
       "5d5f53bc-98ae-4318-bdc6-3cf099fcdad3"
      ]
     },
-    "1231da2a-c493-4ad3-a11e-d424d205faaa": {
+    "e72bf9f6-ec23-4134-a7c8-d67e4af4526f": {
      "title": "Byggekvalitet",
-     "id": "1231da2a-c493-4ad3-a11e-d424d205faaa",
+     "id": "e72bf9f6-ec23-4134-a7c8-d67e4af4526f",
      "references": [
       "8874cbd6-68ca-4575-b37d-034fbaa5730f",
+      "999c718b-4f40-49ec-86fd-4dfa91df106e",
+      "75f07582-a85f-4a08-bf68-51cdd6533fd2",
+      "e227fd76-7521-414a-9c74-a28df3216811",
       "43a1ae99-12bf-470b-8d81-9d101c825250"
      ]
     }

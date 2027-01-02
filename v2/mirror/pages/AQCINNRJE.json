@@ -290,12 +290,11 @@
      "productCode": "AQCINNRJE3,0"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "hideNotificationOption": true,
+     "inventoryStatusType": "notInStockNonStockedItem"
     },
     "images": [
      {
@@ -546,41 +545,41 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQCINNRJE betragtes generelt som et vellavet og pålideligt kabel, der leverer en klar, varm og detaljeret lyd med strammere bas og mere åbne diskanttoner. Kablet udfører sin funktion pålideligt og vurderes som et godt køb uden behov for en dyrere opgradering. Flere anmeldelser nævner en øjeblikkeligt hørbar eller tydelig forbedring, som giver en mere slagkraftig, rummelig og medrivende gengivelse.",
+   "summary": "AQCINNRJE er et pålideligt kabel i solid kvalitet, som leverer en klar, varm og detaljeret lyd med en slagkraftig og mere veldefineret bas. Kablet løser sin kerneopgave fremragende, mens flere anmeldelser beskriver en umiddelbart hørbar forbedring ved high-res-streaming og musik i hjemmet. Den gode værdi for pengene, den solide konstruktion og den konsekvent positive AudioQuest-kvalitet gør produktet til en stærk anbefaling.",
    "headlines": {
-    "reliable construction and performance": {
-     "sentimentAnalysis": "Kablet beskrives konsekvent som solidt, veludført og pålideligt i daglig brug.",
-     "simpleTitle": "Pålidelig konstruktion og ydeevne",
+    "reliable, solid and well-made cable": {
+     "sentimentAnalysis": "Anmeldelserne beskriver konsekvent kablet som solidt og pålideligt, og som et kabel der opfylder sin funktion uden behov for et dyrere alternativ.",
+     "simpleTitle": "Pålideligt kabel i solid og god kvalitet",
      "bias": "positive",
-     "key": "reliable-construction-performance",
-     "groupId": "345df615-cf49-4948-8e32-8dc57e066746"
+     "key": "reliable-construction",
+     "groupId": "d47eda40-b532-4945-892d-603e9b660e57"
     },
-    "audible improvement to the presentation": {
-     "sentimentAnalysis": "Anmeldelserne beskriver lyden som mere tydelig i rummet, forbedret ved high-res-streaming og straks hørbart bedre.",
-     "simpleTitle": "Hørbar forbedring af gengivelsen",
+    "clearer, warmer and more detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en klarere, varmere og mere detaljeret gengivelse med lysere diskant og bedre definition.",
+     "simpleTitle": "Klarere, varmere og mere detaljeret lyd",
      "bias": "positive",
-     "key": "audible-improvement",
-     "groupId": "5cf25dd5-1254-4f15-8f1b-a19833d55af2"
+     "key": "clear-warm-detail",
+     "groupId": "468f2ac5-9e72-4531-81cb-90c230f5807e"
     },
-    "clearer, tighter and more detailed sound": {
-     "sentimentAnalysis": "Kablet roses for tydeligere detaljer, lysere diskant, varmere klang og strammere bas.",
-     "simpleTitle": "Klarere, strammere og mere detaljeret lyd",
+    "strong value and trusted AudioQuest quality": {
+     "sentimentAnalysis": "Produktet anses for pengene værd og lever op til den velkendte AudioQuest-standard; et dyrere kabel vurderes ikke som nødvendigt.",
+     "simpleTitle": "God værdi for pengene og velkendt AudioQuest-kvalitet",
      "bias": "positive",
-     "key": "clearer-tighter-detailed-sound",
-     "groupId": "5cf25dd5-1254-4f15-8f1b-a19833d55af2"
+     "key": "value-quality",
+     "groupId": "d47eda40-b532-4945-892d-603e9b660e57"
     },
-    "strong value without needing a pricier cable": {
-     "sentimentAnalysis": "Kablet vurderes til at være pengene værd, da kvalitet og ydeevne gør et dyrere alternativ overflødigt.",
-     "simpleTitle": "God værdi uden behov for et dyrere kabel",
+    "noticeable improvement in audio performance": {
+     "sentimentAnalysis": "Kablet beskrives som en umiddelbart hørbar forbedring, især ved high-res-streaming og systemets generelle ydelse.",
+     "simpleTitle": "Hørbar forbedring af lydgengivelsen",
      "bias": "positive",
-     "key": "value-without-upgrade",
-     "groupId": "345df615-cf49-4948-8e32-8dc57e066746"
+     "key": "audible-upgrade",
+     "groupId": "468f2ac5-9e72-4531-81cb-90c230f5807e"
     }
    },
    "grouping": {
-    "345df615-cf49-4948-8e32-8dc57e066746": {
-     "title": "Byggekvalitet og pålidelighed",
-     "id": "345df615-cf49-4948-8e32-8dc57e066746",
+    "d47eda40-b532-4945-892d-603e9b660e57": {
+     "title": "Konstruktion og funktion",
+     "id": "d47eda40-b532-4945-892d-603e9b660e57",
      "references": [
       "674b2840-21e4-454c-9833-1bd53833860d",
       "698df432-e842-4ba8-9728-27e27fb390eb",
@@ -588,14 +587,15 @@
       "82af36ca-aaba-4655-8818-97fe56aca1b1",
       "194eb34e-eaa7-449b-b94e-2f69f928dc36",
       "c598f6e4-9be2-4fbb-8084-7410f5f1c4db",
+      "2a8aa5e2-5f2a-43dd-a0ce-6965feec20d5",
       "671d351d-fe5d-46ae-9cf9-b3177603f96e",
       "0c82cdcd-5f88-4452-9268-97af1715d782",
       "1d9e9c01-23eb-417c-9f6f-18a80555720b"
      ]
     },
-    "5cf25dd5-1254-4f15-8f1b-a19833d55af2": {
+    "468f2ac5-9e72-4531-81cb-90c230f5807e": {
      "title": "Lydkvalitet",
-     "id": "5cf25dd5-1254-4f15-8f1b-a19833d55af2",
+     "id": "468f2ac5-9e72-4531-81cb-90c230f5807e",
      "references": [
       "9a42494e-800c-4605-8c94-f006f1ab4846",
       "03cd8798-c970-4a80-be05-51c820d742bf",

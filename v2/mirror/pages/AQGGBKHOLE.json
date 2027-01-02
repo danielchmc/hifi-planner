@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "availableQuantity": 9,
+     "availableQuantity": 7,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -330,11 +330,11 @@
      "productCode": "AQGGBKHOLE225"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -427,11 +427,12 @@
      "productCode": "AQGGBKHOLE300"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 4,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 2,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -524,11 +525,11 @@
      "productCode": "AQGGBKHOLE500"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -568,36 +569,44 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQGGBKHOLE beskrives som et førsteklasses, godt afskærmet jordkabel, der hjælper med at holde pladespillersystemer fri for støj. Køberne fremhæver også fremragende hjælp, fra betjeningen i butikken til tilslutningen derhjemme. Den højere pris anses som rimelig på grund af kvaliteten og afskærmningen, hvilket gør kablet til et sikkert valg til krævende vinylanlæg.",
+   "summary": "AQGGBKHOLE leverer en varm, kraftfuld og medrivende lytteoplevelse med stor tilfredshed omkring lydopsætningen og fremragende service. Jordkablet roses for at være robust, veludført og effektivt afskærmet, så systemet holdes støjsvagt. Samlet set føles produktopplevelsen gennemarbejdet, pålidelig og begejstrende.",
    "headlines": {
-    "well-shielded construction helps reduce noise": {
-     "sentimentAnalysis": "Kablet roses for kvalitet og afskærmning, som forbindes med mere støjsvag drift af pladespilleren.",
-     "simpleTitle": "God afskærmning hjælper med at reducere støj",
+    "high-quality, well-shielded construction": {
+     "sentimentAnalysis": "Jordkablet opfattes konsekvent som af høj kvalitet med effektiv afskærmning og solid konstruktion.",
+     "simpleTitle": "Høj kvalitet og god afskærmning",
      "bias": "positive",
-     "key": "grounding-cable",
-     "groupId": "1d1961f4-e840-4f9c-a72a-12ae02e88969"
+     "key": "grounding-quality",
+     "groupId": "6865b44f-a078-4e4d-86e7-7fd304428937"
     },
-    "helpful support from purchase to home connection": {
-     "sentimentAnalysis": "Kundeservicen beskrives som fantastisk, inklusive hjælp i butikken og ved tilslutning af udstyret derhjemme.",
-     "simpleTitle": "God hjælp fra køb til tilslutning derhjemme",
+    "helps maintain a quiet system": {
+     "sentimentAnalysis": "Anmeldelserne forbinder korrekt jording og afskærmning med mindre støj og renere drift.",
+     "simpleTitle": "Bidrager til et støjsvagt system",
      "bias": "positive",
-     "key": "customer-service",
-     "groupId": "5daea057-b2ab-4dc1-9cc5-11b912a569f4"
+     "key": "noise-control",
+     "groupId": "6865b44f-a078-4e4d-86e7-7fd304428937"
+    },
+    "excellent help and installation support": {
+     "sentimentAnalysis": "Kundeservicen beskrives som fantastisk, fra rådgivning i butikken til vellykket tilslutning derhjemme.",
+     "simpleTitle": "Fremragende hjælp og installationssupport",
+     "bias": "positive",
+     "key": "service-experience",
+     "groupId": "45454edb-b7b7-43c9-b11a-2ab3cbc34a4f"
     }
    },
    "grouping": {
-    "1d1961f4-e840-4f9c-a72a-12ae02e88969": {
-     "title": "Jordkablets kvalitet",
-     "id": "1d1961f4-e840-4f9c-a72a-12ae02e88969",
+    "6865b44f-a078-4e4d-86e7-7fd304428937": {
+     "title": "Jordkabel",
+     "id": "6865b44f-a078-4e4d-86e7-7fd304428937",
      "references": [
       "b4d91df6-ca41-4e92-97c5-e2b930795f9c",
       "562789f7-be80-4d98-85c2-c36d14ed3e82",
-      "e82f77b5-37f0-4c97-bdd5-24832561ecf2"
+      "e82f77b5-37f0-4c97-bdd5-24832561ecf2",
+      "0db74255-cf02-4f7c-80d0-d690dcff29b5"
      ]
     },
-    "5daea057-b2ab-4dc1-9cc5-11b912a569f4": {
-     "title": "Kundeservice og installation",
-     "id": "5daea057-b2ab-4dc1-9cc5-11b912a569f4",
+    "45454edb-b7b7-43c9-b11a-2ab3cbc34a4f": {
+     "title": "Kundeservice",
+     "id": "45454edb-b7b7-43c9-b11a-2ab3cbc34a4f",
      "references": [
       "9228d439-352b-4ca1-910c-d57bead6a6b6",
       "b61ade23-8265-4171-b00d-44b476c4ab64"

@@ -148,8 +148,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 10,
-     "availableQuantity": 66,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 61,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -228,7 +228,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 8,
-     "availableQuantity": 11,
+     "availableQuantity": 19,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -303,11 +303,12 @@
      "productCode": "AQEVERGREENIN2"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 3,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 3,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -459,11 +460,12 @@
      "productCode": "AQEVERGREENIN5"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager torsdag den 31. december",
-     "deliveryDate": "2026-12-31T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "inventoryStatusType": "notInStockAtpDate"
+     "availableQuantity": 1,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -613,11 +615,11 @@
      "productCode": "AQEVERGREENIN12"
     },
     "inventoryStatus": {
-     "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 2,
-     "hideNotificationOption": true,
-     "inventoryStatusType": "notInStockNonStockedItem"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -791,75 +793,87 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "AQ Evergreen-kablerne roses bredt for ren, afbalanceret, varm og rummelig lyd samt solid konstruktion og god værdi for pengene. Byggekvalitet og daglig funktion vurderes gennemgående som pålidelige med sikre forbindelser og pæn finish. Den væsentligste reservation gælder misvisende billeder af stik og i ét anlæg brum med en pladespiller, men den samlede vurdering er stadig meget positiv.",
+   "summary": "AQ Evergreen-kablerne roses bredt for solid udførelse, pålidelighed og fremragende værdi for pengene. Lyden beskrives som ren, neutral, varm, balanceret og rummelig, og nogle lyttere oplever tydeligere diskant samt en markant forbedring i forhold til standardkabler. Enkelte kritikpunkter gælder misvisende billeder af stik og mulig brummen ved tilslutning af en pladespiller, men den samlede vurdering er meget begejstret.",
    "headlines": {
-    "warm, spacious and balanced sound": {
-     "sentimentAnalysis": "Kablerne beskrives som neutrale, afbalancerede, varme, rummelige og klare med tydeligere diskant og en medrivende gengivelse.",
-     "simpleTitle": "Varm, rummelig og afbalanceret lyd",
+    "clear, warm and spacious sound": {
+     "sentimentAnalysis": "Kablet roses for klar, varm, omsluttende og rummelig lyd.",
+     "simpleTitle": "Klar, varm og rummelig lyd",
      "bias": "positive",
-     "key": "warm-spacious-balanced-sound",
-     "groupId": "45f0615b-e179-4384-97fe-ecd0a7dda6a2"
+     "key": "sound-quality",
+     "groupId": "d4352c9c-67b2-4275-b0eb-d7165cc83f78"
     },
-    "solid construction and secure connections": {
-     "sentimentAnalysis": "Anmelderne opfatter gennemgående kablet som solidt, pænt udført, pålideligt og med sikre forbindelser.",
-     "simpleTitle": "Solid konstruktion og sikre forbindelser",
+    "solid, well-finished construction": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som solidt, pænt udført og pålideligt i brug.",
+     "simpleTitle": "Solid og veludført konstruktion",
      "bias": "positive",
-     "key": "solid-secure-construction",
-     "groupId": "01fe72dd-573a-4e57-960d-679852392fdc"
+     "key": "build-quality",
+     "groupId": "c3a50497-b6b4-44c5-986b-5fadd0888430"
     },
-    "good value for the price": {
-     "sentimentAnalysis": "Kablet anses for pengene værd og overkommeligt, med en ydelse der retfærdiggør prisen.",
-     "simpleTitle": "God værdi for pengene",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Flere anmeldelser vurderer kablet som meget pengene værd og prisvenligt i forhold til ydeevnen.",
+     "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "good-value",
-     "groupId": "eca6813c-59e3-4858-b898-cffe15763b39"
+     "key": "value",
+     "groupId": "07a80ef7-1dbd-4ecc-ae58-46ebee8a452c"
     },
-    "plug appearance does not match the product images": {
-     "sentimentAnalysis": "De faktiske mørke plastikhætter skuffer, fordi website og emballage viser lyse grønmetallic-stik.",
-     "simpleTitle": "Stikkenes udseende matcher ikke produktbillederne",
+    "neutral and more balanced presentation": {
+     "sentimentAnalysis": "Anmeldelserne beskriver en neutral og balanceret lyd med tydeligere diskant.",
+     "simpleTitle": "Neutral og mere balanceret gengivelse",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "d4352c9c-67b2-4275-b0eb-d7165cc83f78"
+    },
+    "plug appearance differs from the images": {
+     "sentimentAnalysis": "Det kritiseres, at de annoncerede lysegrønne metalstik er erstattet af kedelige mørke plastikhætter.",
+     "simpleTitle": "Stikkenes udseende afviger fra billederne",
      "bias": "negative",
-     "key": "misleading-plug-appearance",
-     "groupId": "a3381891-6b90-41ab-9684-d3ef12c2c6a4"
+     "key": "appearance",
+     "groupId": "f0e61ea0-10d7-4bfd-94f1-fc83f6d6fffd"
     }
    },
    "grouping": {
-    "01fe72dd-573a-4e57-960d-679852392fdc": {
+    "c3a50497-b6b4-44c5-986b-5fadd0888430": {
      "title": "Byggekvalitet",
-     "id": "01fe72dd-573a-4e57-960d-679852392fdc",
+     "id": "c3a50497-b6b4-44c5-986b-5fadd0888430",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "17ac1969-338b-4021-ba0e-16fe147aa15f",
       "d4426b3c-8a8d-47b3-aa72-a17a64bc39a2",
       "1ddb52e1-1662-4a13-ab60-b082974a0e26",
+      "8c81cc3a-2c9f-49c5-9eaf-e5c4269c2972",
       "44f8e460-5208-4100-9585-b54177985171",
       "30e85871-9ee0-4c1f-99a3-1108ee5a1b54",
-      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
+      "dd6ea5cd-73b3-48ce-ad03-dff67452eee2",
+      "3da9b309-7ba1-4af9-9e75-1c6f3cd900e6",
       "fed1c471-356d-4c4c-aa3a-8fb7e75d9075",
       "80c79558-bb32-4d4d-b907-85c261f01d51",
+      "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
       "0c153137-40ba-44c5-a88f-ef049fce00b4",
       "ced5d733-96f5-45cc-9e16-a5390ac89f57",
       "03521839-084f-4bb2-9d55-926573efb434",
       "861dd9a8-241c-4937-9aa7-1d6a35170d23"
      ]
     },
-    "45f0615b-e179-4384-97fe-ecd0a7dda6a2": {
+    "d4352c9c-67b2-4275-b0eb-d7165cc83f78": {
      "title": "Lydkvalitet",
-     "id": "45f0615b-e179-4384-97fe-ecd0a7dda6a2",
+     "id": "d4352c9c-67b2-4275-b0eb-d7165cc83f78",
      "references": [
       "9268cc75-9199-4d1c-bc7b-80598b86cf25",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
       "5e16b891-4f12-410c-83b8-fd7e47181158",
+      "d46aee7f-1dc7-4cbd-a4c5-8e568ae4bb68",
       "6a7f2690-5e61-491f-ad35-8e2f9f9bad34",
+      "5fa29e30-ba07-428b-a79b-05053376eec5",
       "76eea446-8c62-4db1-a39d-0b3f17ba3cde",
+      "e95be396-9ce8-4439-bfac-4fff280ba1d7",
       "f12075ee-8207-471d-8cb3-8fcf8f8743c0",
       "03521839-084f-4bb2-9d55-926573efb434",
-      "861dd9a8-241c-4937-9aa7-1d6a35170d23",
-      "e95be396-9ce8-4439-bfac-4fff280ba1d7"
+      "861dd9a8-241c-4937-9aa7-1d6a35170d23"
      ]
     },
-    "eca6813c-59e3-4858-b898-cffe15763b39": {
+    "07a80ef7-1dbd-4ecc-ae58-46ebee8a452c": {
      "title": "Værdi for pengene",
-     "id": "eca6813c-59e3-4858-b898-cffe15763b39",
+     "id": "07a80ef7-1dbd-4ecc-ae58-46ebee8a452c",
      "references": [
       "7eb882ed-c157-4ad7-ae6e-2d5336cc649e",
       "c064a387-e9e1-4302-ac2a-4e7501aa343c",
@@ -868,12 +882,13 @@
       "e95be396-9ce8-4439-bfac-4fff280ba1d7"
      ]
     },
-    "a3381891-6b90-41ab-9684-d3ef12c2c6a4": {
+    "f0e61ea0-10d7-4bfd-94f1-fc83f6d6fffd": {
      "title": "Udseende",
-     "id": "a3381891-6b90-41ab-9684-d3ef12c2c6a4",
+     "id": "f0e61ea0-10d7-4bfd-94f1-fc83f6d6fffd",
      "references": [
       "69bc3c73-6f68-42b9-ad4d-709ae424e418",
-      "cda1577c-4698-4625-8729-7ee1b45499ae"
+      "cda1577c-4698-4625-8729-7ee1b45499ae",
+      "f12075ee-8207-471d-8cb3-8fcf8f8743c0"
      ]
     }
    },
