@@ -136,8 +136,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 16,
-     "availableQuantity": 797,
+     "numberOfStoresExperience": 14,
+     "availableQuantity": 757,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -222,8 +222,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
-     "availableQuantity": 275,
+     "numberOfStoresExperience": 18,
+     "availableQuantity": 264,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -265,96 +265,68 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Disse højttalerstativer roses bredt for at være stabile, velbyggede, elegante og pengene værd, samtidig med at de har praktisk kabelføring og er nemme at montere. Stativerne kan forbedre lydbilledet og give en mere omsluttende lytteposition, mens det kompakte format og det diskrete design passer til mange opsætninger. Enkelte forbehold gælder de lidt ustabile bløde fødder, begrænsede muligheder for fyld, lejlighedsvise problemer med logoet og en højde, der kan være for lav til visse siddepositioner.",
+   "summary": "Et stilfuldt, velbygget og prisvenligt højttalerstativ, der føles stabilt, passer til flere populære højttalere og skjuler kabler pænt. Stativerne kan forbedre stereoperspektivet og give en mere omsluttende lytteoplevelse, mens glasfødderne og det diskrete design giver et flot udtryk. Mindre ulemper er lejlighedsvis ustabilitet, en begrænset topplade, mangelfulde logodetaljer og kabelføring, der ikke altid er helt skjult.",
    "headlines": {
-    "sturdy and stable construction": {
-     "sentimentAnalysis": "Stativerne beskrives gentagne gange som solide, stabile og pålidelige i daglig brug.",
+    "solid, stable construction": {
+     "sentimentAnalysis": "Stativerne beskrives gentagne gange som solide, stabile og velbyggede med tilstrækkelig styrke til normal brug.",
      "simpleTitle": "Solid og stabil konstruktion",
      "bias": "positive",
-     "key": "stability",
-     "groupId": "938b4fad-149d-4bc0-a656-871b28d8e4aa"
-    },
-    "elegant, discreet and compact design": {
-     "sentimentAnalysis": "Det slanke, diskrete udseende og den gode finish er store styrker, især for købere der ønsker et diskret stativ.",
-     "simpleTitle": "Elegant, diskret og kompakt design",
-     "bias": "positive",
-     "key": "design",
-     "groupId": "2eaefca2-5565-4db8-ad9b-fecaa2112ec9"
+     "key": "solid_stable",
+     "groupId": "f6eadc97-47de-44ff-9504-95e6ce75d041"
     },
     "cable routing keeps the setup tidy": {
-     "sentimentAnalysis": "Den integrerede kabelføring værdsættes for at skjule kablerne og skabe en pænere installation.",
+     "sentimentAnalysis": "De integrerede kabelkanaler værdsættes for at reducere synlige kabler og skabe en ryddeligere højttaleropsætning.",
      "simpleTitle": "Kabelføring holder opsætningen ryddelig",
      "bias": "positive",
-     "key": "cable-management",
-     "groupId": "011f9791-1d60-4153-8091-8b50b139c98a"
+     "key": "tidy_cables",
+     "groupId": "5ba83699-5e10-4e34-8c76-feb5aff895a8"
     },
-    "soundstage becomes more immersive": {
-     "sentimentAnalysis": "Stativerne forbindes med en klarere, fyldigere og mere omsluttende lytteoplevelse.",
-     "simpleTitle": "Lydbilledet bliver mere omsluttende",
+    "some details limit stability or neatness": {
+     "sentimentAnalysis": "Nogle anmeldelser peger på bløde fødder, kabeludgang over bundpladen og uens logoer som små, men bemærkelsesværdige fejl i finish eller stabilitet.",
+     "simpleTitle": "Nogle detaljer begrænser stabilitet eller finish",
+     "bias": "negative",
+     "key": "minor_stability_issues",
+     "groupId": "f6eadc97-47de-44ff-9504-95e6ce75d041"
+    },
+    "the stands can improve the soundstage": {
+     "sentimentAnalysis": "Højttalerstativerne tilskrives en mærkbart bedre, mere rummelig og engagerende lydgengivelse.",
+     "simpleTitle": "Stativerne kan forbedre lydbilledet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "7b94e6e3-3781-42b3-bff7-6acdeb4d8c88"
-    },
-    "some details feel inconsistent": {
-     "sentimentAnalysis": "Selvom designet generelt er attraktivt, bemærker nogle købere mindre tiltalende alternativer eller logoer der ikke matcher.",
-     "simpleTitle": "Nogle detaljer virker uensartede",
-     "bias": "negative",
-     "key": "design",
-     "groupId": "2eaefca2-5565-4db8-ad9b-fecaa2112ec9"
-    },
-    "soft feet can feel slightly wobbly": {
-     "sentimentAnalysis": "Den overordnede konstruktion er stabil, men bløde fødder og begrænsede muligheder for ballast kan mindske følelsen af fuldstændig stabilitet.",
-     "simpleTitle": "Bløde fødder kan føles lidt ustabile",
-     "bias": "negative",
-     "key": "stability",
-     "groupId": "938b4fad-149d-4bc0-a656-871b28d8e4aa"
+     "key": "improved_soundstage",
+     "groupId": "d8c62795-9a27-4cc3-8739-b1adfe2cfceb"
     }
    },
    "grouping": {
-    "938b4fad-149d-4bc0-a656-871b28d8e4aa": {
+    "f6eadc97-47de-44ff-9504-95e6ce75d041": {
      "title": "Stabilitet og byggekvalitet",
-     "id": "938b4fad-149d-4bc0-a656-871b28d8e4aa",
+     "id": "f6eadc97-47de-44ff-9504-95e6ce75d041",
      "references": [
+      "26a7a832-c94d-417e-9449-d87ab7c4dc3d",
       "38706aea-59cc-4e8e-9526-a06ad8b930ac",
       "bb1d7505-4706-4983-84af-ece540f57b84",
       "c525c8e1-ce27-44e1-be06-bca525823897",
       "22d207ab-f038-4988-8e18-6c72608fb0f8",
       "10299653-25f1-4013-a674-dd27e4028aab",
       "9d7f1465-7004-4d30-b87d-fcceef8f436e",
-      "98c17d77-61ee-423a-9084-12af7a3cf332",
       "d26deea5-884a-4c9e-8561-2aa922d04111",
-      "830bdc14-8699-4b40-8e61-b501d0d356d1",
-      "2e1e7aa2-756d-4aa2-b6fd-361c1812e0eb"
+      "830bdc14-8699-4b40-8e61-b501d0d356d1"
      ]
     },
-    "2eaefca2-5565-4db8-ad9b-fecaa2112ec9": {
-     "title": "Design og udseende",
-     "id": "2eaefca2-5565-4db8-ad9b-fecaa2112ec9",
+    "5ba83699-5e10-4e34-8c76-feb5aff895a8": {
+     "title": "Kabelhåndtering",
+     "id": "5ba83699-5e10-4e34-8c76-feb5aff895a8",
      "references": [
-      "6917c328-86cf-4d97-9038-e52f617b6304",
-      "bb1d7505-4706-4983-84af-ece540f57b84",
-      "f4004ab0-6433-4e5c-a33f-6f02b88fac94",
-      "9d7f1465-7004-4d30-b87d-fcceef8f436e",
-      "98c17d77-61ee-423a-9084-12af7a3cf332",
-      "ab1ed0e2-6fa1-4cda-84a4-6b377eb23e92",
-      "8e687762-1020-448a-9c13-a74a2fe463a0",
-      "d26deea5-884a-4c9e-8561-2aa922d04111",
-      "9cfcbb3d-3848-400f-8ffc-ab8fe9620f34"
-     ]
-    },
-    "011f9791-1d60-4153-8091-8b50b139c98a": {
-     "title": "Kabelstyring",
-     "id": "011f9791-1d60-4153-8091-8b50b139c98a",
-     "references": [
+      "1e05c18c-9528-47a3-98b8-dce9f7a3568a",
+      "ede944ff-512b-443a-8fdc-9580bea1ed86",
       "38706aea-59cc-4e8e-9526-a06ad8b930ac",
       "f4004ab0-6433-4e5c-a33f-6f02b88fac94",
       "9d7f1465-7004-4d30-b87d-fcceef8f436e",
       "ab1ed0e2-6fa1-4cda-84a4-6b377eb23e92"
      ]
     },
-    "7b94e6e3-3781-42b3-bff7-6acdeb4d8c88": {
-     "title": "Lydkvalitet",
-     "id": "7b94e6e3-3781-42b3-bff7-6acdeb4d8c88",
+    "d8c62795-9a27-4cc3-8739-b1adfe2cfceb": {
+     "title": "Lydforbedring",
+     "id": "d8c62795-9a27-4cc3-8739-b1adfe2cfceb",
      "references": [
       "05c51350-eb91-40b8-be47-afacb0de4b26",
       "aae490a3-bea7-4b05-b97e-0852126ba83d",
@@ -362,15 +334,15 @@
      ]
     }
    },
-   "rating": 4.67441860465116,
-   "count": 43,
-   "reviewCount": 24,
+   "rating": 4.64,
+   "count": 50,
+   "reviewCount": 29,
    "distribution": {
     "1": 0,
     "2": 1,
     "3": 2,
-    "4": 7,
-    "5": 33
+    "4": 11,
+    "5": 36
    }
   },
   "boxContent": [

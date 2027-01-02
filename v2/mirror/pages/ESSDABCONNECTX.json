@@ -165,8 +165,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 15,
-     "availableQuantity": 1495,
+     "numberOfStoresExperience": 17,
+     "availableQuantity": 1490,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -198,50 +198,83 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSDABCONNECTX leverer varm, klar og behagelig DAB-lyd i et kompakt og brugervenligt format. Den enkle betjening og den vellykkede tilslutning til ældre forstærkere gør modtageren særligt attraktiv. En bedre antenne kan forbedre modtagelsen, mens det lille display og den lejlighedsvise tændingsfejl dæmper det ellers fremragende indtryk en smule.",
+   "summary": "ESSDABCONNECTX er en kompakt og nem DAB-modtager at installere med varm, klar og fyldig lyd. Stationssøgningen fungerer godt, enheden passer særligt godt sammen med ældre forstærkere, og displayet er stadig let at aflæse trods den lille størrelse. Det samlede indtryk er meget positivt, selv om modtagekvaliteten afhænger af antennen, og der er rapporteret en mindre fejl ved opstart.",
    "headlines": {
-    "good, clear sound": {
-     "sentimentAnalysis": "Modtageren roses for at levere god og klar DAB-lyd.",
-     "simpleTitle": "God, klar lyd",
+    "clear, punchy sound": {
+     "sentimentAnalysis": "Anmeldelserne roser konsekvent modtageren for god til perfekt lyd.",
+     "simpleTitle": "Klar og fyldig lyd",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "cbb1e5dd-f211-4bb9-a231-8d8cc8eb1959"
+     "key": "sound",
+     "groupId": "9cb3615c-1d7e-465a-9bd9-d64849cac57c"
     },
-    "simple operation": {
-     "sentimentAnalysis": "Modtageren betragtes generelt som nem at betjene og velfungerende.",
-     "simpleTitle": "Enkel betjening",
+    "small, space-saving format": {
+     "sentimentAnalysis": "Flere anmeldelser værdsætter modtagerens kompakte og diskrete størrelse.",
+     "simpleTitle": "Lille og pladsbesparende format",
+     "bias": "positive",
+     "key": "compact-design",
+     "groupId": "5d0bdb21-9bf8-425f-94c9-69dac7594634"
+    },
+    "easy installation and operation": {
+     "sentimentAnalysis": "Modtageren beskrives som nem at installere og betjene.",
+     "simpleTitle": "Nem installation og betjening",
      "bias": "positive",
      "key": "ease-of-use",
-     "groupId": "5124a56c-b9cb-47b5-ba2a-62360a6ffad6"
+     "groupId": "425f17f5-498d-4a02-b840-5fc947fde933"
+    },
+    "readable display despite compact size": {
+     "sentimentAnalysis": "To anmeldelser finder displayet tydeligt eller fint, selv om enheden er lille.",
+     "simpleTitle": "Tydeligt display trods kompakt størrelse",
+     "bias": "positive",
+     "key": "display",
+     "groupId": "5329e0f1-a737-4d83-9843-b3082a3f0130"
     }
    },
    "grouping": {
-    "cbb1e5dd-f211-4bb9-a231-8d8cc8eb1959": {
+    "9cb3615c-1d7e-465a-9bd9-d64849cac57c": {
      "title": "Lydkvalitet",
-     "id": "cbb1e5dd-f211-4bb9-a231-8d8cc8eb1959",
+     "id": "9cb3615c-1d7e-465a-9bd9-d64849cac57c",
      "references": [
+      "b8a79bed-0633-4ef9-b05d-ca4bfade513f",
       "3263d78c-b465-4726-b7b7-98dba48c315d",
       "9e9d8f2c-3e1b-497a-bb46-a46197cae61c"
      ]
     },
-    "5124a56c-b9cb-47b5-ba2a-62360a6ffad6": {
-     "title": "Brugervenlighed",
-     "id": "5124a56c-b9cb-47b5-ba2a-62360a6ffad6",
+    "5329e0f1-a737-4d83-9843-b3082a3f0130": {
+     "title": "Display",
+     "id": "5329e0f1-a737-4d83-9843-b3082a3f0130",
      "references": [
+      "b8a79bed-0633-4ef9-b05d-ca4bfade513f",
+      "7dd4dff9-a7b2-464f-95e2-8a4bdd664066",
+      "5096d292-11a3-4a15-aea8-73464eaf54ac"
+     ]
+    },
+    "5d0bdb21-9bf8-425f-94c9-69dac7594634": {
+     "title": "Kompakt design",
+     "id": "5d0bdb21-9bf8-425f-94c9-69dac7594634",
+     "references": [
+      "7dd4dff9-a7b2-464f-95e2-8a4bdd664066",
       "3263d78c-b465-4726-b7b7-98dba48c315d",
-      "9e9d8f2c-3e1b-497a-bb46-a46197cae61c"
+      "7574a7e5-9cf3-4788-ba9a-05a00ed48904"
+     ]
+    },
+    "425f17f5-498d-4a02-b840-5fc947fde933": {
+     "title": "Brugervenlighed",
+     "id": "425f17f5-498d-4a02-b840-5fc947fde933",
+     "references": [
+      "7dd4dff9-a7b2-464f-95e2-8a4bdd664066",
+      "3263d78c-b465-4726-b7b7-98dba48c315d"
      ]
     }
    },
-   "rating": 4.33333333333333,
-   "count": 9,
-   "reviewCount": 6,
+   "rating": 4.45454545454545,
+   "count": 11,
+   "reviewCount": 8,
    "distribution": {
     "1": 0,
     "2": 0,
     "3": 2,
     "4": 2,
-    "5": 5
+    "5": 7
    }
   },
   "boxContent": [

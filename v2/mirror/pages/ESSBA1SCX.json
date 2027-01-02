@@ -138,7 +138,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 21,
-     "availableQuantity": 18994,
+     "availableQuantity": 18892,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -199,52 +199,48 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSBA1SCX er et meget tilfredsstillende og prisvenligt kabel, der leverer klar og behagelig lyd samt pålidelig funktion i hverdagen. Den solide konstruktion, de passende tilslutninger og den gode værdi gør det til et overbevisende valg til budget- og mellemklasseanlæg. Den største ulempe er den stive, ufleksible PVC-kappe, mens udseendet er funktionelt snarere end eksklusivt.",
+   "summary": "ESSBA1SCX leverer klar og fyldig lyd samt pålidelig funktion i hverdagen til en meget attraktiv pris. Den solide konstruktion og de passende tilslutninger giver tryghed, selv om PVC-kablet føles mærkbart stift og bør håndteres forsigtigt. Et varmt, kompetent og medrivende valg til prisbevidste lydanlæg.",
    "headlines": {
-    "clear, enjoyable sound": {
-     "sentimentAnalysis": "Kablet forbindes med god og behagelig lyd samt en hørbar forbedring i forhold til ældre kabler.",
-     "simpleTitle": "Klar og behagelig lyd",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "82144f0b-3542-4f7c-8395-b91a1e5c0afe"
-    },
-    "affordable choice": {
-     "sentimentAnalysis": "Kablet vurderes gentagne gange som billigt, egnet til budgetanlæg og med god værdi for prisen.",
-     "simpleTitle": "Prisvenligt valg",
+    "strong value for the price": {
+     "sentimentAnalysis": "Kablet anses for prisbilligt og velegnet til budgetanlæg, samtidig med at det sin tiltænkte funktion opfylder.",
+     "simpleTitle": "Meget for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "26064d92-49a1-4f5c-82f9-f78cdffa94c2"
+     "groupId": "4a591b78-8a30-4446-8cb9-09247cd4d5e1"
     },
-    "stiff and inflexible cable": {
-     "sentimentAnalysis": "PVC-kappen gør kablet mærkbart stift med begrænset fleksibilitet og en vis risiko for knæk.",
-     "simpleTitle": "Stift og ufleksibelt kabel",
+    "connections work reliably": {
+     "sentimentAnalysis": "Kablet vurderes konsekvent som enkelt, funktionelt og kompatibelt med de tilsigtede tilslutninger.",
+     "simpleTitle": "Pålidelige tilslutninger",
+     "bias": "positive",
+     "key": "functionality",
+     "groupId": "f1a4b9c5-1f9a-453b-88df-5ca8c1f77ad0"
+    },
+    "clear, enjoyable sound": {
+     "sentimentAnalysis": "Kablet roses for god og tydeligt hørbar lydkvalitet, inklusive en forbedring i forhold til ældre kabler.",
+     "simpleTitle": "Klar og behagelig lyd",
+     "bias": "positive",
+     "key": "sound-quality",
+     "groupId": "f43c233a-3715-46cb-88df-39173f34a2be"
+    },
+    "stiff and not very flexible": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver PVC-kablet som stift eller ufleksibelt, og det skal håndteres forsigtigt for at undgå knæk.",
+     "simpleTitle": "Stift og ikke særlig fleksibelt",
      "bias": "negative",
      "key": "flexibility",
-     "groupId": "c48008ee-3ed3-410a-a399-587c1c2584bd"
+     "groupId": "bc191d76-f858-4e92-b61f-0b430637f047"
     },
     "solid construction": {
-     "sentimentAnalysis": "Anmeldelserne beskriver kablet som robust, solidt bygget og af høj kvalitet til det tilsigtede brug.",
+     "sentimentAnalysis": "Kablet opfattes som solidt og velbygget, selv om udseendet vurderes som mindre attraktivt end hos nogle alternativer.",
      "simpleTitle": "Solid konstruktion",
      "bias": "positive",
-     "key": "build_quality",
-     "groupId": "ce38c83a-3bfc-4900-84dc-556c70d8d752"
+     "key": "build-quality",
+     "groupId": "231cec29-5b74-4f93-a621-8580b3b36de1"
     }
    },
    "grouping": {
-    "82144f0b-3542-4f7c-8395-b91a1e5c0afe": {
-     "title": "Lydkvalitet",
-     "id": "82144f0b-3542-4f7c-8395-b91a1e5c0afe",
-     "references": [
-      "126724ef-9cc3-4628-9e43-fc7489f22894",
-      "178b6386-cca4-42fb-aa25-8c5e564f5a84",
-      "7d846274-8a95-4f28-b28f-8389c46d47f5",
-      "ca084ab5-60bd-41d8-ae3b-f8ebef6339d2",
-      "959e8b9b-ebd1-413f-a46f-9c29442d1f38"
-     ]
-    },
-    "26064d92-49a1-4f5c-82f9-f78cdffa94c2": {
-     "title": "Værdi for pengene",
-     "id": "26064d92-49a1-4f5c-82f9-f78cdffa94c2",
+    "4a591b78-8a30-4446-8cb9-09247cd4d5e1": {
+     "title": "Pris og værdi",
+     "id": "4a591b78-8a30-4446-8cb9-09247cd4d5e1",
      "references": [
       "663d0921-186e-49c0-b426-5515511dd6a1",
       "f0ad41f6-7cb8-4662-9f41-681d0323a584",
@@ -252,18 +248,37 @@
       "d0de5221-90ff-4be3-b12c-fc132f6af87d"
      ]
     },
-    "c48008ee-3ed3-410a-a399-587c1c2584bd": {
-     "title": "Fleksibilitet",
-     "id": "c48008ee-3ed3-410a-a399-587c1c2584bd",
+    "f1a4b9c5-1f9a-453b-88df-5ca8c1f77ad0": {
+     "title": "Funktionalitet og tilslutninger",
+     "id": "f1a4b9c5-1f9a-453b-88df-5ca8c1f77ad0",
+     "references": [
+      "22c13f29-e829-4ccc-a504-7b916e6f9828",
+      "126724ef-9cc3-4628-9e43-fc7489f22894",
+      "4028f2bb-fb41-4462-a879-d2c613ec2eef",
+      "0794111e-e30e-450b-a2e0-f769549491e8"
+     ]
+    },
+    "f43c233a-3715-46cb-88df-39173f34a2be": {
+     "title": "Lydkvalitet",
+     "id": "f43c233a-3715-46cb-88df-39173f34a2be",
+     "references": [
+      "178b6386-cca4-42fb-aa25-8c5e564f5a84",
+      "7d846274-8a95-4f28-b28f-8389c46d47f5",
+      "ca084ab5-60bd-41d8-ae3b-f8ebef6339d2"
+     ]
+    },
+    "bc191d76-f858-4e92-b61f-0b430637f047": {
+     "title": "Kablets fleksibilitet",
+     "id": "bc191d76-f858-4e92-b61f-0b430637f047",
      "references": [
       "72953760-cfd7-4adc-89c3-9364c9049316",
       "6ca88a8b-bfe1-4882-b0a1-434f2b0f6fb3",
       "d71fa9aa-fe14-4223-92b1-0f993df259dd"
      ]
     },
-    "ce38c83a-3bfc-4900-84dc-556c70d8d752": {
+    "231cec29-5b74-4f93-a621-8580b3b36de1": {
      "title": "Byggekvalitet",
-     "id": "ce38c83a-3bfc-4900-84dc-556c70d8d752",
+     "id": "231cec29-5b74-4f93-a621-8580b3b36de1",
      "references": [
       "77a7fd13-f9d7-4989-8ee1-8328d661db57",
       "88ad7c34-4431-49b8-9544-c22bc92e33ad",

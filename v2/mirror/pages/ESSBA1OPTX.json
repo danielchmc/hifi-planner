@@ -125,7 +125,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 12,
-     "availableQuantity": 144,
+     "availableQuantity": 130,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -203,8 +203,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 12,
-     "availableQuantity": 189,
+     "numberOfStoresExperience": 11,
+     "availableQuantity": 184,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -283,7 +283,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 11,
-     "availableQuantity": 39,
+     "availableQuantity": 35,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -384,41 +384,48 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette optiske kabel er en pålidelig løsning i god kvalitet, som fungerer præcis som tilsigtet med tv, højttalere, forstærkere og hovedtelefoner. Den fleksible konstruktion, problemfri funktion og rimelige pris gør kablet til et oplagt valg. Klar og stabil lydtransmission samt bred kompatibilitet giver et stærkt helhedsindtryk.",
+   "summary": "Dette optiske kabel roses bredt som en pålidelig og enkel løsning, der fungerer præcis som forventet. Solid konstruktion, fleksibel håndtering og en rimelig pris giver ekstra praktisk værdi, mens den optiske forbindelse leverer en klar og tilfredsstillende lyd. Den gode kompatibilitet og problemfri funktion gør kablet let at anbefale.",
    "headlines": {
-    "works reliably with many devices": {
-     "sentimentAnalysis": "Kablet udfører konsekvent sin tilsigtede funktion og fungerer med flere lydopsætninger.",
-     "simpleTitle": "Fungerer pålideligt med mange enheder",
+    "works exactly as intended": {
+     "sentimentAnalysis": "Kablet beskrives konsekvent som pålideligt og ukompliceret, uden problemer med kompatibilitet eller daglig brug.",
+     "simpleTitle": "Fungerer præcis som forventet",
      "bias": "positive",
      "key": "functionality",
-     "groupId": "ef4b12ff-8e2d-4185-8e20-4594773eee66"
+     "groupId": "bfe19c5f-738d-4ad9-b443-70808b2bc2cf"
     },
-    "flexible and solidly made": {
-     "sentimentAnalysis": "Anmeldelserne beskriver kablet som solidt, af god kvalitet og behageligt fleksibelt eller nemt at håndtere.",
-     "simpleTitle": "Fleksibelt og solidt udført",
+    "solid cable construction": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver den gode generelle kabelkvalitet og beskriver det optiske kabel som veludført.",
+     "simpleTitle": "Solid kabelkonstruktion",
      "bias": "positive",
-     "key": "cable-quality",
-     "groupId": "a851795f-b7b1-4fd5-9d83-9b3548f318db"
+     "key": "cable_quality",
+     "groupId": "53dcc72e-1734-4bae-9c6f-164bdb6c2cc3"
     },
     "good value for the price": {
      "sentimentAnalysis": "Kablet vurderes som rimeligt prissat og pengene værd.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "1d8de031-94b6-451a-a087-2317fb44428b"
+     "key": "price_value",
+     "groupId": "b4c14a80-8d92-4322-abb6-f59924132bb3"
     },
-    "clear, transparent audio transmission": {
-     "sentimentAnalysis": "Kablet leverer meget god lyd og overfører det optiske signal uden hørbar kvalitetsforskel.",
-     "simpleTitle": "Klar og uforfalsket lydtransmission",
+    "flexible and easy to route": {
+     "sentimentAnalysis": "Kablet roses for at være smidigt, fleksibelt og nemt at placere.",
+     "simpleTitle": "Fleksibel og nem at føre",
      "bias": "positive",
-     "key": "cable-quality",
-     "groupId": "a851795f-b7b1-4fd5-9d83-9b3548f318db"
+     "key": "flexibility",
+     "groupId": "8c7035f9-f564-48a0-9ab6-3377bdaa1414"
+    },
+    "clear, satisfying optical sound": {
+     "sentimentAnalysis": "Kablet leverer meget god lyd, og det optiske signal vurderes som så transparent, at ingen mærkbar kvalitetsforskel opdages.",
+     "simpleTitle": "Klar og tilfredsstillende optisk lyd",
+     "bias": "positive",
+     "key": "sound_quality",
+     "groupId": "0b040dcd-cadd-4f18-bc71-095e18c999a1"
     }
    },
    "grouping": {
-    "ef4b12ff-8e2d-4185-8e20-4594773eee66": {
-     "title": "Funktion og kompatibilitet",
-     "id": "ef4b12ff-8e2d-4185-8e20-4594773eee66",
+    "bfe19c5f-738d-4ad9-b443-70808b2bc2cf": {
+     "title": "Funktionalitet",
+     "id": "bfe19c5f-738d-4ad9-b443-70808b2bc2cf",
      "references": [
       "c8f516d2-d573-499c-b2ec-ed1d93a049c9",
       "692a0e50-1ef8-4aad-b37e-6b6dc967c9ff",
@@ -432,38 +439,51 @@
       "d31f52c4-361a-42f7-a8e2-3e25ceab1ee0"
      ]
     },
-    "a851795f-b7b1-4fd5-9d83-9b3548f318db": {
-     "title": "Kabelkvalitet og fleksibilitet",
-     "id": "a851795f-b7b1-4fd5-9d83-9b3548f318db",
+    "53dcc72e-1734-4bae-9c6f-164bdb6c2cc3": {
+     "title": "Kabelkvalitet",
+     "id": "53dcc72e-1734-4bae-9c6f-164bdb6c2cc3",
      "references": [
       "25866ce7-806a-45b8-840e-6c2d063f5e97",
-      "7d9f8ca7-5a65-429c-a77f-3dc4e3d891b5",
-      "4186cc35-2701-41b3-8804-0ee824aa5adf",
       "1b0bb08d-a8d6-4434-983a-1f98dc402d7a",
       "697408c5-49a4-438c-b076-babf68c50a63",
-      "7b3d5608-be1f-4bcf-8ba9-fad9d608ba2f",
-      "d31f52c4-361a-42f7-a8e2-3e25ceab1ee0"
+      "dfb4f69f-f9ad-4077-b931-a758e90651d0"
      ]
     },
-    "1d8de031-94b6-451a-a087-2317fb44428b": {
+    "b4c14a80-8d92-4322-abb6-f59924132bb3": {
      "title": "Pris og værdi",
-     "id": "1d8de031-94b6-451a-a087-2317fb44428b",
+     "id": "b4c14a80-8d92-4322-abb6-f59924132bb3",
      "references": [
       "ddc1ea54-00de-4138-a01c-c89db5420cc6",
       "6003f3ff-9553-4846-95a4-05e4b881821a",
       "86d43065-9822-4c01-989d-40fb20caf70d"
      ]
+    },
+    "8c7035f9-f564-48a0-9ab6-3377bdaa1414": {
+     "title": "Fleksibilitet",
+     "id": "8c7035f9-f564-48a0-9ab6-3377bdaa1414",
+     "references": [
+      "7d9f8ca7-5a65-429c-a77f-3dc4e3d891b5",
+      "7b3d5608-be1f-4bcf-8ba9-fad9d608ba2f"
+     ]
+    },
+    "0b040dcd-cadd-4f18-bc71-095e18c999a1": {
+     "title": "Lydkvalitet",
+     "id": "0b040dcd-cadd-4f18-bc71-095e18c999a1",
+     "references": [
+      "697408c5-49a4-438c-b076-babf68c50a63",
+      "dfb4f69f-f9ad-4077-b931-a758e90651d0"
+     ]
     }
    },
-   "rating": 4.64,
-   "count": 50,
+   "rating": 4.61538461538462,
+   "count": 52,
    "reviewCount": 21,
    "distribution": {
     "1": 1,
     "2": 1,
-    "3": 2,
+    "3": 3,
     "4": 7,
-    "5": 39
+    "5": 40
    }
   },
   "brandName": "Essentials",

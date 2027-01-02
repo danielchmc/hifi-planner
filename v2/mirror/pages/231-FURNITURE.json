@@ -404,48 +404,42 @@
      ],
      "parentProductCode": "UNNU231V2",
      "reviews": {
-      "summary": "UNNU231V2 er et stilfuldt møbel i høj kvalitet med et varmt valnøddeudtryk, gennemtænkt kabelhåndtering og enkel montering. Møblet fungerer som det skal og får ros for kvaliteten, mens den høje pris, tidlige ridser i overfladen og vanskeligheden ved at justere en låge kritiseres. Samlet set gør det varme design og den solide konstruktion et stærkt indtryk, selv om holdbarhed og ventilation på lang sigt bør holdes øje med.",
+      "summary": "Et smukt udført møbel med varm valnøddeoverflade, et eksklusivt udtryk og gennemtænkt kabelhåndtering. Den solide kvalitet og enkle montering bliver rost, men den høje pris og bekymringer om overfladens holdbarhed trækker ned. Den fyldige, slagkraftige lyd giver en ekstra fordybende oplevelse.",
       "headlines": {
-       "solid, carefully considered construction": {
-        "sentimentAnalysis": "Anmeldelserne fremhæver den høje byggekvalitet og de gennemtænkte praktiske detaljer.",
-        "simpleTitle": "Solid og gennemtænkt konstruktion",
+       "premium quality and attractive walnut design": {
+        "sentimentAnalysis": "Møblet beskrives gentagne gange som flot, vellavet og af høj kvalitet med en markant dyb valnøddefinish.",
+        "simpleTitle": "Høj kvalitet og flot valnøddesign",
         "bias": "positive",
-        "key": "build-quality",
-        "groupId": "05cea4a9-55ba-4109-b732-d882e8ff413a"
+        "key": "quality_design",
+        "groupId": "ab8fcd96-2cce-436c-93de-8e7f4e1c2e48"
        },
-       "warm, attractive walnut design": {
-        "sentimentAnalysis": "Møblet roses for sit flotte udseende og dybbrune valnøddefinish.",
-        "simpleTitle": "Varmt og flot valnøddesign",
-        "bias": "positive",
-        "key": "design-appearance",
-        "groupId": "b51d6e87-1b3f-4a6b-9b81-999108c05199"
-       },
-       "high price for the quality level": {
-        "sentimentAnalysis": "Produktet opleves som dyrt, hvilket gør eventuelle kvalitets- eller justeringsproblemer mere skuffende.",
-        "simpleTitle": "Høj pris i forhold til kvaliteten",
+       "the premium price feels high": {
+        "sentimentAnalysis": "Den høje pris fremhæves gentagne gange som et minus, især sammen med hurtige ridser på overfladen og vanskelig justering af lågen.",
+        "simpleTitle": "Premiumprisen føles høj",
         "bias": "negative",
-        "key": "build-quality",
-        "groupId": "05cea4a9-55ba-4109-b732-d882e8ff413a"
+        "key": "price",
+        "groupId": "7680f7d7-79b3-4a53-b7c6-60b98d6a8f89"
        }
       },
       "grouping": {
-       "05cea4a9-55ba-4109-b732-d882e8ff413a": {
-        "title": "Byggekvalitet",
-        "id": "05cea4a9-55ba-4109-b732-d882e8ff413a",
+       "ab8fcd96-2cce-436c-93de-8e7f4e1c2e48": {
+        "title": "Byggekvalitet og design",
+        "id": "ab8fcd96-2cce-436c-93de-8e7f4e1c2e48",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
          "64212b35-ad13-45b2-a045-692e8b232d2a",
+         "3b65c311-26cd-4cf0-9d35-55009c22e9fd",
          "55b8cb19-7c7b-4a1f-8d78-95f647290ec8",
          "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
        },
-       "b51d6e87-1b3f-4a6b-9b81-999108c05199": {
-        "title": "Design og udseende",
-        "id": "b51d6e87-1b3f-4a6b-9b81-999108c05199",
+       "7680f7d7-79b3-4a53-b7c6-60b98d6a8f89": {
+        "title": "Pris",
+        "id": "7680f7d7-79b3-4a53-b7c6-60b98d6a8f89",
         "references": [
          "015c3688-a1aa-4b22-a383-f87aebbeee67",
          "64212b35-ad13-45b2-a045-692e8b232d2a",
-         "3b65c311-26cd-4cf0-9d35-55009c22e9fd"
+         "3a684452-d570-4cbd-a5f5-5852d90a6014"
         ]
        }
       },

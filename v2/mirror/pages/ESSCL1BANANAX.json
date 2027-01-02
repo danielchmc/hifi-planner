@@ -140,7 +140,7 @@
     "inventoryStatus": {
      "description": "Bestillingsvare. Forventet leveringstid 3-4 uger",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 17,
+     "numberOfStoresExperience": 15,
      "hideNotificationOption": true,
      "inventoryStatusType": "notInStockNonStockedItem"
     },
@@ -184,112 +184,151 @@
   "testGroups": [],
   "bundleRelations": [],
   "reviews": {
-   "summary": "Disse bananstik roses for at gøre højttalertilslutninger renere, hurtigere og nemmere at montere. Solid konstruktion, god pasform og pålidelig signaloverførsel giver en sikker og praktisk forbindelse til en god pris. Lyden beskrives generelt som klar og forbedret i passende anlæg, men enkelte oplever løse forbindelser, skrøbelige skruer eller næsten ingen hørbar forskel.",
+   "summary": "ESSCL1BANANAX-bananstikkene får stor ros for nem montering, sikre forbindelser, solid kvalitet og et pænt udseende. Stikkene gør højttalertilslutning og gentagen til- og frakobling langt nemmere, og de fleste oplever pålidelig funktion og god værdi for pengene. Enkelte anmeldelser nævner dog løs pasform, skrøbelige skruer, små kabelhuller eller kompatibilitetsproblemer, mens den hørbare forbedring er usikker for nogle.",
    "headlines": {
-    "easy installation and speaker connection": {
-     "sentimentAnalysis": "Brugerne beskriver konsekvent stikkene som nemme at montere, tilslutte og bruge, med hurtigere til- og frakobling end løse ledninger eller skrueterminaler.",
-     "simpleTitle": "Nem montering og højttalertilslutning",
+    "easy to install and use": {
+     "sentimentAnalysis": "Den ukomplicerede montering og nemme håndtering er blandt de mest fremhævede fordele.",
+     "simpleTitle": "Nem at montere og bruge",
      "bias": "positive",
      "key": "installation",
-     "groupId": "a7eac961-3212-4561-befa-f0ae885c559a"
+     "groupId": "45f4121d-4a8c-4dcd-8a11-4cdceb56b9c8"
     },
-    "secure, reliable fit": {
-     "sentimentAnalysis": "De fleste kommentarer roser den faste pasform, den solide kabelfastgørelse og den pålidelige kontakt uden løse forbindelser.",
-     "simpleTitle": "Sikker og pålidelig pasform",
+    "secure, reliable connections": {
+     "sentimentAnalysis": "De fleste brugere beskriver en fast pasform og en pålidelig højttalerforbindelse.",
+     "simpleTitle": "Sikre og pålidelige forbindelser",
      "bias": "positive",
-     "key": "fit_connection",
-     "groupId": "153c7abd-3169-441a-974d-6ee3b6879838"
+     "key": "connection",
+     "groupId": "08ab6a33-55ce-402a-b560-c74fc15012aa"
     },
-    "clearer, more enjoyable sound in compatible systems": {
-     "sentimentAnalysis": "Flere anmeldelser forbinder stikkene med forbedret, mere kraftfuld eller bedre overført lyd, især med gode forstærkere og anlæg.",
-     "simpleTitle": "Klarere og bedre lyd i kompatible anlæg",
+    "solid quality and attractive finish": {
+     "sentimentAnalysis": "Stikkene opfattes generelt som velbyggede, flotte og solide.",
+     "simpleTitle": "Solid kvalitet og flot finish",
      "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "35e1a1ad-a22f-423c-954c-1da7f07831bf"
+     "key": "quality",
+     "groupId": "c2b0469d-b98d-487c-8343-53b84cc20a0c"
     },
-    "some plugs fit too loosely or screws feel fragile": {
-     "sentimentAnalysis": "En mindre del oplever løs pasform, utilstrækkelig længde til et fast greb eller fastgørelsesskruer, der let knækker.",
-     "simpleTitle": "Nogle stik sidder for løst, eller skruerne virker skrøbelige",
+    "good value for the price": {
+     "sentimentAnalysis": "Pris og ydelse vurderes gentagne gange som velafbalancerede, og flere brugere kalder stikkene prisvenlige.",
+     "simpleTitle": "God værdi for pengene",
+     "bias": "positive",
+     "key": "value",
+     "groupId": "b46dfe99-5bc2-4d58-9331-90fbd26c162d"
+    },
+    "some fits are too loose or tight": {
+     "sentimentAnalysis": "Et mindretal oplever løs, for stram eller udstyrsafhængig pasform.",
+     "simpleTitle": "Nogle sidder for løst eller for stramt",
      "bias": "negative",
-     "key": "fit_connection",
-     "groupId": "153c7abd-3169-441a-974d-6ee3b6879838"
+     "key": "connection",
+     "groupId": "08ab6a33-55ce-402a-b560-c74fc15012aa"
+    },
+    "the plugs make speaker swapping easier": {
+     "sentimentAnalysis": "Bananstik værdsættes som et praktisk alternativ til løse kabelender og skrueterminaler.",
+     "simpleTitle": "Stikkene gør højttalerskift nemmere",
+     "bias": "positive",
+     "key": "installation",
+     "groupId": "45f4121d-4a8c-4dcd-8a11-4cdceb56b9c8"
     }
    },
    "grouping": {
-    "a7eac961-3212-4561-befa-f0ae885c559a": {
-     "title": "Montering og brug",
-     "id": "a7eac961-3212-4561-befa-f0ae885c559a",
+    "45f4121d-4a8c-4dcd-8a11-4cdceb56b9c8": {
+     "title": "Montering og håndtering",
+     "id": "45f4121d-4a8c-4dcd-8a11-4cdceb56b9c8",
      "references": [
       "ed2f843a-4192-415f-9696-63ac760013d3",
       "6b981536-b02f-40b8-a560-e2671ceadd4a",
       "b9c25b09-424d-466a-8115-5bc72e5ba787",
+      "22125c1d-1118-48fa-b603-86df67108bcc",
       "00812bac-2ec9-47d1-9566-67e3d6b892fb",
       "670c5fa1-4053-468c-aafc-5ed29dd89686",
-      "5a0c301c-1d00-4458-9fd0-9b42f7aea720",
+      "b290bba7-e943-473d-a260-04c5416b15be",
       "23bd4656-9e6b-42b0-80a5-3a5b7d92c5bb",
       "ea429dc8-8c4e-4db5-be40-fd59e991da2c",
       "f40c6a54-ba51-47f4-8f3d-9c9a59e09ee3",
+      "a8a7434a-28c6-4d70-819e-3baa7a84a8cf",
+      "a193e86f-7da3-4c84-94e5-902f88c5ee2a",
       "6fcb8a38-c16f-4e4c-9b04-f90df239fe3a",
       "e6b9578d-59a2-4f28-a70a-c62d6e1b3c1d",
       "240f94a4-79d4-400e-a203-2c8189ff85ce",
       "af96af03-6ba8-4f24-8cfd-659df2b6339d",
       "fc5f32f4-2ea9-4feb-bf45-0a1ebb32fa62",
+      "696b1049-7778-4388-8cae-25a08e7da354",
       "4280d2f4-facc-43ad-b7f3-5f1da2ff7ae6",
-      "a8a86c0b-33f6-417c-aa49-5b86d1f87ea1",
+      "a8c86c0b-33f6-417c-aa49-5b86d1f87ea1",
       "a8a7434a-28c6-4d70-819e-3baa7a84a8cf",
-      "a193e86f-7da3-4c84-94e5-902f88c5ee2a",
-      "7184e0ad-a1af-47a3-9579-a3ab12080e7d",
-      "4a193c6e-3519-4604-88ad-788da33a02c4"
+      "7184e0ad-a1af-47a3-9579-a3ab12080e7d"
      ]
     },
-    "153c7abd-3169-441a-974d-6ee3b6879838": {
-     "title": "Pasform og forbindelsessikkerhed",
-     "id": "153c7abd-3169-441a-974d-6ee3b6879838",
+    "c2b0469d-b98d-487c-8343-53b84cc20a0c": {
+     "title": "Byggekvalitet og design",
+     "id": "c2b0469d-b98d-487c-8343-53b84cc20a0c",
+     "references": [
+      "6b981536-b02f-40b8-a560-e2671ceadd4a",
+      "ab4b0ead-663f-4d1c-8ba0-1ea40444cb38",
+      "87606384-6893-477a-9890-ec753a38ed44",
+      "7a8ef8e4-9968-45d4-888e-d4eba9e01c6a",
+      "a869963b-3651-4b22-8882-98f95d97fcb7",
+      "0b3edba8-9de5-402d-9e27-090de72c725c",
+      "8a19df6a-e067-4b95-a051-8799c41a7f86",
+      "57c31df7-4df1-47fe-a08c-957c2c09694d",
+      "1acf534d-9d7d-4f01-b4ba-adc34454c976",
+      "1f8b66d2-de30-453f-afde-5c2d124286d6",
+      "d963e2a1-9eff-4858-8579-832e773c4831",
+      "b42a67ca-e1cd-48f1-990d-7baa29eeff4c",
+      "9054d906-3ee4-47eb-a2b0-6d6af16962cc",
+      "50a86df7-a98b-4aff-a3e6-d6ce305d73ed",
+      "61198a53-fc79-451f-83d7-df041959db43",
+      "7dd1307d-5bd4-45f5-a343-509a3c762351",
+      "788132bf-257b-4e06-9bba-224765ef9cac"
+     ]
+    },
+    "08ab6a33-55ce-402a-b560-c74fc15012aa": {
+     "title": "Forbindelse og pasform",
+     "id": "08ab6a33-55ce-402a-b560-c74fc15012aa",
      "references": [
       "a372146a-628e-4100-84f0-0a5221d8ad59",
       "b557c238-6011-4562-892e-517882a005cf",
       "32499436-4c5c-4054-8b04-340da701999e",
       "2cee3ede-6b64-4b98-a535-187bb1bea1c5",
-      "0b3edba8-9de5-402d-9e27-090de72c725c",
       "43c3f85e-c380-4de7-9045-f121f73a37c9",
-      "d9f36dea-5979-4184-8288-29c41f006a0c",
-      "3be7a811-b9da-4e87-9b46-ece270c2d0f0",
+      "4a193c6e-3519-4604-88ad-788da33a02c4",
       "d9b3ed9d-d525-482f-bcbe-eb7e404306cc",
       "91dd918a-2880-4b87-9dd6-a35e2f7c02e1",
-      "4a193c6e-3519-4604-88ad-788da33a02c4",
       "14eedcbd-e76b-4a81-94a5-42903375061f",
       "94025b59-030c-4d61-832d-578ec1f4fee7",
-      "2dfe4554-c4f7-48db-ac50-da8f5283b8d6",
-      "e4c84fbe-d6f3-4ea5-9888-4b56a795041f",
+      "d651b74a-cde7-4a5b-b194-f2ac0dfd3616",
       "5c029c93-145a-4c58-9f38-3db70839135c",
       "b127ae64-8c61-441b-8068-5e70b056eb76",
-      "d651b74a-cde7-4a5b-b194-f2ac0dfd3616"
+      "e4c84fbe-d6f3-4ea5-9888-4b56a795041f",
+      "accc0c36-7593-4ad9-8322-43d65475f087"
      ]
     },
-    "35e1a1ad-a22f-423c-954c-1da7f07831bf": {
-     "title": "Lydkvalitet",
-     "id": "35e1a1ad-a22f-423c-954c-1da7f07831bf",
+    "b46dfe99-5bc2-4d58-9331-90fbd26c162d": {
+     "title": "Pris og værdi",
+     "id": "b46dfe99-5bc2-4d58-9331-90fbd26c162d",
      "references": [
-      "7ca180a4-30f4-4f7c-8d03-1eb104051f48",
-      "b9c25b09-424d-466a-8115-5bc72e5ba787",
-      "0c598925-511f-475a-99a2-913b802393fc",
-      "2cee3ede-6b64-4b98-a535-187bb1bea1c5",
-      "8f1d4b3a-e4ae-43c6-80b1-fb6b394e9026",
-      "2c40c0e2-e3a0-4c8f-811c-77030d97948d",
-      "50a86df7-a98b-4aff-a3e6-d6ce305d73ed",
-      "ba14590b-df52-4490-bd26-49058c84f9f2"
+      "5a0c301c-1d00-4458-9fd0-9b42f7aea720",
+      "32499436-4c5c-4054-8b04-340da701999e",
+      "9c458966-67a3-4a6d-a6a2-fc27a887f7bf",
+      "20426c5b-0121-424e-869b-f2c6723e80c5",
+      "46a06874-73e2-4b3e-8fb6-3367e8500c78",
+      "fac060e7-b2ac-49ad-bd21-0b3b734395e2",
+      "d4d52d17-1c28-4b0a-8209-f1202945e690",
+      "1f8b66d2-de30-453f-afde-5c2d124286d6",
+      "6e70d6ab-95dd-4f5e-a2e5-666c675f254b",
+      "86113944-996d-45e1-8120-a33146bea097",
+      "7dd1307d-5bd4-45f5-a343-509a3c762351"
      ]
     }
    },
-   "rating": 4.75961538461538,
-   "count": 520,
+   "rating": 4.76007677543186,
+   "count": 521,
    "reviewCount": 164,
    "distribution": {
     "1": 4,
     "2": 5,
     "3": 13,
     "4": 68,
-    "5": 430
+    "5": 431
    }
   },
   "brandName": "Essentials",

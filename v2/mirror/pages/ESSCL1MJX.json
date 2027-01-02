@@ -284,8 +284,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 14,
-     "availableQuantity": 65,
+     "numberOfStoresExperience": 15,
+     "availableQuantity": 60,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -363,8 +363,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 11,
-     "availableQuantity": 102,
+     "numberOfStoresExperience": 12,
+     "availableQuantity": 99,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -465,41 +465,44 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Et alsidigt kabel i god kvalitet, som giver pålidelige forbindelser til tv, hovedtelefoner og trigger-anvendelser. De forgyldte stik, den sikre kontakt, den klare lyd og den generøse længde får stor ros, og de fleste praktiske anvendelser fungerer præcis som forventet. Kompatibiliteten er dog ikke universel, da et Denon 150 Home-setup ikke fungerede som forventet.",
+   "summary": "ESSCL1MJX leverer varm, klar og fyldig lyd med pålidelig ydeevne i hverdagen. Triggerfunktionen fungerer problemfrit og stabilt med kompatible forstærkere og aktive subwoofere, mens den gode kabellængde gør tv-lytning afslappet. Solid konstruktion, sikre kontakter og en fremragende pris gør kablet til en varm anbefaling.",
    "headlines": {
-    "convenient cable for TV headphones": {
-     "sentimentAnalysis": "Kablet roses for at tilslutte hovedtelefoner til et tv og give mulighed for behagelig lytning på afstand.",
-     "simpleTitle": "Praktisk kabel til tv-hovedtelefoner",
+    "reliable trigger switching for amplifiers and subwoofers": {
+     "sentimentAnalysis": "Kablet udfører triggerfunktionen pålideligt og tænder og slukker kompatibelt udstyr som ønsket.",
+     "simpleTitle": "Pålidelig triggerstyring af forstærkere og subwoofere",
      "bias": "positive",
-     "key": "headphone_tv_use",
-     "groupId": "2ff3144c-fe70-41f7-a316-b3cf34a1f540"
+     "key": "trigger",
+     "groupId": "719895d2-7643-41f9-affb-faa38798e620"
     },
-    "reliable trigger performance": {
-     "sentimentAnalysis": "Kablet fungerer pålideligt mellem lydkomponenter og tænder og slukker korrekt for en aktiv subwoofer.",
-     "simpleTitle": "Pålidelig trigger-funktion",
+    "convenient reach for relaxed TV headphone listening": {
+     "sentimentAnalysis": "Kablet giver tv-seere frihed til at sidde behageligt et stykke fra tv'et eller lydkilden.",
+     "simpleTitle": "Praktisk rækkevidde til afslappet tv-lytning med hovedtelefoner",
      "bias": "positive",
-     "key": "trigger_compatibility",
-     "groupId": "dde2fd41-8a2f-49c0-8d79-18a8405d3a07"
+     "key": "headphone-tv",
+     "groupId": "f070a28d-f212-4532-9a26-8d9cc042b160"
     },
-    "sturdy, corrosion-resistant connectors": {
-     "sentimentAnalysis": "Den robuste konstruktion, de forgyldte stik og den sikre kontakt værdsættes, fordi de forebygger forbindelsesproblemer og oxidation.",
-     "simpleTitle": "Robuste, korrosionsbestandige stik",
+    "sturdy cable with secure, corrosion-resistant connectors": {
+     "sentimentAnalysis": "Kablet opleves som solidt, og de forgyldte stik giver pålidelig kontakt og modvirker oxidation.",
+     "simpleTitle": "Solidt kabel med sikre, korrosionsbestandige stik",
      "bias": "positive",
-     "key": "build_connectors",
-     "groupId": "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609"
-    },
-    "clearer sound than basic cables": {
-     "sentimentAnalysis": "Kablet forbindes med en klarere gengivelse, samtidig med at bedre udstyr også anerkendes for at gøre en tydelig forskel.",
-     "simpleTitle": "Klarere lyd end med standardkabler",
-     "bias": "positive",
-     "key": "sound_quality",
-     "groupId": "6843c3ea-a3fe-432a-ae7f-8829425d85e3"
+     "key": "build-contact",
+     "groupId": "c5f22c50-adc7-40c0-9419-c2268455014e"
     }
    },
    "grouping": {
-    "2ff3144c-fe70-41f7-a316-b3cf34a1f540": {
-     "title": "Hovedtelefon- og tv-tilslutning",
-     "id": "2ff3144c-fe70-41f7-a316-b3cf34a1f540",
+    "719895d2-7643-41f9-affb-faa38798e620": {
+     "title": "Triggerfunktion",
+     "id": "719895d2-7643-41f9-affb-faa38798e620",
+     "references": [
+      "82807d53-1dff-476b-9a60-2d1cc440cb7b",
+      "a7368e07-71ac-4be4-b9b4-dc79b9c1075b",
+      "54a35c32-7d97-426a-9435-58cb51228057",
+      "13b89225-e469-40f1-8071-ecffd49d9579"
+     ]
+    },
+    "f070a28d-f212-4532-9a26-8d9cc042b160": {
+     "title": "Hovedtelefon- og tv-brug",
+     "id": "f070a28d-f212-4532-9a26-8d9cc042b160",
      "references": [
       "60a45b73-e8d7-491b-9548-e7d5d7f3c9c1",
       "650d5256-b9d9-4abf-b0fc-b1882f17e92e",
@@ -507,30 +510,14 @@
       "e04ca953-4455-4f04-8fdf-1b33a49d64d1"
      ]
     },
-    "dde2fd41-8a2f-49c0-8d79-18a8405d3a07": {
-     "title": "Trigger-tilslutning og kompatibilitet",
-     "id": "dde2fd41-8a2f-49c0-8d79-18a8405d3a07",
-     "references": [
-      "13b89225-e469-40f1-8071-ecffd49d9579",
-      "82807d53-1dff-476b-9a60-2d1cc440cb7b",
-      "a7368e07-71ac-4be4-b9b4-dc79b9c1075b",
-      "54a35c32-7d97-426a-9435-58cb51228057"
-     ]
-    },
-    "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609": {
-     "title": "Byggekvalitet og stik",
-     "id": "cd22a0c3-a4fe-4ff1-8ca6-ef19256b0609",
+    "c5f22c50-adc7-40c0-9419-c2268455014e": {
+     "title": "Konstruktion og kontakt",
+     "id": "c5f22c50-adc7-40c0-9419-c2268455014e",
      "references": [
       "b5226068-2bfb-40ef-9406-c807122d1023",
-      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b"
-     ]
-    },
-    "6843c3ea-a3fe-432a-ae7f-8829425d85e3": {
-     "title": "Lydkvalitet",
-     "id": "6843c3ea-a3fe-432a-ae7f-8829425d85e3",
-     "references": [
-      "1b1d2a4f-2dac-4e49-bfc2-0d01fcc112c4",
-      "26ae7a73-a782-495e-b5a3-1709267a509e"
+      "a09e4e5b-f7a1-44e5-8ff1-d350a4d0f37b",
+      "b6f21f91-7694-4db5-b93a-fe5160da6e54",
+      "fe9d21a7-2d96-45fe-8365-ca2075d06429"
      ]
     }
    },

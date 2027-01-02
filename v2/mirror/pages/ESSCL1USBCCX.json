@@ -18,7 +18,7 @@
   "gallery": [
    "5938d90c-f529-440c-9a0a-a995cf43fa0e"
   ],
-  "avail": "OutOfStock"
+  "avail": "InStock"
  },
  "product": {
   "id": 243000,
@@ -153,11 +153,12 @@
      "productCode": "ESSCL1USBCC100"
     },
     "inventoryStatus": {
-     "description": "Forventes på lager tirsdag den 05. januar",
-     "deliveryDate": "2027-01-05T00:00:00Z",
+     "inStock": true,
+     "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 20,
-     "inventoryStatusType": "notInStockAtpDate"
+     "numberOfStoresExperience": 19,
+     "availableQuantity": 1033,
+     "inventoryStatusType": "warehouseInStock"
     },
     "images": [
      {
@@ -253,7 +254,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 22,
-     "availableQuantity": 352,
+     "availableQuantity": 348,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -293,20 +294,20 @@
   "variantNavigationType": "sizeSelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1USBCCX roses bredt som et robust kabel med solid konstruktion, fremragende værdi på lang sigt og en imponerende 25 års garanti. Flere anmeldelser beskriver pålidelig ydeevne i hverdagen og stærk forarbejdning. En anmeldelse rejser dog alvorlig tvivl om musikoverførsel, så den tilsigtede anvendelse bør undersøges grundigt før køb.",
+   "summary": "Et robust og solidt fremstillet USB-C-kabel roses for pålidelig konstruktion, lang holdbarhed og et stærkt forhold mellem pris og kvalitet. Den 25-årige garanti og lokal support giver ekstra tryghed. Kompatibiliteten lever ikke op til alle forventninger, og især musikoverførsel møder tydelig kritik.",
    "headlines": {
     "solid and durable construction": {
-     "sentimentAnalysis": "Kablet beskrives gentagne gange som solidt, robust og bygget til langvarig brug.",
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som robust, solidt og bygget til at holde.",
      "simpleTitle": "Solid og holdbar konstruktion",
      "bias": "positive",
      "key": "durability",
-     "groupId": "83d65371-9318-47aa-84b7-06adc1d9d324"
+     "groupId": "71c660bf-2529-4ff4-b24f-2a8492abee8c"
     }
    },
    "grouping": {
-    "83d65371-9318-47aa-84b7-06adc1d9d324": {
+    "71c660bf-2529-4ff4-b24f-2a8492abee8c": {
      "title": "Holdbarhed",
-     "id": "83d65371-9318-47aa-84b7-06adc1d9d324",
+     "id": "71c660bf-2529-4ff4-b24f-2a8492abee8c",
      "references": [
       "5fa5ecb9-b5c2-411a-a850-01a27a3d07a6",
       "5e6fa591-f71a-4ecb-8646-c0bf59b4a00b",
@@ -314,15 +315,15 @@
      ]
     }
    },
-   "rating": 4.75,
-   "count": 32,
+   "rating": 4.75757575757576,
+   "count": 33,
    "reviewCount": 8,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 28
+    "5": 29
    }
   },
   "brandName": "Essentials",

@@ -144,8 +144,8 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 523,
+     "numberOfStoresExperience": 22,
+     "availableQuantity": 509,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -167,41 +167,48 @@
   "variantNavigationType": "dropDown",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Dette Y-kabel er en pålidelig og velsiddende subwoofer-splitter, der leverer den forventede ydeevne og generelt giver god værdi for pengene. Tilslutningerne sidder sikkert, og lyden forbliver klar og stort set uændret, selv om kablet virker lidt tyndt, og de stramme stik kan være svære at tage ud. Samlet giver kablet en varm, punchy og omsluttende systemforbindelse med imponerende praktisk anvendelighed til en rimelig pris.",
+   "summary": "Dette Y-splitterkabel udfører pålideligt sin funktion ved tilslutning af subwoofere og tilbyder nem installation samt en gennemgående god pasform. Byggekvaliteten opfattes generelt som solid, selv om kablet for nogle virker lidt tyndt, og de stramme stik kan være svære at tage ud. Kablet leverer et klart, fyldigt signal og god værdi samlet set, selv om én anmeldelse finder prisen lidt høj.",
    "headlines": {
-    "works reliably for subwoofer connections": {
-     "sentimentAnalysis": "Kablet udfører konsekvent sin tilsigtede funktion som subwoofer-splitter og passer til det beskrevne anvendelsesområde.",
-     "simpleTitle": "Fungerer pålideligt til subwoofer-tilslutninger",
+    "reliable subwoofer connection": {
+     "sentimentAnalysis": "Kablet fungerer konsekvent som tilsigtet til subwoofer- og dobbeltindgange.",
+     "simpleTitle": "Pålidelig subwooferforbindelse",
      "bias": "positive",
-     "key": "functionality",
-     "groupId": "eaa926db-cc11-4c84-92c4-3ca3dc31cb1e"
+     "key": "funktionalitet",
+     "groupId": "b7ae538e-d26e-474b-9d2c-2a436a3f17e3"
     },
     "secure, well-fitting connections": {
-     "sentimentAnalysis": "Tilslutningerne roses for sikkert greb, solid fornemmelse og præcis pasform.",
-     "simpleTitle": "Sikre tilslutninger med god pasform",
+     "sentimentAnalysis": "Anmeldelserne roser de stramme, solide stik og den præcise pasform.",
+     "simpleTitle": "Sikre forbindelser med god pasform",
      "bias": "positive",
-     "key": "build",
-     "groupId": "ebb0a9f8-d0f0-4a2d-86cf-c3cedba8b1bc"
+     "key": "rakenne",
+     "groupId": "97585d46-0bda-496a-a645-0185caf284f8"
     },
-    "clear sound with virtually no audible change": {
-     "sentimentAnalysis": "Kablet bevarer kildelyden og leverer et klart resultat uden mærkbar målt eller oplevet forringelse.",
-     "simpleTitle": "Klar lyd uden praktisk hørbar ændring",
+    "thin cable construction": {
+     "sentimentAnalysis": "Kablet opfattes som lidt tyndt, og de stramme stik kan være svære at tage ud.",
+     "simpleTitle": "Tynd kabelkonstruktion",
+     "bias": "negative",
+     "key": "rakenne",
+     "groupId": "97585d46-0bda-496a-a645-0185caf284f8"
+    },
+    "clear signal quality": {
+     "sentimentAnalysis": "Kablet bevarer et klart signal med næsten ingen målbar lydændring.",
+     "simpleTitle": "Klar signalkvalitet",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "11aad3a1-9806-4ec7-b955-8309910b3612"
+     "key": "geluidskwaliteit",
+     "groupId": "5bc6d9ad-70aa-4261-bf1f-f0ac24868b36"
     },
-    "good value for the price": {
-     "sentimentAnalysis": "Kablet vurderes som billigt eller rimeligt prissat i forhold til kvalitet og ydeevne.",
+    "good value for money": {
+     "sentimentAnalysis": "Flere anmeldelser beskriver kablet som billigt eller med stærk ydeevne i forhold til prisen.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "f88b807e-529f-40e8-9790-5d490eda325c"
+     "key": "prijs",
+     "groupId": "416290fb-436b-48fe-af09-0315746f11d0"
     }
    },
    "grouping": {
-    "eaa926db-cc11-4c84-92c4-3ca3dc31cb1e": {
-     "title": "Funktionalitet og kompatibilitet",
-     "id": "eaa926db-cc11-4c84-92c4-3ca3dc31cb1e",
+    "b7ae538e-d26e-474b-9d2c-2a436a3f17e3": {
+     "title": "Funktionalitet",
+     "id": "b7ae538e-d26e-474b-9d2c-2a436a3f17e3",
      "references": [
       "76f88094-6e88-4589-a338-afb798326fd0",
       "4fff7215-5587-4283-936e-0d3cfa0b6bf0",
@@ -214,27 +221,28 @@
       "b151bd79-f20a-48a6-bc71-c02bf951657e"
      ]
     },
-    "ebb0a9f8-d0f0-4a2d-86cf-c3cedba8b1bc": {
-     "title": "Konstruktion og tilslutninger",
-     "id": "ebb0a9f8-d0f0-4a2d-86cf-c3cedba8b1bc",
+    "97585d46-0bda-496a-a645-0185caf284f8": {
+     "title": "Konstruktion og pasform",
+     "id": "97585d46-0bda-496a-a645-0185caf284f8",
      "references": [
       "44020879-5391-4710-b9b0-6419fcf0eda8",
       "c238ca86-fb7c-44e9-b4d9-8793ff11753d",
+      "2f71cb28-b276-45ef-bb55-9eb586e6c1bf",
       "69cdad50-60bb-48dc-aecf-23f3355942fc"
      ]
     },
-    "f88b807e-529f-40e8-9790-5d490eda325c": {
+    "416290fb-436b-48fe-af09-0315746f11d0": {
      "title": "Pris og værdi",
-     "id": "f88b807e-529f-40e8-9790-5d490eda325c",
+     "id": "416290fb-436b-48fe-af09-0315746f11d0",
      "references": [
       "c238ca86-fb7c-44e9-b4d9-8793ff11753d",
       "6e5fcf3e-0fb9-4a47-afde-48a5ef69e2b9",
       "fd583d07-bb83-4651-a3fe-c512fb96bf5c"
      ]
     },
-    "11aad3a1-9806-4ec7-b955-8309910b3612": {
+    "5bc6d9ad-70aa-4261-bf1f-f0ac24868b36": {
      "title": "Lydkvalitet",
-     "id": "11aad3a1-9806-4ec7-b955-8309910b3612",
+     "id": "5bc6d9ad-70aa-4261-bf1f-f0ac24868b36",
      "references": [
       "44020879-5391-4710-b9b0-6419fcf0eda8",
       "69cdad50-60bb-48dc-aecf-23f3355942fc"

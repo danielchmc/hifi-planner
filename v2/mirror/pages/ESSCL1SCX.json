@@ -165,7 +165,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 27,
-     "availableQuantity": 20389,
+     "availableQuantity": 19831,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -213,42 +213,50 @@
   "variantNavigationType": "meterQuantitySelector",
   "displayBookDemo": true,
   "reviews": {
-   "summary": "ESSCL1SCX er et robust højttalerkabel med god værdi for pengene, som leverer ren, dynamisk og slagkraftig lyd til mange anlæg. Den solide konstruktion virker pålidelig, men den kraftige isolering gør kablet mærkbart stift og til tider svært at føre eller afisolere. Samlet set giver ESSCL1SCX en varm, detaljeret og medrivende gengivelse til en fornuftig pris, især ved kortere installationer.",
+   "summary": "ESSCL1SCX betragtes generelt som et solidt og prisvenligt højttalerkabel, der leverer ren, overbevisende og ofte behageligt detaljeret lyd. Den kraftige konstruktion virker tillidsvækkende, mens den gennemgående ulempe er en betydelig stivhed, som kan gøre føring rundt om hjørner og bag udstyr besværlig. Samlet set leverer kablet dynamisk, fyldig og pålidelig ydelse til prisbevidste installationer, især over korte afstande.",
    "headlines": {
-    "very stiff and difficult to route": {
-     "sentimentAnalysis": "Det tykke kabel kritiseres gentagne gange for at være stift, svært at bøje rundt om hjørner og besværligt at samle, selv om stivheden kan være nyttig i enkelte installationer.",
-     "simpleTitle": "Meget stift og svært at føre",
+    "stiff and difficult to route": {
+     "sentimentAnalysis": "Den stive isolering er den tydeligste kritik, fordi den gør skarpe bøjninger, kabelstyring og skjult føring vanskeligere.",
+     "simpleTitle": "Stift og svært at føre",
      "bias": "negative",
-     "key": "stiffness",
-     "groupId": "2754d3d1-27c1-4059-bdac-dfa3d934f92c"
+     "key": "flexibility",
+     "groupId": "5bb4465c-3830-4818-b383-e69d573efc03"
     },
-    "solid construction and dependable performance": {
-     "sentimentAnalysis": "Anmeldelserne beskriver ren lyd af god kvalitet med solid signaloverførsel, dynamik og bas, mens nogle oplever diskanten som blødere eller mindre klar.",
-     "simpleTitle": "Solid konstruktion og pålidelig ydeevne",
-     "bias": "positive",
-     "key": "sound",
-     "groupId": "9845efdb-da27-418b-bf08-0e9cddb91930"
-    },
-    "good value for the money": {
-     "sentimentAnalysis": "Anmeldelserne fremstiller konsekvent kablet som et prisvenligt og fornuftigt valg, der især fungerer godt i mindre eller kortere anlæg.",
+    "good value for money": {
+     "sentimentAnalysis": "Kablet beskrives gentagne gange som prisvenligt, fornuftigt og velegnet til prisbevidste anlæg og korte afstande.",
      "simpleTitle": "God værdi for pengene",
      "bias": "positive",
      "key": "value",
-     "groupId": "f235d46f-2d0d-45b6-ac23-1b0e86986a96"
+     "groupId": "e40621d5-055e-4492-9c71-e535be51ea34"
     },
-    "straightforward installation and connection": {
-     "sentimentAnalysis": "Flere anmeldelser oplever kablet som nemt at tilslutte, sikkert i terminalerne og praktisk at installere, trods lejlighedsvis usikkerhed om forberedelse eller kanalidentifikation.",
-     "simpleTitle": "Nem installation og tilslutning",
+    "clean, detailed and dynamic sound": {
+     "sentimentAnalysis": "Anmeldelserne beskriver ren, detaljeret og dynamisk gengivelse med god musikoverførsel og kraftig bas.",
+     "simpleTitle": "Ren, detaljeret og dynamisk lyd",
      "bias": "positive",
-     "key": "installation",
-     "groupId": "1a0db30e-03ae-42f9-ba0b-7de2cdbdb7e3"
+     "key": "sound",
+     "groupId": "3c4cc9b1-440d-4172-abfe-cd8061ff53bf"
+    },
+    "robust construction": {
+     "sentimentAnalysis": "Anmeldelserne roser kablet som tykt, solidt og robust nok til almindelige højttalerinstallationer.",
+     "simpleTitle": "Robust konstruktion",
+     "bias": "positive",
+     "key": "build",
+     "groupId": "4997bf82-b216-4ac8-a0e0-36838d9385bd"
+    },
+    "smooths bright or harsh speakers": {
+     "sentimentAnalysis": "Flere anmeldelser forbinder kablet med en blødere og mere afslappet gengivelse af mellemtone og diskant, som kan dæmpe for lyse højttalere.",
+     "simpleTitle": "Gør lyse eller skarpe højttalere blødere",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "3c4cc9b1-440d-4172-abfe-cd8061ff53bf"
     }
    },
    "grouping": {
-    "2754d3d1-27c1-4059-bdac-dfa3d934f92c": {
-     "title": "Fleksibilitet og stivhed",
-     "id": "2754d3d1-27c1-4059-bdac-dfa3d934f92c",
+    "5bb4465c-3830-4818-b383-e69d573efc03": {
+     "title": "Fleksibilitet",
+     "id": "5bb4465c-3830-4818-b383-e69d573efc03",
      "references": [
+      "e1d6c554-7346-433c-b1cf-cf318b62620a",
       "39a1baad-9c2e-4e56-a47a-fde15cdfc03e",
       "4051410f-2d57-492f-883e-229733799206",
       "8c5b8156-a8a7-4106-aa05-7345c4bc33f3",
@@ -270,65 +278,70 @@
       "d36767e1-af89-418b-b7ca-a8beb52352eb"
      ]
     },
-    "9845efdb-da27-418b-bf08-0e9cddb91930": {
+    "3c4cc9b1-440d-4172-abfe-cd8061ff53bf": {
      "title": "Lydkvalitet",
-     "id": "9845efdb-da27-418b-bf08-0e9cddb91930",
+     "id": "3c4cc9b1-440d-4172-abfe-cd8061ff53bf",
      "references": [
+      "2c9b1614-381e-4c4b-b865-5cec8e0e5295",
       "2cb513a6-72a9-4216-9b23-80a8c8804c48",
       "4051410f-2d57-492f-883e-229733799206",
       "9f269db5-d920-411b-adac-aeda521b58ce",
       "17674dff-a984-46ff-9d1c-9baf5363892f",
       "ebcb01e6-2b59-441f-ae45-b75a00a53de8",
       "1fa77712-7ad5-4459-b9eb-89d697c3cbd5",
-      "534e2cfc-cc1c-4e9d-b3b7-4e31c7fa31a8",
       "63f634f7-8415-44d7-a58a-7eaa41351c94",
+      "534e2cfc-cc1c-4e9d-b3b7-4e31c7fa31a8",
+      "ce96b6e4-5c89-4b98-9764-fa0b779e2ba2",
       "bae06932-4828-49f4-b724-269113ca288a",
       "4ff6b7b2-4d94-451b-b0f6-c50f10f53890",
       "f1bbdfd1-1f20-4276-b21f-1234fa47cbb1",
-      "ce96b6e4-5c89-4b98-9764-fa0b779e2ba2"
+      "7197e466-c012-4470-8057-d7fa7637a63e"
      ]
     },
-    "1a0db30e-03ae-42f9-ba0b-7de2cdbdb7e3": {
-     "title": "Installation og håndtering",
-     "id": "1a0db30e-03ae-42f9-ba0b-7de2cdbdb7e3",
-     "references": [
-      "3c6891f6-f7f8-485f-b412-a05d32e2c4fc",
-      "950f9b09-b93a-466e-9427-7c7659c3fac1",
-      "da4f0a68-c308-4a0c-b93b-3c1aecf4051a",
-      "a6a4f754-7fca-47f9-a53e-3796fdee1921",
-      "55c2c054-c618-4981-9038-d613da492a9d",
-      "7b664167-fafd-4b22-b6f2-5ba38ff2b44b",
-      "d35c3102-35ff-4573-8750-caedfe44036c",
-      "dc3e17b2-82a5-4f7f-8cda-bb343fd54a8f",
-      "8e3550bd-95fe-470a-87f4-381f0fae5a15",
-      "8c4b5dc2-60c0-441c-bfc2-cf59890fa75e"
-     ]
-    },
-    "f235d46f-2d0d-45b6-ac23-1b0e86986a96": {
-     "title": "Pris og værdi",
-     "id": "f235d46f-2d0d-45b6-ac23-1b0e86986a96",
+    "e40621d5-055e-4492-9c71-e535be51ea34": {
+     "title": "Værdi for pengene",
+     "id": "e40621d5-055e-4492-9c71-e535be51ea34",
      "references": [
       "08ef12c5-ef0b-4bda-b881-9ec5163568a0",
       "17674dff-a984-46ff-9d1c-9baf5363892f",
       "179d0e7f-0891-4c71-bf79-0b7a4737be66",
       "cb099466-a429-4c0f-90b8-e1fec3c464da",
       "2bc690eb-ffdb-44ef-bc7a-a6ecc5ace9cb",
-      "028b43d4-fc0f-4be0-975f-87b6a3aef57a",
-      "3d42f6ce-1796-4283-8ffd-11767057631f",
+      "ce96b6e4-5c89-4b98-9764-fa0b779e2ba2",
       "06e9ce1f-7d59-4415-b2fe-778af875a72c",
-      "437e1357-1617-478d-a70b-085e218b3492"
+      "437e1357-1617-478d-a70b-085e218b3492",
+      "3d42f6ce-1796-4283-8ffd-11767057631f",
+      "028b43d4-fc0f-4be0-975f-87b6a3aef57a",
+      "f1bbdfd1-1f20-4276-b21f-1234fa47cbb1"
+     ]
+    },
+    "4997bf82-b216-4ac8-a0e0-36838d9385bd": {
+     "title": "Byggekvalitet",
+     "id": "4997bf82-b216-4ac8-a0e0-36838d9385bd",
+     "references": [
+      "2fbc0587-dab7-472c-96da-4acea7c0189b",
+      "4051410f-2d57-492f-883e-229733799206",
+      "3de83d7b-889c-4247-8e57-759af8a1b62f",
+      "9b1f7878-1497-484e-8f16-052762bbca40",
+      "858366b9-89c2-495f-aeb6-c7dced7cefae",
+      "179da522-ec2b-4975-8f32-64ca5de60fe2",
+      "91b63d85-0510-4e97-b04c-30d2305d04c7",
+      "534e2cfc-cc1c-4e9d-b3b7-4e31c7fa31a8",
+      "9b19ecc6-a4cc-467d-8f0e-7dba1034453b",
+      "84f602db-a262-43eb-989d-f18a9c00c137",
+      "d36767e1-af89-418b-b7ca-a8beb52352eb"
      ]
     }
    },
-   "rating": 4.60755813953488,
-   "count": 344,
-   "reviewCount": 102,
+   "rating": 4.60057471264368,
+   "count": 348,
+   "reviewCount": 103,
    "distribution": {
     "1": 1,
     "2": 5,
-    "3": 25,
-    "4": 66,
-    "5": 247
+    "3": 26,
+    "4": 68,
+    "5": 248
    }
   },
   "brandName": "Essentials",
