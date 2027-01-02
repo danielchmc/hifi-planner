@@ -157,7 +157,7 @@
      "inStock": true,
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 3,
+     "numberOfStoresExperience": 2,
      "availableQuantity": 8,
      "inventoryStatusType": "warehouseInStock"
     },
@@ -195,54 +195,46 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DL110X roses bredt for sin musikalske og raffinerede lyd med et åbent, klart, rummeligt og behageligt analogt udtryk. Kompatibilitet med tungere tonearme er en tilbagevendende styrke, mens professionel montering og hjælpsom service skaber ekstra tryghed. Den fremragende værdi for pengene og den høje tilfredshed gør denne klassiske pickup særligt attraktiv.",
+   "summary": "DL110X leverer en varm, åben og meget musikalsk lyd med sprød diskant, god dybde, fin opløsning og overbevisende rumfornemmelse. Pickuppen fungerer godt med mange pladespillere og tonearme, også tungere arme, og har praktisk kompatibilitet med MM-phono-forforstærkere. Den fremragende værdi for pengene, hjælpen med installationen og den venlige service gør DL110X til et stærkt valg til en medrivende analog lytteoplevelse.",
    "headlines": {
-    "helpful installation and customer service": {
-     "sentimentAnalysis": "Anmeldelserne fremhæver professionel montering, gode råd og konsekvent fremragende kundeservice.",
-     "simpleTitle": "Hjælpsom montering og kundeservice",
+    "deep, open and detailed sound": {
+     "sentimentAnalysis": "Anmeldelserne fremhæver ekstra dybde, åbne mellemtoner, sprød diskant, neutral balance, opløsning og rumfornemmelse.",
+     "simpleTitle": "Dyb, åben og detaljeret lyd",
      "bias": "positive",
-     "key": "installation-service",
-     "groupId": "84d19f8e-2b88-4d04-8c9d-2553a744a81b"
+     "key": "sound_deep_open",
+     "groupId": "8fc96cae-0155-4534-ba3a-d3fb3c654fd9"
     },
-    "open, crisp and spacious sound": {
-     "sentimentAnalysis": "Anmeldelserne roser mere dybde, åbent mellemtoneområde, klar diskant, opløsning og rummelighed.",
-     "simpleTitle": "Åben, klar og rummelig lyd",
+    "helpful and professional service": {
+     "sentimentAnalysis": "Flere anmeldelser fremhæver kyndig installation, god rådgivning, venligt personale og fremragende kundeservice.",
+     "simpleTitle": "Hjælpsom og professionel service",
      "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2b5cea58-baed-44ae-b6f0-6999853b2c73"
+     "key": "service_helpful",
+     "groupId": "a2e05a93-396c-4d55-839b-22bc7872549e"
     },
-    "natural, pleasantly analogue presentation": {
-     "sentimentAnalysis": "Lyden beskrives som neutral, musikalsk, behagelig og fint analog med stærk musikalitet.",
-     "simpleTitle": "Naturlig og behageligt analog gengivelse",
-     "bias": "positive",
-     "key": "sound-quality",
-     "groupId": "2b5cea58-baed-44ae-b6f0-6999853b2c73"
-    },
-    "excellent value for money": {
-     "sentimentAnalysis": "Flere anmeldelser beskriver systemet som prisvenligt, stærkt anbefalelsesværdigt og usædvanligt godt til prisen.",
+    "excellent value for the price": {
+     "sentimentAnalysis": "Anmeldelserne beskriver pickuppen som prisvenlig og stærkt anbefalelsesværdig i forhold til ydeevnen.",
      "simpleTitle": "Fremragende værdi for pengene",
      "bias": "positive",
-     "key": "value",
-     "groupId": "8731824f-bb4d-4fab-8ee6-2d7a33ebf840"
+     "key": "value_excellent",
+     "groupId": "f21c08f9-8c43-4f2b-a2c4-df94bf71f1e4"
     },
     "works well with heavier tonearms": {
-     "sentimentAnalysis": "Systemet anbefales specifikt til pladespillere og tonearme med højere effektiv masse.",
+     "sentimentAnalysis": "Pickuppen roses specifikt som et godt match til pladespillere med tungere tonearme.",
      "simpleTitle": "Fungerer godt med tungere tonearme",
      "bias": "positive",
-     "key": "tonearm-compatibility",
-     "groupId": "ce6f1504-0385-421a-86e1-cabea9bb9c73"
+     "key": "compatibility_heavy_arms",
+     "groupId": "d458c92d-6925-45a8-864f-fc829dba82f8"
     }
    },
    "grouping": {
-    "2b5cea58-baed-44ae-b6f0-6999853b2c73": {
+    "8fc96cae-0155-4534-ba3a-d3fb3c654fd9": {
      "title": "Lydkvalitet",
-     "id": "2b5cea58-baed-44ae-b6f0-6999853b2c73",
+     "id": "8fc96cae-0155-4534-ba3a-d3fb3c654fd9",
      "references": [
       "bf254a2b-24e1-4496-9652-ecc3ce49a384",
       "517c27c4-f3ed-407d-b1ab-aa677d83545e",
       "1c47b58d-a836-447f-a2af-79d4a175d10b",
       "e0615f5d-7a87-46a7-b146-5b4dde38cbb8",
-      "87be853c-85f1-4901-be27-ad1801577cbc",
       "f1ad6161-a386-46f4-bee0-0117e86dc88f",
       "563ce452-bcab-4232-bbbc-1383878743b6",
       "6d752b30-15b2-4ce4-a2b5-99384e7476ed",
@@ -250,9 +242,20 @@
       "4608c0ce-4845-4014-945a-6f8599e67fe8"
      ]
     },
-    "84d19f8e-2b88-4d04-8c9d-2553a744a81b": {
-     "title": "Montering og service",
-     "id": "84d19f8e-2b88-4d04-8c9d-2553a744a81b",
+    "d458c92d-6925-45a8-864f-fc829dba82f8": {
+     "title": "Kompatibilitet",
+     "id": "d458c92d-6925-45a8-864f-fc829dba82f8",
+     "references": [
+      "bf254a2b-24e1-4496-9652-ecc3ce49a384",
+      "e0615f5d-7a87-46a7-b146-5b4dde38cbb8",
+      "87be853c-85f1-4901-be27-ad1801577cbc",
+      "2ceea159-a597-4822-9e19-64da356a25e7",
+      "f1ad6161-a386-46f4-bee0-0117e86dc88f"
+     ]
+    },
+    "a2e05a93-396c-4d55-839b-22bc7872549e": {
+     "title": "Service og installation",
+     "id": "a2e05a93-396c-4d55-839b-22bc7872549e",
      "references": [
       "d28fa821-5f4e-4a89-ac8e-1ec4443b9d52",
       "bf254a2b-24e1-4496-9652-ecc3ce49a384",
@@ -260,18 +263,9 @@
       "770d0346-53d6-43e0-868c-e84331eaf29c"
      ]
     },
-    "ce6f1504-0385-421a-86e1-cabea9bb9c73": {
-     "title": "Kompatibilitet med tonearm",
-     "id": "ce6f1504-0385-421a-86e1-cabea9bb9c73",
-     "references": [
-      "e0615f5d-7a87-46a7-b146-5b4dde38cbb8",
-      "2ceea159-a597-4822-9e19-64da356a25e7",
-      "f1ad6161-a386-46f4-bee0-0117e86dc88f"
-     ]
-    },
-    "8731824f-bb4d-4fab-8ee6-2d7a33ebf840": {
+    "f21c08f9-8c43-4f2b-a2c4-df94bf71f1e4": {
      "title": "Værdi for pengene",
-     "id": "8731824f-bb4d-4fab-8ee6-2d7a33ebf840",
+     "id": "f21c08f9-8c43-4f2b-a2c4-df94bf71f1e4",
      "references": [
       "d28fa821-5f4e-4a89-ac8e-1ec4443b9d52",
       "7f1609dd-b958-4819-b75c-6dc09918d2d9",

@@ -29,7 +29,7 @@
    "98da2559-6117-41eb-bd7d-8ab7014de140",
    "3661b541-021e-49f7-90d8-247d4c61474c"
   ],
-  "avail": "InStock"
+  "avail": "OutOfStock"
  },
  "product": {
   "id": 132380,
@@ -260,12 +260,11 @@
      "productCode": "DENRCDM41DABBK"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 24,
-     "availableQuantity": 30,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 22,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -361,12 +360,11 @@
      "productCode": "DENRCDM41DABPS"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
-     "numberOfStoresExperience": 23,
-     "availableQuantity": 4,
-     "inventoryStatusType": "warehouseInStock"
+     "numberOfStoresExperience": 22,
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -450,42 +448,43 @@
   ],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "DENON RCD-M41DAB roses bredt som et kompakt og stilfuldt musikanlæg med varm, klar og slagkraftig lyd samt imponerende effekt for størrelsen. CD, DAB/FM-radio og Bluetooth giver alsidig hverdagslytning, mens enkel betjening og fleksible tilslutninger øger komforten. Enkelte anmeldelser nævner uklare vejledninger, lejlighedsvise CD- eller Bluetooth-afbrydelser og svingende radiomodtagelse, men samlet vurderes kvalitet og pris meget positivt.",
+   "summary": "DENON RCD-M41DAB roses bredt som et kompakt og alsidigt mini-hi-fi-anlæg med varm, klar og overraskende kraftfuld lyd, især til prisen. Nem betjening, DAB-radio, CD-afspilning og Bluetooth gør anlægget meget praktisk i soveværelser, køkkener, kontorer, sommerhuse og andre rum med begrænset plads. Enkelte anmeldelser nævner uklare instruktioner, besværlig stationsindstilling, lejlighedsvise CD- eller Bluetooth-udfald, få udgange og svingende DAB-modtagelse, men den samlede tilfredshed er meget høj.",
    "headlines": {
-    "simple everyday operation": {
-     "sentimentAnalysis": "De fleste brugere oplever opsætning, kildeskift, Bluetooth-parring og daglig betjening som enkelt.",
-     "simpleTitle": "Enkel betjening i hverdagen",
+    "warm, clear and powerful sound": {
+     "sentimentAnalysis": "Anlægget leverer varm, klar, velafbalanceret og for størrelse og pris overraskende kraftfuld lyd.",
+     "simpleTitle": "Varm, klar og kraftfuld lyd",
      "bias": "positive",
-     "key": "usability",
-     "groupId": "761bbd22-efdb-4f1d-aef1-0c7f4c238f7c"
+     "key": "sound-quality",
+     "groupId": "16b4a801-d480-43b4-9c48-e324ec39ad39"
     },
-    "rich, powerful sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en klar, velafbalanceret og forbløffende kraftfuld lyd for så lille et anlæg.",
-     "simpleTitle": "Fyldig, kraftfuld lyd",
+    "simple operation and versatile playback": {
+     "sentimentAnalysis": "De fleste anmeldelser beskriver installation, skift mellem kilder, Bluetooth-parring og daglig betjening som enkel og intuitiv.",
+     "simpleTitle": "Nem betjening og alsidig afspilning",
      "bias": "positive",
-     "key": "sound",
-     "groupId": "22c83ef3-1de7-4572-ab82-5f5e55cd1a18"
+     "key": "ease-of-use",
+     "groupId": "dcec382e-2d96-4370-8156-d0fa56ae9321"
     },
-    "compact enough for small spaces": {
-     "sentimentAnalysis": "Det kompakte format passer i reoler, køkkener, soveværelser, kontorer og sommerhuse uden at gå på kompromis med musikoplevelsen.",
-     "simpleTitle": "Kompakt nok til små rum",
+    "compact format suits small rooms": {
+     "sentimentAnalysis": "Det lille, flotte kabinet passer nemt i reoler og små rum, samtidig med at det giver en stor lytteoplevelse.",
+     "simpleTitle": "Kompakt format til små rum",
      "bias": "positive",
-     "key": "compact",
-     "groupId": "dc758116-7903-49c0-b3c6-d93c98b64e60"
+     "key": "compact-design",
+     "groupId": "172dd6df-07b9-41ac-9292-0b340701ad90"
     },
-    "mixed radio reception": {
-     "sentimentAnalysis": "Radiopræstationen afhænger af placeringen: Flere anmeldelser roser den stærke DAB-modtagelse, mens andre nævner antennebegrænsninger eller vanskeligheder med modtagelse indendørs.",
-     "simpleTitle": "Blandet radiomodtagelse",
-     "bias": "meh",
-     "key": "radio",
-     "groupId": "5ae47ccd-e9d5-4190-bbb9-a332494d3e8e"
+    "instructions and station setup can be confusing": {
+     "sentimentAnalysis": "Den vigtigste kritik handler om kryptiske vejledninger, små displays og besværlige procedurer til indstilling eller organisering af radiostationer.",
+     "simpleTitle": "Vejledning og stationsindstilling kan være forvirrende",
+     "bias": "negative",
+     "key": "ease-of-use",
+     "groupId": "dcec382e-2d96-4370-8156-d0fa56ae9321"
     }
    },
    "grouping": {
-    "22c83ef3-1de7-4572-ab82-5f5e55cd1a18": {
+    "16b4a801-d480-43b4-9c48-e324ec39ad39": {
      "title": "Lydkvalitet",
-     "id": "22c83ef3-1de7-4572-ab82-5f5e55cd1a18",
+     "id": "16b4a801-d480-43b4-9c48-e324ec39ad39",
      "references": [
+      "1add954d-8a8c-44bd-83fa-e34e5fac14e5",
       "743d6327-fbc4-49f9-b044-5063bac988b4",
       "bff31259-f634-46c3-9779-eadeb6e8d513",
       "380e4178-9c81-4f07-92d4-610ab34be0e2",
@@ -496,61 +495,73 @@
       "0eed8ed6-8a2f-4b57-853e-a800b88e817f",
       "83338cc8-1a6d-4237-8d43-20f80014c567",
       "9b9ff321-8c8b-4652-95e6-e0150955d553",
-      "20844b44-6557-4144-a354-29f6df139882",
       "76763d3b-86a7-4de0-94cf-b8edd5b21143",
       "88ea1b92-1e68-4abd-affa-fed7109926e1",
       "caacfb69-16d0-43b9-ac9b-faea127bc31b",
       "8f073326-7e95-4adf-9090-5b6393bea19c",
       "203245e9-677a-49e7-9800-13f1858c41bf",
-      "95a99e03-d2d5-49d8-a1b7-c11570dc4441",
-      "0c479eaf-c177-49a9-b812-ee4853817399",
-      "30b152d8-91c1-411f-aa3b-fd8b13c91840",
-      "ac53b8ce-5645-4784-bfc3-091d1648bb29",
-      "97544e6e-3afe-41da-93b8-837eba1c8901",
-      "0ca65b4e-8c7c-4f99-9cba-3d4295253cb3",
       "c80414f2-c7a9-4286-a231-3dfcafcfc02c",
-      "dc1381ce-5d79-4208-bafc-ca195a731a8c",
+      "0ca65b4e-8c7c-4f99-9cba-3d4295253cb3",
       "03550d39-e5d6-4405-89ec-6e0b428ae927",
-      "374e3154-27ae-4a8e-8ead-e84305c4846d",
-      "0a856078-b3d8-4f05-ac6d-54eab88de7b1",
-      "8e0dfeff-0912-46ad-ae71-3991fd036c0a",
-      "8a84959e-c870-436a-9ccd-1e9a2d8f3958",
+      "0a856078-b3b3-43c5-a6d6-54eab88de7b1",
       "6a144cec-1960-4baa-b075-9074a1d4dd16",
       "6a0315f5-b45a-4d1b-aae7-94f821b53bde",
       "04face63-fb3b-44e8-b2a8-20324698c0e3",
+      "0bddd475-dc92-4894-b401-ccbf6dc7afe6",
       "3c0a3644-8717-4d04-85d2-44388e4b25b9",
       "861fb373-b41a-4d22-9640-6c4e4089041d",
-      "11fa718b-1d78-41fe-a323-c43653b8d530",
       "ed47db1e-be0a-43c5-85e8-702bc91fd096",
       "15ddb0bd-a2f8-482b-bb7b-c02356e23bd6",
-      "e197b26d-ac6c-4195-8f70-948511789d2b",
-      "1982a918-edc3-45f3-8c03-eaafe992914b",
       "cf472845-982e-4ac2-97cd-aa8567eff5e5",
-      "b6b650cc-5998-4e0f-8ba7-54b7d64167d7",
-      "1dda6592-8d95-4c76-8c15-39892e622110",
-      "a8d814f7-6cc8-49ff-96a3-a7f581f33ad4",
-      "fed720db-bc4a-454f-954a-76d5b80b93ee",
-      "974ee4a3-cb1f-4197-8abc-2a720015d8b2",
+      "e197b26d-ac6c-4195-8f70-948511789d2b",
       "529f20f7-0d81-4130-a4c9-3f13e85a7430",
       "e52c6395-184e-455f-9ba7-973ab2df0ac8",
       "dbda10b6-c56b-46ac-b58b-40a6a0c12ba8",
       "593485da-ee8b-482c-88c3-67ae989b6cc0",
       "7589f66e-ceab-41ee-b63b-7fd50bde7912",
-      "a290037e-9f90-410c-95a9-818c87cea128",
-      "cfe3c2be-3093-443d-a4d4-92d91bdf7a8e",
-      "716a07d2-65bf-4b42-bc68-4bd0424fb992",
       "a9d017b0-0f3f-4478-b3e5-b3f30635003e",
       "f3db9441-8ab7-4b34-b8b4-048b006cc51f",
       "c9c395b7-2472-4a12-a826-b40e77636adb",
-      "48d35a96-1e16-4df8-b783-bbda2d28a94f",
       "e0e3ed2b-57e9-4c5b-a977-fd3b69a42c1d",
-      "ffb81e16-a686-4295-a990-315562407587",
       "0a77cffb-335f-4ade-a034-0eaaeaaeb000"
      ]
     },
-    "761bbd22-efdb-4f1d-aef1-0c7f4c238f7c": {
+    "172dd6df-07b9-41ac-9292-0b340701ad90": {
+     "title": "Kompakt design",
+     "id": "172dd6df-07b9-41ac-9292-0b340701ad90",
+     "references": [
+      "743d6327-fbc4-49f9-b044-5063bac988b4",
+      "b35e1875-836f-4b11-b40c-5f295cfa540a",
+      "bff31259-f634-46c3-9779-eadeb6e8d513",
+      "c72ae901-38c1-45e9-89f1-36587b3bc754",
+      "34081a58-4e59-48e4-a7d5-903d832e0fd1",
+      "ff666331-3dca-4586-9147-9733fd502037",
+      "c91e1142-9f87-4b4d-b408-85dba9840081",
+      "c72356f2-7b7b-459f-a124-a78d7dbfadec",
+      "06d8e15f-cc8e-4900-8f35-502958c0b5c0",
+      "ac53b8ce-5645-4784-bfc3-091d1648bb29",
+      "97544e6e-3afe-41da-93b8-837eba1c8901",
+      "0ca65b4e-8c7c-4f99-9cba-3d4295253cb3",
+      "50e9406c-6a14-4188-b06c-2280b8594e9e",
+      "cfed28e6-1c88-4b04-bd8c-a69c42afe04e",
+      "718bb2ad-276c-4040-ab9d-2e60c0f632f2",
+      "3c0a3644-8717-4d04-85d2-44388e4b25b9",
+      "847dda65-7bf6-415f-a70c-f9f39bf4ef39",
+      "e31ce307-5b90-4300-bb5a-68d55ce731db",
+      "ed47db1e-be0a-43c5-85e8-702bc91fd096",
+      "15ddb0bd-a2f8-482b-bb7b-c02356e23bd6",
+      "4f5bba06-c73a-4376-955a-cdfffd782797",
+      "a290037e-9f90-410c-95a9-818c87cea128",
+      "1288bca1-58cf-4f05-9625-0dc3829b10fa",
+      "f3db9441-8ab7-4b34-b8b4-048b006cc51f",
+      "d057b1d6-be19-41d5-adb5-4d4c9017cc0f",
+      "33affa31-3db6-4eb9-b0cf-38659885fb91",
+      "ffb81e16-a686-4295-a990-315562407587"
+     ]
+    },
+    "dcec382e-2d96-4370-8156-d0fa56ae9321": {
      "title": "Brugervenlighed",
-     "id": "761bbd22-efdb-4f1d-aef1-0c7f4c238f7c",
+     "id": "dcec382e-2d96-4370-8156-d0fa56ae9321",
      "references": [
       "a8d66699-eae0-4124-97ed-339e090545a0",
       "380e4178-9c81-4f07-92d4-610ab34be0e2",
@@ -558,85 +569,32 @@
       "52b2c4e6-3d7e-49da-bfef-91ad65bc9726",
       "9b9ff321-8c8b-4652-95e6-e0150955d553",
       "ff666331-3dca-4586-9147-9733fd502037",
-      "635cc94b-2ec7-4f6e-afef-86b6272433c2",
       "88ea1b92-1e68-4abd-affa-fed7109926e1",
       "d3c37efb-506d-46d0-a63b-47a00ba88869",
-      "7f854258-fd83-424d-a8ed-f45a5504c64a",
       "50e9406c-6a14-4188-b06c-2280b8594e9e",
       "6a144cec-1960-4baa-b075-9074a1d4dd16",
       "6a0315f5-b45a-4d1b-aae7-94f821b53bde",
       "8469579e-fb57-4953-acd4-11da2652ffbd",
-      "e31ce307-5b90-4300-bb5a-68d55ce731db",
       "3e6181e0-0f57-4329-82a4-599c9ba4ea60",
+      "51d30c3e-2887-4bc9-931a-a6aae6c41c76",
+      "fed720db-bc4a-454f-954a-76d5b80b93ee",
       "974ee4a3-cb1f-4197-8abc-2a720015d8b2",
       "6cea5f0c-77eb-471b-8e8f-fa6aca3b15a9",
       "e52c6395-184e-455f-9ba7-973ab2df0ac8",
       "593485da-ee8b-482c-88c3-67ae989b6cc0",
-      "4d2b59dd-6903-464b-8df9-c1f4938d5e39",
-      "51d30c3e-2887-4bc9-931a-a6aae6c41c76",
-      "0a77cffb-335f-4ade-a034-0eaaeaaeb000"
-     ]
-    },
-    "dc758116-7903-49c0-b3c6-d93c98b64e60": {
-     "title": "Kompakt design",
-     "id": "dc758116-7903-49c0-b3c6-d93c98b64e60",
-     "references": [
-      "b35e1875-836f-4b11-b40c-5f295cfa540a",
-      "c72ae901-38c1-45e9-89f1-36587b3bc754",
-      "34081a58-4e59-48e4-a7d5-903d832e0fd1",
-      "ff666331-3dca-4586-9147-9733fd502037",
-      "c91e1142-9f87-4b4d-b408-85dba9840081",
-      "c72356f2-7b7b-459f-a124-a78d7dbfadec",
-      "ac53b8ce-5645-4784-bfc3-091d1648bb29",
-      "06d8e15f-cc8e-4900-8f35-502958c0b5c0",
-      "374e3154-27ae-4a8e-8ead-e84305c4846d",
-      "50e9406c-6a14-4188-b06c-2280b8594e9e",
-      "718bb2ad-276c-4040-ab9d-2e60c0f632f2",
-      "3c0a3644-8717-4d04-85d2-44388e4b25b9",
-      "d2e5deb8-2754-4953-a0c8-495f1f7c24cb",
-      "a290037e-9f90-410c-95a9-818c87cea128",
-      "1288bca1-58cf-4f05-9625-0dc3829b10fa",
-      "585e8867-770c-4908-a09d-bf49e34d3df1",
-      "f3db9441-8ab7-4b34-b8b4-048b006cc51f",
-      "c9c395b7-2472-4a12-a826-b40e77636adb",
-      "3e6181e0-0f57-4329-82a4-599c9ba4ea60",
-      "d057b1d6-be19-41d5-adb5-4d4c9017cc0f"
-     ]
-    },
-    "5ae47ccd-e9d5-4190-bbb9-a332494d3e8e": {
-     "title": "Radiomodtagelse",
-     "id": "5ae47ccd-e9d5-4190-bbb9-a332494d3e8e",
-     "references": [
-      "0f88f6f5-98d8-4a6b-9bd4-730d8e978abd",
-      "0eed8ed6-8a2f-4b57-853e-a800b88e817f",
-      "9095a2a4-9e97-4ef7-a34a-4ff137962607",
-      "620e7be9-17c4-4ff4-ab12-e38ab41eb0fe",
-      "8e0dfeff-0912-46ad-ae71-3991fd036c0a",
-      "eec37b20-ffc5-41f8-b539-4c7a1902653d",
-      "15ddb0bd-a2f8-482b-bb7b-c02356e23bd6",
-      "4f5bba06-c73a-4376-955a-cdfffd782797",
-      "c9c395b7-2472-4a12-a826-b40e77636adb",
-      "8f71d1eb-c04d-4f6c-b8f7-ac961897b651",
-      "37d313aa-fe55-4343-80fa-87c4998d6b17",
-      "bc7014eb-6748-4a2d-9ef7-4ab6b7694109",
-      "7d84399d-324c-44fa-abd6-95fb60c68c96",
-      "d93c97ff-4517-42db-8328-a2cfc21bcc35",
-      "cc2d8237-29fa-4a41-a0a4-a04632363c8f",
-      "d85e4b14-ae67-4ab5-8755-72261dd3bf3b",
-      "974ee4a3-cb1f-4197-8abc-2a720015d8b2",
-      "c9c395b7-2472-4a12-a826-b40e77636adb"
+      "fdc98724-460a-49ee-a76e-d5ee5080ee8b"
      ]
     }
    },
-   "rating": 4.69023569023569,
-   "count": 297,
-   "reviewCount": 179,
+   "rating": 4.69306930693069,
+   "count": 303,
+   "reviewCount": 182,
    "distribution": {
     "1": 4,
     "2": 2,
     "3": 9,
-    "4": 52,
-    "5": 230
+    "4": 53,
+    "5": 235
    }
   },
   "brandName": "Denon",

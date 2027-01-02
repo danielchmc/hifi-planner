@@ -225,7 +225,7 @@
      "description": "På lager. Leveringstid 1-2 hverdage",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 43,
+     "availableQuantity": 40,
      "inventoryStatusType": "warehouseInStock"
     },
     "images": [
@@ -308,12 +308,11 @@
      "productCode": "DENDCD1700NEPS"
     },
     "inventoryStatus": {
-     "inStock": true,
-     "description": "På lager. Leveringstid 1-2 hverdage",
+     "description": "Forventes på lager lørdag den 23. januar",
+     "deliveryDate": "2027-01-23T00:00:00Z",
      "canBuyOnline": true,
      "numberOfStoresExperience": 1,
-     "availableQuantity": 1,
-     "inventoryStatusType": "warehouseInStock"
+     "inventoryStatusType": "notInStockAtpDate"
     },
     "images": [
      {
@@ -351,51 +350,54 @@
   "bundleRelations": [],
   "displayBookDemo": true,
   "reviews": {
-   "summary": "Denon DCD-1700NE roses bredt for fyldig, detaljeret og dynamisk CD-/SACD-gengivelse med stort lydbillede, kontrolleret bas og naturlige stemmer. Den solide japanske konstruktion, det støjsvage drev og den hurtige indlæsning understøtter premium-indtrykket. Den væsentligste kritik gælder manglende funktioner som eject fra fjernbetjeningen, digitale indgange og hovedtelefonudgang samt enkelte bemærkninger om besværlig betjening og en løs strømtilslutning.",
+   "summary": "Denon DCD-1700NE roses bredt for en fyldig, detaljeret og dynamisk CD/SACD-gengivelse med stort lydbillede, kontrolleret bas og en naturlig, let varm klang. Den solide konstruktion, det støjsvage drev og det flotte design understøtter det eksklusive indtryk, mens SACD og forbedret CD-gengivelse ofte fremhæves. De vigtigste kritikpunkter er den manglende eject-knap på fjernbetjeningen, begrænsede digitale tilslutninger, et lille eller langsomt display og enkelte upraktiske betjeningsvalg.",
    "headlines": {
     "no eject button on the remote": {
-     "sentimentAnalysis": "Flere anmeldelser peger på den manglende eject-funktion på fjernbetjeningen som den tydeligste betjeningsmæssige mangel.",
+     "sentimentAnalysis": "Den manglende åben/luk-knap på fjernbetjeningen er den tydeligste tilbagevendende kritik af betjeningen.",
      "simpleTitle": "Ingen eject-knap på fjernbetjeningen",
      "bias": "negative",
-     "key": "controls",
-     "groupId": "aef184fb-e0b9-4109-9fef-d2f5d8ffb8a9"
+     "key": "remote",
+     "groupId": "4874d898-6555-401a-88bc-96600332c777"
     },
     "rich, detailed and dynamic sound": {
-     "sentimentAnalysis": "Anmeldelserne beskriver en rummelig, detaljeret og dynamisk gengivelse med kontrolleret bas, klare mellemtoner og naturlige stemmer.",
+     "sentimentAnalysis": "Afspilleren leverer en rummelig, detaljeret og dynamisk gengivelse med kontrolleret bas og en naturlig klangbalance.",
      "simpleTitle": "Fyldig, detaljeret og dynamisk lyd",
      "bias": "positive",
      "key": "sound",
-     "groupId": "73627ec6-ebc4-460d-ae02-90bd90653ac4"
+     "groupId": "4f993ac2-35ec-4783-a3a7-a8c09afe4b94"
     },
-    "a quiet, solidly built player": {
-     "sentimentAnalysis": "Ejerne roser den robuste konstruktion, den eksklusive finish og det bemærkelsesværdigt støjsvage drev.",
-     "simpleTitle": "En støjsvag og solid afspiller",
+    "cd and SACD playback feels like a major upgrade": {
+     "sentimentAnalysis": "DCD-1700NE henter flere informationer og mere musikalsk rigdom ud af både almindelige CD'er og SACD'er, så ældre samlinger opleves på ny.",
+     "simpleTitle": "CD- og SACD-gengivelsen føles som en stor opgradering",
+     "bias": "positive",
+     "key": "sound",
+     "groupId": "4f993ac2-35ec-4783-a3a7-a8c09afe4b94"
+    },
+    "solid construction and quiet drive": {
+     "sentimentAnalysis": "Det solide kabinet, den gode finish og det støjsvage, glidende drev giver et overbevisende premiumindtryk.",
+     "simpleTitle": "Solid konstruktion og støjsvagt drev",
      "bias": "positive",
      "key": "build",
-     "groupId": "4ee02408-34a6-4531-8ad3-25fbda3ee5d7"
+     "groupId": "bf090daf-745b-42fe-b6ca-05920b233e6a"
     },
-    "limited connectivity and equipment": {
-     "sentimentAnalysis": "Anmeldelserne bemærker manglende digitale eller USB-indgange og i ét tilfælde en manglende hovedtelefonudgang, selv om disse fravalg er acceptable for en rendyrket disc-afspiller.",
-     "simpleTitle": "Begrænsede tilslutninger og funktioner",
+    "digital inputs and some conveniences are missing": {
+     "sentimentAnalysis": "Flere anmeldelser bemærker, at afspilleren bevidst fokuserer på disc-afspilning og mangler digitale indgange, USB, HDMI eller hovedtelefonudgang.",
+     "simpleTitle": "Digitale indgange og enkelte bekvemmeligheder mangler",
      "bias": "negative",
-     "key": "connectivity",
-     "groupId": "22861796-4600-42a5-93e1-9c0651e6a1a0"
+     "key": "features",
+     "groupId": "3de9ddbc-804f-4735-b8af-388b522d1a7a"
     }
    },
    "grouping": {
-    "73627ec6-ebc4-460d-ae02-90bd90653ac4": {
+    "4f993ac2-35ec-4783-a3a7-a8c09afe4b94": {
      "title": "Lydkvalitet",
-     "id": "73627ec6-ebc4-460d-ae02-90bd90653ac4",
+     "id": "4f993ac2-35ec-4783-a3a7-a8c09afe4b94",
      "references": [
       "3d77d232-078f-41bc-a4c7-5269dd773a27",
       "5a399fb5-364c-4c73-acc5-1503adb94c7d",
-      "e22ef46b-a048-4d8d-b124-621cef81e1e2",
       "029ce0f2-c614-48dd-a89a-dc44abbd6099",
       "bff2f2d9-c8f8-4af1-ab49-98eaffb89cdc",
       "511681c6-3a7f-4582-a9b7-2e2e33738bb3",
-      "16597d9a-50bd-481c-b8a4-d6a8866d6d23",
-      "4ac0c5e3-a2db-4dd4-8ac1-1a1d17bea941",
-      "b0fcf1a2-3909-47c5-b767-b16aea73ab50",
       "36019fc7-690f-40e3-9962-962e48767a32",
       "bdebd898-0603-40da-a94b-2982d523383f",
       "84652bed-99c5-437c-85c4-3dd25ce33e7e",
@@ -408,19 +410,13 @@
       "df134860-daaf-4bd7-9dbb-9f222144e321",
       "5a206184-0460-4c1a-906e-6d9068512b75",
       "0675bc36-f203-4bea-9f9e-b9b325fd537b",
-      "7ed94102-492f-49f6-a364-7167cf33c214",
       "c368777f-9332-41a2-bc76-34993e29fb60",
       "6dfea67a-c54a-43f1-a983-18e3876f7d14",
       "b15e5b02-0221-4faf-825a-c170ac0c6d39",
       "83af59f9-0069-4395-b3e9-f78c85211079",
-      "6363350d-fe64-4b7f-8b82-e47fe50478bb",
-      "13cd2361-f9d3-4a1e-aebc-121d527e1d6b",
-      "2c10b06a-a6c5-4ddb-8953-a2e5478ee078",
       "828931af-6773-4149-a634-61ac09f222b9",
-      "e65633e6-e7da-4f44-ba80-620bebc09b32",
       "ae0ceea1-c5e6-4b1d-ba93-1e4854b5d0ab",
       "d5b7ffba-bb79-4245-a71a-6b2aa8ddef5d",
-      "8623de53-4b01-4182-9320-5d0dc9f8afc5",
       "ea988574-9652-4d6a-aebd-7927c8fbaf31",
       "e7a00c41-6fbf-472d-94a0-85f6aa8e042c",
       "13fa660c-fd98-4108-a0fe-0d877a3bb3f4",
@@ -428,29 +424,26 @@
       "c006d3ce-381a-460d-a846-a40ca08f095f"
      ]
     },
-    "4ee02408-34a6-4531-8ad3-25fbda3ee5d7": {
-     "title": "Byggekvalitet og drev",
-     "id": "4ee02408-34a6-4531-8ad3-25fbda3ee5d7",
+    "bf090daf-745b-42fe-b6ca-05920b233e6a": {
+     "title": "Byggekvalitet og design",
+     "id": "bf090daf-745b-42fe-b6ca-05920b233e6a",
      "references": [
-      "470e15ce-27b2-43c8-be4c-97f33c9c09aa",
       "bff2f2d9-c8f8-4af1-ab49-98eaffb89cdc",
       "16597d9a-50bd-481c-b8a4-d6a8866d6d23",
       "bdebd898-0603-40da-a94b-2982d523383f",
-      "ddccee39-c8f8-415a-aa65-e2c3a20b17c5",
       "7ed94102-492f-49f6-a364-7167cf33c214",
+      "ddccee39-c8f8-415a-aa65-e2c3a20b17c5",
       "c368777f-9332-41a2-bc76-34993e29fb60",
       "a1e021de-4e29-4274-816d-74098575a75d",
       "e7b42268-0a8b-49d5-8f40-c48803d92b6f",
-      "6dfea67a-c54a-43f1-a983-18e3876f7d14",
-      "e6581977-c4f4-4016-9be9-fa60f3cf7d5e",
       "fb656a94-8720-44d2-91aa-736472e29748",
       "ea988574-9652-4d6a-aebd-7927c8fbaf31",
-      "46198a8c-567e-48d1-abb9-037f37ad6029"
+      "e6581977-c4f4-4016-9be9-fa60f3cf7d5e"
      ]
     },
-    "aef184fb-e0b9-4109-9fef-d2f5d8ffb8a9": {
-     "title": "Betjening og fjernbetjening",
-     "id": "aef184fb-e0b9-4109-9fef-d2f5d8ffb8a9",
+    "4874d898-6555-401a-88bc-96600332c777": {
+     "title": "Fjernbetjening og betjening",
+     "id": "4874d898-6555-401a-88bc-96600332c777",
      "references": [
       "e22ef46b-a048-4d8d-b124-621cef81e1e2",
       "bff2f2d9-c8f8-4af1-ab49-98eaffb89cdc",
@@ -459,32 +452,34 @@
       "82275ff1-83eb-46fe-84b8-ca08f78e139c",
       "e65633e6-e7da-4f44-ba80-620bebc09b32",
       "f628e0c2-b067-4b0c-84b8-a7ba7b9cfd45",
-      "fb656a94-8720-44d2-91aa-736472e29748",
+      "83bd184d-a172-4061-a5f9-4470a90922ca",
       "46198a8c-567e-48d1-abb9-037f37ad6029",
-      "83bd184d-a172-4061-a5f9-4470a90922ca"
+      "fb656a94-8720-44d2-91aa-736472e29748"
      ]
     },
-    "22861796-4600-42a5-93e1-9c0651e6a1a0": {
-     "title": "Tilslutninger og funktioner",
-     "id": "22861796-4600-42a5-93e1-9c0651e6a1a0",
+    "3de9ddbc-804f-4735-b8af-388b522d1a7a": {
+     "title": "Funktioner og tilslutninger",
+     "id": "3de9ddbc-804f-4735-b8af-388b522d1a7a",
      "references": [
       "bff2f2d9-c8f8-4af1-ab49-98eaffb89cdc",
+      "16597d9a-50bd-481c-b8a4-d6a8866d6d23",
       "5a206184-0460-4c1a-906e-6d9068512b75",
       "a1e021de-4e29-4274-816d-74098575a75d",
       "e7b42268-0a8b-49d5-8f40-c48803d92b6f",
-      "e6581977-c4f4-4016-9be9-fa60f3cf7d5e"
+      "f628e0c2-b067-4b0c-84b8-a7ba7b9cfd45",
+      "77d67ad0-8f6a-423f-aebd-85cb75d0e26d"
      ]
     }
    },
-   "rating": 4.79207920792079,
-   "count": 101,
-   "reviewCount": 73,
+   "rating": 4.79411764705882,
+   "count": 102,
+   "reviewCount": 74,
    "distribution": {
     "1": 1,
     "2": 0,
     "3": 3,
     "4": 11,
-    "5": 86
+    "5": 87
    }
   },
   "brandName": "Denon",
